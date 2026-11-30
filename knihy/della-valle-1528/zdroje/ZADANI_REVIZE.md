@@ -9,8 +9,8 @@ italskému originálu, plynulost („středně“) a jednotnost napříč knihou
 - Vojsko: *milite* = voják, *militia* = vojenství / válečné řemeslo, *capitano* = kapitán, *colonello* = plukovník,
   *sergente / sargente* = šikovatel, *caporale* = desátník, *alfiere* = praporečník, *bandera* = prapor,
   *lanze spezate* = „lance spezzate“ (ponech italsky, glosář vysvětluje), *fantaria* = pěchota, *huomo d'arme* = kyrysník,
-  *cauallo leggiero* = lehký jezdec, *scopettero* = ručničář, *scopetto* = ručnice, *archibuso* = arkebuza,
-  *picca* = píka (muži = pikenýři), *guardia* = stráž, *sopra guardia* = vrchní stráž (obchůzka), *nome* = heslo,
+  *cauallo leggiero* = lehký jezdec, *scopettero* = střelec, *scopetto* = ručnice, *archibuso* = arkebuza,
+  *picca* = píka jen jako zbraň (sklápění, držení píky); počty mužů („battaglione de cento picche“) = pikenýři („bataillon o sto pikenýrech“), *guardia* = stráž, *sopra guardia* = vrchní stráž (obchůzka), *nome* = heslo,
   *scolta* = hlídka.
 - Šiky: *battaglione* = bataillon, *battaglia* = šik (v boji „útok“ / „bitva“ podle smyslu), *filaro / filare* = řada,
   *piaza* = prostranství (v šiku), *fronte* = čelo, *schino* = týl, *fianco* = bok, *ala* = křídlo, *lunetta* =
@@ -26,7 +26,7 @@ italskému originálu, plynulost („středně“) a jednotnost napříč knihou
   *reo / desfidato* = vyzvaný, *padrino* = sekundant, *mentita* = obvinění ze lži („lžeš“), *iniuria* = urážka,
   *querela / lite* = spor, *caualiero* = rytíř, *campo franco / steccato* = kolbiště, *ad tutta oltranza* = na smrt,
   *pingere / depingere* = potupně vymalovat, *reportatore* = donašeč, *poltrone* = zbabělec, *traditore* = zrádce.
-- Nadpisy: kniha = úroveň 1, kapitola = 2 („Jak udělat bataillon o třech stech pikách. Kapitola XVI.“ – číslo kapitoly
+- Nadpisy: kniha = úroveň 1, kapitola = 2 („Jak udělat bataillon o třech stech pikenýrech. Kapitola XVI.“ – číslo kapitoly
   podle tisku, římskými číslicemi). Chyby v číslování kapitol (XXVIII dvakrát, chybějící XXX a XXXII, „Ca.XI.“ za XL)
   ponech podle tisku s poznámkou.
 

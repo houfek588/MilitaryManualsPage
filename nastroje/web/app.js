@@ -119,7 +119,7 @@ function vykresli(od, doo, moznosti = {}) {
     (cs.match(/\[\^(\d+)\]/g) || []).forEach(m => pouzite.add(m.slice(2, -1)));
     const tridy = ['radek', b.t, b.c ? 'c' : '', b.z ? 'z' : ''].join(' ');
     if (b.t === 'obrazek') {
-      h += `<div class="${tridy}" id="b${i}"><figure><img loading="lazy" src="obrazky/${esc(b.img)}" alt="${esc(b.popis || 'vyobrazení')}">${b.popis ? `<figcaption>${inline(b.popis, ctx)}</figcaption>` : ''}</figure></div>`;
+      h += `<div class="${tridy}" id="b${i}"><figure><a class="obr-plne" href="obrazky/${esc(b.img)}" target="_blank" rel="noopener" title="Otevřít obrázek v plné velikosti"><img loading="lazy" src="obrazky/${esc(b.img)}" alt="${esc(b.popis || 'vyobrazení')}"></a>${b.popis ? `<figcaption>${inline(b.popis, ctx)}</figcaption>` : ''}</figure></div>`;
       continue;
     }
     let de, cz;

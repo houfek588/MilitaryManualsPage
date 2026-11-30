@@ -1023,7 +1023,7 @@ hesla:
   hledat:
   - \bpředpol\w*
 - id: rucnicar
-  cs: ručničář
+  cs: střelec
   de:
   - Schioppettero
   - schioppettero
@@ -1034,7 +1034,8 @@ hesla:
   - scoppettero
   kategorie: jednotky
   hledat:
-  - \bručničář\w*
+  - \bstřel(ec|ce|ci|cem|ců|cům|cích)\b
+  pozn: Střelec z ručnice (scoppettiere, schioppettero) – pěší voják s ruční palnou zbraní (ručnicí); v italských válkách 20. let 16. století se jeho zbraň od arkebuzy ostře nerozlišovala.
 - id: olovnice
   cs: olovnice
   de:

@@ -27,7 +27,7 @@ a `revize-A…G.md` (tam jsou sporná místa podrobně, s citacemi). Všech 158 
   díly, b. ≈ polovina součtu p. (řada s praporem), ꝑ. = délky stran, a. = přebytek. Řádky pro 500 (b.23) a 700 (ꝑ.30)
   jsou podle tohoto výkladu patrně tiskové chyby (čekalo by se b.31 a ꝑ.26); „a.ꝑ.m.“ u 100 pikenýrů nejasné.
 - V číselných řadách nad obrazci stojí „5“ tam, kde šifra má p. (ponecháno podle tisku, výklad v poznámkách).
-- Nesedí počty: štír (šifra dává 248, ne 300), kap. XIII (486, ne 500), ručničáři (32 / 36, 72 / 68, 84 / 80 –
+- Nesedí počty: štír (šifra dává 248, ne 300), kap. XIII (486, ne 500), střelci (32 / 36, 72 / 68, 84 / 80 –
   výklad „rohoví muži“ je domněnka), 37 r „a.1“ patrně useknuté „a.10“, „ad diece filara“ (10 mužů v řadě, nebo
   10 řad?).
 

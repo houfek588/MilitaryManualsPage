@@ -10,7 +10,7 @@ plynulost („středně“ – přirozený dialog, dobová zdvořilost) a jednot
   (ne „otázce“); název díla „Rozličné otázky a vynálezy“ zůstává. *Gionta* = Dodatek.
 - Mluvčí tučně na začátku repliky: **Nicolò.**, **Převor.** (Gabriele Tadino, převor z Barletty), **Pan vévoda.**
   (Francesco Maria della Rovere), **Richard.** (Wentworth), **Pan Marcantonio.** (Morosini), **Hrabě Hieronimo.**,
-  **Dělostřelec.**, **Ručničář.**, **Slévač.**, **Šikovatel.**; jinak „Pan + křestní jméno“ podle tisku.
+  **Dělostřelec.**, **Střelec.**, **Slévač.**, **Šikovatel.**; jinak „Pan + křestní jméno“ podle tisku.
 - Oslovení: *Signor* = pan, *Vostra Signoria* = Vaše Milost, *Vostra Eccellenza* = Vaše Excelence, *Illustrissimo /
   Eccellentissimo* = nejosvícenější / nejvznešenější, *Magnifico* = urozený, *Clarissimo* = slovutný, *Maestà* = Veličenstvo.
 - Dělostřelectvo: *bombardiero* = dělostřelec, *pezzo* = dělo, *mira (dauanti / de drio)* = (přední / zadní) mířidlo,
