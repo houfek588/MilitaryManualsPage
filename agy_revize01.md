@@ -4,7 +4,7 @@
 - **Revize k verzi:** `5.0.0` (`projekt.yaml`)
 - **Rozsah projektu při revizi:** 8 knih, `1 740` YAML stran, `265` obrázků, `3 159` glosářových záznamů napříč knihami, `knihy/` `85,8 MB`, generované `docs/` `77,9 MB`
 - **Ověřené prostředí:** Python 3 (`PyYAML`, `Pillow 10.0.1`), Node.js (`node`), bez nutnosti instalovat další závislosti (`pytest` není nainstalován → ideální je stdlib `unittest` + `node`)
-- **Průběžný stav:** ✅ Fáze 0, ✅ Fáze 1 a ✅ Fáze 2 hotové (17/17 testů v `testy/` OK, `over_strany.py --prisne` 0 chyb, `build.py --prisne` OK); další na řadě je **Fáze 3**.
+- **Průběžný stav:** ✅ Fáze 0, ✅ Fáze 1, ✅ Fáze 2 a ✅ Fáze 3 hotové (18/18 testů v `testy/` OK, `over_strany.py --prisne` 0 chyb, `build.py --prisne` OK); další na řadě je **Fáze 4**.
 
 ---
 
@@ -26,7 +26,7 @@ Než se pustíme do změn, je důležité pojmenovat jádro návrhu, které je n
 | ID | Stav | Závažnost | Soubor / místo | Popis problému |
 |---|---|---|---|---|
 | **A1** | ✅ Hotovo | Vysoká | `nastroje/web/app.js` | **Rozbitý PDF export nadřazených kapitol.** Opraveno přes `potomciOddilu()` — `#/tisk/<id>` předvybere rodiče včetně všech podkapitol. |
-| **A2** | ⬜ Zbývá | Vysoká | `nastroje/web/app.js` | **Tooltipy (`#bublina`) fungují jen na `mouseover`/`mouseout`.** Na mobilech a tabletech jsou odkazy na glosář, poznámky a zkrácené popisy nepoužitelné; nefungují pro ovládání klávesnicí (`focusin`/`focusout`), chybí `aria-describedby`, bublina se u spodního okraje obrazovky nepřeklápí nahoru a při najetí myší na odkaz uvnitř bubliny okamžitě mizí. |
+| **A2** | ✅ Hotovo | Vysoká | `nastroje/web/app.js`, `app.css` | **Tooltipy (`#bublina`) fungují jen na `mouseover`/`mouseout`.** Opraveno — podpora dotyku (první klepnutí otevře popover s akčním odkazem a zavíracím `×`), klávesnice (`focusin`/`focusout`, `Escape`, `aria-describedby`), klikatelných odkazů uvnitř bubliny (zpožděné zavírání) a automatického překlápění nad/pod kotvu přes `vypoctiPoziciBubliny()`. |
 | **A3** | ✅ Hotovo | Střední | `nastroje/web/app.js` | **Filtrování rejstříku nechává prázdné hlavičky kategorií.** Opraveno — prázdné `.kat` se při filtrování skrývají. |
 | **A4** | ✅ Hotovo | Střední | `nastroje/web/app.js`, `app.css` | **Hledání zahlcuje historii prohlížeče a skrývá shody v originálu.** Opraveno — `history.replaceState` v rámci `#/hledat`, shody v `cs` i `de`, filtr `Vše / Jen překlad / Jen originál` a přesné mapování pozic `najdiPozici()` i pro NFD kombinační znaky. |
 | **A5** | ✅ Hotovo | Střední | `nastroje/build.py`, `nastroje/web/index.html` | **Neošetřené vkládání HTML (XSS / rozbitý markup).** Opraveno — doplněno `esc()` pro `{{NAZEV}}`, `{{AUTOR}}`, `{{ROK}}` v `build.py` i pro všechna pole karet v `index.html`. |
@@ -67,11 +67,11 @@ Než se pustíme do změn, je důležité pojmenovat jádro návrhu, které je n
 | ID | Stav | Závažnost | Soubor / místo | Popis problému |
 |---|---|---|---|---|
 | **D1** | ⬜ Zbývá | Vysoká | `nastroje/web/index.html` | **Chybí vyhledávání napříč všemi knihami a filtrování knihovny.** V hlavičce rozcestníku už je připraven prázdný placeholder `<span class="hledat"></span>`, ale uživatel nemůže hledat pojem ani citát napříč celou knihovnou (8 knih) ani filtrovat knihy podle jazyka, století nebo tématu. |
-| **D2** | ⬜ Zbývá | Střední | `nastroje/web/app.css:245` | **Ztráta ovládací lišty na mobilu.** Na obrazovkách `<= 820px` se `.hlava` přepíná na `position: static`, takže čtenář na mobilu během čtení dlouhé kapitoly ztrácí rychlý přístup k přepínači originálu, vyhledávání i navigaci. |
-| **D3** | ⬜ Zbývá | Střední | `nastroje/web/app.js` (pohled `V.kap`, `V.obsah`) | **Chybí rychlá navigace v obsahu během čtení.** Čtenář se při čtení kapitoly nemůže podívat do postranního/vysouvacího obsahu bez opuštění stránky; v samotném TOC navíc chybí tlačítko „Rozbalit vše / Sbalit vše“. |
-| **D4** | ⬜ Zbývá | Střední | `nastroje/web/app.css:11` | **Typografie dlouhých historických textů.** Proměnná `--serif` ukazuje na `--text` (`Open Sans`, bezpatkové písmo) a dlouhé pasáže historického originálu jsou vysázené kurzívou bezpatkovým písmem, což je při delším srovnávacím čtení únavnější než čitelný románský (případně patkový) řez s odlišením barvou/odsazením. |
-| **D5** | 🟡 Částečně | Nízká | `nastroje/web/app.css` (`.predel`), `index.html` | **Vizuální šum v textu a duplicitní metadata na kartách.** ✅ Duplicitní souhrn stavu stran na kartách v `index.html` opraven; ⬜ zjemnění vizuální váhy `.predel` zbývá ve Fázi 3. |
-| **D6** | ⬜ Zbývá | Nízká | `nastroje/web/app.css:200` | **Nevyužitý přepínač skrytí skenu.** CSS obsahuje připravené pravidlo `body.bez-sken`, ale UI nenabízí tlačítko, kterým by si čtenář v pohledu strany sken dočasně schoval (užitečné na menších monitorech). |
+| **D2** | ✅ Hotovo | Střední | `nastroje/web/kniha.html`, `app.css`, `app.js` | **Ztráta ovládací lišty na mobilu.** Opraveno — `.kniha-lista` vytažena jako samostatná kompaktní sticky lišta (na mobilu 1 řádek: `☰`, název knihy, `Originál`, rozbalovací `🔍` s menu a hledáním; na desktopu šetří 70 px na výšku). |
+| **D3** | ✅ Hotovo | Střední | `nastroje/web/kniha.html`, `app.js`, `app.css` | **Chybí rychlá navigace v obsahu během čtení.** Opraveno — přidán vysouvací panel obsahu (`#obsah-drawer`, tlačítko `☰` / klávesa `T`) se zvýrazněním aktuální kapitoly a tlačítko „Rozbalit vše / Sbalit vše“ v TOC i v panelu. |
+| **D4** | ✅ Hotovo | Střední | `nastroje/web/app.css` | **Typografie dlouhých historických textů.** Opraveno — dlouhý text originálu (`.radek > .de`) používá vzpřímený `Open Sans` (`--orig: var(--text)`, `font-style: normal`) místo celoplošné kurzívy; originál je odlišen barvou a jemnou velikostí, vnořené `<i>` zůstává kurzívou. |
+| **D5** | ✅ Hotovo | Nízká | `nastroje/web/index.html` | **Duplicitní metadata na kartách a předěly stran.** Duplicitní souhrn na kartách v `index.html` opraven; původní výrazný styl `.predel` ponechán záměrně na přání autora pro přehledné oddělení stran. |
+| **D6** | ✅ Hotovo | Nízká | `nastroje/web/app.js`, `app.css` | **Nevyužitý přepínač skrytí skenu.** Opraveno — v pohledu strany (`V.strana`) přidán přepínač `Skrýt sken / Zobrazit sken` napojený na `body.bez-sken` s uložením v `localStorage`. |
 
 ---
 
@@ -175,27 +175,26 @@ Fáze 5 (Výkon, optimalizace médií a SEO)
 
 ---
 
-### Fáze 3 — UX, přístupnost (a11y) a mobilní čtenářský zážitek
+### ✅ Fáze 3 — UX, přístupnost (a11y) a mobilní čtenářský zážitek *(HOTOVO)*
 
 **Cíl:** Proměnit web z dobře fungujícího desktopového nástroje v příjemnou, přístupnou čtečku na desktopu, tabletu i mobilu.
 
 - **Úkoly:**
-  1. **Přístupné a dotykové tooltipy / popovery (A2):**
-     - Přepsat `#bublina` tak, aby reagovala na `click`/tap (na dotykových zařízeních), `focusin`/`focusout` (klávesnice) i hover s malou prodlevou zavření (aby šlo najet myší do bubliny a kliknout na odkaz v poznámce).
-     - Přidat automatické překlápění polohy (nahoru/dolů + hlídání levého/pravého okraje viewportu), `role="tooltip"` / `aria-describedby` a zavírání klávesou `Escape`.
-  2. **Kompaktní sticky lišta na mobilu (D2):**
-     - Namísto `position: static` na `<= 820px` zavést úzkou jednořádkovou sticky hlavičku (zpět na obsah, rychlý přepínač originálu, tlačítko menu/hledání), aby čtenář neztrácel ovládání uprostřed kapitoly.
-  3. **Navigace v obsahu během čtení (D3):**
-     - Přidat vysouvací drawer (příp. na širokých obrazovkách volitelný postranní panel) s aktuálně vyznačenou kapitolou bez nutnosti opustit čtenou stranu.
-     - V pohledu `V.obsah` přidat tlačítko „Rozbalit vše / Sbalit vše“.
-  4. **Přepínač skrytí skenu (D6):**
-     - Napojit existující `body.bez-sken` na tlačítko v pohledu strany (`V.strana`) s uložením preference do `localStorage`.
-  5. **Čtenářská typografie a vizuální klid (D4, D5):**
-     - Zvážit načtení patkového písma (nebo jemné typografické odlišení bez celoplošné kurzívy pro dlouhý historický originál) – ověřit čitelnost u dlouhých frakturových přepisů.
-     - Zjemnit vizuální váhu `.predel` (čísel folií/stran) tak, aby sloužily jako nenápadná okrajová/průběžná orientace bez rozbíjení rytmu čtení.
-- **Dotčené soubory:** `nastroje/web/app.js`, `nastroje/web/app.css`, `nastroje/web/kniha.html`, případně `nastroje/web/fonts.css` + fonty.
-- **Definition of Done:** Plně ovladatelné klávesnicí i na 375px mobilním viewportu bez horizontálního přetékání; tooltipy fungují na dotyku i myši.
-- **Riziko:** Střední (nutno ručně otestovat na desktopu, úzkém mobilním okně i v režimu tisku PDF).
+  - [x] **Přístupné a dotykové tooltipy / popovery (A2):**
+    - [x] Přepsáno `#bublina` pro dotyk (tap otevře popover s akčním odkazem a tlačítkem `×`), klávesnici (`focusin`/`focusout`, `Escape`, `aria-describedby`) i hover s prodlevou zavření pro kliknutí na odkazy uvnitř bubliny.
+    - [x] Přidáno automatické překlápění polohy nad/pod kotvu a ořez u okrajů (`vypoctiPoziciBubliny()` + test v Node.js).
+  - [x] **Kompaktní sticky lišta na mobilu (D2):**
+    - [x] `.kniha-lista` oddělena jako lepkavá jednořádková lišta (`☰`, název knihy, `Originál`, rozbalovací `🔍` s menu a vyhledáváním).
+  - [x] **Navigace v obsahu během čtení (D3):**
+    - [x] Přidán vysouvací panel obsahu (`#obsah-drawer`, klávesa `T`) se zvýrazněním aktivní kapitoly a rozbalením nadřazených větví.
+    - [x] Přidáno tlačítko „Rozbalit vše / Sbalit vše“ v pohledu `V.obsah` i v panelu.
+  - [x] **Přepínač skrytí skenu (D6):**
+    - [x] Napojeno `body.bez-sken` na tlačítko `Skrýt sken / Zobrazit sken` v `V.strana` s uložením do `localStorage`.
+  - [x] **Čtenářská typografie a vizuální klid (D4, D5):**
+    - [x] Dlouhý historický originál (`.radek > .de`) přepnut na vzpřímený `Open Sans` (`--orig: var(--text)`, `font-style: normal`) místo celoplošné kurzívy.
+    - [x] Původní výrazný styl předělů stran (`.predel`) záměrně zachován pro jasné rozlišení hranic stran.
+- **Dotčené soubory:** `nastroje/web/app.js`, `nastroje/web/app.css`, `nastroje/web/kniha.html`, `testy/test_parita_py_js.py`.
+- **Definition of Done:** ✅ Splněno (18/18 testů OK, `build.py --prisne` OK).
 
 ---
 
@@ -245,8 +244,8 @@ Fáze 5 (Výkon, optimalizace médií a SEO)
 | **Fáze 0** — Testy, validace, CI | ✅ Hotovo | Ochrana proti regresím v 1 740 stranách | Malá–střední | žádná |
 | **Fáze 1** — Opravy chyb (A1, A3–A10) | ✅ Hotovo | Okamžité odstranění viditelných bugů a XSS | Malá | po Fázi 0 |
 | **Fáze 2** — Refaktoring a úklid | ✅ Hotovo | Čistý kód, uklizená `nastroje/`, sjednocení agenti | Malá–střední | po Fázi 0 |
-| **Fáze 3** — UX, mobil, přístupnost | ⬜ Zbývá *(další)* | Funkční mobilní čtení a dotykové tooltipy | Střední | po Fázi 2 |
-| **Fáze 4** — Sdílený glosář + globální hledání | ⬜ Zbývá | Konec terminologického driftu + hledání v knihovně | Střední–vyšší | po Fázi 0 a 2 |
+| **Fáze 3** — UX, mobil, přístupnost | ✅ Hotovo | Funkční mobilní čtení a dotykové tooltipy | Střední | po Fázi 2 |
+| **Fáze 4** — Sdílený glosář + globální hledání | ⬜ Zbývá *(další)* | Konec terminologického driftu + hledání v knihovně | Střední–vyšší | po Fázi 0 a 2 |
 | **Fáze 5** — Výkon, obrázky, SEO | ⬜ Zbývá | Rychlost u velkých knih a vyhledatelnost | Střední–vyšší | po Fázi 0 |
 
-**Doporučení pro nejbližší krok:** Pokračovat **Fází 3** (dotykové a klávesnicové tooltipy `#bublina`, kompaktní mobilní lišta, vysouvací obsah ve čtečce, přepínač skrytí skenu a typografie).
+**Doporučení pro nejbližší krok:** Pokračovat **Fází 4** (sdílený glosář podle jazyka + vyřešení driftu `basta`/`slechtic-od-del` a celoknihovní vyhledávání + filtry na `index.html`).

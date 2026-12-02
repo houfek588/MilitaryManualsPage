@@ -68,8 +68,22 @@ function najdiPozici(text, nq) {
   return {od: mapOd[idx], do: mapDo[idx + nq.length - 1]};
 }
 
+function vypoctiPoziciBubliny(rect, bub, vp, scroll) {
+  const okraj = 8, mezera = 8;
+  const x = Math.max(okraj, Math.min(rect.left - 16, vp.w - bub.w - okraj));
+  const doleVe = rect.bottom + mezera + bub.h <= vp.h - okraj;
+  const nahoreVic = rect.top > vp.h - rect.bottom;
+  let yView;
+  if (doleVe || !nahoreVic) {
+    yView = Math.min(rect.bottom + mezera, Math.max(okraj, vp.h - bub.h - okraj));
+  } else {
+    yView = Math.max(okraj, rect.top - bub.h - mezera);
+  }
+  return {left: Math.round(scroll.x + x), top: Math.round(scroll.y + yView), nahore: !doleVe && nahoreVic};
+}
+
 if (typeof module !== 'undefined' && module.exports && typeof document === 'undefined') {
-  module.exports = {normNem, normIt, bezDiakritiky, plain, vytvorNajdiHeslo, potomciOddilu, slucTiskoveRozsahy, najdiPozici};
+  module.exports = {normNem, normIt, bezDiakritiky, plain, vytvorNajdiHeslo, potomciOddilu, slucTiskoveRozsahy, najdiPozici, vypoctiPoziciBubliny};
   return;
 }
 
@@ -217,21 +231,46 @@ function predchoziOddil(s) {
 const navOdkaz = (s, smer) => s ? `<a class="${smer}" href="#/kap/${s.id}" data-klav="${smer}"><small>${smer === 'dalsi' ? 'Další →' : '← Předchozí'}</small>${esc(strop(plain(s.cs || s.de), 70))}</a>` : '<span></span>';
 
 // ---------- pohledy
+function vykresliStromObsahu(aktivniId) {
+  const otevrit = new Set();
+  if (aktivniId && oddil[aktivniId]) cestaOddilu(oddil[aktivniId]).forEach(x => otevrit.add(x.id));
+  const strom = s => {
+    const p = STR[s.p];
+    const jeAkt = s.id === aktivniId;
+    const pol = `<a class="pol${jeAkt ? ' aktivni' : ''}" href="#/kap/${s.id}"${jeAkt ? ' aria-current="location"' : ''}><span class="fol">${folio(p)}</span>${inline(s.cs || s.de, null)}</a>`;
+    if (!s.deti.length) return `<li class="u${s.u}">${pol}</li>`;
+    return `<li class="u${s.u}"><details${otevrit.has(s.id) ? ' open' : ''}><summary>${pol}</summary><ul>${s.deti.map(strom).join('')}</ul></details></li>`;
+  };
+  return `<ul class="toc">${ODD.filter(s => !s.rodic).map(strom).join('')}</ul>`;
+}
+function napojRozbalVse(tlacitko, kontejner) {
+  if (!tlacitko || !kontejner) return;
+  const aktualizuj = () => {
+    const det = [...kontejner.querySelectorAll('details')];
+    const vseOtevreno = det.length > 0 && det.every(d => d.open);
+    tlacitko.textContent = vseOtevreno ? 'Sbalit vše' : 'Rozbalit vše';
+    tlacitko.setAttribute('aria-pressed', String(vseOtevreno));
+  };
+  tlacitko.onclick = () => {
+    const det = [...kontejner.querySelectorAll('details')];
+    const otevrit = !det.every(d => d.open);
+    det.forEach(d => { d.open = otevrit; });
+    aktualizuj();
+  };
+  kontejner.addEventListener('toggle', aktualizuj, true);
+  aktualizuj();
+}
+
 const V = {};
 V.obsah = () => {
   const celk = STR.length;
   const postup = STAV_PORADI.filter(s => E.stav[s]).map(s => `<span style="width:${100 * E.stav[s] / celk}%;background:var(--st-${s})" title="${STAVY[s]}: ${E.stav[s]}"></span>`).join('');
   const leg = STAV_PORADI.filter(s => E.stav[s]).map(s => `<span><span class="tecka" style="background:var(--st-${s})"></span>${STAVY[s]} ${E.stav[s]}</span>`).join('');
-  const strom = s => {
-    const p = STR[s.p];
-    const pol = `<a class="pol" href="#/kap/${s.id}"><span class="fol">${folio(p)}</span>${inline(s.cs || s.de, null)}</a>`;
-    if (!s.deti.length) return `<li class="u${s.u}">${pol}</li>`;
-    return `<li class="u${s.u}"><details><summary>${pol}</summary><ul>${s.deti.map(strom).join('')}</ul></details></li>`;
-  };
   const tit = STR[0];
   const zalohaOnErr = E.titul_zaloha
     ? `if(!this.dataset.z){this.dataset.z=1;this.src='obrazky/${esc(E.titul_zaloha)}'}else{this.closest('figure').hidden=true}`
     : `this.closest('figure').hidden=true`;
+  const maVetve = ODD.some(s => s.deti.length);
   return `<div class="titul"><div>
     <h1>${esc(M.nazev)}<span class="de">${esc(M.nazev_orig)} – ${esc(M.podtitul || '')}</span></h1>
     <p class="uvod">${[M.autor + (M.autor_zivot ? ` (${M.autor_zivot})` : ''), M.vydani, M.rozsah, M.vd16 || M.katalog]
@@ -242,8 +281,8 @@ V.obsah = () => {
     <p class="m"><span class="ov">✓</span> Ověřeno člověkem: <b>${E.overeno || 0}</b> z ${celk} stran (ostatní prošly jen strojovou kontrolou).</p>
     <p><a class="chip" href="#/kap/${ODD[0].id}">Začít číst</a><a class="chip" href="#/strany">Listovat po stranách</a><a class="chip" href="#/rejstrik">Věcný rejstřík</a><a class="chip" href="#/tisk">Stáhnout PDF</a></p>
   </div><figure><a href="${skenUrl(tit)}" target="_blank" rel="noopener"><img src="${skenObr(tit, 520)}" alt="Titulní list tisku z roku ${esc(M.rok)}" loading="lazy" onerror="${zalohaOnErr}"></a><figcaption>Titulní list (${esc(M.sken.kratce || M.sken.instituce)})</figcaption></figure></div>
-  <h2 class="sekce">Obsah</h2>
-  <ul class="toc">${ODD.filter(s => !s.rodic).map(strom).join('')}</ul>`;
+  <div class="sekce-radek"><h2 class="sekce">Obsah</h2>${maVetve ? '<button type="button" class="tl" id="toc-vse" aria-pressed="false">Rozbalit vše</button>' : ''}</div>
+  <div id="toc-hlavni">${vykresliStromObsahu(null)}</div>`;
 };
 
 V.kap = (id, blok) => {
@@ -271,8 +310,10 @@ V.strana = id => {
   const nav = `<div class="nav-ctecka">${pred ? `<a class="predchozi" href="#/strana/${pred.id}" data-klav="predchozi"><small>← Předchozí strana</small>${folio(pred)}</a>` : '<span></span>'}${dal ? `<a class="dalsi" href="#/strana/${dal.id}" data-klav="dalsi"><small>Další strana →</small>${folio(dal)}</a>` : ''}</div>`;
   const obsah = p.do > p.od ? vykresli(p.od, p.do) : `${predel(p, true)}<p class="prazdne">Tato strana zatím nemá přepsaný text. Podívejte se na sken.</p>`;
   const sekce = s ? `<p class="m">Kapitola: ${cestaOddilu(s).map(x => `<a href="#/kap/${x.id}">${esc(strop(plain(x.cs || x.de), 60))}</a>`).join(' › ')}</p>` : '';
+  const skenZap = !document.body.classList.contains('bez-sken');
   return `<p class="drobky"><a href="#/">Obsah</a> › <a href="#/strany">Strany</a></p>
-    <h1>${folio(p)}<span class="de">${folioDlouze(p)} · sken č. ${p.sken}</span></h1>${sekce}${nav}
+    <div class="strana-hlava"><h1>${folio(p)}<span class="de">${folioDlouze(p)} · sken č. ${p.sken}</span></h1>
+    <button type="button" class="tl" id="prepinac-sken" aria-pressed="${skenZap}">${skenZap ? 'Skrýt sken' : 'Zobrazit sken'}</button></div>${sekce}${nav}
     <div class="strana-layout"><div class="ctecka">${zahlaviSloupcu}${obsah}</div>
     <aside class="sken-panel"><a href="${skenUrl(p)}" target="_blank" rel="noopener"><img src="${skenObr(p, 700)}" alt="Sken ${folio(p)}" loading="lazy" onerror="this.alt='Náhled skenu není dostupný (offline?)'"></a>
     <p class="m">Náhled skenu (${esc(M.sken.kratce || M.sken.instituce)}, ${esc(M.sken.id)}, sken ${p.sken}). <a href="${skenUrl(p)}" target="_blank" rel="noopener">Otevřít na ${esc(M.sken.portal || 'webu knihovny')} ↗</a></p></aside></div>${nav}`;
@@ -415,20 +456,32 @@ V.oEdici = () => `<h1>O edici</h1>
   <p>${M.strankovani === 'strany' ? 'Strany jsou označeny podle stránkování tisku (str. 1, 2, …); předsádka a tabule s mědirytinami čísla nemají.' : 'Strany jsou označeny podle foliace tisku: <b>r</b> (recto) = líc listu, pravá strana dvojstrany; <b>v</b> (verso) = rub, levá strana.'} „Sken č.“ odkazuje na pořadí snímku v digitalizaci ${esc(M.sken.kratce || M.sken.instituce)}.</p>
   <p class="m">Licence skenů: ${esc(M.sken.licence || '')}.</p>
   <p>Překlad vznikl převážně s pomocí AI a postupně ho kontroluje člověk – u každé strany je vyznačeno, zda už byla ověřena. Opravy a připomínky posílejte přes odkaz „nahlásit chybu“ u příslušné strany. Více na stránce <a href="../o-projektu.html">O projektu</a>.</p>
-  <p class="m">Ovládání: ← → předchozí/další kapitola nebo strana · O skrýt/zobrazit originál · / hledat.</p>`;
+  <p class="m">Ovládání: ← → předchozí/další kapitola nebo strana · T obsah knihy · O skrýt/zobrazit originál · / hledat.</p>`;
 V.nenalezeno = () => '<h1>Nenalezeno</h1><p><a href="#/">Zpět na obsah</a></p>';
 
 // ---------- směrování
+let aktOddilId = null;
 function route() {
+  zavriBublinu();
+  zavriObsahDrawer(false);
   const hash = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
   const [cesta, dotaz] = hash.split('?');
   const c = cesta.split('/');
   let html, menu = '';
+  aktOddilId = null;
   switch (c[0]) {
     case '': html = V.obsah(); menu = 'obsah'; break;
-    case 'kap': html = V.kap(c[1], c[2]); break;
+    case 'kap': html = V.kap(c[1], c[2]); if (oddil[c[1]]) aktOddilId = c[1]; break;
     case 'vse': html = V.vse(); break;
-    case 'strana': html = V.strana(c[1]); menu = 'strany'; break;
+    case 'strana': {
+      html = V.strana(c[1]); menu = 'strany';
+      const p = strana[c[1]];
+      if (p) {
+        const s = ODD.filter(x => x.od <= Math.max(p.od, 0) && x.do > p.od).pop() || ODD.filter(x => x.od <= p.od).pop();
+        if (s) aktOddilId = s.id;
+      }
+      break;
+    }
     case 'strany': html = V.strany(); menu = 'strany'; break;
     case 'rejstrik': html = V.rejstrik(); menu = 'rejstrik'; break;
     case 'heslo': html = V.heslo(c[1]); menu = 'rejstrik'; break;
@@ -452,6 +505,9 @@ function route() {
   }
   document.title = (titulek ? titulek + ' – ' : '') + M.nazev;
   if (!(c[0] === 'kap' && c[2])) window.scrollTo(0, 0);
+  napojRozbalVse($('#toc-vse'), $('#toc-hlavni'));
+  const prepSken = $('#prepinac-sken');
+  if (prepSken) prepSken.onclick = () => nastavSken(document.body.classList.contains('bez-sken'));
   const f = $('#filtr');
   if (f) f.addEventListener('input', () => {
     const q = bezDiakritiky(f.value);
@@ -466,34 +522,135 @@ function cil(id) {
   el.classList.add('cil');
 }
 
-// ---------- bublina: poznámky a glosář
-const BUB = $('#bublina');
-function ukazBublinu(el, html) {
-  BUB.innerHTML = html; BUB.hidden = false;
-  const r = el.getBoundingClientRect();
-  const w = Math.min(360, window.innerWidth - 24);
-  BUB.style.maxWidth = w + 'px';
-  let x = window.scrollX + r.left - 20;
-  x = Math.max(window.scrollX + 8, Math.min(x, window.scrollX + window.innerWidth - w - 12));
-  BUB.style.left = x + 'px';
-  BUB.style.top = (window.scrollY + r.bottom + 6) + 'px';
+// ---------- vysouvací obsah knihy (drawer)
+const DRAWER = $('#obsah-drawer'), CLONA = $('#obsah-clona'), PREP_OBSAH = $('#prepinac-obsah');
+function otevriObsahDrawer() {
+  if (!DRAWER) return;
+  const maVetve = ODD.some(s => s.deti.length);
+  DRAWER.innerHTML = `<div class="drawer-hlava"><b>Obsah knihy</b><div class="drawer-akce">${maVetve ? '<button type="button" class="tl" id="drawer-vse" aria-pressed="false">Rozbalit vše</button>' : ''}<button type="button" class="tl ikona" id="drawer-zavrit" aria-label="Zavřít obsah">×</button></div></div><div class="drawer-telo" id="drawer-toc">${vykresliStromObsahu(aktOddilId)}</div>`;
+  napojRozbalVse($('#drawer-vse'), $('#drawer-toc'));
+  $('#drawer-zavrit').onclick = () => zavriObsahDrawer(true);
+  DRAWER.hidden = false;
+  if (CLONA) CLONA.hidden = false;
+  document.body.classList.add('drawer-otevren');
+  if (PREP_OBSAH) PREP_OBSAH.setAttribute('aria-expanded', 'true');
+  const akt = DRAWER.querySelector('.pol.aktivni');
+  if (akt) { akt.scrollIntoView({block: 'center'}); akt.focus(); }
+  else $('#drawer-zavrit').focus();
 }
-document.addEventListener('mouseover', e => {
-  const t = e.target.closest('a.term[data-h]');
-  if (t) { const h = heslo[t.dataset.h]; ukazBublinu(t, `<b>${esc(h.cs)}</b>${esc(h.pozn || h.de.join(', '))}<div class="m">Klikněte pro výskyty v rejstříku</div>`); return; }
-  const f = e.target.closest('a[data-fn]');
-  if (f) { const [pid, n] = f.dataset.fn.split(':'); ukazBublinu(f, `<b>Poznámka ${n}</b>${inline(strana[pid].pozn[n] || '', null)}`); return; }
-  const o = e.target.closest('a[data-str]');
-  if (o) {  // odkaz na stranu (např. na mědirytinu): náhled obrázku
-    const p = strana[o.dataset.str], img = BL.slice(p.od, p.do).find(b => b.img);
-    const nadpis = BL.slice(p.od, p.do).find(b => b.t === 'nadpis' && b.cs);
-    ukazBublinu(o, `<b>${esc(folioDlouze(p))}${nadpis ? ' · ' + esc(plain(nadpis.cs)) : ''}</b>${img ? `<img class="nahled" src="obrazky/${esc(img.img)}" alt="">` : ''}<div class="m">Klikněte pro přechod na stranu</div>`); return;
+function zavriObsahDrawer(vratFokus) {
+  if (!DRAWER || DRAWER.hidden) return;
+  DRAWER.hidden = true;
+  if (CLONA) CLONA.hidden = true;
+  document.body.classList.remove('drawer-otevren');
+  if (PREP_OBSAH) {
+    PREP_OBSAH.setAttribute('aria-expanded', 'false');
+    if (vratFokus) PREP_OBSAH.focus();
   }
+}
+if (PREP_OBSAH) PREP_OBSAH.onclick = () => DRAWER.hidden ? otevriObsahDrawer() : zavriObsahDrawer(true);
+if (CLONA) CLONA.onclick = () => zavriObsahDrawer(true);
+
+// ---------- bublina: poznámky, glosář a náhledy stran (myš, klávesnice i dotyk)
+const BUB = $('#bublina');
+const jeDotyk = () => window.matchMedia && window.matchMedia('(hover: none), (pointer: coarse)').matches;
+let bubKotva = null, bubZamek = false, bubCasovac = null;
+function zrusZavreniBubliny() { if (bubCasovac) { clearTimeout(bubCasovac); bubCasovac = null; } }
+function zavriBublinu() {
+  zrusZavreniBubliny();
+  if (bubKotva) { bubKotva.removeAttribute('aria-describedby'); bubKotva = null; }
+  bubZamek = false;
+  BUB.hidden = true;
+}
+function naplanujZavreniBubliny() {
+  if (bubZamek) return;
+  zrusZavreniBubliny();
+  bubCasovac = setTimeout(zavriBublinu, 180);
+}
+function obsahBubliny(el) {
+  if (el.matches('a.term[data-h]')) {
+    const h = heslo[el.dataset.h];
+    if (!h) return '';
+    return `<div class="bub-hlava"><b>${esc(h.cs)}</b><button type="button" class="bub-zavrit" aria-label="Zavřít">×</button></div>` +
+      `<div>${esc(h.pozn || h.de.join(', '))}</div>` +
+      `<div class="bub-pata"><a class="bub-akce" href="#/heslo/${h.id}">Výskyty v rejstříku (${h.v.length}) →</a></div>`;
+  }
+  if (el.matches('a[data-fn]')) {
+    const [pid, n] = el.dataset.fn.split(':');
+    return `<div class="bub-hlava"><b>Poznámka ${esc(n)}</b><button type="button" class="bub-zavrit" aria-label="Zavřít">×</button></div>` +
+      `<div>${inline((strana[pid] && strana[pid].pozn && strana[pid].pozn[n]) || '', null)}</div>` +
+      `<div class="bub-pata"><a class="bub-akce" href="#fn-${esc(pid)}-${esc(n)}" data-fn-skok="${esc(pid)}:${esc(n)}">Přejít k poznámce ↓</a></div>`;
+  }
+  if (el.matches('a[data-str]')) {
+    const p = strana[el.dataset.str];
+    if (!p) return '';
+    const img = BL.slice(p.od, p.do).find(b => b.img);
+    const nadpis = BL.slice(p.od, p.do).find(b => b.t === 'nadpis' && b.cs);
+    return `<div class="bub-hlava"><b>${esc(folioDlouze(p))}${nadpis ? ' · ' + esc(plain(nadpis.cs)) : ''}</b><button type="button" class="bub-zavrit" aria-label="Zavřít">×</button></div>` +
+      `${img ? `<img class="nahled" src="obrazky/${esc(img.img)}" alt="">` : ''}` +
+      `<div class="bub-pata"><a class="bub-akce" href="#/strana/${p.id}">Otevřít stranu →</a></div>`;
+  }
+  return '';
+}
+function ukazBublinu(el, zamknout = false) {
+  const html = obsahBubliny(el);
+  if (!html) return;
+  zrusZavreniBubliny();
+  if (bubKotva && bubKotva !== el) bubKotva.removeAttribute('aria-describedby');
+  bubKotva = el;
+  bubZamek = zamknout;
+  el.setAttribute('aria-describedby', 'bublina');
+  BUB.innerHTML = html;
+  BUB.style.maxWidth = Math.min(360, window.innerWidth - 16) + 'px';
+  BUB.hidden = false;
+  const poz = vypoctiPoziciBubliny(
+    el.getBoundingClientRect(),
+    {w: BUB.offsetWidth, h: BUB.offsetHeight},
+    {w: window.innerWidth, h: window.innerHeight},
+    {x: window.scrollX, y: window.scrollY}
+  );
+  BUB.style.left = poz.left + 'px';
+  BUB.style.top = poz.top + 'px';
+  BUB.classList.toggle('nahore', poz.nahore);
+}
+const BUB_SEL = 'a.term[data-h], a[data-fn], a[data-str]';
+document.addEventListener('mouseover', e => {
+  if (jeDotyk()) return;
+  if (e.target.closest('#bublina')) { zrusZavreniBubliny(); return; }
+  const el = e.target.closest(BUB_SEL);
+  if (el && !bubZamek) ukazBublinu(el, false);
 });
-document.addEventListener('mouseout', e => { if (e.target.closest('a.term, a[data-fn], a[data-str]')) BUB.hidden = true; });
+document.addEventListener('mouseout', e => {
+  if (jeDotyk() || bubZamek) return;
+  const ze = e.target.closest(BUB_SEL + ', #bublina');
+  const do_ = e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest(BUB_SEL + ', #bublina');
+  if (ze && !do_) naplanujZavreniBubliny();
+});
+document.addEventListener('focusin', e => {
+  const el = e.target.closest(BUB_SEL);
+  if (el) ukazBublinu(el, false);
+});
+document.addEventListener('focusout', e => {
+  if (bubZamek) return;
+  const do_ = e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest(BUB_SEL + ', #bublina');
+  if (!do_ && e.target.closest(BUB_SEL + ', #bublina')) naplanujZavreniBubliny();
+});
 document.addEventListener('click', e => {
-  const f = e.target.closest('a[data-fn]');
-  if (f) { e.preventDefault(); const [pid, n] = f.dataset.fn.split(':'); cil(`fn-${pid}-${n}`); }
+  if (e.target.closest('.bub-zavrit')) { zavriBublinu(); return; }
+  const skok = e.target.closest('a[data-fn-skok]');
+  if (skok) { e.preventDefault(); const [pid, n] = skok.dataset.fnSkok.split(':'); zavriBublinu(); cil(`fn-${pid}-${n}`); return; }
+  const el = e.target.closest(BUB_SEL);
+  if (el) {
+    if (jeDotyk() && (bubKotva !== el || BUB.hidden)) {
+      e.preventDefault();
+      ukazBublinu(el, true);
+      return;
+    }
+    if (el.matches('a[data-fn]')) { e.preventDefault(); const [pid, n] = el.dataset.fn.split(':'); zavriBublinu(); cil(`fn-${pid}-${n}`); return; }
+    zavriBublinu();
+    return;
+  }
+  if (!BUB.hidden && !e.target.closest('#bublina')) zavriBublinu();
 });
 
 // ---------- okno „nahlásit chybu“ (Google Formuláře; bez nastavení v projekt.yaml zůstává e-mail)
@@ -571,14 +728,43 @@ const prepOrig = $('#prepinac-orig');
 function nastavOrig(v) { document.body.classList.toggle('bez-orig', !v); prepOrig.setAttribute('aria-pressed', v); prepOrig.textContent = v ? 'Originál' : 'Jen překlad'; uloz('orig', v); }
 prepOrig.onclick = () => nastavOrig(document.body.classList.contains('bez-orig'));
 nastavOrig(nacti('orig', true));
+
+function nastavSken(v) {
+  document.body.classList.toggle('bez-sken', !v);
+  const b = $('#prepinac-sken');
+  if (b) { b.setAttribute('aria-pressed', String(v)); b.textContent = v ? 'Skrýt sken' : 'Zobrazit sken'; }
+  uloz('sken', v);
+}
+nastavSken(nacti('sken', true));
+
+const prepLista = $('#prepinac-lista'), knihaLista = document.querySelector('.kniha-lista');
+if (prepLista && knihaLista) {
+  prepLista.onclick = () => {
+    const otev = knihaLista.classList.toggle('rozbalena');
+    prepLista.setAttribute('aria-expanded', String(otev));
+    if (otev) $('#q').focus();
+  };
+}
 // motiv (světlý/tmavý) obsluhuje společný assets/tema.js
 document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    if (DRAWER && !DRAWER.hidden) { zavriObsahDrawer(true); return; }
+    if (!BUB.hidden) { zavriBublinu(); return; }
+  }
   if (e.target.closest('input,select,textarea') || e.ctrlKey || e.metaKey || e.altKey || HLASENI?.open) return;
   if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
     const a = OBSAH.querySelector(`.nav-ctecka a[data-klav="${e.key === 'ArrowRight' ? 'dalsi' : 'predchozi'}"]`);
     if (a) { e.preventDefault(); location.hash = a.getAttribute('href'); }
   } else if (e.key === 'o' || e.key === 'O') { prepOrig.click(); }
-  else if (e.key === '/') { e.preventDefault(); $('#q').focus(); }
+  else if (e.key === 't' || e.key === 'T') { e.preventDefault(); DRAWER.hidden ? otevriObsahDrawer() : zavriObsahDrawer(true); }
+  else if (e.key === '/') {
+    e.preventDefault();
+    if (knihaLista && prepLista && getComputedStyle(prepLista).display !== 'none' && !knihaLista.classList.contains('rozbalena')) {
+      knihaLista.classList.add('rozbalena');
+      prepLista.setAttribute('aria-expanded', 'true');
+    }
+    $('#q').focus();
+  }
 });
 const q = $('#q');
 let qt;

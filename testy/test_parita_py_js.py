@@ -114,6 +114,20 @@ class TestParitaPyJs(unittest.TestCase):
         self.assertIsNotNone(out['shodaNfd'])
         self.assertEqual(out['shodaNfd']['od'], 10)
 
+    def test_pozice_bubliny_preklapeni_a_okraje(self):
+        skript = (
+            "const api=require(process.argv[1]);"
+            "const dole = api.vypoctiPoziciBubliny({left:100,top:100,bottom:120}, {w:300,h:120}, {w:800,h:600}, {x:0,y:50});"
+            "const nahore = api.vypoctiPoziciBubliny({left:700,top:540,bottom:560}, {w:300,h:120}, {w:800,h:600}, {x:0,y:200});"
+            "console.log(JSON.stringify({dole, nahore}));"
+        )
+        out = _spust_node(skript, {})
+        self.assertFalse(out['dole']['nahore'])
+        self.assertEqual(out['dole']['top'], 178)   # 50 + 120 + 8
+        self.assertTrue(out['nahore']['nahore'])
+        self.assertEqual(out['nahore']['top'], 612)  # 200 + 540 - 120 - 8
+        self.assertEqual(out['nahore']['left'], 492)  # 800 - 300 - 8 (ořez pravého okraje)
+
 
 if __name__ == '__main__':
     unittest.main()
