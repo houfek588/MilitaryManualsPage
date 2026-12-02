@@ -15,11 +15,15 @@ Web je čistě statický (HTML + CSS + JS, data vložená jako `<script>`), tak�
 ```
 PRAVIDLA_PREKLADU.md        pravidla překladu a popis datového formátu (závazné pro lidi i agenty)
 PRIDANI_KNIHY.md            postup přidání nové knihy (podklady → import nebo založení stran → glosář → agenti → build)
+GLOSAR.md                   architektura třívrstvého sdíleného glosáře (Varianta A)
 projekt.yaml                nastavení webu: autor, kontakt, skupina, sociální sítě, údaje pro podporu (dar), Google formulář „nahlásit chybu“ (formular)
+glosar/
+  zaklad.yaml               1. vrstva glosáře: společné české pojmy, kategorie, poznámky a hledat
+  jazyky/<jazyk>.yaml       2. vrstva glosáře: tvary originálu a bez_odkazu podle jazyka (de.yaml, it.yaml, …)
 knihy/
   fronsberger-1564/
     kniha.yaml              metadata knihy, zdroj skenů, pořadí předsádky, pokyny k překladu
-    glosar.yaml             jednotná terminologie = věcný rejstřík (hesla, kategorie, poznámky)
+    glosar.yaml             3. vrstva glosáře: jen knižní specifika, lokální osoby/místa a homonymní priority
     strany/<id>.yaml        ZDROJ PRAVDY: jedna strana tisku = jeden soubor (bloky DE ↔ CS, poznámky)
     obrazky/                vyobrazení z pracovního překladu + dřevořezy vyříznuté ze skenu (drevorez-<sken>.jpg)
     zdroje/                 OCR skenů (ocr_bsb/), IIIF manifest, zprávy z kontrol (kontrola/)
@@ -30,6 +34,7 @@ nastroje/
   over_glosar_odkazy.py     kontrola nefunkčních odkazů {Termín} do glosáře napříč knihami (--souhrn / --detail)
   overeno_clovekem.py       označení stran, které ručně ověřil člověk (pole overeno_clovekem)
   yaml_io.py                sdílené ukládání YAML stran v jednotném formátu (funkce dump)
+  glosar_io.py              třívrstvé slučování glosáře (zaklad ← jazyk ← kniha) pro build i validátory
   zaloz_strany.py           založení prázdných stran knihy bez pracovního překladu (převod snímek → list/strana)
   stahni_ocr_bsb.py         stažení OCR z digitale-sammlungen.de
   stahni_ocr_ia.py          stažení OCR z Internet Archive (djvu.xml) po stranách → zdroje/ocr_ia/NNNN.txt

@@ -9,6 +9,11 @@ Výstup: CHYBA = musí se opravit; VAROVÁNÍ = zkontroluj.
 import re, sys, pathlib
 import yaml
 
+KOREN = pathlib.Path(__file__).resolve().parent.parent
+if str(KOREN) not in sys.path:
+    sys.path.insert(0, str(KOREN))
+from nastroje import glosar_io
+
 TYPY = {'nadpis', 'odstavec', 'seznam', 'verse', 'obrazek', 'tabulka'}
 STAVY = {'chybi_original', 'chybi_preklad', 'castecne', 'prelozeno', 'zkontrolovano'}
 MAX_OBRAZEK_KB = 500
@@ -25,11 +30,11 @@ def text_of(v):
 def zkontroluj_knihu(kniha, ids=None, prisne=False):
     """Zkontroluje YAML strany knihy. Vrací (pocet_stran, pocet_chyb, pocet_varovani, zpravy)."""
     kniha = pathlib.Path(kniha)
-    glos = yaml.safe_load((kniha / 'glosar.yaml').read_text(encoding='utf-8'))
+    jazyk = (yaml.safe_load((kniha / 'kniha.yaml').read_text(encoding='utf-8')) or {}).get('jazyk', 'de')
+    glos = glosar_io.nacti_glosar(kniha, jazyk=jazyk)
     zakaz = [(re.compile(r'\b' + re.escape(x) + r'\b', re.I), h['cs']) for h in glos['hesla'] for x in h.get('nepouzivat', [])]
     files = [kniha / 'strany' / f'{i}.yaml' for i in ids] if ids else sorted((kniha / 'strany').glob('*.yaml'))
     ocr = not (kniha / 'zdroje' / 'dta').exists()
-    jazyk = (yaml.safe_load((kniha / 'kniha.yaml').read_text(encoding='utf-8')) or {}).get('jazyk', 'de')
     ids_stran = {x.stem for x in (kniha / 'strany').glob('*.yaml')}
 
     def odkazy(text):  # [[id strany|text]] – cíl musí existovat, text bez dalších značek

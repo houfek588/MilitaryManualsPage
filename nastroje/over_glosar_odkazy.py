@@ -24,7 +24,7 @@ KOREN = pathlib.Path(__file__).resolve().parent.parent
 if str(KOREN) not in sys.path:
     sys.path.insert(0, str(KOREN))
 
-from nastroje import build
+from nastroje import build, glosar_io
 
 RX_TERM = re.compile(r'\{([^}]*)\}\*?')
 
@@ -73,8 +73,8 @@ def zkontroluj_knihu(kniha_dir):
     """
     kniha_dir = pathlib.Path(kniha_dir)
     meta = build.nacti_yaml((kniha_dir / 'kniha.yaml').read_text(encoding='utf-8'))
-    glos = build.nacti_yaml((kniha_dir / 'glosar.yaml').read_text(encoding='utf-8'))
     jazyk = meta.get('jazyk', 'de')
+    glos = glosar_io.nacti_glosar(kniha_dir, jazyk=jazyk)
     ji = build.jazyk_info(jazyk)
     norm, koncovky = ji['norm'], ji['koncovky']
     de_map = _sestav_mapu(glos, norm, koncovky)

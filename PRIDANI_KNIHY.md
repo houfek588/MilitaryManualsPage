@@ -146,19 +146,22 @@ Pozor na **slova rozdělená přes hranici stran**: celé slovo patří na stran
 
 ---
 
-## 6. Glosář (`glosar.yaml`)
+## 6. Glosář (`glosar/` + `knihy/<kniha>/glosar.yaml`)
 
-- Začni kopií glosáře existující knihy: velká část vojenské terminologie je společná a hesla, která se v knize
-  nevyskytují, build na web nedá.
-- Doplň termíny typické pro novou knihu a období (u Lavatera opevnění 17. stol.: bašta, kurtina, ravelin…).
-  Rozhodnutí o sporné terminologii zapiš do `pozn` nebo `nepouzivat` (zakázané překlady hlídá `over_strany.py`).
-- `de` = tvary z tisku. Běžné pádové koncovky (‑n, ‑en, ‑e, ‑s, ‑es, ‑er, ‑ern, ‑em) build doplní sám,
+Glosář je třívrstvý (podrobně viz [GLOSAR.md](GLOSAR.md)): `glosar/zaklad.yaml` (české pojmy) ← `glosar/jazyky/<jazyk>.yaml`
+(tvary originálu) ← `knihy/<kniha>/glosar.yaml` (knižní specifika). Build na web dává jen hesla, která se v knize skutečně vyskytují.
+
+- **Nová kniha už nekopíruje stovky společných hesel:** stačí založit minimalistický `knihy/<kniha>/glosar.yaml` (`hesla: []`)
+  a přidat jen lokální osoby/místa nebo homonymní priority.
+- **Nové obecné pojmy a tvary** doplň do `glosar/zaklad.yaml` a `glosar/jazyky/<jazyk>.yaml` (pro nový jazyk založ `glosar/jazyky/<jazyk>.yaml`).
+- `tvary` (nebo zpětně `de`) = tvary z tisku. Německé pádové koncovky (‑n, ‑en, ‑e, ‑s, ‑es, ‑er, ‑ern, ‑em) build doplní sám,
   ostatní varianty pravopisu (Ygel/Igel, Lärmen/Lermen) je třeba vypsat.
-- Tvar, který se odvodí koncovkou chybně (Massen ≠ Maß), dej do seznamu `bez_odkazu` na začátku souboru.
+- Tvar, který se odvodí koncovkou chybně (Massen ≠ Maß), dej do `bez_odkazu` (v jazykovém nebo knižním souboru).
 - `hledat` = regulární výrazy českých tvarů pro rejstřík. U obecných slov (velitel, stráž) nech `[]` – rejstřík
-  pak ukáže jen místa označená německým termínem.
+  pak ukáže jen místa označená termínem v `{…}`.
 
 Glosář upravuje jen hlavní relace (ne agenti v dávkách) – agenti návrhy hesel píšou do svých zpráv.
+Nefunkční odkazy `{Termín}` v textu ověř skriptem `python -I nastroje/over_glosar_odkazy.py knihy/<kniha>`.
 
 ---
 

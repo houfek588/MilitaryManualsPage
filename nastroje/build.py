@@ -14,6 +14,10 @@ from collections import defaultdict
 import yaml
 
 KOREN = pathlib.Path(__file__).resolve().parent.parent
+if str(KOREN) not in sys.path:
+    sys.path.insert(0, str(KOREN))
+from nastroje import glosar_io
+
 WEB = KOREN / 'nastroje' / 'web'
 DOCS = KOREN / 'docs'
 # Knihy s alespoň CAST_PRAG bloky dělí bloky do dynamicky načítaných částí casti/cN.js (funguje i z file://)
@@ -309,8 +313,8 @@ def poradi(kniha_dir, meta=None):
 def build_kniha(kniha_dir, prisne=False, out_root=None):
     kniha_dir = pathlib.Path(kniha_dir)
     meta = nacti_yaml((kniha_dir / 'kniha.yaml').read_text(encoding='utf-8'))
-    glos = nacti_yaml((kniha_dir / 'glosar.yaml').read_text(encoding='utf-8'))
     jazyk = meta.get('jazyk', 'de')
+    glos = glosar_io.nacti_glosar(kniha_dir, jazyk=jazyk)
     ji = jazyk_info(jazyk)
     norm, koncovky = ji['norm'], ji['koncovky']
     pages, blocks, sections = [], [], []
@@ -412,8 +416,28 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
     def u16(s, i):  # pozice znaku v UTF-16 (tak počítá JavaScript)
         return len(s[:i].encode('utf-16-le')) // 2
 
+    # Do rejstříku knihy patří jen hesla, která mají cizojazyčný ekvivalent a jsou v textu knihy označena {Termín}
+    pouzite_termy = set()
+    for b in blocks:
+        for pole in (b.get('cs'), b.get('popis')):
+            if pole is None:
+                continue
+            for m in re.finditer(r'\{([^}]*)\}', json.dumps(pole, ensure_ascii=False)):
+                hid = de_map.get(norm(m.group(1).split('/')[0])) or de_map.get(norm(m.group(1)))
+                if hid:
+                    pouzite_termy.add(hid)
+    for p in pages:
+        for txt in (p.get('pozn') or {}).values():
+            for m in re.finditer(r'\{([^}]*)\}', str(txt or '')):
+                hid = de_map.get(norm(m.group(1).split('/')[0])) or de_map.get(norm(m.group(1)))
+                if hid:
+                    pouzite_termy.add(hid)
+
     hesla = []
     for h in glos['hesla']:
+        tvary = h.get('tvary') or h.get('de') or []
+        if not tvary or h['id'] not in pouzite_termy:
+            continue
         rx = [(re.compile(x, re.I), povinny_zacatek(x)) for x in h.get('hledat', [])]
         dn = klice_hesla.get(h['id'], set())
         vys = []
@@ -430,13 +454,7 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
                         break
             if hit:   # výskyt = [blok, začátek, konec]; úryvek kolem něj složí prohlížeč z textu bloku
                 vys.append([bi, u16(cs, hit.start()), u16(cs, hit.end())])
-        hesla.append(dict(id=h['id'], cs=h['cs'], de=h.get('tvary') or h.get('de') or [], kat=h.get('kategorie'), pozn=h.get('pozn', ''), v=vys))
-    # hesla bez výskytu v této knize (sdílený glosář) na web nedávat; odkazy {Termín} na ně by vedly do prázdna
-    pouzite_termy = set()
-    for b in blocks:
-        for m in re.finditer(r'\{([^}]*)\}', json.dumps(b.get('cs'), ensure_ascii=False)):
-            pouzite_termy.add(de_map.get(norm(m.group(1).split('/')[0])) or de_map.get(norm(m.group(1))))
-    hesla = [h for h in hesla if h['v'] or h['id'] in pouzite_termy]
+        hesla.append(dict(id=h['id'], cs=h['cs'], de=tvary, kat=h.get('kategorie'), pozn=h.get('pozn', ''), v=vys))
     zustava = {h['id'] for h in hesla}
     de_map = {k: v for k, v in de_map.items() if v in zustava}
     demap_presne, demap_vyjimky = komprimuj_demap(presne, de_map, koncovky)

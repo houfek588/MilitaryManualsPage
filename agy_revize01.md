@@ -4,7 +4,7 @@
 - **Revize k verzi:** `5.0.0` (`projekt.yaml`)
 - **Rozsah projektu při revizi:** 8 knih, `1 740` YAML stran, `265` obrázků, `3 159` glosářových záznamů napříč knihami, `knihy/` `85,8 MB`, generované `docs/` `77,9 MB`
 - **Ověřené prostředí:** Python 3 (`PyYAML`, `Pillow 10.0.1`), Node.js (`node`), bez nutnosti instalovat další závislosti (`pytest` není nainstalován → ideální je stdlib `unittest` + `node`)
-- **Průběžný stav:** ✅ Fáze 0, ✅ Fáze 1, ✅ Fáze 2, ✅ Fáze 3, ✅ Fáze 5 a ✅ Mezikrok 4.1 hotové (21/21 testů v `testy/` OK); zbývají **Mezikroky 4.2 a 4.3**.
+- **Průběžný stav:** ✅ Fáze 0, ✅ Fáze 1, ✅ Fáze 2, ✅ Fáze 3, ✅ Fáze 5 a ✅ Mezikroky 4.1 + 4.2 hotové (26/26 testů v `testy/` OK); zbývá už jen poslední **Mezikrok 4.3** (vyhledávání napříč knihami a filtry na `index.html`).
 
 ---
 
@@ -54,7 +54,7 @@ Než se pustíme do změn, je důležité pojmenovat jádro návrhu, které je n
 
 | ID | Stav | Závažnost | Soubor / místo | Popis problému |
 |---|---|---|---|---|
-| **C1** | ⬜ Zbývá | Vysoká | `knihy/*/glosar.yaml` | **Duplikace glosářů a terminologický drift.** Každá kniha drží vlastní úplnou kopii glosáře (`3 159` hesel celkem). Už nyní existuje ověřený rozpor: např. `basta` je přeložena jako `bašta` (Bern, Lavater) vs. `bolverk` (Fronsberger, Ott, Solms, Wintzenberger); `slechtic-od-del` jako `dělostřelecký šlechtic` vs. `šlechtic dělostřelectva`. Oprava definice se dnes musí ručně promítat do 8 souborů. |
+| **C1** | ✅ Hotovo | Vysoká | `glosar/`, `nastroje/glosar_io.py`, `knihy/*/glosar.yaml` | **Duplikace glosářů a terminologický drift.** Opraveno (Varianta A dle `GLOSAR.md`) — zaveden `glosar/zaklad.yaml` (957 pojmů), `glosar/jazyky/{de,it}.yaml` (766/247 tvarů) a `nastroje/glosar_io.py`; 8 knižních glosářů ztenčeno z `3 159` na `78` záznamů (0 regresí, +204 dříve nefunkčních `{…}` automaticky opraveno, všech 13 kolizí vyřešeno, přidán `testy/test_glosar.py`). |
 | **C2** | ✅ Hotovo | Střední | `nastroje/build.py`, `nastroje/web/app.js` | **Synchronní načítání celé knihy v jednom souboru.** Opraveno — knihy s `>= 1 000` bloky dělí bloky do dynamicky načítaných `casti/cN.js` (po 250 blocích, 100% funkční na `file://`): `solms-1559/data.js` klesl z `3 291 kB` na `619 kB` (5,3×), `fronsberger-1564` z `1 513 kB` na `299 kB`, `lavater-1651` z `1 100 kB` na `305 kB`, `tartaglia-1554` z `1 077 kB` na `150 kB`. |
 | **C3** | ✅ Hotovo | Střední | `nastroje/optimalizuj_obrazky.py`, `over_strany.py` | **Neoptimalizovaná obrazová data.** Opraveno — nový skript `optimalizuj_obrazky.py` zmenšil 207/265 obrázků (`68,20 MB` → `56,27 MB`, −17,5 %, celkové `docs/` `77,9 MB` → `65,99 MB`) při zachování názvů i čitelnosti 1200 px; do `over_strany.py` přidáno varování pro obrázky nad `500 kB`. |
 | **C4** | ✅ Hotovo | Střední | `projekt.yaml`, `build.py`, `index.html`, `o-projektu.html`, `kniha.html` | **Neviditelnost pro vyhledávače a slabé sdílení odkazů.** Opraveno — přidáno `url` do `projekt.yaml`, `<meta name="description">`, Open Graph (`og:title`, `og:description`, `og:url`, `og:image`), Twitter card, `canonical` a automatické generování `docs/sitemap.xml` a `docs/robots.txt`. |
@@ -198,7 +198,7 @@ Fáze 5 (Výkon, optimalizace médií a SEO)
 
 ---
 
-### 🟡 Fáze 4 — Vícejazyčnost, sdílený glosář (Varianta A) a vyhledávání napříč knihovnou *(4.1 HOTOVO)*
+### 🟡 Fáze 4 — Vícejazyčnost, sdílený glosář (Varianta A) a vyhledávání napříč knihovnou *(4.1 + 4.2 HOTOVO)*
 
 **Cíl:** Připravit projekt na libovolné další jazyky (FR, LA, ES, NL…), odstranit duplikaci a drift glosářů přes třívrstvý pojmový model (podrobná specifikace v [`GLOSAR.md`](GLOSAR.md)) a doplnit vyhledávání + filtry na úvodní stránce knihovny.
 
@@ -216,16 +216,16 @@ Fáze je rozdělena do **3 samostatných mezikroků**, které na sebe čistě na
 - **Dotčené soubory:** `nastroje/build.py`, `nastroje/over_strany.py`, `nastroje/web/app.js`, `testy/*`.
 - **Definition of Done:** ✅ Splněno (21/21 testů OK, `build.py --prisne` OK).
 
-#### Mezikrok 4.2 — Třívrstvý sdílený glosář (Varianta A — viz [`GLOSAR.md`](GLOSAR.md)) (`C1`)
+#### ✅ Mezikrok 4.2 — Třívrstvý sdílený glosář (Varianta A — viz [`GLOSAR.md`](GLOSAR.md)) (`C1`) *(HOTOVO)*
 - **Úkoly:**
-  - [ ] **Rozhodnutí 13 nalezených driftů/kolizí** (`basta`, `rota`, `zaloha`, `most`, `pulmesic`, `stanoviste`, `svah`, `slechtic-od-del`, `protimina`, `heslo`, `hlidka`, `kridlo`, `obchuzka` — viz `GLOSAR.md § 4`).
-  - [ ] **Sdílený loader `nastroje/glosar_io.py`:** deterministický merge `glosar/zaklad.yaml` ← `glosar/jazyky/<jazyk>.yaml` ← `knihy/<slug>/glosar.yaml` (podporuje `tvary` i zpětně `de`, `nahradit_tvary`, `vynechat`).
-  - [ ] **Napojení na `build.py` a `over_strany.py`:** oba nástroje čtou glosář přes `glosar_io.nacti_glosar(kniha_dir)`.
-  - [ ] **Migrace stávajících 8 knih:** vygenerování `glosar/zaklad.yaml`, `glosar/jazyky/de.yaml`, `glosar/jazyky/it.yaml` a pročištění `knihy/*/glosar.yaml` jen na knižní specifika/přepisy — s před/po porovnáním vygenerovaných `hesla` a `demap` všech 8 knih (ověřit nulovou nechtěnou regresi).
-  - [ ] **Testy integrity glosáře (`testy/test_glosar.py`):** kontrola duplicitních `id`, osiřelých klíčů v `glosar/jazyky/*.yaml`, kolizí normalizovaných tvarů na různá `id`, platnosti kategorií i merge logiky.
-  - [ ] Aktualizace `README.md` a `PRIDANI_KNIHY.md` (odkaz na `GLOSAR.md`).
-- **Dotčené soubory:** `GLOSAR.md`, `glosar/*` (nové), `nastroje/glosar_io.py` (nové), `knihy/*/glosar.yaml`, `nastroje/build.py`, `nastroje/over_strany.py`, `testy/test_glosar.py`, `README.md`, `PRIDANI_KNIHY.md`.
-- **Definition of Done:** Všechny 8 knih se sestaví beze ztráty jediného výskytu v rejstříku; změna definice v `glosar/zaklad.yaml` se automaticky promítne do všech knih i jazyků.
+  - [x] **Rozhodnutí 13 nalezených driftů/kolizí** (`basta` → `bašta`, `svah` → `svah-hradba`, `most` → `most`, `rota` vs. `rada`, `zaloha` vs. `lecka`, `pulmesic` vs. `pulmesic-sik`, `slechtic-od-del`, `protimina`, `heslo`, `hlidka`, `kridlo`, `obchuzka`, `stanoviste` — viz `GLOSAR.md § 4`).
+  - [x] **Sdílený loader `nastroje/glosar_io.py`:** deterministický merge `glosar/zaklad.yaml` ← `glosar/jazyky/<jazyk>.yaml` ← `knihy/<slug>/glosar.yaml` s prioritou knižních homonym.
+  - [x] **Napojení na `build.py`, `over_strany.py` a `over_glosar_odkazy.py`.**
+  - [x] **Migrace stávajících 8 knih:** `glosar/zaklad.yaml` (957 pojmů), `glosar/jazyky/de.yaml` (766), `glosar/jazyky/it.yaml` (247), knižní `glosar.yaml` ztenčeny z `3 159` → `78` hesel (0 nově rozbitých odkazů, +204 dříve nefunkčních `{…}` automaticky opraveno).
+  - [x] **Testy integrity glosáře (`testy/test_glosar.py`):** 4 testy (`26/26 OK`).
+  - [x] Aktualizace `README.md` a `PRIDANI_KNIHY.md`.
+- **Dotčené soubory:** `GLOSAR.md`, `glosar/*`, `nastroje/glosar_io.py`, `knihy/*/glosar.yaml`, `nastroje/{build.py,over_strany.py,over_glosar_odkazy.py}`, `testy/test_glosar.py`, `README.md`, `PRIDANI_KNIHY.md`.
+- **Definition of Done:** ✅ Splněno (26/26 testů OK, `over_strany.py --prisne` 0 chyb, `build.py --prisne` OK).
 
 #### Mezikrok 4.3 — Vyhledávání napříč knihami a filtry na `index.html` (`D1`)
 - **Úkoly:**
@@ -266,7 +266,7 @@ Fáze je rozdělena do **3 samostatných mezikroků**, které na sebe čistě na
 | **Fáze 1** — Opravy chyb (A1, A3–A10) | ✅ Hotovo | Okamžité odstranění viditelných bugů a XSS | Malá | po Fázi 0 |
 | **Fáze 2** — Refaktoring a úklid | ✅ Hotovo | Čistý kód, uklizená `nastroje/`, sjednocení agenti | Malá–střední | po Fázi 0 |
 | **Fáze 3** — UX, mobil, přístupnost | ✅ Hotovo | Funkční mobilní čtení a dotykové tooltipy | Střední | po Fázi 2 |
-| **Fáze 4** — Sdílený glosář + globální hledání | 🟡 4.1 hotovo, zbývá 4.2–4.3 | Konec terminologického driftu + hledání v knihovně | Střední–vyšší | po Fázi 0 a 2 |
+| **Fáze 4** — Sdílený glosář + globální hledání | 🟡 4.1–4.2 hotovo, zbývá 4.3 | Konec terminologického driftu + hledání v knihovně | Střední–vyšší | po Fázi 0 a 2 |
 | **Fáze 5** — Výkon, obrázky, SEO | ✅ Hotovo | Rychlost u velkých knih a vyhledatelnost | Střední–vyšší | po Fázi 0 |
 
-**Doporučení pro nejbližší krok:** Pokračovat **Mezikrokem 4.2** (třívrstvý sdílený glosář `glosar/zaklad.yaml` + `glosar/jazyky/{de,it}.yaml` + `nastroje/glosar_io.py` podle `GLOSAR.md`).
+**Doporučení pro nejbližší krok:** Dokončit poslední **Mezikrok 4.3** (vyhledávání napříč všemi knihami a datově řízené filtry na `index.html`).

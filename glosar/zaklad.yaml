@@ -1,0 +1,4596 @@
+# Sdílený pojmový glosář (1. vrstva – viz GLOSAR.md).
+# Jazykové tvary originálu jsou v glosar/jazyky/<jazyk>.yaml, knižní specifika v knihy/<slug>/glosar.yaml.
+
+kategorie:
+  velitele: Velitelé, úřady a hodnosti
+  jednotky: Vojsko, jednotky a šiky
+  zbrane: Zbraně a výstroj
+  delostrelectvo: Dělostřelectvo, střelba a munice
+  opevneni: Ležení, opevnění a obléhání
+  sluzba: Služba, stráže a pochod
+  pravo: Vojenské právo a soudnictví
+  zold: Žold, peníze a zásobování
+  mereni: Měření, přístroje a geometrie
+  miry: Míry, váhy a mince
+  osoby: Osoby
+  mista: Místa a národy
+hesla:
+- id: abraham
+  cs: Abraham
+  kategorie: osoby
+  hledat: [abraham]
+  pozn: Biblický praotec Izraelitů; podle Gn 14 vysvobodil svého synovce Lota z rukou Kedorlaomera.
+- id: absolon
+  cs: Absolón
+  kategorie: osoby
+  hledat: [absol]
+  pozn: Syn krále Davida, který se proti otci vzbouřil.
+- id: achilles
+  cs: Achilles
+  kategorie: osoby
+  hledat: [achill]
+  pozn: Řecký hrdina trojské války, hlavní postava Homérovy Íliady.
+- id: achtel
+  cs: achtel
+  kategorie: miry
+  pozn: Dutá obilná míra (u Solmse vážící přibližně 163 liber žita a dělená na 8 měřic).
+- id: admiral
+  cs: admirál
+  kategorie: velitele
+  hledat: [admirál]
+  pozn: Velitel loďstva.
+- id: agathokles
+  cs: Agathoklés
+  kategorie: osoby
+  hledat: [agathokl]
+  pozn: Tyran a později král Syrakus (asi 361–289 př. n. l.), syn hrnčíře.
+- id: alexandr-veliky
+  cs: Alexandr Veliký
+  kategorie: osoby
+  hledat: [alexand]
+  pozn: Makedonský král (356–323 př. n. l.), dobyvatel perské říše.
+- id: alkibiades
+  cs: Alkibiadés
+  kategorie: osoby
+  hledat: [alkibiad]
+  pozn: Athénský politik a vojevůdce za peloponéské války (asi 450–404 př. n. l.).
+- id: amasjas
+  cs: Amasjáš
+  kategorie: osoby
+  hledat: [amasjáš]
+  pozn: Judský král (8. stol. př. n. l.); podle 2 Pa 25 na radu proroka propustil najaté izraelské vojáky.
+- id: ambasat
+  cs: ambasát
+  kategorie: jednotky
+  hledat: [ambas]
+  pozn: Z ital. ambasciata „poselstvo“ – vyslanec volený obcí knechtů, který při sporech s velením (zvl. o nevyplacený žold) přednáší stížnosti mužstva a jedná za ně; vlastní žold neměl, při vyslání dostával útratu.
+- id: amman
+  cs: amman
+  kategorie: velitele
+  hledat: [\bamman]
+  pozn: Ammann – představený venkovské obce či soudu v bernských zemích.
+- id: antigonos
+  cs: Antigonos I.
+  kategorie: osoby
+  hledat: [antigon]
+  pozn: Antigonos I. Jednooký (asi 382–301 př. n. l.), vojevůdce Alexandra Velikého a jeden z diadochů.
+- id: antiochos-i
+  cs: Antiochos I.
+  kategorie: osoby
+  hledat: [antioch]
+  pozn: Antiochos I. Sótér, seleukovský král (vládl 281–261 př. n. l.), který porazil Galaty pomocí slonů.
+- id: apostol-pavel
+  cs: apoštol Pavel
+  kategorie: osoby
+  hledat: [\bpav(el|la|lem|lovi)\b]
+  pozn: Apoštol Pavel z Tarsu, autor novozákonních listů.
+- id: aprose
+  cs: aproše
+  kategorie: opevneni
+  hledat: [\baproš, běžn\w* zákop]
+  pozn: Approche – klikatý přibližovací zákop obléhatelů k pevnosti.
+- id: aquileia
+  cs: Aquileia
+  kategorie: mista
+  hledat: [aquilei]
+  pozn: Římské město v severní Itálii, roku 452 zničené Attilou.
+- id: arduser
+  cs: Johann Ardüser
+  kategorie: osoby
+  hledat: [ardüser]
+  pozn: Curyšský matematik a pevnostní inženýr (1585–1665), autor jedné z oslavných básní.
+- id: arkebuza
+  cs: arkebuza
+  kategorie: zbrane
+  hledat: [\barkebuz\w*]
+- id: arkebuzir
+  cs: arkebuzír
+  kategorie: jednotky
+  hledat: [\barkebuzír\w*]
+- id: arminius
+  cs: Arminius
+  kategorie: osoby
+  hledat: [armini]
+  pozn: Cheruský náčelník, který roku 9 n. l. zničil Varovy legie v Teutoburském lese.
+- id: artikulni-list
+  cs: artikulní list
+  kategorie: pravo
+  hledat: [artikul, článk]
+  nepouzivat: [list vojenských článků, artikulový list]
+  pozn: Artikelbrief – vojenský řád (články), na který žoldnéři přísahali při naverbování; stanovil povinnosti, zákazy a tresty.
+- id: arzenal
+  cs: Arzenál
+  kategorie: mista
+  hledat: [\bArzenál\w*]
+  pozn: Benátská státní loděnice a zbrojnice.
+- id: aspid
+  cs: aspid
+  kategorie: delostrelectvo
+  hledat: [\baspid\w*]
+  pozn: Aspide – lehčí dělo kolubrinového typu.
+- id: athena
+  cs: Athény
+  kategorie: mista
+  hledat: [athén]
+  pozn: Nejpřednější město starověkého Řecka.
+- id: attila
+  cs: Attila
+  kategorie: osoby
+  hledat: [attil]
+  pozn: Král Hunů (zemř. 453); roku 452 dobyl a zničil Aquileiu.
+- id: auditor
+  cs: auditor
+  kategorie: pravo
+  pozn: Právnicky vzdělaný soudní rada či odvolací soudce (doktor práv); Solms v První knize odmítá jejich nadřazování tradičním plukovním a jezdeckým soudům.
+- id: augustus
+  cs: Augustus
+  kategorie: osoby
+  hledat: [\baugust(us|a|ovi)\b]
+  pozn: První římský císař (vládl 27 př. n. l. – 14 n. l.).
+- id: aurelianus
+  cs: Aurelianus
+  kategorie: osoby
+  hledat: [aureli]
+  pozn: Římský císař (vládl 270–275); tisk ho nazývá „Aurelius“.
+- id: babylon
+  cs: Babylón
+  kategorie: mista
+  hledat: [babyl]
+  pozn: Hlavní město Babylonie na Eufratu.
+- id: bacen
+  cs: bacen
+  kategorie: miry
+  hledat: [bacen, krejcar]
+  pozn: Batzen – stříbrná mince v hodnotě 4 krejcarů; 15 bacenů = 1 zlatý.
+- id: bagaz
+  cs: zavazadla
+  kategorie: sluzba
+  hledat: [zavazadl, bagáž]
+  pozn: Bagage – vozy s výstrojí a majetkem vojska; srov. trén.
+- id: balista
+  cs: balista
+  kategorie: zbrane
+  hledat: [\balist\w*]
+  pozn: Antický vrhací stroj; Tartaglia počítá podle Vitruvia jeho rozměry.
+- id: bandalir
+  cs: bandalír
+  kategorie: zbrane
+  hledat: [bandalír]
+  pozn: Ramenní řemen mušketýra s náložemi prachu v dřevěných pouzdérkách, prachovnicí, kapsou na koule a doutnákem.
+- id: banket
+  cs: střelecký stupeň
+  kategorie: opevneni
+  hledat: [střeleck\w* stup, \bbanket]
+  pozn: Banck/Banquet – stupeň za předprsní, na který obránce vystoupí, aby mohl střílet přes předprseň.
+- id: barbarossa
+  cs: Fridrich I. Barbarossa
+  kategorie: osoby
+  hledat: [barbaross]
+  pozn: Císař Fridrich I. Štaufský (asi 1122–1190); tisk ho chybně nazývá „Henricus“.
+- id: basta
+  cs: bašta
+  kategorie: opevneni
+  hledat: [\bbašt, \bbastion, \bbašt\w*, bolverk, bastej]
+  pozn: Vystupující obranný prvek renesančního a raně novověkého opevnění (DE Polwerck/Bollwerck/Pastey/Bastion, IT bastione/baluardo).
+- id: bataillon
+  cs: bataillon
+  kategorie: jednotky
+  hledat: [\bbataillon\w*]
+  pozn: Battaglione – velký sevřený šik pěchoty (pikenýrů s arkebuzíry); Della Valle počítá jeho rozměry a tvary (kniha III).
+- id: batterie
+  cs: baterie
+  kategorie: delostrelectvo
+  hledat: [\bbateri]
+  pozn: Batterie – postavení pro děla s předprsní a střílnami.
+- id: bazilisek
+  cs: bazilišek
+  kategorie: delostrelectvo
+  hledat: [bazilišk]
+  pozn: Velmi dlouhé těžké dělo (asi 75 liber železa), pojmenované po bájném plazu.
+- id: benatky
+  cs: Benátky
+  kategorie: mista
+  hledat: [\bBenát\w*]
+- id: beranidlo
+  cs: beranidlo
+  kategorie: opevneni
+  hledat: [\bberanid\w*]
+- id: berma
+  cs: berma
+  kategorie: opevneni
+  hledat: [\bberm]
+  pozn: Berm – úzká vodorovná plošina mezi patou valu a hranou příkopu; zachycuje sesouvající se zeminu. Lavater ji nazývá i „pata valu“ (füß am Wal), šíře 4–8 stop.
+- id: beutmeister
+  cs: mistr kořisti
+  kategorie: zold
+  pozn: Úředník pověřený soupisem, střežením a rozdělením společné válečné kořisti (Beutmeister).
+- id: bezci
+  cs: běžci
+  kategorie: jednotky
+  hledat: [\bběž(ec|ci|ců|cům|ce|cích)\b]
+  pozn: Lehký oddíl (zčásti střelců), který těsně před srážkou rozptýleně vyběhne na nepřátelská děla a vyžene puškaře.
+- id: bezici-houf
+  cs: běžící houf
+  kategorie: jednotky
+  hledat: [běžíc\w* houf]
+  pozn: Lauffende Hauffen – pohyblivé oddíly vysílané mimo hlavní šik, např. k šarvátkám, přepadům či na stráže.
+- id: bezpecny-pruvod
+  cs: bezpečný průvod
+  kategorie: pravo
+  hledat: [\bbezpečn\w* průvod\w*]
+  pozn: Ochranný glejt nebo záruka volného pohybu pro posly, vyjednavače a dovozce zásob.
+- id: biric
+  cs: biřic
+  kategorie: velitele
+  pozn: Weibel – v civilní správě švýcarských měst a obcí soudní a obecní zřízenec (posel rady a soudu, doručoval obsílky, vymáhal pokuty, zatýkal). Vojenský Feldweibel = šikovatel.
+- id: blida
+  cs: blida
+  kategorie: delostrelectvo
+  hledat: [\bblid]
+  pozn: Protizávažový vrhací stroj (trebuchet), v 16. století už zastaralý.
+- id: bocni-obrana
+  cs: boční obranná stavba
+  kategorie: opevneni
+  hledat: [boční\w* obran]
+  pozn: Streichwehr – kasemata či bašta, z níž se střílí podél hradby a příkopu (flankování).
+- id: bod-dotyku
+  cs: bod dotyku
+  kategorie: mereni
+  hledat: [\bbod\w* dotyku]
+  pozn: Místo, kde se zorná čára dotkne dráhy koule.
+- id: bod-hrdla
+  cs: bod hrdla
+  kategorie: opevneni
+  hledat: [bod\w* hrdla]
+  pozn: Průsečík prodloužených kurtin (linií hrdla), vrchol vnitřního mnohoúhelníku.
+- id: bod-kvadrantu
+  cs: bod (kvadrantu)
+  kategorie: mereni
+- id: bodmer
+  cs: Johann Jacob Bodmer
+  kategorie: osoby
+  hledat: [bodmer]
+  pozn: Curyšský tiskař knihy (1651).
+- id: bojovy-vuz
+  cs: bojový vůz
+  kategorie: opevneni
+  hledat: ['bojov\w* v[oů]z']
+  pozn: Streitwagen – opevněný vůz se střílnami pro vozovou hradbu a obranu ležení.
+- id: bok
+  cs: bok (bašty)
+  kategorie: opevneni
+- id: bolleta
+  cs: propustka
+  kategorie: sluzba
+  hledat: [propustk, ubytovac\w* lístk]
+  pozn: Bolletta (ital.) – písemná poukázka; při ubytování ubytovací lístek se jménem hospodáře, který furýr dává rotmistrovi, v pevnosti propustka k odchodu, kterou kontroluje stráž u brány.
+- id: bombarda
+  cs: bombarda
+  kategorie: delostrelectvo
+  hledat: [\bbombard(a|y|u|ou|ě|ám|ách)\b]
+- id: borice-hradeb
+  cs: bořič hradeb
+  kategorie: delostrelectvo
+  hledat: [bořič]
+  pozn: Mauerbrecher – těžké obléhací dělo k prolamování hradeb.
+- id: brana
+  cs: brána
+  kategorie: opevneni
+  pozn: Porte (franc.) – brána města nebo pevnosti.
+- id: brandli
+  cs: Brändli
+  kategorie: osoby
+  hledat: [brändli]
+  pozn: Pomocník mistra Eberharda při výrobě kožených děl.
+- id: braniborska-marka
+  cs: Braniborská marka (Marck)
+  kategorie: mista
+  hledat: [\bBraniborsk\w*]
+  pozn: Braniborsko na severovýchodě Svaté říše, ohrožené podle Solmsových úvah případným osmanským průnikem přes Polsko.
+- id: brantmeister
+  cs: výpalný mistr
+  kategorie: velitele
+  pozn: Úředník podřízený polnímu maršálkovi, který na nepřátelském území vybírá výpalné (Brandschatzung) a dohlíží nad tím, aby se bez rozkazu nepálilo.
+- id: brenfanen
+  cs: paličský praporec
+  kategorie: jednotky
+  pozn: Zvláštní praporec či oddíl jezdců určený výpalnému mistrovi k vymáhání výpalného a provádění žhářských trestů.
+- id: buben
+  cs: buben
+  kategorie: jednotky
+  hledat: [\bbub(en|nu|nem|ny|nů)\b]
+- id: budicek
+  cs: budíček
+  kategorie: sluzba
+  hledat: [budíč]
+  pozn: Ranní bubnový signál, po němž se stahují noční stráže.
+- id: budin
+  cs: Budín
+  kategorie: mista
+  hledat: [budín]
+  pozn: Uherské královské město (dnes součást Budapešti), od roku 1541 v rukou Turků.
+- id: buric
+  cs: buřič
+  kategorie: pravo
+  hledat: [\bbuřič\w*, \bvzbouřen\w*]
+  pozn: Původce vzpoury.
+- id: buzola
+  cs: buzola
+  kategorie: mereni
+  hledat: [\bbuzol\w*]
+  pozn: Bossolo – kompas s dělenou kruhovou stupnicí; Tartaglia jím zaměřuje úhly mezi body krajiny a půdorysy měst (kniha V).
+- id: byzantion
+  cs: Byzantion
+  kategorie: mista
+  hledat: [byzant]
+  pozn: Řecké město na Bosporu, pozdější Konstantinopol.
+- id: caesar
+  cs: Gaius Julius Caesar
+  kategorie: osoby
+  hledat: [caesar, \bjuli(us|ovi)\b]
+  pozn: Římský vojevůdce a diktátor (100–44 př. n. l.); v textu často jen „Julius“.
+- id: camillus
+  cs: Camillus
+  kategorie: osoby
+  hledat: [camill]
+  pozn: Marcus Furius Camillus, římský vojevůdce, dobyvatel Vejí, nazývaný „druhý zakladatel Říma“.
+- id: celedin
+  cs: čeledín (sakoman)
+  kategorie: jednotky
+  hledat: [\bčeledín\w*, \bsakoman\w*]
+- id: celo
+  cs: čelo (šiku)
+  kategorie: jednotky
+  pozn: Fronte – přední strana šiku; v obrazcích šiků je nápis „fronte“.
+- id: celo-basty
+  cs: čelo bašty
+  kategorie: opevneni
+  hledat: [\bčel(o|a|u|em)\b]
+  pozn: Gesichtlinie (face) – jedna ze dvou vnějších stran bašty, které se sbíhají ve špici.
+- id: cely-houf
+  cs: celý houf
+  kategorie: jednotky
+  hledat: [cel\w* houf]
+  pozn: Veškeré shromážděné mužstvo, hlavní voj.
+- id: cent
+  cs: cent
+  kategorie: miry
+  hledat: [\bcent]
+  pozn: Centner – 100 liber, tj. přibližně 50 kg.
+- id: cest
+  cs: čest
+  kategorie: pravo
+  hledat: [\bčest\w*, \bcti\b, \bctí\b]
+- id: cestny-dar
+  cs: čestný dar
+  kategorie: zold
+  pozn: Mimořádná odměna či pocta udělená vojákům nebo úředníkům za zvláštní zásluhy nebo ze zvyku.
+- id: cestovni-vuz
+  cs: cestovní vůz
+  kategorie: sluzba
+  hledat: ['cestovn\w* v[ůo]z']
+  pozn: Vůz s výbavou velitele či jezdce; jejich počet se řídil hodností a počtem koní.
+- id: chomout
+  cs: chomout
+  kategorie: zbrane
+  hledat: [\bchomout]
+  pozn: Kummet – chomout, postroj tažného koně (u Otta mezi výstrojí vozů dělostřelectva).
+- id: cil
+  cs: cíl
+  kategorie: delostrelectvo
+  hledat: [\bcíl\w*]
+  pozn: Segno – terč, cíl střelby; „tirar di mira al segno“ = mířit na cíl.
+- id: clona
+  cs: clona
+  kategorie: opevneni
+  hledat: [\bclon]
+  pozn: Zástěna z rámu a chrastí či fašin, kryje obléhatele nebo střílnu a bere nepříteli výhled.
+- id: ctverec
+  cs: čtverec
+  kategorie: mereni
+- id: ctverec-muzstva
+  cs: šik čtvercový co do mužstva
+  kategorie: jednotky
+  hledat: [\bco do mužstva]
+  pozn: Šik se stejným počtem řad a mužů v řadě; protože muži stojí v řadě hustěji než za sebou, je na zemi delší než široký.
+- id: ctverec-plochy
+  cs: šik čtvercový co do plochy
+  kategorie: jednotky
+  hledat: [\bco do plochy]
+  pozn: Šik, který zabírá na zemi čtverec (s ohledem na rozestupy v řadě a mezi řadami).
+- id: ctvrt
+  cs: čtvrť
+  kategorie: miry
+  pozn: Obilná míra – čtvrtina ingolstadtského korce (Schaff), u Solmse o váze 2 centů žita.
+- id: ctvrtecni-kulverina
+  cs: čtvrteční kulverina
+  kategorie: delostrelectvo
+  hledat: [čtvrteční\w* kulverin]
+  pozn: Lehké dlouhé polní dělo (u Solmse váhy 12 centů, ráže 2 libry železa).
+- id: ctvrtka
+  cs: čtvrtka
+  kategorie: miry
+  hledat: ['\bčtvrtk(a|y|u|ou)\b(?! zlat)']
+  pozn: Vierling – čtvrtina; jako dutá míra čtvrt mírky, u váhy čtvrt libry (8 lotů).
+- id: ctvrtkruh
+  cs: čtvrtkruh
+  kategorie: mereni
+  hledat: [\bčtvrtkruh\w*]
+  pozn: Kvadrant kruhu, ze kterého je zhotoven dělostřelecký kvadrant (squadra).
+- id: ctvrtmistr
+  cs: čtvrtmistr
+  kategorie: sluzba
+  hledat: [čtvrtmist]
+  pozn: Správce jedné čtvrti pevnosti či města, odpovědný za stráže, obranu a hašení.
+- id: ctyruhelnik
+  cs: čtyřúhelník (šik)
+  kategorie: jednotky
+  hledat: [\bčtyřúhelník\w*]
+- id: cviceni
+  cs: válečné cvičení
+  kategorie: sluzba
+  pozn: Exercitium / Kriegsübung – systematický výcvik jednotlivce se zbraní a jednotky v pořadových obratech.
+- id: darebak
+  cs: darebák
+  kategorie: pravo
+  hledat: [\bdarebá\w*]
+- id: dareios
+  cs: Dareios
+  kategorie: osoby
+  hledat: [dareio]
+  pozn: Jméno perských králů; Dareios III. (vládl 336–330 př. n. l.) podlehl Alexandru Velikému.
+- id: david
+  cs: David
+  kategorie: osoby
+  hledat: [\bdavid]
+  pozn: Izraelský král (asi 10. stol. př. n. l.), přemožitel Goliáše a úspěšný vojevůdce.
+- id: decius
+  cs: Decius Mus
+  kategorie: osoby
+  hledat: [\bdeci(us|a|ovi)\b]
+  pozn: Publius Decius Mus, římský konzul, který se podle Livia v bitvě obětoval za vítězství Říma (totéž učinil i jeho syn).
+- id: dela
+  cs: děla
+  kategorie: delostrelectvo
+  hledat: ['\bděl(o|a|u|em|y|ům|ech|ami)?\b']
+  pozn: Geschütz / Büchse / Stück – obecně palné zbraně, zvl. děla; „kus“ (Stück) je jednotlivé dělo. POZOR – u pěchoty a jednotlivých vojáků je „Büchse“ (Handbüchse) ruční palná zbraň – puška, ručnice.
+- id: delmistr
+  cs: dělmistr
+  kategorie: delostrelectvo
+  hledat: [\bdělmistr\w*]
+  pozn: Mistr děl v dělostřelectvu zbrojmistra.
+- id: delo
+  cs: dělo
+  kategorie: delostrelectvo
+  hledat: [\bděl(o|a|u|em|ech|ům|y)\b, \bděl\b]
+- id: delostrelec
+  cs: dělostřelec
+  kategorie: velitele
+  hledat: [\bdělostřelc\w*, \bdělostřelec\b]
+  pozn: Bombardiero – dělostřelec, mistr děla (něm. Büchsenmeister); s Tartagliou vede většinu rozhovorů první knihy.
+- id: delostrelectvo
+  cs: dělostřelectvo
+  kategorie: delostrelectvo
+  hledat: [dělostřel, artiler, \bdělostřelectv\w*]
+  pozn: Arckeley (z ital. artiglieria) – dělostřelectvo včetně vozů, munice a personálu; tvořilo samostatný „pluk“. Obdobně „Zeug“ = dělostřelectvo i jeho výzbroj (dělostřelecký park, materiál), u jízdy (reisiger Zeug) však vojenská hotovost.
+- id: delova-podlaha
+  cs: dělová podlaha
+  kategorie: opevneni
+  hledat: [dělov\w* (podlah|plošin)]
+  pozn: Dřevěná nebo kamenná plošina pod dělem na valu či v baterii.
+- id: delovy-kladkostroj
+  cs: dělostřelecký kladkostroj
+  kategorie: delostrelectvo
+  hledat: [dělostřeleck\w* kladkostroj, dělov\w* kladkostroj, dvojit\w* kladkostroj]
+  pozn: Přenosný trojnohý či dvojitý kladkostrojový jeřáb s navijákem ke zvedání a usazování těžkých hlavní na lafetu nebo vůz.
+- id: desatka
+  cs: desátka
+  kategorie: jednotky
+  hledat: [\bdesát(ka|ky|ce|ku|kou|kách|kám)\b]
+  pozn: Oddíl kompanie pod desátníkem (Corporal).
+- id: desatnik
+  cs: desátník
+  kategorie: velitele
+  hledat: [\bdesátní\w*, \bdesátní, \bkaprál]
+  pozn: Corporal – nejnižší poddůstojník, velí desátce (Corporalschaft) a vede ji na stráž. Lavaterův slovníček vykládá Corporal jako „Rottmeister“.
+- id: dioptra
+  cs: dioptra
+  kategorie: mereni
+  hledat: [\bdioptr\w*, \bprůzor\w*]
+  pozn: Otočné zaměřovací pravítko s průzory nad buzolou (kniha V).
+- id: divoky-ohen
+  cs: divoký oheň
+  kategorie: delostrelectvo
+  hledat: [divok\w* oh]
+  pozn: Tradiční označení neuhasitelné zápalné směsi (obdoba řeckého ohně), jež hoří i na vodě.
+- id: dnovy-sroub
+  cs: dnový šroub
+  kategorie: zbrane
+  hledat: [dnov\w* šroub]
+  pozn: Šroub uzavírající zadní konec hlavně muškety.
+- id: dobrovolnik
+  cs: dobrovolník
+  kategorie: jednotky
+  hledat: ['dobrovoln[ií]k']
+  pozn: Voják sloužící bez žoldu na vlastní náklad.
+- id: dobry-druh
+  cs: dobrý druh
+  kategorie: pravo
+  hledat: [\bdobr\w* druh\w*]
+  pozn: Obvyklé oslovení lancknechta.
+- id: donasec
+  cs: donašeč
+  kategorie: pravo
+  hledat: [\bdonašeč\w*]
+  pozn: Reportatore – kdo vynáší cizí slova; Della Valle řeší, kdy lze donašeči obvinit ze lži.
+- id: dostrel
+  cs: dostřel
+  kategorie: delostrelectvo
+  hledat: [\bdostřel\w*]
+  pozn: Tiro – výstřel i dráha a vzdálenost střely; „tiro di punto in bianco“ = přímý výstřel na vodorovně namířené dělo.
+- id: doutnak
+  cs: doutnák
+  kategorie: zbrane
+  hledat: [\bdoutn, \bdoutnák\w*, \bknot\w*, doutnák, zápaln\w* šňůr]
+  nepouzivat: [zápalná šňůra]
+  pozn: Lunte – pomalu doutnající provazec k zapálení prachu na pánvičce muškety či děla.
+- id: dozorce
+  cs: dozorce šancířů
+  kategorie: velitele
+  pozn: Pověřený dozorce nad šancíři při kopání a stavbě opevnění.
+- id: drabant
+  cs: drabant
+  kategorie: velitele
+  hledat: [drabant, trabant]
+  nepouzivat: [trabant]
+  pozn: Osobní strážce velitele, obvykle s halapartnou; doprovod i pořádková služba.
+- id: draha
+  cs: dráha (střely)
+  kategorie: delostrelectvo
+  hledat: [\bdráh\w*]
+  pozn: 'Transito / viaggio – křivka letu koule: nejdřív přímý „násilný“ pohyb, pak oblouk a nakonec přirozený pád.'
+- id: drak
+  cs: drak
+  kategorie: delostrelectvo
+  hledat: [\bdra(k|c)]
+  pozn: Drache – druh polního děla 16. století (u Otta mezi kulverinami a falkonami); název podle zdobení hlavně.
+- id: drevene-uhli
+  cs: dřevěné uhlí
+  kategorie: delostrelectvo
+  hledat: [dřevěn\w* uhl, \bdřevěn\w* uhl\w*]
+  pozn: Jemně utlučené dřevěné uhlí (z lipového, jedlového, topolového či osikového dřeva nebo z plátna), třetí hlavní složka střelného prachu.
+- id: dukat
+  cs: dukát
+  kategorie: miry
+  hledat: [dukát, \bdukát\w*]
+  pozn: Zlatá mince (původně benátská), cennější než rýnský zlatý.
+- id: dul
+  cs: důl / hornictví
+  kategorie: opevneni
+  hledat: ['\bdo[lů][ech]?\b']
+  pozn: Kovkopné či solné doly, jejichž větrací, tesařské a čerpací postupy se přejímaly do vojenského podkopnictví.
+- id: dulni-dozorce
+  cs: důlní dozorce (Hutmann)
+  kategorie: velitele
+  hledat: [důln\w* dozorc\w*]
+  pozn: Předák dohlížející ve směnách na řádné ražení štoly, bezpečnost výdřevy a postup práce horníků.
+- id: dulni-vozik
+  cs: důlní vozík (kestlein)
+  kategorie: delostrelectvo
+  hledat: [důln\w* vozík\w*, prkenn\w* vozík\w*]
+  pozn: Čtyřkolová dřevěná bedýnka s tažným provazem k vyvážení rubaniny z nízké podzemní chodby.
+- id: dunaj
+  cs: Dunaj
+  kategorie: mista
+  hledat: [dunaj]
+  pozn: Druhá nejdelší evropská řeka.
+- id: duplikana
+  cs: duplikána
+  kategorie: delostrelectvo
+  hledat: [duplikán]
+  pozn: Duplicana – u Otta druh děla („die mann nennt Nachtgallen“), podle ráže dvojnásobek menšího kusu; srov. slavík.
+- id: dustojnik
+  cs: důstojník
+  kategorie: velitele
+  hledat: ['\bdůstojní[kc]']
+  pozn: Officier (franc.) – nositel velitelské hodnosti; v 17. stol. nové slovo vedle starších Befelchsleute (velitelé).
+- id: dvojity-zold
+  cs: dvojitý žold
+  kategorie: zold
+  hledat: [dvojit\w* žold, dvojžold]
+  pozn: Doppelsold – dvojnásobný měsíční žold pro dvojžoldnéře a některé úřady.
+- id: dvojzoldner
+  cs: dvojžoldnéř
+  kategorie: jednotky
+  hledat: [dvojžold, dvojit\w* žold]
+  nepouzivat: [dvojnásobný žoldnéř]
+  pozn: Doppelsöldner – zkušený nebo lépe vyzbrojený knecht (plná zbroj, dlouhá píka, obouruční meč, hákovnice), který bral dvojnásobný žold a stál v prvních řadách.
+- id: dyka
+  cs: dýka
+  kategorie: zbrane
+  hledat: [\bdýk\w*]
+- id: eberhard
+  cs: mistr Eberhard
+  kategorie: osoby
+  hledat: [eberhard]
+  pozn: Curyšský výrobce kožených děl (básně v předsádce).
+- id: elevace
+  cs: elevace
+  kategorie: mereni
+  hledat: [\belevac\w*]
+  pozn: Elleuatione – zdvih hlavně nad vodorovnou rovinu, měřený v bodech kvadrantu (12 bodů = 90°).
+- id: eskarpa
+  cs: eskarpa
+  kategorie: opevneni
+  hledat: [eskarp]
+  pozn: Vnitřní svah příkopu na straně valu.
+- id: esslingen
+  cs: Esslingen
+  kategorie: mista
+  hledat: [esslin]
+  pozn: Říšské město na Neckaru ve Württembersku; text podle něj počítá míry na víno.
+- id: eumenes
+  cs: Eumenés
+  kategorie: osoby
+  hledat: [eumenés]
+  pozn: Eumenés z Kardie, písař a vojevůdce Alexandra Velikého; roku 321 př. n. l. porazil Kratera a Neoptolema.
+- id: ezechias
+  cs: Ezechiáš
+  kategorie: osoby
+  hledat: [ezechiáš]
+  pozn: Judský král (asi 715–687 př. n. l.), za jehož vlády Asyřané marně obléhali Jeruzalém.
+- id: fabius-maximus
+  cs: Fabius Maximus
+  kategorie: osoby
+  hledat: [\bfabi(us|a|ovi)\b]
+  pozn: Quintus Fabius Maximus Cunctator („Otálivý“), římský vojevůdce, který Hannibala vyčerpával vyhýbáním se bitvě.
+- id: fabricius
+  cs: Fabricius
+  kategorie: osoby
+  hledat: [fabrici]
+  pozn: Gaius Fabricius Luscinus, římský konzul ve válce s Pyrrhem, vzor neúplatnosti.
+- id: falkon
+  cs: falkon
+  kategorie: delostrelectvo
+  hledat: [\bfalkon(|u|em|y|ů)\b]
+- id: falkona
+  cs: falkona
+  kategorie: delostrelectvo
+  hledat: [falkon, sokol]
+  pozn: Falkona (4–5 liber) a falkonet (asi 2 libry) – lehká polní děla, pojmenovaná po sokolovi.
+- id: falkonet
+  cs: falkonet
+  kategorie: delostrelectvo
+  hledat: [\bfalkonet\w*, \bfalkonet, polovičn\w* falkonet]
+  pozn: Lehké polní dělo menší než falkona (střílelo kouli kolem 1–2 liber; poloviční falkonet i jako ruční či vozová zadovka).
+- id: fasina
+  cs: fašina
+  kategorie: opevneni
+  hledat: [fašin, saucisson, \bfašin\w*]
+  pozn: Svazek proutí k zasypání příkopu nebo zpevnění náspu; saucisson = dlouhá silná fašina.
+- id: faussebraie
+  cs: dolní val
+  kategorie: opevneni
+  hledat: [dolní\w* val, faussebra]
+  pozn: Faussebraye – nižší val s předprsní před hlavním valem, na okraji příkopu; obránci z něj střílejí do příkopu.
+- id: fenik
+  cs: fenik
+  kategorie: miry
+  hledat: [\bfenik]
+  pozn: Drobná mince; v bavorsko-augšpurské oblasti platilo 210 feniků za 1 zlatý (7 šilinků po 30 fenicích).
+- id: feyerabend
+  cs: Sigmund Feyerabend
+  kategorie: osoby
+  hledat: [feyerabend]
+  pozn: Sigmund Feyerabend (1528–1590), frankfurtský nakladatel a knihkupec, vydavatel Fronspergerových knih.
+- id: finta
+  cs: finta
+  kategorie: zold
+  hledat: [\bfint]
+  pozn: Finanz – lest, podvod, lichva, zvláště podvody při přehlídce (nahrazování mužů, falešná jména).
+- id: fiskal
+  cs: fiskál
+  kategorie: pravo
+  hledat: [fiskál]
+  pozn: Vojenský žalobce u plukovního soudu.
+- id: flanka
+  cs: flanka
+  kategorie: opevneni
+  hledat: [\bflank, boční\w* obran]
+  pozn: Flancke / Streychwehr – boční strana bašty, z níž se střílí podél kurtiny a čela sousední bašty; v textu též „boční obrana“. Lavater ve výkladu slučuje flanku s plecí (espaule) a orillonem (oreilon).
+- id: fojt
+  cs: fojt
+  kategorie: velitele
+  hledat: [\bfojt, podfojt]
+  pozn: Landvogt (zemský fojt) – správce bernského venkovského okrsku (panství) jmenovaný z Velké rady; Undervogt (podfojt) – jeho místní zástupce.
+- id: frankfurt
+  cs: Frankfurt nad Mohanem
+  kategorie: mista
+  hledat: [frankfurt]
+- id: freuelklage
+  cs: žaloba pro zločin
+  kategorie: pravo
+  hledat: [\bžalob\w* pro zločin]
+  pozn: Frevel – zločin, svévolný čin; žaloba podaná pro takový čin.
+- id: freytag
+  cs: Adam Freytag
+  kategorie: osoby
+  hledat: [freytag]
+  pozn: Adam Freitag (Freytag, 1608–1650), autor vlivné příručky opevňování Architectura militaris nova et aucta (1631); Lavater (s. 1) přebírá jeho dělení pevností.
+- id: frontinus
+  cs: Frontinus
+  kategorie: osoby
+  hledat: [frontin]
+  pozn: Sextus Iulius Frontinus (asi 40–103), římský autor sbírky válečných lstí Strategemata.
+- id: fudr
+  cs: fudr
+  kategorie: miry
+  hledat: [\bfudr]
+  pozn: Fuder – největší míra na víno (sud, náklad jednoho vozu).
+- id: furketa
+  cs: furketa
+  kategorie: zbrane
+  hledat: [furket]
+  pozn: Fourquet (franc.) – opěrná vidlice pod hlaveň těžké muškety (něm. Gabel).
+- id: furttenbach
+  cs: Joseph Furttenbach
+  kategorie: osoby
+  hledat: [furt+enbach]
+  pozn: Ulmský architekt (1591–1667), autor spisů o dělostřelectvu a ohňostrojích (s. 28).
+- id: furyr
+  cs: furýr
+  kategorie: sluzba
+  hledat: ['fur[ýi]r', furián]
+  nepouzivat: [furiér, furiant]
+  pozn: Pomocník kvartýrmistra u praporce, který přebírá a rozděluje ubytování a píce.
+- id: futerhauptman
+  cs: pícovací hejtman
+  kategorie: velitele
+  pozn: Velitel pícování (Futterhauptmann), který s krytím jízdy organizuje sběr píce a zásob pro koně v poli.
+- id: gabie
+  cs: Gabie
+  kategorie: mista
+  hledat: [gabij]
+  pozn: Latinské město nedaleko Říma.
+- id: galate
+  cs: Galaté
+  kategorie: mista
+  hledat: [\bgalat]
+  pozn: Keltský kmen, který se ve 3. stol. př. n. l. usadil v Malé Asii (Galatie).
+- id: galera
+  cs: galéra
+  kategorie: jednotky
+  hledat: [\bgalér\w*, galér]
+  pozn: Galeere – válečná veslová loď Středomoří.
+- id: galerie
+  cs: galerie
+  kategorie: opevneni
+  hledat: [\bgaleri]
+  pozn: Gallerey – krytý průchod obléhatelů přes příkop (střecha z prken a hlíny).
+- id: gartovani
+  cs: gartování
+  kategorie: sluzba
+  hledat: [\bgartov]
+  pozn: Potulování propuštěných knechtů po zemi, při němž žebrali nebo vymáhali obživu; „gartující knechti“ byli obávanou zemskou pohromou.
+- id: gedeon
+  cs: Gedeon
+  kategorie: osoby
+  hledat: ['gede[oó]n']
+  pozn: Izraelský soudce, který s malou družinou v noci přepadl a porazil Midjánce (Sd 7).
+- id: generalmajor
+  cs: generálmajor
+  kategorie: velitele
+  hledat: [generálmajor]
+  pozn: Generální vachmistr armády; každý večer přebírá od generála rozkaz a heslo a rozvádí je plukům.
+- id: generalni-kapitan
+  cs: generální kapitán
+  kategorie: velitele
+  hledat: [\bgenerální\w* kapitán\w*]
+- id: glacis
+  cs: glacis
+  kategorie: opevneni
+  hledat: [\bglacis]
+  pozn: Glacis – mírně se svažující násep před krytou cestou, otevřené pole palby.
+- id: glejt
+  cs: glejt / průvodní list
+  kategorie: sluzba
+  pozn: Ochranný průvodní list (Geleit) vydávaný markytánům, trhovcům nebo poslům k bezpečnému příchodu a odchodu z ležení.
+- id: gloriat
+  cs: benátský terpentýn
+  kategorie: delostrelectvo
+  hledat: [benátsk\w* terpentýn]
+  pozn: Čištěná modřínová pryskyřice (Gloriet), užívaná jako hořlavé pojivo do zápalných směsí.
+- id: granat
+  cs: granát
+  kategorie: delostrelectvo
+  hledat: [granát]
+  pozn: Výbušná koule; ruční granát se hází z valu na útočníky.
+- id: guverner
+  cs: guvernér
+  kategorie: velitele
+  hledat: [guvern]
+  nepouzivat: [gubernátor]
+  pozn: Gubernator – velitel pevnosti a její posádky, jmenovaný vrchností; odpovídá za obranu, stráže a zásoby.
+- id: hadovnice
+  cs: kulverina
+  kategorie: delostrelectvo
+  hledat: [kulverin]
+  pozn: Schlange (kulverina, kolubrina) – dlouhé dělo na velký dostřel; „těžká kulverina“ (Notschlange) je těžší, „poloviční kulverina“ (halbe Schlange) lehčí.
+- id: hakovnice
+  cs: hákovnice
+  kategorie: zbrane
+  hledat: [hákovnic]
+  pozn: Těžká ruční palná zbraň s hákem na zachycení zpětného rázu o hradbu či stojan; dvojitá hákovnice (Doppelhaken) je ještě těžší.
+- id: halapartna
+  cs: halapartna
+  kategorie: zbrane
+  hledat: [halapart]
+- id: harcovnik
+  cs: harcovník
+  kategorie: jednotky
+  hledat: [harcovník]
+  pozn: Jezdec vysílaný k šarvátkám (Scharmützel) a drobným potyčkám s nepřítelem.
+- id: harst
+  cs: harst
+  kategorie: jednotky
+  hledat: [\bharst]
+  pozn: Švýcarské označení pro útočný předvoj či oddíl vyčleněný ze šiku (obdoba ztraceného houfu u lancknechtů).
+- id: hartsir
+  cs: hartšíř
+  kategorie: velitele
+  hledat: [hartšíř]
+  pozn: Hartschier (z ital. arciere, lučištník) – příslušník tělesné jízdní stráže panovníka.
+- id: hejtman
+  cs: hejtman
+  kategorie: velitele
+  hledat: ['hejtm[aá]n']
+  nepouzivat: [kapitán]
+  pozn: Velitel praporce (Fähnlein) pěchoty, u jízdy rytmistr; obecně kterýkoli velitel oddílu. Lavater užívá souběžně franc. Capitain (velitel kompanie) – překládá se rovněž „hejtman“.
+- id: herodes
+  cs: Herodes Veliký
+  kategorie: osoby
+  hledat: [herod]
+  pozn: Judský král (vládl 37–4 př. n. l.), který s římskou pomocí dobyl Jeruzalém.
+- id: herold
+  cs: herold
+  kategorie: velitele
+  hledat: [\bherold, \bherold\w*]
+  pozn: Posel a vyjednavač, jehož osoba je nedotknutelná; ohlašuje válku, vyzývá k vzdání a sčítá padlé.
+- id: heslo
+  cs: heslo
+  kategorie: sluzba
+  hledat: [heslo, hesla]
+  pozn: Nome – tajné heslo, které si stráže a obchůzky vyměňují.
+- id: hlaska
+  cs: hláska (předsunutá hlídka)
+  kategorie: jednotky
+  hledat: [\bhlásk\w*]
+- id: hlasovani
+  cs: hlasování
+  kategorie: pravo
+  hledat: [hlasován]
+  pozn: Mehr („mär“) – hlasování obce zvednutím rukou, které vyhlašuje šikovatel; u soudu Umfrage – dotazování přísedících jednoho po druhém.
+- id: hlaven
+  cs: hlaveň
+  kategorie: delostrelectvo
+  hledat: ['\bhlav[eň]ň?\w*\b', \bhlav(eň|ně|ni|ní|ních)\b]
+- id: hlavni-delo
+  cs: hlavní dělo
+  kategorie: delostrelectvo
+  hledat: [hlavní\w* děl]
+  pozn: Velké těžké obléhací dělo či hlavní kus baterie.
+- id: hlavni-delostrelectvo
+  cs: hlavní dělostřelectvo
+  kategorie: delostrelectvo
+  hledat: [hlavní\w* dělostřel]
+  pozn: Těžká polní děla vojska na rozdíl od plukovních dělek.
+- id: hlavni-houf
+  cs: hlavní houf
+  kategorie: jednotky
+  hledat: [\bhlavní\w* hou]
+  pozn: Hlavní voj pěchoty (Gewalthaufen), na rozdíl od ztraceného houfu.
+- id: hlavni-linie
+  cs: hlavní linie
+  kategorie: opevneni
+  hledat: [hlavní\w* lini]
+  pozn: Osa (kapitála) bašty od bodu hrdla ke špici.
+- id: hlavni-obchuzka
+  cs: hlavní obchůzka
+  kategorie: sluzba
+  hledat: [hlavní\w* obchůz]
+  pozn: Kontrolní obchůzka důstojníka před půlnocí.
+- id: hlavni-straz
+  cs: hlavní stráž
+  kategorie: sluzba
+  hledat: ['hlavní\w* stráž(?!nic)']
+  pozn: Hauptwacht – hlavní stráž posádky, odkud se rozvádějí hlídky, kde se drží heslo a ukládají klíče od bran; budova stráže viz strážnice.
+- id: hlavni-zbran
+  cs: hlavní zbraň
+  kategorie: zbrane
+  hledat: [hlavní\w* zbra, dlouh\w* zbra]
+  pozn: Dlouhá zbraň (mušketa, píka, partyzána) na rozdíl od postranní zbraně.
+- id: hlidka
+  cs: hlídka
+  kategorie: sluzba
+  hledat: [\bstráž, \bhlídk, \bhlídk\w*]
+  pozn: Schildwacht – stálá hlídka na pevném stanovišti.
+- id: hodiny
+  cs: hodiny
+  kategorie: mereni
+  hledat: [\bhodin(y|ách|ami)\b]
+  pozn: Della Valle popisuje vodní hodiny pro měření hlídek.
+- id: hofmistr
+  cs: hofmistr
+  kategorie: velitele
+  hledat: [\bhofmist\w*]
+  pozn: Vrchní dvorský úředník (mayordomo mayor) – titul vévody z Alby.
+- id: holandsko
+  cs: Holandsko
+  kategorie: mista
+  hledat: [holand]
+  pozn: Nizozemí; Lavater uvádí holandský prut o 12 stopách (s. 14).
+- id: holzhalb
+  cs: Holzhalb
+  kategorie: osoby
+  hledat: [holzhalb]
+  pozn: Curyšský stavitel mostu (básně v předsádce).
+- id: homer
+  cs: Homér
+  kategorie: osoby
+  hledat: [homér]
+  pozn: Starořecký básník, autor Íliady a Odysseie.
+- id: homole-soli
+  cs: homole soli
+  kategorie: miry
+  hledat: [homol]
+  pozn: Lisovaný bochník (homole) soli, užívaný jako jednotka při výpočtu zásob.
+- id: horatius
+  cs: Horatius Cocles
+  kategorie: osoby
+  hledat: [horati]
+  pozn: Bájný římský hrdina, který sám bránil most přes Tiberu proti Etruskům.
+- id: horici-snura
+  cs: hořící šňůra
+  kategorie: delostrelectvo
+  hledat: [\bhořící\w* šňůr\w*]
+  pozn: Corda – doutnající šňůra (zápalná); odlišná od doutnáku (stoppino) v hrnci či kouli.
+- id: hornicky-rejstrik
+  cs: hornický rejstřík
+  kategorie: zold
+  hledat: [hornick\w* rejstřík]
+  pozn: Denní účetní výkaz směn, úkolových mezd, nákupu svící a nářadí při obléhacích podkopových pracích.
+- id: hornik
+  cs: horník (kopáč)
+  kategorie: jednotky
+  hledat: ['\bhorn[ií]k\w*']
+  pozn: Odborně vyučený důlní pracovník přidělený k artilerii pro ražení štol, odvodňování a pokládání trhacích náloží.
+- id: hornwerk
+  cs: hornwerk
+  kategorie: opevneni
+  hledat: [\bhornwer, rohov\w* díl, korunov\w* díl]
+  pozn: Hornwerck – vnější dílo ze dvou polobašt spojených kurtinou, vybíhající do pole („rohy“).
+- id: hospodar
+  cs: hospodář
+  kategorie: zold
+  hledat: [\bhospodář\w*]
+  pozn: Hostitel, u něhož je voják ubytován.
+- id: hostinske-pravo
+  cs: hostinské právo
+  kategorie: pravo
+  hledat: [hostinsk\w* práv]
+  pozn: Gastrecht – mimořádné soudní řízení mimo řádné soudní dny pro cizí či spěchající strany, za něž se platila dvojnásobná soudní taxa.
+- id: houfnice
+  cs: houfnice
+  kategorie: delostrelectvo
+  hledat: [houfnic]
+  pozn: Krátké dělo střílející kamenné koule nebo kartáče do houfů nepřítele; slovo je husitského původu (houfnice → Haufnitz).
+- id: hradba
+  cs: hradba
+  kategorie: opevneni
+  hledat: [\bhradb\w*, \bhradeb\b]
+- id: hradby
+  cs: hradby
+  kategorie: opevneni
+  hledat: [\bhradb\w*, \bhradeb\b]
+  pozn: Feste – hradby a opevnění města.
+- id: hradni-mir
+  cs: hradní mír
+  kategorie: pravo
+  hledat: [hradní\w* mír]
+  pozn: Zvláštní mír vyhlášený v hradě či pevnosti a jejich obvodu; rvačka nebo tasení zbraně se v něm trestaly přísněji.
+- id: hrdelni
+  cs: hrdelní (útrpný)
+  kategorie: pravo
+  pozn: Peinlich (od Pein, trýzeň) – týkající se trestů na hrdle a na těle a útrpného výslechu; peinliches Gericht = hrdelní soud.
+- id: hrdelni-pravo
+  cs: hrdelní právo
+  kategorie: pravo
+  hledat: [\bhrdelní\w* práv]
+  pozn: Malefitzrecht – řádný hrdelní soud pluku vedený rychtářem (Schultheiß) s přísedícími; srov. právo dlouhých pík.
+- id: hrdelni-vec
+  cs: hrdelní věc
+  kategorie: pravo
+  hledat: [hrdeln]
+  pozn: Malefiz – zločin trestaný na hrdle nebo na těle.
+- id: hrdlo-basty
+  cs: hrdlo bašty
+  kategorie: opevneni
+  hledat: [\bhrdl]
+  pozn: Käl / gorge – vstupní (zadní) otevřená strana bašty směrem do pevnosti.
+- id: hridel
+  cs: hřídel
+  kategorie: delostrelectvo
+  hledat: [\bhřídel]
+  pozn: Navíjecí válec či hřídel kladkostroje nebo moždířové stolice poháněný pákami či klikou.
+- id: hrot
+  cs: hrot (šiku)
+  kategorie: jednotky
+  hledat: [\bhrot\w*]
+- id: hudba
+  cs: hudba
+  kategorie: velitele
+  hledat: [\bhudb, 'pišt[ec]', bubení]
+  pozn: „Spiel“ – pištec a bubeník (Trommenschlager) praporce či velitele, kteří dávají signály a udávají krok; jedno „Spiel“ (dvojice) dostávalo čtyři žoldy.
+- id: hurenweibel
+  cs: šikovatel trénu
+  kategorie: velitele
+  hledat: [šikovatel\w* trénu, hurenv]
+  nepouzivat: [hurnvejbl, hurenvejb, pobočný sluha pro markytánky]
+  pozn: Hurenweibel – dozorce nad trénem (Tross), tj. nad ženami, chlapci, sluhy, markytány a vozy; udržoval v něm pořádek na pochodu i v ležení.
+- id: huter
+  cs: Simon Hüter
+  kategorie: osoby
+  hledat: [hüter]
+  pozn: Frankfurtský nakladatel, Feyerabendův společník.
+- id: imi
+  cs: imi
+  kategorie: miry
+  hledat: [\bimi\b]
+  pozn: Imi – esslinská míra na víno (10 mázů).
+- id: indicie
+  cs: indicie
+  kategorie: pravo
+  hledat: [indici]
+  pozn: Anzeigung – nepřímé důkazy proti obviněnému (pojem hrdelního řádu Karla V.).
+- id: instrukce
+  cs: instrukce
+  kategorie: sluzba
+  hledat: [\binstrukc\w*]
+  pozn: Písemný pokyn válečného pána komisaři (zde k přehlídce).
+- id: inzenyr
+  cs: inženýr
+  kategorie: velitele
+  hledat: [inženýr, \binženýr\w*]
+  pozn: Stavitel pevností a obléhacích prací (Freytag „der Jngenieur“, s. 1).
+- id: jaderny-vystrel
+  cs: jaderný výstřel
+  kategorie: delostrelectvo
+  hledat: [jadern\w* výstřel]
+  pozn: Přímý výstřel podle osy vývrtu hlavně (jádra) předtím, než střela poklesne či vybočí do oblouku.
+- id: jadro
+  cs: jádrová dráha
+  kategorie: delostrelectvo
+  hledat: [jádrov\w* dráh]
+  pozn: Přímá dráha střely navazující na osu hlavně (Kernschuss), než střela začne klesat v oblouku.
+- id: jan-krtitel
+  cs: Jan Křtitel
+  kategorie: osoby
+  hledat: [křtitel]
+  pozn: Novozákonní prorok; vojákům radil, aby nikomu nečinili násilí a spokojili se se svým žoldem (Lk 3,14).
+- id: jednokony-jezdec
+  cs: jednokoní jezdec
+  kategorie: jednotky
+  pozn: Einspännige – jednotlivě najímaní jezdci sloužící mimo velké šlechtické roty s jedním až třemi koňmi.
+- id: jehu
+  cs: Jehú
+  kategorie: osoby
+  hledat: [jehú]
+  pozn: Izraelský král (9. stol. př. n. l.), který se zmocnil trůnu převratem.
+- id: jeruzalem
+  cs: Jeruzalém
+  kategorie: mista
+  hledat: [jeruzal]
+  pozn: Hlavní město Judska.
+- id: jezek
+  cs: ježek
+  kategorie: jednotky
+  hledat: [\bjež(ek|ka|kem|ku)\b]
+  pozn: Igel – obranná sestava šiku, v níž knechti nastaví zkřížené píky na všechny strany, zvl. proti jízdě.
+- id: jizda
+  cs: jízda
+  kategorie: jednotky
+  hledat: [\bjízd, \bjezd, \bjízd\w*, \bjezdc\w*]
+  nepouzivat: [jezdecká hotovost]
+  pozn: Reisige / reisiger Zeug – zbrojná jízda, ozbrojení jezdci na koni (šlechtici i nájemní jezdci); „Zeug“ zde znamená vojenskou hotovost.
+- id: jizdni-pacholek
+  cs: jízdní pacholek
+  kategorie: jednotky
+  pozn: Jízdní služebník a doprovodný jezdec ve výzbroji u rytmistra, hejtmana nebo vyššího velitele.
+- id: jizdni-strelec
+  cs: jízdní střelec
+  kategorie: jednotky
+  hledat: [jízdn\w* střel]
+  pozn: Jezdec s palnou zbraní (arkebuzír).
+- id: joab
+  cs: Joáb
+  kategorie: osoby
+  hledat: [joáb]
+  pozn: Velitel vojska krále Davida.
+- id: josafat
+  cs: Jóšafat
+  kategorie: osoby
+  hledat: [jóšafat]
+  pozn: Judský král (9. stol. př. n. l.).
+- id: josephus-flavius
+  cs: Josephus Flavius
+  kategorie: osoby
+  hledat: [josephus]
+  pozn: Židovský dějepisec (asi 37–100), autor Války židovské.
+- id: jozue
+  cs: Jozue
+  kategorie: osoby
+  hledat: [\bjozu]
+  pozn: Mojžíšův nástupce, který vedl Izraelity při dobývání Kanaánu.
+- id: juda-makabejsky
+  cs: Juda Makabejský
+  kategorie: osoby
+  hledat: ['juda(?=, kornél)']
+  pozn: Vůdce židovského povstání proti Seleukovcům (2. stol. př. n. l.).
+- id: judit
+  cs: Judit
+  kategorie: osoby
+  hledat: [judit]
+  pozn: Biblická hrdinka, která lstí zabila asyrského vojevůdce Holoferna.
+- id: jugurtha
+  cs: Jugurtha
+  kategorie: osoby
+  hledat: [jugurth]
+  pozn: Numidský král (zemř. 104 př. n. l.), poražený a zajatý Římany.
+- id: junkr
+  cs: junkr
+  kategorie: osoby
+  hledat: [\bjunk(r|e)]
+  pozn: Juncker – mladý šlechtic, zeman; jezdečtí knechti sloužili svým junkrům, kteří je vypravovali do služby.
+- id: justice
+  cs: justice (spravedlnost)
+  kategorie: pravo
+  hledat: [\bjustic, \bspravedlnost]
+  pozn: Justitien – soudní správa a výkon spravedlnosti ve vojsku (pluku či národa); Solms ji odlišuje od jednotlivého soudu (Gericht). V čele stál kapitán justice.
+- id: kafr
+  cs: kafr
+  kategorie: delostrelectvo
+  hledat: [\bkafr\w*]
+- id: kalafuna
+  cs: kalafuna
+  kategorie: delostrelectvo
+  hledat: [kalafun]
+  pozn: Řecká smůla (Colophonia), tvrdá pryskyřice do ohnivých koulí a prachových tmelů.
+- id: kamenna-koule
+  cs: dělový kámen
+  kategorie: delostrelectvo
+  hledat: [dělov\w* kámen, kamenn\w* koul]
+  pozn: Koule vytesaná z kamene pro kamenometná děla a moždíře.
+- id: kamenne-delo
+  cs: kamenné dělo
+  kategorie: delostrelectvo
+  hledat: [kamenn\w* děl, kamenometn\w* děl]
+  pozn: Krátké dělo široké ráže s prachovou komorou (kamennice), určené ke střelbě velkých tesaných kamenných či zápalných koulí.
+- id: kamenny-olej
+  cs: kamenný olej
+  kategorie: delostrelectvo
+  hledat: [\bkamenn\w* olej\w*]
+  pozn: Petroleum – nafta z povrchových výronů, přísada zápalných směsí.
+- id: kanon
+  cs: kanon
+  kategorie: delostrelectvo
+  hledat: [\bkanon\w*]
+- id: kapitan
+  cs: kapitán
+  kategorie: velitele
+  hledat: [\bkapitán\w*]
+- id: kapitan-justice
+  cs: kapitán justice
+  kategorie: pravo
+  pozn: Představený vojenské spravedlnosti (Capitän der Justitien), nadřízený profousům a soudní službě v celém ležení.
+- id: kapitulace
+  cs: kapitulace
+  kategorie: pravo
+  hledat: [kapitulac]
+  pozn: Accord – smlouva o vzdání pevnosti a podmínkách odchodu posádky.
+- id: kaplan
+  cs: kaplan
+  kategorie: velitele
+  hledat: [kaplan]
+- id: karabina
+  cs: karabina
+  kategorie: zbrane
+  hledat: [karabin]
+  pozn: Jezdecká karabina zavěšená hákem na bandalíru.
+- id: karel-v
+  cs: Karel V.
+  kategorie: osoby
+  hledat: [karl\w* pát]
+  pozn: Císař Karel V. (1500–1558), v jehož vojscích Fronsperger sloužil.
+- id: karel-veliky
+  cs: Karel Veliký
+  kategorie: osoby
+  hledat: [karel\w* velik]
+  pozn: Franský král a od roku 800 císař (asi 747–814).
+- id: karetni-hra
+  cs: karetní hra
+  kategorie: sluzba
+  hledat: [karetn\w* hr]
+  pozn: 'Kartenspiel – Solmsova „válečná karetní hra“ (Sedmá kniha): karty představují úřady, oddíly, děla a vozy dvou vojsk (Hannibal proti Scipionovi) a slouží k nácviku sestavování šiku a ležení.'
+- id: karlovsky-zlaty
+  cs: karlovský zlatý
+  kategorie: miry
+  hledat: [\bkarlovsk\w* zlat]
+  pozn: Karolusgulden, nizozemská mince Karla V.
+- id: kartac
+  cs: kartáč
+  kategorie: delostrelectvo
+  hledat: [kartáč, drobn\w* střel, \bbrok(y|ů|em|ami)\b, krupobit]
+  pozn: Hagel („krupobití“) – náboj z kamínků, sekaného železa či olova nebo broků proti blízkému nepříteli; Hagelgeschütz jsou krátká děla širokého vývrtu pro takovou střelbu. V textu též „drobná střela“ či „broky“.
+- id: kartouna
+  cs: kartouna
+  kategorie: delostrelectvo
+  hledat: [kartoun, \bquartan, čtvrtinov\w* děl]
+  pozn: Kartouna – těžké krátké obléhací dělo; čtvrtkartouna (Quartan, Viertelbüchse) střílí čtvrtinovou kouli (asi 25 liber). Dobově též „kvartán“; v textu ponecháno i „quartan“.
+- id: kartuse
+  cs: kartuše
+  kategorie: delostrelectvo
+  hledat: [kartuš]
+  pozn: Náboj v papírovém či plátěném obalu s odměřenou náloží, u Lavatera i s broky.
+- id: kasemata
+  cs: kasemata
+  kategorie: opevneni
+  hledat: [\bkasemat\w*]
+- id: kastel
+  cs: kastel
+  kategorie: opevneni
+  hledat: [kastel]
+  pozn: Citadela pevnosti.
+- id: kastelan
+  cs: kastelán
+  kategorie: velitele
+  hledat: [kastelán]
+  pozn: Tschachtlan (z franc. châtelain) – bernský správce hradu a přilehlého soudního okrsku v alpských údolích, obdoba zemského fojta.
+- id: kat
+  cs: kat
+  kategorie: pravo
+  hledat: [\bkat\b, \bkata\b, \bkatovi\b, popravčí]
+- id: kavalir
+  cs: kavalír
+  kategorie: opevneni
+  hledat: ['\bkaval[íi]r', \bkočk, \bkavalír\w*]
+  pozn: Cavallier / Katze – vyvýšené dělostřelecké postavení na valu nebo baště, z něhož se střílí přes vlastní předprseň. Lavater ve výkladu klade Cavalieurs = Katzen (viz též kočka).
+- id: kazansti-tatari
+  cs: Kazaňští Tataři (Kozausca)
+  kategorie: mista
+  hledat: ['Kazaň\w* Tata[rř]\w*']
+  pozn: Kazaňský chanát podmaněný Moskevským státem roku 1552, započtený v Solmsově přehledu s 30 000 jezdci.
+- id: kladkostroj
+  cs: kladkostroj
+  kategorie: delostrelectvo
+  hledat: [kladkostroj]
+  pozn: Zvedací zařízení s kladnicemi a lany pro manipulaci s těžkými děly.
+- id: kladnice
+  cs: kladnice
+  kategorie: delostrelectvo
+  hledat: [kladnic]
+  pozn: Kovové či dřevěné pouzdro s kladkami v kladkostroji zvedací kozy.
+- id: kladovy-vuz
+  cs: kládový vůz
+  kategorie: delostrelectvo
+  hledat: ['kládov\w* v[ůo]z']
+  pozn: Těžký podvalníkový vůz určený k přepravě samotných hlavní nejtěžších obléhacích děl mimo jejich lafetu.
+- id: klepr
+  cs: klepr (koník)
+  kategorie: jednotky
+  hledat: [\bkoník]
+  pozn: Klepper – malý jezdecký kůň, koník pro sluhy, posly a pacholky.
+- id: kleste
+  cs: kleště
+  kategorie: opevneni
+  hledat: [\bklešt]
+  pozn: Dílo s dovnitř zalomenou frontou (tenaille).
+- id: klin
+  cs: klín (šik)
+  kategorie: jednotky
+  hledat: [\bklín\w*]
+  pozn: Šik ve tvaru klínu (trojúhelníku) hrotem k nepříteli; Tartaglia učí převést čtverec v klín (kniha IV).
+- id: knecht
+  cs: knecht
+  kategorie: jednotky
+  hledat: [\bknecht]
+  pozn: Knecht – žoldnéř, zejm. pěší (Fußknecht); u jízdy „reisiger Knecht“ = jezdecký čeledín (jízdní pacholek). Nezaměňovat s „pachole“ (Jung).
+- id: kocka
+  cs: kočka
+  kategorie: opevneni
+  hledat: [\bkočk, \bkoček]
+  pozn: Katze – vyvýšené dělové postavení (val nebo srub vyplněný zeminou), z něhož lze střílet přes hradby.
+- id: kodros
+  cs: Kodros
+  kategorie: osoby
+  hledat: [\bkodr]
+  pozn: Bájný poslední athénský král, který se obětoval za vlast.
+- id: kohout
+  cs: kohout
+  kategorie: zbrane
+  hledat: [\bkohout]
+  pozn: Hahn – pohyblivé rameno doutnákového zámku se svěracími čelistmi, do nichž se hořící doutnák vtiskne (nasadí, aufftrucken) – nešroubuje se.
+- id: kolbiste
+  cs: kolbiště
+  kategorie: pravo
+  hledat: [\bkolbišt\w*]
+  pozn: Steccato / campo franco – ohrazené místo, které pán poskytne k souboji.
+- id: koleckar
+  cs: kolečkář (trakařník)
+  kategorie: jednotky
+  hledat: [\bkolečkář\w*]
+  pozn: Dělník dopravující vykopanou zeminu z podkopové štoly na trakaři nebo čtyřkolovém důlním vozíku.
+- id: kolecko-zamek
+  cs: kolečkový zámek
+  kategorie: zbrane
+  hledat: [\bkolečkov\w* zám\w*]
+  pozn: Zámek palné zbraně, v němž ocelové kolečko křeše jiskry o pyrit.
+- id: kolubrina
+  cs: kolubrina
+  kategorie: delostrelectvo
+  hledat: [\bkolubrin\w*]
+  pozn: Colubrina (kulverina, něm. Schlange) – dlouhé dělo menší ráže na daleké střely.
+- id: komandant
+  cs: komandant
+  kategorie: velitele
+  hledat: [komandant]
+  pozn: Guvernérův náměstek (Statthalter), obvykle podplukovník; v nepřítomnosti guvernéra velí pevnosti.
+- id: komis
+  cs: komis
+  kategorie: zold
+  hledat: [\bkomis]
+  pozn: Úředně stanovený zásobovací rozvrh a chlebový i masový řád vojska (Commis) včetně tax a dávek.
+- id: komisar
+  cs: komisař
+  kategorie: velitele
+  hledat: [komisař]
+- id: komisni-pan
+  cs: komisní pán
+  kategorie: zold
+  pozn: Úředník pověřený dohledem nad komisem a zásobováním vojska vedle proviantního pána.
+- id: komora-miny
+  cs: komora miny
+  kategorie: opevneni
+  hledat: [\bkomor\w* min\w*]
+- id: komorove-delo
+  cs: komorové dělo
+  kategorie: delostrelectvo
+  hledat: [komorov\w* děl]
+  pozn: Malé dělo nabíjené zezadu vyměnitelnými, předem nabitými komorami; užívalo se v posádkách, bočních obranách a na lodích.
+- id: kompanie
+  cs: kompanie
+  kategorie: jednotky
+  hledat: [\bkompani, \bsetnin]
+  pozn: Compagnie – základní útvar pěchoty pod hejtmanem (v 16. století „praporec“).
+- id: kompas
+  cs: kompas
+  kategorie: delostrelectvo
+  hledat: [\bkompas]
+  pozn: Magnetický měřický nástroj připevněný na rovnací pravítko ke stanovení boční odchylky vývrtu hlavně.
+- id: kondotier
+  cs: kondotiér
+  kategorie: velitele
+  hledat: [\bkondotiér\w*]
+- id: konstabl
+  cs: konstábl
+  kategorie: delostrelectvo
+  hledat: [konstábl, kanonýr]
+  pozn: 'Dělostřelec 17. století, který nabíjí a míří dělo; odpovídá puškaři (Büchsenmeister). Lavaterův slovníček: Cannonier = Constabel.'
+- id: kontrabaterie
+  cs: kontrabaterie
+  kategorie: delostrelectvo
+  hledat: [kontrabater]
+  pozn: Baterie stavěná proti nepřátelské baterii; kontrabaterování = palba proti ní.
+- id: kontreskarpa
+  cs: kontreskarpa
+  kategorie: opevneni
+  hledat: [kontreskarp, kontraskarp]
+  pozn: Contrescarpe – vnější svah (stěna) příkopu na straně nepřítele; často i krytá cesta za ní. Užití „contrescarpe“ pro krytou cestu označuje Lavater za nesprávné (abusivè).
+- id: konvoj
+  cs: doprovod
+  kategorie: sluzba
+  hledat: [\bdoprovod, \bkonvoj]
+  pozn: Convoy – ozbrojený doprovod vozů se zásobami nebo penězi.
+- id: kopinik
+  cs: kopiník
+  kategorie: jednotky
+  pozn: Těžce ozbrojený jízdní bojovník s dřevcem (kopím) na koni krytém zbrojí (verdeckter Hengst), řazený vedle kyrysníků.
+- id: kord
+  cs: kord
+  kategorie: zbrane
+  hledat: ['\bkord(?!on)']
+  pozn: Pěší postranní zbraň (Dägen, Rappier); v bernské příručce (str. 46) slouží délka rapíru jako míra odstupu řad při sevření šiku. Švýc. „Plauten“ = krátký široký tesák.
+- id: korec
+  cs: korec
+  kategorie: miry
+  hledat: [\bkor(ec|ce|ci|cem|ců|cích)\b]
+  pozn: Scheffel – dutá míra na obilí; stuttgartský korec měl asi 177 l a dělil se na 8 mírek.
+- id: korek
+  cs: korek
+  kategorie: zbrane
+  hledat: [\bkor(ek|ku|kem|kový)\w*]
+- id: koristnik
+  cs: kořistník
+  kategorie: sluzba
+  hledat: ['kořistní[kc]']
+  pozn: Voják, který jde na kořistnou výpravu.
+- id: kornelius
+  cs: setník Kornélius
+  kategorie: osoby
+  hledat: [kornéli]
+  pozn: Římský setník, první pokřtěný pohan (Sk 10).
+- id: korner
+  cs: cechmistr Körner
+  kategorie: osoby
+  hledat: [körner]
+  pozn: Curyšský cechmistr, tvůrce vodního stroje (básně v předsádce).
+- id: kornet
+  cs: kornet
+  kategorie: velitele
+  hledat: [\bkornet]
+  pozn: 'Praporečník jízdní kompanie a zároveň označení jízdní kompanie samé (Lavater: „ein Compagnie Reuter oder desselben Fendrich“).'
+- id: korouhev
+  cs: korouhev
+  kategorie: jednotky
+  hledat: [korouh]
+  pozn: Prapor jízdy nebo vyšší korouhev; u pěchoty se pro prapor i útvar užívá „praporec“.
+- id: korouhevni-junkr
+  cs: korouhevní junkr
+  kategorie: velitele
+  hledat: [korouhevn\w* junk]
+  pozn: Čekatel důstojnické hodnosti u korouhve jízdy.
+- id: kortald
+  cs: kortald
+  kategorie: delostrelectvo
+  hledat: [\bkortald\w*]
+  pozn: Cortaldo – krátké dělo (houfnicového typu) na kamenné koule.
+- id: koruna
+  cs: koruna
+  kategorie: miry
+  hledat: ['\bkorun(a|y|u|ou|ám|ách)?\b']
+  pozn: Zlatá koruna (španělské escudo); podle artikulního listu 1 koruna = 23 bacenů.
+- id: korunni-dilo
+  cs: korunní dílo
+  kategorie: opevneni
+  hledat: [korunní\w* díl]
+  pozn: Kronwerck – vnější dílo s jednou celou a dvěma polobaštami („koruna“).
+- id: kos
+  cs: koš (gabion)
+  kategorie: opevneni
+  hledat: [\bkoš(|e|ů|i|ích|ích)\b, \bgabion\w*]
+  pozn: Gabbione – proutěný koš plněný zeminou jako přenosná záštita děl a střelců.
+- id: kosoctverec
+  cs: kosočtverec (šik)
+  kategorie: jednotky
+  hledat: [\bkosočtver\w*]
+  pozn: Šik ve tvaru kosočtverce.
+- id: kotlar
+  cs: kotlář
+  kategorie: velitele
+  hledat: [kotlář]
+  pozn: Hráč na válečné kotle (Heerpauke) při knížatech a vysokých pánech v poli; povinnosti měl jako trubač.
+- id: kotouc
+  cs: kotouč (nízké kolo)
+  kategorie: delostrelectvo
+  hledat: [\bkotouč]
+  pozn: Plné či krátkopaprskové nízké kolo ze spojených dřevěných výsečí okovaných železem, užívané v šancích pod těžké obléhací kusy.
+- id: kotva
+  cs: kotva (bašty)
+  kategorie: opevneni
+  hledat: [\bkotv\w*]
+  pozn: Chiave – trám nebo klín, který spojuje dřevěnou kostru hliněné bašty.
+- id: koule
+  cs: koule
+  kategorie: delostrelectvo
+  hledat: [\bkoul]
+  pozn: Balla – dělová koule (olověná, železná, kamenná); hmotnost koule určuje „ráži“ děla v librách.
+- id: kozena-trubice
+  cs: kožená trubice
+  kategorie: delostrelectvo
+  hledat: [kožen\w* trubic\w*]
+  pozn: Vzájemně do sebe zasunuté a smůlou zatěsněné kožené hadice pro suchý zápalný prachovod nebo přívod vzduchu.
+- id: kozlikova-puska
+  cs: kozlíková puška
+  kategorie: zbrane
+  hledat: [kozlíkov\w* pušk]
+  pozn: Těžká puška (malé dělo) střílející z podstavce – kozlíku; užívala se k obraně hradeb.
+- id: krajina
+  cs: krajina
+  kategorie: mereni
+- id: kralovska-pevnost
+  cs: královská pevnost
+  kategorie: opevneni
+  hledat: [královsk]
+  pozn: Real – plné opevnění s baštami; Lavater podle Freytaga dělí na velký, střední a malý Real podle délky obranné linie (s. 1).
+- id: krateros
+  cs: Krateros
+  kategorie: osoby
+  hledat: [\bkrater]
+  pozn: Makedonský vojevůdce Alexandra Velikého, padl roku 321 př. n. l. v boji s Eumenem.
+- id: krejcar
+  cs: krejcar
+  kategorie: miry
+  hledat: [\bkrejcar]
+  pozn: Kreuzer – drobná stříbrná mince; 60 krejcarů = 1 zlatý (rýnský).
+- id: kreta
+  cs: Kréta
+  kategorie: mista
+  hledat: [\bkréť, knóss]
+  pozn: Ostrov ve Středozemním moři, sídlo bájného krále Mínóa.
+- id: kridlo
+  cs: křídlo
+  kategorie: jednotky
+  hledat: [\bkřídl, \bkřídl\w*, \bkřídel\b]
+  pozn: Oddíl mušketýrů po boku pík, též křídlo jízdy či celého šiku.
+- id: krizovy-jezek
+  cs: křížový ježek
+  kategorie: opevneni
+  hledat: [křížov\w* ježk]
+  pozn: Kreuzhaspel – překážka z křížem prostrčených hrotitých kůlů (španělský jezdec) proti průlomu či útoku jízdy.
+- id: krok
+  cs: krok
+  kategorie: miry
+  hledat: [\bkrok(|y|ů|ech|ům)\b, '\bkrok(y|ů|em|u)?\b']
+  pozn: Passo – míra délky (benátský krok = 5 stop, asi 1,74 m); dostřely jsou udávány v krocích.
+- id: kropac
+  cs: kropáč
+  kategorie: zbrane
+  hledat: [kropáč]
+  nepouzivat: [řemdih, řemdihy]
+  pozn: Morgenstern – dřevcová palice s ostny, zbraň obránců valu.
+- id: kruh
+  cs: kruh
+  kategorie: pravo
+  hledat: [\bkruh]
+  pozn: Ring – shromáždění mužstva v kruhu, kde se čtou artikule, skládá přísaha, oznamují rozkazy a koná soud (zvl. právo dlouhých pík); obec v něm hlasuje zvednutím rukou.
+- id: kruzidlo
+  cs: kružidlo
+  kategorie: delostrelectvo
+  hledat: [\bkružidl]
+  pozn: Dělostřelecké odpichovadlo či měřické kružidlo k vyměřování ráže a síly stěn hlavně.
+- id: kruzitko
+  cs: kružítko
+  kategorie: mereni
+  hledat: [\bkružítk\w*]
+- id: kryta-cesta
+  cs: krytá cesta
+  kategorie: opevneni
+  hledat: [kryt\w* cest, \bkryt\w* cest\w*]
+  pozn: Bedeckter Weg – cesta po vnějším okraji příkopu, krytá vlastní nízkou předprsní a sklonem glacis.
+- id: kryty-most
+  cs: krytý most
+  kategorie: opevneni
+  hledat: [\bkryt\w* most\w*]
+- id: kukla
+  cs: potápěčská kukla
+  kategorie: zbrane
+  hledat: [\bkukl\w*]
+  pozn: Pappafico – kožená kukla se sklem a dýchací troubou na potápění (kniha III, kap. XXXVII).
+- id: kun
+  cs: kůň
+  kategorie: sluzba
+  hledat: ['\bkon[íěiů]?\b', \bkůň\b]
+  pozn: Jezdecký nebo soumařský a spřežní kůň; u Solmse běžná souhrnná jednotka počtu jízdních bojovníků i tažných potahů.
+- id: kurtina
+  cs: kurtina
+  kategorie: opevneni
+  hledat: [\bkurtin, \bkurtin\w*]
+  pozn: Courtine – úsek valu mezi dvěma baštami.
+- id: kvadrant
+  cs: kvadrant
+  kategorie: mereni
+  hledat: [\bkvadrant\w*, \bkvadrant]
+  pozn: Squadra – Tartagliův dělostřelecký úhloměr (kvadrant s olovnicí, 12 dílů = 90°), vkládaný do hlavně k nastavení elevace.
+- id: kvartyr
+  cs: kvartýr
+  kategorie: opevneni
+  hledat: ['\bkvartýr(?!mist|n)']
+  pozn: Úsek ležení nebo ubytování přidělený pluku či kompanii. Quartier znamená u Lavatera i vojenský obvod venkova a „Quartier geben“ = dát pardon.
+- id: kvartyrmistr
+  cs: kvartýrmistr
+  kategorie: sluzba
+  hledat: [kvartýrmist, kvartírmist]
+  nepouzivat: [ubytovatel, kvartýrmajstr]
+  pozn: Ubytovatel – jede s předvojem napřed, vyměřuje ležení a rozděluje ubytování (losamenty) jednotlivým praporcům.
+- id: kvintlik
+  cs: kvintlík
+  kategorie: miry
+  hledat: ['\bkvintl[íi]k']
+  pozn: Stará lékárnická a obchodní váhová jednotka rovná čtvrtině lotu (cca 3,7–4,4 g).
+- id: kyneta
+  cs: vodní příkopek
+  kategorie: opevneni
+  hledat: [vodní\w* příkop(ek|k)]
+  pozn: Úzký kanál ve dně suchého příkopu (kyneta).
+- id: kyros
+  cs: Kýros
+  kategorie: osoby
+  hledat: [\bkýr]
+  pozn: Kýros II. Veliký (vládl asi 559–530 př. n. l.), zakladatel perské říše a dobyvatel Babylónu.
+- id: kyrysnik
+  cs: kyrysník
+  kategorie: jednotky
+  hledat: [kyrysník, \bkyrysní\w*]
+  pozn: Těžký jezdec v plné zbroji (kyrysu); „poloviční“ kyrysník nosil lehčí zbroj.
+- id: lafeta
+  cs: lafeta
+  kategorie: delostrelectvo
+  hledat: [\blafet, \blafet\w*]
+  pozn: Dřevěné lože děla s koly, v němž dělo při střelbě leží; těžká děla se vezla bez lafety, hlaveň (Rohr) zvlášť na voze.
+- id: lance-spezzate
+  cs: lance spezzate
+  kategorie: jednotky
+  hledat: [\blance spezzate]
+  pozn: Doslova „zlomená kopí“ – vybraní vojáci bez stálého útvaru (často sesazení jezdci), osobní záloha velitele.
+- id: lancknecht
+  cs: lancknecht
+  kategorie: jednotky
+  hledat: ['lan[cd]s?knecht']
+  nepouzivat: [landsknecht]
+  pozn: Německý pěší žoldnéř 16. století, organizovaný v praporcích a plucích.
+- id: langobardi
+  cs: Langobardi
+  kategorie: mista
+  hledat: [langobard]
+  pozn: Germánský kmen, který v 6. století ovládl severní Itálii (Lombardii).
+- id: lavater
+  cs: Hans Conrad Lavater
+  kategorie: osoby
+  hledat: [lavater]
+  pozn: Curyšský hejtman a pevnostní stavitel (1609–1665), autor knihy.
+- id: lechler
+  cs: Johann Lechler
+  kategorie: osoby
+  hledat: [lechler]
+  pozn: Frankfurtský tiskař, vytiskl vydání z roku 1564.
+- id: lecka
+  cs: léčka
+  kategorie: sluzba
+  hledat: [\bzáloh\w*, \bléčk\w*]
+  pozn: Léčka – ukrytá přepadová záloha (IT imboscata, aguato).
+- id: ledek
+  cs: ledek
+  kategorie: delostrelectvo
+  hledat: [\bled(ek|ku|kem)\b, ledkař, \bledk\w*, \bledek\b]
+  pozn: Salpeter – hlavní složka střelného prachu vedle síry a uhlí; ledkaři (Salpetersieder) ho vyvařovali z ledkové hlíny.
+- id: lehengeld
+  cs: záloha na žold
+  kategorie: zold
+  hledat: [\bzáloh\w* na žold]
+  pozn: Peníze vyplacené předem jako půjčka na žold, odečítané při řádné výplatě.
+- id: lehka-jizda
+  cs: lehká jízda
+  kategorie: jednotky
+  hledat: [lehk\w* (jízd|jezd|kon|koň)]
+  pozn: Ringe Pferde – lehce ozbrojení jezdci k průzkumu, přepadům, plenění a pronásledování.
+- id: lehky-jezdec
+  cs: lehký jezdec
+  kategorie: jednotky
+  hledat: [\blehk\w* jezd\w*, \blehk\w* jízd\w*]
+- id: leno-dulni
+  cs: horní léno (Lehen)
+  kategorie: miry
+  hledat: ['\blén[aou]?\b']
+  pozn: 'Důlní délková míra pro úkolové zadávání ražby štol: před Saint-Dizier odpovídalo 1 léno 40 dílenským střevícům (7 sáhů).'
+- id: letze
+  cs: obranný úsek (Letze)
+  kategorie: opevneni
+  hledat: [obrann\w* úsek]
+  pozn: Letze – úsek hradby či obranné postavení, přidělené skupině obránců s velitelem a děly; v textu též „obranný úsek“. V alpské a švýcarské tradici též „zátaras“ či polní hrazení.
+- id: lezeni
+  cs: ležení
+  kategorie: opevneni
+  hledat: [ležen]
+  pozn: Polní tábor vojska; vyměřoval ho kvartýrmistr podle pokynů polního maršálka.
+- id: lhar
+  cs: lhář
+  kategorie: pravo
+  hledat: [\blhář\w*]
+- id: libra
+  cs: libra
+  kategorie: miry
+  hledat: [\blib(ra|er|ry|ru|rách)\b, \blib(ra|ry|er|ru|rou|rách|rám)\b]
+  pozn: Pfund – asi 0,5 kg (místně 0,47–0,56 kg).
+- id: lici-forma
+  cs: licí forma
+  kategorie: delostrelectvo
+  hledat: [\blicí\w* form]
+  pozn: Forma (kadlub) k odlévání koulí do pušek a děl.
+- id: limmat
+  cs: Limmat
+  kategorie: mista
+  hledat: [limmat]
+  pozn: Řeka protékající Curychem.
+- id: linie-hrdla
+  cs: linie hrdla
+  kategorie: opevneni
+  hledat: [lini\w* hrdla]
+  pozn: Prodloužení kurtiny od flanky k bodu hrdla (pozdější „poloviční hrdlo“).
+- id: liny-houf
+  cs: líný houf
+  kategorie: sluzba
+  hledat: [\blín\w* houf]
+  pozn: Pomalý, neozbrojený doprovod vojska (nemocní, ženy, děti), táhne s trénem.
+- id: lisa
+  cs: lísa
+  kategorie: opevneni
+  hledat: [\blís(a|y|ou|ami|ách|e)\b]
+  pozn: Pletená proutěná deska ke zpevnění bažinaté půdy nebo baterie.
+- id: listek
+  cs: lístek (zápis měření)
+  kategorie: mereni
+  hledat: [\blístk\w*, \blístek\b]
+  pozn: Polizzetta – lístek, kam se zapisují změřené úhly a vzdálenosti.
+- id: listina
+  cs: listina (zápis o souboji)
+  kategorie: pravo
+  hledat: [\blistin\w*]
+- id: litec-del
+  cs: litec děl
+  kategorie: delostrelectvo
+  hledat: [lit(ec|ci|ců)\w* děl]
+  pozn: 'Kovolitec specializovaný na odlévání bronzových (zvonovinových) děl ze slitiny mědi a cínu (u Solmse poměr 9 : 1).'
+- id: livonsko
+  cs: Livonsko (Ifflandt)
+  kategorie: mista
+  hledat: [\bLivonsk\w*]
+  pozn: Pobaltské panství Řádu německých rytířů (Livonského řádu), uváděné vedle Polska a Pruska v projektu protitureckého svazu.
+- id: lod
+  cs: loď
+  kategorie: zbrane
+- id: lodni-mistr
+  cs: lodní mistr
+  kategorie: velitele
+  hledat: [\blodní\w* mist]
+  pozn: Velitel lodi; s hejtmanem trestá rouhání a rvačky na palubě.
+- id: lodni-rad
+  cs: lodní řád
+  kategorie: pravo
+  hledat: [\blodní\w* řád]
+  pozn: Řád pro válečníky přepravované na lodích (Druhý díl).
+- id: loket
+  cs: loket
+  kategorie: miry
+  hledat: [\blok(et|te|tů|tech|tům|ty)\b, \blokt\w*]
+  pozn: Braccio – italský loket (v Benátkách asi 64–68 cm); Tartaglia jím měří vzdálenosti i rozměry děl.
+- id: losament
+  cs: ubytování
+  kategorie: opevneni
+  hledat: [ubytován, losament]
+  pozn: Losament – přidělené místo k ubytování (stan, chalupa) v ležení nebo městě.
+- id: lot
+  cs: lot
+  kategorie: miry
+  hledat: [\blot(ů|y|u|em)\b]
+  pozn: 1/32 libry, asi 15 g; čtvrt libry (Vierling) = 8 lotů.
+- id: lukas
+  cs: evangelista Lukáš
+  kategorie: osoby
+  hledat: [lukáš]
+  pozn: Autor třetího evangelia a Skutků apoštolů.
+- id: lzice
+  cs: lžíce (nabíjecí)
+  kategorie: delostrelectvo
+  hledat: [\blžíc\w*]
+  pozn: Měděná lžíce na dlouhé násadě, kterou se do děla vkládá prach.
+- id: magnetovec
+  cs: magnetovec
+  kategorie: mereni
+  hledat: [\bmagnetovc\w*, \bmagnetovec\b]
+- id: marcel
+  cs: marcel
+  kategorie: miry
+  hledat: [marcel]
+  pozn: Benátská stříbrná mince (marcello), ražená od 70. let 15. století.
+- id: marcello
+  cs: marcello (mince)
+  kategorie: miry
+  hledat: [\bmarcell\w*]
+  pozn: Benátská stříbrná mince (10 soldů).
+- id: marius
+  cs: Marius
+  kategorie: osoby
+  hledat: [\bmari(us|ovi)\b]
+  pozn: Gaius Marius (157–86 př. n. l.), římský vojevůdce, vítěz nad Jugurthou.
+- id: markdorf
+  cs: Markdorf
+  kategorie: mista
+  hledat: [markdorf]
+  pozn: Město nedaleko Meersburgu u Bodamského jezera.
+- id: markytan
+  cs: markytán
+  kategorie: zold
+  hledat: [markytán]
+  pozn: Vojenský obchodník a šenkýř, který doprovází vojsko v poli a v ležení prodává potraviny a nápoje pod dohledem profouse.
+- id: marolois
+  cs: Samuel Marolois
+  kategorie: osoby
+  hledat: [marolois]
+  pozn: Nizozemský matematik (asi 1572 – před 1627), autor příručky Fortification ou architecture militaire (1615); Lavater (s. 6) cituje jeho hvězdicové šance.
+- id: matrace
+  cs: tlumicí matrace
+  kategorie: delostrelectvo
+  hledat: [tlumic\w* matrac]
+  pozn: Silná provazem prošívaná podložka kladená pod těžký moždíř na kamenitém podkladu k zachycení zpětného rázu.
+- id: matros
+  cs: matros
+  kategorie: delostrelectvo
+  hledat: [matros]
+  pozn: Lodník při dělostřelectvu („Schiff- oder Botsgesellen“), obsluhuje lodní most.
+- id: maxmilian-i
+  cs: Maxmilián I.
+  kategorie: osoby
+  hledat: [maxmili, maximili]
+  pozn: Císař Maxmilián I. (1459–1519), „otec lancknechtů“.
+- id: maz
+  cs: máz
+  kategorie: miry
+  hledat: [\bmáz]
+  pozn: Maß – míra na víno; podle výpočtu v textu 10 mázů = 1 imi.
+- id: mech
+  cs: měch
+  kategorie: opevneni
+  hledat: [\bměch\w*]
+- id: medirytina
+  cs: mědirytina
+  kategorie: zbrane
+  hledat: [\bmědirytin]
+  pozn: Tabule s mědirytinami připojené ke knize; v edici jsou to strany tab-01 až tab-12 a odkazy na ně v textu jsou proklikem na příslušnou tabuli.
+- id: meersburg
+  cs: Meersburg
+  kategorie: mista
+  hledat: [meersburg]
+  pozn: Město na severním břehu Bodamského jezera.
+- id: memnon
+  cs: Memnón z Rhodu
+  kategorie: osoby
+  hledat: [memnón]
+  pozn: Řecký vojevůdce ve službách perského krále Dareia III., protivník Alexandra Velikého.
+- id: merice
+  cs: měřice
+  kategorie: miry
+  pozn: 'Menší dutá obilná míra (Metzen): osmina achtelu (~20,5 libry žita) nebo dvanáctina korce/šeflu (12 liber ovsa).'
+- id: meritko
+  cs: měřítko
+  kategorie: mereni
+  hledat: [\bměřítk\w*]
+- id: merlon
+  cs: merlon (zub cimbuří)
+  kategorie: opevneni
+  hledat: [\bmerlon\w*]
+- id: mesto
+  cs: město
+  kategorie: opevneni
+- id: metellus
+  cs: Metellus Pius
+  kategorie: osoby
+  hledat: [metell]
+  pozn: Quintus Caecilius Metellus Pius, římský vojevůdce ve válce se Sertoriem.
+- id: mety
+  cs: Méty (Metz)
+  kategorie: mista
+  hledat: ['\bM[eé]t[yách]?\b']
+  pozn: Lotrinská pevnost obléhaná Karlem V. v letech 1552–1553, kde Solms opět uplatnil svá důlní a podkopová pravidla.
+- id: meyer
+  cs: Meyer
+  kategorie: osoby
+  hledat: [\bmeyer]
+  pozn: Curyšský kovář, zhotovitel šroubovaného železného děla; blíže neurčen.
+- id: mile
+  cs: míle
+  kategorie: miry
+  hledat: [\bmíl(e|í|ích|i)\b, \bmíl(e|í|ích|ím)\b]
+  pozn: Německá míle, asi 7–7,5 km.
+- id: mina
+  cs: mina
+  kategorie: opevneni
+  hledat: [\bmin(a|y|u|ou|ami|ách)\b, \bpodkop\w*]
+  pozn: Mine – podzemní chodba pod hradbu naplněná prachem k jejímu vyhození do vzduchu.
+- id: miner
+  cs: minér
+  kategorie: opevneni
+  hledat: [\bminér]
+  pozn: Mistr podkopávání, který zakládá miny.
+- id: minos
+  cs: Mínós
+  kategorie: osoby
+  hledat: [mínó]
+  pozn: Bájný král Kréty sídlící v Knóssu, proslulý zákonodárce.
+- id: minuta
+  cs: minuta (úhlová)
+  kategorie: mereni
+  hledat: [\bminut\w*]
+- id: mir
+  cs: mír
+  kategorie: pravo
+  hledat: [\bmír\b, \bmírem\b, \bk míru\b]
+  pozn: Mezi svářícími se knechty vyhlášený mír; kdo ho po trojí výzvě nepřijal nebo porušil, byl přísně trestán.
+- id: miridlo
+  cs: mířidlo
+  kategorie: delostrelectvo
+  hledat: [\bmířidl\w*]
+- id: mirka
+  cs: mírka
+  kategorie: miry
+  hledat: [\bmír(ka|ky|ce|ek|kou|ku|kách|kám)\b]
+  pozn: Simri – osmina korce (asi 22 l); dělí se na 4 čtvrtky.
+- id: mistodrzici
+  cs: místodržící
+  kategorie: velitele
+  hledat: [místodržíc]
+  pozn: Statthalter – v bernské správě zástupce městského či zemského úřadu (zemského fojta či šultyse).
+- id: mistr-lodniho-mostu
+  cs: mistr lodního mostu
+  kategorie: velitele
+  hledat: [mistr\w* lodního mostu]
+  pozn: Důstojník podřízený zbrojmistrovi, který spravuje vozy s lodními čluny a stavbu pontonových mostů přes vodní toky.
+- id: mistr-vozove-hradby
+  cs: mistr vozové hradby
+  kategorie: opevneni
+  hledat: [mistr\w* vozov\w* hradb]
+  pozn: Velitel vozové hradby, který řídí rozestavění a šik vozů k obraně ležení i na pochodu (vedle obecného vozmistra – Wagenmeister).
+- id: mistrovsky-kus
+  cs: mistrovský kus
+  kategorie: delostrelectvo
+  hledat: [mistrovsk\w* kus]
+  pozn: Meisterstück – zkušební výrobek, jímž řemeslník (kolář, kovář, slévač) prokazuje své mistrovství při přijetí do služby u dělostřelectva.
+- id: mojzis
+  cs: Mojžíš
+  kategorie: osoby
+  hledat: [mojžíš]
+  pozn: Vůdce Izraelitů při odchodu z Egypta a zákonodárce.
+- id: montbeliard
+  cs: Montbéliard
+  kategorie: mista
+  hledat: [montbéliard, mömpelgart]
+- id: moskvane
+  cs: Moskevsko / Moskvané (Musca)
+  kategorie: mista
+  hledat: [\bMoskv\w*]
+  pozn: Moskevské velkoknížectví (carství Ivana IV.), s nímž Solms uvažuje jako s potenciálním spojencem křesťanstva proti Osmanské říši.
+- id: most
+  cs: most
+  kategorie: opevneni
+  hledat: [\bmost(|u|em|y|ů|ech|ům)\b, '\bmost[ůuy]?\b']
+  pozn: Most přes řeku či pevnostní příkop; v německých dělostřeleckých příručkách 16. stol. (Brücke) také rozebíratelná dřevěná ložná podlaha pod děla v baště či baterii.
+- id: mozdir
+  cs: moždíř
+  kategorie: delostrelectvo
+  hledat: ['(?<!h)moždíř', \bmoždíř\w*]
+  pozn: Krátké dělo s velkou ráží pro střelbu vrchem (kameny, ohnivé koule) přes hradby. Mörschel (hmoždíř) je naproti tomu nádoba na drcení.
+- id: mudrcovska-hlina
+  cs: mudrcovská hlína
+  kategorie: delostrelectvo
+  hledat: [\bmudrcovsk\w* hlín\w*]
+  pozn: Lutum sapientiae – alchymistická jílová směs k utěsnění nádob.
+- id: munice
+  cs: munice
+  kategorie: delostrelectvo
+  hledat: [munic]
+- id: munster
+  cs: Sebastian Münster
+  kategorie: osoby
+  hledat: [münster]
+  pozn: Sebastian Münster (1488–1552), německý kosmograf a hebraista, autor Kosmografie (1544).
+- id: musketa
+  cs: mušketa
+  kategorie: zbrane
+  hledat: ['\bmušket(a|y|u|ou|ami|ách)?\b']
+  pozn: Musquete – těžká doutnáková puška 17. století, při střelbě opřená o vidlici (Gabel).
+- id: musketyr
+  cs: mušketýr
+  kategorie: jednotky
+  hledat: [mušketýr]
+- id: na-smrt
+  cs: na smrt (do posledního)
+  kategorie: pravo
+  hledat: [\bna smrt\b]
+  pozn: A tutta oltranza – souboj, který končí až smrtí nebo vzdáním jednoho z bojovníků.
+- id: nabijak
+  cs: nabiják
+  kategorie: zbrane
+  hledat: ['\bnabijá[kc]', \bnabiják\w*, \bpěch\w*]
+  pozn: Dřevěná tyč s hlavicí k zasouvání a utlačování prachu a ucpávky v hlavni děla.
+- id: nabijeci-lopatka
+  cs: nabíjecí lopatka
+  kategorie: delostrelectvo
+  hledat: [nabíjecí\w* (lopat|lžíc)]
+  pozn: Lopatka (lžíce) na dlouhé násadě, kterou se do hlavně děla vpravoval volně sypaný prach.
+- id: nacelnik-delostrelcu
+  cs: náčelník dělostřelců
+  kategorie: velitele
+  hledat: [\bnáčelník\w* dělostřelc\w*]
+- id: najemne-za-stanoviste
+  cs: nájemné za stanoviště
+  kategorie: zold
+  pozn: Týdenní poplatek markytánů profousovi za přidělené tržištní místo v ležení (Bestandgeld).
+- id: nakrcnik
+  cs: nákrčník
+  kategorie: zbrane
+  hledat: [nákrčník, \bnákrční\w*]
+  pozn: Ringkragen – kovový límec, odznak důstojníka.
+- id: nakupci
+  cs: nákupčí
+  kategorie: zold
+  hledat: [nákupčí]
+  pozn: Spenditor – hospodář a nákupčí ve velitelově domácnosti (z lat. dispensator).
+- id: nalez
+  cs: nález
+  kategorie: pravo
+  hledat: [\bnález\w*]
+  pozn: Výrok přísedícího, co je právem.
+- id: nalezce-prava
+  cs: nálezce práva
+  kategorie: pravo
+  hledat: [nálezc\w* práv]
+  pozn: Rechtsprecher – přísedící, který „nalézá“ (vyslovuje) právo, tj. navrhuje rozsudek.
+- id: nareceni
+  cs: nařčení (hanba)
+  kategorie: pravo
+  hledat: [\bnařčen\w*]
+- id: narovnani
+  cs: narovnání
+  kategorie: pravo
+  hledat: [\bnarovnán\w*]
+  pozn: Smírné urovnání sporu (Mittel).
+- id: nasep
+  cs: násep
+  kategorie: opevneni
+  hledat: [\bnásp\w*, \bnásep\b]
+  pozn: Argine – hliněný násep (val) před příkopem nebo za ním.
+- id: nasilny-pohyb
+  cs: násilný pohyb
+  kategorie: mereni
+  hledat: [\bnásiln\w* pohyb\w*]
+  pozn: 'Pojem aristotelské fyziky: pohyb vnucený tělesu zvenčí (výstřelem), na rozdíl od přirozeného pohybu (pádu k zemi).'
+- id: naslapny-jezek
+  cs: nášlapný ježek
+  kategorie: opevneni
+  hledat: [nášlapn\w* (jež|želez), chromící\w* želez, ochromovac\w* želez]
+  pozn: Čtyřhrotá železná překážka (jeden hrot vždy trčí vzhůru), hází se do příkopu a průlomu proti pěším i koním. Odlišit od šiku „ježek“ (Igel).
+- id: navijak
+  cs: naviják a klika
+  kategorie: delostrelectvo
+  hledat: [\bnaviják, křížov\w* klik]
+  pozn: Navíjecí buben nebo křížová ruční klika na hřídeli zvedacího stroje (Solms místo krátkých klik doporučuje dlouhé sochory).
+- id: nedobytny
+  cs: nedobytný
+  kategorie: opevneni
+  hledat: [\bnedobytn\w*]
+- id: nejvyssi-hejtman
+  cs: nejvyšší hejtman
+  kategorie: velitele
+  hledat: [nejvyšš\w* hejtman]
+  pozn: Öberster Hauptmann – u Otta nejvyšší velitel posádky či vojska (předobraz Fronspergerova nejvyššího polního hejtmana).
+- id: nejvyssi-hejtmanstvi
+  cs: nejvyšší hejtmanství
+  kategorie: velitele
+  hledat: [\bnejvyšší\w* hejtmanstv\w*]
+  pozn: Úřad nejvyššího hejtmana (velitele celého vojska).
+- id: nejvyssi-polni-hejtman
+  cs: nejvyšší polní hejtman
+  kategorie: velitele
+  hledat: [nejvyšší\w* poln\w* hejtman, generál\w* poln\w* (kapitán|hejtman), generáln\w* velitel, nejvyšš\w* hejtman]
+  nepouzivat: [generální polní kapitán, generální polní hejtman, generální velitel, vrchní velitel]
+  pozn: Vrchní velitel celého vojska (General Oberst), kterého jmenuje válečný pán, nevede-li vojsko sám. Podléhají mu všechny tři „pluky“ – jízda, pěchota i dělostřelectvo.
+- id: nejvyssi-porucik
+  cs: nejvyšší poručík
+  kategorie: velitele
+  pozn: Vrchní zástupce válečného pána nebo nejvyššího polního hejtmana (Oberster Leutenant).
+- id: nejvyssi-vachmistr
+  cs: nejvyšší vachmistr
+  kategorie: velitele
+  hledat: [nejvyšš\w* vachmist, 'seržant\s?-?major', \bmajor]
+  nepouzivat: [vyšší strážmistr]
+  pozn: 'Major pevnosti či pluku: rozděluje stráže, vydává večer heslo a rozkaz, zamyká a odmyká brány a drží klíče. V textu většinou „major“, místy „seržant major“.'
+- id: nejvyssi-velitel-jizdy
+  cs: plukovník jízdy
+  kategorie: velitele
+  pozn: Oberster vber die Reutter – samostatný velitel celé jízdy v poli, podřízený přímo válečnému pánovi; v edici jednotně „plukovník (nade vší jízdou)“.
+- id: neoptolemos
+  cs: Neoptolemos
+  kategorie: osoby
+  hledat: [neoptolem]
+  pozn: Makedonský vojevůdce, spojenec Kratera, padl v souboji s Eumenem (321 př. n. l.).
+- id: nevestky-a-chlapci
+  cs: nevěstky a pacholci
+  kategorie: sluzba
+  pozn: Táborová čeleď, ženy a chlapci provázející trén pod dohledem šikovatele trénu (Hurenweibel).
+- id: ninos
+  cs: Ninos
+  kategorie: osoby
+  hledat: [\bninos]
+  pozn: Bájný zakladatel asyrské říše a Ninive.
+- id: nizsi-sikovatele
+  cs: nižší šikovatelé
+  kategorie: velitele
+  pozn: Podřízení praporeční šikovatelé (Weibels Weibel) volení mužstvem po dvou pod každý praporec a nižší velitelé.
+- id: norove
+  cs: Norové
+  kategorie: mista
+  pozn: Severské vojsko z Norska (v Solmsově výčtu národů pod těžkou jízdou či pěchotou).
+- id: numa
+  cs: Numa Pompilius
+  kategorie: osoby
+  hledat: [\bnuma\b]
+  pozn: Bájný druhý římský král a zakladatel římských náboženských zřízení; rady prý dostával od nymfy Egerie.
+- id: nuzky
+  cs: nůžky (šik)
+  kategorie: jednotky
+  hledat: [\bnůžk\w*]
+  pozn: Šik ve tvaru rozevřeného V, který přijímá nepřátelský klín.
+- id: obchuzka
+  cs: obchůzka
+  kategorie: sluzba
+  hledat: [obchůzk, obchůzkov, \bobchůz\w*, \bvrchní\w* stráž\w*, \bobchůz]
+  pozn: Sopra guardia – obchůzka, která kontroluje stráže a ptá se jich na heslo.
+- id: obchuzkova-cesta
+  cs: obchůzková cesta
+  kategorie: opevneni
+  hledat: [obchůzkov\w* cest, obchozí\w* cest]
+  pozn: Cesta na rozšířené bermě za zdí na vnější hraně; se zemní předprsní tvoří dolní val.
+- id: obec
+  cs: obec
+  kategorie: jednotky
+  hledat: [\bobec\b, \bobce\b, obecn\w* shromáž]
+  pozn: Gemeine – celé mužstvo praporce či pluku jako samosprávné společenství, které se schází v kruhu.
+- id: obecni-sikovatel
+  cs: obecní šikovatel
+  kategorie: velitele
+  hledat: [obecn\w* šikovatel]
+  pozn: Volený zástupce obce (mužstva) praporce, který přednáší jejich stížnosti a požadavky hejtmanovi.
+- id: obleheni
+  cs: obléhání
+  kategorie: opevneni
+  hledat: [\bobléh\w*, \bostřelov\w*]
+- id: obloukovy-vystrel
+  cs: obloukový výstřel
+  kategorie: delostrelectvo
+  hledat: [obloukov\w* výstřel]
+  pozn: Střelba pod zvýšeným náměrem na větší vzdálenost po balistickém oblouku.
+- id: obourucni-mec
+  cs: obouruční meč
+  kategorie: zbrane
+  hledat: [obouruční\w* meč]
+- id: obranna-linie
+  cs: obranná linie
+  kategorie: opevneni
+  hledat: [obrann\w* lini, střeleck\w* lini]
+  pozn: Streychlinie – linie palby z flanky podél čela sousední bašty. Lavater rozlišuje velkou (stálou) linii od styku kurtiny a flanky ke špici protější bašty, nejvýš 60 prutů = dostřel muškety, a malou linii jako prodloužení čela k zadní obraně.
+- id: obranny-uhel
+  cs: obranný úhel
+  kategorie: opevneni
+  hledat: [obrann\w* úh]
+  pozn: Velký obranný úhel svírají prodloužená čela dvou bašt proti středu kurtiny; malý obranný úhel svírá kurtina s obrannou linií.
+- id: obruc
+  cs: obruč (buzoly)
+  kategorie: mereni
+  hledat: [\bobruč\w*]
+- id: obvineni-ze-lzi
+  cs: obvinění ze lži
+  kategorie: pravo
+  hledat: [\bobviněn\w* ze lži, \blháš\b]
+  pozn: Mentita – výrok „lžeš“, nejtěžší urážka, která zakládá povinnost souboje.
+- id: obvodni-hejtman
+  cs: obvodní hejtman
+  kategorie: velitele
+  hledat: [obvodn\w* hejtman, kvartýrn\w* hejtman, čtvrťov\w* hejtman]
+  pozn: Velitel domobrany jednoho vojenského obvodu (Quartier) curyšského venkova.
+- id: obvodova-hradba
+  cs: obvodová hradba
+  kategorie: opevneni
+  hledat: [obvodov\w* hradb]
+  pozn: Hlavní hradební okruh města.
+- id: obzalovany
+  cs: obžalovaný
+  kategorie: pravo
+  hledat: [\bobžalovan\w*]
+  pozn: Strana, která se má hájit.
+- id: ochoz-valu
+  cs: ochoz valu
+  kategorie: opevneni
+  hledat: [ochoz]
+  pozn: Horní plocha valu za předprsní (terreplein), kde stojí vojáci a děla; 20–30 stop.
+- id: ochranna-brana
+  cs: ochranná brána
+  kategorie: opevneni
+  hledat: [ochrann\w* brán]
+  pozn: Předsunutá opevněná brána na vnějším okraji příkopu (s. 8–9).
+- id: ochranny-list
+  cs: ochranný list
+  kategorie: pravo
+  hledat: [ochrann\w* list]
+  pozn: Salva guardia – ochranný list chránící osobu, obec či statek před drancováním a ubytováním vojska.
+- id: odchodne
+  cs: odchodné
+  kategorie: zold
+  hledat: [odchodn]
+  pozn: Částka vyplácená při propuštění ze služby, zvl. před uplynutím smluvené doby.
+- id: oddil
+  cs: oddíl
+  kategorie: jednotky
+  hledat: [\boddíl]
+  pozn: Trouppe – oddíl vojska libovolné velikosti; Trüpplein = menší houfek.
+- id: odmerka-naloze
+  cs: odměrka nálože
+  kategorie: zbrane
+  hledat: [odměrk\w* nálož]
+  pozn: Dřevěná či plechová odměrka s jednou dávkou střelného prachu zavěšená na bandalíru mušketýra (lidově zvaná „apoštol“).
+- id: odmocnina
+  cs: odmocnina
+  kategorie: mereni
+  hledat: [\bodmocnin\w*]
+- id: odpurce
+  cs: odpůrce
+  kategorie: pravo
+  hledat: [\bodpůrc\w*, \bodpůrce\b]
+  pozn: Protistrana ve sporu před soudem.
+- id: odstrelovani
+  cs: odstřelování (vyhození do povětří)
+  kategorie: opevneni
+  hledat: [\bodstřel\w*]
+  pozn: Rozmetání podkopaného zdiva či valů pomocí soudků a pytlů se střelným prachem utěsněných dřevěnými klíny.
+- id: odstup
+  cs: odstup
+  kategorie: jednotky
+  pozn: Distanz – vzdálenost mezi řadami a členy šiku při pochodu, cvičení a v boji.
+- id: ohniva-kocka
+  cs: ohnivá kočka
+  kategorie: delostrelectvo
+  hledat: [ohniv\w* kočk]
+  pozn: Létající zápalná raketa či běhoun klouzající po napnutém drátu nebo vrhaný ručně na cíl.
+- id: ohniva-koule
+  cs: ohnivá koule
+  kategorie: delostrelectvo
+  hledat: [ohniv\w* koul, \bohniv\w* koul\w*]
+- id: ohniva-trouba
+  cs: ohnivá trouba
+  kategorie: delostrelectvo
+  hledat: [\bohniv\w* troub\w*]
+  pozn: Tromba de fuoco – dřevěná trouba plněná zápalnou směsí na tyči, chrlící oheň na nepřítele (úvodní „tři kapitoly o ohni“).
+- id: ohnivy-hrnec
+  cs: ohnivý hrnec
+  kategorie: delostrelectvo
+  hledat: [\bhrn(ec|ce|ců|ečk)\w*]
+  pozn: Pignatta – hliněný hrnec se zápalnou směsí, který se hází na nepřítele.
+- id: ohnivy-mozdir
+  cs: ohnivý moždíř
+  kategorie: delostrelectvo
+  hledat: [ohniv\w* moždíř, ohňov\w* děl]
+  pozn: Feuerbüchse – krátké dělo velké ráže k vrhání ohnivých koulí a zápalných prostředků; v textu odlišeno od moždíře (Böller), na 013r nazváno „ohňové dělo“.
+- id: ohnivy-stit
+  cs: ohnivý štít
+  kategorie: delostrelectvo
+  hledat: [\bohniv\w* štít\w*]
+  pozn: Rotella – kulatý štít obložený zápalnou směsí, kterým se odráží útok na hradbách.
+- id: ohnostroj
+  cs: ohňostroj
+  kategorie: delostrelectvo
+  hledat: [ohňostroj]
+  pozn: Zápalné a výbušné prostředky pro válku (ohnivé koule, zápalné věnce, granáty), jejich výroba a vrhání – nikoli zábavní ohňostroj.
+- id: ohnostrojna-zbran
+  cs: ohňostrojná zbraň
+  kategorie: delostrelectvo
+  hledat: [\bohňostroj\w*, \bohniv\w* zbra\w*]
+  pozn: Artificio de fuoco – zápalný prostředek (trouba, hrnec, koule), nikoli zábavní ohňostroj.
+- id: ohnostrujce
+  cs: ohňostrůjce
+  kategorie: delostrelectvo
+  hledat: [ohňostrůjc]
+  pozn: Zhotovuje a obsluhuje válečný ohňostroj (zápalné a výbušné prostředky).
+- id: ohrloffel
+  cs: ušaté kopí
+  kategorie: zbrane
+  hledat: [ušat\w* kop]
+  pozn: Böhmischer Ohrlöffel – krátké kopí s postranními křidélky („české ušaté kopí“).
+- id: okovy
+  cs: okovy
+  kategorie: pravo
+  hledat: [\bokov\w*]
+- id: olovene-delo
+  cs: olověné dělo
+  kategorie: delostrelectvo
+  hledat: [olověn\w* děl]
+  pozn: Speciální či pokusná hlaveň z olova zmiňovaná v pyrotechnických receptech.
+- id: olovnice
+  cs: olovnice
+  kategorie: mereni
+  hledat: [\bolovnic\w*]
+- id: operny-pilir
+  cs: opěrný pilíř
+  kategorie: opevneni
+  hledat: [\bopěrn\w* pilíř\w*]
+  pozn: Contraforte – zděný pilíř za hradbou, který drží val (terrapieno).
+- id: opevneni
+  cs: opevnění
+  kategorie: opevneni
+  hledat: [\bopevněn\w*]
+- id: oranzsky
+  cs: princ Oranžský
+  kategorie: osoby
+  hledat: [\bknížete\b]
+  pozn: Narážka „Arbeit für den Printzen“ (s. 124) na nizozemské obléhací umění oranžských princů (Mořic, Frederik Jindřich).
+- id: ort
+  cs: ort
+  kategorie: miry
+  pozn: Ort – čtvrtina (zlatého, lotu ap.); v Ottových součtech „1 ort“ = čtvrt zlatého.
+- id: osobni-lekar
+  cs: osobní lékař
+  kategorie: velitele
+  pozn: Osobní lékař v družině válečného pána nebo plukovníka.
+- id: otocny-kotouc
+  cs: otočný kotouč
+  kategorie: delostrelectvo
+  hledat: [otočn\w* kotouč]
+  pozn: Dřevěný či okovaný otočný prvek v zápřeži vozů a lafet umožňující snadné zatáčení.
+- id: pacholek
+  cs: pachole
+  kategorie: jednotky
+  hledat: [pachol]
+  pozn: Chlapec (Junge) ve službě vojáka nebo důstojníka; pro něj se počítal zvláštní žold nebo podíl.
+- id: padaci-mriz
+  cs: padací mříž
+  kategorie: opevneni
+  hledat: [padac\w* mříž]
+- id: palec
+  cs: palec
+  kategorie: miry
+  hledat: [\bpal(ec|ce|ců|cích|cem|ci)\b]
+  pozn: 1/12 stopy, asi 2,5 cm.
+- id: palenka
+  cs: pálenka
+  kategorie: delostrelectvo
+  hledat: [\bpálenk\w*]
+- id: palisada
+  cs: palisáda
+  kategorie: opevneni
+  hledat: [\bpalisád]
+  pozn: Palisade – řada zahrocených kůlů zaražených do země jako překážka.
+- id: pancerove-rukavy
+  cs: pancéřové rukávy
+  kategorie: zbrane
+  hledat: [\bpancéřov\w* rukáv]
+  pozn: Kroužkové rukávy.
+- id: panvicka
+  cs: pánvička
+  kategorie: zbrane
+  hledat: [pánvič]
+  pozn: Pfanne – miska u zámku muškety, na niž se sype zápalný prach (Zündpulver) a chrání se otočnou krytkou.
+- id: papirius
+  cs: Papirius Cursor
+  kategorie: osoby
+  hledat: [papiri]
+  pozn: Lucius Papirius Cursor, římský vojevůdce 4. stol. př. n. l., proslulý rychlostí.
+- id: parade
+  cs: paráda
+  kategorie: sluzba
+  hledat: [\bparád(a|y|ě|u|ou)\b, seřadišt]
+  pozn: Večerní nástup posádky na seřadišti, kde se rozděluje stráž a vydává heslo a rozkaz.
+- id: partyzana
+  cs: partyzána
+  kategorie: zbrane
+  hledat: [partyzán]
+  pozn: Dřevcová zbraň s širokým hrotem, odznak poručíka.
+- id: passavolante
+  cs: passavolante
+  kategorie: delostrelectvo
+  hledat: [\bpassavolant\w*]
+  pozn: Passavolante – dlouhé lehké dělo na daleké střely.
+- id: patrola
+  cs: patrola
+  kategorie: sluzba
+  hledat: [patrol]
+  pozn: Obchůzka pěších i jízdních oddílů ulicemi města.
+- id: paveza
+  cs: pavéza
+  kategorie: zbrane
+  hledat: [pavéz]
+  pozn: Velký štít; v 16. století už zastaralý, v posádce sloužil ke krytí při hašení.
+- id: pazba
+  cs: pažba
+  kategorie: zbrane
+  hledat: [\bpažb, podpažb]
+  pozn: Dřevěná pažba muškety, v níž je uložena hlaveň a zámek; „Anschlag“ = konec (opěrka) pažby přikládaný k rameni či boku.
+- id: pecet
+  cs: sekretní pečeť
+  kategorie: pravo
+  hledat: [\bsekretní\w* pečet\w*]
+  pozn: Menší (tajná) pečeť panovníka.
+- id: pechota
+  cs: pěchota
+  kategorie: jednotky
+  hledat: [pěchot, pěší, \bpěchot\w*, \bpěš(í|ích|ím)\b]
+- id: peronne
+  cs: Péronne (Perona)
+  kategorie: mista
+  hledat: [Péronne]
+  pozn: Pevnostní město v Pikardii neúspěšně obléhané císařským vojskem roku 1536, kde Solms řídil podkopávání zdi a věže.
+- id: perseus
+  cs: Perseus Makedonský
+  kategorie: osoby
+  hledat: [\bperse(us|a|ovi)\b]
+  pozn: Poslední makedonský král (vládl 179–168 př. n. l.), poražený Římany u Pydny.
+- id: pest
+  cs: Pešť
+  kategorie: mista
+  hledat: [\bpešť, \bpešti]
+  pozn: Město na levém břehu Dunaje naproti Budínu (dnes součást Budapešti).
+- id: petardyr
+  cs: petardýr
+  kategorie: delostrelectvo
+  hledat: [petardýr]
+  pozn: Voják, který zakládá petardy k vyražení bran.
+- id: pevnost
+  cs: pevnost
+  kategorie: opevneni
+  hledat: [\bpevnost]
+  pozn: Vestung – opevněné místo obehnané valy, příkopy a baštami; Lavater rozlišuje pravidelné (stejné strany a úhly) a nepravidelné.
+- id: pice
+  cs: píce
+  kategorie: zold
+  hledat: [\bpíc(e|i|í)\b]
+  pozn: Krmivo (seno, oves, tráva) pro jezdecké i tažné koně vojska.
+- id: pid
+  cs: píď
+  kategorie: miry
+  hledat: [\bpí(ď|dě|dí|dích)\b, \bpíd(|i|ě|í|ích)\b, \bpíď\b]
+  pozn: Rozpětí ruky, asi 20–23 cm.
+- id: pika
+  cs: píka
+  kategorie: zbrane
+  hledat: [\bpík, '\bpík(a|y|u|ou|ami|ách)?\b']
+  pozn: Spieß (Langspieß) – asi 5 m dlouhá píka (dlouhé kopí), hlavní zbraň lancknechtského šiku.
+- id: pikenyr
+  cs: pikenýr
+  kategorie: jednotky
+  hledat: [pikenýr, \bpikenýr\w*, \bpík\w*]
+  pozn: Lavater pikenýra ztotožňuje s dvojžoldnéřem.
+- id: pila
+  cs: pila (šik)
+  kategorie: jednotky
+  pozn: Šik se zubatým čelem.
+- id: pionyr
+  cs: pionýr
+  kategorie: delostrelectvo
+  hledat: [pionýr]
+  pozn: Pracovník (lopatář) při dělostřelectvu pro úpravu cest, mostů a zákopů; odlišit od šancíře.
+- id: pisar
+  cs: písař
+  kategorie: velitele
+  hledat: [písař]
+- id: platce-zoldu
+  cs: plátce žoldu
+  kategorie: zold
+  hledat: [plátc\w* žold]
+  pozn: Vrchnost, která vojsko najímá a platí; prakticky válečný pán.
+- id: plechova-nadoba
+  cs: plechová nádoba na prach
+  kategorie: delostrelectvo
+  hledat: [plechov\w* nádob]
+  pozn: Měděná odměrná nádoba na střelný prach (po 1–10 librách) k přesnému plnění nabíjecí lopatky bez rozsypání.
+- id: plocha-basta
+  cs: plochá bašta
+  kategorie: opevneni
+  hledat: [ploch\w* bašt, \bploch\w* bašt\w*]
+  pozn: Bašta na přímé linii, uprostřed dlouhé kurtiny.
+- id: plosina
+  cs: plošina (dělová)
+  kategorie: opevneni
+  hledat: [\bplošin\w*]
+  pozn: Piazza – dělové stanoviště na baště nebo kavalíru.
+- id: plovaci-pas
+  cs: plovací pás
+  kategorie: zbrane
+  hledat: [\bplovac\w* pás\w*]
+- id: pluk
+  cs: pluk
+  kategorie: jednotky
+  hledat: [\bpluk]
+  pozn: 'Regiment – jednak útvar o více praporcích pod plukovníkem, jednak „vláda, správa, zřízení, kázeň“ (tak v titulu knihy a často v 1. knize Solmse: „Regiment halten“ = udržovat kázeň); Fronsperger dělí vojsko na tři „regimenty“ – jízdu, pěchotu a dělostřelectvo.'
+- id: plukovni-delko
+  cs: plukovní dělko
+  kategorie: delostrelectvo
+  hledat: [plukovn\w* děl]
+  pozn: Lehké polní dělo přidělené pluku a tažené koňmi (s. 106–111).
+- id: plukovnik
+  cs: plukovník
+  kategorie: velitele
+  hledat: ['plukovní[kc]', \bplukovní\w*]
+  pozn: 'Velitel pluku (Regiment) – v dobové češtině též „obrist“. Samostatné Oberst / Oberster / Obersten se v této edici překládá vždy „plukovník“, i tam, kde Solms míní vrchního velitele celého vojska (Oberster vber alle Reutter = plukovník nade vší jízdou). Složeniny jako Oberster Feldhauptman (nejvyšší polní hejtman) nebo Oberster Zeugmeister (nejvyšší zbrojmistr) mají vlastní hesla. Výjimka: v Deváté knize (Burgundský řád Filipa Klévského) se Oberst ve smyslu vrchního velitele celého vojska překládá „vrchní velitel“.'
+- id: pobocnik
+  cs: pobočník
+  kategorie: velitele
+  hledat: [pobočník, \badjutant]
+  pozn: Adjutant – pomocník majora či generálmajora, roznáší rozkazy; generální pobočník rozvádí rozkazy polovině pluků.
+- id: pobuda
+  cs: svéhlavý pobuda
+  kategorie: pravo
+  pozn: Rebelant, buřič či potulný povaleč mimo řádné roty (Meutzkopf).
+- id: pochoden
+  cs: pochodeň
+  kategorie: delostrelectvo
+  hledat: [\bpochod(eň|ně|ní|němi)\b]
+- id: pochodovy-sik
+  cs: pochodový šik
+  kategorie: jednotky
+  hledat: [pochodov\w* šik, šik\w* pochodov]
+  pozn: Šik roztažený do délky k pochodu, jednoduchý nebo dvojitý.
+- id: podhejtman
+  cs: podřízený hejtman
+  kategorie: velitele
+  hledat: [podhejtman, podřízen\w* hejtman]
+  pozn: Hejtman praporce podřízený plukovníkovi, na rozdíl od nejvyšších velitelů.
+- id: podkopavani
+  cs: podkopávání
+  kategorie: opevneni
+  hledat: ['\bpodkopáv[aá]\w*', \bpodkop\w*]
+  pozn: Ražení podzemních štol pod hradby či bašty nepřítele za účelem jejich zřícení či odpálení střelným prachem.
+- id: podkopova-chodba
+  cs: podkopová chodba (Grafft)
+  kategorie: opevneni
+  hledat: [podkopov\w* chodb\w*]
+  pozn: Ražená štola nebo zakrytý zákopový průchod vedoucí pod zemí k místu uložení trhací nálože.
+- id: podkovar
+  cs: podkovář
+  kategorie: osoby
+  hledat: [podkovář]
+  pozn: Hufschmied – kovář, který kove koně; u jezdeckých oddílů se vydržoval na určitý počet koní.
+- id: podmajor
+  cs: podmajor
+  kategorie: velitele
+  hledat: [podmajor, podvachmist]
+  pozn: Zástupce nejvyššího vachmistra (majora), za něhož zamyká a odmyká brány.
+- id: podmarsalek
+  cs: podmaršálek
+  kategorie: velitele
+  pozn: Zástupce a pobočník polního maršálka (Untermarschalk).
+- id: podplukovnik
+  cs: podplukovník
+  kategorie: velitele
+  hledat: ['podplukovní[kc]']
+  pozn: Zástupce plukovníka; v pevnosti obvykle zastává úřad komandanta.
+- id: podprapornik
+  cs: podpraporečník
+  kategorie: velitele
+  hledat: [podpraporečník]
+  pozn: Nosí praporec na pochodu místo praporečníka, velí svobodníkům a rozděluje prach, olovo a komis.
+- id: podzbrojmistr
+  cs: podzbrojmistr
+  kategorie: delostrelectvo
+  pozn: Zástupce nejvyššího zbrojmistra v poli a při dělostřelectvu.
+- id: pokladnik
+  cs: pokladník
+  kategorie: zold
+  hledat: ['pokladní[kc]', finanční\w* správ]
+  nepouzivat: [finanční správce, mincmistr]
+  pozn: Pfennigmeister – válečný pokladník, který přijímá peníze od válečného pána a vyplácí žold podle přehlídkových rejstříků.
+- id: pokuta
+  cs: pokuta
+  kategorie: pravo
+  hledat: [\bpokut\w*]
+  pozn: Poena – pokuta stanovená soudem.
+- id: policek
+  cs: políček
+  kategorie: pravo
+  hledat: [\bpolíč\w*]
+  pozn: Políček – urážka, po které má uražený právo vyzvat k souboji.
+- id: polni-dela
+  cs: polní děla
+  kategorie: delostrelectvo
+  hledat: [\bpolní\w* děl]
+  pozn: Lehčí děla doprovázející předvoj a šik.
+- id: polni-hejtman
+  cs: polní hejtman
+  kategorie: velitele
+  hledat: [poln\w* hejtman]
+  pozn: Feldhauptmann – označení vrchního polního velitele vojska (v biblickém a historickém kontextu).
+- id: polni-kuchar
+  cs: polní kuchař
+  kategorie: zold
+  pozn: Táborový kuchař a vařič teplých jídel v ležení pod dohledem pluku či profouse.
+- id: polni-lekar
+  cs: polní lékař
+  kategorie: velitele
+  pozn: Lékař ustanovený pro pluk či k vyššímu veliteli k ošetřování raněných a nemocných v poli.
+- id: polni-marsalek
+  cs: polní maršálek
+  kategorie: velitele
+  hledat: [maršál]
+  nepouzivat: [polní maršál]
+  pozn: Nejvyšší velitel jízdy (reisiger Zeug) a zároveň odpovědný za pořádek v ležení a na pochodu.
+- id: polni-plukovnik
+  cs: polní plukovník
+  kategorie: velitele
+  hledat: [poln\w* plukovní]
+  pozn: 'Feldoberster – vrchní velitel vojska v poli (u Solmse na kartách karetní hry: Hannibal, Scipio); podle rozhodnutí edice „plukovník“.'
+- id: polni-sance
+  cs: polní šance
+  kategorie: opevneni
+  hledat: [poln\w* šanc]
+  pozn: Menší opevnění pod „malým Realem“ (s. 1).
+- id: polni-znameni
+  cs: polní znamení
+  kategorie: sluzba
+  hledat: [poln\w* znamen, pokřik]
+  pozn: Kreide – válečný pokřik, podle něhož se v boji a v noci rozeznávají vlastní lidé; vydává se spolu s heslem (Losung, Wortzeichen).
+- id: polobasta
+  cs: polobašta
+  kategorie: opevneni
+  hledat: [polobašt]
+  pozn: Poloviční bašta na křídle hornwerku nebo korunního díla.
+- id: poloha-rovnosti
+  cs: poloha rovnosti
+  kategorie: mereni
+  hledat: [\bpoloh\w* rovnosti, \bmíst\w* rovnosti]
+  pozn: Rovnováha vah (statika).
+- id: polovicni-kartouna
+  cs: poloviční kartouna
+  kategorie: delostrelectvo
+  hledat: [polovičn\w* kartoun]
+  pozn: Střední obléhací a polní dělo o poloviční hmotnosti koule oproti plné kartouně (u Solmse 25 liber železa při váze hlavně 36 centů).
+- id: polovicni-kulverina
+  cs: poloviční kulverina
+  kategorie: delostrelectvo
+  hledat: [polovičn\w* kulverin]
+  pozn: Střední dlouhé polní dělo (u Solmse váhy 24 centů, ráže 7 liber železa).
+- id: pomer
+  cs: poměr (dělení)
+  kategorie: delostrelectvo
+  pozn: Teilung – poměr rozměrů děla (délky, vývrtu, síly stěn) vyjádřený v dílech průměru koule.
+- id: pompeius
+  cs: Gnaeus Pompeius
+  kategorie: osoby
+  hledat: [pompei]
+  pozn: Gnaeus Pompeius Magnus (106–48 př. n. l.), římský vojevůdce a Caesarův soupeř.
+- id: pontonovy-most
+  cs: lodní most
+  kategorie: opevneni
+  hledat: [lodní\w* most, pontonov\w* most]
+  nepouzivat: [pontonový most]
+  pozn: Most položený na lodích nebo člunech, vezený s dělostřelectvem.
+- id: poplach
+  cs: poplach
+  kategorie: sluzba
+  hledat: ['\bpoplach(u|em|ů|y|ech)?\b']
+  pozn: Lermen (z ital. all’arme, „do zbraně“) – vyhlášení pohotovosti při ohrožení; troubí se nebo bubnuje.
+- id: poplachove-shromazdiste
+  cs: poplachové shromaždiště
+  kategorie: sluzba
+  hledat: [poplach\w* shromaždišt]
+  pozn: Určené místo, kde se mužstvo shromáždí při poplachu; v pevnosti se mění každý večer s heslem.
+- id: poplachovy-zvon
+  cs: poplachový zvon
+  kategorie: sluzba
+  pozn: Zvon sloužící k bití na poplach v dobytém městě či hradě.
+- id: porucik
+  cs: poručík
+  kategorie: velitele
+  hledat: ['poručí[kc]']
+  nepouzivat: [lajtnant]
+  pozn: Zástupce (místodržící) velitele, z franc. lieutenant; v dobové češtině „lajtnant“. Ne hodnost v dnešním smyslu.
+- id: posadka
+  cs: posádka
+  kategorie: opevneni
+  hledat: [posádk]
+  pozn: Besatzung – vojsko obsazující pevnost, hrad nebo město; pátá kniha je o řádu posádky. V Druhé knize často i obléhané opevněné místo (město, hrad) s posádkou.
+- id: postoj
+  cs: postoj
+  kategorie: sluzba
+  hledat: [\bpostoj, \bpozic]
+  pozn: Postur / Stand – základní bojové postavení vojáka se zbraní a v šiku; „Herstelt euch“ = u jednotlivce s píkou návrat do původního postoje, u obratů šiku „Do původního postavení“ (návrat na předchozí místo).
+- id: postojovy-sik
+  cs: postojový šik
+  kategorie: jednotky
+  hledat: [postojov\w* šik, šik\w* postojov]
+  pozn: První seřazení kompanie či pluku rozdělené na švadrony, z něhož se tvoří pochodový šik.
+- id: postovni-jezdec
+  cs: poštovní jezdec
+  kategorie: sluzba
+  hledat: [\bpoštovní\w* jezd\w*]
+  pozn: Jízdní posel.
+- id: postranni-zbran
+  cs: postranní zbraň
+  kategorie: zbrane
+  hledat: [postranní\w* zbra, poboční\w* zbra]
+  pozn: Zbraň nošená po boku (kord, tesák).
+- id: poterna
+  cs: výpadní branka
+  kategorie: opevneni
+  hledat: [výpad\w* brank, potern]
+  pozn: Postpörtlein / Außlaßpörtlein – malá skrytá branka ve valu pro výpady a spojení s příkopem.
+- id: pouzdro
+  cs: pouzdro (buzoly)
+  kategorie: mereni
+  hledat: [\bpouzd\w*]
+- id: povel
+  cs: povel
+  kategorie: sluzba
+  hledat: [\bpovel]
+  pozn: Commandement / Befehlswort – ustálený hlasový rozkaz velitele pro nácvik se zbraní a obraty šiku.
+- id: pozarni-mistr
+  cs: požární mistr
+  kategorie: sluzba
+  hledat: [požární\w* mist]
+  pozn: Řídí hašení požárů v pevnosti a ležení.
+- id: prach
+  cs: střelný prach
+  kategorie: delostrelectvo
+  hledat: [\bprach, \bstřeln\w* prach\w*]
+- id: prachova-patrona
+  cs: prachová patrona
+  kategorie: delostrelectvo
+  hledat: [prachov\w* patron]
+  pozn: Plátěný váček (kartuš) s předem odměřenou výmetnou dávkou střelného prachu pro rychlé nabíjení moždíře.
+- id: prachova-stopa
+  cs: prachová stopa
+  kategorie: delostrelectvo
+  hledat: [\bprachov\w* stop\w*]
+  pozn: Sementella – stopa (cestička) prachu, kterou se zapaluje nálož.
+- id: prachovnicka
+  cs: prachovnička
+  kategorie: zbrane
+  hledat: [prachovnič]
+  pozn: Malá prachovnice zavěšená na bandalíru – na jemný zápalný prach (Zündfläschlein) k podsypání pánvičky nebo na prach pro hlavní nálož (Ladfleschlein).
+- id: prak
+  cs: prak
+  kategorie: delostrelectvo
+  hledat: ['\bprak(em|u|ů)?\b']
+  pozn: Vrhací smyčka na konci ráhna vrhacího stroje či samostatný vrhací mechanismus (Schlencker).
+- id: prapor
+  cs: prapor
+  kategorie: jednotky
+  hledat: [\bprapor(|u|em|y|ů|ech)\b]
+- id: praporec
+  cs: praporec
+  kategorie: jednotky
+  hledat: [praporc, praporec]
+  pozn: Fähnlein – základní útvar pěchoty (asi 300–500 mužů) pod hejtmanem, pojmenovaný podle své korouhve; slovo označuje útvar i samotný prapor. Kde Solms (hlavně v 1. knize) užívá Fendlein pro jízdní oddíl, překládáme „korouhev“.
+- id: prapornik
+  cs: praporečník
+  kategorie: velitele
+  hledat: [\bpraporečník\w*, 'prapore[čc]ní']
+  pozn: Nositel praporce (dobově „fendrych“); ručil za korouhev životem a byl třetím mužem praporce po hejtmanovi a poručíkovi. U jízdy (Šestá kniha Solmse) se Fendrich překládá „korouhevník“.
+- id: pravo-dlouhych-kopi
+  cs: právo dlouhých pík
+  kategorie: pravo
+  hledat: [dlouh\w* pík, uličk]
+  pozn: Lancknechtský „obecný“ soud, kdy obec v kruhu po trojí poradě a většinovém hlasování sama odsoudila provinilce k proběhnutí uličkou (gassen) z pík.
+- id: predkup
+  cs: předkup
+  kategorie: zold
+  hledat: [předkup]
+  pozn: Skupování zboží (zvl. proviantu) před trhem k dražšímu prodeji; v ležení zakázáno.
+- id: predpoli
+  cs: předpolí
+  kategorie: opevneni
+  hledat: [\bpředpol\w*]
+- id: predprsen
+  cs: předprseň
+  kategorie: opevneni
+  hledat: [předprs, \bpředpr\w*]
+  nepouzivat: [hrudí]
+  pozn: Brustwehr (parapet) – zemní nebo zděný násep na vnější hraně valu, za nímž stojí obránci a děla krytí do prsou.
+- id: predvoj
+  cs: předvoj
+  kategorie: sluzba
+  hledat: [předvoj]
+- id: predvojova-korouhev
+  cs: předvojová korouhev
+  kategorie: jednotky
+  hledat: [předvojov\w* korouh]
+  nepouzivat: [úderný prapor, jezdecká korouhev]
+  pozn: Korouhev lehké jízdy, která jede v čele vojska jako předvoj a průzkum; s ní táhne napřed i šancmistr se zvědy.
+- id: prehlidka
+  cs: přehlídka
+  kategorie: zold
+  hledat: [přehlíd, mustr]
+  pozn: Musterung – soupis a prohlídka naverbovaných mužů a jejich zbraní; teprve po ní začínal běžet žold.
+- id: prehlidkovy-komisar
+  cs: přehlídkový komisař
+  kategorie: zold
+  hledat: [přehlídkov\w* komisař, mustermajst, mustrher]
+  nepouzivat: [mustermajstr, mustrmajstr]
+  pozn: Komisař válečného pána, který při přehlídce (mustrunku) kontroluje počet a výzbroj mužů, aby se platil jen skutečně přítomný a způsobilý lid.
+- id: prehlidkovy-mistr
+  cs: přehlídkový mistr
+  kategorie: zold
+  pozn: Úředník provádějící přehlídky (musterunky) praporců a soupisy mužstva pro výplatu žoldu.
+- id: prijezdne
+  cs: příjezdné
+  kategorie: zold
+  hledat: [příjezdn]
+  pozn: Peníze na cestu jezdců z domova k přehlídce.
+- id: prikop
+  cs: příkop
+  kategorie: opevneni
+  hledat: [\bpříkop, \bpříkop\w*]
+  pozn: Hluboký suchý nebo vodní obranný příkop obklopující pevnostní hradbu či val.
+- id: prikryty-pokrm
+  cs: přikrytý pokrm
+  kategorie: sluzba
+  hledat: [\bpřikryt\w* pokrm\w*, \bskryt\w* kus\w*]
+  pozn: Wintzenbergerova metafora pro skrytou zálohu 500 mužů s děly, odkrytou až ve střetnutí.
+- id: prima-strela
+  cs: přímý výstřel
+  kategorie: delostrelectvo
+  hledat: [\bpřím\w* výstřel\w*]
+- id: pripijeni
+  cs: připíjení
+  kategorie: pravo
+  hledat: [připíj]
+  pozn: Zakázaný zvyk nutit druhého, aby vypil stejnou míru jako ten, kdo mu připíjí.
+- id: prirozeny-pohyb
+  cs: přirozený pohyb
+  kategorie: mereni
+  hledat: [\bpřirozen\w* pohyb\w*]
+- id: prisaha
+  cs: přísaha
+  kategorie: pravo
+  hledat: [\bpřísah]
+- id: prisedici
+  cs: přísedící
+  kategorie: pravo
+  hledat: [přísedíc]
+  pozn: Dvanáct soudních přísedících z praporců, které vybírá rychtář; s ním nalézají právo a vynášejí rozsudek. Brali dvojitý žold.
+- id: profous
+  cs: profous
+  kategorie: pravo
+  hledat: [profous, profos]
+  nepouzivat: [profos, probošt]
+  pozn: Vojenský policejní úředník a žalobce – zatýká, střeží vězně, dohlíží na trh v ležení a určuje ceny; nejvyšší polní profous (Oberster Feldprofos) působí u celého vojska.
+- id: profousuv-pacholek
+  cs: profousův pacholek
+  kategorie: pravo
+  hledat: [profous\w* pachol, drábové, dráb]
+  nepouzivat: [dráb, drábové]
+  pozn: Steckenknecht – pomocník profouse s holí (Stecken), který zatýká a vykonává tresty.
+- id: proporce
+  cs: proporce
+  kategorie: mereni
+  hledat: [\bpropor\w*]
+- id: prostranstvi
+  cs: prostranství (v šiku)
+  kategorie: jednotky
+  hledat: [\bprostranstv\w*]
+  pozn: Piazza – volné místo uvnitř bataillonu, kde stojí prapor, střelci nebo zavazadla.
+- id: protiaprose
+  cs: protiaproše
+  kategorie: opevneni
+  hledat: [protiaproš]
+  pozn: Zákop vedený obleženými proti nepřátelským aproším.
+- id: protimina
+  cs: protimina
+  kategorie: opevneni
+  hledat: [protimin, kontramin, \bprotimin\w*]
+  pozn: Protipodkop obležených proti nepřátelské mině.
+- id: protipisar
+  cs: protipísař
+  kategorie: zold
+  hledat: [protipísař]
+  pozn: Kontrolní písař pokladníka, vede druhý záznam příjmů a výdajů.
+- id: protivnik
+  cs: protivník
+  kategorie: sluzba
+  hledat: [\bprotivní\w*, \bprotistran\w*]
+  pozn: Gegenteil – nepřátelská strana.
+- id: provazove-ovazani
+  cs: provazové ovázání
+  kategorie: delostrelectvo
+  hledat: [provazov\w* ovázán]
+  pozn: Síťovité ovinutí ohnivé koule pevnými provazy, aby se náplň při výstřelu nerozpadla.
+- id: proviant
+  cs: proviant
+  kategorie: zold
+  hledat: [provian]
+- id: proviantmistr
+  cs: proviantmistr
+  kategorie: zold
+  hledat: [proviantmist]
+  nepouzivat: [provizorní mistr, proviantní mistr]
+  pozn: Úředník odpovědný za zásobování vojska potravinami a za jejich rozdělování a ceny.
+- id: proviantni-pan
+  cs: proviantní pán
+  kategorie: zold
+  hledat: [proviantní\w* pán, komisař\w* potravin, komisní\w* pán, proviantn\w* pán]
+  pozn: Nejvyšší správce zásobování vojska (Proviant-Herr), nadřízený proviantmistrům; odpovídá za nákup obilí, masa, dopravu po vodě a dodržování komisu.
+- id: proviantni-trziste
+  cs: proviantní tržiště
+  kategorie: zold
+  pozn: Vyhrazené a zvláštní ochranou nadané místo vně ležení nebo v plukovním kvartýru, kam se sváží proviant k prodeji a oceňování.
+- id: prst
+  cs: prst (míra)
+  kategorie: miry
+  hledat: [\bprst\w*]
+  pozn: Dito – šířka prstu, asi 1/16 stopy; Tartaglia jím měří průměry koulí.
+- id: prulom
+  cs: průlom
+  kategorie: opevneni
+  hledat: [průlom]
+  pozn: Breš – otvor ve valu proražený dělostřelbou nebo minou.
+- id: prulomova-dela
+  cs: průlomová děla
+  kategorie: delostrelectvo
+  hledat: [průlomov\w* děl]
+  pozn: Těžká obléhací děla (šarfmece, slavíci, těžké kulveriny a kartouny) určená k boření hradeb.
+- id: pruraz
+  cs: průraz
+  kategorie: delostrelectvo
+  hledat: [\bprůraz\w*]
+  pozn: Passata – průstřel, hloubka, do které koule pronikne cílem.
+- id: prusecik
+  cs: průsečík
+  kategorie: mereni
+  hledat: [\bprůsečík\w*]
+  pozn: Místo, kde zorná čára protíná dráhu koule.
+- id: prusmyk
+  cs: průsmyk / zemský průchod
+  kategorie: mista
+  hledat: [\bprůsmyk\w*]
+  pozn: Úzký strategický průchod mezi močály, lesy či horami, jehož uzavření sruby a záseky brání vpádu nepřítele.
+- id: prut
+  cs: prut
+  kategorie: miry
+  hledat: [\bprut, \bprut\w*]
+  pozn: Zeměměřická a důlní délková míra; v Solmsově výkazu ze Saint-Dizier má 1 prut délku 5 dílenských střevíců.
+- id: pruvodni-list
+  cs: průvodní list
+  kategorie: sluzba
+  hledat: [průvodní\w* list, '\bpas(y|em)?\b']
+  pozn: Pas – průvodní list od plukovníka nebo nejvyššího velitele; bez něho nesměl knecht opustit vojsko.
+- id: pruzkum
+  cs: průzkum
+  kategorie: sluzba
+  hledat: [\bprůzkum]
+  pozn: Recognoscieren (lat. recognoscere) – obhlédnout nepřítele, pevnost nebo terén; Recognoscierer = průzkumník.
+- id: prvni-list
+  cs: první list
+  kategorie: zold
+  hledat: [\bprvní\w* list]
+  pozn: Prima plana – první list přehlídkového rejstříku praporce se jmény hejtmana, praporečníka, šikovatelů a dalších úředníků s vyšším žoldem.
+- id: pudorys
+  cs: půdorys
+  kategorie: mereni
+  hledat: [\bpůdorys\w*]
+- id: pulmesic
+  cs: půlměsíc
+  kategorie: opevneni
+  hledat: [půlměsíc]
+  pozn: Halber Mond – dílo vybíhající do špice vně příkopu před branou nebo slabou baštou. Lavater ho místy ztotožňuje s ravelinem (s. 12), jinde odlišuje (s. 13, 75).
+- id: pulmesic-sik
+  cs: půlměsíc (šik)
+  kategorie: jednotky
+  hledat: [\bpůlměsíc\w*]
+  pozn: Půlměsíčitý bojový šik (mezza luna) pro krytí křídel či obklíčení.
+- id: puskar
+  cs: puškař
+  kategorie: delostrelectvo
+  hledat: [puškař]
+  pozn: Dělostřelec, mistr obsluhy děla (Büchsenmeister); „puška“ znamenala ve staré češtině i dělo.
+- id: puskovy-strelec
+  cs: puškový střelec
+  kategorie: jednotky
+  hledat: [puškov\w* střelc]
+  pozn: Střelec z ruční palné zbraně (oproti vycvičenému dělovému puškaři – Büchsenmeister).
+- id: pytel-s-vlnou
+  cs: pytel s vlnou
+  kategorie: opevneni
+  hledat: [pyt\w* s vlnou]
+  pozn: Pytel nacpaný vlnou jako kryt pro děla a galerie.
+- id: rada
+  cs: řada
+  kategorie: jednotky
+  hledat: ['\břad(a|y|ě|u|ou|ách|ám|ami)?\b']
+  pozn: Glied – řada mužů vedle sebe v šiku (protějšek zástupu); čtvercový šik má tolik řad, kolik mužů stojí v jedné řadě. Lavater (s. 90) upozorňuje, že u něj Glider a Reyen proti obecnému úzu zaměňují.
+- id: radce
+  cs: rádce
+  kategorie: pravo
+  hledat: [\brádc\w*, \brádce\b]
+  pozn: Dva rádci strany při poradách mimo kruh.
+- id: raketa
+  cs: raketa
+  kategorie: delostrelectvo
+  hledat: [\braket\w*, \braket]
+  pozn: Papírová nebo dřevěná trubice pevně nadusaná zápalnou směsí, zde jako srovnání pro pěchování zpožďovacího hrdla granátu.
+- id: rana
+  cs: rána (výstřel)
+  kategorie: delostrelectvo
+  hledat: [\brán(a|y|u|ou|ě)\b]
+- id: ranhojic
+  cs: ranhojič
+  kategorie: velitele
+  hledat: [ranhojič]
+  nepouzivat: [polní felčar]
+  pozn: Polní chirurg a lazebník (Feldscher), ošetřoval rány a zlomeniny.
+- id: ravelin
+  cs: ravelin
+  kategorie: opevneni
+  hledat: [\bravelin]
+  pozn: Ravelein – samostatné dílo za příkopem před kurtinou nebo branou. Lavater je místy klade naroveň půlměsíci (s. 12), jinde je rozlišuje (s. 13, 75) – viz půlměsíc.
+- id: recka-smola
+  cs: řecká smola
+  kategorie: delostrelectvo
+  hledat: [\břeck\w* smol\w*]
+  pozn: Kalafuna – přísada zápalných směsí.
+- id: recnik
+  cs: řečník
+  kategorie: pravo
+  hledat: [řečník, mluvčí]
+  pozn: Fürsprech – zástupce strany (žalujícího profouse i obviněného) před soudem či obcí, který za ni mluví; obvykle jím byl šikovatel. V textu též „mluvčí“.
+- id: reduta
+  cs: reduta
+  kategorie: opevneni
+  hledat: [redut]
+  pozn: Malá uzavřená čtvercová šance bez bašt, např. na konci aproše; Lavater ji ve výkladu ztotožňuje se strážnicí (Corps de garde).
+- id: regulus
+  cs: Regulus
+  kategorie: osoby
+  hledat: [\bregul]
+  pozn: Marcus Atilius Regulus, římský konzul v 1. punské válce, vzor věrnosti danému slovu.
+- id: rejstrik
+  cs: rejstřík
+  kategorie: zold
+  hledat: ['\brejstří[kc]']
+  pozn: Soupis mužstva pořízený při přehlídce; podle něj se vyplácí žold a kontroluje početní stav.
+- id: remeslny-kus
+  cs: řemeslný kus
+  kategorie: delostrelectvo
+  hledat: [řemesln\w* kus]
+  pozn: Werckstück – běžný řemeslný výrobek, na rozdíl od mistrovského kusu.
+- id: retransement
+  cs: retranšement
+  kategorie: opevneni
+  hledat: [retranš, \bodsek, vnitřní\w* šanc]
+  pozn: Retrenchement / Abschnitt – vnitřní opevnění za průlomem, druhá obranná linie.
+- id: revers
+  cs: revers
+  kategorie: pravo
+  hledat: [\brevers]
+  pozn: Písemný závazek, jímž přijímaný úředník nebo velitel stvrzuje podmínky služebního listu.
+- id: reznik
+  cs: řezník
+  kategorie: zold
+  pozn: Vojenský řezník přidělený k ležení pod dohledem profouse pro porážku dobytka a prodej masa za úřední taxu.
+- id: rimska-rise
+  cs: Římská říše
+  kategorie: mista
+  hledat: [římsk\w* říš]
+  pozn: Svatá říše římská; v antických příkladech též starověká římská říše.
+- id: rise
+  cs: Říše
+  kategorie: mista
+  hledat: [\bříš(e|i|í)\b]
+  pozn: Svatá říše římská.
+- id: rohaty-sik
+  cs: rohatý šik
+  kategorie: jednotky
+  hledat: [\brohat\w* šik\w*]
+- id: rondel
+  cs: rondel
+  kategorie: opevneni
+  hledat: [\brondel, \brondel\w*]
+  pozn: Okrouhlá předsunutá bašta ze zdiva či hlíny umožňující boční palbu podél hradeb a příkopu.
+- id: rota
+  cs: rota
+  kategorie: jednotky
+  hledat: ['\brot[aěuyo]\b', \brotám, \brotách]
+  pozn: Rotte – nejmenší útvar pěchoty o 6–10 mužích pod rotmistrem (ne dnešní rota = setnina).
+- id: rotmistr
+  cs: rotmistr
+  kategorie: velitele
+  hledat: [rotmist, 'rotn[ýé]']
+  nepouzivat: [rotný, desátník]
+  pozn: Vedoucí roty (Rotte), nejmenšího útvaru o 6–10 mužích, kteří spolu táboří a jedí.
+- id: rotni-druh
+  cs: rotní druh
+  kategorie: jednotky
+  hledat: [\brotní\w* druh]
+  pozn: Spolubojovník z téže roty (Rotte), skupiny vojáků, kteří spolu táboří a stravují se; „Gesell“ = druh, kamarád – tak se knechti oslovovali navzájem.
+- id: rotul
+  cs: rotul
+  kategorie: miry
+  hledat: [\brotul\w*]
+  pozn: Rotulo – váhová jednotka jižní Itálie a Levanty, v níž jsou udány průměry koulí (kniha II).
+- id: rovnaci-pravitko
+  cs: rovnací pravítko
+  kategorie: delostrelectvo
+  hledat: [rovnac\w* pravítk]
+  pozn: Měřické dřevěné či kované pravítko vkládané do vývrtu hlavně k ověření souososti jádra a ústí.
+- id: rozclenit
+  cs: rozčlenění (šiku)
+  kategorie: jednotky
+  hledat: [\brozčlen\w*, \boddělit\b]
+  pozn: Smembrare – rozdělit bataillon na části, aby mohl projít úžinou nebo změnit tvar.
+- id: rozkaz
+  cs: rozkaz
+  kategorie: sluzba
+  pozn: Ordre (franc.) – rozkaz, pokyn velitele; v 17. stol. běžné slovo vojenské němčiny.
+- id: rozsudek
+  cs: rozsudek
+  kategorie: pravo
+  hledat: [\brozsud\w*]
+- id: rubac
+  cs: rubač
+  kategorie: jednotky
+  hledat: [\brubač\w*]
+  pozn: Horník razící čelbu podkopové štoly (na rozdíl od pomocných nádeníků a kolečkářů vyvážejících rubaninu).
+- id: rucnice
+  cs: ručnice
+  kategorie: zbrane
+  hledat: [ručnic, \bručnic\w*]
+  pozn: Ruční palná zbraň pěšáka (Handrohr, Handbüchse), lehčí než hákovnice.
+- id: rukavice
+  cs: rukavice (výzva)
+  kategorie: pravo
+  hledat: [\brukavic\w*]
+- id: rumormistr
+  cs: rumormistr
+  kategorie: pravo
+  pozn: Velitel táborové pořádkové služby (Rumormeister), jenž zasahuje proti výtržnostem, drancování a potulkám mimo ležení.
+- id: rumpal
+  cs: rumpál
+  kategorie: opevneni
+  hledat: [\brumpál\w*]
+- id: rychtar
+  cs: rychtář
+  kategorie: pravo
+  hledat: [rychtář]
+  nepouzivat: [sudí]
+  pozn: Schultheiß – v říšských plucích předseda plukovního soudu; ve švýcarských městských republikách (např. v Bernu) nejvyšší volený představitel města a republiky (šultys).
+- id: ryn
+  cs: Rýn
+  kategorie: mista
+  hledat: ['\brýn(u|em|a)?\b']
+  pozn: Řeka na severní hranici curyšského území.
+- id: rytir
+  cs: rytíř
+  kategorie: pravo
+  hledat: [\brytí\w*]
+  pozn: Cavaliero – rytíř, urozený voják; Kniha IV je psána pro souboje rytířů.
+- id: rytmistr
+  cs: rytmistr
+  kategorie: velitele
+  hledat: [rytmist]
+  pozn: Velitel jízdního oddílu (korouhve) – jezdecký hejtman.
+- id: sackman
+  cs: plenění
+  kategorie: pravo
+  hledat: [\bplenění]
+  pozn: Sackmann (z ital. saccomanno) – vydání dobytého města vojsku k drancování.
+- id: sah
+  cs: sáh
+  kategorie: miry
+  hledat: [\bsáh]
+  pozn: Délková míra (Klafter), přibližně 6 stop (~1,7–1,9 m).
+- id: saint-dizier
+  cs: Saint-Dizier (Sanctesier)
+  kategorie: mista
+  hledat: [Saint-Dizier]
+  pozn: Město v Champagni na řece Marně, obležené a dobyté císařem Karlem V. v červenci–srpnu 1544 za účasti Reinharda ze Solmsu.
+- id: sakr
+  cs: sakr
+  kategorie: delostrelectvo
+  hledat: [\bsakr(|u|em|y|ů|ech)\b]
+  pozn: Sacro – lehčí kulverina (asi 6–12 liber).
+- id: sance
+  cs: šance
+  kategorie: opevneni
+  hledat: [šanc]
+  pozn: Polní opevnění z hlíny a proutí – val s příkopem, chránící děla a obléhatele.
+- id: sancir
+  cs: šancíř
+  kategorie: opevneni
+  hledat: [šancíř, zákopník]
+  nepouzivat: [zákopník]
+  pozn: Najatý nebo povinně odvedený sedlák, který kope šance a příkopy a upravuje cesty pro dělostřelectvo; měl vlastní praporec a hejtmana.
+- id: sancmistr
+  cs: šancmistr
+  kategorie: opevneni
+  hledat: [šancmist]
+  pozn: Vedoucí opevňovacích prací – vyměřuje a staví šance, příkopy a postavení pro děla.
+- id: sancovni-kos
+  cs: šancovní koš
+  kategorie: opevneni
+  hledat: [šancovn\w* koš, '\bkoš(e|ů|i|ích|emi)?\b']
+  pozn: Proutěný koš plněný zeminou (košatina, později „gabion“), krytí pro děla.
+- id: sarfmece
+  cs: šarfmece
+  kategorie: delostrelectvo
+  hledat: [šarfmec, ostr\w* mek]
+  pozn: Scharfmetze – největší obléhací dělo své doby, střílelo kouli kolem jednoho centu (cca 50 kg) železa.
+- id: sarvatka
+  cs: šarvátka
+  kategorie: sluzba
+  hledat: [\bšarvát\w*]
+  pozn: Drobnější průzkumné či harcovnické střetnutí před hlavním šikem nebo na křídlech.
+- id: sasko
+  cs: Sasko
+  kategorie: mista
+  hledat: [\bsask]
+  pozn: Země a kurfiřtství ve střední části Svaté říše římské.
+- id: sazba
+  cs: sazba (ocenění)
+  kategorie: zold
+  hledat: [\bsazb]
+  pozn: Taxe – úředně stanovená cena či ocenění (proviantu, kořisti, koní).
+- id: scipio
+  cs: Scipio Africanus
+  kategorie: osoby
+  hledat: [scipi]
+  pozn: Publius Cornelius Scipio Africanus (236–183 př. n. l.), vítěz nad Hannibalem u Zamy.
+- id: sekane-zelezo
+  cs: sekané železo
+  kategorie: delostrelectvo
+  hledat: [sekan\w* želez]
+  pozn: Schifferling – sekané železo (úlomky a kousky železa) jako kartáčové střelivo do děl.
+- id: sekera
+  cs: sekera
+  kategorie: zbrane
+  hledat: [\bseker\w*]
+- id: sekundant
+  cs: sekundant
+  kategorie: pravo
+  hledat: [\bsekundant\w*]
+  pozn: Padrino – kmotr souboje, který doprovází a hájí bojovníka.
+- id: sergius-pavel
+  cs: Sergius Pavel
+  kategorie: osoby
+  hledat: [sergi]
+  pozn: Římský prokonzul na Kypru, kterého obrátil apoštol Pavel (Sk 13,7–12).
+- id: serpentina
+  cs: serpentina
+  kategorie: delostrelectvo
+  hledat: [serpent, šerpent]
+  pozn: Lehké dělo nebo těžká hákovnice; srov. kozlíková puška.
+- id: sertorius
+  cs: Sertorius
+  kategorie: osoby
+  hledat: [sertori]
+  pozn: Quintus Sertorius (asi 123–72 př. n. l.), římský vojevůdce, který vedl odboj v Hispánii.
+- id: serzant
+  cs: seržant
+  kategorie: velitele
+  hledat: ['\bseržant(?!\s?-?major)']
+  pozn: Poddůstojník kompanie; podle Lavaterova slovníčku synonymum vachmistra kompanie. Text užívá oba výrazy, často ve dvojici „seržant neboli vachmistr“.
+- id: sextus-tarquinius
+  cs: Sextus Tarquinius
+  kategorie: osoby
+  hledat: [tarquin]
+  pozn: Syn posledního římského krále Tarquinia Zpupného, který lstí vydal otci město Gabie.
+- id: sik
+  cs: šik
+  kategorie: jednotky
+  hledat: ['\bšik(u|y|ů|em|ách|ovat)?\b', bitevn\w* šik, '\bhouf(?!nic)', \bšik(|u|em|y|ů|ům|ách|ích)\b]
+  pozn: Schlachtordnung – bitevní sestava; Fronsperger počítá čtvercové šiky („geviert“) z počtu mužů v řadě (viz řada). Hauffen = houf, velký šik (u Solmse „gemeiner hauffen“ = obecný lid, dav, „zum hauffen bringen“ = shromáždit vojsko); „ziehordnung“ = pochodový šik, „gespitzt“ = zašpičatělý (klínovitý) šik.
+- id: sikovatel
+  cs: šikovatel
+  kategorie: velitele
+  hledat: [šikovatel, \bšikovatel\w*]
+  pozn: Feldwebel – poddůstojník, který „šikuje“, tj. staví mužstvo do řad a šiků a předává rozkazy.
+- id: sira
+  cs: síra
+  kategorie: delostrelectvo
+  hledat: [\bsír(a|y|u|ou)\b]
+  pozn: Jedna ze tří základních složek střelného prachu a zápalných směsí vedle ledku a dřevěného uhlí.
+- id: siroky-sik
+  cs: široký šik
+  kategorie: jednotky
+  hledat: [\bširok\w* šik]
+  pozn: Šik třikrát širší než hluboký, který Wintzenberger doporučuje místo čtvercového.
+- id: slavik
+  cs: slavík
+  kategorie: delostrelectvo
+  hledat: ['slav[íi]k']
+  pozn: Nachtigall – těžké obléhací dělo (asi 50 liber), pojmenované podle zvuku výstřelu; obdobou je zpěvačka (Singerin).
+- id: slechtic-od-del
+  cs: šlechtic dělostřelectva
+  kategorie: delostrelectvo
+  hledat: [dělostřeleck\w* šlecht, 'šlechtic\w* (při )?dělostřelect']
+  pozn: Edelmann der Artillerie – šlechtic přidělený k dělostřelectvu jako jeho velitel či dohlížitel (na kartách Sedmé knihy samostatná karta).
+- id: slechtictvi
+  cs: šlechtictví
+  kategorie: pravo
+  hledat: [\bšlechtic\w*]
+- id: slevac
+  cs: slévač děl
+  kategorie: velitele
+  hledat: [\bslévač\w*]
+- id: slunecni-koruna
+  cs: sluneční koruna
+  kategorie: miry
+  hledat: [slunečn\w* korun\w*]
+  pozn: Francouzská zlatá mince (écu d’or au soleil); z účtu ze Saint-Dizier vychází její kurz na 23 batzů (1 zlatý a 8 batzů).
+- id: sluzebni-list
+  cs: služební list
+  kategorie: zold
+  hledat: [služební\w* list, jmenovací\w* list, kapitulac]
+  nepouzivat: [jmenovací listina, kapitulace, jmenovací dekret, najímací list]
+  pozn: Bestallung – smlouva válečného pána s plukovníkem nebo rytmistrem o počtu lidu, žoldu a podmínkách služby.
+- id: smena
+  cs: směna
+  kategorie: zold
+  hledat: [\bsměn\w*]
+  pozn: Časový úsek práce horníků v podzemí; podle Solmse trvá jedna směna 4 hodiny (šest směn za 24 hodin).
+- id: smes
+  cs: zápalná směs
+  kategorie: delostrelectvo
+  hledat: [\bsměs\w*]
+- id: smoleni
+  cs: zápalná lázeň
+  kategorie: delostrelectvo
+  hledat: [zápaln\w* lázn]
+  pozn: Máčení ovázané ohnivé koule v roztavené směsi síry, smůly a pryskyřice (*däffen*).
+- id: smolna-panev
+  cs: smolná pánev
+  kategorie: sluzba
+  hledat: [smoln\w* pánv]
+  pozn: Pánev s hořící smolou k osvětlení valů, ulic a předpolí v noci.
+- id: smolny-venec
+  cs: smolný věnec
+  kategorie: delostrelectvo
+  hledat: [smoln\w* věn]
+  pozn: Propletený kruh ze sáčků se zápalnou směsí máčený v pryskyřičné lázni a shazovaný na útočníky při zteči.
+- id: smula
+  cs: smůla
+  kategorie: delostrelectvo
+  hledat: [\bsmůl\w*]
+  pozn: Rozehřátá borová smůla sloužící k zalévání a utěsnění prachových soudků i kožených zápalných trubic proti vlhkosti.
+- id: sold
+  cs: sold (mince)
+  kategorie: miry
+  hledat: [\bsold(|ů|y|u)\b]
+  pozn: Benátský soldo = 1/20 liry.
+- id: souboj
+  cs: souboj
+  kategorie: pravo
+  hledat: [\bsouboj\w*]
+- id: soucet-strany
+  cs: součet strany
+  kategorie: zold
+  hledat: [součet strany]
+  pozn: Summa lateris – mezisoučet na konci strany přehlídkového rejstříku či účtu.
+- id: soud
+  cs: soud
+  kategorie: pravo
+  hledat: [\bsoud]
+  pozn: Vojenský soud pluku pod rychtářem (Schultheiß); „hrdelní soud“ (peinliches Gericht) soudil zločiny trestané na hrdle.
+- id: soudek
+  cs: soudek
+  kategorie: miry
+  hledat: ['\bsoud(e)?k']
+  pozn: Tonne – sud, soudek na prach, ledek a jiné zásoby; užíván i jako míra.
+- id: soudni-hul
+  cs: soudní hůl
+  kategorie: pravo
+  hledat: [soudn\w* hůl, '(?<!zapalovací )\bhůl\b', mocí a holí]
+  pozn: Stab – odznak rychtářovy soudní moci; předává se mu při ustanovení a při rozsudku smrti se láme.
+- id: soudni-misto
+  cs: soudní místo
+  kategorie: pravo
+  hledat: [soudn\w* míst]
+  pozn: Malstatt – místo, kde se koná soud.
+- id: soudni-ohrada
+  cs: soudní ohrada
+  kategorie: pravo
+  hledat: [\bsoudní\w* (ohrad|lavic)\w*]
+  pozn: Ohrada a lavice soudu; kdo ji překročí, platí pokutu. „Die Banck spannen“ = slavnostně otevřít soud.
+- id: soudni-pisar
+  cs: soudní písař
+  kategorie: pravo
+  hledat: [soudn\w* písař]
+  pozn: Zapisuje a předčítá žaloby, svědectví, výpovědi a rozsudky; přísahá mlčenlivost.
+- id: soudni-sikovatel
+  cs: soudní šikovatel
+  kategorie: pravo
+  hledat: [soudn\w* šikovatel]
+  pozn: Soudní sluha rychtáře – předvolává strany, svědky a přísedící, ohlašuje soudní dny a při soudu vyzývá strany k odstoupení; bral dvojitý žold.
+- id: spanele
+  cs: Španělé
+  kategorie: mista
+  hledat: [španěl]
+  pozn: Španělští vojáci a praporce v císařských vojscích 16. století.
+- id: spice-basty
+  cs: špice bašty
+  kategorie: opevneni
+  hledat: [\bšpic]
+  pozn: Vrchol bašty, průsečík obou čel (ostřelovaný úhel).
+- id: spice-siku
+  cs: špice šiku
+  kategorie: jednotky
+  pozn: Přední čelo pochodového či bitevního šiku (Spitze).
+- id: spor
+  cs: spor (rozepře)
+  kategorie: pravo
+  hledat: [\bspor(|u|y|ů|em)\b]
+- id: spoust
+  cs: spoušť
+  kategorie: zbrane
+  hledat: ['\bspouš[ťt]']
+  pozn: Páka či spoušť doutnákového zámku muškety.
+- id: spravce-koristi
+  cs: správce kořisti
+  kategorie: sluzba
+  hledat: [správc\w* kořist]
+  pozn: Spravuje a rozděluje ukořistěné věci.
+- id: spravce-sypky
+  cs: správce sýpky
+  kategorie: zold
+  hledat: [správc\w* sýp]
+  pozn: Kastenpfleger – správce obilní sýpky (Kasten), z níž se vydává proviant.
+- id: spravce-zbrani
+  cs: správce zbraní
+  kategorie: velitele
+  hledat: [správc\w* zbraní, kapitán\w* zbraní, mistr\w* výzbroje]
+  nepouzivat: [kapitán zbraní]
+  pozn: Capitain des armes – poddůstojník kompanie, který spravuje zbraně a zbroj, vyzvedává prach, olovo a doutnáky a přebírá zbraně zemřelých a zběhů.
+- id: spravce-zbroje
+  cs: zbrojní správce
+  kategorie: delostrelectvo
+  hledat: [zbrojní\w* správ, zbrojíř]
+  nepouzivat: [zbrojíř]
+  pozn: Zeugwart – skladník dělostřelectva, který vede inventář děl, prachu, koulí a nářadí a denně zapisuje spotřebu.
+- id: sprisezenstvi
+  cs: Spříseženstvo
+  kategorie: mista
+  hledat: [spříseženstv]
+  pozn: Švýcarské spříseženstvo (konfederace kantonů).
+- id: srub
+  cs: srub
+  kategorie: opevneni
+  hledat: [\bsrub]
+  pozn: Blockhaus – rozebíratelná srubová stavba z trámů, stavěná za ohroženým úsekem hradby nebo v šanci.
+- id: staketa
+  cs: kůlový plot
+  kategorie: opevneni
+  hledat: [kůlov\w* plot, štaket]
+  pozn: 'Stagketen – plot z kůlů a latí kolem valu; Lavater: „grosse höltzer vnd zäun vmb ein Wal“.'
+- id: stanoviste
+  cs: stanoviště
+  kategorie: sluzba
+  hledat: [\bstanovišt\w*]
+  pozn: Posten (franc. poste) – místo přidělené stráži nebo oddílu k obraně.
+- id: stav
+  cs: stav
+  kategorie: zold
+  hledat: [(zvláštní|čestn)\w* stav\b, následuje stav, vyžaduje stav]
+  pozn: Stath – vydržování (čeleď, drabanti, koně, vozy), které náleží veliteli podle hodnosti na účet válečného pána.
+- id: stir
+  cs: štír (šik)
+  kategorie: jednotky
+  hledat: [\bštír\w*]
+  pozn: Šik ve tvaru štíra s rameny vysunutými dopředu.
+- id: stit
+  cs: štít
+  kategorie: zbrane
+  hledat: ['\bštít(y|em|u|ů|ech)?\b']
+  pozn: Velký štít (Targe) pro boj s kordem; odlišit od pavézy (Tartsche).
+- id: stitovy-vuz
+  cs: štítový vůz
+  kategorie: opevneni
+  pozn: Speciální tříspřežní vůz vozové hradby s podélnou dřevěnou zástěnou a bočními stupátky pro rychlou přepravu a palebné krytí střelců.
+- id: stocket
+  cs: palisádové koše (Stocket)
+  kategorie: opevneni
+  hledat: [\bStocket\b]
+  pozn: Pevná ochranná řada kůlů a hlínou plněných proutěných košů lemující předprseň polní pevnůstky či rondelu.
+- id: stola
+  cs: štola
+  kategorie: opevneni
+  hledat: [\bštol\w*]
+  pozn: Podzemní vodorovná či mírně ukloněná podkopová chodba ražená k patě obléhané hradby.
+- id: stolice
+  cs: stolice
+  kategorie: delostrelectvo
+  hledat: [stolic(e|i|í|ích)]
+  pozn: Těžké dřevěné lože bez kol (Stuhl), v němž byly uloženy velké moždíře.
+- id: stolnik
+  cs: stolník
+  kategorie: velitele
+  hledat: [stolník]
+  pozn: Truchsess – dvorský úředník nad kuchyní a tabulí knížete; v poli nejvyšší stolník řídil stravování velitelova dvora.
+- id: stopa
+  cs: stopa
+  kategorie: miry
+  hledat: [\bstop(a|y|u|ou|ách|ám)\b, '\bstop(a|y|u|ou|ách)?\b']
+  pozn: Schuh – stopa, asi 30 cm (rýnská stopa 31,4 cm).
+- id: stopina
+  cs: stopina
+  kategorie: delostrelectvo
+  hledat: [\bstopin]
+  pozn: Zrychlená zápalná dráha prachu na hlavni vedoucí k zátravce pro bezpečný odpal.
+- id: strana-siku
+  cs: strana (šiku)
+  kategorie: jednotky
+- id: strana-sporu
+  cs: strana (sporu)
+  kategorie: pravo
+  pozn: Strana u soudu (žalobce nebo obžalovaný).
+- id: straz
+  cs: stráž
+  kategorie: sluzba
+  pozn: Wacht – strážní služba i stráž jako oddíl; srov. stálá stráž (Schildwacht) a obchůzka (Scharwacht).
+- id: strazce-prachu
+  cs: strážce prachu
+  kategorie: delostrelectvo
+  hledat: [strážc\w* prach]
+  pozn: Hlídá vozy s prachem ve dne i v noci a nocuje pod nimi.
+- id: strazni-listek
+  cs: strážní lístek
+  kategorie: sluzba
+  hledat: [strážní\w* lístk, noční\w* lístk]
+  pozn: Lístek s určením strážního stanoviště, losovaný vachmistry.
+- id: straznice
+  cs: strážnice
+  kategorie: sluzba
+  hledat: [strážnic]
+  pozn: Corps de garde – budova či stanoviště stráže; Haupt-Corps de garde = hlavní strážnice. Lavater ve výkladu klade Corps de garde i jako synonymum reduty.
+- id: stred-cile
+  cs: střed (cíle)
+  kategorie: delostrelectvo
+  pozn: Brocca – střed terče („dar in brocca“ = trefit přesně).
+- id: strelec
+  cs: střelec
+  kategorie: jednotky
+  hledat: [\bstřel(ec|ce|ci|cem|ců|cům|cích)\b]
+  pozn: Střelec z ručnice (scoppettiere, schioppettero) – pěší voják s ruční palnou zbraní (ručnicí); v italských válkách 20. let 16. století se jeho zbraň od arkebuzy ostře nerozlišovala.
+- id: strelec-z-rucnice
+  cs: střelec z ručnice
+  kategorie: jednotky
+  pozn: Pěší střelec vyzbrojený ručnicí (Handrohr), nasazovaný mj. k obraně vozové hradby.
+- id: strelecky-kosik
+  cs: střelecký košík
+  kategorie: opevneni
+  hledat: [střeleck\w* koší]
+  pozn: Malý proutěný koš se zeminou na předprsni; mezerami mezi košíky střílejí mušketýři.
+- id: strelka
+  cs: střelka
+  kategorie: mereni
+  hledat: [\bstřelk\w*]
+  pozn: Magnetická střelka buzoly.
+- id: strettnuti
+  cs: střetnutí
+  kategorie: sluzba
+  hledat: [\bstřetnutí\w*]
+  pozn: Bitva, srážka s nepřítelem („das treffen thun“).
+- id: strilna
+  cs: střílna
+  kategorie: opevneni
+  hledat: [\bstříln\w*, \bstřílen\b]
+- id: stroj
+  cs: stroj (model)
+  kategorie: opevneni
+  hledat: [\bstroj\w*]
+  pozn: Modello – Della Valle tak nazývá své útočné a mostní stroje (vyobrazené dřevořezem).
+- id: stupen
+  cs: stupeň (úhlový)
+  kategorie: mereni
+  hledat: [\bstupn\w*, \bstupeň\b]
+- id: sturmhaspel
+  cs: útočná kozlice
+  kategorie: opevneni
+  hledat: [kozlic, sturmhasp]
+  pozn: Sturmhaspel – otočný trám osazený hroty (podobný „španělskému jezdci“), zatarasí průlom nebo bránu proti útoku.
+- id: sturmhauba
+  cs: šturmhauba
+  kategorie: zbrane
+  hledat: [\bšturmhaub\w*]
+  pozn: Otevřená přilba (burgundka).
+- id: stuttgart
+  cs: Stuttgart
+  kategorie: mista
+  hledat: [stuttgart]
+  pozn: Sídelní město württemberských vévodů; text podle něj počítá míry na obilí.
+- id: stuver
+  cs: stüver
+  kategorie: miry
+  hledat: [stüver]
+  pozn: Nizozemská drobná stříbrná mince; podle textu 25 stüverů = 15 bacenů = 1 zlatý.
+- id: sulla
+  cs: Sulla
+  kategorie: osoby
+  hledat: [\bsull]
+  pozn: Lucius Cornelius Sulla (138–78 př. n. l.), římský vojevůdce a diktátor; roku 86 př. n. l. dobyl Athény.
+- id: summa-summarum
+  cs: celkový součet (Summa summarum)
+  kategorie: zold
+  hledat: [celkov\w* součet]
+  pozn: Účetní termín označující konečný úhrn veškerých příjmů nebo vydání v táborovém rejstříku.
+- id: svadrona
+  cs: švadrona
+  kategorie: jednotky
+  hledat: [švadron, škadron]
+  nepouzivat: [eskadra]
+  pozn: Geschwader / Squadron – u Fronspergera jízdní oddíl pod rytmistrem; u Lavatera také oddíl pěchoty (díl kompanie mušketýrů nebo pikenýrů), a to jak u pěchoty, tak u jízdy (max. 5 řad, 40–60 jezdců).
+- id: svah-hradba
+  cs: svah hradby / valu
+  kategorie: opevneni
+  hledat: [\bsvah, \bsvah\w*]
+  pozn: Šikmo skloněný líc hradby, valu, předprsně či příkopu (DE Böschung/Abdachung/Docierung/Talud, IT scarpa).
+- id: svedectvi
+  cs: svědectví
+  kategorie: pravo
+  hledat: [svědectv, svědeck\w* výpověd]
+  pozn: Kundschaft – svědecká výpověď; v jiném kontextu též výzvědy a zvědové (viz zvěd).
+- id: svedek
+  cs: svědek
+  kategorie: pravo
+  hledat: [\bsvěd(ek|ka|kovi|kem|ci|ků|kům|ky)\b]
+  pozn: 'Pozor: Kundschaffter = zvěd.'
+- id: svedsko
+  cs: Švédsko
+  kategorie: mista
+  hledat: [švédsk]
+  pozn: Zmíněno v básních předsádky.
+- id: svobodnik
+  cs: svobodník
+  kategorie: velitele
+  hledat: [svobodník]
+  pozn: Zkušený voják osvobozený od stání na stálé stráži; koná obchůzky, drží ztracené stráže a zastupuje desátníka. Dobové synonymum Adelsborst.
+- id: syrakusy
+  cs: Syrakusy
+  kategorie: mista
+  hledat: [syrakus]
+  pozn: Nejmocnější řecké město na Sicílii.
+- id: tabor
+  cs: tábor (ležení)
+  kategorie: opevneni
+  hledat: [\btábo\w*, \bležen\w*]
+- id: tajna-branka
+  cs: tajná branka
+  kategorie: opevneni
+  hledat: [\btajn\w* brank\w*]
+- id: tarasnice
+  cs: tarasnice
+  kategorie: delostrelectvo
+  hledat: [tarasnic]
+  pozn: Dlouhé lehčí či střední polní a hradební dělo na nízké lafetě, užívané zpoza tarasů a hradeb.
+- id: tazeni
+  cs: tažení
+  kategorie: sluzba
+  hledat: [\btažen]
+- id: tazne-naradi
+  cs: tažné nářadí
+  kategorie: delostrelectvo
+  hledat: [\btažn\w* nářad\w*]
+  pozn: 'Význam nejistý: část postroje či předku vozu, za niž táhnou koně.'
+- id: tazny-kun
+  cs: tažný kůň
+  kategorie: delostrelectvo
+  hledat: [tažn\w* (kon|koň|kůň)]
+  pozn: Kůň zapřahaný do dělostřeleckých vozů a lafet (zatížení 2–4 centy podle druhu kusu a terénu).
+- id: teck
+  cs: Teck
+  kategorie: mista
+  hledat: [\bteck]
+  pozn: Hrad a vévodství ve Württembersku; titul vévody z Tecku nesli württemberští vévodové.
+- id: telesny-trest
+  cs: tělesný trest
+  kategorie: pravo
+  hledat: [tělesn\w* trest, trest\w* na těle]
+  pozn: „Bey Leibsstraaff“ – pod trestem na těle (bitím, mrzačením, popř. smrtí), na rozdíl od peněžité pokuty.
+- id: tempo
+  cs: tempo
+  kategorie: sluzba
+  hledat: [\btemp(o|u|em|a)\b]
+  pozn: Termin / zeit – jeden takt pohybu při cvičení se zbraní (tempo, doba); jednotlivé hmaty (griff) se provádějí po tempech.
+- id: terpentyn
+  cs: terpentýn
+  kategorie: delostrelectvo
+  hledat: [\bterpentýn\w*]
+- id: tezka-dela
+  cs: těžká děla
+  kategorie: delostrelectvo
+  hledat: [\btěžk\w* děl]
+  pozn: Obléhací a hlavní děla.
+- id: tezka-kulverina
+  cs: těžká kulverina
+  kategorie: delostrelectvo
+  hledat: [těžk\w* kulverin]
+  pozn: Těžké dlouhé dělo s velkým dostřelem (u Solmse váhy 66 centů, ráže 16 liber železa).
+- id: theodosius
+  cs: Theodosius I.
+  kategorie: osoby
+  hledat: [theodosi]
+  pozn: Theodosius I. Veliký (vládl 379–395), římský císař.
+- id: titus-livius
+  cs: Titus Livius
+  kategorie: osoby
+  hledat: [livi]
+  pozn: Římský dějepisec (59 př. n. l. – 17 n. l.), autor dějin Říma Ab urbe condita.
+- id: tlumocnik
+  cs: tlumočník
+  kategorie: velitele
+  hledat: [tlumočník]
+  pozn: Tlumočník velitele, táhne-li vojsko v cizí zemi.
+- id: tlusty-penize
+  cs: tlustý peníz
+  kategorie: miry
+  hledat: [tlust\w* peníz]
+  pozn: Dicken (Dickpfennig) – těžká stříbrná mince, asi třetina zlatého.
+- id: traianus
+  cs: Traianus
+  kategorie: osoby
+  hledat: [traian]
+  pozn: Římský císař (vládl 98–117), dobyvatel Dácie.
+- id: traskavy-ohen
+  cs: třaskavý oheň
+  kategorie: delostrelectvo
+  pozn: Zápalná směs a vrhané ohnivé střely s třaskavou náloží užívané při obraně i dobývání pevností.
+- id: traverza
+  cs: traverza
+  kategorie: opevneni
+  hledat: [traverz, příčn\w* val]
+  pozn: Příčný val proti boční palbě.
+- id: tren
+  cs: trén
+  kategorie: sluzba
+  hledat: [trén, týlov\w* doprovod]
+  nepouzivat: [týlový doprovod]
+  pozn: Tross – vozy, koně, ženy, děti, chlapci a sluhy, kteří táhli s vojskem („Huren und Buben“).
+- id: trenni-kun
+  cs: trénní kůň
+  kategorie: sluzba
+  hledat: [trénn\w* (kon|koň|kůň), (kůň|koňmi) pro trén]
+  pozn: Kůň pro trén a zavazadla; nepočítá se mezi zbrojné koně, u jízdy připadal jeden na 12 zbrojných koní.
+- id: treti-odmocnina
+  cs: třetí odmocnina
+  kategorie: mereni
+  hledat: [\btřetí\w* odmocnin\w*]
+- id: trhaci-prach
+  cs: trhací prach
+  kategorie: delostrelectvo
+  hledat: [trhací\w* prach]
+  pozn: Silný prach posílený kafrem, čpavkem či sublimátem pro výbušné nálože a koule.
+- id: triplikana
+  cs: triplikána
+  kategorie: delostrelectvo
+  hledat: [triplikán]
+  pozn: Triplicana – u Otta druh děla, trojnásobek základní ráže.
+- id: trojclenka
+  cs: trojčlenka
+  kategorie: mereni
+  hledat: [\btrojčlenk\w*, trojčlen]
+  pozn: Regula de tri – trojčlenka, početní pravidlo pro úměry; Solms jím počítá spotřebu zásob.
+- id: trojuhelnik
+  cs: trojúhelník (šik)
+  kategorie: jednotky
+  hledat: [\btrojúhelník\w*]
+- id: trubac
+  cs: trubač
+  kategorie: velitele
+  hledat: [trubač]
+  pozn: Polní trubač; doprovází herolda, troubí signály a k utišení.
+- id: turci
+  cs: Turci
+  kategorie: mista
+  hledat: [\bTur(ci|ků|kům|ky|ek|kem)\b, \bturec\w*, \bturc, \bturek]
+  pozn: Osmanští Turci, v 16. století hlavní nepřítel Svaté říše římské v Uhrách.
+- id: turin
+  cs: Turín
+  kategorie: mista
+  hledat: [\bTurín\w*]
+- id: tycka
+  cs: tyčka (měřická)
+  kategorie: mereni
+  hledat: [\btyč\w*]
+  pozn: Tyčka zaražená v rohu měřeného pozemku jako zaměřovací bod.
+- id: tyl
+  cs: týl (šiku)
+  kategorie: jednotky
+  hledat: [\btýl\w*]
+  pozn: Schino (záda) – zadní strana bataillonu; v obrazcích nápis SCHINO.
+- id: ucenost
+  cs: učenost (litery)
+  kategorie: pravo
+  hledat: [\bučenost\w*]
+  pozn: Spor, zda má přednost vojenství, nebo učenost (Kniha IV).
+- id: ucpavka
+  cs: ucpávka
+  kategorie: delostrelectvo
+  hledat: [\bucpávk\w*]
+  pozn: Zátka z koudele nebo sena, která drží prach a kouli v hlavni.
+- id: uhel-ramene
+  cs: úhel ramene
+  kategorie: opevneni
+  hledat: ['úhl?\w* ramen']
+  pozn: Úhel mezi čelem a flankou bašty; podle Lavatera nejméně 105°.
+- id: uhel-stredu
+  cs: úhel středu
+  kategorie: opevneni
+  hledat: [úhel středu, středov\w* úh]
+  pozn: Úhel dvou poloměrů ve středu pevnosti.
+- id: uhry
+  cs: Uhry
+  kategorie: mista
+  hledat: [\buher\b]
+  pozn: Uherské království.
+- id: uklady
+  cs: úklady
+  kategorie: velitele
+  hledat: [úklad]
+  pozn: Tajná jednání, pletichy; u pokladníka též finanční machinace (practicken auff gelt vnd wechsel).
+- id: ukolnik
+  cs: úkolník
+  kategorie: zold
+  hledat: [úkolník]
+  pozn: Dělník placený smluvně od díla (např. od prutu příkopu).
+- id: ukolove-dilo
+  cs: úkolové dílo (Geding)
+  kategorie: zold
+  hledat: [úkolov\w* díl\w*]
+  pozn: Smluvně zadaný úsek ražby za předem dohodnutou úhrnnou odměnu podle délky proražené štoly.
+- id: unce
+  cs: unce
+  kategorie: miry
+  hledat: [\bunc(e|í|ím|ích)\b, \bunc(e|i|í)\b]
+  pozn: Stará lékárnická váhová jednotka rovná 2 lotům (cca 30 g).
+- id: urad-vojensky
+  cs: úřad (služební)
+  kategorie: pravo
+  hledat: ['\búřad[uy]?\b']
+  pozn: Svěřená vojenská či řemeslná hodnost a působnost v táboře, do níž nemá jiný úřad zasahovat.
+- id: uradnici
+  cs: úředníci
+  kategorie: velitele
+  pozn: Amptleute – nositelé úřadů ve vojsku (Ampt = úřad), tj. velitelé i správní funkcionáři; podobně souhrnné jako „velitelé“ (Befelchsleuth).
+- id: urazka
+  cs: urážka
+  kategorie: pravo
+  hledat: [\burážk\w*]
+- id: usti
+  cs: ústí (děla)
+  kategorie: delostrelectvo
+  hledat: [\bústí\b, \bústím\b]
+  pozn: Bocca – ústí hlavně; „bocca“ u Tartaglii neznamená ráži.
+- id: utocna-palice
+  cs: útočná palice
+  kategorie: zbrane
+  hledat: [útočn\w* palic]
+  pozn: Palice s hořlavou či výbušnou hlavicí k obraně průlomu; srov. útočný kyj.
+- id: utocna-prilba
+  cs: útočná přilba
+  kategorie: zbrane
+  hledat: [útočn\w* přilb]
+  pozn: Přilba pěšáka (šturmhaube).
+- id: utocne-naradi
+  cs: útočné nářadí
+  kategorie: opevneni
+  hledat: [útočn\w* nářadí]
+  pozn: Obléhací a ztečové pomůcky (žebříky, berany, fošny, háky) spravované zbrojmistrem.
+- id: utocny-hrnec
+  cs: útočný hrnec
+  kategorie: delostrelectvo
+  hledat: [útočn\w* hrn]
+  pozn: Hliněný hrnec s prachem, vápnem nebo ježky, házený na útočníky.
+- id: utocny-kul
+  cs: útočný kůl
+  kategorie: opevneni
+  hledat: [útočn\w* kůl]
+  pozn: Šikmo zaražené zahrocené kůly na valu a kontreskarpě.
+- id: utocny-kyj
+  cs: útočný kyj
+  kategorie: delostrelectvo
+  hledat: [útočn\w* kyj]
+  pozn: Kyj naplněný zápalnou směsí a výbušnými náložemi, který se zapálený vrhá mezi útočníky.
+- id: utocny-spalek
+  cs: útočný trhací špalek (petarda)
+  kategorie: delostrelectvo
+  hledat: ['útočn\w* (trhac\w* )?špalek', trhac\w* špalk, výbušn\w* špalek]
+  pozn: Dlabaný dřevěný špalek naplněný střelným prachem a pevně stažený klíny, odpalovaný proti zteči nebo bráně.
+- id: utocny-vuz
+  cs: útočný vůz
+  kategorie: opevneni
+  hledat: ['útočn\w* v[ůo]z']
+  pozn: Zvláštní vůz vozové hradby s přední a zadní zásobní truhlou, osazený třemi polovičními falkonety či čtyřmi dvojitými hákovnicemi.
+- id: utocny-zold
+  cs: útočný žold
+  kategorie: zold
+  hledat: [útočn\w* žold]
+  pozn: Mimořádný žold za útok na opevněné místo; císařský artikulní list ho ruší.
+- id: utok
+  cs: útok
+  kategorie: sluzba
+  hledat: [\bútok]
+  nepouzivat: [šturm]
+  pozn: Sturm – útok (zteč) na opevněné místo nebo průlom.
+- id: vachmistr
+  cs: vachmistr
+  kategorie: sluzba
+  hledat: [vachmist, vachtmist, strážmist]
+  nepouzivat: [vachtmistr, strážmistr]
+  pozn: Velitel stráží – rozvrhuje hlídky, obchůzky a heslo pro noc. U Lavatera poddůstojník kompanie (dva v kompanii), podle jeho slovníčku totéž co seržant (Sergeant); Oberster Wachtmeister viz nejvyšší vachmistr.
+- id: vahadlo
+  cs: vahadlo
+  kategorie: delostrelectvo
+  hledat: [vahad]
+  pozn: Orčík – příčné dřevo, k němuž se připínají postraňky tažného koně; patří k zásobě postrojů dělostřelectva.
+- id: val
+  cs: val
+  kategorie: opevneni
+  hledat: ['\bval(u|em|y|ů|ech)?\b', \bval(|u|em|y|ů|ech)\b, '\bval[ůuy]?\b']
+  pozn: Wal – hlavní zemní násyp pevnosti z hlíny vykopané z příkopu; nese předprseň a děla. Lavater řadí mezi synonyma valu i „contregarde“ (u pozdějších autorů samostatné vnější dílo).
+- id: valecna-sprava
+  cs: válečná správa
+  kategorie: velitele
+  hledat: [válečn\w* správ]
+  pozn: Kriegsregierung – řízení a správa války a vojska (úřady, kázeň, zásobování); ústřední pojem Solmsova díla.
+- id: valecne-urady
+  cs: válečné úřady
+  kategorie: velitele
+  pozn: Souhrnné označení pro čtyřiadvacet vojenských úřadů správy, soudnictví, zásobování a velení v poli.
+- id: valecny-knize
+  cs: válečný kníže
+  kategorie: velitele
+  hledat: [válečn\w* kníž]
+- id: valecny-lid
+  cs: válečný lid
+  kategorie: jednotky
+  hledat: [válečn\w* lid, \bválečník]
+  pozn: Souhrnné označení najatého vojska (pěchoty i jízdy) bez ohledu na hodnost; Kriegsleute se v překladu jednotně uvádí jako „válečníci“.
+- id: valecny-pan
+  cs: válečný pán
+  kategorie: velitele
+  hledat: [válečn\w* pán, válečn\w* pan]
+  pozn: Panovník nebo vrchnost, která válku vede a platí; zaměstnavatel celého vojska.
+- id: valecny-plukovnik
+  cs: válečný plukovník
+  kategorie: velitele
+  hledat: [\bválečn\w* plukovní\w*]
+  pozn: U Wintzenbergera obecně zkušený vojenský velitel (autor rad, předkové adresáta), ne úřad nejvyššího polního hejtmana.
+- id: valecny-rad
+  cs: válečný řád
+  kategorie: pravo
+  pozn: Souhrn předpisů pro kázeň, správu, úřady a právo ve vojsku (vedle artikulního listu).
+- id: valecny-rada
+  cs: válečný rada
+  kategorie: velitele
+  hledat: [válečn\w* rad]
+  pozn: Člen válečné rady – sboru zkušených mužů, s nimiž se nejvyšší polní hejtman radí o tažení.
+- id: valecny-slib
+  cs: obecný válečný slib
+  kategorie: pravo
+  hledat: [válečn\w* slib]
+  pozn: Obecný závazek všeho válečného lidu; vyšší úředníci skládali navíc zvláštní přísahu na úřad (Eydtspflicht).
+- id: valecny-vuz
+  cs: válečný vůz (Heerwagen)
+  kategorie: sluzba
+  hledat: ['válečn\w* v[ůo]z\w*']
+  pozn: Nákladní a zásobovací vůz proviantní a jezdecké kolony v tážním řádu vojska.
+- id: varhanove-delo
+  cs: varhanové dělo
+  kategorie: delostrelectvo
+  hledat: [varhanov\w* děl]
+  pozn: Mnohahlavňové dělo – řada malých hlavní na společném loži, odpalovaných postupně nebo najednou; staví se před šik nebo do průlomu.
+- id: vazky
+  cs: váhy (vážky)
+  kategorie: mereni
+  hledat: [\bvážk\w*, \bváh(y|ách)\b]
+- id: vbersold
+  cs: přeplatek
+  kategorie: zold
+  hledat: [přeplat, příplat]
+  pozn: Übersold – částka nad prosté žoldy mužstva, kterou dostával hejtman praporce a z níž se platily vyšší žoldy úřadů, dvojžoldnéřů a šlechticů; v textu též „příplatek k žoldu“.
+- id: vedro
+  cs: vědro
+  kategorie: miry
+  hledat: [\d věd(ra|er|ro)\b]
+  pozn: Eimer – větší míra na víno o několika imi.
+- id: vegetius
+  cs: Vegetius
+  kategorie: osoby
+  hledat: [vegeti]
+  pozn: Publius Flavius Vegetius Renatus (asi 400 n. l.), autor nejvlivnější antické příručky o vojenství Epitoma rei militaris.
+- id: velitele
+  cs: velitelé
+  kategorie: velitele
+  pozn: Doslova „lidé rozkazu“ – souhrnně všichni, kdo ve vojsku velí, od plukovníka po rotmistra.
+- id: ventidius
+  cs: Ventidius Bassus
+  kategorie: osoby
+  hledat: [ventidi]
+  pozn: Publius Ventidius Bassus, z prostého poháněče mezků se stal konzulem a roku 38 př. n. l. porazil Parthy.
+- id: verejny-rad
+  cs: veřejný řád
+  kategorie: pravo
+  pozn: Obecný pořádek, disciplína a správní řád v táboře (Gemein Regiment, Policey).
+- id: verona
+  cs: Verona
+  kategorie: mista
+  hledat: [\bVeron\w*]
+- id: vetrna-svice
+  cs: větrná svíce
+  kategorie: delostrelectvo
+  hledat: ['větrn\w* sv[íi]c']
+  pozn: Smolná svíce či pochodeň odolná větru k osvětlení při nočních pracích a v boji.
+- id: vetrny-mech
+  cs: větrný měch
+  kategorie: delostrelectvo
+  hledat: [větrn\w* měch\w*, \bvětrník\w*]
+  pozn: Dvojitý měch či větrací zařízení vhánějící čerstvý vzduch trubicemi do vzdálených podkopových štol.
+- id: vevoda-urbinsky
+  cs: vévoda z Urbina
+  kategorie: osoby
+  hledat: [\bvévod\w* z Urbina]
+  pozn: Francesco Maria I. della Rovere (1490–1538), vrchní velitel benátských vojsk; jeden z Tartagliových tazatelů.
+- id: vez
+  cs: věž
+  kategorie: opevneni
+  hledat: [\bvěž\w*, \bvěží\b]
+- id: vicko-panvicky
+  cs: víčko pánvičky
+  kategorie: zbrane
+  hledat: [víčk\w* pánvič]
+  pozn: Otočná krytka pánvičky doutnákového zámku. Po nasypání zápalného prachu se zavře a přebytečný prach se z ní oklepe a odfoukne, aby mušketa nevystřelila předčasně.
+- id: vidlice
+  cs: vidlice
+  kategorie: zbrane
+  hledat: [\bvidlic]
+  pozn: Gabel – opěrná vidlice pod hlaveň těžké muškety.
+- id: vitr
+  cs: vítr (směr)
+  kategorie: mereni
+  hledat: [\bvětr\w*, \bvítr\b]
+  pozn: 'Osm větrů = osm hlavních směrů na buzole: Tramontana – sever, Greco – severovýchod, Levante – východ, Sirocco – jihovýchod, Ostro – jih, Garbino (Libeccio) – jihozápad, Ponente – západ, Maistro – severozápad.'
+- id: vlasi
+  cs: Vlaši
+  kategorie: mista
+  hledat: [\bvlašs, \bvlach, \bitalsk]
+  pozn: Welsche – dobově Italové (Vlaši), někdy obecně Románi.
+- id: vnejsi-dilo
+  cs: vnější dílo
+  kategorie: opevneni
+  hledat: [vnější\w* díl]
+- id: vnejsi-polygon
+  cs: vnější mnohoúhelník
+  kategorie: opevneni
+  hledat: [mnohoúhelník]
+  pozn: Strana mnohoúhelníku spojující špice dvou sousedních bašt.
+- id: vodni-mech
+  cs: vodní měch
+  kategorie: delostrelectvo
+  hledat: [vodn\w* měch\w*]
+  pozn: Sací měchové čerpadlo se zpětnými záklopkami k tichému odčerpávání spodní vody z hlubokých štol.
+- id: vodni-prikop
+  cs: vodní příkop
+  kategorie: opevneni
+  hledat: [vodn\w* příkop\w*]
+  pozn: Zaplavený pevnostní příkop chránící patu hradeb před přímým podkopem i ztečí.
+- id: vodorovne
+  cs: vodorovná poloha
+  kategorie: mereni
+  hledat: [\bvodorovn\w*]
+  pozn: A livello – hlaveň vodorovně, s elevací 0; „tiro aliuellato“ = vodorovný výstřel.
+- id: vojak
+  cs: voják
+  kategorie: jednotky
+  pozn: Milite – voják, válečník.
+- id: vojenstvi
+  cs: vojenství (válečné řemeslo)
+  kategorie: jednotky
+  hledat: [\bválečn\w* řemesl\w*, \bvojenstv\w*]
+- id: vojsko
+  cs: vojsko
+  kategorie: jednotky
+  hledat: [\bvojsk\w*]
+- id: volba-zbrani
+  cs: volba zbraní
+  kategorie: pravo
+  hledat: [\bvolb\w* zbraní]
+  pozn: Právo zvolit zbraně příslušelo vyzvanému.
+- id: vozka
+  cs: vozka
+  kategorie: delostrelectvo
+  hledat: [\bvozk, \bvozataj]
+- id: vozmistr
+  cs: vozmistr
+  kategorie: delostrelectvo
+  hledat: [vozmist]
+  pozn: Úředník nad vozy, koňmi a postroji (Geschirr) dělostřelectva či trénu.
+- id: vozova-hradba
+  cs: vozová hradba
+  kategorie: opevneni
+  hledat: [vozov\w* hradb]
+  pozn: Kruh nebo čtverec vozů spojených řetězy jako opevnění ležení nebo dělostřelectva.
+- id: vrchnost
+  cs: vrchnost
+  kategorie: osoby
+  hledat: [\bvrchnost]
+  pozn: Obrigkeit – zeměpanská či městská vrchnost, které podléhají poddaní i posádka.
+- id: vrhaci-stroj
+  cs: vrhací stroj
+  kategorie: delostrelectvo
+  hledat: [vrhac\w* stroj]
+  pozn: Váhový vrhací stroj s protizávažím (trebuchet) k metání těžkých břemen, kamenů či mršin do obleženého města.
+- id: vrubovka
+  cs: vrubovka
+  kategorie: zold
+  pozn: Dřevěná vrubová hůlka (Holzkerbe) sloužící k záznamu dluhů vojáků za potraviny odebrané na úvěr od markytánů do vyplacení žoldu.
+- id: vtokovy-nalitek
+  cs: vtokový nálitek
+  kategorie: delostrelectvo
+  pozn: Přebytečný kovový nálitek po lití olověných kulí, který se musí před použitím odštípnout a začistit.
+- id: vudce
+  cs: vůdce
+  kategorie: velitele
+  hledat: [\bvůdc, \bvůdce]
+  nepouzivat: [fýrer]
+  pozn: Poddůstojník praporce volený z obce; jde před šikem a vede knechty na pochodu, jinak pomáhá šikovatelům. U jízdy jezdec, který s kvartýrmistrem rozděluje ubytování. Bral dvojitý žold.
+- id: vybusna-naloz
+  cs: výbušná nálož
+  kategorie: delostrelectvo
+  hledat: [výbušn\w* nálož]
+  pozn: Třaskavá nálož (petarda) v ohňostrojích a útočných kyjích.
+- id: vykupne
+  cs: výkupné
+  kategorie: zold
+  hledat: [výkupn]
+  pozn: Výkupné za zajatce; podle Lavatera měsíční žold za osobu.
+- id: vymalovani
+  cs: potupné vymalování
+  kategorie: pravo
+  hledat: [\bvymal\w*, \bna hanbu]
+  pozn: Pingere – namalovat nepřítele potupně (hlavou dolů) a vystavit obraz, když se nedostaví k souboji.
+- id: vymerovaci-nacini
+  cs: vyměřovací náčiní
+  kategorie: delostrelectvo
+  pozn: Šablony, měrky a pomůcky k měření ráží děl a kulí.
+- id: vymetani-truhel
+  cs: vymetání truhel
+  kategorie: pravo
+  hledat: [(vybíjen|vymetán)\w* truhel]
+  pozn: Kistenfegen – posměšně o drancování zanechaného trénu a zavazadel, kvůli němuž se zanedbává boj.
+- id: vypad
+  cs: výpad
+  kategorie: sluzba
+  hledat: ['\bvýpad(?!n)']
+  pozn: Útok obležených z pevnosti na obléhatele.
+- id: vypalne
+  cs: výpalné
+  kategorie: zold
+  hledat: [výpaln]
+  pozn: Výkupné, které obec platila, aby nebyla vypálena; vymáhat je bez rozkazu bylo zakázáno.
+- id: vypar
+  cs: výpar (větrnost)
+  kategorie: delostrelectvo
+  hledat: [\bvýpar\w*, \bvětrnost\w*]
+  pozn: Exhalatio – „větrný výpar“, který podle Tartaglii vzniká z hořícího prachu a vyhání kouli; dobová představa o síle výstřelu.
+- id: vypoved
+  cs: výpověď
+  kategorie: pravo
+  hledat: [výpověd]
+  pozn: Urgicht – doznání obviněného, zvl. z útrpného výslechu; před popravou se veřejně předčítalo.
+- id: vyprava
+  cs: výprava
+  kategorie: sluzba
+  hledat: [\bvýprav]
+  pozn: Malý oddíl vyslaný na průzkum nebo kořist.
+- id: vyprosteni
+  cs: vyproštění
+  kategorie: sluzba
+  hledat: [vyproštěn]
+  pozn: Pomoc zvenčí, která zruší obležení pevnosti.
+- id: vysada
+  cs: výsada
+  kategorie: pravo
+  hledat: [výsad, útočišt]
+  pozn: Freiheit – výsada dělostřelectva, zvl. právo útočiště pro toho, kdo zabil bez úmyslu a utekl k dělům. U Wintzenbergera drží zbrojmistr císařskou výsadu (útočiště) ve svém stanu (018r).
+- id: vysoke-urady
+  cs: vysoké úřady
+  kategorie: velitele
+  hledat: [\bvysok\w* úřad]
+  pozn: Velitelské a správní úřady pluku placené ze stavu plukovníka.
+- id: vysunuty-zlom
+  cs: vysunutý zlom
+  kategorie: opevneni
+  pozn: Výstupek či zalomení vozové hradby vysunuté před řadu vozů (Schnepfen, Kröpfung), odkud střelci bočně postřelují útočníky.
+- id: vyterak
+  cs: vytěrák
+  kategorie: delostrelectvo
+  hledat: ['\bvytěrá[kc]']
+  pozn: Nástroj na dlouhé násadě k vyčištění a uhašení hlavně děla po výstřelu, před dalším nabitím.
+- id: vyvrt
+  cs: vývrt (hlavně)
+  kategorie: delostrelectvo
+  hledat: [\bvývrt\w*]
+- id: vyzbrojni-vuz
+  cs: výzbrojní vůz
+  kategorie: sluzba
+  hledat: ['výzbrojn\w* v[ůo]z']
+  pozn: Vůz s nářadím, materiálem a výzbrojí při dělostřelectvu; srov. zbrojní vůz.
+- id: vyzva
+  cs: výzva k souboji
+  kategorie: pravo
+  hledat: [\bvýzv\w*]
+- id: vyzvany
+  cs: vyzvaný
+  kategorie: pravo
+  hledat: [\bvyzvan\w*]
+  pozn: Reo – vyzvaný (obžalovaný), který volí zbraně.
+- id: vyzyvaci-list
+  cs: vyzývací list
+  kategorie: pravo
+  hledat: [\bvyzývac\w* list\w*]
+  pozn: Cartello – písemná výzva k souboji, na kterou vyzvaný odpovídá vlastním listem.
+- id: vyzyvatel
+  cs: vyzyvatel
+  kategorie: pravo
+  hledat: [\bvyzyvatel\w*]
+- id: vzpoura
+  cs: vzpoura
+  kategorie: pravo
+  hledat: [\bvzpour]
+  pozn: Hromadné vzepření vojáků proti velitelům, zpravidla kvůli žoldu; artikule ji trestají jako jeden z nejtěžších zločinů.
+- id: werder
+  cs: Felix Werder
+  kategorie: osoby
+  hledat: [\bwerder\b]
+  pozn: Curyšský puškař (1591–1673), autor zlacených pistolí; identifikace překladatele.
+- id: werdmuller
+  cs: Werdmüller
+  kategorie: osoby
+  hledat: [werdmüller]
+  pozn: Patrně Hans Georg Werdmüller (1616–1678), curyšský inženýr opevnění (básně v předsádce).
+- id: werkstrevice
+  cs: dílenský střevíc
+  kategorie: miry
+  hledat: [dílensk\w* střevíc\w*]
+  pozn: Řemeslná a stavební délková stopa (Werkschuh) užívaná při vyměřování hloubky podkopových štol.
+- id: wurttembersko
+  cs: Kryštof Württemberský
+  kategorie: osoby
+  hledat: [kryštof, württemb, wirtemb]
+  pozn: Kryštof (Christoph), vévoda württemberský (1515–1568), komu je kniha věnována.
+- id: wurttembersko-zeme
+  cs: Württembersko
+  kategorie: mista
+  hledat: [württembersk, wirtembersk]
+- id: zadni-obrana
+  cs: zadní obrana
+  kategorie: opevneni
+  hledat: [zadní\w* obran, druh\w* flank]
+  pozn: Úsek kurtiny od flanky k bodu, odkud lze ostřelovat čelo protější bašty; též druhá flanka (fr. second flanc).
+- id: zadni-sance
+  cs: zadní šance
+  kategorie: opevneni
+  hledat: [zadní\w* šanc]
+  pozn: Vnitřní náhradní opevnění za ohroženým dílem; srov. retranšement.
+- id: zadni-voj
+  cs: zadní voj
+  kategorie: sluzba
+  hledat: [zadní\w* voj]
+- id: zadostiucineni
+  cs: zadostiučinění
+  kategorie: pravo
+  hledat: [\bzadostiučiněn\w*]
+- id: zahajeni-soudu
+  cs: zahájení soudu
+  kategorie: pravo
+  hledat: ['zah[aá]j\w* soud']
+  pozn: Verbannung des Rechten – slavnostní otevření soudu, jímž se pod pokutou zakazuje soud rušit.
+- id: zahrazeny-bataillon
+  cs: zahrazený bataillon
+  kategorie: jednotky
+  hledat: [\bzahrazen\w* bataillon\w*]
+- id: zajatec
+  cs: zajatec
+  kategorie: pravo
+  hledat: [\bzajat\w*]
+- id: zakladni-sik
+  cs: základní šik
+  kategorie: jednotky
+  hledat: [základn\w* šik]
+  pozn: Švadrony postavené v jedné frontě, z níž se tvoří bitevní šiky (s. 101–102).
+- id: zakolnik
+  cs: zákolník
+  kategorie: delostrelectvo
+  hledat: [\bzákolník\w*]
+  pozn: Kolík v konci nápravy, aby kolo nespadlo.
+- id: zakop
+  cs: zákop
+  kategorie: opevneni
+  hledat: [\bzákop, \bzákop(|u|y|ů|ech)\b]
+  pozn: Tranchée – zákop; u Lavatera (výklad, s. 124–125) i souvislé opevnění kolem celého ležení (obkličovací linie).
+- id: zakopnik
+  cs: zákopník
+  kategorie: opevneni
+  hledat: [\bzákopník\w*]
+  pozn: Dělník najatý či povolaný ke kopání zákopů, šancí a úpravě cest (Schanzgräber).
+- id: zalarnik
+  cs: žalářník
+  kategorie: pravo
+  hledat: [žalářní]
+- id: zalmistr
+  cs: platebník
+  kategorie: zold
+  hledat: [platební]
+  pozn: Úředník (nebo písař), který vyplácí žold podle rejstříků; pomocník pokladníka.
+- id: zalobce
+  cs: žalobce
+  kategorie: pravo
+  hledat: [\bžalobc\w*]
+  pozn: Strana, která podává žalobu (Part).
+- id: zaloha
+  cs: záloha
+  kategorie: sluzba
+  hledat: ['zálo[hz]']
+  pozn: Halt – ukrytý oddíl, který udeří nepříteli z boku nebo do zad.
+- id: zapal
+  cs: zápal
+  kategorie: delostrelectvo
+  hledat: [\bzápal(|u|em)\b]
+- id: zapalny-prach
+  cs: zápalný prach
+  kategorie: delostrelectvo
+  hledat: [zápaln\w* prach]
+  pozn: Jemně mletý, rychle zážehový prach s vysokým podílem ledku k plnění zátravky a pánvičky.
+- id: zapalny-sip
+  cs: zápalný šíp
+  kategorie: delostrelectvo
+  hledat: [(zápaln|ohniv)\w* šíp]
+  pozn: Šíp či střela s váčkem ze zápalné směsi vystřelovaný z luku, kuše či děla k zapálení střech a opevnění.
+- id: zapalovaci-hul
+  cs: zapalovací hůl
+  kategorie: delostrelectvo
+  hledat: [zapalovac]
+  pozn: Hůl (tyč) s upevněným doutnákem, jíž puškař zapaluje nálož děla.
+- id: zastita
+  cs: záštita (kryt)
+  kategorie: opevneni
+  hledat: [\bzáštit\w*]
+  pozn: Riparo – narychlo zřízený kryt nebo náspy za průlomem.
+- id: zastup
+  cs: zástup
+  kategorie: jednotky
+  hledat: ['\bzástup(y|u|ů|ech|em|ům)?\b']
+  pozn: Reyen – muži stojící v šiku za sebou (do hloubky), protějšek řady (Glied).
+- id: zastupce
+  cs: zástupce (v souboji)
+  kategorie: pravo
+  hledat: [\bzástupc\w*, \bzástupce\b]
+  pozn: Campione – kdo bojuje v souboji za jiného (např. za ženu, starce nebo kněze).
+- id: zatka
+  cs: zátka
+  kategorie: delostrelectvo
+  hledat: [\bzátk]
+  pozn: Dřevěný (obvykle lipový či topolový) válec či špunt zarážený před prachovou nálož před založením kamenné koule.
+- id: zatlouci
+  cs: zatlučení (děla)
+  kategorie: delostrelectvo
+  hledat: [\bzatluč\w*, \bzatlouc\w*]
+  pozn: Inchiodare – zatlouct hřeb do zápalu a tím dělo vyřadit.
+- id: zatoceni
+  cs: zatočení
+  kategorie: jednotky
+  hledat: [zatoč, zakruž]
+  pozn: Schwenken / Schwingen – otočení (kolo) celého semknutého šiku kolem krajního zástupu, „napůl nebo zcela“ (tisk úhel neuvádí; pravděpodobně o čtvrt nebo půl kruhu).
+- id: zatravka
+  cs: zátravka
+  kategorie: delostrelectvo
+  hledat: [zátravk]
+  pozn: Tenký kanálek v zadní části hlavně nad prachovou komorou, kterým se zapaluje výmetná nálož.
+- id: zavazek
+  cs: závazek
+  kategorie: pravo
+  pozn: Pflicht – povinnost stvrzená přísahou či slibem, jíž je voják vázán k válečnému pánovi a artikulům; srov. válečný slib (Kriegßpflicht).
+- id: zaver
+  cs: závěr (děla)
+  kategorie: delostrelectvo
+  hledat: [\bzávěr\w*]
+- id: zavora
+  cs: závora
+  kategorie: opevneni
+  hledat: [\bzávor]
+  pozn: Schlagbaum – sklopné břevno uzavírající cestu před branou nebo průchod v opevnění.
+- id: zbabelec
+  cs: zbabělec
+  kategorie: pravo
+  hledat: [\bzbaběl\w*]
+  pozn: Poltrone – zbabělec; urážka, která volá po souboji.
+- id: zbran
+  cs: zbraň
+  kategorie: zbrane
+  pozn: Gewehr / Wehr – souhrnný název zbraně (zejména hlavní pěší zbraně – muškety či píky, případně poboční zbraně).
+- id: zbroj
+  cs: zbroj
+  kategorie: zbrane
+  hledat: [zbroj\b, zbroje, zbrojí, brněn]
+  pozn: Harnisch – brnění, zbroj. „Kriegsrüstung“ ve smyslu válečných příprav a výzbroje (např. „Von allerhand Kriegßrüstung“) překládej „výzbroj“.
+- id: zbrojmistr
+  cs: zbrojmistr
+  kategorie: delostrelectvo
+  hledat: [zbrojmist, zbrojní\w* mist]
+  nepouzivat: [zbrojní mistr]
+  pozn: Velitel dělostřelectva a zbrojnice (Zeugmeister); nejvyšší (polní) zbrojmistr velí celému dělostřeleckému „pluku“.
+- id: zbrojmistr-zbrojnice
+  cs: zbrojmistr zbrojnice
+  kategorie: delostrelectvo
+  hledat: [zbrojmist\w* zbrojnic]
+  pozn: Správce stálé zemské zbrojnice; na rozdíl od polního zbrojmistra není válečným radou.
+- id: zbrojni-pan
+  cs: zbrojní pán
+  kategorie: delostrelectvo
+  hledat: [zbrojní\w* pán, správc\w* zbrojnic]
+  pozn: Zeugherr – člen městské vrchnosti, který spravuje zbrojnici a dělostřelectvo pevnosti; nadřízený konstáblů. Odlišit od zbrojmistra (Zeugmeister).
+- id: zbrojni-pisar
+  cs: zbrojní písař
+  kategorie: delostrelectvo
+  hledat: [zbrojní\w* písař]
+  pozn: Písař dělostřelectva, který vede soupisy děl, munice a osob a zapisuje jejich výdej.
+- id: zbrojni-sluzebnik
+  cs: zbrojní služebník
+  kategorie: delostrelectvo
+  hledat: [zbrojní\w* služebník]
+  pozn: Jízdní pomocník zbrojmistra (šlechtic i nešlechtic), který vyřizuje jeho rozkazy a dohlíží na pořádek vozů dělostřelectva na pochodu.
+- id: zbrojni-sorc
+  cs: zbrojní šorc
+  kategorie: zbrane
+  pozn: Ochranný pancéřový či kožený chránič spodní části těla (Schurz).
+- id: zbrojni-vuz
+  cs: zbrojní vůz
+  kategorie: delostrelectvo
+  hledat: ['zbrojní\w* v[ůo]z']
+- id: zbrojnice
+  cs: zbrojnice
+  kategorie: delostrelectvo
+  hledat: [zbrojnic]
+- id: zbrojny-kun
+  cs: zbrojný kůň
+  kategorie: zold
+  hledat: [\bzbrojn\w* (kon|koň|kůň)]
+  pozn: Kůň s plně vyzbrojeným jezdcem, za kterého se při přehlídce platí žold; podle počtu zbrojných koní se vyměřovalo i vydržování velitelů.
+- id: zdvihaci-most
+  cs: zdvíhací most
+  kategorie: opevneni
+  hledat: [\bzdvíhac\w* most\w*, \bpadac\w* most\w*]
+- id: zdvojovani
+  cs: zdvojování
+  kategorie: jednotky
+  hledat: [zdvoj]
+  pozn: 'Manévr oranžské taktiky: vsunutí sudých řad nebo zástupů do lichých za účelem zhuštění či rozšíření šiku. „Von halben Reyen“ = polovinami zástupů: zadní polovina řad vstoupí do přední.'
+- id: zebrik
+  cs: žebřík (útočný)
+  kategorie: opevneni
+  hledat: [\bžebří\w*]
+  pozn: Scala – útočný žebřík; Della Valle popisuje skládací, provazové a háčkové žebříky (kniha II).
+- id: zelezo-piky
+  cs: železo (píky)
+  kategorie: zbrane
+  pozn: Eysen – železná hlavice píky s hrotem; „u hrotu nebo u železa“ = přehmat až k hlavici.
+- id: zemske-stavy
+  cs: zemské stavy
+  kategorie: osoby
+  hledat: [zemsk\w* stav]
+  pozn: Landschaft – stavy země (šlechta, duchovenstvo, města), které pán svolává k poradě o válce a o penězích na ni.
+- id: zemsky-biric
+  cs: zemský biřic
+  kategorie: velitele
+  hledat: [zemsk\w* biřic]
+  pozn: Freyweibel („svobodný biřic“) – v bernské správě civilní úředník, který řídil soudní jednání v zemských soudech (Landgerichte) v okolí Bernu; nejde o vojenskou hodnost.
+- id: zemsky-lid
+  cs: zemský lid
+  kategorie: jednotky
+  hledat: [zemsk\w* lid]
+  pozn: Landvolk – domácí poddaní povolaní ke zbrani (zemská hotovost), na rozdíl od najatého válečného lidu.
+- id: zemsky-usedlik
+  cs: zemský usedlík
+  kategorie: osoby
+  hledat: ['zemsk\w* usedl[íi]k']
+  pozn: Usedlý poddaný či nižší šlechtic vázaný k zemské obraně.
+- id: zeug
+  cs: výzbroj a dělostřelectvo (Zeug)
+  kategorie: delostrelectvo
+  pozn: 'Zeug – široký pojem: výzbroj a materiál, dělostřelecký park (děla s nářadím a municí), povozy, ale i vojsko vůbec (reisiger Zeug = jízda, Fußzeug = pěchota). Překládá se podle kontextu.'
+- id: zimni-lezeni
+  cs: zimní ležení
+  kategorie: opevneni
+  hledat: [zimní\w* ležen]
+- id: zlaty
+  cs: zlatý
+  kategorie: miry
+  hledat: [\bzlat(ý|ých|ým|ými|é|ou)\b]
+  pozn: Rýnský zlatý (Gulden) – účetní mince; 1 zlatý = 15 bacenů = 60 krejcarů.
+- id: zlaty-golden
+  cs: zlatý golden
+  kategorie: miry
+  hledat: [\bgolden\w*]
+  pozn: Zlatá mince (na rozdíl od účetního zlatého).
+- id: znalec-valecnictvi
+  cs: znalec válečnictví
+  kategorie: velitele
+  hledat: [znalc\w* válečnictv]
+  pozn: Zkušený, války znalý muž – rádce válečného pána a velitelů (1. kniha); v 5. knize zkušený velitel přidělovaný k posádkám pohraničních srubů.
+- id: zneuziti-prevahy
+  cs: zneužití převahy
+  kategorie: pravo
+  hledat: [\bzneužit\w* převah\w*]
+  pozn: Superchiaria – nečestná převaha (přesila, výhoda zbraní), která zbavuje vítězství cti.
+- id: zold
+  cs: žold
+  kategorie: zold
+  hledat: [žold, \bžold\w*]
+  pozn: Sold – měsíční plat žoldnéře; měsíc se počítal na 30 dní. Jednoduchý žold pěšáka činil 4 zlaté.
+- id: zopyros
+  cs: Zópyros
+  kategorie: osoby
+  hledat: [zópyr]
+  pozn: Peršan, který se podle Hérodota zmrzačil, aby lstí vydal Babylón králi Dareiovi I.
+- id: zorna-cara
+  cs: zorná čára
+  kategorie: mereni
+  hledat: [\bzorn\w* čár\w*, \bzáměrn\w* přímk\w*]
+  pozn: Linea visuale – přímka od zadního přes přední mířidlo k cíli; Tartaglia ji srovnává s dráhou koule.
+- id: zpevacka
+  cs: zpěvačka
+  kategorie: delostrelectvo
+  hledat: [zpěvač]
+  pozn: Singerin – těžké obléhací dělo podobné slavíku (Nachtigall), o něco kratší než on.
+- id: zpravodajska-vystraha
+  cs: varování (zvěst)
+  kategorie: sluzba
+  hledat: ['\bvarován[íi]\b']
+  pozn: Včasná výstraha před nepřátelským tažením na základě zpráv zvědů umožňující obsadit připravené sruby.
+- id: zradce
+  cs: zrádce (obvinění ze zrady)
+  kategorie: pravo
+  hledat: [\bzrád\w*]
+- id: zrneni
+  cs: zrnění prachu
+  kategorie: delostrelectvo
+  pozn: Granare – zrnit prach (protlačit vlhkou směs sítem). Podle Tartaglii se zrní jen jemný prach do ručnic a arkebuz, hrubý dělový prach se nezrní.
+- id: ztracena-straz
+  cs: ztracená stráž
+  kategorie: sluzba
+  hledat: [ztracen\w* stráž, sentinel\w* perdu]
+  pozn: Nejzazší stálá stráž před pevností či ležením; střídá se každou hodinu.
+- id: ztraceny-houf
+  cs: ztracený houf
+  kategorie: jednotky
+  hledat: [ztracen\w* houf]
+  pozn: Útočný předvoj pěchoty z dobrovolníků nebo vylosovaných, který jde do boje první (franc. enfants perdus).
+- id: zurich
+  cs: Curych
+  kategorie: mista
+  hledat: [\bcurych]
+- id: zved
+  cs: zvěd
+  kategorie: sluzba
+  hledat: [\bzvěd]
+  pozn: Průvodce a vyzvědač, který zná cesty, brody a mosty; vede předvoj a přináší zprávy o nepříteli.
+- id: zvedac
+  cs: zvedač
+  kategorie: delostrelectvo
+  hledat: [zvedač]
+  pozn: Pomocník u dělostřelectva – překládá těžká děla z vozu na vůz, maže je, nakládá a skládá munici; osm zvedačů vede jejich vlastní mistr (Schneller Zeugmeyster, Vorgeher).
+- id: zvedaci-koza
+  cs: zvedací koza
+  kategorie: delostrelectvo
+  hledat: [zvedací\w* koz]
+  pozn: Trojnohý dřevěný zvedák s kladnicemi ke zvedání těžkých hlavní děl z vozů na lafety.

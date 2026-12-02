@@ -23,7 +23,7 @@ knihy/<slug>/
 Slučování všech tří vrstev zajišťuje jediný sdílený modul **`nastroje/glosar_io.py`**, který volá jak `nastroje/build.py`, tak `nastroje/over_strany.py` — validátor a build tak pracují nad identickým výsledkem.
 
 > [!NOTE]
-> Build dál do `docs/<kniha>/data.js` ukládá **pouze hesla, která se v dané knize skutečně vyskytují** (buď přes `{Termín}` nebo přes `hledat`). Přidání nových pojmů do `glosar/zaklad.yaml` proto nijak nezvětší `data.js` ostatních knih.
+> Build do `docs/<kniha>/data.js` ukládá **pouze hesla, která mají pro jazyk knihy cizojazyčný ekvivalent a jsou v textu knihy skutečně označena jako `{Termín}`** (zobrazovaná jako `[Termín]`). Přidání nových pojmů do `glosar/zaklad.yaml` proto nijak nezvětší `data.js` ani nezanese cizí pojmy do rejstříků jiných knih.
 
 ---
 

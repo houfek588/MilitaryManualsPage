@@ -184,7 +184,11 @@ class TestBuildSyntetickaKniha(unittest.TestCase):
             (kdir / 'glosar.yaml').write_text(
                 'kategorie:\n  opevneni: Opevnění\nhesla:\n'
                 '  - id: basta\n    cs: bašta\n    kategorie: opevneni\n'
-                '    tvary: [bastion, cœur]\n    hledat: ["\\\\bbašt"]\n',
+                '    tvary: [bastion, cœur]\n    hledat: ["\\\\bbašt"]\n'
+                '  - id: bez-zavorky\n    cs: jádro\n    kategorie: opevneni\n'
+                '    tvary: [noyau]\n    hledat: ["\\\\bjádr"]\n'
+                '  - id: bez-tvaru\n    cs: pevně\n    kategorie: opevneni\n'
+                '    hledat: ["\\\\bpevn"]\n',
                 encoding='utf-8',
             )
             (kdir / 'strany' / 'titul.yaml').write_text(
@@ -203,6 +207,8 @@ class TestBuildSyntetickaKniha(unittest.TestCase):
             self.assertEqual(data['oddily'][0]['de'], 'Page de titre')
             self.assertEqual(data['bloky'][0]['de'], 'Le cœur du bastion tient ferme.')
             self.assertEqual(data['demap'].get('coeur'), 'basta')
+            # Do rejstříku smí jen heslo označené {Termín} s cizojazyčným ekvivalentem
+            self.assertEqual([h['id'] for h in data['hesla']], ['basta'])
             # Neznámý jazykový kód nesmí spadnout
             self.assertEqual(build.jazyk_info('pt')['nazev'], 'PT')
 

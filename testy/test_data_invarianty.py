@@ -100,6 +100,7 @@ class TestDataInvarianty(unittest.TestCase):
                         self.assertTrue((obr_dir / b['img']).exists(), f'{slug}: chybí obrázek {b["img"]}')
 
                 for h in data['hesla']:
+                    self.assertTrue(h.get('de'), f'{slug}: heslo {h["id"]} v rejstříku nemá cizojazyčný ekvivalent')
                     for bi, od, do_ in h['v']:
                         self.assertGreaterEqual(bi, 0)
                         self.assertLess(bi, len(bloky))
