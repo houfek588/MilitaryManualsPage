@@ -16,7 +16,21 @@ KNIHY = KOREN / 'knihy'
 def _nacti_edici(slug):
     cesta = DOCS / slug / 'data.js'
     raw = cesta.read_text(encoding='utf-8')
-    return json.loads(raw.removeprefix('window.EDICE = ').rstrip().rstrip(';'))
+    data = json.loads(raw.removeprefix('window.EDICE = ').rstrip().rstrip(';'))
+    if data.get('casti'):
+        bloky = [None] * data['bloky_pocet']
+        for c in data['casti']:
+            soub = DOCS / slug / c['f'].split('?')[0]
+            assert soub.exists(), f'Chybí část {soub}'
+            craw = soub.read_text(encoding='utf-8').strip()
+            prefix = f'window.EDICE_CAST({c["i"]},'
+            assert craw.startswith(prefix) and craw.endswith(');'), f'Neplatný formát {soub}'
+            arr = json.loads(craw[len(prefix):-2])
+            assert len(arr) == c['do'] - c['od'], f'Nesedí počet bloků v {soub}'
+            bloky[c['od']:c['do']] = arr
+        assert all(b is not None for b in bloky), f'{slug}: mezery v částech bloků'
+        data['bloky'] = bloky
+    return data
 
 
 class TestDataInvarianty(unittest.TestCase):
@@ -37,6 +51,16 @@ class TestDataInvarianty(unittest.TestCase):
         self.assertIn('Bayerische Staatsbibliothek', o_proj)
         self.assertIn('Universitätsbibliothek Bern', o_proj)
         self.assertIn('Getty Research Institute', o_proj)
+        # SEO: meta description, Open Graph, sitemap.xml a robots.txt
+        for nazev in ('index.html', 'o-projektu.html'):
+            html = (DOCS / nazev).read_text(encoding='utf-8')
+            self.assertIn('<meta name="description"', html)
+            self.assertIn('property="og:title"', html)
+        self.assertTrue((DOCS / 'sitemap.xml').exists())
+        self.assertTrue((DOCS / 'robots.txt').exists())
+        sm = (DOCS / 'sitemap.xml').read_text(encoding='utf-8')
+        for slug in self.knihy:
+            self.assertIn(f'/{slug}/</loc>', sm)
 
     def test_vsechny_knihy_maji_platna_data_a_obrazky(self):
         self.assertGreaterEqual(len(self.knihy), 1)

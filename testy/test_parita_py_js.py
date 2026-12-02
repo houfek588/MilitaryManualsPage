@@ -128,6 +128,21 @@ class TestParitaPyJs(unittest.TestCase):
         self.assertEqual(out['nahore']['top'], 612)  # 200 + 540 - 120 - 8
         self.assertEqual(out['nahore']['left'], 492)  # 800 - 300 - 8 (ořez pravého okraje)
 
+    def test_casti_pro_rozsah(self):
+        skript = (
+            "const api=require(process.argv[1]);"
+            "const casti=[{i:0,od:0,do:250},{i:1,od:250,do:500},{i:2,od:500,do:620}];"
+            "console.log(JSON.stringify({"
+            "jedna: api.castiProRozsah(casti, 260, 400).map(x=>x.i),"
+            "pres: api.castiProRozsah(casti, 240, 260).map(x=>x.i),"
+            "vse: api.castiProRozsah(casti, null, null).map(x=>x.i)"
+            "}));"
+        )
+        out = _spust_node(skript, {})
+        self.assertEqual(out['jedna'], [1])
+        self.assertEqual(out['pres'], [0, 1])
+        self.assertEqual(out['vse'], [0, 1, 2])
+
 
 if __name__ == '__main__':
     unittest.main()

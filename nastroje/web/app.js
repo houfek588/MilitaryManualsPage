@@ -82,8 +82,14 @@ function vypoctiPoziciBubliny(rect, bub, vp, scroll) {
   return {left: Math.round(scroll.x + x), top: Math.round(scroll.y + yView), nahore: !doleVe && nahoreVic};
 }
 
+function castiProRozsah(casti, od, doo) {
+  if (!casti || !casti.length) return [];
+  if (od == null || doo == null) return casti;
+  return casti.filter(c => c.od < doo && c.do > od);
+}
+
 if (typeof module !== 'undefined' && module.exports && typeof document === 'undefined') {
-  module.exports = {normNem, normIt, bezDiakritiky, plain, vytvorNajdiHeslo, potomciOddilu, slucTiskoveRozsahy, najdiPozici, vypoctiPoziciBubliny};
+  module.exports = {normNem, normIt, bezDiakritiky, plain, vytvorNajdiHeslo, potomciOddilu, slucTiskoveRozsahy, najdiPozici, vypoctiPoziciBubliny, castiProRozsah};
   return;
 }
 
@@ -97,8 +103,48 @@ const STAV_PORADI = ['zkontrolovano','prelozeno','castecne','chybi_preklad','chy
 const uloz = (k, v) => { try { localStorage.setItem('edice.' + k, JSON.stringify(v)); } catch (e) {} };
 const nacti = (k, d) => { try { const v = localStorage.getItem('edice.' + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } };
 
-// ---------- indexy
-const ODD = E.oddily, STR = E.stranky, BL = E.bloky;
+// ---------- indexy a dynamické načítání částí velkých knih (kompatibilní s file://)
+const ODD = E.oddily, STR = E.stranky;
+const BL = E.casti ? new Array(E.bloky_pocet || 0) : E.bloky;
+const castiHotove = new Set(), castiSluby = {};
+window.EDICE_CAST = (ci, arr) => {
+  const c = E.casti && E.casti[ci];
+  if (!c) return;
+  for (let k = 0; k < arr.length; k++) BL[c.od + k] = arr[k];
+  castiHotove.add(ci);
+};
+function nactiCastObj(c) {
+  if (castiHotove.has(c.i)) return Promise.resolve();
+  if (!castiSluby[c.i]) {
+    castiSluby[c.i] = new Promise((ok, err) => {
+      const sc = document.createElement('script');
+      sc.src = c.f;
+      sc.onload = () => ok();
+      sc.onerror = () => { delete castiSluby[c.i]; err(new Error('Nepodařilo se načíst ' + c.f)); };
+      document.head.appendChild(sc);
+    });
+  }
+  return castiSluby[c.i];
+}
+function chybiCasti(seznam) { return seznam.filter(c => !castiHotove.has(c.i)); }
+function nactiCasti(od, doo) {
+  if (!E.casti) return Promise.resolve();
+  const chybi = chybiCasti(castiProRozsah(E.casti, od, doo));
+  return chybi.length ? Promise.all(chybi.map(nactiCastObj)) : Promise.resolve();
+}
+function castiProBloky(indexy) {
+  if (!E.casti || !indexy.length) return [];
+  const mnoz = new Set();
+  for (const bi of indexy) {
+    const c = E.casti.find(x => bi >= x.od && bi < x.do);
+    if (c) mnoz.add(c);
+  }
+  return [...mnoz];
+}
+function nactiCastiProBloky(indexy) {
+  const chybi = chybiCasti(castiProBloky(indexy));
+  return chybi.length ? Promise.all(chybi.map(nactiCastObj)) : Promise.resolve();
+}
 const oddil = {}; ODD.forEach((s, i) => { s.i = i; oddil[s.id] = s; s.deti = []; });
 ODD.forEach(s => { if (s.rodic) oddil[s.rodic].deti.push(s); });
 const strana = {}; STR.forEach((p, i) => { p.i = i; strana[p.id] = p; });
@@ -423,7 +469,7 @@ V.tisk = vybrany => {
     </fieldset>
   </div>`;
 };
-function tiskni() {
+async function tiskni() {
   const oba = document.querySelector('input[name="jazyk"]:checked').value === 'oba';
   const rozsahy = [];
   if (document.querySelector('input[name="rozsah"]:checked').value === 'str') {
@@ -434,6 +480,18 @@ function tiskni() {
     rozsahy.push(...slucTiskoveRozsahy(vyb, BL.length));
   }
   if (!rozsahy.length) { alert('Vyberte alespoň jednu kapitolu nebo rozsah stran.'); return; }
+  const btn = $('#tisk-go');
+  if (E.casti) {
+    if (btn) { btn.disabled = true; btn.textContent = 'Načítám text…'; }
+    try {
+      await Promise.all(rozsahy.map(([a, b]) => nactiCasti(a, b)));
+    } catch (e) {
+      alert('Nepodařilo se načíst část textu pro tisk.');
+      return;
+    } finally {
+      if (btn) { btn.disabled = false; btn.textContent = 'Vytvořit PDF'; }
+    }
+  }
   const sPredely = $('#tisk-pre').checked;
   const out = $('#tisk-vystup');
   out.innerHTML = `<div class="tisk-titul"><h1>${esc(M.nazev)}</h1><p class="de">${esc(M.nazev_orig)}</p><p>${esc(M.autor)}, ${esc(M.vydani)}</p><p class="m">Český překlad · ${new Date().toLocaleDateString('cs-CZ')}</p></div>` +
@@ -460,13 +518,19 @@ V.oEdici = () => `<h1>O edici</h1>
 V.nenalezeno = () => '<h1>Nenalezeno</h1><p><a href="#/">Zpět na obsah</a></p>';
 
 // ---------- směrování
-let aktOddilId = null;
-function route() {
-  zavriBublinu();
-  zavriObsahDrawer(false);
-  const hash = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
-  const [cesta, dotaz] = hash.split('?');
-  const c = cesta.split('/');
+let aktOddilId = null, routeSeq = 0;
+function chybejiciCastiProCestu(c, dotaz) {
+  if (!E.casti) return [];
+  switch (c[0]) {
+    case 'kap': { const s = oddil[c[1]]; return s ? chybiCasti(castiProRozsah(E.casti, s.od, s.do)) : []; }
+    case 'strana': { const p = strana[c[1]]; return p && p.do > p.od ? chybiCasti(castiProRozsah(E.casti, p.od, p.do)) : []; }
+    case 'heslo': { const h = heslo[c[1]]; return h ? chybiCasti(castiProBloky(h.v.map(x => x[0]))) : []; }
+    case 'hledat': { const q = (new URLSearchParams(dotaz || '').get('q') || '').trim(); return q.length >= 2 ? chybiCasti(E.casti) : []; }
+    case 'vse': return chybiCasti(E.casti);
+    default: return [];
+  }
+}
+function vykresliPohled(c, dotaz) {
   let html, menu = '';
   aktOddilId = null;
   switch (c[0]) {
@@ -513,6 +577,22 @@ function route() {
     const q = bezDiakritiky(f.value);
     OBSAH.querySelectorAll('.hesla a').forEach(a => { a.hidden = Boolean(q && !a.dataset.f.includes(q)); });
     OBSAH.querySelectorAll('.kat').forEach(kat => { kat.hidden = ![...kat.querySelectorAll('.hesla a')].some(a => !a.hidden); });
+  });
+}
+function route() {
+  const rid = ++routeSeq;
+  zavriBublinu();
+  zavriObsahDrawer(false);
+  const hash = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
+  const [cesta, dotaz] = hash.split('?');
+  const c = cesta.split('/');
+  const chybi = chybejiciCastiProCestu(c, dotaz);
+  if (!chybi.length) { vykresliPohled(c, dotaz); return; }
+  OBSAH.innerHTML = '<p class="prazdne">Načítám text…</p>';
+  Promise.all(chybi.map(nactiCastObj)).then(() => {
+    if (rid === routeSeq) vykresliPohled(c, dotaz);
+  }, () => {
+    if (rid === routeSeq) OBSAH.innerHTML = '<h1>Chyba načítání</h1><p class="prazdne">Nepodařilo se načíst část textu knihy.</p>';
   });
 }
 function cil(id) {
@@ -584,8 +664,12 @@ function obsahBubliny(el) {
   if (el.matches('a[data-str]')) {
     const p = strana[el.dataset.str];
     if (!p) return '';
-    const img = BL.slice(p.od, p.do).find(b => b.img);
-    const nadpis = BL.slice(p.od, p.do).find(b => b.t === 'nadpis' && b.cs);
+    const blokyStr = BL.slice(p.od, p.do).filter(Boolean);
+    const img = blokyStr.find(b => b.img);
+    const nadpis = blokyStr.find(b => b.t === 'nadpis' && b.cs);
+    if (E.casti && p.do > p.od && chybiCasti(castiProRozsah(E.casti, p.od, p.do)).length) {
+      nactiCasti(p.od, p.do).then(() => { if (bubKotva === el && !BUB.hidden) ukazBublinu(el, bubZamek); });
+    }
     return `<div class="bub-hlava"><b>${esc(folioDlouze(p))}${nadpis ? ' · ' + esc(plain(nadpis.cs)) : ''}</b><button type="button" class="bub-zavrit" aria-label="Zavřít">×</button></div>` +
       `${img ? `<img class="nahled" src="obrazky/${esc(img.img)}" alt="">` : ''}` +
       `<div class="bub-pata"><a class="bub-akce" href="#/strana/${p.id}">Otevřít stranu →</a></div>`;

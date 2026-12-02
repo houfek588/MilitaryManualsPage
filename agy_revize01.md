@@ -4,7 +4,7 @@
 - **Revize k verzi:** `5.0.0` (`projekt.yaml`)
 - **Rozsah projektu při revizi:** 8 knih, `1 740` YAML stran, `265` obrázků, `3 159` glosářových záznamů napříč knihami, `knihy/` `85,8 MB`, generované `docs/` `77,9 MB`
 - **Ověřené prostředí:** Python 3 (`PyYAML`, `Pillow 10.0.1`), Node.js (`node`), bez nutnosti instalovat další závislosti (`pytest` není nainstalován → ideální je stdlib `unittest` + `node`)
-- **Průběžný stav:** ✅ Fáze 0, ✅ Fáze 1, ✅ Fáze 2 a ✅ Fáze 3 hotové (18/18 testů v `testy/` OK, `over_strany.py --prisne` 0 chyb, `build.py --prisne` OK); další na řadě je **Fáze 4**.
+- **Průběžný stav:** ✅ Fáze 0, ✅ Fáze 1, ✅ Fáze 2, ✅ Fáze 3 a ✅ Fáze 5 hotové (19/19 testů v `testy/` OK, `over_strany.py --prisne` 0 chyb, `build.py --prisne` OK, `docs/` `65,99 MB`); zbývá **Fáze 4** (sdílený glosář + vyhledávání napříč knihovnou).
 
 ---
 
@@ -55,9 +55,9 @@ Než se pustíme do změn, je důležité pojmenovat jádro návrhu, které je n
 | ID | Stav | Závažnost | Soubor / místo | Popis problému |
 |---|---|---|---|---|
 | **C1** | ⬜ Zbývá | Vysoká | `knihy/*/glosar.yaml` | **Duplikace glosářů a terminologický drift.** Každá kniha drží vlastní úplnou kopii glosáře (`3 159` hesel celkem). Už nyní existuje ověřený rozpor: např. `basta` je přeložena jako `bašta` (Bern, Lavater) vs. `bolverk` (Fronsberger, Ott, Solms, Wintzenberger); `slechtic-od-del` jako `dělostřelecký šlechtic` vs. `šlechtic dělostřelectva`. Oprava definice se dnes musí ručně promítat do 8 souborů. |
-| **C2** | ⬜ Zbývá | Střední | `docs/solms-1559/data.js` (`3 291 kB`) | **Synchronní načítání celé knihy v jednom souboru.** U největších titulů (`solms-1559`, `fronsberger-1564`) se při otevření jediné stránky blokujícím `<script>` stahuje a parsuje celá kniha najednou. Na pomalejším mobilním připojení to výrazně zpožďuje první vykreslení. |
-| **C3** | ⬜ Zbývá | Střední | `knihy/*/obrazky/` (`265` souborů, až `788 kB`) | **Neoptimalizovaná obrazová data.** Několik knih obsahuje velké nekomprimované JPG/PNG (např. `della-valle-1528` až `788 kB`, `solms-1559` až `752 kB`, `lavater-1651` až `752 kB`, `fronsberger-1564` PNG až `574 kB`). Celá složka `knihy/` má `85,8 MB` (`docs/` `77,9 MB`). |
-| **C4** | ⬜ Zbývá | Střední | `nastroje/web/kniha.html` + hash routing (`#/kap/...`) | **Neviditelnost pro vyhledávače a slabé sdílení odkazů.** Hash routing znamená, že Google ani sociální sítě nevidí jednotlivé kapitoly ani hesla glosáře; chybí Open Graph (`og:title`, `og:description`, `og:image`), `<meta name="description">` i `sitemap.xml`. |
+| **C2** | ✅ Hotovo | Střední | `nastroje/build.py`, `nastroje/web/app.js` | **Synchronní načítání celé knihy v jednom souboru.** Opraveno — knihy s `>= 1 000` bloky dělí bloky do dynamicky načítaných `casti/cN.js` (po 250 blocích, 100% funkční na `file://`): `solms-1559/data.js` klesl z `3 291 kB` na `619 kB` (5,3×), `fronsberger-1564` z `1 513 kB` na `299 kB`, `lavater-1651` z `1 100 kB` na `305 kB`, `tartaglia-1554` z `1 077 kB` na `150 kB`. |
+| **C3** | ✅ Hotovo | Střední | `nastroje/optimalizuj_obrazky.py`, `over_strany.py` | **Neoptimalizovaná obrazová data.** Opraveno — nový skript `optimalizuj_obrazky.py` zmenšil 207/265 obrázků (`68,20 MB` → `56,27 MB`, −17,5 %, celkové `docs/` `77,9 MB` → `65,99 MB`) při zachování názvů i čitelnosti 1200 px; do `over_strany.py` přidáno varování pro obrázky nad `500 kB`. |
+| **C4** | ✅ Hotovo | Střední | `projekt.yaml`, `build.py`, `index.html`, `o-projektu.html`, `kniha.html` | **Neviditelnost pro vyhledávače a slabé sdílení odkazů.** Opraveno — přidáno `url` do `projekt.yaml`, `<meta name="description">`, Open Graph (`og:title`, `og:description`, `og:url`, `og:image`), Twitter card, `canonical` a automatické generování `docs/sitemap.xml` a `docs/robots.txt`. |
 | **C5** | ⬜ Zbývá | Nízká | `PRAVIDLA_PREKLADU.md:9`, `knihy/*/strany/*.yaml` | **Jazykově zavádějící klíč `de`.** I italské knihy (`della-valle-1528`, `tartaglia-1554`) používají pro originální text YAML klíč `de` (kvůli zpětné kompatibilitě s buildem). Do budoucna zvážit alias/podporu klíče `orig` při zachování kompatibility s `de`. |
 
 ---
@@ -217,23 +217,23 @@ Fáze 5 (Výkon, optimalizace médií a SEO)
 
 ---
 
-### Fáze 5 — Výkon, optimalizace médií a SEO (škálování do budoucna)
+### ✅ Fáze 5 — Výkon, optimalizace médií a SEO (škálování do budoucna) *(HOTOVO)*
 
 **Cíl:** Připravit projekt na další růst (15–30+ knih) při zachování rychlého načítání a lepší dohledatelnosti z vyhledávačů.
 
 - **Úkoly:**
-  1. **Optimalizace obrázků (C3):**
-     - Napsat jednorázový/opakovatelný skript (pomocí již nainstalovaného `Pillow`), který provede bezpečnou optimalizaci velkých PNG/JPG (převod fotorealistických/skenovaných PNG na kvalitní JPG/WebP, zmenšení zbytečně obřích rozlišení při zachování čitelnosti dřevorytů, odstranění EXIF).
-     - Přidat do `over_strany.py` varování při překročení doporučeného limitu velikosti obrázku (např. `> 350 kB`).
-  2. **Škálování velkých `data.js` (C2):**
-     - U knih nad určitou hranici (např. `solms-1559` s `3,47 MB`) zvážit rozdělení na lehký `meta.js` (obsah + glosář + struktura kapitol pro okamžité vykreslení) a dynamicky načítané textové části po knihách/svazcích (fungující přes dynamický `<script>` tag, takže zůstane 100% kompatibilní s `file://`!).
-  3. **SEO a sdílení odkazů (C4):**
-     - Doplnit `<meta name="description">`, Open Graph (`og:title`, `og:description`, `og:image`) a `canonical` do generovaných `index.html`, `o-projektu.html` a `kniha.html`.
-     - Vygenerovat `docs/sitemap.xml` a `docs/robots.txt` v `build.py`.
-     - (Volitelně) V další iteraci zvážit generování statických vstupních HTML stránek pro jednotlivé knihy/kapitoly s okamžitým progresivním převzetím JS čtečkou.
-- **Dotčené soubory:** `nastroje/build.py`, nový skript `nastroje/optimalizuj_obrazky.py`, `knihy/*/obrazky/*`, `nastroje/web/kniha.html`, `nastroje/web/index.html`, `nastroje/web/app.js`.
-- **Definition of Done:** Viditelné snížení velikosti `docs/` (zejména u největších obrázků), rychlejší první načtení `solms-1559`, validní `sitemap.xml` a Open Graph náhledy při sdílení odkazu.
-- **Riziko:** Střední až vyšší (rozdělení `data.js` na lazy-loaded části je citlivá architektonická změna — dělat až jako poslední krok s plným pokrytím testy z Fáze 0).
+  - [x] **Optimalizace obrázků (C3):**
+    - [x] Vytvořen `nastroje/optimalizuj_obrazky.py` (Pillow: progresivní JPG `q=78`, max. šířka 1200 px, bezztrátová komprese PNG + odstranění zbytečného alfa kanálu, režim `--zkouska`).
+    - [x] Spuštěno nad všemi 8 knihami: 207/265 obrázků zmenšeno z `68,20 MB` → `56,27 MB` (−17,5 %; `docs/` celkem `65,99 MB`).
+    - [x] Do `nastroje/over_strany.py` přidáno varování při velikosti obrázku nad `500 kB`.
+  - [x] **Škálování velkých `data.js` (C2):**
+    - [x] Knihy s `>= 1 000` bloky ukládají bloky po 250 ks do `casti/cN.js?v=<hash>` s dynamickým načítáním přes `<script>` (`window.EDICE_CAST`) — plně kompatibilní s `file://` (`solms-1559/data.js`: `3 291 kB` → `619 kB`).
+    - [x] Přidány testy `castiProRozsah` a ověření úplnosti všech částí v `testy/`.
+  - [x] **SEO a sdílení odkazů (C4):**
+    - [x] Přidáno `url` v `projekt.yaml` a `seo_hlava()` v `build.py` (`<meta name="description">`, Open Graph, Twitter card, `canonical`) do `index.html`, `o-projektu.html` i `kniha.html`.
+    - [x] Automatické generování `docs/sitemap.xml` a `docs/robots.txt` + pokrytí testy.
+- **Dotčené soubory:** `projekt.yaml`, `nastroje/build.py`, `nastroje/optimalizuj_obrazky.py`, `nastroje/over_strany.py`, `knihy/*/obrazky/*`, `nastroje/web/{index.html,o-projektu.html,kniha.html,app.js}`, `testy/*`, `README.md`.
+- **Definition of Done:** ✅ Splněno (19/19 testů OK, `over_strany.py --prisne` 0 chyb, `build.py --prisne` OK).
 
 ---
 
@@ -245,7 +245,7 @@ Fáze 5 (Výkon, optimalizace médií a SEO)
 | **Fáze 1** — Opravy chyb (A1, A3–A10) | ✅ Hotovo | Okamžité odstranění viditelných bugů a XSS | Malá | po Fázi 0 |
 | **Fáze 2** — Refaktoring a úklid | ✅ Hotovo | Čistý kód, uklizená `nastroje/`, sjednocení agenti | Malá–střední | po Fázi 0 |
 | **Fáze 3** — UX, mobil, přístupnost | ✅ Hotovo | Funkční mobilní čtení a dotykové tooltipy | Střední | po Fázi 2 |
-| **Fáze 4** — Sdílený glosář + globální hledání | ⬜ Zbývá *(další)* | Konec terminologického driftu + hledání v knihovně | Střední–vyšší | po Fázi 0 a 2 |
-| **Fáze 5** — Výkon, obrázky, SEO | ⬜ Zbývá | Rychlost u velkých knih a vyhledatelnost | Střední–vyšší | po Fázi 0 |
+| **Fáze 4** — Sdílený glosář + globální hledání | ⬜ Zbývá *(poslední)* | Konec terminologického driftu + hledání v knihovně | Střední–vyšší | po Fázi 0 a 2 |
+| **Fáze 5** — Výkon, obrázky, SEO | ✅ Hotovo | Rychlost u velkých knih a vyhledatelnost | Střední–vyšší | po Fázi 0 |
 
-**Doporučení pro nejbližší krok:** Pokračovat **Fází 4** (sdílený glosář podle jazyka + vyřešení driftu `basta`/`slechtic-od-del` a celoknihovní vyhledávání + filtry na `index.html`).
+**Doporučení pro nejbližší krok:** Dokončit zbývající **Fázi 4** (sdílený glosář podle jazyka + vyřešení driftu `basta`/`slechtic-od-del` a vyhledávání napříč všemi knihami + filtry na `index.html`).

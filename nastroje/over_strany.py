@@ -11,6 +11,7 @@ import yaml
 
 TYPY = {'nadpis', 'odstavec', 'seznam', 'verse', 'obrazek', 'tabulka'}
 STAVY = {'chybi_original', 'chybi_preklad', 'castecne', 'prelozeno', 'zkontrolovano'}
+MAX_OBRAZEK_KB = 500
 
 
 def text_of(v):
@@ -79,11 +80,16 @@ def zkontroluj_knihu(kniha, ids=None, prisne=False):
                 soubor = str(b.get('soubor') or '').strip()
                 if not soubor:
                     errs.append(f'blok {k}: obrázek bez názvu souboru')
-                elif not (kniha / 'obrazky' / soubor).exists():
-                    if soubor.startswith('drevorez-') and not prisne:
-                        warns.append(f'blok {k}: obrázek {soubor} zatím neexistuje (dřevoryt k doplnění)')
-                    else:
-                        errs.append(f'blok {k}: obrázek {soubor} neexistuje')
+                else:
+                    obr_cesta = kniha / 'obrazky' / soubor
+                    if not obr_cesta.exists():
+                        if soubor.startswith('drevorez-') and not prisne:
+                            warns.append(f'blok {k}: obrázek {soubor} zatím neexistuje (dřevoryt k doplnění)')
+                        else:
+                            errs.append(f'blok {k}: obrázek {soubor} neexistuje')
+                    elif obr_cesta.stat().st_size > MAX_OBRAZEK_KB * 1024:
+                        kb = obr_cesta.stat().st_size // 1024
+                        warns.append(f'blok {k}: obrázek {soubor} má {kb} kB (> {MAX_OBRAZEK_KB} kB – zvaž optimalizuj_obrazky.py)')
                 errs += [f'blok {k}: {x}' for x in odkazy(text_of(b.get('popis')))]
                 if hotovo and not b.get('popis'):
                     warns.append(f'blok {k}: obrázek bez popisu')

@@ -16,6 +16,9 @@ import yaml
 KOREN = pathlib.Path(__file__).resolve().parent.parent
 WEB = KOREN / 'nastroje' / 'web'
 DOCS = KOREN / 'docs'
+# Knihy s alespoň CAST_PRAG bloky dělí bloky do dynamicky načítaných částí casti/cN.js (funguje i z file://)
+CAST_PRAG = 1000
+CAST_VELIKOST = 250
 # YAML: rychlý C parser (libyaml), je-li k dispozici – jinak čistý Python (stejný výsledek, jen pomaleji)
 _LOADER = getattr(yaml, 'CSafeLoader', yaml.SafeLoader)
 
@@ -91,6 +94,30 @@ def varovani(html, zdroj):
     return html.replace('<!doctype html>\n', '<!doctype html>\n' + pozn, 1)
 
 
+def seo_hlava(titulek, popis, rel_cesta='', og_obrazek='assets/logo.png'):
+    """Vygeneruje <meta name="description">, Open Graph, Twitter card a canonical tagy."""
+    pop = ' '.join(str(popis or '').split())
+    if len(pop) > 220:
+        pop = pop[:219].rsplit(' ', 1)[0] + '…'
+    base = str(PROJEKT.get('url') or '').rstrip('/')
+    radky = [
+        f'<meta name="description" content="{esc(pop)}">',
+        '<meta property="og:type" content="website">',
+        '<meta property="og:locale" content="cs_CZ">',
+        f'<meta property="og:site_name" content="{esc(PROJEKT["nazev"])}">',
+        f'<meta property="og:title" content="{esc(titulek)}">',
+        f'<meta property="og:description" content="{esc(pop)}">',
+        '<meta name="twitter:card" content="summary">',
+    ]
+    if base:
+        url = f'{base}/{rel_cesta.lstrip("/")}' if rel_cesta else f'{base}/'
+        radky.append(f'<link rel="canonical" href="{esc(url)}">')
+        radky.append(f'<meta property="og:url" content="{esc(url)}">')
+        if og_obrazek:
+            radky.append(f'<meta property="og:image" content="{esc(base)}/{esc(og_obrazek.lstrip("/"))}">')
+    return '\n'.join(radky)
+
+
 def skeny_zdroje_html(zdroje):
     """Formátovaný seznam unikátních institucí/portálů ze všech knih pro o-projektu.html."""
     videne, polozky = set(), []
@@ -106,7 +133,7 @@ def skeny_zdroje_html(zdroje):
     return ', '.join(polozky)
 
 
-def staticka_stranka(sablona, knihy=None, zdroje_skenu=None):
+def staticka_stranka(sablona, knihy=None, zdroje_skenu=None, seo=''):
     """Rozcestník a O projektu: doplní údaje z projekt.yaml."""
     P = PROJEKT
     sk = P.get('skupina') or {}
@@ -141,7 +168,7 @@ def staticka_stranka(sablona, knihy=None, zdroje_skenu=None):
                  '{{EMAIL}}': esc(P['email']), '{{SKUPINA}}': esc(sk.get('nazev')), '{{SKUPINA_URL}}': esc(sk.get('url')),
                  '{{DAR}}': dar_html, '{{REPO}}': repo, '{{PATICKA}}': paticka, '{{SOCIALNI}}': socialni_html(),
                  '{{AUTOR_SOCIALNI}}': autor_socialni_html(), '{{HLASENI}}': hlaseni,
-                 '{{SKENY_ZDROJE}}': skeny_zdroje_html(zdroje_skenu)}.items():
+                 '{{SKENY_ZDROJE}}': skeny_zdroje_html(zdroje_skenu), '{{SEO}}': seo}.items():
         t = t.replace(k, v)
     if knihy is not None:
         t = t.replace('/*KNIHY*/[]', json.dumps(knihy, ensure_ascii=False))
@@ -388,19 +415,44 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
             kopiruj_zmenene(f, out / 'obrazky' / f.name)
     titul_zaloha = 'drevorez-1.jpg' if (obr_dir / 'drevorez-1.jpg').exists() else None
 
+    # ---- rozdělení bloků velkých knih na části (casti/cN.js) pro rychlé první načtení i z file://
+    casti_dir = out / 'casti'
+    casti_meta = None
+    bloky_inline = blocks
+    if len(blocks) >= CAST_PRAG:
+        casti_dir.mkdir(parents=True, exist_ok=True)
+        casti_meta = []
+        aktivni_soubory = set()
+        for ci, od_c in enumerate(range(0, len(blocks), CAST_VELIKOST)):
+            do_c = min(len(blocks), od_c + CAST_VELIKOST)
+            cast_js = f'window.EDICE_CAST({ci},' + json.dumps(blocks[od_c:do_c], ensure_ascii=False, separators=(',', ':')) + ');\n'
+            jmeno = f'c{ci}.js'
+            aktivni_soubory.add(jmeno)
+            (casti_dir / jmeno).write_text(cast_js, encoding='utf-8')
+            casti_meta.append(dict(i=ci, od=od_c, do=do_c, f=f'casti/{jmeno}?v={otisk(cast_js)}'))
+        for stary in casti_dir.glob('c*.js'):
+            if stary.name not in aktivni_soubory:
+                stary.unlink()
+        bloky_inline = []
+    elif casti_dir.exists():
+        shutil.rmtree(casti_dir)
+
     stats = {}
     for p in pages:
         stats[p['stav']] = stats.get(p['stav'], 0) + 1
     data = dict(meta={k: meta[k] for k in meta if k not in ('poznamky_k_prekladu',)},
                 projekt=dict(nazev=PROJEKT['nazev'], email=PROJEKT['email'], autor=PROJEKT['autor'], verze=PROJEKT.get('verze'),
                              formular=PROJEKT.get('formular') if (PROJEKT.get('formular') or {}).get('odeslat') else None),
-                kategorie=glos.get('kategorie', {}), stranky=pages, bloky=blocks, oddily=sections,
-                hesla=hesla, demap=demap_presne, demapx=demap_vyjimky, koncovky=koncovky, stav=stats,
-                overeno=sum(1 for p in pages if p.get('ov')), titul_zaloha=titul_zaloha)
+                kategorie=glos.get('kategorie', {}), stranky=pages, bloky=bloky_inline, bloky_pocet=len(blocks),
+                casti=casti_meta, oddily=sections, hesla=hesla, demap=demap_presne, demapx=demap_vyjimky,
+                koncovky=koncovky, stav=stats, overeno=sum(1 for p in pages if p.get('ov')), titul_zaloha=titul_zaloha)
     js = 'window.EDICE = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n'
     (out / 'data.js').write_text(js, encoding='utf-8')
     html = (WEB / 'kniha.html').read_text(encoding='utf-8')
     html = s_verzemi(html, {'data.js': js, 'app.js': WEB / 'app.js', 'app.css': WEB / 'app.css', 'tema.js': WEB / 'tema.js'})
+    kniha_popis = meta.get('popis') or f"{meta['nazev']} ({meta['autor']}, {meta['rok']}) – dvojjazyčná edice s českým překladem a věcným rejstříkem."
+    kniha_og_img = f"{meta['id']}/obrazky/{titul_zaloha}" if titul_zaloha else 'assets/logo.png'
+    html = html.replace('{{SEO}}', seo_hlava(f"{meta['nazev']} – {meta['autor']} ({meta['rok']})", kniha_popis, f"{meta['id']}/", kniha_og_img))
     html = html.replace('{{NAZEV}}', esc(meta['nazev'])).replace('{{AUTOR}}', esc(meta['autor'])).replace('{{ROK}}', esc(meta['rok']))
     html = html.replace('{{WEB}}', esc(PROJEKT['nazev'])).replace('{{EMAIL}}', esc(PROJEKT['email']))
     html = html.replace('{{PODTITUL}}', esc(PROJEKT.get('podtitul')))
@@ -429,8 +481,27 @@ def main():
     zdroje_skenu = [k.pop('_sken') for k in knihy]
     # rozcestník: knihy chronologicky podle roku vydání (rok z kniha.yaml; bez roku na konec)
     knihy.sort(key=lambda k: (int(m.group()) if (m := re.search(r'\d{3,4}', str(k.get('rok') or ''))) else 9999, k['id']))
-    (DOCS / 'index.html').write_text(varovani(staticka_stranka('index.html', knihy), 'nastroje/web/index.html'), encoding='utf-8')
-    (DOCS / 'o-projektu.html').write_text(varovani(staticka_stranka('o-projektu.html', zdroje_skenu=zdroje_skenu), 'nastroje/web/o-projektu.html'), encoding='utf-8')
+    seo_idx = seo_hlava(
+        PROJEKT['nazev'],
+        f"{PROJEKT.get('podtitul') or PROJEKT['nazev']}. Dvojjazyčné edice {len(knihy)} vojenských traktátů ze 16. a 17. století s věcným rejstříkem a odkazy na skeny.",
+        '',
+    )
+    seo_o = seo_hlava(
+        f"O projektu – {PROJEKT['nazev']}",
+        f"O projektu {PROJEKT['nazev']}: dvojjazyčné edice raně novověkých vojenských příruček, metodika překladu, zdroje skenů a možnosti zapojení.",
+        'o-projektu.html',
+    )
+    (DOCS / 'index.html').write_text(varovani(staticka_stranka('index.html', knihy, seo=seo_idx), 'nastroje/web/index.html'), encoding='utf-8')
+    (DOCS / 'o-projektu.html').write_text(varovani(staticka_stranka('o-projektu.html', zdroje_skenu=zdroje_skenu, seo=seo_o), 'nastroje/web/o-projektu.html'), encoding='utf-8')
+    base = str(PROJEKT.get('url') or '').rstrip('/')
+    if base:
+        cesty = [f'{base}/', f'{base}/o-projektu.html'] + [f'{base}/{k["id"]}/' for k in knihy]
+        sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+                   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                   + ''.join(f'  <url><loc>{esc(u)}</loc></url>\n' for u in cesty)
+                   + '</urlset>\n')
+        (DOCS / 'sitemap.xml').write_text(sitemap, encoding='utf-8')
+        (DOCS / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n', encoding='utf-8')
     (DOCS / '.nojekyll').write_text('', encoding='utf-8')
 
 
