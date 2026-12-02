@@ -130,7 +130,7 @@ překladatel i kontrola úplnosti.
 - samostatné tabule s rytinami: `tab-01` …, `frontispis`.
 
 **Import pracovního překladu.** Importy jsou jednorázové a psané pro konkrétní dokument – pro novou knihu
-zkopíruj `nastroje/import_lavater.py` (přepis DTA) nebo `nastroje/import_md.py` (OCR) a uprav:
+zkopíruj vzor z `nastroje/archiv/import_lavater.py` (přepis DTA) nebo `nastroje/archiv/import_md.py` (OCR) a uprav:
 - rozpoznání značek stran v `.md` (každý dokument je značí jinak),
 - seznam předsádky a tabulí (u Lavatera `PREDSADKA`, `TABULE`, `ZAVER`),
 - párování odstavců DE ↔ CS (zrcadlové párování je nejdůležitější pravidlo – PRAVIDLA § 1).

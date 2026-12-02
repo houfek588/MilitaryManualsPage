@@ -30,6 +30,21 @@ function potomciOddilu(oddily, s) {
   return [s, ...oddily.filter(k => k.od >= s.od && k.do <= s.do && k !== s)];
 }
 
+function slucTiskoveRozsahy(vybraneOddily, pocetBloku) {
+  const pokryto = new Uint8Array(pocetBloku);
+  vybraneOddily.forEach(s => {
+    const konec = s.deti && s.deti.length ? s.deti[0].od : s.do;
+    for (let i = s.od; i < konec; i++) pokryto[i] = 1;
+  });
+  const rozsahy = [];
+  let z = -1;
+  for (let i = 0; i <= pocetBloku; i++) {
+    if (i < pocetBloku && pokryto[i]) { if (z < 0) z = i; }
+    else if (z >= 0) { rozsahy.push([z, i]); z = -1; }
+  }
+  return rozsahy;
+}
+
 function najdiPozici(text, nq) {
   if (!text || !nq) return null;
   let norm = '';
@@ -54,7 +69,7 @@ function najdiPozici(text, nq) {
 }
 
 if (typeof module !== 'undefined' && module.exports && typeof document === 'undefined') {
-  module.exports = {normNem, normIt, bezDiakritiky, plain, vytvorNajdiHeslo, potomciOddilu, najdiPozici};
+  module.exports = {normNem, normIt, bezDiakritiky, plain, vytvorNajdiHeslo, potomciOddilu, slucTiskoveRozsahy, najdiPozici};
   return;
 }
 
@@ -375,13 +390,7 @@ function tiskni() {
     rozsahy.push([STR[Math.min(a, b)].od, STR[Math.max(a, b)].do]);
   } else {
     const vyb = [...document.querySelectorAll('#tisk-strom input:checked')].map(x => oddil[x.value]);
-    // sloučit do souvislých rozsahů (oddíl bez pododdílů nebo jen jeho vlastní text)
-    const pokryto = new Uint8Array(BL.length);
-    vyb.forEach(s => { const konec = s.deti.length ? s.deti[0].od : s.do; for (let i = s.od; i < konec; i++) pokryto[i] = 1; });
-    let z = -1;
-    for (let i = 0; i <= BL.length; i++) {
-      if (i < BL.length && pokryto[i]) { if (z < 0) z = i; } else if (z >= 0) { rozsahy.push([z, i]); z = -1; }
-    }
+    rozsahy.push(...slucTiskoveRozsahy(vyb, BL.length));
   }
   if (!rozsahy.length) { alert('Vyberte alespoň jednu kapitolu nebo rozsah stran.'); return; }
   const sPredely = $('#tisk-pre').checked;

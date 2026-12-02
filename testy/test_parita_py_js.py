@@ -94,19 +94,22 @@ class TestParitaPyJs(unittest.TestCase):
         skript = (
             "const fs=require('fs');"
             "const api=require(process.argv[1]);"
-            "const oddily=["
-            "  {id:'k1', u:1, od:0, do:6, rodic:null},"
-            "  {id:'k1a', u:2, od:2, do:4, rodic:'k1'},"
-            "  {id:'k1b', u:2, od:4, do:6, rodic:'k1'},"
-            "  {id:'k2', u:1, od:6, do:8, rodic:null}"
-            "];"
-            "const pot = api.potomciOddilu(oddily, oddily[0]);"
+            "const k1a={id:'k1a', u:2, od:2, do:4, rodic:'k1', deti:[]};"
+            "const k1b={id:'k1b', u:2, od:4, do:6, rodic:'k1', deti:[]};"
+            "const k1={id:'k1', u:1, od:0, do:6, rodic:null, deti:[k1a, k1b]};"
+            "const k2={id:'k2', u:1, od:6, do:8, rodic:null, deti:[]};"
+            "const oddily=[k1, k1a, k1b, k2];"
+            "const pot = api.potomciOddilu(oddily, k1);"
+            "const rozCely = api.slucTiskoveRozsahy(pot, 8);"
+            "const rozNespoj = api.slucTiskoveRozsahy([k1a, k2], 8);"
             "const shoda = api.najdiPozici('Příliš žluťoučký kůň úpěl ďábelské ódy', 'zlutoucky');"
             "const shodaNfd = api.najdiPozici('P\\u0072\\u030ci\\u0301lis\\u030c z\\u030clut\\u030couc\\u030cky\\u0301', 'zlutoucky');"
-            "console.log(JSON.stringify({pot: pot.map(x=>x.id), shoda, shodaNfd}));"
+            "console.log(JSON.stringify({pot: pot.map(x=>x.id), rozCely, rozNespoj, shoda, shodaNfd}));"
         )
         out = _spust_node(skript, {})
         self.assertEqual(out['pot'], ['k1', 'k1a', 'k1b'])
+        self.assertEqual(out['rozCely'], [[0, 6]])
+        self.assertEqual(out['rozNespoj'], [[2, 4], [6, 8]])
         self.assertEqual(out['shoda'], {'od': 7, 'do': 16})
         self.assertIsNotNone(out['shodaNfd'])
         self.assertEqual(out['shodaNfd']['od'], 10)

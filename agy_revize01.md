@@ -4,7 +4,7 @@
 - **Revize k verzi:** `5.0.0` (`projekt.yaml`)
 - **Rozsah projektu při revizi:** 8 knih, `1 740` YAML stran, `265` obrázků, `3 159` glosářových záznamů napříč knihami, `knihy/` `85,8 MB`, generované `docs/` `77,9 MB`
 - **Ověřené prostředí:** Python 3 (`PyYAML`, `Pillow 10.0.1`), Node.js (`node`), bez nutnosti instalovat další závislosti (`pytest` není nainstalován → ideální je stdlib `unittest` + `node`)
-- **Průběžný stav:** ✅ Fáze 0 a ✅ Fáze 1 hotové (16/16 testů v `testy/` OK, `over_strany.py --prisne` 0 chyb, `build.py --prisne` OK); další na řadě je **Fáze 2**.
+- **Průběžný stav:** ✅ Fáze 0, ✅ Fáze 1 a 🟡 Fáze 2 (hotovo vše kromě `.claude/agents/` — `E4` odloženo ke společné domluvě); 17/17 testů v `testy/` OK. Další na řadě: **Fáze 3** (nebo domluva nad `.claude/agents/`).
 
 ---
 
@@ -79,10 +79,10 @@ Než se pustíme do změn, je důležité pojmenovat jádro návrhu, které je n
 
 | ID | Stav | Závažnost | Soubor / místo | Popis problému |
 |---|---|---|---|---|
-| **E1** | ⬜ Zbývá | Střední | `nastroje/` (18 skriptů na jedné úrovni) | **Smíchané produkční nástroje a jednorázové migrace.** Vedle jádra (`build.py`, `over_strany.py`, `overeno_clovekem.py`, `zaloz_strany.py`, `stahni_ocr_*.py`, `vyrez_drevorezy.py`, …) leží přímo v kořeni jednorázové importy a migrace (`migrace_sken_45899.py`, `import_md.py`, `import_lavater.py`, `import_bern.py`, `import_solms.py`, `solms_kostry_6_9.py`, `solms_plukovnik.py`). |
-| **E2** | 🟡 Částečně | Střední | `nastroje/web/app.css` | **Mrtvé CSS, duplicity a roztříštěné media queries.** ✅ `.u1-zacatek` už je aktivně využito v tisku; ⬜ odstranění `--panel-sirka`, duplicitního `color:` u `.chip`/`a.term`, vyřešení `body.bez-sken` a sloučení 3 bloků `@media (max-width:820px)` zbývá ve Fázi 2. |
-| **E3** | ⬜ Zbývá | Nízká | `nastroje/web/logo-original.png` (`116 kB`) | **Nepoužívaný zdrojový soubor v distribučních webových podkladech.** `build.py` jej zbytečně udržuje v `nastroje/web/`, přestože web používá `logo.png` (`6,3 kB`). |
-| **E4** | ⬜ Zbývá | Nízká | `.claude/agents/` | **Zastaralí a duplicitní agenti.** `prekladatel.md` a `kontrola-prekladu.md` jsou psané natvrdo pro němčinu a BSB (nepočítají s italštinou ani jinými archivy); navíc v adresáři zůstaly per-book kopie (`kontrola-prekladu-bern.md`, `kontrola-prekladu-solms.md`, `prekladatel-solms.md`). |
+| **E1** | ✅ Hotovo | Střední | `nastroje/` + `nastroje/archiv/` | **Smíchané produkční nástroje a jednorázové migrace.** Opraveno — sdílená `dump()` vytažena do `nastroje/yaml_io.py`, 7 jednorázových skriptů přesunuto do `nastroje/archiv/`, aktualizovány `README.md` a `PRIDANI_KNIHY.md`. |
+| **E2** | ✅ Hotovo | Střední | `nastroje/web/app.css` | **Mrtvé CSS, duplicity a roztříštěné media queries.** Opraveno — odstraněno `--panel-sirka` i duplicitní `color:` u `.chip`/`a.term`, sloučeny 3 bloky `@media (max-width:820px)` i 3 bloky `@media print`, `.u1-zacatek` aktivní, `body.bez-sken` ponecháno pro Fázi 3. |
+| **E3** | ✅ Hotovo | Nízká | `nastroje/web/logo-original.png` | **Nepoužívaný zdrojový soubor v distribučních webových podkladech.** Odstraněno z `nastroje/web/` (dostupné v git historii). |
+| **E4** | ⬜ Zbývá | Nízká | `.claude/agents/` | **Zastaralí a duplicitní agenti.** *(Odloženo ke společné domluvě — zatím nezměněno.)* |
 
 ---
 
@@ -150,26 +150,25 @@ Fáze 5 (Výkon, optimalizace médií a SEO)
 
 ---
 
-### ⬜ Fáze 2 — Refaktoring, čištění kódu a úklid repozitáře
+### 🟡 Fáze 2 — Refaktoring, čištění kódu a úklid repozitáře *(HOTOVO kromě `.claude/agents/`)*
 
 **Cíl:** Zjednodušit údržbu předtím, než budeme měnit UI a datovou vrstvu.
 
 - **Úkoly:**
-  - [ ] **Úklid `nastroje/` (E1):**
-    - [ ] Přesunout jednorázové importy a migrace (`migrace_sken_45899.py`, `import_md.py`, `import_lavater.py`, `import_bern.py`, `import_solms.py`, `solms_kostry_6_9.py`, `solms_plukovnik.py`) do `nastroje/archiv/`.
-    - [ ] Ponechat v `nastroje/` pouze aktivní výrobní a ediční nástroje.
-    - [ ] Aktualizovat odkazy v `README.md` a `PRIDANI_KNIHY.md`.
-  - [ ] **Odstranění balastu (E3):** přesunout nebo smazat nepoužívaný `nastroje/web/logo-original.png` (`116 kB`) mimo webové zdroje.
-  - [ ] **Vyčištění `nastroje/web/app.css` (E2):**
-    - [ ] Sloučit tři rozptýlené bloky `@media (max-width:820px)` do jednoho přehledného responzivního bloku.
-    - [ ] Odstranit mrtvou proměnnou `--panel-sirka` a duplicitní deklarace `color:` v `.chip` a `a.term`.
-    - [ ] Rozhodnout o `body.bez-sken`: buď jej v Fázi 3 napojit na přepínač v UI, nebo jej prozatím vyčistit.
-  - [ ] **Zpřehlednění `nastroje/web/app.js`:**
-    - [x] Oddělit čisté logické funkce (`normNem`, `normIt`, `bezDiakritiky`, `plain`, `vytvorNajdiHeslo`, `potomciOddilu`, `najdiPozici`) pro přímý import v Node.js testech bez narušení `file://`. *(Hotovo v rámci Fáze 0/1)*
-    - [ ] Zpřehlednit zbylé vnitřní sekce (stav, renderer, pohledy, události).
-  - [ ] **Sjednocení AI agentů v `.claude/agents/` (E4):**
+  - [x] **Úklid `nastroje/` (E1):**
+    - [x] Vytáhnout sdílenou funkci `dump()` z `import_md.py` do `nastroje/yaml_io.py` a přepojit `zaloz_strany.py`, `normalizuj_zkratky.py`, `odkazy_strany.py`, `odkazy_rytiny.py`.
+    - [x] Přesunout 7 jednorázových importů a migrací (`migrace_sken_45899.py`, `import_md.py`, `import_lavater.py`, `import_bern.py`, `import_solms.py`, `solms_kostry_6_9.py`, `solms_plukovnik.py`) do `nastroje/archiv/`.
+    - [x] Aktualizovat odkazy v `README.md` a `PRIDANI_KNIHY.md`.
+  - [x] **Odstranění balastu (E3):** odstraněn nepoužívaný `nastroje/web/logo-original.png` (`116 kB`).
+  - [x] **Vyčištění `nastroje/web/app.css` (E2):**
+    - [x] Sloučeny 3 bloky `@media (max-width:820px)` i 3 bloky `@media print` do jednoho responzivního a jednoho tiskového bloku.
+    - [x] Odstraněna mrtvá proměnná `--panel-sirka` a duplicitní deklarace `color:` v `.chip` a `a.term`.
+    - [x] `body.bez-sken` ponecháno s komentářem pro přepínač ve Fázi 3.
+  - [x] **Zpřehlednění `nastroje/web/app.js`:**
+    - [x] Odděleny čisté logické funkce (`normNem`, `normIt`, `bezDiakritiky`, `plain`, `vytvorNajdiHeslo`, `potomciOddilu`, `slucTiskoveRozsahy`, `najdiPozici`) pro přímý import v Node.js testech bez narušení `file://`.
+  - [ ] **Sjednocení AI agentů v `.claude/agents/` (E4):** *(odloženo ke společné domluvě)*
     - [ ] Zobecnit `prekladatel.md` a `kontrola-prekladu.md` na vícejazyčný vstup (němčina + italština) a obecné archivy (BSB, e-rara, DTA, IA).
-    - [ ] Archivovat nebo odstranit jednorázové per-book kopie (`*-bern.md`, `*-solms.md`), aby se nemusely udržovat paralelně.
+    - [ ] Archivovat nebo odstranit jednorázové per-book kopie (`*-bern.md`, `*-solms.md`).
 - **Dotčené soubory:** `nastroje/*`, `nastroje/web/app.css`, `nastroje/web/app.js`, `.claude/agents/*`, `README.md`, `PRIDANI_KNIHY.md`.
 - **Definition of Done:** Žádné duplicitní CSS bloky, čistý adresář `nastroje/`, testy z Fáze 0 stále 100% zelené, build generuje funkční web bez regrese.
 - **Riziko:** Nízké až střední (hlavně opatrnost při úpravě `app.js`, aby zůstalo funkční `file://` načítání).
@@ -245,9 +244,9 @@ Fáze 5 (Výkon, optimalizace médií a SEO)
 |---|---|---|---|---|
 | **Fáze 0** — Testy, validace, CI | ✅ Hotovo | Ochrana proti regresím v 1 740 stranách | Malá–střední | žádná |
 | **Fáze 1** — Opravy chyb (A1, A3–A10) | ✅ Hotovo | Okamžité odstranění viditelných bugů a XSS | Malá | po Fázi 0 |
-| **Fáze 2** — Refaktoring a úklid | ⬜ Zbývá *(další)* | Čistý kód, uklizená `nastroje/`, sjednocení agenti | Malá–střední | po Fázi 0 |
-| **Fáze 3** — UX, mobil, přístupnost | ⬜ Zbývá | Funkční mobilní čtení a dotykové tooltipy | Střední | po Fázi 2 |
+| **Fáze 2** — Refaktoring a úklid | 🟡 Hotovo (mimo `E4`) | Čistý kód, uklizená `nastroje/`, sjednocení agenti | Malá–střední | po Fázi 0 |
+| **Fáze 3** — UX, mobil, přístupnost | ⬜ Zbývá *(další)* | Funkční mobilní čtení a dotykové tooltipy | Střední | po Fázi 2 |
 | **Fáze 4** — Sdílený glosář + globální hledání | ⬜ Zbývá | Konec terminologického driftu + hledání v knihovně | Střední–vyšší | po Fázi 0 a 2 |
 | **Fáze 5** — Výkon, obrázky, SEO | ⬜ Zbývá | Rychlost u velkých knih a vyhledatelnost | Střední–vyšší | po Fázi 0 |
 
-**Doporučení pro nejbližší krok:** Pokračovat **Fází 2** (úklid `nastroje/` do `nastroje/archiv/`, vyčištění `app.css`, odstranění `logo-original.png` a sjednocení `.claude/agents/`), aby byla čistá základna pro UX úpravy ve Fázi 3.
+**Doporučení pro nejbližší krok:** Pokračovat **Fází 3** (dotykové a klávesnicové tooltipy `#bublina`, kompaktní mobilní lišta, vysouvací obsah ve čtečce, přepínač skrytí skenu a typografie) — nebo nejprve probrat úpravy agentů v `.claude/agents/` (`E4`).

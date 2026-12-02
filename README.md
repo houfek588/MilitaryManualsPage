@@ -25,23 +25,21 @@ knihy/
     zdroje/                 OCR skenů (ocr_bsb/), IIIF manifest, zprávy z kontrol (kontrola/)
     SPORNA_MISTA.md         souhrn sporných míst překladu k rozhodnutí
 nastroje/
-  import_md.py              jednorázový import pracovního překladu z Google Docs (.md)
-  migrace_sken_45899.py     jednorázový přechod na úplný sken (doplnění 3 vynechaných dvojstran)
+  build.py                  sestavení webu do docs/ (--prisne = chyba YAML shodí build)
+  over_strany.py            kontrola dat (struktura, párování, poznámky, terminologie, obrázky; --prisne pro CI)
+  overeno_clovekem.py       označení stran, které ručně ověřil člověk (pole overeno_clovekem)
+  yaml_io.py                sdílené ukládání YAML stran v jednotném formátu (funkce dump)
+  zaloz_strany.py           založení prázdných stran knihy bez pracovního překladu (převod snímek → list/strana)
   stahni_ocr_bsb.py         stažení OCR z digitale-sammlungen.de
   stahni_ocr_ia.py          stažení OCR z Internet Archive (djvu.xml) po stranách → zdroje/ocr_ia/NNNN.txt
-  zaloz_strany.py           založení prázdných stran knihy bez pracovního překladu (převod snímek → list/strana)
   dta_strany.py             rozdělení přepisu Deutsches Textarchiv (TEI) po stranách → zdroje/dta/NNNN.txt
-  import_lavater.py         jednorázový import pracovního překladu Lavatera (.md)
-  import_bern.py            jednorázový import pracovního překladu Bernské příručky (.md)
-  import_solms.py           jednorázový import a příprava stran Solmse (.md + hOCR BSB)
-  over_strany.py            kontrola dat (struktura, párování, poznámky, terminologie)
+  vyrez_drevorezy.py        výřez dřevořezů ze skenu přes IIIF (bloky obrazek se souborem drevorez-*.jpg)
+  normalizuj_zkratky.py     sjednocení přepisu zkratek tisku (ꝛc., vñ, …)
   odkazy_rytiny.py          Lavater: označení odkazů na mědirytiny v překladu značkou [[tab-NN|text]]
   odkazy_strany.py          označení odkazů na čísla stran („Čti s. 5“) značkou [[id|text]] (knihy se stránkováním)
-  normalizuj_zkratky.py     sjednocení přepisu zkratek tisku (ꝛc., vñ, …)
-  overeno_clovekem.py       označení stran, které ručně ověřil člověk (pole overeno_clovekem)
-  vyrez_drevorezy.py        výřez dřevořezů ze skenu přes IIIF (bloky obrazek se souborem drevorez-*.jpg)
-  build.py                  sestavení webu do docs/
+  archiv/                   jednorázové importy a migrace (import_*.py, migrace_sken_45899.py, solms_*.py)
   web/                      šablony a aplikace (app.js, app.css, kniha.html, index.html, o-projektu.html, logo.png, payment_qr.png, fonts/)
+testy/                      automatické testy (python -m unittest discover -s testy -v) – build, validátor, parita Python↔JS, invarianty docs/
 docs/                       VYGENEROVANÝ web – není v gitu (.gitignore), sestavuje se lokálně i v GitHub Actions; needitovat ručně
 .claude/agents/             specializovaní agenti: prekladatel, kontrola-prekladu
 Fronsberger/                původní pracovní překlad (export z Google Docs) – archiv, už se needituje

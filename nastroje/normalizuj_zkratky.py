@@ -6,7 +6,7 @@ Upravuje jen zadané strany (ať se nekříží s rozpracovanou prací agentů).
 """
 import re, sys, pathlib, yaml
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from import_md import dump  # stejný formát YAML
+from yaml_io import dump  # stejný formát YAML
 
 
 def norm(s):

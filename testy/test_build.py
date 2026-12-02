@@ -9,10 +9,24 @@ KOREN = pathlib.Path(__file__).resolve().parent.parent
 if str(KOREN) not in sys.path:
     sys.path.insert(0, str(KOREN))
 
-from nastroje import build
+from nastroje import build, yaml_io
 
 
 class TestBuildPomocne(unittest.TestCase):
+    def test_yaml_io_dump_kulaty_cyklus(self):
+        with tempfile.TemporaryDirectory() as td:
+            cesta = pathlib.Path(td) / 'strana.yaml'
+            vstup = {
+                'id': '001r',
+                'bloky': [{'typ': 'odstavec', 'cs': 'Dlouhý text ' + ('slovo ' * 15) + '  \nDruhý řádek   '}],
+            }
+            yaml_io.dump(vstup, cesta)
+            text = cesta.read_text(encoding='utf-8')
+            self.assertIn('|-', text)
+            nacteno = build.nacti_yaml(text)
+            self.assertEqual(nacteno['id'], '001r')
+            self.assertTrue(nacteno['bloky'][0]['cs'].endswith('Druhý řádek'))
+
     def test_esc(self):
         self.assertEqual(build.esc('<a "b"> & c'), '&lt;a &quot;b&quot;&gt; &amp; c')
         self.assertEqual(build.esc(None), '')

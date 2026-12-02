@@ -9,7 +9,7 @@ Skript je idempotentní (již označená místa přeskočí). Použití:
 import re, sys, pathlib
 import yaml
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from import_md import dump
+from yaml_io import dump
 
 args = [a for a in sys.argv[1:] if not a.startswith('--')]
 ZKOUSKA = '--zkouska' in sys.argv

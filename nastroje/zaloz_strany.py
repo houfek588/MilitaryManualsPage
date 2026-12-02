@@ -13,7 +13,7 @@ Použití:
 import argparse, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import yaml
-from import_md import dump
+from yaml_io import dump
 
 ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
 ap.add_argument('kniha', help='složka knihy, např. knihy/ott-1530')
