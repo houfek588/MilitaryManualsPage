@@ -1,6 +1,63 @@
 /* Edice vojenských manuálů – čtečka (statická, bez backendu; data v window.EDICE) */
 (() => {
 'use strict';
+
+// ---------- čisté pomocné funkce (sdílené s testy v Node.js bez DOM)
+const normNem = s => String(s || '').toLowerCase().replace(/ſ/g,'s').replace(/[åä]/g,'a').replace(/ö/g,'o').replace(/[üů]/g,'u').replace(/ß/g,'ss').replace(/th/g,'t').replace(/ey/g,'ei').replace(/ff/g,'f').replace(/dt/g,'t').replace(/ai/g,'ei').replace(/ay/g,'ei').replace(/ew/g,'eu').replace(/v/g,'f').replace(/[^a-z]/g,'');
+// italský originál (kniha.yaml → jazyk: it): bez diakritiky, u/v, i/j/y, bez h, bez koncové samohlásky – jako norm_it v build.py
+const normIt = s => { const x = String(s || '').toLowerCase().replace(/ſ/g,'s').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/v/g,'u').replace(/[jy]/g,'i').replace(/h/g,'').replace(/[^a-z]/g,''); return x.length > 3 ? x.replace(/[aeiou]$/, '') : x; };
+const bezDiakritiky = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ſ/g,'s').toLowerCase();
+const plain = v => v == null ? '' : Array.isArray(v) ? v.map(plain).join(' ') : String(v).replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g,'$1').replace(/\[\^\d+\]/g,'').replace(/\{([^}]*)\}\*?/g,'[$1]').replace(/[*_]/g,'');
+
+function vytvorNajdiHeslo(demap, demapx, koncovky) {
+  const poradi = {};
+  Object.keys(demap || {}).forEach((k, i) => { poradi[k] = i; });
+  return function najdiHeslo(n) {
+    if (!n) return null;
+    if (demapx && n in demapx) return demapx[n] || null;
+    if (demap && n in demap) return demap[n];
+    let nej = null;
+    for (const suf of koncovky || []) {
+      const zaklad = n.slice(0, -suf.length);
+      if (n.endsWith(suf) && demap && zaklad in demap && (nej === null || poradi[zaklad] < nej[0])) nej = [poradi[zaklad], demap[zaklad]];
+    }
+    return nej ? nej[1] : null;
+  };
+}
+
+function potomciOddilu(oddily, s) {
+  if (!s) return [];
+  return [s, ...oddily.filter(k => k.od >= s.od && k.do <= s.do && k !== s)];
+}
+
+function najdiPozici(text, nq) {
+  if (!text || !nq) return null;
+  let norm = '';
+  const mapOd = [], mapDo = [];
+  for (let i = 0; i < text.length; ) {
+    const cp = text.codePointAt(i);
+    const len = cp > 0xffff ? 2 : 1;
+    let konec = i + len;
+    // připojit navazující kombinační diakritiku k základnímu znaku (NFD)
+    while (konec < text.length && /[\u0300-\u036f]/.test(text[konec])) konec++;
+    const n = bezDiakritiky(text.slice(i, konec));
+    for (let j = 0; j < n.length; j++) {
+      norm += n[j];
+      mapOd.push(i);
+      mapDo.push(konec);
+    }
+    i = konec;
+  }
+  const idx = norm.indexOf(nq);
+  if (idx < 0) return null;
+  return {od: mapOd[idx], do: mapDo[idx + nq.length - 1]};
+}
+
+if (typeof module !== 'undefined' && module.exports && typeof document === 'undefined') {
+  module.exports = {normNem, normIt, bezDiakritiky, plain, vytvorNajdiHeslo, potomciOddilu, najdiPozici};
+  return;
+}
+
 const E = window.EDICE, M = E.meta;
 const $ = s => document.querySelector(s);
 const OBSAH = $('#obsah');
@@ -17,17 +74,12 @@ const oddil = {}; ODD.forEach((s, i) => { s.i = i; oddil[s.id] = s; s.deti = [];
 ODD.forEach(s => { if (s.rodic) oddil[s.rodic].deti.push(s); });
 const strana = {}; STR.forEach((p, i) => { p.i = i; strana[p.id] = p; });
 const heslo = {}; E.hesla.forEach(h => heslo[h.id] = h);
-const normNem = s => s.toLowerCase().replace(/ſ/g,'s').replace(/[åä]/g,'a').replace(/ö/g,'o').replace(/[üů]/g,'u').replace(/ß/g,'ss').replace(/th/g,'t').replace(/ey/g,'ei').replace(/ff/g,'f').replace(/dt/g,'t').replace(/ai/g,'ei').replace(/ay/g,'ei').replace(/ew/g,'eu').replace(/v/g,'f').replace(/[^a-z]/g,'');
-// italský originál (kniha.yaml → jazyk: it): bez diakritiky, u/v, i/j/y, bez h, bez koncové samohlásky – jako norm_it v build.py
-const normIt = s => { const x = s.toLowerCase().replace(/ſ/g,'s').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/v/g,'u').replace(/[jy]/g,'i').replace(/h/g,'').replace(/[^a-z]/g,''); return x.length > 3 ? x.replace(/[aeiou]$/, '') : x; };
 const JAZYK = M.jazyk || 'de';
 const normDe = JAZYK === 'it' ? normIt : normNem;
 const NAZEV_ORIG = {de: 'Německý originál', it: 'Italský originál'}[JAZYK] || 'Originál';
-const bezDiakritiky = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ſ/g,'s').toLowerCase();
 
 // ---------- pomocné
 const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-const plain = v => v == null ? '' : Array.isArray(v) ? v.map(plain).join(' ') : String(v).replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g,'$1').replace(/\[\^\d+\]/g,'').replace(/\{([^}]*)\}\*?/g,'[$1]').replace(/[*_]/g,'');
 const strop = (s, n) => s.length > n ? s.slice(0, n - 1) + '…' : s;
 // označení strany: foliace (fol. XII r) nebo stránkování (str. 12) podle kniha.yaml → strankovani
 const folio = p => !p.list ? p.id : (/^([IVXLC]+|\d+)$/.test(p.list) && M.strankovani !== 'strany') ? `fol. ${p.list} ${p.strana === 'verso' ? 'v' : 'r'}` : /^\d+$/.test(p.list) ? `str. ${p.list}` : p.list;
@@ -40,18 +92,7 @@ const cestaOddilu = s => { const c = []; while (s) { c.unshift(s); s = s.rodic ?
 
 // tvar originálu → heslo glosáře: přesný tvar z glosáře (E.demap), výjimky (E.demapx; '' = nepropojovat),
 // jinak základ + běžná koncovka (E.koncovky) – stejné pravidlo jako v build.py (odvod_tvar)
-const DEMAP_PORADI = {}; Object.keys(E.demap).forEach((k, i) => { DEMAP_PORADI[k] = i; });
-function najdiHeslo(n) {
-  if (!n) return null;
-  if (E.demapx && n in E.demapx) return E.demapx[n] || null;
-  if (n in E.demap) return E.demap[n];
-  let nej = null;
-  for (const suf of E.koncovky || []) {
-    const zaklad = n.slice(0, -suf.length);
-    if (n.endsWith(suf) && zaklad in E.demap && (nej === null || DEMAP_PORADI[zaklad] < nej[0])) nej = [DEMAP_PORADI[zaklad], E.demap[zaklad]];
-  }
-  return nej ? nej[1] : null;
-}
+const najdiHeslo = vytvorNajdiHeslo(E.demap, E.demapx, E.koncovky);
 
 // inline formátování: **tučně**, *kurzíva*, [^n] poznámka, {Termín} odkaz do glosáře, [[id strany|text]] odkaz na stranu
 function inline(s, ctx) {
@@ -69,7 +110,7 @@ function hodnota(v, typ, ctx) {
   if (v == null || v === '') return '';
   if (typ === 'seznam' && Array.isArray(v)) return '<ul>' + v.map(x => `<li>${inline(x, ctx)}</li>`).join('') + '</ul>';
   if (typ === 'verse' && Array.isArray(v)) return '<p class="verse">' + v.map(x => inline(x, ctx)).join('<br>') + '</p>';
-  if (typ === 'tabulka' && Array.isArray(v)) return '<table>' + v.map(r => '<tr>' + (Array.isArray(r) ? r : [r]).map(c => `<td>${inline(c, ctx)}</td>`).join('') + '</tr>').join('') + '</table>';
+  if (typ === 'tabulka' && Array.isArray(v)) return '<div class="tab-wrap"><table>' + v.map(r => '<tr>' + (Array.isArray(r) ? r : [r]).map(c => `<td>${inline(c, ctx)}</td>`).join('') + '</tr>').join('') + '</table></div>';
   if (Array.isArray(v)) return '<ul>' + v.map(x => `<li>${inline(x, ctx)}</li>`).join('') + '</ul>';
   return String(v).split(/\n\s*\n/).map(x => `<p>${inline(x, ctx).replace(/\n/g, '<br>')}</p>`).join('');
 }
@@ -95,9 +136,9 @@ Vysvětlení / zdroj: ${v.vysvetleni || ''}
 const ovZnacka = p => p.ov
   ? ` · <span class="ov" title="Stranu prošel a schválil člověk${p.ov.datum ? ' ' + esc(p.ov.datum) : ''}${p.ov.kdo ? ' (' + esc(p.ov.kdo) + ')' : ''}">✓ ověřeno člověkem</span>`
   : ' · <span class="neov" title="Stranu zatím neověřil člověk">neověřeno člověkem</span>';
-function predel(p, prvni) {
+function predel(p, prvni, extraTrida = '') {
   const strn = p.strana === 'verso' ? 'levá strana' : 'pravá strana';
-  return `<div class="predel" id="p-${p.id}"><span class="ik">📄</span><span>${prvni ? 'Strana' : 'Začátek strany'} <b>${M.strankovani === 'strany' && /^\d+$/.test(p.list) ? p.list : folio(p)}</b> (sken č. ${p.sken}, ${strn})</span>
+  return `<div class="predel${extraTrida ? ' ' + extraTrida : ''}" id="p-${p.id}"><span class="ik">📄</span><span>${prvni ? 'Strana' : 'Začátek strany'} <b>${M.strankovani === 'strany' && /^\d+$/.test(p.list) ? p.list : folio(p)}</b> (sken č. ${p.sken}, ${strn})</span>
     <a href="#/strana/${p.id}">samostatná strana</a><a href="${skenUrl(p)}" target="_blank" rel="noopener">sken ↗</a><a href="${hlasit(p)}" data-hlasit="${p.id}" title="Poslat opravu nebo připomínku k této straně">nahlásit chybu</a>
     <span class="stav"><span class="tecka" style="background:var(--st-${p.stav})"></span>${STAVY[p.stav] || p.stav}${ovZnacka(p)}</span></div>`;
 }
@@ -109,15 +150,24 @@ function poznamkyStrany(p, pouzite) {
 }
 function vykresli(od, doo, moznosti = {}) {
   const sOrig = moznosti.orig !== false;
+  const sPredel = moznosti.predel !== false;
   let h = '', akt = null, pouzite = new Set();
   const zavri = () => { if (akt) h += poznamkyStrany(akt, pouzite); };
   for (let i = od; i < doo; i++) {
     const b = BL[i], p = STR[b.p];
-    if (p !== akt) { zavri(); akt = p; pouzite = new Set(); h += predel(p, i === od && p.od === i); }
+    const jeU1 = Boolean(moznosti.tisk && b.t === 'nadpis' && (b.u || 2) === 1);
+    let u1NaPredelu = false;
+    if (p !== akt) {
+      zavri(); akt = p; pouzite = new Set();
+      if (sPredel) {
+        u1NaPredelu = jeU1;
+        h += predel(p, i === od && p.od === i, u1NaPredelu ? 'u1-zacatek' : '');
+      }
+    }
     const ctx = {p};
     const cs = b.cs == null ? '' : JSON.stringify(b.cs);
     (cs.match(/\[\^(\d+)\]/g) || []).forEach(m => pouzite.add(m.slice(2, -1)));
-    const tridy = ['radek', b.t, b.c ? 'c' : '', b.z ? 'z' : ''].join(' ');
+    const tridy = ['radek', b.t, b.c ? 'c' : '', b.z ? 'z' : '', jeU1 && !u1NaPredelu ? 'u1-zacatek' : ''].filter(Boolean).join(' ');
     if (b.t === 'obrazek') {
       h += `<div class="${tridy}" id="b${i}"><figure><a class="obr-plne" href="obrazky/${esc(b.img)}" target="_blank" rel="noopener" title="Otevřít obrázek v plné velikosti"><img loading="lazy" src="obrazky/${esc(b.img)}" alt="${esc(b.popis || 'vyobrazení')}"></a>${b.popis ? `<figcaption>${inline(b.popis, ctx)}</figcaption>` : ''}</figure></div>`;
       continue;
@@ -164,6 +214,9 @@ V.obsah = () => {
     return `<li class="u${s.u}"><details><summary>${pol}</summary><ul>${s.deti.map(strom).join('')}</ul></details></li>`;
   };
   const tit = STR[0];
+  const zalohaOnErr = E.titul_zaloha
+    ? `if(!this.dataset.z){this.dataset.z=1;this.src='obrazky/${esc(E.titul_zaloha)}'}else{this.closest('figure').hidden=true}`
+    : `this.closest('figure').hidden=true`;
   return `<div class="titul"><div>
     <h1>${esc(M.nazev)}<span class="de">${esc(M.nazev_orig)} – ${esc(M.podtitul || '')}</span></h1>
     <p class="uvod">${[M.autor + (M.autor_zivot ? ` (${M.autor_zivot})` : ''), M.vydani, M.rozsah, M.vd16 || M.katalog]
@@ -173,7 +226,7 @@ V.obsah = () => {
     <div class="postup">${postup}</div><div class="legenda">${leg}</div>
     <p class="m"><span class="ov">✓</span> Ověřeno člověkem: <b>${E.overeno || 0}</b> z ${celk} stran (ostatní prošly jen strojovou kontrolou).</p>
     <p><a class="chip" href="#/kap/${ODD[0].id}">Začít číst</a><a class="chip" href="#/strany">Listovat po stranách</a><a class="chip" href="#/rejstrik">Věcný rejstřík</a><a class="chip" href="#/tisk">Stáhnout PDF</a></p>
-  </div><figure><a href="${skenUrl(tit)}" target="_blank" rel="noopener"><img src="${skenObr(tit, 520)}" alt="Titulní list tisku z roku ${M.rok}" loading="lazy" onerror="if(!this.dataset.z){this.dataset.z=1;this.src='obrazky/drevorez-1.jpg'}else{this.closest('figure').hidden=true}"></a><figcaption>Titulní list (${esc(M.sken.kratce || M.sken.instituce)})</figcaption></figure></div>
+  </div><figure><a href="${skenUrl(tit)}" target="_blank" rel="noopener"><img src="${skenObr(tit, 520)}" alt="Titulní list tisku z roku ${esc(M.rok)}" loading="lazy" onerror="${zalohaOnErr}"></a><figcaption>Titulní list (${esc(M.sken.kratce || M.sken.instituce)})</figcaption></figure></div>
   <h2 class="sekce">Obsah</h2>
   <ul class="toc">${ODD.filter(s => !s.rodic).map(strom).join('')}</ul>`;
 };
@@ -247,39 +300,49 @@ V.heslo = id => {
     <h2 class="sekce">Výskyty v překladu (${h.v.length})</h2>${vys || '<p class="prazdne">V přeloženém textu zatím bez výskytu.</p>'}`;
 };
 
-V.hledat = q => {
+V.hledat = (q, jazFiltr = 'vse') => {
   q = (q || '').trim();
+  if (!['vse', 'cs', 'de'].includes(jazFiltr)) jazFiltr = 'vse';
   const box = $('#q'); if (box && box.value !== q) box.value = q;
   if (q.length < 2) return '<h1>Hledání</h1><p class="prazdne">Zadejte alespoň dva znaky.</p>';
   const nq = bezDiakritiky(q);
   const hesla = E.hesla.filter(h => bezDiakritiky(h.cs + ' ' + h.de.join(' ')).includes(nq));
+  const jazyky = jazFiltr === 'vse' ? ['cs', 'de'] : [jazFiltr];
   const vys = [];
   for (let i = 0; i < BL.length && vys.length < 300; i++) {
     const b = BL[i];
-    for (const jaz of ['cs', 'de']) {
+    for (const jaz of jazyky) {
+      if (vys.length >= 300) break;
       const t = plain(b[jaz]); if (!t) continue;
-      const k = bezDiakritiky(t).indexOf(nq);
-      if (k >= 0) { vys.push({i, jaz, t, k}); break; }
+      const sh = najdiPozici(t, nq);
+      if (sh) vys.push({i, jaz, t, od: sh.od, do: sh.do});
     }
   }
+  const filtry = [
+    ['vse', 'Vše'],
+    ['cs', 'Jen překlad'],
+    ['de', 'Jen originál'],
+  ].map(([k, pop]) => `<a class="tl" href="#/hledat?q=${encodeURIComponent(q)}${k === 'vse' ? '' : '&j=' + k}" aria-pressed="${jazFiltr === k}">${pop}</a>`).join('');
   const radky = vys.map(v => {
     const b = BL[v.i], p = STR[b.p], s = oddil[b.s];
-    const a = Math.max(0, v.k - 80), z = Math.min(v.t.length, v.k + q.length + 80);
-    return `<a class="vysledek" href="#/kap/${s.id}/${v.i}"><div${v.jaz === 'de' ? ' class="de"' : ''}>${a ? '…' : ''}${esc(v.t.slice(a, v.k))}<mark>${esc(v.t.slice(v.k, v.k + q.length))}</mark>${esc(v.t.slice(v.k + q.length, z))}${z < v.t.length ? '…' : ''}</div>
+    const a = Math.max(0, v.od - 80), z = Math.min(v.t.length, v.do + 80);
+    return `<a class="vysledek" href="#/kap/${s.id}/${v.i}"><div${v.jaz === 'de' ? ' class="de"' : ''}>${a ? '…' : ''}${esc(v.t.slice(a, v.od))}<mark>${esc(v.t.slice(v.od, v.do))}</mark>${esc(v.t.slice(v.do, z))}${z < v.t.length ? '…' : ''}</div>
       <div class="m">${esc(strop(plain(s.cs || s.de), 70))} · ${folio(p)}${v.jaz === 'de' ? ' · v originálu' : ''}</div></a>`;
   }).join('');
   return `<h1>Hledání: „${esc(q)}“</h1>
+    <div class="hledat-filtr" role="group" aria-label="Filtr jazyka">${filtry}</div>
     ${hesla.length ? `<p>Hesla rejstříku: ${hesla.map(h => `<a class="chip" href="#/heslo/${h.id}">${esc(h.cs)}</a>`).join('')}</p>` : ''}
-    <p class="m">${vys.length >= 300 ? 'Prvních 300' : vys.length} výsledků (bez ohledu na diakritiku; hledá v překladu i originálu).</p>${radky}`;
+    <p class="m">${vys.length >= 300 ? 'Prvních 300' : vys.length} výsledků (bez ohledu na diakritiku).</p>${radky}`;
 };
 
 V.tisk = vybrany => {
-  const strom = ODD.map(s => `<label class="u${s.u}"><input type="checkbox" value="${s.id}"${s.id === vybrany ? ' checked' : ''}> ${esc(strop(plain(s.cs || s.de), 90))} <span class="m">${folio(STR[s.p])}</span></label>`).join('');
+  const predvybrane = new Set(vybrany && oddil[vybrany] ? potomciOddilu(ODD, oddil[vybrany]).map(x => x.id) : []);
+  const strom = ODD.map(s => `<label class="u${s.u}"><input type="checkbox" value="${s.id}"${predvybrane.has(s.id) ? ' checked' : ''}> ${esc(strop(plain(s.cs || s.de), 90))} <span class="m">${folio(STR[s.p])}</span></label>`).join('');
   setTimeout(() => {
     const strom = $('#tisk-strom');
     strom.addEventListener('change', e => {
       const s = oddil[e.target.value]; if (!s) return;
-      ODD.filter(k => k.od >= s.od && k.do <= s.do && k !== s).forEach(k => { strom.querySelector(`input[value="${k.id}"]`).checked = e.target.checked; });
+      potomciOddilu(ODD, s).slice(1).forEach(k => { strom.querySelector(`input[value="${k.id}"]`).checked = e.target.checked; });
     });
     $('#tisk-cela').onclick = () => strom.querySelectorAll('input').forEach(x => x.checked = true);
     $('#tisk-nic').onclick = () => strom.querySelectorAll('input').forEach(x => x.checked = false);
@@ -321,11 +384,11 @@ function tiskni() {
     }
   }
   if (!rozsahy.length) { alert('Vyberte alespoň jednu kapitolu nebo rozsah stran.'); return; }
+  const sPredely = $('#tisk-pre').checked;
   const out = $('#tisk-vystup');
   out.innerHTML = `<div class="tisk-titul"><h1>${esc(M.nazev)}</h1><p class="de">${esc(M.nazev_orig)}</p><p>${esc(M.autor)}, ${esc(M.vydani)}</p><p class="m">Český překlad · ${new Date().toLocaleDateString('cs-CZ')}</p></div>` +
-    rozsahy.map(([a, b]) => `<div class="ctecka">${oba ? zahlaviSloupcu : ''}${vykresli(a, b, {orig: oba})}</div>`).join('');
+    rozsahy.map(([a, b]) => `<div class="ctecka">${oba ? zahlaviSloupcu : ''}${vykresli(a, b, {orig: oba, tisk: true, predel: sPredely})}</div>`).join('');
   if (!$('#tisk-poz').checked) out.querySelectorAll('.poznamky,sup.fn').forEach(x => x.remove());
-  if (!$('#tisk-pre').checked) out.querySelectorAll('.predel').forEach(x => x.remove());
   out.classList.toggle('bez-orig-tisk', !oba);
   document.body.classList.add('tiskne');
   const bylo = document.body.classList.contains('bez-orig');
@@ -360,7 +423,11 @@ function route() {
     case 'strany': html = V.strany(); menu = 'strany'; break;
     case 'rejstrik': html = V.rejstrik(); menu = 'rejstrik'; break;
     case 'heslo': html = V.heslo(c[1]); menu = 'rejstrik'; break;
-    case 'hledat': html = V.hledat(new URLSearchParams(dotaz || '').get('q')); break;
+    case 'hledat': {
+      const sp = new URLSearchParams(dotaz || '');
+      html = V.hledat(sp.get('q'), sp.get('j') || 'vse');
+      break;
+    }
     case 'tisk': html = V.tisk(c[1]); menu = 'tisk'; break;
     case 'o-edici': html = V.oEdici(); break;
     default: html = V.nenalezeno();
@@ -368,12 +435,19 @@ function route() {
   OBSAH.innerHTML = html;
   document.querySelectorAll('.menu-kniha a').forEach(a => a.classList.toggle('on', a.dataset.m === menu));
   const nadp = OBSAH.querySelector('h1');
-  document.title = (nadp ? nadp.childNodes[0].textContent + ' – ' : '') + M.nazev;
+  let titulek = '';
+  if (nadp) {
+    const klon = nadp.cloneNode(true);
+    klon.querySelectorAll('.de').forEach(x => x.remove());
+    titulek = klon.textContent.trim();
+  }
+  document.title = (titulek ? titulek + ' – ' : '') + M.nazev;
   if (!(c[0] === 'kap' && c[2])) window.scrollTo(0, 0);
   const f = $('#filtr');
   if (f) f.addEventListener('input', () => {
     const q = bezDiakritiky(f.value);
-    OBSAH.querySelectorAll('.hesla a').forEach(a => a.hidden = q && !a.dataset.f.includes(q));
+    OBSAH.querySelectorAll('.hesla a').forEach(a => { a.hidden = Boolean(q && !a.dataset.f.includes(q)); });
+    OBSAH.querySelectorAll('.kat').forEach(kat => { kat.hidden = ![...kat.querySelectorAll('.hesla a')].some(a => !a.hidden); });
   });
 }
 function cil(id) {
@@ -499,8 +573,15 @@ document.addEventListener('keydown', e => {
 });
 const q = $('#q');
 let qt;
-q.addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => { if (q.value.trim().length >= 2) location.hash = '#/hledat?q=' + encodeURIComponent(q.value.trim()); }, 350); });
-q.addEventListener('keydown', e => { if (e.key === 'Enter') location.hash = '#/hledat?q=' + encodeURIComponent(q.value.trim()); });
+function prejdiNaHledani(text, nahradit) {
+  const cilHash = '#/hledat?q=' + encodeURIComponent(text);
+  if (nahradit && location.hash.startsWith('#/hledat')) {
+    try { history.replaceState(null, '', cilHash); route(); return; } catch (e) {}
+  }
+  location.hash = cilHash;
+}
+q.addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => { const v = q.value.trim(); if (v.length >= 2) prejdiNaHledani(v, true); }, 350); });
+q.addEventListener('keydown', e => { if (e.key === 'Enter') { clearTimeout(qt); prejdiNaHledani(q.value.trim(), false); } });
 window.addEventListener('hashchange', route);
 route();
 })();

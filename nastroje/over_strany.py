@@ -21,12 +21,9 @@ def text_of(v):
     return str(v)
 
 
-def main():
-    args = [a for a in sys.argv[1:] if not a.startswith('--')]
-    prisne = '--prisne' in sys.argv
-    sys.stdout.reconfigure(encoding='utf-8')
-    kniha = pathlib.Path(args[0])
-    ids = args[1:]
+def zkontroluj_knihu(kniha, ids=None, prisne=False):
+    """Zkontroluje YAML strany knihy. Vrací (pocet_stran, pocet_chyb, pocet_varovani, zpravy)."""
+    kniha = pathlib.Path(kniha)
     glos = yaml.safe_load((kniha / 'glosar.yaml').read_text(encoding='utf-8'))
     zakaz = [(re.compile(r'\b' + re.escape(x) + r'\b', re.I), h['cs']) for h in glos['hesla'] for x in h.get('nepouzivat', [])]
     files = [kniha / 'strany' / f'{i}.yaml' for i in ids] if ids else sorted((kniha / 'strany').glob('*.yaml'))
@@ -44,14 +41,20 @@ def main():
         if text.count('[[') != len(re.findall(r'\[\[[^|\]]*\|[^\]]*\]\]', text)):
             chyby.append('neúplná značka odkazu [[id|text]]')
         return chyby
-   # u ručního přepisu (DTA) kontrola chyb OCR nedává smysl
+
+    # u ručního přepisu (DTA) kontrola chyb OCR nedává smysl
     n_err = n_warn = 0
+    zpravy = []
     for f in files:
         errs, warns = [], []
         try:
             d = yaml.safe_load(f.read_text(encoding='utf-8'))
         except Exception as e:
-            print(f'{f.stem}: CHYBA YAML: {e}')
+            zpravy.append(f'{f.stem}: CHYBA YAML: {e}')
+            n_err += 1
+            continue
+        if not isinstance(d, dict):
+            zpravy.append(f'{f.stem}: CHYBA YAML: prázdný nebo neplatný kořenový objekt')
             n_err += 1
             continue
         if d.get('id') != f.stem:
@@ -73,11 +76,14 @@ def main():
                 errs.append(f'blok {k}: neznámý typ {t}')
                 continue
             if t == 'obrazek':
-                if not (kniha / 'obrazky' / str(b.get('soubor'))).exists():
-                    if str(b.get('soubor', '')).startswith('drevorez-'):
-                        pass  # výřez ze skenu doplní správce projektu
+                soubor = str(b.get('soubor') or '').strip()
+                if not soubor:
+                    errs.append(f'blok {k}: obrázek bez názvu souboru')
+                elif not (kniha / 'obrazky' / soubor).exists():
+                    if soubor.startswith('drevorez-') and not prisne:
+                        warns.append(f'blok {k}: obrázek {soubor} zatím neexistuje (dřevoryt k doplnění)')
                     else:
-                        errs.append(f'blok {k}: obrázek {b.get("soubor")} neexistuje')
+                        errs.append(f'blok {k}: obrázek {soubor} neexistuje')
                 errs += [f'blok {k}: {x}' for x in odkazy(text_of(b.get('popis')))]
                 if hotovo and not b.get('popis'):
                     warns.append(f'blok {k}: obrázek bez popisu')
@@ -127,12 +133,22 @@ def main():
         if notes - refs:
             warns.append(f'poznámka bez odkazu v textu {sorted(notes - refs)}')
         for e in errs:
-            print(f'{f.stem}: CHYBA {e}')
+            zpravy.append(f'{f.stem}: CHYBA {e}')
         for w in warns:
-            print(f'{f.stem}: VAROVÁNÍ {w}')
+            zpravy.append(f'{f.stem}: VAROVÁNÍ {w}')
         n_err += len(errs)
         n_warn += len(warns)
-    print(f'— {len(files)} stran, {n_err} chyb, {n_warn} varování')
+    return len(files), n_err, n_warn, zpravy
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    prisne = '--prisne' in sys.argv
+    sys.stdout.reconfigure(encoding='utf-8')
+    n_files, n_err, n_warn, zpravy = zkontroluj_knihu(args[0], args[1:] or None, prisne=prisne)
+    for z in zpravy:
+        print(z)
+    print(f'— {n_files} stran, {n_err} chyb, {n_warn} varování')
     sys.exit(1 if n_err else 0)
 
 

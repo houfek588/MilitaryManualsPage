@@ -1,0 +1,116 @@
+"""Paritní a logické testy JavaScriptu (nastroje/web/app.js) proti Pythonu (nastroje/build.py) přes Node.js."""
+import json
+import pathlib
+import shutil
+import subprocess
+import sys
+import unittest
+
+KOREN = pathlib.Path(__file__).resolve().parent.parent
+if str(KOREN) not in sys.path:
+    sys.path.insert(0, str(KOREN))
+
+from nastroje import build
+
+APP_JS = KOREN / 'nastroje' / 'web' / 'app.js'
+
+
+def _spust_node(skript, vstup):
+    node = shutil.which('node')
+    if not node:
+        raise unittest.SkipTest('Node.js není dostupný v PATH')
+    res = subprocess.run(
+        [node, '-e', skript, str(APP_JS)],
+        input=json.dumps(vstup, ensure_ascii=False),
+        text=True,
+        encoding='utf-8',
+        capture_output=True,
+        check=True,
+    )
+    return json.loads(res.stdout)
+
+
+class TestParitaPyJs(unittest.TestCase):
+    def test_norm_de_it_a_plain_shoda(self):
+        de_vzorky = [
+            'Oberst', 'Kriegßlewt', 'Zeügmaister', 'Veldtleger', 'Büchsenmeister',
+            'Hauptmann', 'Fähnrich', 'Straff', 'Stadt', 'Freyheit', 'ſchützen', 'Růhr', 'Måss',
+        ]
+        it_vzorky = [
+            'Artiglieria', 'Artiglierie', 'huomini', 'uomini', 'pezzo', 'pezzi',
+            'ſoldati', 'città', 'giustizia', 'vffizio', 'y', 're', 'colubrina',
+        ]
+        plain_vzorky = [
+            'Viz [[002r|tabule I]] a **velitel** *čety* {Oberst}[^1].',
+            ['první *položka*', 'druhá {Landsknecht}*'],
+            '',
+            None,
+        ]
+        skript = (
+            "const fs=require('fs');"
+            "const api=require(process.argv[1]);"
+            "const inp=JSON.parse(fs.readFileSync(0,'utf8'));"
+            "console.log(JSON.stringify({"
+            "de: inp.de.map(api.normNem),"
+            "it: inp.it.map(api.normIt),"
+            "plain: inp.plain.map(api.plain)"
+            "}));"
+        )
+        out = _spust_node(skript, {'de': de_vzorky, 'it': it_vzorky, 'plain': plain_vzorky})
+        self.assertEqual(out['de'], [build.norm_de(s) for s in de_vzorky])
+        self.assertEqual(out['it'], [build.norm_it(s) for s in it_vzorky])
+        self.assertEqual(out['plain'], [build.plain(s) for s in plain_vzorky])
+
+    def test_najdi_heslo_shoda_s_odvod_tvar(self):
+        presne_vse = {'oberst': 'oberst', 'mas': 'maz', 'reuter': 'jezdec'}
+        de_map = {
+            'oberst': 'oberst', 'obersten': 'oberst', 'oberste': 'oberst',
+            'reuter': 'jezdec', 'reutern': 'jezdec',
+            'mas': 'maz',  # 'masen' zakázáno (bez_odkazu)
+        }
+        presne, vyjimky = build.komprimuj_demap(presne_vse, de_map)
+        poradi = {k: i for i, k in enumerate(presne)}
+        dotazy = ['oberst', 'obersten', 'oberste', 'reuter', 'reutern', 'mas', 'masen', 'neznamy', '']
+        skript = (
+            "const fs=require('fs');"
+            "const api=require(process.argv[1]);"
+            "const inp=JSON.parse(fs.readFileSync(0,'utf8'));"
+            "const najdi=api.vytvorNajdiHeslo(inp.demap, inp.demapx, inp.koncovky);"
+            "console.log(JSON.stringify(inp.dotazy.map(najdi)));"
+        )
+        out = _spust_node(skript, {
+            'demap': presne,
+            'demapx': vyjimky,
+            'koncovky': list(build.KONCOVKY),
+            'dotazy': dotazy,
+        })
+        ocek = [vyjimky[k] or None if k in vyjimky else build.odvod_tvar(k, presne, poradi) for k in dotazy]
+        self.assertEqual(out, ocek)
+
+    def test_tisk_vyber_rozsahu_a_hledani_shod(self):
+        # Regresní testy pro Fázi 1:
+        # 1) Výběr rodiče v tisku musí zahrnout i jeho podkapitoly.
+        # 2) Vyhledávání najde shodu v cs i de v témže bloku a správně namapuje pozici i s diakritikou.
+        skript = (
+            "const fs=require('fs');"
+            "const api=require(process.argv[1]);"
+            "const oddily=["
+            "  {id:'k1', u:1, od:0, do:6, rodic:null},"
+            "  {id:'k1a', u:2, od:2, do:4, rodic:'k1'},"
+            "  {id:'k1b', u:2, od:4, do:6, rodic:'k1'},"
+            "  {id:'k2', u:1, od:6, do:8, rodic:null}"
+            "];"
+            "const pot = api.potomciOddilu(oddily, oddily[0]);"
+            "const shoda = api.najdiPozici('Příliš žluťoučký kůň úpěl ďábelské ódy', 'zlutoucky');"
+            "const shodaNfd = api.najdiPozici('P\\u0072\\u030ci\\u0301lis\\u030c z\\u030clut\\u030couc\\u030cky\\u0301', 'zlutoucky');"
+            "console.log(JSON.stringify({pot: pot.map(x=>x.id), shoda, shodaNfd}));"
+        )
+        out = _spust_node(skript, {})
+        self.assertEqual(out['pot'], ['k1', 'k1a', 'k1b'])
+        self.assertEqual(out['shoda'], {'od': 7, 'do': 16})
+        self.assertIsNotNone(out['shodaNfd'])
+        self.assertEqual(out['shodaNfd']['od'], 10)
+
+
+if __name__ == '__main__':
+    unittest.main()

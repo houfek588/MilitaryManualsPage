@@ -1,0 +1,157 @@
+"""Jednotkové a integrační testy pro nastroje/build.py."""
+import json
+import pathlib
+import sys
+import tempfile
+import unittest
+
+KOREN = pathlib.Path(__file__).resolve().parent.parent
+if str(KOREN) not in sys.path:
+    sys.path.insert(0, str(KOREN))
+
+from nastroje import build
+
+
+class TestBuildPomocne(unittest.TestCase):
+    def test_esc(self):
+        self.assertEqual(build.esc('<a "b"> & c'), '&lt;a &quot;b&quot;&gt; &amp; c')
+        self.assertEqual(build.esc(None), '')
+
+    def test_slug(self):
+        self.assertEqual(build.slug('O úřadu plukovníka {Oberst}[^1]'), 'o-uradu-plukovnika')
+        self.assertEqual(build.slug(''), 'oddil')
+
+    def test_plain(self):
+        self.assertEqual(build.plain('Viz [[002r|tabule I]] a **velitel** {Oberst}[^2].'),
+                         'Viz tabule I a velitel [Oberst].')
+        self.assertEqual(build.plain(['*a*', 'b']), 'a b')
+        self.assertEqual(build.plain(None), '')
+
+    def test_norm_de_a_it(self):
+        self.assertEqual(build.norm_de('Kriegßlewt'), build.norm_de('Kriegssleut'))
+        self.assertEqual(build.norm_de('ſchützen'), build.norm_de('schutzen'))
+        self.assertEqual(build.norm_de('Zeügmaister'), build.norm_de('Zeugmeister'))
+        self.assertEqual(build.norm_de('Veldtleger'), build.norm_de('Feltleger'))
+        self.assertEqual(build.norm_it('Artiglierie'), build.norm_it('artiglieria'))
+        self.assertEqual(build.norm_it('huomini'), build.norm_it('uomini'))
+
+    def test_povinny_zacatek(self):
+        self.assertEqual(build.povinny_zacatek(r'\bplukovní[kc]'), 'plukovní')
+        self.assertEqual(build.povinny_zacatek(r'dělo|kanón'), '')
+        self.assertEqual(build.povinny_zacatek(r'ab?'), '')
+
+    def test_komprimuj_demap_shoda(self):
+        presne_vse = {'oberst': 'oberst', 'mas': 'maz'}
+        de_map = {
+            'oberst': 'oberst',
+            'obersten': 'oberst',
+            'oberste': 'oberst',
+            'mas': 'maz',
+            # 'masen' úmyslně chybí (jako bez_odkazu)
+        }
+        presne, vyjimky = build.komprimuj_demap(presne_vse, de_map)
+        poradi = {k: i for i, k in enumerate(presne)}
+        self.assertEqual(vyjimky.get('masen'), '')
+        for k in ('oberst', 'obersten', 'oberste', 'mas', 'masen'):
+            vysl = vyjimky[k] if k in vyjimky else build.odvod_tvar(k, presne, poradi)
+            self.assertEqual(vysl or None, de_map.get(k))
+
+    def test_skeny_zdroje_html_deduplikace(self):
+        html = build.skeny_zdroje_html([
+            ('BSB München', 'digitale-sammlungen.de'),
+            ('BSB München', 'digitale-sammlungen.de'),
+            ('UB <Bern>', 'e-rara.ch'),
+        ])
+        self.assertEqual(html, 'BSB München (digitale-sammlungen.de), UB &lt;Bern&gt; (e-rara.ch)')
+
+
+class TestBuildSyntetickaKniha(unittest.TestCase):
+    def _vytvor_knihu(self, root, rozbity_yaml=False, s_drevorezem=False):
+        kdir = root / 'test-1555'
+        (kdir / 'strany').mkdir(parents=True)
+        (kdir / 'obrazky').mkdir(parents=True)
+        (kdir / 'kniha.yaml').write_text(
+            'id: test-1555\n'
+            'nazev: "Test <Kniha> & \\"Řád\\""\n'
+            'nazev_orig: "Kriegsordnung"\n'
+            'autor: "Jan <Autor>"\n'
+            'rok: 1555\n'
+            'jazyk: de\n'
+            'vydani: "Praha 1555"\n'
+            'sken:\n'
+            '  instituce: "Testovací knihovna"\n'
+            '  portal: "example.org"\n'
+            '  id: "test1"\n'
+            '  url_dilo: "https://example.org/test1"\n'
+            '  url_strana: "https://example.org/test1/{sken}"\n'
+            '  url_obrazek: "https://example.org/test1/{sken}/{sirka}.jpg"\n',
+            encoding='utf-8',
+        )
+        (kdir / 'glosar.yaml').write_text(
+            'kategorie:\n'
+            '  urady: Úřady\n'
+            'hesla:\n'
+            '  - id: oberst\n'
+            '    cs: plukovník\n'
+            '    kategorie: urady\n'
+            '    de: [Oberst]\n'
+            '    hledat: ["\\\\bplukovn[ií]"]\n',
+            encoding='utf-8',
+        )
+        (kdir / 'strany' / 'titul.yaml').write_text(
+            'id: titul\n'
+            'sken: 1\n'
+            'list: titul\n'
+            'stav: zkontrolovano\n'
+            'overeno_clovekem: true\n'
+            'overeno_datum: 2026-01-01\n'
+            'bloky:\n'
+            '  - typ: nadpis\n'
+            '    uroven: 1\n'
+            '    de: "Vom Obersten"\n'
+            '    cs: "O plukovníkovi"\n'
+            '  - typ: odstavec\n'
+            '    de: "Der Oberst regiert das Regiment."\n'
+            '    cs: "Plukovník {Oberst} velí pluku."\n',
+            encoding='utf-8',
+        )
+        if rozbity_yaml:
+            (kdir / 'strany' / '002r.yaml').write_text('id: 002r\nsken: 2\nbloky: [neuzavreno\n', encoding='utf-8')
+        if s_drevorezem:
+            (kdir / 'obrazky' / 'drevorez-1.jpg').write_bytes(b'\xff\xd8\xff\xd9')
+        return kdir
+
+    def test_build_escapovani_a_titul_zaloha(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = pathlib.Path(td)
+            out_root = root / 'docs'
+            kdir = self._vytvor_knihu(root, s_drevorezem=False)
+            build.build_kniha(kdir, prisne=True, out_root=out_root)
+            html = (out_root / 'test-1555' / 'index.html').read_text(encoding='utf-8')
+            self.assertIn('Test &lt;Kniha&gt; &amp; &quot;Řád&quot;', html)
+            self.assertIn('Jan &lt;Autor&gt;', html)
+            self.assertNotIn('Test <Kniha>', html)
+            raw = (out_root / 'test-1555' / 'data.js').read_text(encoding='utf-8')
+            data = json.loads(raw.removeprefix('window.EDICE = ').rstrip().rstrip(';'))
+            self.assertIsNone(data['titul_zaloha'])
+            self.assertEqual(len(data['hesla']), 1)
+
+            (kdir / 'obrazky' / 'drevorez-1.jpg').write_bytes(b'\xff\xd8\xff\xd9')
+            build.build_kniha(kdir, prisne=True, out_root=out_root)
+            raw2 = (out_root / 'test-1555' / 'data.js').read_text(encoding='utf-8')
+            data2 = json.loads(raw2.removeprefix('window.EDICE = ').rstrip().rstrip(';'))
+            self.assertEqual(data2['titul_zaloha'], 'drevorez-1.jpg')
+
+    def test_build_prisne_odmitne_rozbity_yaml(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = pathlib.Path(td)
+            out_root = root / 'docs'
+            kdir = self._vytvor_knihu(root, rozbity_yaml=True)
+            with self.assertRaises(RuntimeError):
+                build.build_kniha(kdir, prisne=True, out_root=out_root)
+            # bez --prisne rozbitou stranu jen přeskočí
+            build.build_kniha(kdir, prisne=False, out_root=out_root)
+
+
+if __name__ == '__main__':
+    unittest.main()

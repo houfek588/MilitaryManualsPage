@@ -152,6 +152,7 @@ a.tl{display:inline-block;text-decoration:none}
 .radek.nadpis .de h2,.radek.nadpis .de h3,.radek.nadpis .de h4{color:var(--de);font-weight:normal}
 .radek ul{margin:0;padding-left:1.3em}
 .radek .verse{margin:0}
+.tab-wrap{overflow-x:auto;max-width:100%}
 .radek table{border-collapse:collapse;font-size:14.5px;width:100%}
 .radek td,.radek th{border-bottom:1px solid var(--line);padding:3px 6px;vertical-align:top;text-align:left}
 .radek.z{background:repeating-linear-gradient(45deg,transparent,transparent 8px,var(--hover) 8px,var(--hover) 9px)}
@@ -218,6 +219,7 @@ body.bez-sken .sken-panel{display:none}
 .vyskyt .m a{color:var(--muted)}
 .vysledek{display:block;padding:9px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
 .vysledek:hover{background:var(--hover)}
+.hledat-filtr{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
 
 /* PDF */
 .tisk-volby{display:grid;grid-template-columns:1fr 1fr;gap:24px}

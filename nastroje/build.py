@@ -91,7 +91,22 @@ def varovani(html, zdroj):
     return html.replace('<!doctype html>\n', '<!doctype html>\n' + pozn, 1)
 
 
-def staticka_stranka(sablona, knihy=None):
+def skeny_zdroje_html(zdroje):
+    """Formátovaný seznam unikátních institucí/portálů ze všech knih pro o-projektu.html."""
+    videne, polozky = set(), []
+    for inst, portal in zdroje or []:
+        if not inst:
+            continue
+        zaklad = re.sub(r'\s*\([^)]*\)\s*$', '', inst).strip() or inst
+        klic = (zaklad, portal or '')
+        if klic in videne:
+            continue
+        videne.add(klic)
+        polozky.append(f'{esc(zaklad)} ({esc(portal)})' if portal else esc(zaklad))
+    return ', '.join(polozky)
+
+
+def staticka_stranka(sablona, knihy=None, zdroje_skenu=None):
     """Rozcestník a O projektu: doplní údaje z projekt.yaml."""
     P = PROJEKT
     sk = P.get('skupina') or {}
@@ -125,7 +140,8 @@ def staticka_stranka(sablona, knihy=None):
     for k, v in {'{{WEB}}': esc(P['nazev']), '{{PODTITUL}}': esc(P.get('podtitul')), '{{AUTOR}}': esc(P['autor']),
                  '{{EMAIL}}': esc(P['email']), '{{SKUPINA}}': esc(sk.get('nazev')), '{{SKUPINA_URL}}': esc(sk.get('url')),
                  '{{DAR}}': dar_html, '{{REPO}}': repo, '{{PATICKA}}': paticka, '{{SOCIALNI}}': socialni_html(),
-                 '{{AUTOR_SOCIALNI}}': autor_socialni_html(), '{{HLASENI}}': hlaseni}.items():
+                 '{{AUTOR_SOCIALNI}}': autor_socialni_html(), '{{HLASENI}}': hlaseni,
+                 '{{SKENY_ZDROJE}}': skeny_zdroje_html(zdroje_skenu)}.items():
         t = t.replace(k, v)
     if knihy is not None:
         t = t.replace('/*KNIHY*/[]', json.dumps(knihy, ensure_ascii=False))
@@ -232,7 +248,8 @@ def poradi(kniha_dir, meta=None):
     return [i for _, i in sorted(klice)]
 
 
-def build_kniha(kniha_dir):
+def build_kniha(kniha_dir, prisne=False, out_root=None):
+    kniha_dir = pathlib.Path(kniha_dir)
     meta = nacti_yaml((kniha_dir / 'kniha.yaml').read_text(encoding='utf-8'))
     glos = nacti_yaml((kniha_dir / 'glosar.yaml').read_text(encoding='utf-8'))
     jazyk = meta.get('jazyk', 'de')
@@ -268,7 +285,11 @@ def build_kniha(kniha_dir):
     for pidx, pid in enumerate(poradi(kniha_dir, meta)):
         try:
             d = nacti_yaml((kniha_dir / 'strany' / f'{pid}.yaml').read_text(encoding='utf-8'))
-        except Exception as e:  # rozpracovaný soubor – stranu vynech, build nesmí spadnout
+            if not isinstance(d, dict):
+                raise ValueError('prázdný nebo neplatný kořenový objekt YAML')
+        except Exception as e:  # v režimu --prisne musí build spadnout; jinak rozpracovaný soubor jen přeskočí
+            if prisne:
+                raise RuntimeError(f"{meta['id']}/{pid}.yaml: chyba YAML: {str(e).splitlines()[0]}") from e
             print(f'  ! {pid}: chyba YAML, strana vynechána ({str(e).splitlines()[0]})')
             d = dict(id=pid, stav='chybi_original', bloky=[])
         od = len(blocks)
@@ -359,10 +380,13 @@ def build_kniha(kniha_dir):
     demap_presne, demap_vyjimky = komprimuj_demap(presne, de_map, koncovky)
 
     # ---- obrázky
-    out = DOCS / meta['id']
+    out = (pathlib.Path(out_root) if out_root is not None else DOCS) / meta['id']
     (out / 'obrazky').mkdir(parents=True, exist_ok=True)
-    for f in (kniha_dir / 'obrazky').glob('*'):
-        kopiruj_zmenene(f, out / 'obrazky' / f.name)
+    obr_dir = kniha_dir / 'obrazky'
+    if obr_dir.exists():
+        for f in obr_dir.glob('*'):
+            kopiruj_zmenene(f, out / 'obrazky' / f.name)
+    titul_zaloha = 'drevorez-1.jpg' if (obr_dir / 'drevorez-1.jpg').exists() else None
 
     stats = {}
     for p in pages:
@@ -371,12 +395,13 @@ def build_kniha(kniha_dir):
                 projekt=dict(nazev=PROJEKT['nazev'], email=PROJEKT['email'], autor=PROJEKT['autor'], verze=PROJEKT.get('verze'),
                              formular=PROJEKT.get('formular') if (PROJEKT.get('formular') or {}).get('odeslat') else None),
                 kategorie=glos.get('kategorie', {}), stranky=pages, bloky=blocks, oddily=sections,
-                hesla=hesla, demap=demap_presne, demapx=demap_vyjimky, koncovky=koncovky, stav=stats, overeno=sum(1 for p in pages if p.get('ov')))
+                hesla=hesla, demap=demap_presne, demapx=demap_vyjimky, koncovky=koncovky, stav=stats,
+                overeno=sum(1 for p in pages if p.get('ov')), titul_zaloha=titul_zaloha)
     js = 'window.EDICE = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n'
     (out / 'data.js').write_text(js, encoding='utf-8')
     html = (WEB / 'kniha.html').read_text(encoding='utf-8')
     html = s_verzemi(html, {'data.js': js, 'app.js': WEB / 'app.js', 'app.css': WEB / 'app.css', 'tema.js': WEB / 'tema.js'})
-    html = html.replace('{{NAZEV}}', meta['nazev']).replace('{{AUTOR}}', meta['autor']).replace('{{ROK}}', str(meta['rok']))
+    html = html.replace('{{NAZEV}}', esc(meta['nazev'])).replace('{{AUTOR}}', esc(meta['autor'])).replace('{{ROK}}', esc(meta['rok']))
     html = html.replace('{{WEB}}', esc(PROJEKT['nazev'])).replace('{{EMAIL}}', esc(PROJEKT['email']))
     html = html.replace('{{PODTITUL}}', esc(PROJEKT.get('podtitul')))
     html = html.replace('{{SOCIALNI}}', socialni_html())
@@ -386,10 +411,12 @@ def build_kniha(kniha_dir):
     (out / 'index.html').write_text(varovani(html, 'nastroje/web/kniha.html (texty knihy v knihy/<kniha>/)'), encoding='utf-8')
     print(f"web {PROJEKT.get('verze')} · {meta['id']}: {len(pages)} stran (ověřeno člověkem {data['overeno']}), {len(blocks)} bloků, {len(sections)} oddílů, {len(hesla)} hesel, data.js {len(js) // 1024} kB, {stats}")
     return dict(id=meta['id'], nazev=meta['nazev'], nazev_orig=meta['nazev_orig'], autor=meta['autor'], autor_razeni=meta.get('autor_razeni') or meta['autor'], rok=meta['rok'],
-                popis=meta.get('popis', ''), stav=stats, stran=len(pages), overeno=data['overeno'])
+                popis=meta.get('popis', ''), stav=stats, stran=len(pages), overeno=data['overeno'],
+                _sken=(meta['sken'].get('instituce'), meta['sken'].get('portal')))
 
 
 def main():
+    prisne = '--prisne' in sys.argv
     sys.stdout.reconfigure(encoding='utf-8')
     DOCS.mkdir(exist_ok=True)
     (DOCS / 'assets').mkdir(exist_ok=True)
@@ -398,11 +425,12 @@ def main():
     shutil.copytree(WEB / 'fonts', DOCS / 'assets' / 'fonts', dirs_exist_ok=True)
     if (PROJEKT.get('dar') or {}).get('qr'):
         shutil.copy2(WEB / PROJEKT['dar']['qr'], DOCS / 'assets' / PROJEKT['dar']['qr'])
-    knihy = [build_kniha(d) for d in sorted((KOREN / 'knihy').iterdir()) if (d / 'kniha.yaml').exists()]
+    knihy = [build_kniha(d, prisne=prisne) for d in sorted((KOREN / 'knihy').iterdir()) if (d / 'kniha.yaml').exists()]
+    zdroje_skenu = [k.pop('_sken') for k in knihy]
     # rozcestník: knihy chronologicky podle roku vydání (rok z kniha.yaml; bez roku na konec)
     knihy.sort(key=lambda k: (int(m.group()) if (m := re.search(r'\d{3,4}', str(k.get('rok') or ''))) else 9999, k['id']))
     (DOCS / 'index.html').write_text(varovani(staticka_stranka('index.html', knihy), 'nastroje/web/index.html'), encoding='utf-8')
-    (DOCS / 'o-projektu.html').write_text(varovani(staticka_stranka('o-projektu.html'), 'nastroje/web/o-projektu.html'), encoding='utf-8')
+    (DOCS / 'o-projektu.html').write_text(varovani(staticka_stranka('o-projektu.html', zdroje_skenu=zdroje_skenu), 'nastroje/web/o-projektu.html'), encoding='utf-8')
     (DOCS / '.nojekyll').write_text('', encoding='utf-8')
 
 

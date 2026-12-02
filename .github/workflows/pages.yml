@@ -31,11 +31,13 @@ jobs:
       - name: Kontrola dat stran (chyba = build se nenasadí)
         run: |
           for k in knihy/*/; do
-            python -I nastroje/over_strany.py "$k" > kontrola.txt || { cat kontrola.txt; exit 1; }
+            python -I nastroje/over_strany.py "$k" --prisne > kontrola.txt || { cat kontrola.txt; exit 1; }
             tail -n 1 kontrola.txt
           done
       - name: Sestavení webu
-        run: python -I nastroje/build.py
+        run: python -I nastroje/build.py --prisne
+      - name: Automatické testy a kontrola výstupu
+        run: python -m unittest discover -s testy -v
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs
