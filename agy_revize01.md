@@ -4,7 +4,7 @@
 - **Revize k verzi:** `5.0.0` (`projekt.yaml`)
 - **Rozsah projektu při revizi:** 8 knih, `1 740` YAML stran, `265` obrázků, `3 159` glosářových záznamů napříč knihami, `knihy/` `85,8 MB`, generované `docs/` `77,9 MB`
 - **Ověřené prostředí:** Python 3 (`PyYAML`, `Pillow 10.0.1`), Node.js (`node`), bez nutnosti instalovat další závislosti (`pytest` není nainstalován → ideální je stdlib `unittest` + `node`)
-- **Průběžný stav:** ✅ Fáze 0, ✅ Fáze 1 a 🟡 Fáze 2 (hotovo vše kromě `.claude/agents/` — `E4` odloženo ke společné domluvě); 17/17 testů v `testy/` OK. Další na řadě: **Fáze 3** (nebo domluva nad `.claude/agents/`).
+- **Průběžný stav:** ✅ Fáze 0, ✅ Fáze 1 a ✅ Fáze 2 hotové (17/17 testů v `testy/` OK, `over_strany.py --prisne` 0 chyb, `build.py --prisne` OK); další na řadě je **Fáze 3**.
 
 ---
 
@@ -82,7 +82,7 @@ Než se pustíme do změn, je důležité pojmenovat jádro návrhu, které je n
 | **E1** | ✅ Hotovo | Střední | `nastroje/` + `nastroje/archiv/` | **Smíchané produkční nástroje a jednorázové migrace.** Opraveno — sdílená `dump()` vytažena do `nastroje/yaml_io.py`, 7 jednorázových skriptů přesunuto do `nastroje/archiv/`, aktualizovány `README.md` a `PRIDANI_KNIHY.md`. |
 | **E2** | ✅ Hotovo | Střední | `nastroje/web/app.css` | **Mrtvé CSS, duplicity a roztříštěné media queries.** Opraveno — odstraněno `--panel-sirka` i duplicitní `color:` u `.chip`/`a.term`, sloučeny 3 bloky `@media (max-width:820px)` i 3 bloky `@media print`, `.u1-zacatek` aktivní, `body.bez-sken` ponecháno pro Fázi 3. |
 | **E3** | ✅ Hotovo | Nízká | `nastroje/web/logo-original.png` | **Nepoužívaný zdrojový soubor v distribučních webových podkladech.** Odstraněno z `nastroje/web/` (dostupné v git historii). |
-| **E4** | ⬜ Zbývá | Nízká | `.claude/agents/` | **Zastaralí a duplicitní agenti.** *(Odloženo ke společné domluvě — zatím nezměněno.)* |
+| **E4** | ✅ Hotovo | Nízká | `.claude/agents/` | **Zastaralí a duplicitní agenti.** Opraveno — `prekladatel.md` a `kontrola-prekladu.md` zobecněny pro DE/IT (16.–17. stol.), více zdrojů originálu (`ocr_bsb`, `ocr_ia`, `dta`, sken), iniciály/hranice stran a `--prisne` v revizi; přidán volitelný agent `prepisovac.md` pro paleografický přepis a audit OCR proti skenu; jednorázové kopie (`*-bern.md`, `*-solms.md`) odstraněny. |
 
 ---
 
@@ -150,7 +150,7 @@ Fáze 5 (Výkon, optimalizace médií a SEO)
 
 ---
 
-### 🟡 Fáze 2 — Refaktoring, čištění kódu a úklid repozitáře *(HOTOVO kromě `.claude/agents/`)*
+### ✅ Fáze 2 — Refaktoring, čištění kódu a úklid repozitáře *(HOTOVO)*
 
 **Cíl:** Zjednodušit údržbu předtím, než budeme měnit UI a datovou vrstvu.
 
@@ -166,9 +166,9 @@ Fáze 5 (Výkon, optimalizace médií a SEO)
     - [x] `body.bez-sken` ponecháno s komentářem pro přepínač ve Fázi 3.
   - [x] **Zpřehlednění `nastroje/web/app.js`:**
     - [x] Odděleny čisté logické funkce (`normNem`, `normIt`, `bezDiakritiky`, `plain`, `vytvorNajdiHeslo`, `potomciOddilu`, `slucTiskoveRozsahy`, `najdiPozici`) pro přímý import v Node.js testech bez narušení `file://`.
-  - [ ] **Sjednocení AI agentů v `.claude/agents/` (E4):** *(odloženo ke společné domluvě)*
-    - [ ] Zobecnit `prekladatel.md` a `kontrola-prekladu.md` na vícejazyčný vstup (němčina + italština) a obecné archivy (BSB, e-rara, DTA, IA).
-    - [ ] Archivovat nebo odstranit jednorázové per-book kopie (`*-bern.md`, `*-solms.md`).
+  - [x] **Sjednocení AI agentů v `.claude/agents/` (E4):**
+    - [x] Zobecnit `prekladatel.md` a `kontrola-prekladu.md` na vícejazyčný vstup (němčina + italština, 16.–17. stol.) a obecné archivy (`ocr_bsb`, `ocr_ia`, `dta`, sken), doplnit praxi se skeny/iniciálami a `--prisne` v revizi.
+    - [x] Odstranit jednorázové per-book kopie (`kontrola-prekladu-bern.md`, `kontrola-prekladu-solms.md`, `prekladatel-solms.md`).
 - **Dotčené soubory:** `nastroje/*`, `nastroje/web/app.css`, `nastroje/web/app.js`, `.claude/agents/*`, `README.md`, `PRIDANI_KNIHY.md`.
 - **Definition of Done:** Žádné duplicitní CSS bloky, čistý adresář `nastroje/`, testy z Fáze 0 stále 100% zelené, build generuje funkční web bez regrese.
 - **Riziko:** Nízké až střední (hlavně opatrnost při úpravě `app.js`, aby zůstalo funkční `file://` načítání).
@@ -244,9 +244,9 @@ Fáze 5 (Výkon, optimalizace médií a SEO)
 |---|---|---|---|---|
 | **Fáze 0** — Testy, validace, CI | ✅ Hotovo | Ochrana proti regresím v 1 740 stranách | Malá–střední | žádná |
 | **Fáze 1** — Opravy chyb (A1, A3–A10) | ✅ Hotovo | Okamžité odstranění viditelných bugů a XSS | Malá | po Fázi 0 |
-| **Fáze 2** — Refaktoring a úklid | 🟡 Hotovo (mimo `E4`) | Čistý kód, uklizená `nastroje/`, sjednocení agenti | Malá–střední | po Fázi 0 |
+| **Fáze 2** — Refaktoring a úklid | ✅ Hotovo | Čistý kód, uklizená `nastroje/`, sjednocení agenti | Malá–střední | po Fázi 0 |
 | **Fáze 3** — UX, mobil, přístupnost | ⬜ Zbývá *(další)* | Funkční mobilní čtení a dotykové tooltipy | Střední | po Fázi 2 |
 | **Fáze 4** — Sdílený glosář + globální hledání | ⬜ Zbývá | Konec terminologického driftu + hledání v knihovně | Střední–vyšší | po Fázi 0 a 2 |
 | **Fáze 5** — Výkon, obrázky, SEO | ⬜ Zbývá | Rychlost u velkých knih a vyhledatelnost | Střední–vyšší | po Fázi 0 |
 
-**Doporučení pro nejbližší krok:** Pokračovat **Fází 3** (dotykové a klávesnicové tooltipy `#bublina`, kompaktní mobilní lišta, vysouvací obsah ve čtečce, přepínač skrytí skenu a typografie) — nebo nejprve probrat úpravy agentů v `.claude/agents/` (`E4`).
+**Doporučení pro nejbližší krok:** Pokračovat **Fází 3** (dotykové a klávesnicové tooltipy `#bublina`, kompaktní mobilní lišta, vysouvací obsah ve čtečce, přepínač skrytí skenu a typografie).

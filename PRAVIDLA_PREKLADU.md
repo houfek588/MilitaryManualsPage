@@ -155,9 +155,9 @@ zaznamenává samostatné pole **`overeno_clovekem`**:
 - `false` = stranu zatím ověřil jen stroj; `true` = stranu prošel a schválil člověk (+ `overeno_datum`, volitelně `overeno_kdo`).
 - Nastavuje se příkazem `python -I nastroje/overeno_clovekem.py knihy/<kniha> 001r 001v` (rozsah `001r-010v`,
   jméno `--kdo "…"`, zrušení `--zrusit`, přehled `--prehled`).
-- **Agenti (překladatel i kontrolor) toto pole nikdy nenastavují na `true` a nemažou ho.** Když agent na straně
-  s `overeno_clovekem: true` provede věcnou změnu textu, nastaví `overeno_clovekem: false`, smaže `overeno_datum`
-  a `overeno_kdo` a změnu uvede ve zprávě, aby ji člověk znovu ověřil.
+- **Agenti (přepisovač, překladatel i kontrolor) toto pole nikdy nenastavují na `true` a nemažou ho.** Stranu, která má
+  `overeno_clovekem: true`, agent **samostatně nikdy nepřepisuje ani neupravuje** – soubor ponechá nedotčený a případné
+  nalezené nesrovnalosti pouze zapíše do sporných míst ve své zprávě (s citací a návrhem opravy pro rozhodnutí člověkem).
 
 ## 6. Pomůcky
 - `knihy/<kniha>/zdroje/ocr_bsb/NNNN.txt` – OCR skenu NNNN (číslo = `sken`), po řádcích. Na kontrolu úplnosti.

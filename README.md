@@ -41,7 +41,7 @@ nastroje/
   web/                      šablony a aplikace (app.js, app.css, kniha.html, index.html, o-projektu.html, logo.png, payment_qr.png, fonts/)
 testy/                      automatické testy (python -m unittest discover -s testy -v) – build, validátor, parita Python↔JS, invarianty docs/
 docs/                       VYGENEROVANÝ web – není v gitu (.gitignore), sestavuje se lokálně i v GitHub Actions; needitovat ručně
-.claude/agents/             specializovaní agenti: prekladatel, kontrola-prekladu
+.claude/agents/             specializovaní agenti: prepisovac (volitelný přepis/audit OCR proti skenu), prekladatel, kontrola-prekladu
 Fronsberger/                původní pracovní překlad (export z Google Docs) – archiv, už se needituje
 ```
 

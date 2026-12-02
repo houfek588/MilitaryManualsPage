@@ -179,13 +179,14 @@ Glosář upravuje jen hlavní relace (ne agenti v dávkách) – agenti návrhy 
    `knihy/lavater-1651/zdroje/ZADANI_AGENTUM.md`, bez něj: `knihy/wintzenberger-1588/zdroje/ZADANI_AGENTUM.md`.)
    Pro korekturu celé knihy napiš **`zdroje/ZADANI_REVIZE.md`** se sjednocením termínů napříč dávkami.
 2. Rozděl strany do **dávek po 15–25 stranách** podle kapitol.
-3. Nepřeložené strany: agent **`prekladatel`**. Přeložené: agent **`kontrola-prekladu`** (věrnost, plynulost,
+3. Volitelně u knih se slabým či chybějícím OCR (např. Internet Archive, hustá fraktura) nebo pro zpětnou kontrolu originálu: nejprve agent **`prepisovac`** (vizuální kontrola skenu a čistý přepis `de` + struktura bloků → `stav: chybi_preklad`, bez zásahu do `cs`). U ručního přepisu DTA nebo velmi čistého BSB OCR tento krok přeskoč.
+4. Nepřeložené strany: agent **`prekladatel`**. Přeložené: agent **`kontrola-prekladu`** (věrnost, plynulost,
    terminologie podle glosáře, párování, úplnost originálu). Dávky mohou běžet souběžně, každá jen nad svými stranami.
-4. Zprávy z dávek jsou v `zdroje/kontrola/<dávka>.md`. Z nich:
+5. Zprávy z dávek jsou v `zdroje/kontrola/<dávka>.md`. Z nich:
    - zapracuj návrhy do glosáře a sjednoť terminologii napříč knihou (hromadné záměny skriptem, jen kde to originál potvrzuje),
    - vyřeš **hranice dávek** – sousední agenti se občas neshodnou, na které straně končí odstavec nebo rozdělené slovo,
    - sepiš otevřené otázky do `SPORNA_MISTA.md` (rozhoduje autor projektu).
-5. Hotové strany mají `stav: zkontrolovano` (= strojová kontrola). `overeno_clovekem` agenti nikdy nenastavují.
+6. Hotové strany mají `stav: zkontrolovano` (= strojová kontrola). `overeno_clovekem` agenti nikdy nenastavují.
 
 ---
 
