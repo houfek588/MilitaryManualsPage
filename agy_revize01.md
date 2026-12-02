@@ -4,7 +4,7 @@
 - **Revize k verzi:** `5.0.0` (`projekt.yaml`)
 - **Rozsah projektu při revizi:** 8 knih, `1 740` YAML stran, `265` obrázků, `3 159` glosářových záznamů napříč knihami, `knihy/` `85,8 MB`, generované `docs/` `77,9 MB`
 - **Ověřené prostředí:** Python 3 (`PyYAML`, `Pillow 10.0.1`), Node.js (`node`), bez nutnosti instalovat další závislosti (`pytest` není nainstalován → ideální je stdlib `unittest` + `node`)
-- **Průběžný stav:** ✅ Fáze 0, ✅ Fáze 1, ✅ Fáze 2, ✅ Fáze 3 a ✅ Fáze 5 hotové (19/19 testů v `testy/` OK, `over_strany.py --prisne` 0 chyb, `build.py --prisne` OK, `docs/` `65,99 MB`); zbývá **Fáze 4** (sdílený glosář + vyhledávání napříč knihovnou).
+- **Průběžný stav:** ✅ Fáze 0, ✅ Fáze 1, ✅ Fáze 2, ✅ Fáze 3, ✅ Fáze 5 a ✅ Mezikrok 4.1 hotové (21/21 testů v `testy/` OK); zbývají **Mezikroky 4.2 a 4.3**.
 
 ---
 
@@ -58,7 +58,7 @@ Než se pustíme do změn, je důležité pojmenovat jádro návrhu, které je n
 | **C2** | ✅ Hotovo | Střední | `nastroje/build.py`, `nastroje/web/app.js` | **Synchronní načítání celé knihy v jednom souboru.** Opraveno — knihy s `>= 1 000` bloky dělí bloky do dynamicky načítaných `casti/cN.js` (po 250 blocích, 100% funkční na `file://`): `solms-1559/data.js` klesl z `3 291 kB` na `619 kB` (5,3×), `fronsberger-1564` z `1 513 kB` na `299 kB`, `lavater-1651` z `1 100 kB` na `305 kB`, `tartaglia-1554` z `1 077 kB` na `150 kB`. |
 | **C3** | ✅ Hotovo | Střední | `nastroje/optimalizuj_obrazky.py`, `over_strany.py` | **Neoptimalizovaná obrazová data.** Opraveno — nový skript `optimalizuj_obrazky.py` zmenšil 207/265 obrázků (`68,20 MB` → `56,27 MB`, −17,5 %, celkové `docs/` `77,9 MB` → `65,99 MB`) při zachování názvů i čitelnosti 1200 px; do `over_strany.py` přidáno varování pro obrázky nad `500 kB`. |
 | **C4** | ✅ Hotovo | Střední | `projekt.yaml`, `build.py`, `index.html`, `o-projektu.html`, `kniha.html` | **Neviditelnost pro vyhledávače a slabé sdílení odkazů.** Opraveno — přidáno `url` do `projekt.yaml`, `<meta name="description">`, Open Graph (`og:title`, `og:description`, `og:url`, `og:image`), Twitter card, `canonical` a automatické generování `docs/sitemap.xml` a `docs/robots.txt`. |
-| **C5** | ⬜ Zbývá | Nízká | `PRAVIDLA_PREKLADU.md:9`, `knihy/*/strany/*.yaml` | **Jazykově zavádějící klíč `de`.** I italské knihy (`della-valle-1528`, `tartaglia-1554`) používají pro originální text YAML klíč `de` (kvůli zpětné kompatibilitě s buildem). Do budoucna zvážit alias/podporu klíče `orig` při zachování kompatibility s `de`. |
+| **C5** | ✅ Hotovo | Nízká | `nastroje/build.py`, `over_strany.py`, `app.js` | **Jazykově zavádějící klíč `de` a podpora dalších jazyků.** Opraveno — `build.py` i `over_strany.py` podporují alias `orig` vedle `de` (a `tvary` vedle `de` v glosáři); zaveden registr `JAZYKY` a obecná normalizace `norm_obecna`/`normObecna` pro budoucí jazyky (`fr`, `la`, `es`, `nl`…). |
 
 ---
 
@@ -198,22 +198,43 @@ Fáze 5 (Výkon, optimalizace médií a SEO)
 
 ---
 
-### Fáze 4 — Datová architektura: sjednocený glosář a globální vyhledávání
+### 🟡 Fáze 4 — Vícejazyčnost, sdílený glosář (Varianta A) a vyhledávání napříč knihovnou *(4.1 HOTOVO)*
 
-**Cíl:** Zlikvidovat terminologický drift mezi knihami a naplnit prázdný potenciál úvodní stránky knihovny.
+**Cíl:** Připravit projekt na libovolné další jazyky (FR, LA, ES, NL…), odstranit duplikaci a drift glosářů přes třívrstvý pojmový model (podrobná specifikace v [`GLOSAR.md`](GLOSAR.md)) a doplnit vyhledávání + filtry na úvodní stránce knihovny.
 
+Fáze je rozdělena do **3 samostatných mezikroků**, které na sebe čistě navazují a každý končí zeleným buildem a testy:
+
+#### ✅ Mezikrok 4.1 — Příprava na vícejazyčnost (`C5` + obecný registr jazyků) *(HOTOVO)*
 - **Úkoly:**
-  1. **Sdílený glosář + knižní přepisy (C1):**
-     - Zavést centrální slovníky podle jazyka originálu, např. `glosar/spolecny-de.yaml` a `glosar/spolecny-it.yaml` (příp. společný základ + jazykové vrstvy).
-     - Knižní `knihy/<slug>/glosar.yaml` ponechat jen pro specifická hesla nebo cílené přepisy dané knihy (`build.py` provede deterministický merge: sdílený základ ← knižní přepis).
-     - Provést jednorázový audit existujících 8 glosářů (začít ověřenými rozdíly `basta`, `slechtic-od-del`), rozhodnout kanonické překlady a zbytek přesunout do sdílené vrstvy.
-     - Přidat do `testy/` kontrolu konfliktů a duplicitních aliasů v glosáři.
-  2. **Vyhledávání napříč všemi knihami a filtry na `index.html` (D1):**
-     - Rozšířit `build.py` o generování kompaktního globálního indexu (např. `docs/hledani-index.js` s normalizovaným textem kapitol/glosáře nebo lehkým náhledem pro rychlé celoknihovní hledání, plně funkční na `file://`).
-     - Zapojit prázdný `<span class="hledat"></span>` v `index.html` a doplnit filtr knih podle jazyka (`DE` / `IT`), období (16. / 17. stol.) a stavu revize.
-- **Dotčené soubory:** `glosar/*` (nové), `knihy/*/glosar.yaml`, `nastroje/build.py`, `nastroje/web/index.html`, `nastroje/web/app.css`, `testy/*`.
-- **Definition of Done:** Jediná změna v centrálním glosáři se automaticky propíše do všech dotčených knih; z úvodní stránky lze vyhledat pojem napříč celou knihovnou a prokliknout se přímo na příslušnou stranu/kapitolu.
-- **Riziko:** Střední (sloučení glosářů vyžaduje pečlivý diff nad všemi 8 knihami, aby se nezměnily záměrné historické odchylky konkrétního autora; je nutné předem zkontrolovat velikost výsledného globálního indexu).
+  - [x] **Obecný registr jazyků a bezpečný fallback (`build.py`, `app.js`):**
+    - [x] Přidána obecná normalizace `norm_obecna` / `normObecna` (malá písmena, `ſ→s`, `ß→ss`, `œ→oe`, `æ→ae`, Unicode NFD bez diakritiky, `[a-z]`) a výběr přes `vyberNorm(jazyk)`.
+    - [x] Vytvořen jednotný registr `JAZYKY` + `jazyk_info(kod)` v `build.py` s předáváním `orig_nazev` do `data.js` a `jazyk`/`jazyk_nazev` do `KNIHY`.
+  - [x] **Podpora aliasu `orig` vedle `de` (`C5`):**
+    - [x] `build.py` (`orig_bloku`) a `over_strany.py` podporují `orig:` vedle `de:` bez migrace stávajících YAML stran; `build.py` akceptuje i `tvary:` vedle `de:` v glosáři.
+  - [x] **Rozšíření `bezDiakritiky` pro vyhledávání:** doplněno `ß→ss`, `œ→oe`, `æ→ae` s přesným mapováním pozic v `najdiPozici()`.
+  - [x] **Testy:** přidány paritní testy pro `norm_obecna` / `vyberNorm` / `œ`/`ß` a testy syntetické francouzské knihy s polem `orig:` (`21/21 OK`).
+- **Dotčené soubory:** `nastroje/build.py`, `nastroje/over_strany.py`, `nastroje/web/app.js`, `testy/*`.
+- **Definition of Done:** ✅ Splněno (21/21 testů OK, `build.py --prisne` OK).
+
+#### Mezikrok 4.2 — Třívrstvý sdílený glosář (Varianta A — viz [`GLOSAR.md`](GLOSAR.md)) (`C1`)
+- **Úkoly:**
+  - [ ] **Rozhodnutí 13 nalezených driftů/kolizí** (`basta`, `rota`, `zaloha`, `most`, `pulmesic`, `stanoviste`, `svah`, `slechtic-od-del`, `protimina`, `heslo`, `hlidka`, `kridlo`, `obchuzka` — viz `GLOSAR.md § 4`).
+  - [ ] **Sdílený loader `nastroje/glosar_io.py`:** deterministický merge `glosar/zaklad.yaml` ← `glosar/jazyky/<jazyk>.yaml` ← `knihy/<slug>/glosar.yaml` (podporuje `tvary` i zpětně `de`, `nahradit_tvary`, `vynechat`).
+  - [ ] **Napojení na `build.py` a `over_strany.py`:** oba nástroje čtou glosář přes `glosar_io.nacti_glosar(kniha_dir)`.
+  - [ ] **Migrace stávajících 8 knih:** vygenerování `glosar/zaklad.yaml`, `glosar/jazyky/de.yaml`, `glosar/jazyky/it.yaml` a pročištění `knihy/*/glosar.yaml` jen na knižní specifika/přepisy — s před/po porovnáním vygenerovaných `hesla` a `demap` všech 8 knih (ověřit nulovou nechtěnou regresi).
+  - [ ] **Testy integrity glosáře (`testy/test_glosar.py`):** kontrola duplicitních `id`, osiřelých klíčů v `glosar/jazyky/*.yaml`, kolizí normalizovaných tvarů na různá `id`, platnosti kategorií i merge logiky.
+  - [ ] Aktualizace `README.md` a `PRIDANI_KNIHY.md` (odkaz na `GLOSAR.md`).
+- **Dotčené soubory:** `GLOSAR.md`, `glosar/*` (nové), `nastroje/glosar_io.py` (nové), `knihy/*/glosar.yaml`, `nastroje/build.py`, `nastroje/over_strany.py`, `testy/test_glosar.py`, `README.md`, `PRIDANI_KNIHY.md`.
+- **Definition of Done:** Všechny 8 knih se sestaví beze ztráty jediného výskytu v rejstříku; změna definice v `glosar/zaklad.yaml` se automaticky promítne do všech knih i jazyků.
+
+#### Mezikrok 4.3 — Vyhledávání napříč knihami a filtry na `index.html` (`D1`)
+- **Úkoly:**
+  - [ ] **Generování lehkého globálního indexu v `build.py`:** `docs/hledani-index.js` (`window.HLEDANI_INDEX = ...`, 100% kompatibilní s `file://`, načítaný dynamicky až při zadání dotazu, aby nezpomaloval první vykreslení `index.html`). Index pokryje názvy/popisy knih, nadpisy kapitol, hesla glosáře i kompaktní ukázky textů bloků (nebo kapitolové bloky) s přímým odkazem `<slug>/index.html#/kap/<id>/<bi>` a `<slug>/index.html#/heslo/<id>`.
+  - [ ] **Zapojení vyhledávacího pole na `index.html`:** oživit prázdný `<span class="hledat"></span>` v hlavičce rozcestníku (vyhledávání napříč všemi 8 knihami s filtry podle knihy/jazyka, zvýrazňováním shod a stavem v URL/hashi).
+  - [ ] **Datově řízené filtry knihovny na `index.html`:** přidat čisté filtry nad kartami knih generované automaticky z `KNIHY` — podle **jazyka** (`Vše`, `Němčina`, `Italština`, automaticky i budoucí jazyky) a **století** (`16. stol.`, `17. stol.`) v kombinaci s existujícím řazením (`Rok ↑/↓`, `Autor A–Z/Z–A`).
+  - [ ] **Testy:** kontrola existence a struktury `docs/hledani-index.js`, přítomnosti `jazyk` v `KNIHY` a absence rozbitých odkazů v `testy/test_data_invarianty.py`.
+- **Dotčené soubory:** `nastroje/build.py`, `nastroje/web/index.html`, `nastroje/web/app.css`, `testy/test_data_invarianty.py`.
+- **Definition of Done:** Z úvodní stránky `docs/index.html` (na `file://` i HTTP) lze okamžitě filtrovat knihy podle jazyka/století a vyhledat jakýkoli pojem či pasáž napříč celou knihovnou s proklikem přímo na konkrétní místo v knize.
 
 ---
 
@@ -245,7 +266,7 @@ Fáze 5 (Výkon, optimalizace médií a SEO)
 | **Fáze 1** — Opravy chyb (A1, A3–A10) | ✅ Hotovo | Okamžité odstranění viditelných bugů a XSS | Malá | po Fázi 0 |
 | **Fáze 2** — Refaktoring a úklid | ✅ Hotovo | Čistý kód, uklizená `nastroje/`, sjednocení agenti | Malá–střední | po Fázi 0 |
 | **Fáze 3** — UX, mobil, přístupnost | ✅ Hotovo | Funkční mobilní čtení a dotykové tooltipy | Střední | po Fázi 2 |
-| **Fáze 4** — Sdílený glosář + globální hledání | ⬜ Zbývá *(poslední)* | Konec terminologického driftu + hledání v knihovně | Střední–vyšší | po Fázi 0 a 2 |
+| **Fáze 4** — Sdílený glosář + globální hledání | 🟡 4.1 hotovo, zbývá 4.2–4.3 | Konec terminologického driftu + hledání v knihovně | Střední–vyšší | po Fázi 0 a 2 |
 | **Fáze 5** — Výkon, obrázky, SEO | ✅ Hotovo | Rychlost u velkých knih a vyhledatelnost | Střední–vyšší | po Fázi 0 |
 
-**Doporučení pro nejbližší krok:** Dokončit zbývající **Fázi 4** (sdílený glosář podle jazyka + vyřešení driftu `basta`/`slechtic-od-del` a vyhledávání napříč všemi knihami + filtry na `index.html`).
+**Doporučení pro nejbližší krok:** Pokračovat **Mezikrokem 4.2** (třívrstvý sdílený glosář `glosar/zaklad.yaml` + `glosar/jazyky/{de,it}.yaml` + `nastroje/glosar_io.py` podle `GLOSAR.md`).

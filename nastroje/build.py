@@ -194,29 +194,60 @@ def plain(v):
 
 
 KONCOVKY = ('n', 'en', 'e', 's', 'es', 'er', 'ern', 'em')   # pádové a množné koncovky němčiny
-# Jazyk originálu knihy (kniha.yaml → jazyk, výchozí de). Pole `de` ve stranách a glosáři = text/tvary originálu.
-# Italština: koncovky se nepřidávají – normalizace odřízne koncovou samohlásku (artiglieria/artiglierie, pezzo/pezzi).
-KONCOVKY_JAZYK = {'de': KONCOVKY, 'it': ()}
-TITULNI_LIST = {'de': 'Titelblatt', 'it': 'Frontespizio'}
 
 
 def norm_de(s):
-    s = s.lower().replace('ſ', 's').replace('å', 'a').replace('ä', 'a').replace('ö', 'o').replace('ü', 'u').replace('ů', 'u')
+    s = str(s or '').lower().replace('ſ', 's').replace('å', 'a').replace('ä', 'a').replace('ö', 'o').replace('ü', 'u').replace('ů', 'u')
     s = s.replace('ß', 'ss').replace('th', 't').replace('ey', 'ei').replace('ff', 'f').replace('dt', 't')
-    # švábský a starší pravopis (Ott: Zeügmaister, Zewg, Kriegßlewt, Veldtleger) – stejně jako normDe v app.js
+    # švábský a starší pravopis (Ott: Zeügmaister, Zewg, Kriegßlewt, Veldtleger) – stejně jako normNem v app.js
     s = s.replace('ai', 'ei').replace('ay', 'ei').replace('ew', 'eu').replace('v', 'f')
     return re.sub(r'[^a-z]', '', s)
 
 
 def norm_it(s):
     """Italský tvar z tisku → klíč glosáře; stejné pravidlo jako normIt v app.js."""
-    s = unicodedata.normalize('NFD', s.lower().replace('ſ', 's'))
+    s = unicodedata.normalize('NFD', str(s or '').lower().replace('ſ', 's'))
     s = ''.join(ch for ch in s if not unicodedata.combining(ch))
     s = re.sub(r'[^a-z]', '', s.replace('v', 'u').replace('j', 'i').replace('y', 'i').replace('h', ''))
     return re.sub(r'[aeiou]$', '', s) if len(s) > 3 else s
 
 
-NORM = {'de': norm_de, 'it': norm_it}
+def norm_obecna(s):
+    """Obecná normalizace pro další jazyky (FR, LA, ES, NL, EN…); stejná jako normObecna v app.js."""
+    s = str(s or '').lower().replace('ſ', 's').replace('ß', 'ss').replace('œ', 'oe').replace('æ', 'ae')
+    s = unicodedata.normalize('NFD', s)
+    s = ''.join(ch for ch in s if not unicodedata.combining(ch))
+    return re.sub(r'[^a-z]', '', s)
+
+
+# Centrální registr jazyků originálu (kniha.yaml → jazyk). Nový jazyk funguje ihned i bez vlastních koncovek.
+JAZYKY = {
+    'de': dict(nazev='Němčina', orig='Německý originál', titul='Titelblatt', norm=norm_de, koncovky=KONCOVKY),
+    'it': dict(nazev='Italština', orig='Italský originál', titul='Frontespizio', norm=norm_it, koncovky=()),
+    'fr': dict(nazev='Francouzština', orig='Francouzský originál', titul='Page de titre', norm=norm_obecna, koncovky=()),
+    'la': dict(nazev='Latina', orig='Latinský originál', titul='Titulus', norm=norm_obecna, koncovky=()),
+    'es': dict(nazev='Španělština', orig='Španělský originál', titul='Portada', norm=norm_obecna, koncovky=()),
+    'nl': dict(nazev='Nizozemština', orig='Nizozemský originál', titul='Titelblad', norm=norm_obecna, koncovky=()),
+    'en': dict(nazev='Angličtina', orig='Anglický originál', titul='Title page', norm=norm_obecna, koncovky=()),
+    'pl': dict(nazev='Polština', orig='Polský originál', titul='Karta tytułowa', norm=norm_obecna, koncovky=()),
+    'cs': dict(nazev='Čeština', orig='Český originál', titul='Titulní list', norm=norm_obecna, koncovky=()),
+}
+KONCOVKY_JAZYK = {k: v['koncovky'] for k, v in JAZYKY.items()}
+TITULNI_LIST = {k: v['titul'] for k, v in JAZYKY.items()}
+NORM = {k: v['norm'] for k, v in JAZYKY.items()}
+
+
+def jazyk_info(kod):
+    """Vrátí konfiguraci jazyka; neznámý ISO kód bezpečně spadne na norm_obecna bez KeyError."""
+    kod = str(kod or 'de').strip().lower()
+    if kod in JAZYKY:
+        return JAZYKY[kod]
+    return dict(nazev=kod.upper(), orig='Originál', titul='Titulní list', norm=norm_obecna, koncovky=())
+
+
+def orig_bloku(b):
+    """Text originálu v bloku: podporuje `orig` (doporučené pro nové jazyky) i původní `de`."""
+    return b.get('orig') if b.get('orig') is not None else b.get('de')
 
 
 def povinny_zacatek(vzor):
@@ -280,7 +311,8 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
     meta = nacti_yaml((kniha_dir / 'kniha.yaml').read_text(encoding='utf-8'))
     glos = nacti_yaml((kniha_dir / 'glosar.yaml').read_text(encoding='utf-8'))
     jazyk = meta.get('jazyk', 'de')
-    norm, koncovky = NORM[jazyk], KONCOVKY_JAZYK[jazyk]
+    ji = jazyk_info(jazyk)
+    norm, koncovky = ji['norm'], ji['koncovky']
     pages, blocks, sections = [], [], []
     stack = []  # otevřené oddíly (indexy do sections)
     used_slugs = set()
@@ -326,18 +358,21 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
             pending_frontispis = dict(p=pidx, od=od, blocks=[])
         prvni = (d.get('bloky') or [{}])[0]
         if pid == meta.get('predsadka', ['titul'])[0] and not sections and prvni.get('typ') != 'nadpis':
-            new_section(1, 'Titulní list', TITULNI_LIST[jazyk], pidx, od)
+            new_section(1, 'Titulní list', ji['titul'], pidx, od)
         for b in d.get('bloky') or []:
             t = b.get('typ')
+            orig_val = orig_bloku(b)
             if t == 'nadpis':
-                new_section(int(b.get('uroven') or 2), plain(b.get('cs')), plain(b.get('de')), pidx, len(blocks))
+                new_section(int(b.get('uroven') or 2), plain(b.get('cs')), plain(orig_val), pidx, len(blocks))
             if not sections:
                 new_section(1, 'Úvod', '', pidx, len(blocks))
             sid = sections[stack[-1]]['id'] if stack else None
             rec = dict(t=t, p=pidx, s=sid)
             if sid is None and pending_frontispis is not None:
                 pending_frontispis['blocks'].append(len(blocks))
-            for k_src, k_dst in (('de', 'de'), ('cs', 'cs'), ('uroven', 'u'), ('soubor', 'img'), ('popis', 'popis')):
+            if orig_val is not None:
+                rec['de'] = orig_val
+            for k_src, k_dst in (('cs', 'cs'), ('uroven', 'u'), ('soubor', 'img'), ('popis', 'popis')):
                 if b.get(k_src) is not None:
                     rec[k_dst] = b[k_src]
             if b.get('pokracovani'):
@@ -356,7 +391,7 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
     # ---- glosář / rejstřík: výskyty
     de_map = {}
     for h in glos['hesla']:
-        for v in h.get('de', []):
+        for v in h.get('tvary') or h.get('de') or []:
             de_map.setdefault(norm(v), h['id'])
     # německé termíny stojí v textu v různých pádech (Oberst → Obersten, Reutter → Reuttern):
     # k tvarům z glosáře doplň běžné koncovky; přesný tvar z glosáře má vždy přednost
@@ -395,7 +430,7 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
                         break
             if hit:   # výskyt = [blok, začátek, konec]; úryvek kolem něj složí prohlížeč z textu bloku
                 vys.append([bi, u16(cs, hit.start()), u16(cs, hit.end())])
-        hesla.append(dict(id=h['id'], cs=h['cs'], de=h.get('de', []), kat=h.get('kategorie'), pozn=h.get('pozn', ''), v=vys))
+        hesla.append(dict(id=h['id'], cs=h['cs'], de=h.get('tvary') or h.get('de') or [], kat=h.get('kategorie'), pozn=h.get('pozn', ''), v=vys))
     # hesla bez výskytu v této knize (sdílený glosář) na web nedávat; odkazy {Termín} na ně by vedly do prázdna
     pouzite_termy = set()
     for b in blocks:
@@ -445,7 +480,7 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
                              formular=PROJEKT.get('formular') if (PROJEKT.get('formular') or {}).get('odeslat') else None),
                 kategorie=glos.get('kategorie', {}), stranky=pages, bloky=bloky_inline, bloky_pocet=len(blocks),
                 casti=casti_meta, oddily=sections, hesla=hesla, demap=demap_presne, demapx=demap_vyjimky,
-                koncovky=koncovky, stav=stats, overeno=sum(1 for p in pages if p.get('ov')), titul_zaloha=titul_zaloha)
+                koncovky=koncovky, orig_nazev=ji['orig'], stav=stats, overeno=sum(1 for p in pages if p.get('ov')), titul_zaloha=titul_zaloha)
     js = 'window.EDICE = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n'
     (out / 'data.js').write_text(js, encoding='utf-8')
     html = (WEB / 'kniha.html').read_text(encoding='utf-8')
@@ -463,7 +498,7 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
     (out / 'index.html').write_text(varovani(html, 'nastroje/web/kniha.html (texty knihy v knihy/<kniha>/)'), encoding='utf-8')
     print(f"web {PROJEKT.get('verze')} · {meta['id']}: {len(pages)} stran (ověřeno člověkem {data['overeno']}), {len(blocks)} bloků, {len(sections)} oddílů, {len(hesla)} hesel, data.js {len(js) // 1024} kB, {stats}")
     return dict(id=meta['id'], nazev=meta['nazev'], nazev_orig=meta['nazev_orig'], autor=meta['autor'], autor_razeni=meta.get('autor_razeni') or meta['autor'], rok=meta['rok'],
-                popis=meta.get('popis', ''), stav=stats, stran=len(pages), overeno=data['overeno'],
+                jazyk=jazyk, jazyk_nazev=ji['nazev'], popis=meta.get('popis', ''), stav=stats, stran=len(pages), overeno=data['overeno'],
                 _sken=(meta['sken'].get('instituce'), meta['sken'].get('portal')))
 
 

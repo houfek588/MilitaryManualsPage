@@ -94,13 +94,14 @@ def zkontroluj_knihu(kniha, ids=None, prisne=False):
                 if hotovo and not b.get('popis'):
                     warns.append(f'blok {k}: obrázek bez popisu')
                 continue
-            de, cs = b.get('de'), b.get('cs')
+            de = b.get('orig') if b.get('orig') is not None else b.get('de')
+            cs = b.get('cs')
             if b.get('zarovnat'):
                 (errs if hotovo and d['stav'] == 'zkontrolovano' else warns).append(f'blok {k}: zarovnat: true (nespárováno)')
             if hotovo and not cs:
                 errs.append(f'blok {k}: chybí cs')
             if not de and d.get('stav') != 'chybi_original':
-                errs.append(f'blok {k}: chybí de')
+                errs.append(f'blok {k}: chybí originál (de/orig)')
             if t == 'nadpis' and b.get('uroven') not in (1, 2, 3):
                 errs.append(f'blok {k}: nadpis bez úrovně 1–3')
             if t in ('seznam', 'verse', 'tabulka'):

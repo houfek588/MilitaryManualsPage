@@ -27,6 +27,7 @@ knihy/
 nastroje/
   build.py                  sestavení webu do docs/ (--prisne = chyba YAML shodí build)
   over_strany.py            kontrola dat (struktura, párování, poznámky, terminologie, obrázky; --prisne pro CI)
+  over_glosar_odkazy.py     kontrola nefunkčních odkazů {Termín} do glosáře napříč knihami (--souhrn / --detail)
   overeno_clovekem.py       označení stran, které ručně ověřil člověk (pole overeno_clovekem)
   yaml_io.py                sdílené ukládání YAML stran v jednotném formátu (funkce dump)
   zaloz_strany.py           založení prázdných stran knihy bez pracovního překladu (převod snímek → list/strana)

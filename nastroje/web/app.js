@@ -6,7 +6,10 @@
 const normNem = s => String(s || '').toLowerCase().replace(/ſ/g,'s').replace(/[åä]/g,'a').replace(/ö/g,'o').replace(/[üů]/g,'u').replace(/ß/g,'ss').replace(/th/g,'t').replace(/ey/g,'ei').replace(/ff/g,'f').replace(/dt/g,'t').replace(/ai/g,'ei').replace(/ay/g,'ei').replace(/ew/g,'eu').replace(/v/g,'f').replace(/[^a-z]/g,'');
 // italský originál (kniha.yaml → jazyk: it): bez diakritiky, u/v, i/j/y, bez h, bez koncové samohlásky – jako norm_it v build.py
 const normIt = s => { const x = String(s || '').toLowerCase().replace(/ſ/g,'s').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/v/g,'u').replace(/[jy]/g,'i').replace(/h/g,'').replace(/[^a-z]/g,''); return x.length > 3 ? x.replace(/[aeiou]$/, '') : x; };
-const bezDiakritiky = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ſ/g,'s').toLowerCase();
+// obecná normalizace pro další jazyky (FR, LA, ES, NL, EN…) – jako norm_obecna v build.py
+const normObecna = s => String(s || '').toLowerCase().replace(/ſ/g,'s').replace(/ß/g,'ss').replace(/œ/g,'oe').replace(/æ/g,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]/g,'');
+const vyberNorm = jaz => jaz === 'de' ? normNem : jaz === 'it' ? normIt : normObecna;
+const bezDiakritiky = s => String(s || '').toLowerCase().replace(/ſ/g,'s').replace(/ß/g,'ss').replace(/œ/g,'oe').replace(/æ/g,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const plain = v => v == null ? '' : Array.isArray(v) ? v.map(plain).join(' ') : String(v).replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g,'$1').replace(/\[\^\d+\]/g,'').replace(/\{([^}]*)\}\*?/g,'[$1]').replace(/[*_]/g,'');
 
 function vytvorNajdiHeslo(demap, demapx, koncovky) {
@@ -89,7 +92,7 @@ function castiProRozsah(casti, od, doo) {
 }
 
 if (typeof module !== 'undefined' && module.exports && typeof document === 'undefined') {
-  module.exports = {normNem, normIt, bezDiakritiky, plain, vytvorNajdiHeslo, potomciOddilu, slucTiskoveRozsahy, najdiPozici, vypoctiPoziciBubliny, castiProRozsah};
+  module.exports = {normNem, normIt, normObecna, vyberNorm, bezDiakritiky, plain, vytvorNajdiHeslo, potomciOddilu, slucTiskoveRozsahy, najdiPozici, vypoctiPoziciBubliny, castiProRozsah};
   return;
 }
 
@@ -150,8 +153,8 @@ ODD.forEach(s => { if (s.rodic) oddil[s.rodic].deti.push(s); });
 const strana = {}; STR.forEach((p, i) => { p.i = i; strana[p.id] = p; });
 const heslo = {}; E.hesla.forEach(h => heslo[h.id] = h);
 const JAZYK = M.jazyk || 'de';
-const normDe = JAZYK === 'it' ? normIt : normNem;
-const NAZEV_ORIG = {de: 'Německý originál', it: 'Italský originál'}[JAZYK] || 'Originál';
+const normDe = vyberNorm(JAZYK);
+const NAZEV_ORIG = E.orig_nazev || {de: 'Německý originál', it: 'Italský originál', fr: 'Francouzský originál', la: 'Latinský originál', es: 'Španělský originál', nl: 'Nizozemský originál', en: 'Anglický originál', pl: 'Polský originál', cs: 'Český originál'}[JAZYK] || 'Originál';
 
 // ---------- pomocné
 const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');

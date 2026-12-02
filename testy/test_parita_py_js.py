@@ -40,6 +40,10 @@ class TestParitaPyJs(unittest.TestCase):
             'Artiglieria', 'Artiglierie', 'huomini', 'uomini', 'pezzo', 'pezzi',
             'ſoldati', 'città', 'giustizia', 'vffizio', 'y', 're', 'colubrina',
         ]
+        obecne_vzorky = [
+            'Cœur', 'œuvres', 'Siège', 'garçon', 'Præsidium', 'Æquus', 'ſoldats',
+            'artillería', 'cañón', 'Bataillon', 'Veldtleger', 'Kriegßleut', 'van',
+        ]
         plain_vzorky = [
             'Viz [[002r|tabule I]] a **velitel** *čety* {Oberst}[^1].',
             ['první *položka*', 'druhá {Landsknecht}*'],
@@ -53,12 +57,23 @@ class TestParitaPyJs(unittest.TestCase):
             "console.log(JSON.stringify({"
             "de: inp.de.map(api.normNem),"
             "it: inp.it.map(api.normIt),"
+            "obec: inp.obec.map(api.normObecna),"
+            "frV: api.vyberNorm('fr')('Veldtleger'),"
+            "laV: api.vyberNorm('la')('Præsidium'),"
+            "lig: api.najdiPozici('Le cœur du régiment', 'coeur'),"
+            "ss: api.najdiPozici('Die Kriegßleut ziehen', 'kriegssleut'),"
             "plain: inp.plain.map(api.plain)"
             "}));"
         )
-        out = _spust_node(skript, {'de': de_vzorky, 'it': it_vzorky, 'plain': plain_vzorky})
+        out = _spust_node(skript, {'de': de_vzorky, 'it': it_vzorky, 'obec': obecne_vzorky, 'plain': plain_vzorky})
         self.assertEqual(out['de'], [build.norm_de(s) for s in de_vzorky])
         self.assertEqual(out['it'], [build.norm_it(s) for s in it_vzorky])
+        self.assertEqual(out['obec'], [build.norm_obecna(s) for s in obecne_vzorky])
+        # FR nesmí použít německé v→f / dt→t!
+        self.assertEqual(out['frV'], 'veldtleger')
+        self.assertEqual(out['laV'], 'praesidium')
+        self.assertEqual(out['lig'], {'od': 3, 'do': 7})
+        self.assertEqual(out['ss'], {'od': 4, 'do': 14})
         self.assertEqual(out['plain'], [build.plain(s) for s in plain_vzorky])
 
     def test_najdi_heslo_shoda_s_odvod_tvar(self):

@@ -166,6 +166,46 @@ class TestBuildSyntetickaKniha(unittest.TestCase):
             # bez --prisne rozbitou stranu jen přeskočí
             build.build_kniha(kdir, prisne=False, out_root=out_root)
 
+    def test_build_vicejazycna_kniha_fr_s_polem_orig(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = pathlib.Path(td)
+            out_root = root / 'docs'
+            kdir = root / 'fr-1600'
+            (kdir / 'strany').mkdir(parents=True)
+            (kdir / 'obrazky').mkdir(parents=True)
+            (kdir / 'kniha.yaml').write_text(
+                'id: fr-1600\nnazev: "Francouzský řád"\nnazev_orig: "L\'art militaire"\n'
+                'autor: "Jean"\nrok: 1600\njazyk: fr\nvydani: "Paris 1600"\n'
+                'sken:\n  instituce: "BnF"\n  portal: "gallica.bnf.fr"\n  id: "fr1"\n'
+                '  url_dilo: "https://example.org/fr1"\n  url_strana: "https://example.org/fr1/{sken}"\n'
+                '  url_obrazek: "https://example.org/fr1/{sken}.jpg"\n',
+                encoding='utf-8',
+            )
+            (kdir / 'glosar.yaml').write_text(
+                'kategorie:\n  opevneni: Opevnění\nhesla:\n'
+                '  - id: basta\n    cs: bašta\n    kategorie: opevneni\n'
+                '    tvary: [bastion, cœur]\n    hledat: ["\\\\bbašt"]\n',
+                encoding='utf-8',
+            )
+            (kdir / 'strany' / 'titul.yaml').write_text(
+                'id: titul\nsken: 1\nlist: titul\nstav: zkontrolovano\novereno_clovekem: false\n'
+                'bloky:\n'
+                '  - typ: odstavec\n    orig: "Le cœur du bastion tient ferme."\n'
+                '    cs: "Jádro bašty {cœur} drží pevně."\n',
+                encoding='utf-8',
+            )
+            souhrn = build.build_kniha(kdir, prisne=True, out_root=out_root)
+            self.assertEqual(souhrn['jazyk'], 'fr')
+            self.assertEqual(souhrn['jazyk_nazev'], 'Francouzština')
+            raw = (out_root / 'fr-1600' / 'data.js').read_text(encoding='utf-8')
+            data = json.loads(raw.removeprefix('window.EDICE = ').rstrip().rstrip(';'))
+            self.assertEqual(data['orig_nazev'], 'Francouzský originál')
+            self.assertEqual(data['oddily'][0]['de'], 'Page de titre')
+            self.assertEqual(data['bloky'][0]['de'], 'Le cœur du bastion tient ferme.')
+            self.assertEqual(data['demap'].get('coeur'), 'basta')
+            # Neznámý jazykový kód nesmí spadnout
+            self.assertEqual(build.jazyk_info('pt')['nazev'], 'PT')
+
 
 if __name__ == '__main__':
     unittest.main()
