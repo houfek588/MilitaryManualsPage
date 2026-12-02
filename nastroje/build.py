@@ -116,7 +116,7 @@ def staticka_stranka(sablona, knihy=None):
     formular = (P.get('formular') or {}).get('odeslat')
     hlaseni = (f'Najdete-li chybu, nahlaste ji prosím přes <a href="{esc(formular.replace("/formResponse", "/viewform"))}" '
                f'target="_blank" rel="noopener">formulář</a> (v knize je u každé strany odkaz „nahlásit chybu“, který stranu '
-               f'vyplní sám), nebo napište na {mail_oprava}.' if formular else f'Najdete-li chybu, dejte prosím vědět na {mail_oprava}.')
+               f'předvyplní sám), nebo napište na {mail_oprava}.' if formular else f'Najdete-li chybu, dejte prosím vědět na {mail_oprava}.')
     paticka = (f'<a href="index.html">Knihovna</a> · <a href="o-projektu.html">O projektu</a> · '
                f'{esc(P["autor"])}, <a href="mailto:{esc(P["email"])}">{esc(P["email"])}</a> · '
                f'pro skupinu <a href="{esc(sk.get("url"))}" target="_blank" rel="noopener">{esc(sk.get("nazev"))}</a> · '
