@@ -1,0 +1,80 @@
+id: cornazzano-1520
+nazev: O válečném umění
+nazev_orig: 'De re militari nuovamente con somma diligentia impresso'
+podtitul: Libro del arte militare in nove libri, in terza rima
+autor: Antonio Cornazzano
+autor_razeni: 'Cornazzano, Antonio'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: asi 1430–1484, básník a humanista z Piacenzy, působil u Sforzů v Miláně, u kondotiéra Bartolomea Colleoniho a v Ferraře
+vydani: Florencie, dědicové Filippa di Giunta, 25. května 1520
+rok: 1520
+katalog: 'Biblioteca Nazionale Centrale di Roma, 68.11.C.45'
+rozsah: '183, [1] listů'
+jazyk: it          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ITALSKÝ text a tvary
+jazyk_orig: italština (toskánský tisk 1520, báseň v tercínách)
+popis: >-
+  Veršovaná učebnice válečného umění v devíti knihách, psaná v tercínách (terza rima) podle Vegetia, Frontina
+  a antických dějin, ale se zkušenostmi italských kondotiérů 15. století: výchova a výzbroj vojáka, kůň,
+  volba velitele, vojsko na pochodu, ležení, bitva, obléhání, lest a válka na moři. Florentské vydání Giuntů
+  z roku 1520.
+prekladatel: Přepis ze skenu (OCR jen pomocně) a překlad s pomocí LLM, 2026.
+strankovani: folio
+strany_poznamka: >-
+  Titulní list [1] r, předmluva vydavatele Bernarda di Giunta [1] v – 2 r, obsah (Tabula) listy 2 v – 4 v, text listy
+  5 r – 183 v (tiráž a registr archů na 183 v), tiskařský znak Giuntů (lilie s putti) na [184] v. Hlavním skenem je
+  exemplář Biblioteca Nazionale Centrale di Roma (Google, bub_gb_4ZoqHCi4uhkC). Listy 51 v, 54 v a 142 v chybějí ve
+  skenech obou římských exemplářů a jsou zobrazeny podle florentského přetisku z roku 1536, který text kopíruje
+  stranu po straně; list 66 v je zobrazen podle druhého exempláře téže knihovny (bub_gb_4pKseZU5cbMC).
+zdroj_textu: 'Italský text je přepsán podle digitalizace Biblioteca Nazionale Centrale di Roma (Google Books, Internet Archive bub_gb_4ZoqHCi4uhkC), OCR archivu sloužilo jen pomocně;'
+
+sken:
+  instituce: Biblioteca Nazionale Centrale di Roma (Google Books, Internet Archive)
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Biblioteca Nazionale Centrale di Roma / Google Books / Internet Archive (Public Domain Mark 1.0)'
+  signatura: 'BNCR 68.11.C.45'
+  id: bub_gb_4ZoqHCi4uhkC
+  url_dilo: https://archive.org/details/bub_gb_4ZoqHCi4uhkC
+  url_strana: https://archive.org/details/bub_gb_4ZoqHCi4uhkC/page/n{sken}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/bub_gb_4ZoqHCi4uhkC%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Public Domain Mark 1.0 (tisk 1520); digitalizace Google Books pro Biblioteca Nazionale Centrale di Roma, zpřístupněno v Internet Archive'
+  poznamka: >-
+    Sken = číslo snímku v archivu (soubor _NNNN.jp2 od nuly, IIIF …%24N, stránka prohlížeče n = sken). Exempláři chybějí
+    některé listy, proto se převod mění: list N r = sken 2N + 3 (listy 1–51), 2N + 2 (52–54), 2N + 1 (55–66),
+    2N (67–142), 2N − 1 (143–184). Snímek 367 je prázdná líc [184] r.
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK: originál je ITALSKY (Florencie 1520) a je VE VERŠÍCH (tercíny, terza rima: aba bcb cdc …). Pole `de`
+  obsahuje italský text. OCR archivu (zdroje/ocr_ia/NNNN.txt, NNNN = sken) je slabé – text přepisuj ZE SKENU, OCR
+  použij jen k orientaci. Zachovej pravopis tisku (u/v: hauere, uirtu; et, &; h: huomo, hebbe; ti: gratia; spojování
+  slov a apostrofy jak v tisku: dellarte / del arte, lantiche), dlouhé ſ převáděj na s, zkratky rozepiš (q̃ → que,
+  cõ → con, ꝑ → per, p̃ → pre), vynech živé záhlaví (LIBRO / PRIMO …), číslo listu, signatury a kustody.
+
+  VERŠE A BLOKY: jeden blok = JEDNA TERCÍNA. V `de` zachovej verše tercíny na samostatných řádcích (YAML blok `|`),
+  verzálkovou iniciálu verše spoj se slovem („V olse“ → „Volse“). Osamocený závěrečný verš kapitoly patří do bloku
+  s poslední tercínou. `cs` = věrný PROZAICKÝ překlad téže tercíny (bez rýmu a bez dělení na verše), srozumitelný,
+  s doplněním vynechaného podmětu v hranatých závorkách jen tam, kde je nutné. Tercína přecházející přes hranici
+  stran: verše na každé straně patří k té straně; první blok nové strany dostane `pokracovani: true`.
+
+  STRUKTURA: titul [1] r (sken 5, úroveň 1), předmluva Bernarda di Giunta [1] v – 2 r (úroveň 2), TABULA (obsah) 2 v – 4 v
+  (úroveň 1; knihy úroveň 2, kapitoly jako `seznam`), LIBRO PRIMO 5 r (sken 13), SECONDO 37 v (sken 78), TERZO 51 r (sken 105),
+  QUARTO 70 v (sken 141), QUINTO 91 r (sken 182), SEXTO 111 r (sken 222), SEPTIMO 128 r (sken 256), OTTAVO 150 v
+  (sken 300), NONO 170 r (sken 339), FINIS a tiráž 183 v, tiskařský znak [184] v. Úroveň 1 = jednotlivé knihy
+  („Kniha první …“; kniha I nemá vlastní nadpis – úvodní formule „Capitolo primo del primo libro …“ na 5 r je úroveň 1), úroveň 2 = kapitoly („Kapitola první“ + obsah kapitoly podle Tabuly v poznámce, pokud kapitola
+  v textu nemá vlastní titulek). Přesné hranice urči podle skenu.
+
+  CHYBĚJÍCÍ LISTY: strany 051v, 054v, 142v mají pole `sken_jinde` – přepis dělej z přetisku 1536
+  (https://iiif.archive.org/iiif/bub_gb_e0R1vuCTjuIC%24<N>/full/1600,/0/default.jpg, N podle `sken_jinde`), který
+  kopíruje vydání 1520 stranu po straně; drobné pravopisné rozdíly přetisku nech a do poznámky uveď „Text podle
+  vydání 1536“. Strana 066v je ve druhém exempláři 1520 (`sken_jinde`, bub_gb_4pKseZU5cbMC sken 132).
+
+  TERMINOLOGIE (výchozí, glosář ji upřesní; drž se Tartaglii a Della Valleho v této knihovně): arte militare =
+  válečné umění, capitano / capitanio = velitel (kapitán), duca / duce = vojevůdce, condottiero = kondotiér,
+  esercito / exercito = vojsko, oste = vojsko (ležení), campo = ležení / tábor, squadra = oddíl, battaglia = bitva
+  / šik (podle smyslu), ordinanza = šik, fanteria / fanti = pěchota / pěšáci, cavalli / gente darme = jízda / těžká
+  jízda, huomo darme = kyrysník, cavallo leggiero = lehký jezdec, saccomanno = pacholek (trénní), galuppo = čeledín, bandiera =
+  prapor (stendardo = korouhev), trombetta = trubač, artiglieria = dělostřelectvo, bombarda = bombarda, schioppo = ručnice, balestra =
+  kuše, lancia = kopí, corazza = kyrys, elmo = přilba, legione = legie, cohorte = kohorta, centurione = setník.
+  Antická jména a místa česky v ustálené podobě (Scipio → Scipio, Annibale → Hannibal, Cesare → Caesar).
+  Odkazy `{Termín}` dávej JEN na termíny, které jsou (nebo mají být) v glosáři, ne na obecná slova.

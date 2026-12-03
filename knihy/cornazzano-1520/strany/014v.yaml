@@ -1,0 +1,87 @@
+id: 014v
+list: '14'
+strana: verso
+sken: 32
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    E come el sacramento era extimato
+    O per qual cagione preso o qual consiglo
+    Veder si puo per luno, è laltro Cato.
+  cs: |-
+    Jak vážená byla přísaha {sacramento}, z jakého důvodu a s jakým úmyslem se skládala, lze vidět na jednom i druhém Catonovi.[^1]
+- typ: odstavec
+  de: |-
+    Sotto el prudente consule Pompiglio
+    Era in militia un giouene Tyrone
+    Che fu del primo Cato inclito figlio.
+  cs: |-
+    Pod rozvážným konzulem Popiliem sloužil ve vojsku {militia} jeden mladý nováček {Tyrone},[^2] který byl slavným synem prvního Catona.
+- typ: odstavec
+  de: |-
+    Parendo al Consule una legione
+    Ad Roma rimandare dentro ui misse
+    El prelibato figlo di Catone.
+  cs: |-
+    Když se konzul rozhodl poslat jednu legii {legione} zpět do Říma, zařadil do ní i řečeného Catonova syna.
+- typ: odstavec
+  de: |-
+    Pur quello prego tanto, è tantto disse
+    Cupido darmi che sel tenne apresso
+    Onde il buon Cato à quel consule scrisse.
+  cs: |-
+    Ten však, touživ po zbrani, tolik prosil a tolik mluvil, že si ho [konzul] ponechal u sebe. Proto dobrý Cato tomu konzulovi napsal,
+- typ: odstavec
+  de: |-
+    Che se uolea el figluol suo con esso
+    Seco stessi al secundo sacramento
+    Lobligassi chel primo era dismesso.
+  cs: |-
+    že chce-li, aby jeho syn zůstal s ním, má ho zavázat druhou přísahou, neboť ta první pozbyla platnosti;
+- typ: odstavec
+  de: |-
+    E non potea se non à tradimento
+    Combatter con nimici à tal partito
+    Onde dubio era, fosse morto, o uento.
+  cs: |-
+    a [syn] nemohl s nepřáteli bojovat jinak než zrádně, v takovém postavení, kdy nebylo jisté, zda padne, či bude přemožen.
+- typ: odstavec
+  de: |-
+    Cato el piu uecchio anchor cosi amonito
+    Fe per lettere el figliol, che in Macedonia
+    Dal consule esser casso hauea sentito.
+  cs: |-
+    Starší Cato také listem napomenul syna, o němž uslyšel, že byl v Makedonii konzulem propuštěn [z vojska]:[^3]
+- typ: odstavec
+  de: |-
+    Guardati ben da far battaglia erronia
+    Figlio, dal dato sacramento absolto.
+    Per che ti mancha la cagion idonia.
+  cs: |-
+    „Synu, zproštěný složené přísahy, dobře se varuj bojovat neprávem, protože ti chybí oprávněný důvod.
+- typ: odstavec
+  de: |-
+    Milite non sei piu, el uincule tolto
+    E, cosi appar chel caualier antico
+    Era tenuto al sacramento molto.
+  cs: |-
+    Už nejsi voják {Milite}, pouto je sňato.“ A tak je zřejmé, že starověký válečník {caualier} byl přísahou velmi vázán
+- typ: odstavec
+  de: |-
+    E dal iureiurando elqual io dico
+    Labsoluea solo el suo gran capitano
+    Per forte causa di iustitia amico.
+  cs: |-
+    a z přísahy, o níž mluvím, ho mohl zprostit jen jeho velký kapitán {capitano}, přítel spravedlnosti, a to z vážného důvodu.
+poznamky:
+- n: 1
+  text: |-
+    Oba příběhy jsou u Cicerona spojeny s Catonem Starším (Censoriem) a jeho synem Marcem; zda Cornazzano „jedním i druhým Catonem“ myslí otce a syna, nebo dva různé Catony, není jasné.
+- n: 2
+  text: |-
+    Příběh podle Cicerona (De officiis I, 11, 36–37): syn Catona Staršího (Censoria) sloužil jako nováček v legii konzula Marca Popilia Laenata v Ligurii; když konzul jednu legii rozpustil a syn u vojska zůstal, Cato konzulovi napsal, ať ho zaváže novou přísahou, neboť bez ní nesmí s nepřítelem bojovat. „Cato el piu uecchio“ v další tercíně je týž Cato Starší.
+- n: 3
+  text: |-
+    Podle Cicerona (tamtéž) psal Cato Starší synovi, propuštěnému z vojska konzula Aemilia Paulla v Makedonii za války s Perseem (168 př. Kr.), aby se varoval vstoupit do boje, neboť kdo už není voják, nesmí bojovat s nepřítelem. „Tantto“ v tisku je tisková chyba za „tanto“.

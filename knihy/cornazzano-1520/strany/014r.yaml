@@ -1,0 +1,87 @@
+id: 014r
+list: '14'
+strana: recto
+sken: 31
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    E di tal disciplina accolser frutto
+    Romani alchuni illustri si chanchora
+    Fanno exercitio decrepiti in tutto.
+  cs: |-
+    A z tohoto výcviku sklízeli užitek někteří slavní Římané, takže se cvičili, i když už byli docela sešlí věkem.
+- typ: odstavec
+  de: |-
+    Onde ancho in cio lantiquitade honora.
+    Pompeio magno, che ne gli anni extremi
+    Vergogna fece à giouani tal hora.
+  cs: |-
+    Proto starověk v tom ctí také Pompeia Velikého, který v posledních letech [života] nejednou zahanbil mladé.[^1]
+- typ: odstavec
+  de: |-
+    Et non come huomo, alqual un membro tremi,
+    Ma quasi in giouentu fresca è feruente
+    In terra, & in mar ualea di lanza e remi.
+  cs: |-
+    A ne jako člověk, jemuž se třesou údy, nýbrž jako by byl v svěžím a vřelém mládí, vynikal na souši i na moři kopím {lanza} i veslem.
+- typ: odstavec
+  de: |-
+    In trar di dardo aptissimo, excellente
+    Saltar cauar è riponer la spada
+    Dritto, riuerso sun caual corrente.
+  cs: |-
+    Ve vrhání oštěpu {dardo} byl velmi zdatný, znamenitě skákal, tasil a zasouval meč a sekal zprava i zleva[^2] na koni v plném běhu;
+- typ: odstavec
+  de: |-
+    Per aqua andar sicur come per strada,
+    Si che questera natural uirtute
+    Dogni Roman, che mai non staua abada
+  cs: |-
+    vodou se pohyboval jistě jako po silnici – takže to byla vrozená zdatnost každého Římana, který nikdy nezahálel.
+- typ: odstavec
+  de: |-
+    Accadendo dapoi per la salute
+    Scriuer per la citta cohorti nuoue
+    Parata era la dotta giouentute.
+  cs: |-
+    Když pak bylo třeba pro spásu [obce] zapisovat ve městě nové kohorty {cohorti}, byla vycvičená mládež připravena.
+- typ: odstavec
+  de: |-
+    Ma non qual noi simplicemente troue
+    Fosser scritti è mandati, ma prestando
+    El sacramento di Marte è di Ioue.
+  cs: |-
+    Nebyli však prostě zapsáni a odesláni, jak to nacházíme u nás, nýbrž skládali Martovi a Jovovi přísahu {sacramento}.[^3]
+- typ: odstavec
+  de: |-
+    Lobligo fu del suo iureiurando
+    Non destituir loco in la battaglia,
+    Se non ferendo, ouer lhoste cacciando.
+  cs: |-
+    Závazkem jejich přísahy bylo neopustit místo v bitvě {battaglia}, leda aby ranili nebo pronásledovali nepřítele;
+- typ: odstavec
+  de: |-
+    Excepto anchor per arme ouer per maglia.
+    Caduta da ricorre, o per saluare.
+    Chi potea un cittadin de la presaglia.
+  cs: |-
+    a dále jen proto, aby sebral upadlou zbraň či kroužkovou zbroj {maglia}, nebo aby – mohl-li – zachránil spoluobčana ze zajetí.
+- typ: odstavec
+  de: |-
+    Sol per tal cause urgenti abandonare
+    Potel loco peraltro era fundato
+    Vincere, o quiui la uita lasciare.
+  cs: |-
+    Jen z takových naléhavých důvodů směl své místo opustit; jinak byl zavázán zvítězit, nebo tam nechat život.
+poznamky:
+- n: 1
+  text: |-
+    Gnaeus Pompeius Magnus (106–48 př. Kr.); Vegetius (I, 9) podle Sallustia uvádí, že Pompeius se za války se Sertoriem závodil s mladými v skoku, běhu a zvedání břemen.
+- n: 2
+  text: |-
+    Dritto (mandritto) a riverso – italské šermířské termíny: sek vedený z pravé strany a obrácený sek z levé strany.
+- n: 3
+  text: |-
+    Sacramentum, vojenská přísaha římského vojáka (Vegetius II, 5). Obsah přísahy v následujících tercínách odpovídá Liviovi (XXII, 38) – neopustit řady ze strachu ani k útěku, leda aby vzal či hledal zbraň, zasáhl nepřítele nebo zachránil spoluobčana. Tečky za „maglia“ a „saluare“ jsou v tisku nadbytečné; překládáno podle smyslu.

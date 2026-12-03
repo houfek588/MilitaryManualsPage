@@ -1,0 +1,94 @@
+id: 024r
+list: '24'
+strana: recto
+sken: 51
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    E seglie ad Ethna natural potenza
+    Lincendio di tantanni, e sel mar rosso
+    Ha quel color per radical semenza.
+  cs: |-
+    a zda je oheň, který v Etně hoří tolik let, její přirozenou silou a zda Rudé moře má svou barvu z vrozené podstaty.
+- typ: odstavec
+  de: |-
+    Di Cesar tanto ben dir non ti posso,
+    Che non sia piu, chel die legge alle stelle,
+    Da la scientia sua sospinto & mosso.
+  cs: |-
+    O Caesarovi ti nedokážu říci tolik dobrého, aby toho nebylo ještě víc: puzen a veden svým věděním dal hvězdám zákon.[^1]
+- typ: odstavec
+  de: |-
+    Infra le cose singular e belle,
+    Posel su la uia dritta el sole Apollo,
+    E gli die stanza di dodice celle.
+  cs: |-
+    Mezi jinými jedinečnými a krásnými věcmi postavil slunce Apollóna na přímou cestu a dal mu příbytek o dvanácti komnatách.[^2]
+- typ: odstavec
+  de: |-
+    Conobbe chi ad un tratto taglio el collo
+    Alla figlia di Phorco, e chi col pugno
+    Occise el gran leon, e in ciel portollo,
+  cs: |-
+    Znal toho, kdo jedním rázem uťal hrdlo Forkyově dceři, i toho, kdo pěstí zabil velkého lva a vynesl ho na nebe,[^3]
+- typ: odstavec
+  de: |-
+    Lorsa maggior con laqua apresso il grugno,
+    Pur mai non beue, e lanimal chabaglia
+    Morder pero non sa se non di Giugno
+  cs: |-
+    Velkou medvědici, která má vodu u čenichu, a přece nikdy nepije, a zvíře, které štěká, ale kousat neumí jindy než v červnu,[^4]
+- typ: odstavec
+  de: |-
+    Lara di fresche fronde, e la touaglia.
+    E piu sotto anche al pol conuexo è coruo
+    Vn chel foco raccende, non ha paglia.
+  cs: |-
+    Oltář s čerstvými ratolestmi i ubrus. A ještě níže, u vypouklého a zakřiveného pólu, je jeden, který rozněcuje oheň, ač nemá slámu.[^5]
+- typ: odstavec
+  de: |-
+    El caual, lauultor, el delfin toruo,
+    I pesci che saluon Venere el figlio.
+    La naue el can, la taza, el serpe, el coruo.
+  cs: |-
+    [Znal] Koně, Supa, divokého Delfína, Ryby, které zachránily Venuši a jejího syna, Loď, Psa, Pohár, Hada i Havrana,[^6]
+- typ: odstavec
+  de: |-
+    Lintelligentia, el mio mortal consiglio.
+    Di septe lumi erranti à gli ascendenti
+    Che dan co i ragi suoi gratia e periglio.
+  cs: |-
+    inteligenci [hýbající nebesy] i můj smrtelný úsudek, [vztah] sedmi bludných světel k ascendentům, jež svými paprsky dávají přízeň i nebezpečí.[^7]
+- typ: odstavec
+  de: |-
+    Taccio altri assai doctissimi e prudenti,
+    Infra liquali mi occore Lucullo,
+    Da cui tanti inimici fur gia spenti.
+  cs: |-
+    Pomíjím mnohé jiné velmi učené a rozvážné muže; z nich mi přichází na mysl Lucullus, který kdysi zahubil tolik nepřátel.[^8]
+- typ: odstavec
+  de: |-
+    Lhonor de larmi in lui, con questo è nullo,
+    Che fu à tanti Roman la casa dello
+    In greco & in latin studio & trastullo.
+  cs: |-
+    Jeho válečná sláva není ničím proti tomu, že jeho dům byl tolika Římanům místem studia i zábavy v řečtině i latině.
+poznamky:
+- n: 1
+  text: Gaius Iulius Caesar provedl roku 46 př. Kr. s pomocí astronoma Sósigena reformu kalendáře (juliánský kalendář); Plinius (Naturalis historia 18, 211–214) připomíná i jeho spis o hvězdách.
+- n: 2
+  text: Tj. upravil sluneční rok podle dráhy Slunce (ekliptiky) a jeho dvanácti znamení zvěrokruhu, resp. dvanácti měsíců.
+- n: 3
+  text: Výčet souhvězdí – Perseus, který usekl hlavu Medúse (Gorgony byly dcery mořského boha Forkya), a Héraklés, který holýma rukama zardousil lva nemejského (souhvězdí Herkula a Lva).
+- n: 4
+  text: Velká medvědice v Itálii nikdy nezapadá, tj. „nepije z Oceánu“ (Ovidius, Metamorphoses 13, 293). Štěkající zvíře je Velký pes se Siriem, jehož letní ranní východ zahajoval „psí dny“ největšího vedra.
+- n: 5
+  text: Souhvězdí Oltáře (Ara) leží nízko na jižní obloze. Ubrus a „ten, kdo rozněcuje oheň, ač nemá slámu“, nejsou jistě určitelné (snad oheň na Oltáři či Kentaur, který k němu podle antických výkladů nese oběť); „coruo“ zde = curvo, zakřivený.
+- n: 6
+  text: Kůň = Pegas; Sup (Vultur) = antický název Lyry (Vultur cadens) či Orla (Vultur volans); Ryby – Venuše s Amorem unikli podle Ovidia (Fasti 2, 457–474) Týfónovi v podobě ryb; Loď = Argo, dále Pes, Pohár (Crater), Had (Hydra) a Havran (Corvus).
+- n: 7
+  text: Inteligence = podle středověké kosmologie andělské bytosti, které pohybují nebeskými sférami. Slova „el mio mortal consiglio“ jsou nejasná – snad lidská vůle a rozhodování podřízené vlivu hvězd. Sedm bludných světel jsou planety (včetně Slunce a Měsíce), ascendent je znamení vycházející v okamžiku narození.
+- n: 8
+  text: Lucius Licinius Lucullus (asi 118–56 př. Kr.), vítěz nad Mithridatem VI. a Tigranem; podle Plútarcha (Lucullus 42) byla jeho knihovna otevřena Řekům i Římanům.

@@ -1,0 +1,89 @@
+id: 062r
+list: '62'
+strana: recto
+sken: 125
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Chi me conosce non fallira mai.
+  cs: |-
+    Kdo mě zná, nikdy nepochybí.
+- typ: nadpis
+  uroven: 2
+  de: CAPITOLO. IIII.
+  cs: Kapitola čtvrtá.[^1]
+- typ: odstavec
+  de: |-
+    DVna industria mi resta à dar ricordo
+    Che è principalissima ne larte
+    Presso li antichi, e tu non gli esser sordo.
+  cs: |-
+    Zbývá mi připomenout jednu zásadu, která byla u starých v [tomto] umění ze všech nejpřednější, a ty k ní nebuď hluchý.
+- typ: odstavec
+  de: |-
+    E questo anchor si tiene in ogni parte
+    Fra gli moderni, chi combatte à torto
+    Sempre è perdente & ha nimico Marte.
+  cs: |-
+    A dosud se to všude drží i mezi novověkými: kdo bojuje neprávem, vždycky prohrává a má Marta za nepřítele.
+- typ: odstavec
+  de: |-
+    Onde inclyto signor io ti conforto
+    Sempre dal canto tuo habbi ragione.
+    Che non è el gir à guerra andar al horto.
+  cs: |-
+    Proto tě, slavný pane, nabádám: vždy měj na své straně právo, neboť jít do války není jako jít do zahrady.
+- typ: odstavec
+  de: |-
+    Guarda à che uenne per questa cagione
+    Chartagin che per dar legge alla terra
+    Stie gia con Roma armata al paragone.
+  cs: |-
+    Pohleď, kam z této příčiny došlo Kartágo, které se kdysi, aby dávalo zákony světu, ozbrojeno měřilo s Římem.
+- typ: odstavec
+  de: |-
+    Ne la prima i Roman punica guerra
+    Pace per mezo de Hasdrubal gli fero,
+    E i capitoli suoi cosi se ferra.
+  cs: |-
+    V první punské válce s ním Římané uzavřeli mír prostřednictvím Hasdrubala[^2] a jeho články zněly takto:
+- typ: odstavec
+  de: |-
+    Che à luno e laltro regno el fiume hybero
+    Termine fussi posto & ch'à Sagunto
+    Liberta si lasciassi & proprio impero.
+  cs: |-
+    řeka Ebro bude stanovena za hranici obou říší a Saguntu se ponechá svoboda a vlastní vláda.
+- typ: odstavec
+  de: |-
+    Fatto duce Annibal ardito & prompto,
+    La pace fatta co Roman destruxe
+    Ne de gli imbasciador lor mai fe conto.
+  cs: |-
+    Když se vojevůdcem {duce} stal odvážný a pohotový Hannibal, zrušil mír uzavřený s Římany a jejich vyslanců vůbec nedbal.
+- typ: odstavec
+  de: |-
+    Prospero tempo assai, pur si condusse
+    In Africa, e li al fin Scipio che ruppe
+    Mostro quanto ragion contra gli fusse,
+  cs: |-
+    Dlouho se mu dařilo, a přece skončil v Africe, a tam ho nakonec Scipio porazil a ukázal, jak velké právo stálo proti němu.[^3]
+- typ: odstavec
+  de: |-
+    Dunque habbi cura che non ti aduiluppe,
+    Che a torto al gran conflitto tu non uada,
+    Che iustitia di Dio non teme zuppe.
+  cs: |-
+    Dbej tedy, aby ses do toho nezapletl a nešel neprávem do velkého střetnutí, neboť Boží spravedlnost se nebojí polévky.[^4]
+poznamky:
+- n: 1
+  text: 'V obsahu (Tabula): „che non si deue fare guerra à torto, & qual guerra sia iusta, de lobseruare de la fede à gli inimici“ – že se nemá vést válka neprávem, která válka je spravedlivá a o dodržování slova daného nepřátelům.'
+- n: 2
+  text: Smlouva o Ebru (226 př. n. l.), uzavřená s kartáginským vojevůdcem Hasdrubalem Sličným v Hispánii až mezi první a druhou punskou válkou (Cornazzano ji klade do první); Saguntum, spojenec Říma, Hannibal dobyl roku 219 př. n. l., čímž vypukla druhá punská válka.
+- n: 3
+  text: Publius Cornelius Scipio Africanus porazil Hannibala u Zamy roku 202 př. n. l.
+- n: 4
+  text: Narážka na Danta (Očistec 33, 36 „che vendetta di Dio non teme suppe“) – podle florentské pověry se vrah vyhnul pomstě, pokud do devíti dnů snědl na hrobě zabitého polévku (sop); Boží spravedlnosti se takovými triky uniknout nedá.

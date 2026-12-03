@@ -1,0 +1,86 @@
+id: 080v
+list: '80'
+strana: verso
+sken: 161
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Col sputo Ipsylli in Africa la griande
+    Bagnando il morso, e li el retento tosco
+    Curan qual piaga, chè miracol grande.
+  cs: |-
+    Psyllové ve velké Africe vlhčí uštknutí slinou, a tak léčí zadržený jed jako [obyčejnou] ránu, což je veliký zázrak.[^1]
+- typ: odstavec
+  de: |-
+    Et io alchun di nostra eta conosco
+    Che in tondo cerchio à forza di parole
+    El serpe mal fattor tira del bosco.
+  cs: |-
+    A já znám několik lidí našeho věku, kteří mocí slov vylákají zlotřilého hada z lesa do okrouhlého kruhu.
+- typ: odstavec
+  de: |-
+    El membro poi del hom che anchor si dole
+    Pressato sugger fangli, e beuer danno
+    A quel del polue cha sotto le sole.
+  cs: |-
+    Potom mu [hadovi] dají sát stisknutý úd člověka, který ještě trpí bolestí, a tomu dají pít prach, který má pod chodidly.
+- typ: odstavec
+  de: |-
+    Tre croce poi tre uolte in sul mal fanno,
+    Del suo uenen rauenenato el serpe
+    More, e del cerchio lhuom libero tranno.
+  cs: |-
+    Pak udělají nad ranou třikrát tři kříže; had, znovu otrávený vlastním jedem, zemře a člověka vyvedou z kruhu volného.
+- typ: odstavec
+  de: |-
+    Ma fra tanti miracoli una serpe
+    Lasso el primo heremita chanchor regna
+    Che illesa ogni bisson tratta e decerpe.
+    Gratia (credo io) de la diuina insegna.
+  cs: |-
+    Mezi tolika zázraky však zanechal první poustevník, který dosud kraluje [v nebi], rod, jenž bez úhony bere do rukou a trhá každou zmiji. To je, myslím, milost božího znamení.[^2]
+- typ: nadpis
+  uroven: 2
+  de: CAPITOLO. IIII.
+  cs: Kapitola čtvrtá.[^3]
+- typ: odstavec
+  de: |-
+    NOn manco impedimento ouer paura
+    Se ha nel passar i gran fiumi, che spesso
+    Scusa per improuisa sepultura.
+  cs: |-
+    Neméně překážek či strachu je při přecházení velkých řek, které často poslouží jako nenadálý hrob.
+- typ: odstavec
+  de: |-
+    Conuien dunque ogni studio esser qui messo,
+    Pero che non e piu ne mar ne fiume
+    Per miracol di Dio diuiso e fesso.
+  cs: |-
+    Je tedy třeba vynaložit sem všechnu péči, neboť už se ani moře, ani řeka Božím zázrakem nerozděluje a nerozstupuje.
+- typ: odstavec
+  de: |-
+    Non cè piu Iesue, à cui le schiume
+    Del Iordan gli mostraro el fondo secco
+    El sol si fermo in cielo à fargli lume.
+  cs: |-
+    Už není Jozue, jemuž zpěněné vody Jordánu ukázaly suché dno a jemuž se slunce zastavilo na nebi, aby mu svítilo.[^4]
+- typ: odstavec
+  de: |-
+    Non ci è piu Moyse, che con stecco
+    Per traghettar el campo apri el mar rosso,
+    Tanto era alhora in reuerentia un becco.
+  cs: |-
+    Už není Mojžíš, který holí otevřel Rudé moře, aby převedl vojsko {campo}; v takové úctě byl tehdy kozel.[^5]
+poznamky:
+- n: 1
+  text: Psyllové – africký kmen ze Syrty, proslulý odolností vůči hadímu jedu a léčením uštknutí vysáváním a slinou (Plinius, Naturalis historia 7, 14; Lucanus, Farsalie 9, 890–937). Tisk má „la griande“, patrně tisková chyba za „la grande“.
+- n: 2
+  text: Závěrečný osamocený verš třetí kapitoly. Míní se tzv. „ciarlatani di San Paolo“ (sanpaolari), italští zaklínači hadů, kteří se odvozovali od apoštola Pavla (na Maltě ho uštkla zmije bez úhony, Sk 28, 3–6); Cornazzano zaměňuje apoštola s Pavlem Thébským, „prvním poustevníkem“. Tisk má „una serpe“ (had); smysl vyžaduje spíš „stirpe“ (rod). „Bisson“ = biscione, zmije.
+- n: 3
+  text: 'V obsahu (Tabula): „Cap. quarto tutti li modi di passare fiumi“ – všechny způsoby přecházení řek.'
+- n: 4
+  text: Jozue 3, 14–17 (přechod Jordánu) a 10, 12–14 (slunce stojící nad Gibeónem).
+- n: 5
+  text: Exodus 14. „Becco“ – kozel; patrně žertovná narážka na „rohatého“ Mojžíše (podle Vulgáty „cornuta facies“, Ex 34, 29), jak byl zobrazován.

@@ -1,0 +1,95 @@
+id: 054v
+list: '54'
+strana: verso
+sken: 110
+sken_jinde:
+  obrazek: |-
+    https://iiif.archive.org/iiif/bub_gb_e0R1vuCTjuIC%24124/full/{sirka},/0/default.jpg
+  strana: https://archive.org/details/bub_gb_e0R1vuCTjuIC/page/n124/mode/1up
+  popis: přetisk Florencie 1536, sken 124
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Gli elephanti de assai gli fur piu strani
+    Che à lodor solo e non pur alla uista
+    Voltati i lor cauai fuggian lontani.
+  cs: |-
+    Mnohem podivnější jim byli sloni, neboť jejich koně se už pouhým pachem, nejen pohledem, obraceli a utíkali daleko.[^1]
+- typ: odstavec
+  de: |-
+    Questa irritata bestia per la pista
+    De gli hosti messa dal rettor rebello,
+    Con la sua rabia gente assai fe trista.
+  cs: |-
+    Toto zvíře, rozdrážděné a nepřátelským vůdcem vyslané do stopy nepřátel {hosti}, svou zuřivostí přivedlo do neštěstí mnoho lidí.
+- typ: odstavec
+  de: |-
+    Portaua armati adosso entro un castello,
+    Pirrho uso questi; Annibal, e Iugurtha,
+    In triumpho el Roman poi menogli ello.
+  cs: |-
+    Neslo na hřbetě ozbrojence ve věžičce; slonů užívali Pyrrhos, Hannibal i Jugurtha a Říman je pak vodil v triumfu.[^2]
+- typ: odstavec
+  de: |-
+    Machina anchor per dare à muri durta
+    Testudo, ariete, e gran torri di legno,
+    Ne qual hoggi si ua per uia piu curta.
+    Che ogni di piu se assotiglia lingegno.
+  cs: |-
+    [Měli] také stroje k útoku na hradby {muri}: želvu {Testudo}, beranidlo {ariete} a veliké dřevěné věže {torri}, s nimiž se dnes jde kratší cestou, neboť důvtip se den ode dne tříbí.[^3]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAPITOLO. II.
+  cs: |-
+    Kapitola druhá.[^4]
+- typ: odstavec
+  de: |-
+    LArte del soldo gia solea fiorire
+    Ne gli incliti Raman come anzi appare.
+    Si chel sesto del uer non si po dire.
+  cs: |-
+    Žoldnéřské řemeslo {soldo} kdysi kvetlo u slavných Římanů,[^5] jak bylo ukázáno výše, a to tak, že nelze vypovědět ani šestinu pravdy.
+- typ: odstavec
+  de: |-
+    Ma questa nostra uita, è come un mare,
+    Gotti è barbari assai la Italia entroro,
+    E cominciossi larte adulterare.
+  cs: |-
+    Avšak tento náš život je jako moře: do Itálie vtrhli Gótové a mnoho barbarů a umění se začalo kazit.
+- typ: odstavec
+  de: |-
+    Origine del mal superbia, & oro
+    A i domator del mondo armo le mani,
+    E gli esterni i discordi conculcoro.
+  cs: |-
+    Původ zla, pýcha a zlato, ozbrojily ruce přemožitelů světa [proti sobě] a cizinci pošlapali rozvaděné.
+- typ: odstavec
+  de: |-
+    Perduta un tempo stie fra taliani
+    Si chera fatto gia el mistier bastardo
+    Per regimento de gli oltramontani.
+  cs: |-
+    Nějaký čas zůstávalo [umění] mezi Italy ztraceno, takže se to řemeslo pod vládou zaalpských stalo bastardem.
+- typ: odstavec
+  de: |-
+    Di qua da lalpi alzato hauean stendardo.
+    Gianni aghut inghilese, e quel da tonso,
+    El conte Luzo todesco gagliardo.
+  cs: |-
+    Na této straně Alp vztyčili korouhev {stendardo} Angličan John Hawkwood, ten z Tonsa a udatný německý hrabě Lutz.[^6]
+poznamky:
+- n: 1
+  text: Strana v exemplářích vydání 1520 chybí; text podle přetisku Florencie 1536. Drobné pravopisné rozdíly přetisku ponechány. – O koních plašících se před slony srov. Vegetius III, 24.
+- n: 2
+  text: Válečné slony s věžemi užil proti Římanům Pyrrhos Épeirský (280–275 př. n. l.), Hannibal ve druhé punské válce a numidský král Jugurtha (111–105 př. n. l.); ukořistění sloni byli předváděni v římských triumfech.
+- n: 3
+  text: Testudo (želva) – krytý pojízdný přístřešek pro obléhatele, beranidlo a obléhací věže popisuje Vegetius IV, 13–17. Závěrečný osamocený verš kapitoly I.
+- n: 4
+  text: 'V obsahu (Tabula): „Cap. secondo, larme & larmature de moderni disputatione de la uirtu de li antiqui & moderni soldati, & de linuentione de la bombarda“ – zbraně a zbroj dnešních [vojáků], rozprava o udatnosti starých a dnešních vojáků a o vynálezu bombardy.'
+- n: 5
+  text: Raman – tisková chyba přetisku 1536 místo „Roman“.
+- n: 6
+  text: John Hawkwood (it. Giovanni Acuto, asi 1320–1394), anglický kondotiér ve službách Pisy, papeže, Milána a Florencie. Conte Luzo – hrabě Konrad (Lutz) z Landau, německý vůdce Velké kompanie v Itálii (1350.–1360. léta). „Quel da tonso“ nelze s jistotou určit (snad Anichino di Bongardo / Hannekin Baumgarten, nebo jméno zkomolené přetiskem).

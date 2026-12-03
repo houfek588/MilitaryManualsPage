@@ -192,11 +192,21 @@ hesla:
   kategorie: osoby
   hledat: [barbaross]
   pozn: Císař Fridrich I. Štaufský (asi 1122–1190); tisk ho chybně nazývá „Henricus“.
+- id: barda
+  cs: koňská zbroj (barda)
+  kategorie: zbrane
+  hledat: [koňsk\w* zbroj, '\bbard[ayuě]\b']
+  pozn: Barda – plátová, kroužková nebo prošívaná zbroj válečného koně těžkého jezdce.
 - id: basta
   cs: bašta
   kategorie: opevneni
   hledat: [\bbašt, \bbastion, \bbašt\w*, bolverk, bastej]
   pozn: Vystupující obranný prvek renesančního a raně novověkého opevnění (DE Polwerck/Bollwerck/Pastey/Bastion, IT bastione/baluardo).
+- id: bastia
+  cs: pevnůstka (bastia)
+  kategorie: opevneni
+  hledat: [\bpevnůst\w*]
+  pozn: Bastia (bastida) – malá dřevěná či zemní polní pevnůstka nebo věž, stavěná k ochraně cest, brodů a k obléhání; nezaměňovat s baštou.
 - id: bataillon
   cs: bataillon
   kategorie: jednotky
@@ -225,6 +235,11 @@ hesla:
   kategorie: opevneni
   hledat: [\bberm]
   pozn: Berm – úzká vodorovná plošina mezi patou valu a hranou příkopu; zachycuje sesouvající se zeminu. Lavater ji nazývá i „pata valu“ (füß am Wal), šíře 4–8 stop.
+- id: bertesca
+  cs: bertesca (dřevěný ochoz)
+  kategorie: opevneni
+  hledat: [\bbertesk\w*, '\bochoz(y|ů|em)?\b']
+  pozn: Bertesca – dřevěný krytý ochoz nebo arkýř na hradbě či obléhací věži, z něhož se střílí a hází na útočníky.
 - id: beutmeister
   cs: mistr kořisti
   kategorie: zold
@@ -303,6 +318,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [bořič]
   pozn: Mauerbrecher – těžké obléhací dělo k prolamování hradeb.
+- id: bradovy-kryt
+  cs: bradový kryt
+  kategorie: zbrane
+  hledat: [\bbradov\w* kryt\w*]
+  pozn: Baviera – plátový kryt brady a dolní části obličeje, nošený s otevřenou přilbou (šalířem).
 - id: brana
   cs: brána
   kategorie: opevneni
@@ -660,6 +680,11 @@ hesla:
   kategorie: mista
   hledat: [esslin]
   pozn: Říšské město na Neckaru ve Württembersku; text podle něj počítá míry na víno.
+- id: estok
+  cs: estok
+  kategorie: zbrane
+  hledat: [\bestok\w*]
+  pozn: Stocco – dlouhý tuhý bodný meč určený k probodávání zbroje.
 - id: eumenes
   cs: Eumenés
   kategorie: osoby
@@ -876,6 +901,11 @@ hesla:
   kategorie: velitele
   hledat: [hartšíř]
   pozn: Hartschier (z ital. arciere, lučištník) – příslušník tělesné jízdní stráže panovníka.
+- id: hastat
+  cs: hastát
+  kategorie: jednotky
+  hledat: [\bhastát\w*]
+  pozn: Hastatus – voják první řady římské legie.
 - id: hejtman
   cs: hejtman
   kategorie: velitele
@@ -950,6 +980,10 @@ hesla:
   kategorie: sluzba
   hledat: [\bhlídk, \bhlídk\w*]
   pozn: Schildwacht – stálá hlídka na pevném stanovišti.
+- id: hloucek-sik
+  cs: hlouček (šik)
+  kategorie: jednotky
+  pozn: Globus (Vegetius III, 19) – sevřený houf vybraných mužů, který vnikne do mezery v nepřátelském šiku nebo se postaví proti nepříteli, jenž prorazil vlastní řady.
 - id: hnani
   cs: hnaní
   kategorie: delostrelectvo
@@ -970,6 +1004,11 @@ hesla:
   kategorie: mista
   hledat: [holand]
   pozn: Nizozemí; Lavater uvádí holandský prut o 12 stopách (s. 14).
+- id: holenice
+  cs: holenice
+  kategorie: zbrane
+  hledat: [\bholenic\w*]
+  pozn: Plátová ochrana holeně (schiniere).
 - id: holzhalb
   cs: Holzhalb
   kategorie: osoby
@@ -1025,6 +1064,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [houfnic]
   pozn: Krátké dělo střílející kamenné koule nebo kartáče do houfů nepřítele; slovo je husitského původu (houfnice → Haufnitz).
+- id: hrad
+  cs: hrad
+  kategorie: opevneni
+  hledat: [\bhrad(|u|em|y|ů|ech|ům)\b]
+  pozn: Castello, rocca – opevněné panské sídlo nebo samostatná pevnůstka s posádkou; rocca, rocchetta též městská citadela či tvrz.
 - id: hradba
   cs: hradba
   kategorie: opevneni
@@ -1193,6 +1237,11 @@ hesla:
   kategorie: pravo
   hledat: [\bjustic, \bspravedlnost]
   pozn: Justitien – soudní správa a výkon spravedlnosti ve vojsku (pluku či národa); Solms ji odlišuje od jednotlivého soudu (Gericht). V čele stál kapitán justice.
+- id: kabatec
+  cs: kabátec
+  kategorie: zbrane
+  hledat: [\bkabát(ec|ce|ci|ců|cem)\b]
+  pozn: Giubbone – prošívaný kabátec, nošený pod zbrojí i samostatně.
 - id: kafr
   cs: kafr
   kategorie: delostrelectvo
@@ -1356,6 +1405,11 @@ hesla:
   kategorie: osoby
   hledat: [\bkodr]
   pozn: Bájný poslední athénský král, který se obětoval za vlast.
+- id: kohorta
+  cs: kohorta
+  kategorie: jednotky
+  hledat: [\bkohort\w*]
+  pozn: Cohors – desetina římské legie (podle Vegetia první kohorta 1 105 pěších a 132 jezdců, ostatní po 555 pěších a 66 jezdcích).
 - id: kohout
   cs: kohout
   kategorie: zbrane
@@ -1419,10 +1473,20 @@ hesla:
   kategorie: delostrelectvo
   hledat: [\bkompas]
   pozn: Magnetický měřický nástroj připevněný na rovnací pravítko ke stanovení boční odchylky vývrtu hlavně.
+- id: kondota
+  cs: kondota
+  kategorie: zold
+  hledat: [\bkondot(a|y|u|ou|ě)\b]
+  pozn: Condotta – smlouva kondotiéra se státem nebo pánem o službě s určeným počtem kopí a pěších za sjednaný žold; též vojsko takto najaté.
 - id: kondotier
   cs: kondotiér
   kategorie: velitele
   hledat: [\bkondotiér\w*]
+- id: konetabl
+  cs: konetábl
+  kategorie: velitele
+  hledat: [\bkonetábl\w*]
+  pozn: Conestabile – v Itálii 15. století velitel pěší roty (25–100 pěšáků), nikoli francouzský nejvyšší hodnostář.
 - id: konstabl
   cs: konstábl
   kategorie: delostrelectvo
@@ -1443,6 +1507,11 @@ hesla:
   kategorie: sluzba
   hledat: [\bdoprovod, \bkonvoj]
   pozn: Convoy – ozbrojený doprovod vozů se zásobami nebo penězi.
+- id: kopi
+  cs: kopí
+  kategorie: zbrane
+  hledat: ['\bkopí(m|mi|ch)?\b']
+  pozn: Lancia – jezdecké kopí těžkého jezdce; v Itálii 15. století též základní jednotka těžké jízdy (kyrysník s doprovodem, obvykle tři koně, zaalpská „lance fournie“ pět až šest). Antická hasta = pěší kopí.
 - id: kopinik
   cs: kopiník
   kategorie: jednotky
@@ -1590,11 +1659,20 @@ hesla:
   hledat: [kropáč]
   nepouzivat: [řemdih, řemdihy]
   pozn: Morgenstern – dřevcová palice s ostny, zbraň obránců valu.
+- id: krouzkova-zbroj
+  cs: kroužková zbroj
+  kategorie: zbrane
+  hledat: [\bkroužkov\w*, \bdrátěn\w* košil\w*]
+  pozn: Maglia – zbroj (košile) spletená z drobných železných kroužků.
 - id: kruh
   cs: kruh
   kategorie: pravo
   hledat: [\bkruh]
   pozn: Ring – shromáždění mužstva v kruhu, kde se čtou artikule, skládá přísaha, oznamují rozkazy a koná soud (zvl. právo dlouhých pík); obec v něm hlasuje zvednutím rukou.
+- id: kruh-sik
+  cs: kruh (šik)
+  kategorie: jednotky
+  pozn: Orbis (Vegetius I, 26) – kruhový šik obklíčeného oddílu, který se brání na všechny strany.
 - id: kruzidlo
   cs: kružidlo
   kategorie: delostrelectvo
@@ -1628,6 +1706,16 @@ hesla:
   kategorie: opevneni
   hledat: [\bkurtin, \bkurtin\w*]
   pozn: Courtine – úsek valu mezi dvěma baštami.
+- id: kuse
+  cs: kuše
+  kategorie: zbrane
+  hledat: [\bkuš(e|í|i|emi|ích)\b]
+  pozn: Balestra – ruční lučištní zbraň s pažbou a spouští; u italských autorů 15. století běžná zbraň pěchoty i lehké jízdy. Nezaměňovat s antickou balistou.
+- id: kusinik
+  cs: kušiník
+  kategorie: jednotky
+  hledat: [\bkušiní\w*]
+  pozn: Balestriere – voják (pěší nebo jízdní) ozbrojený kuší.
 - id: kvadrant
   cs: kvadrant
   kategorie: mereni
@@ -1659,6 +1747,11 @@ hesla:
   kategorie: osoby
   hledat: [\bkýr]
   pozn: Kýros II. Veliký (vládl asi 559–530 př. n. l.), zakladatel perské říše a dobyvatel Babylónu.
+- id: kyrys
+  cs: kyrys
+  kategorie: zbrane
+  hledat: [\bkyrys(|u|em|y|ů|ech)\b]
+  pozn: Corazza – plátová ochrana hrudi a zad (prsní a zádový plát).
 - id: kyrysnik
   cs: kyrysník
   kategorie: jednotky
@@ -1705,6 +1798,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [\bled(ek|ku|kem)\b, ledkař, \bledk\w*, \bledek\b]
   pozn: Salpeter – hlavní složka střelného prachu vedle síry a uhlí; ledkaři (Salpetersieder) ho vyvařovali z ledkové hlíny.
+- id: legie
+  cs: legie
+  kategorie: jednotky
+  hledat: [\blegi(e|í|i|ím|emi|ích)\b]
+  pozn: Legio – hlavní útvar římského vojska, podle Vegetia deset kohort (6 100 pěších a 726 jezdců).
 - id: lehengeld
   cs: záloha na žold
   kategorie: zold
@@ -1800,6 +1898,11 @@ hesla:
   kategorie: pravo
   hledat: [\blodní\w* řád]
   pozn: Řád pro válečníky přepravované na lodích (Druhý díl).
+- id: lodstvo
+  cs: loďstvo
+  kategorie: jednotky
+  hledat: [\bloďstv\w*]
+  pozn: Armata – válečné loďstvo (flotila galér a jiných lodí).
 - id: loket
   cs: loket
   kategorie: miry
@@ -1815,6 +1918,11 @@ hesla:
   kategorie: miry
   hledat: [\blot(ů|y|u|em)\b]
   pozn: 1/32 libry, asi 15 g; čtvrt libry (Vierling) = 8 lotů.
+- id: lucistnik
+  cs: lučištník
+  kategorie: jednotky
+  hledat: [\blučištní\w*]
+  pozn: Sagittario – voják ozbrojený lukem (pěší i jízdní).
 - id: lukas
   cs: evangelista Lukáš
   kategorie: osoby
@@ -1825,6 +1933,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [\blžíc\w*]
   pozn: Měděná lžíce na dlouhé násadě, kterou se do děla vkládá prach.
+- id: magister-equitum
+  cs: velitel jízdy (magister equitum)
+  kategorie: velitele
+  hledat: [\bvelitel\w* jízdy]
+  pozn: Magister equitum – v Římě zástupce diktátora a velitel jízdy.
 - id: magnetovec
   cs: magnetovec
   kategorie: mereni
@@ -2071,6 +2184,11 @@ hesla:
   cs: nájemné za stanoviště
   kategorie: zold
   pozn: Týdenní poplatek markytánů profousovi za přidělené tržištní místo v ležení (Bestandgeld).
+- id: najezd
+  cs: nájezd
+  kategorie: sluzba
+  hledat: [\bnájezd\w*]
+  pozn: Correria – rychlý jízdní nájezd do nepřátelské země k plenění a zajímání dobytka i lidí.
 - id: nakrcnik
   cs: nákrčník
   kategorie: zbrane
@@ -2091,6 +2209,11 @@ hesla:
   kategorie: pravo
   hledat: [nálezc\w* práv]
   pozn: Rechtsprecher – přísedící, který „nalézá“ (vyslovuje) právo, tj. navrhuje rozsudek.
+- id: naramenice
+  cs: náramenice
+  kategorie: zbrane
+  hledat: [\bnáramenic\w*]
+  pozn: Spallaccio – plátová ochrana ramene.
 - id: nareceni
   cs: nařčení (hanba)
   kategorie: pravo
@@ -2316,6 +2439,11 @@ hesla:
   cs: odstup
   kategorie: jednotky
   pozn: Distanz – vzdálenost mezi řadami a členy šiku při pochodu, cvičení a v boji.
+- id: odvod
+  cs: odvod
+  kategorie: sluzba
+  hledat: ['\bodvod(|y|u|ů|em|ech|ům)\b']
+  pozn: Cerna, cernide – nucený výběr branců z venkovského obyvatelstva (lat. dilectus); též takto odvedený lid.
 - id: ohniva-kocka
   cs: ohnivá kočka
   kategorie: delostrelectvo
@@ -2400,6 +2528,11 @@ hesla:
   cs: osobní lékař
   kategorie: velitele
   pozn: Osobní lékař v družině válečného pána nebo plukovníka.
+- id: ostep
+  cs: oštěp
+  kategorie: zbrane
+  hledat: [\boštěp\w*]
+  pozn: Dardo, giannetta – lehké vrhací nebo bodné kopí (dardo = vrhací oštěp, giannetta = lehké kopí španělského lehkého jezdce).
 - id: otocny-kotouc
   cs: otočný kotouč
   kategorie: delostrelectvo
@@ -2414,6 +2547,11 @@ hesla:
   cs: padací mříž
   kategorie: opevneni
   hledat: [padac\w* mříž]
+- id: palcat
+  cs: palcát
+  kategorie: zbrane
+  hledat: [\bpalcát\w*]
+  pozn: Mazza – úderná zbraň s kovovou hlavicí, zavěšená jezdcům u sedla.
 - id: palec
   cs: palec
   kategorie: miry
@@ -2433,6 +2571,11 @@ hesla:
   kategorie: zbrane
   hledat: [\bpancéřov\w* rukáv]
   pozn: Kroužkové rukávy.
+- id: pancir
+  cs: pancíř
+  kategorie: zbrane
+  hledat: [\bpancíř\w*]
+  pozn: Panziera – zbroj chránící trup (drátěná nebo z plátků), nošená samostatně nebo spolu s kyrysem.
 - id: panvicka
   cs: pánvička
   kategorie: zbrane
@@ -2900,10 +3043,20 @@ hesla:
   kategorie: sluzba
   hledat: [\bpřikryt\w* pokrm\w*, \bskryt\w* kus\w*]
   pozn: Wintzenbergerova metafora pro skrytou zálohu 500 mužů s děly, odkrytou až ve střetnutí.
+- id: prilba
+  cs: přilba
+  kategorie: zbrane
+  hledat: [\bpřilb\w*]
+  pozn: Elmo – přilba; celata (šalíř) je lehčí otevřená přilba 15. století. U italských autorů též počítací jednotka těžké jízdy („dvacet pět přileb“).
 - id: prima-strela
   cs: přímý výstřel
   kategorie: delostrelectvo
   hledat: [\bpřím\w* výstřel\w*]
+- id: princeps
+  cs: princeps (druhá řada legie)
+  kategorie: jednotky
+  hledat: [\bprincipov\w*]
+  pozn: Princeps – voják druhé řady římské legie (za hastáty, před triáry).
 - id: pripijeni
   cs: připíjení
   kategorie: pravo
@@ -3022,6 +3175,11 @@ hesla:
   kategorie: miry
   hledat: [\bprut, \bprut\w*]
   pozn: Zeměměřická a důlní délková míra; v Solmsově výkazu ze Saint-Dizier má 1 prut délku 5 dílenských střevíců.
+- id: pruvodce
+  cs: průvodce
+  kategorie: sluzba
+  hledat: [\bprůvodc\w*]
+  pozn: Guida – místní znalec cest, který vede vojsko na pochodu; vojevůdce ho má hlídat, aby ho nezavedl do léčky.
 - id: pruvodni-list
   cs: průvodní list
   kategorie: sluzba
@@ -3041,6 +3199,11 @@ hesla:
   cs: půdorys
   kategorie: mereni
   hledat: [\bpůdorys\w*]
+- id: puklir
+  cs: puklíř
+  kategorie: zbrane
+  hledat: [\bpuklíř\w*]
+  pozn: Brocchiere – malý kulatý štít s puklicí, držený v pěsti.
 - id: pulmesic
   cs: půlměsíc
   kategorie: opevneni
@@ -3366,6 +3529,11 @@ hesla:
   kategorie: velitele
   hledat: ['\bseržant(?!\s?-?major)']
   pozn: Poddůstojník kompanie; podle Lavaterova slovníčku synonymum vachmistra kompanie. Text užívá oba výrazy, často ve dvojici „seržant neboli vachmistr“.
+- id: setnik
+  cs: setník
+  kategorie: velitele
+  hledat: [\bsetní\w*]
+  pozn: Centurio – velitel římské centurie (setniny), podřízený tribunovi.
 - id: sextus-tarquinius
   cs: Sextus Tarquinius
   kategorie: osoby
@@ -3512,6 +3680,11 @@ hesla:
   cs: špice šiku
   kategorie: jednotky
   pozn: Přední čelo pochodového či bitevního šiku (Spitze).
+- id: spingarda
+  cs: špingarda
+  kategorie: delostrelectvo
+  hledat: ['\b[šs]pingard\w*']
+  pozn: Spingarda – lehké dělo malé ráže 15. století na kolové lafetě nebo na hradbě.
 - id: spor
   cs: spor (rozepře)
   kategorie: pravo
@@ -3559,6 +3732,11 @@ hesla:
   kategorie: opevneni
   hledat: [kůlov\w* plot, štaket]
   pozn: 'Stagketen – plot z kůlů a latí kolem valu; Lavater: „grosse höltzer vnd zäun vmb ein Wal“.'
+- id: stan
+  cs: stan
+  kategorie: opevneni
+  hledat: [\bstan(|em|y|ů|ech)\b]
+  pozn: Padiglione – velký stan (pavilon) velitele nebo šlechtice v ležení.
 - id: stanoviste
   cs: stanoviště
   kategorie: sluzba
@@ -3589,6 +3767,11 @@ hesla:
   kategorie: zbrane
   hledat: ['\bštít(y|em|u|ů|ech)?\b']
   pozn: Velký štít (Targe) pro boj s kordem; odlišit od pavézy (Tartsche).
+- id: stitova-okenice
+  cs: štítová okenice
+  kategorie: opevneni
+  hledat: [\bokenic\w*]
+  pozn: Mantelletto – dřevěný sklopný kryt zavěšený v mezeře cimbuří, za nímž se obránci kryjí před střelbou.
 - id: stitovy-vuz
   cs: štítový vůz
   kategorie: opevneni
@@ -3711,6 +3894,11 @@ hesla:
   kategorie: miry
   hledat: [stüver]
   pozn: Nizozemská drobná stříbrná mince; podle textu 25 stüverů = 15 bacenů = 1 zlatý.
+- id: suknice-pres-zbroj
+  cs: suknice přes zbroj
+  kategorie: zbrane
+  hledat: [\bsuknic\w*]
+  pozn: Sopravveste – látková suknice nebo plášť nošený přes zbroj, často v barvách pána.
 - id: sulla
   cs: Sulla
   kategorie: osoby
@@ -3828,6 +4016,11 @@ hesla:
   kategorie: osoby
   hledat: [theodosi]
   pozn: Theodosius I. Veliký (vládl 379–395), římský císař.
+- id: tiro
+  cs: nováček (tiro)
+  kategorie: jednotky
+  hledat: [\bnováč\w*]
+  pozn: Tiro – nově odvedený a teprve cvičený římský voják (rekrut).
 - id: titus-livius
   cs: Titus Livius
   kategorie: osoby
@@ -3877,6 +4070,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [trhací\w* prach]
   pozn: Silný prach posílený kafrem, čpavkem či sublimátem pro výbušné nálože a koule.
+- id: triar
+  cs: triár
+  kategorie: jednotky
+  hledat: [\btriár\w*]
+  pozn: Triarius – voják třetí, nejzkušenější řady římské legie, který při boji klečel za štíty jako záloha.
 - id: triplikana
   cs: triplikána
   kategorie: delostrelectvo
@@ -3896,6 +4094,11 @@ hesla:
   kategorie: velitele
   hledat: [trubač]
   pozn: Polní trubač; doprovází herolda, troubí signály a k utišení.
+- id: trubka
+  cs: trubka
+  kategorie: jednotky
+  hledat: [\btrub(|ka|ky|ku|kou|ek|kám|kami|ách)\b]
+  pozn: Tromba – signální nástroj jízdy a celého vojska; dává znamení k odchodu, útoku a shromáždění. Odlišit od ohnivé trouby (tromba de fuoco).
 - id: turci
   cs: Turci
   kategorie: mista
@@ -3905,6 +4108,11 @@ hesla:
   cs: Turín
   kategorie: mista
   hledat: [\bTurín\w*]
+- id: turma
+  cs: turma
+  kategorie: jednotky
+  hledat: [\bturm\w*]
+  pozn: Turma – římský jízdní oddíl o 32 jezdcích pod dekurionem (Vegetius II, 14).
 - id: tycka
   cs: tyčka (měřická)
   kategorie: mereni
@@ -4116,6 +4324,11 @@ hesla:
   kategorie: osoby
   hledat: [vegeti]
   pozn: Publius Flavius Vegetius Renatus (asi 400 n. l.), autor nejvlivnější antické příručky o vojenství Epitoma rei militaris.
+- id: velitel-oddilu
+  cs: velitel oddílu
+  kategorie: velitele
+  hledat: [\bvelitel\w* oddíl\w*]
+  pozn: Squadriere, capo di squadra – v kondotiérské jízdě 15. století velitel oddílu (squadra) o několika desítkách kopí; squadriere též zkušený jezdec takového oddílu.
 - id: velitele
   cs: velitelé
   kategorie: velitele
@@ -4204,6 +4417,11 @@ hesla:
   cs: vojenství (válečné řemeslo)
   kategorie: jednotky
   hledat: [\bválečn\w* řemesl\w*, \bvojenstv\w*]
+- id: vojevudce
+  cs: vojevůdce
+  kategorie: velitele
+  hledat: [\bvojevůdc\w*]
+  pozn: Duce, duca (lat. dux, imperator) – velitel vojska obecně; u Cornazzana básnické a antikizující označení vedle kapitána (capitano).
 - id: vojsko
   cs: vojsko
   kategorie: jednotky
@@ -4597,6 +4815,11 @@ hesla:
   cs: železo (píky)
   kategorie: zbrane
   pozn: Eysen – železná hlavice píky s hrotem; „u hrotu nebo u železa“ = přehmat až k hlavici.
+- id: zelva
+  cs: želva
+  kategorie: jednotky
+  hledat: [\bželv\w*]
+  pozn: Testudo – římský útvar krytý ze všech stran i shora sraženými štíty, užívaný při útoku na hradby i proti střelbě.
 - id: zemske-stavy
   cs: zemské stavy
   kategorie: osoby

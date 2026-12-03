@@ -1,0 +1,88 @@
+id: 075r
+list: '75'
+strana: recto
+sken: 150
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Alhor la sua uirtu fu ben palese,
+    Ne mai condusse alcun combattitore
+    Si bene un campo per crudel paese,
+  cs: |-
+    Tehdy se jeho zdatnost ukázala zřetelně: nikdy žádný bojovník nevedl vojsko {campo} krutou krajinou tak dobře.
+- typ: odstavec
+  de: |-
+    Dieci & otto battaglie à armi à furore
+    Fece, & mai perse gliordini chel pose,
+    Ne mai gli fu di strage inferiore.
+  cs: |-
+    Svedl osmnáct bitev {battaglie} se zbraní v ruce a v zuřivém boji, nikdy se mu nerozpadly řady, které postavil, ani nikdy neutrpěl větší ztráty [než nepřítel].[^1]
+- typ: odstavec
+  de: |-
+    Radici, herbe, acque ignote, e uenenose
+    Pasceua il campo, si che uolte assai
+    Lanime à corpi si facean retrose.
+  cs: |-
+    Vojsko se živilo kořínky, bylinami a neznámými i jedovatými vodami, takže se duše velmi často zdráhaly [setrvat] v tělech.[^2]
+- typ: odstavec
+  de: |-
+    Tu donque che fai larte, à pensar hai,
+    Fame, sol, gelo, assalti, e resistenza
+    Son la tua uita mentre al soldo uai.
+  cs: |-
+    Ty tedy, kdo provozuješ toto umění, musíš pomýšlet, že hlad, slunce, mráz, útoky a odpor jsou tvým životem, dokud sloužíš za žold {soldo}.
+- typ: odstavec
+  de: |-
+    Toleranza, ira, stiza, e patienza,
+    Strenger de denti, e con chiauar de mani,
+    E sospirar, alchun non po far senza.
+  cs: |-
+    Bez snášenlivosti, hněvu, rozmrzelosti a trpělivosti, bez zatínání zubů, svírání pěstí a vzdychání se nikdo neobejde.
+- typ: odstavec
+  de: |-
+    Pur i prudenti astuti Capitani
+    Per nulla aduersita mutar mai uolto
+    Cosi usar gli principi sourani.
+  cs: |-
+    Přesto rozvážní a chytří kapitáni {Capitani} pro žádnou nepřízeň nikdy nezměnili tvář; tak si počínali i svrchovaní vládcové.
+- typ: odstavec
+  de: |-
+    Da false guide anchor Iulian fu colto
+    In Parthia pur, e ui lasso la uita,
+    Poi perse el campo in dedition tolto.
+  cs: |-
+    Také Iulianus byl v Parthii [Persii] polapen falešnými průvodci {guide} a zanechal tam život; potom bylo ztraceno i vojsko, přinucené ke kapitulaci.[^3]
+- typ: odstavec
+  de: |-
+    Peggior giornata, ben che non fornita,
+    Valerian contra gli Persi andato
+    Fe, pur per duce simulata unita.
+  cs: |-
+    Ještě horší den, třebaže ne [bitvou] dokonaný, zažil Valerianus, když táhl proti Peršanům, a to kvůli vůdci, který předstíral spojenectví.[^4]
+- typ: odstavec
+  de: |-
+    E Nicolo Picin (sforza annegato)
+    Vso questa arte al figlio, egli die impaccio
+    Sendosi in detro col campo uoltato.
+  cs: |-
+    A Niccolò Piccinino (když se Sforza utopil) použil této lsti proti synovi a ztížil mu cestu, když se [syn] s vojskem obrátil zpět.[^5]
+- typ: odstavec
+  de: |-
+    Partito da Lanciano ouera Braccio,
+    Si finse amico, in selua errata e feda
+    Li hosti chiamando, alcun ne prese allaccio.
+  cs: |-
+    Vyšel z Lanciana, kde byl Braccio, vydával se za přítele, a když v bludném a nehostinném lese volal na nepřátele, několik jich chytil do léčky.
+poznamky:
+- n: 1
+  text: Míní se Marcus Antonius na ústupu z Parthie (36 př. n. l.); Plútarchos (Antonius 50) uvádí, že na ústupu svedl s Parthy osmnáct bitev a vždy je odrazil. Věta začíná na předchozí straně („Tanti inganni …“).
+- n: 2
+  text: Plútarchos (Antonius 45) popisuje, jak hladoví vojáci jedli neznámé byliny a jeden kořen jim přinášel šílenství a smrt.
+- n: 3
+  text: Císař Iulianus Apostata táhl roku 363 proti perské říši Sásánovců (Cornazzano ji nazývá Parthií); perští přeběhlíci, kteří se nabídli za průvodce, zavedli vojsko do pustin. Iulianus padl a jeho nástupce Iovianus musel s vojskem uzavřít potupný mír (Ammianus Marcellinus 24–25). „In dedition tolto“ – vzdané, kapitulující.
+- n: 4
+  text: Císař Valerianus byl roku 260 zajat perským králem Šápúrem I. při vyjednávání, k němuž byl vylákán lstí. „Duce“ zde snad ve významu „průvodce, vůdce cesty“; výklad nejistý.
+- n: 5
+  text: Muzio Attendolo Sforza se utopil v lednu 1424 v řece Pescaře při tažení na pomoc obleženému L'Aquile proti Bracciovi da Montone; jeho syn Francesco pak odvedl vojsko zpět. Niccolò Piccinino tehdy sloužil Bracciovi. „Ouera“ = ov'era.

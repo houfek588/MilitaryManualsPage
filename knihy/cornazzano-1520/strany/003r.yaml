@@ -1,0 +1,51 @@
+id: 003r
+list: '3'
+strana: recto
+sken: 9
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - buon cauallo.
+  - Cap.terzo, come si fa buona razza se elegge & gouerna el poledro.
+  - Cap.quarto, el modo el tempo, ferrare & infrenare el poledro, & el mutare suo de denti.
+  - Cap.v. come si conserua in sanita un cauallo.
+  - Capi.sexto, linfirmita de caualli & remedij à quelle.
+  cs:
+  - dobrý kůň.
+  - Kapitola třetí – jak se zakládá dobrý chov, jak se vybírá a opatruje hříbě.
+  - Kapitola čtvrtá – způsob a čas, [kdy] okovat a uzdit hříbě, a o jeho výměně zubů.
+  - Kap. V. – jak se kůň udržuje ve zdraví.
+  - Kapitola šestá – nemoci koní a léky na ně.
+- typ: nadpis
+  uroven: 2
+  de: LIBRO TERZO.
+  cs: Kniha třetí.
+- typ: seznam
+  de:
+  - Capitolo primo, larme & armature che usauano gli antiqui.
+  - Cap.secondo, larme & larmature de moderni disputatione de la uirtu de li antiqui & moderni soldati, & de linuentione de la bombarda.
+  - Cap.iij. li nomi & ordini moderni in guerre, & li segni che si usauano & usano in battaglia.
+  - Cap.quarto, che non si deue fare guerra à torto, & qual guerra sia iusta, de lobseruare de la fede à gli inimici.
+  - Cap. quinto, che non se deue offendere li templi ne fare impresa contra santa chiesa.
+  - Cap.vi. quali deueno essere li ambasciatori.
+  - Cap.settimo, che el capitanio deue celare el suo pensamento & cercare intendere quello del inimico, el modo de trouare le spie, & de pigliare i uantaggi con lhoste.
+  cs:
+  - Kapitola první – zbraně a zbroj, jichž užívali staří.
+  - Kapitola druhá – zbraně a zbroj novověkých [vojáků]; rozprava o zdatnosti starých a novověkých vojáků {soldati} a o vynálezu bombardy {bombarda}.
+  - Kap. III. – novověká jména [hodností] a řády ve válkách a znamení, jichž se užívalo a užívá v bitvě.
+  - Kapitola čtvrtá – že se nemá vést válka neprávem, která válka je spravedlivá, a o zachovávání věrnosti nepřátelům.
+  - Kapitola pátá – že se nemají poškozovat chrámy ani podnikat výpravy proti svaté církvi.
+  - Kap. VI. – jací mají být vyslanci.
+  - Kapitola sedmá – že kapitán {capitanio} má skrývat svůj úmysl a snažit se poznat úmysl nepřítele; o způsobu, jak nalézt zvědy {spie}, a jak získat výhody nad [nepřátelským] vojskem {hoste}.
+- typ: nadpis
+  uroven: 2
+  de: LIBRO QVARTO
+  cs: Kniha čtvrtá
+- typ: seznam
+  de:
+  - Cap.primo quali respetti & modi se deueno hauere
+  cs:
+  - Kapitola první – jaké ohledy a způsoby se musí zachovávat,

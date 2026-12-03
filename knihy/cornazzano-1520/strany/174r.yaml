@@ -1,0 +1,90 @@
+id: 174r
+list: '174'
+strana: recto
+sken: 347
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Et par quai son, di forza & di consigli.
+  cs: |-
+    a ukáže se, jací jsou silou i rozvahou.
+- typ: odstavec
+  de: |-
+    Buon cauaglier di uita non fa conto,
+    Pur che si dica el primo paladino
+    El tale è stato, che su merli è gionto.
+  cs: |-
+    Dobrý válečník {cauaglier} nedbá o život, jen když se bude říkat: „Ten a ten byl první paladin, který stanul na cimbuří {merli}.“
+- typ: odstavec
+  de: |-
+    Di poca auctorita fu bardassino,
+    Ma fece il caualier simil uirtute
+    Quando el re Alphonso battaglio Piombino.
+  cs: |-
+    Bardassino byl muž nevelké vážnosti, ale i on prokázal jako válečník {caualier} podobnou udatnost, když král Alfons útočil na Piombino.[^1]
+- typ: odstavec
+  de: |-
+    Non son pero le terre anchor perdute
+    Perche sien gli hosti dentro in parte intrati,
+    Ma ributtar si puon, chi ben saiute.
+  cs: |-
+    Města {terre} však ještě nejsou ztracena, když do nich nepřátelé {hosti} zčásti vnikli; lze je odrazit, umějí-li si [obránci] dobře pomoci.
+- typ: odstavec
+  de: |-
+    Alchun rimedij son sopra narrati,
+    Altri in la industria stan del popul mesto,
+    Sel caso rio non gli fan smemorati.
+  cs: |-
+    Některé prostředky jsou popsány výše, jiné spočívají v důvtipu zkoušeného lidu, jestliže ho zlý osud nepřipraví o rozvahu.
+- typ: odstavec
+  de: |-
+    Flaminio intrato in argo, i terrier presto
+    Le case ai mur finitime brusorno,
+    Vista la fiamma se ritenne el resto.
+  cs: |-
+    Když Flaminius vnikl do Argu, měšťané rychle zapálili domy přiléhající k hradbám {mur} a zbytek [vojska] se při pohledu na plameny zastavil.[^2]
+- typ: odstavec
+  de: |-
+    I megarensi in Cesar sadiutorno
+    Aperte le serraglia de leoni,
+    Chera in lor terra innumerabil torno.
+  cs: |-
+    Megarští si proti Caesarovi pomohli tím, že otevřeli klece lvů, kterých bylo v jejich městě nesčetné množství.[^3]
+- typ: odstavec
+  de: |-
+    I partiti qua & la son uarij & boni,
+    Ma se à patti si uien, chi assedia guardi
+    Comel prometta ouer comel ragioni.
+  cs: |-
+    Způsobů je tu i onde mnoho, rozličných a dobrých; ale dojde-li k vyjednávání o podmínkách, ať si obléhající dá pozor, jak slibuje a jak vyjednává.
+- typ: odstavec
+  de: |-
+    Da napoli orator uenner fingardi
+    A Bellisario che lhauea obsesso,
+    Et furo al domandar prompti & gagliardi.
+  cs: |-
+    Z Neapole přišli k Belisarovi, který ji oblehl, úskoční vyslanci a byli při kladení požadavků pohotoví a smělí.[^4]
+- typ: odstavec
+  de: |-
+    Et perche ogni capitol fu concesso
+    Dal duce largo, la citta restette,
+    Et non si rese, come hauea promesso.
+  cs: |-
+    A protože štědrý vojevůdce {duce} povolil každý článek, město vydrželo a nevzdalo se, jak slíbilo.
+- typ: odstavec
+  de: |-
+    Perche lui facil fu, ciaschun credette
+  cs: |-
+    Protože byl tak povolný, každý uvěřil,
+poznamky:
+- n: 1
+  text: Alfons V. Aragonský (jako neapolský král Alfons I.) neúspěšně obléhal Piombino roku 1448. Bardassino – zřejmě přezdívka jinak neznámého vojáka; „di poca auctorita“ lze chápat i jako „nízkého původu“.
+- n: 2
+  text: Pramen nezjištěn; snad narážka na tažení Tita Quinctia Flaminina proti Nabidovi a boje o Argos (195 př. n. l., Livius 34). „terrier“ = obyvatelé města (terrazzani).
+- n: 3
+  text: Megara roku 48 př. n. l. při obléhání Caesarovým legátem Q. Fufiem Calenem; měšťané vypustili lvy, které tu shromáždil Cassius pro hry, ale šelmy se obrátily proti nim samým (Plútarchos, Brutus 8; Cassius Dio 42, 14).
+- n: 4
+  text: Belisar obléhal Neapol roku 536 (Prokopios, Válka s Góty 1, 8–10); Neapolští vyjednávali o kapitulaci, ale město se nevzdalo, až je Belisar dobyl vodovodem. „fingardi“ = úskoční, přetvářliví (od fingere), případně „infingardi“.

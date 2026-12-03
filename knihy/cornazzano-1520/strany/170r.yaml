@@ -1,0 +1,91 @@
+id: 170r
+list: '170'
+strana: recto
+sken: 339
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Et ponsi ad assediar gli assedianti
+    Pur che sagacia nello incluso fusse.
+  cs: |-
+    a [přítel zvenčí] se pustí do obléhání obléhajících, jen má-li obležený dost důvtipu.
+- typ: odstavec
+  de: |-
+    La morte in Roma hauea doppo & dauanti
+    Bellisario intercluso per li Gotti
+    El pan di mano à lor tolse in instanti.
+  cs: |-
+    Belisar, uzavřený v Římě Góty, měl smrt za zády i před sebou; [a přece] jim v okamžiku vyrval chléb z rukou.[^1]
+- typ: odstavec
+  de: |-
+    Sempre in presidio fuor tenne à gli botti
+    Coi lochi presi, hor nota ogni remedio,
+    Che linimici al fine o stanchi o rotti
+    Per desperation lassan lassedio,
+  cs: |-
+    Vždy držel venku v dobytých místech posádky {presidio}, připravené k úderům. Nuže, zapamatuj si každý takový prostředek, díky němuž nepřátelé, nakonec buď unavení, nebo poražení, ze zoufalství obléhání {assedio} opustí.[^2]
+- typ: nadpis
+  uroven: 1
+  de: LIBRO NONO.
+  cs: Kniha devátá.
+- typ: nadpis
+  uroven: 2
+  de: CAPITOLO. I.
+  cs: Kapitola první.[^3]
+- typ: odstavec
+  de: |-
+    VVol per cio la ragion che anzi el suo excidio
+    Et prima che morir senza uendetta
+    Colui che obsesso à se presti subsidio.
+  cs: |-
+    Rozum proto velí, aby si obležený ještě před svou zkázou a dřív, než zemře bez pomsty, pomohl sám.
+- typ: odstavec
+  de: |-
+    Dico che dentro in ordine si metta,
+    E rompa el popul for almen un tratto
+    Che i terra & in campo e buon, se la ua netta.
+  cs: |-
+    Pravím, ať se uvnitř sešikuje a lid ať aspoň jednou vyrazí ven, neboť ve městě i v poli {campo} je to dobré, vyjde-li to čistě.
+- typ: odstavec
+  de: |-
+    Ne uoglio lexempio io dun popul matto
+    Ne imutamento dhuom che for dispene
+    Per furia et odio ha gia miracol fatto.
+  cs: |-
+    Nechci [ti dávat] za vzor příklad šíleného lidu ani napodobovat člověka, který bez naděje už z běsu a nenávisti vykonal zázraky,[^4]
+- typ: odstavec
+  de: |-
+    Come gia fecer per finir lor pene
+    Inumantin, che inebriati usciro
+    Qual rabido leon da le cathene.
+  cs: |-
+    jak kdysi učinili Numantští, kteří, aby skončili svá trápení, vyrazili opilí jako vzteklý lev z řetězů,[^5]
+- typ: odstavec
+  de: |-
+    Et come Astappa fe, che in aspro giro
+    E padri e figli con lor riche some
+    Posti in un rogo, tutti ui moriro.
+  cs: |-
+    a jak učinila Astapa, kde v krutém obklíčení otcové i synové se svým bohatým majetkem, složeni na hranici, všichni zahynuli.[^6]
+poznamky:
+- n: 1
+  text: |-
+    Belisar obležený v Římě Vitigovými Góty (537–538) zajišťoval přísun potravin a oddíly z okolních pevností Gótům odřezávaly zásobování (Prokopios, Válka s Góty II).
+- n: 2
+  text: |-
+    „à gli botti“ – k úderům, výpadům. Osamocený čtvrtý verš uzavírá 6. kapitolu a celou osmou knihu.
+- n: 3
+  text: |-
+    V obsahu (Tabula): co má obležený dělat před svou zkázou; o lstech, jichž proti sobě užívají obležení a obléhatelé; a jaké opatrnosti je třeba při vstupu do města. Za zdobnou iniciálou V stojí v tisku ještě velké V (VVol = Vol).
+- n: 4
+  text: |-
+    „imutamento“ – snad tisková chyba za „imitamento“ (napodobení); „for dispene“ = fuor di speme (bez naděje).
+- n: 5
+  text: |-
+    Numantia ve Hispánii obléhaná Scipionem Aemilianem (134–133 př. n. l.); podle Flora (I,34) se obránci před posledním výpadem opili pivem (caelia).
+- n: 6
+  text: |-
+    Astapa v Hispánii (206 př. n. l.) – obyvatelé navršili hranici se svým majetkem a ženami a dětmi a zahynuli (Livius 28,22–23).

@@ -1,0 +1,84 @@
+id: 030r
+list: '30'
+strana: recto
+sken: 63
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Contra di questo el signor Carlo Maltesta
+    Capitan era, e ferito alla mota
+    Fu in fatto darme di lancia da resta.
+  cs: |-
+    Proti němu byl kapitánem {Capitan} pan Carlo Malatesta, a ten byl u Motty v boji raněn kopím {lancia da resta}.[^1]
+- typ: odstavec
+  de: |-
+    Come fu la ferita à nostri nota
+    Credendol morto uerso tagliamento
+    Si fuggirno ne ui è chi gli risquota.
+  cs: |-
+    Jakmile se naši o jeho ráně dozvěděli, měli ho za mrtvého a dali se na útěk k Tagliamentu, a nebylo nikoho, kdo by je zachránil.
+- typ: odstavec
+  de: |-
+    Tutto el campo Talian corre in sgomento,
+    Lungar gli segue uincitor sicuro,
+    E lo alto Leon uola col uento.
+  cs: |-
+    Celé italské vojsko {campo} prchá ve zděšení, Uher je pronásleduje jako jistý vítěz a vznešený Lev letí s větrem.[^2]
+- typ: odstavec
+  de: |-
+    In tal periglio un homo darme puro
+    Roggier can perugin non gia codardo
+    Fece à Venetia di suo corpo un muro.
+  cs: |-
+    V takovém nebezpečí udělal pro Benátky {Venetia} ze svého těla hradbu jeden prostý kyrysník {homo darme}, Ruggiero Cane z Perugie, nikterak zbabělec.[^3]
+- typ: odstavec
+  de: |-
+    Al fiume corse, & drizo lo stendardo,
+    Guastando el ponte tal cognun fermosse,
+    Et parea tra costoro un Leopardo.
+  cs: |-
+    Přiběhl k řece, vztyčil korouhev {stendardo} a zničil most, takže se každý zastavil; a mezi nimi vypadal jako levhart.
+- typ: odstavec
+  de: |-
+    Alhor Venetia unanime si mosse,
+    E tanto lexalto, che in tempo breue
+    Cinquanta squadre gouerno ben grosse.
+  cs: |-
+    Tehdy se Benátky jednomyslně pohnuly a tolik ho povýšily, že během krátké doby velel padesáti velmi silným oddílům {squadre}.
+- typ: odstavec
+  de: |-
+    Pero la tua prudentia intender deue
+    Cento non uaglion un, un ne ual cento
+    Tor tal à peso dor non ti sia greue.
+    Pero che sempre ne sarai contento.
+  cs: |-
+    Tvá prozíravost tedy musí pochopit, že sto [mužů] někdy nemá cenu jednoho a jeden má cenu sta; nezdráhej se takového vzít [na službu] i za váhu zlata, neboť s ním budeš vždy spokojen.
+- typ: nadpis
+  uroven: 2
+  de: CAPITOLO IX.
+  cs: Kapitola devátá.[^4]
+- typ: odstavec
+  de: |-
+    E sono ancor citta con le lor uille
+    In italia notate, che in tal trama
+    Spendon gli huomini soi per un Achille.
+  cs: |-
+    V Itálii jsou také proslulá města i s venkovem, jejichž muži platí v tomto řemesle každý za Achillea.
+- typ: odstavec
+  de: |-
+    Roma, Perugia, Parma, hanno gran fama
+    Generar bon soldati, onde per tanto
+    Questo sol summo à piu spender ti chiama.
+  cs: |-
+    Řím, Perugia a Parma mají velkou pověst, že rodí dobré vojáky {soldati}; proto už jen tento přední důvod tě vybízí, abys za ně vydal víc.
+poznamky:
+- n: 1
+  text: Carlo Malatesta (1368–1429), pán Rimini, velel benátskému vojsku proti Uhrům Pippa Spana; v bitvě u Motty di Livenza (srpen 1412) byl těžce raněn. „Maltesta“ je tvar tisku. Lancia da resta = těžké jezdecké kopí, které se při útoku opírá o hák (resta) na kyrysu.
+- n: 2
+  text: Okřídlený lev svatého Marka, znamení Benátek.
+- n: 3
+  text: Patrně perugijský kondotiér Ruggero Cane de' Ranieri (zemř. 1433), který v bitvě u Motty (1412) zadržel Uhry a později velel benátským oddílům.
+- n: 4
+  text: 'V obsahu (Tabula): „le terre che producono boni soldati, & le parte spectante al capitanio“ – země, které plodí dobré vojáky, a úkoly příslušející kapitánovi.'

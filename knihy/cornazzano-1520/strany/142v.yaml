@@ -1,0 +1,95 @@
+id: 142v
+list: '142'
+strana: verso
+sken: 284
+sken_jinde:
+  obrazek: |-
+    https://iiif.archive.org/iiif/bub_gb_e0R1vuCTjuIC%24314/full/{sirka},/0/default.jpg
+  strana: https://archive.org/details/bub_gb_e0R1vuCTjuIC/page/n314/mode/1up
+  popis: přetisk Florencie 1536, sken 314
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    E chi del corpo fen muro e sponda
+    Fra gli piu antichi a cose horribil mille
+    Et fur glorificati in terra e in onda.
+  cs: |-
+    i v těch nejdávnějších, kdo ze svého těla učinili hradbu a val proti tisícům hrůz a byli oslaveni na zemi i na moři:[^1]
+- typ: odstavec
+  de: |-
+    Theseo, Tideo, Aiace, Hettor, Achille,
+    Enea Diomede, e i Semidei
+    A qualle furie diuentaro ancille.
+  cs: |-
+    Théseus, Týdeus, Aiás, Hektór, Achilleus, Aineiás, Diomédés a polobozi, jimž se Fúrie staly služkami;
+- typ: odstavec
+  de: |-
+    Iosue, Dauid, Iuda infra gli hebrei
+    Et altri assai che possendogli dire
+    (Ma il tempo è breue) uolentieri direi.
+  cs: |-
+    Jozue, David a Juda mezi Hebreji a mnoho jiných, které bych rád vyjmenoval, kdybych mohl (ale čas je krátký).[^2]
+- typ: odstavec
+  de: |-
+    Ma il fatto darmi mi conuien seguire
+    Che di trombe ancho mi cornan lorecchie
+    E gli nimia hor mai non pon fuggire.
+  cs: |-
+    Musím však sledovat bitvu {fatto darmi}, neboť mi v uších ještě zní trubky {trombe} a nepřátelé už nemohou uprchnout.[^3]
+- typ: odstavec
+  de: |-
+    Basta che tali el fior dhistorie uecchie
+    Furo, e lassati nhan testi legali
+    In cui prosperita parche si specchie.
+  cs: |-
+    Stačí, že takoví byli květem starých dějin a zanechali nám o tom platná svědectví, v nichž se, jak se zdá, zrcadlí zdar:
+- typ: odstavec
+  de: |-
+    Piramide, colonne, e triomphali
+    Archi, signati per uirtute e fama
+    Di terrestre battaglie e di nauali.
+  cs: |-
+    pyramidy, sloupy a vítězné oblouky, poznamenané ctností a slávou z pozemních i námořních bitev.
+- typ: odstavec
+  de: |-
+    Lequal ben cotemplando chi honore ama
+    Vedra bisogna al duce altra forteza
+    Di quella, choggi el populaccio chiama.
+  cs: |-
+    Kdo miluje čest a dobře je rozjímá, uvidí, že vojevůdce {duce} potřebuje jinou statečnost než tu, kterou tak dnes nazývá lůza.
+- typ: odstavec
+  de: |-
+    Non dico chi laltri ha chella dispreza
+    Ma quella alla cesarica adoprare
+    Quando lo chiama del tempo laspreza.
+  cs: |-
+    Neříkám, že kdo má tu druhou, má touto pohrdat, ale má ji užívat po caesarovsku, když si ji žádá drsnost doby,
+- typ: odstavec
+  de: |-
+    Come è ueder gli tuoi troppo acciare
+    Scoprir fra lor trattato che timporte,
+    Come in tal punto sa chi lo uol fare.
+  cs: |-
+    jako když vidíš své lidi příliš rozjitřené a odhalíš mezi nimi tajnou dohodu {trattato}, která se tě týká – jak to v takové chvíli dovede ten, kdo to chce [umět],[^4]
+- typ: odstavec
+  de: |-
+    Per simulate guide & false scorte
+    Vedette sottoposte & altre assai
+    Che in simil punto son peggio che morte.
+  cs: |-
+    [nebo když jde o] předstírané průvodce {guide} a falešný doprovod {scorte}, podplacené hlásky {Vedette} a mnoho jiného, co je v takové chvíli horší než smrt.
+poznamky:
+- n: 1
+  text: |-
+    Strana v exemplářích vydání 1520 chybí; text podle přetisku Florencie 1536. Rým navazuje na 142 r (Epaminunda – sponda – onda) i na 143 r (assai – lhai – mai).
+- n: 2
+  text: |-
+    Jozue, Mojžíšův nástupce a dobyvatel Kanaánu; král David; Juda Makabejský, vůdce povstání proti Seleukovcům.
+- n: 3
+  text: |-
+    Přetisk 1536 má „gli nimia“, zřejmě tisková chyba za „gli nimici“ (nepřátelé).
+- n: 4
+  text: |-
+    „Troppo acciare“ je nejasné (přetisk 1536); překlad „rozjitřené“ je odhad podle souvislosti (snad od „acciaro“, ocel – zatvrzelé, nebo chyba za jiné sloveso).

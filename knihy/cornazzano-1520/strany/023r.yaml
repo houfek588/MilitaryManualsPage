@@ -1,0 +1,90 @@
+id: 023r
+list: '23'
+strana: recto
+sken: 49
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    FRa laltre degne parte la scienza
+    Bellissima conosco in un soldato,
+    Ben choggi par che si possi far senza.
+  cs: |-
+    Mezi ostatními ctihodnými vlastnostmi pokládám u vojáka {soldato} za nejkrásnější učenost, ačkoli dnes se zdá, že se bez ní lze obejít.
+- typ: odstavec
+  de: |-
+    Pero il garzon di militia dotato,
+    Mentre exercita il corpo à tal lauoro,
+    Habbia el pedante di lettere à lato.
+  cs: |-
+    Proto ať chlapec obdařený vlohami k vojenství {militia} má po boku učitele písemnictví, zatímco cvičí tělo k takové práci.
+- typ: odstavec
+  de: |-
+    Lelmo è bel di per se senza lo alloro,
+    Ma quando armi, e scientia in un sagiunge
+    Quel è proprio un rubin legato in oro.
+  cs: |-
+    Přilba {elmo} je krásná sama o sobě i bez vavřínu, ale když se v jednom [muži] spojí zbraně a učenost, to je pravý rubín zasazený ve zlatě.
+- typ: odstavec
+  de: |-
+    Molto piu el stoccho del soldato punge
+    Armato di dottrina, à tal ingegno,
+    Che non fa quel de cui lhasta è da lunge.
+  cs: |-
+    Estok {stoccho} vojáka vyzbrojeného naukou bodá s takovým důvtipem mnohem víc, než dokáže ten, jehož kopí sahá zdaleka.[^1]
+- typ: odstavec
+  de: |-
+    Dua à cui el mondo tutto fu un sol regno,
+    Cesar, & Alexandro, ognun ueduto
+    E quanto ciaschedun fu alto & degno.
+  cs: |-
+    Dva muži, jimž byl celý svět jediným královstvím, Caesar a Alexandr – každý viděl, jak vznešený a hodný byl jeden i druhý.
+- typ: odstavec
+  de: |-
+    Alexandro dicie che hare uoluto
+    Diogen esser non sendo quel chera
+    Che fu si gran philosopho tenuto.
+  cs: |-
+    Alexandr říká, že kdyby nebyl tím, čím byl, chtěl by být Diogenem, který byl pokládán za tak velikého filozofa.[^2]
+- typ: odstavec
+  de: |-
+    Philippo el padre chintendea la mera
+    Virtu della milita in cui la giacque
+    Con la dottrina tutta esser sincera.
+  cs: |-
+    Jeho otec Filip, který chápal, že ryzí vojenská zdatnost, v níž [sám] spočíval, je zcela opravdová teprve s naukou,
+- typ: odstavec
+  de: |-
+    Ad Aristotil scrisse quandel nacque,
+    Che non del figlio nato sallegraua
+    Ma hauerlo hauto à suo tempo gli piacque.
+  cs: |-
+    napsal Aristotelovi, když se [Alexandr] narodil, že se neraduje z toho, že se mu narodil syn, ale těší ho, že ho má právě v jeho [Aristotelově] době.[^3]
+- typ: odstavec
+  de: |-
+    Pero che sotto allombra sua speraua
+    Con principio che hauea, sel glinsegnasse,
+    Tutta la terra si farebbe schiaua.
+  cs: |-
+    Doufal totiž, že pod jeho stínem, s tím základem, který [syn] měl, bude-li ho učit, si podrobí celou zemi.
+- typ: odstavec
+  de: |-
+    Cosi quel dotto, sempre in campo trasse
+    El carriaggio della libraria,
+    Gionto al albergo presto apria le casse.
+  cs: |-
+    Proto ten učený [Alexandr] vždy vozil s sebou do ležení {campo} vůz s knihovnou a sotva dorazil do noclehu, hned otvíral truhly.[^4]
+poznamky:
+- n: 1
+  text: |-
+    Stocco – estok, dlouhý bodný meč. „Quel de cui lhasta è da lunge“ chápeme jako protiklad krátkého estoku a dlouhého kopí: krátká zbraň vedená důvtipem zmůže víc než dlouhé kopí nevzdělaného. Možné je i čtení „ten, komu je kopí [= nauka] vzdáleno“. V tisku „milita“ (o tři tercíny níže) je zkrácený nebo chybný tvar za „militia“.
+- n: 2
+  text: |-
+    Podle Plútarcha (Alexandr 14) řekl Alexandr po setkání s Diogenem z Sinópé v Korintu, že kdyby nebyl Alexandrem, chtěl by být Diogenem.
+- n: 3
+  text: |-
+    Dopis Filipa II. Aristotelovi cituje Aulus Gellius (Noctes Atticae IX, 3): Filip děkuje bohům ani ne tak za narození syna, jako za to, že se narodil v Aristotelově době.
+- n: 4
+  text: |-
+    Podle Plútarcha (Alexandr 8) nosil Alexandr na taženích Íliadu v Aristotelově opravě a spal s ní pod polštářem; dal si posílat i spisy dějepisců a tragiků. Albergo – noclehové kvartýry, ubytování.

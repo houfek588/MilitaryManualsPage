@@ -1,0 +1,81 @@
+id: 128r
+list: '128'
+strana: recto
+sken: 256
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Et talhor soglion per raccendere foco
+    Questi tornare co suoi salui condutti
+    Ma chi gli exalta, & chi li tien da poco.
+  cs: |-
+    A tací se někdy vracejí se svými bezpečnými průvody {salui condutti}, aby znovu rozdmýchali oheň; jeden je velebí, jiný je má za nic.
+- typ: odstavec
+  de: |-
+    La uela tu secondo il uento butti
+    Che chi si fugge poi piu duna uolta
+    E un ribaldo & fa cosa da putti.
+  cs: |-
+    Ty však natáčej plachtu podle větru: kdo přeběhne víc než jednou, je ničema a počíná si jako dítě.
+- typ: odstavec
+  de: |-
+    Fabio di tali una gran turba accolta
+    Tutti mancini diuentar gli fece
+    Et à ciascun la dextra gli fu tolta.
+  cs: |-
+    Fabius, když shromáždil velký zástup takových, je všechny udělal leváky: každému byla uťata pravice.[^1]
+- typ: odstavec
+  de: |-
+    Mena Liberto Pompeian ben dece
+    uolte di qua & di la fece trapasso
+    Si che sul uiso hauea tredoppia pece.
+  cs: |-
+    Menas, Pompeiův propuštěnec,[^2] přešel dobrých desetkrát sem i tam, takže měl na tváři trojnásobnou smůlu.
+- typ: odstavec
+  de: |-
+    Augusto chel raccolse il tenne basso
+    Vedendol per una arte hauer le truffe
+    Poi gli die il pane à lultimo fu casso.
+    Vegniamo hor mai al fatto de le zuffe.
+  cs: |-
+    Augustus, který ho přijal, ho držel nízko, protože viděl, že má podvody za řemeslo; pak mu dal chléb, ale nakonec byl [Menas] propuštěn. Přejděme už k samotným srážkám.
+- typ: nadpis
+  uroven: 1
+  de: LIBRO SEPTIMO.
+  cs: Kniha sedmá.
+- typ: nadpis
+  uroven: 2
+  de: CAPITOLO. I.
+  cs: Kapitola první.[^3]
+- typ: odstavec
+  de: |-
+    SON tanti darmeggiar modi diuersi
+    Quanti son genti perche in uaria forma
+    Battagliano li Scytij, Turchi, & Persi.
+  cs: |-
+    Způsobů, jak vést boj, je tolik, kolik je národů, neboť Skythové, Turci a Peršané bojují každý jiným způsobem.
+- typ: odstavec
+  de: |-
+    Lafri il progresso fan per altra norma
+    Greci, Vngari, Germani, Angli, & Spagnardi
+    Squadra per squadra noi i Galli in torma.
+  cs: |-
+    Afričané postupují podle jiného pravidla, stejně jako Řekové, Uhři, Němci, Angličané a Španělé; my [Italové bojujeme] oddíl po oddílu {squadra}, Galové v houfu.[^4]
+- typ: odstavec
+  de: |-
+    Del tutto auisi che non son bugiardi
+    Ti seran dati accioche in su quel ponto
+    Obserui il meglio & dal tuo mal ti guardi.
+  cs: |-
+    O tom všem ti budou podány zprávy, které nelžou, abys v tu chvíli zachoval to nejlepší a vystříhal se své škody.
+poznamky:
+- n: 1
+  text: 'Quintus Fabius Maximus dal přeběhlíkům, kteří se k němu vrátili, useknout pravou ruku (Valerius Maximus 2, 7, 11; Frontinus 4, 1, 42).'
+- n: 2
+  text: 'Menas (Ménodóros), propuštěnec Sexta Pompeia, velitel jeho loďstva; v letech 38–36 př. n. l. několikrát přeběhl mezi Sextem Pompeiem a Octavianem (Augustem). Padl roku 35 př. n. l. v Illyriku. „tredoppia pece“ – trojnásobná smůla, tj. trojí potupa (pece = smůla, skvrna hanby); verš „uolte …“ je v tisku bez verzálky.'
+- n: 3
+  text: 'V obsahu (Tabula): že dobrý kapitán má zkoumat, jakým způsobem bojuje nepřítel, protože každý národ má svůj obyčej a způsob.'
+- n: 4
+  text: 'Italská kondotiérská vojska 15. století vedla bitvu po jednotlivých oddílech jízdy, které se v boji střídaly; Francouzi (Galli) útočili v sevřeném houfu (torma). Verš lze číst i tak, že „oddíl po oddílu“ postupují i národy z předchozího verše.'

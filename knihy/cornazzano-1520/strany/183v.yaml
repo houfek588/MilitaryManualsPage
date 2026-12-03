@@ -1,0 +1,52 @@
+id: 183v
+list: '183'
+strana: verso
+sken: 366
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Et dela sua fortuna in pace goda,
+    Examinando ben comella è penta,
+    Che soa ruota non sta, chi non la inchioda.
+  cs: |-
+    a v pokoji užívala svého štěstí, ať dobře uváží, jak se [Štěstěna] maluje: její kolo nestojí, pokud ho někdo nepřibije hřebem.[^1]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    FINIS.
+  cs: |-
+    Konec.
+- typ: odstavec
+  de: |-
+    Impresso in Firenze per li heredi di Philippo di Giunta nel anno del Signore. M.D.XX. a di xxv. di Maggio.
+  cs: |-
+    Vytištěno ve Florencii u dědiců Filippa di Giunta léta Páně 1520, dne 25. května.
+- typ: odstavec
+  de: |-
+    Leone. X. Pont.
+  cs: |-
+    Za pontifikátu Lva X.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    REGISTRO.
+  cs: |-
+    Registr.[^2]
+- typ: odstavec
+  de: |-
+    a b c d e f g h i k l m n o p q r s t u x y z.
+  cs: |-
+    a b c d e f g h i k l m n o p q r s t u x y z.
+- typ: odstavec
+  de: |-
+    Tutti sono quaderni.
+  cs: |-
+    Všechny [archy] jsou kvaterniony.
+poznamky:
+- n: 1
+  text: Kolo Štěstěny (rota Fortunae) se točí neustále; „přibít je hřebem“ – obrazné vyjádření, že štěstí nelze upevnit. Osamocený verš uzavírá kapitolu, devátou knihu i celé dílo.
+- n: 2
+  text: Registr archů pro knihaře – pořadí signatur a–z (bez j, v, w, jak bylo obvyklé). „Quaderno“ zde znamená složku ze čtyř dvojlistů, tj. 8 listů; 23 složek po 8 listech dává právě 184 listů knihy.

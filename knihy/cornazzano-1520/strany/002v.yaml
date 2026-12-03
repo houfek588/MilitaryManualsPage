@@ -1,0 +1,56 @@
+id: 002v
+list: '2'
+strana: verso
+sken: 8
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TABVLA HVIVS OPERIS
+  cs: Obsah tohoto díla[^1]
+- typ: nadpis
+  uroven: 2
+  de: LIBRO PRIMO.
+  cs: Kniha první.
+- typ: seznam
+  de:
+  - Capitu primo contiene le laudi del arte Militare, li primi inuentori di quella, li modi diuersi ne liquali fu exercitata, & che la uirtu non il numero fa la uittoria.
+  - Cap.secondo per che causa lexercito piccolo & experto e miglior del grande, e poco pratico, & di quale quantita era lexercito di Roma.
+  - Ca.iij. el modo nel quale se exercitauano li nuoui soldati di Roma.
+  - Cap.iiij. quanto sia utile al soldato larte del notare, come se scriueuano li soldati, & se li daua el sacramento.
+  - Cap.quinto, che la fatica & stento fa il bon soldato.
+  - Cap.vi. la natura, conditione, nutrimento, & exercitamento del soldato.
+  - Cap.septimo, che al bon capitanio & soldato si conuiene assai essere litterato & memorioso.
+  - Cap.viij. del eta, segni, & costumi dun buon Milite.
+  - Cap.ix. le terre che producono boni soldati, & le parte spectante al capitanio.
+  - Cap.decimo, qual uirtu da honore amore & sublimita ad un capitanio, & qual uitio fa uergogna odio, & bassezza.
+  cs:
+  - Kapitola první obsahuje chválu válečného umění, jeho první vynálezce, rozličné způsoby, jimiž bylo provozováno, a že vítězství nedává počet, nýbrž zdatnost.
+  - Kapitola druhá – z jaké příčiny je malé a zkušené vojsko {exercito} lepší než velké a málo zběhlé, a jak početné bylo vojsko Říma.
+  - Kap. III. – způsob, jakým se cvičili noví vojáci {soldati} v Římě.
+  - Kap. IIII. – jak je vojákovi užitečné umění plavat, jak se vojáci zapisovali a jak se jim dávala přísaha {sacramento}.[^2]
+  - Kapitola pátá – že námaha a strádání dělají dobrého vojáka.
+  - Kap. VI. – povaha, stav, výživa a výcvik vojáka.
+  - Kapitola sedmá – že dobrému kapitánovi {capitanio} i vojákovi velmi náleží být vzdělaný a mít dobrou paměť.
+  - Kap. VIII. – o věku, znameních a mravech dobrého vojáka {Milite}.
+  - Kap. IX. – země, které plodí dobré vojáky, a vlastnosti, které náležejí kapitánovi.
+  - Kapitola desátá – která ctnost dává kapitánovi čest, lásku a vznešenost a která neřest [mu přináší] hanbu, nenávist a ponížení.
+- typ: nadpis
+  uroven: 2
+  de: LIBRO SECONDO.
+  cs: Kniha druhá.
+- typ: seznam
+  de:
+  - Cap.primo, le laudi de caualli, & in qual parte nascono buoni in Italia & fuor ditalia.
+  - Cap.secondo de diuersi segnali che deue hauere el
+  cs:
+  - Kapitola první – chvála koní a ve kterých krajích se rodí dobří [koně] v Itálii i mimo Itálii.
+  - Kapitola druhá – o rozličných znameních, která musí mít
+poznamky:
+- n: 1
+  text: |-
+    Tabula uvádí kapitoly všech devíti knih; v knize III vypočítává sedm kapitol, ale tisk jich má jen pět (kapitoly V a VI Tabuly v textu chybějí, textová kapitola V odpovídá kapitole VII Tabuly).
+- n: 2
+  text: |-
+    „Larte del notare“ = umění plavat (lat. natare), jak je doporučuje Vegetius (Epitoma rei militaris I, 10); „sacramento“ je vojenská přísaha (lat. sacramentum), kterou skládali odvedenci (Vegetius II, 5).

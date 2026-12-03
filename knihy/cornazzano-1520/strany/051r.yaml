@@ -1,0 +1,82 @@
+id: 051r
+list: '51'
+strana: recto
+sken: 105
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    LIBRO TERZO.
+  cs: |-
+    Kniha třetí.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAPITOLO. I.
+  cs: |-
+    Kapitola první.[^1]
+- typ: odstavec
+  de: |-
+    HAuendo anzi notato el modo e el stile
+    Che opinion ci da de un buon guerriero
+    Si ben se impara da eta giouenile.
+  cs: |-
+    Když jsem již dříve popsal způsob a mrav, který v nás vzbuzuje mínění o dobrém válečníkovi, jestliže se mu dobře učí od mládí,
+- typ: odstavec
+  de: |-
+    Et hauendo seruito de un corsiero
+    Qual non so se ne troua in meglio auanza,
+    Qualunche se diletta in nel mestiero.
+  cs: |-
+    a když jsem každému, kdo má zálibu v tomto řemesle, posloužil [výkladem] o oři, lepším, než jaký se snad dá najít,
+- typ: odstavec
+  de: |-
+    Di larmi à dechiarar lhabito auanza
+    E come si procede alla battaglia,
+    E doue meglio uno exercito stanza.
+  cs: |-
+    zbývá vyložit zbroj a výstroj a jak se postupuje do bitvy {battaglia} a kde se vojsko {exercito} nejlépe utáboří.
+- typ: odstavec
+  de: |-
+    Ma molto questa eta da lantiquaglia
+    Discordante è, che mutata la raza,
+    Et à tempo diro qual piu si uaglia.
+  cs: |-
+    Avšak tento věk se od starověku velmi liší, neboť se změnilo pokolení; a v pravý čas povím, který z nich je cennější.
+- typ: odstavec
+  de: |-
+    Nui uolemo di ferro elmo e coraza,
+    Busi lanzoni, un buon caual corrente,
+    El stoccho cinto, & à larzon la maza.
+  cs: |-
+    My chceme železnou přilbu {elmo} a kyrys {coraza}, duté těžké kopí {lanzoni}[^2], dobrého rychlého koně, estok {stoccho} u pasu a u sedlové hrušky palcát.
+- typ: odstavec
+  de: |-
+    Soleua in guerra la passata gente
+    Coprirse el petto di cotto corame,
+    La testa in cima, e dal lato niente.
+  cs: |-
+    Lidé minulých časů si ve válce zakrývali prsa vařenou kůží[^3], hlavu jen shora a po stranách nic.
+- typ: odstavec
+  de: |-
+    Di sotto una panziera à grosse squame,
+    Che si stendea sopra ambe due le braccia,
+    I nodi sol copria di ferro, o rame.
+  cs: |-
+    Pod tím [měli] pancíř {panziera} z velkých šupin, který sahal přes obě paže; jen klouby si kryli železem nebo mědí.
+- typ: odstavec
+  de: |-
+    Senza staffe à caual, nuda la faccia
+    La spada, el scudo, e lhasta in man leggieri.
+    Huomini parien che gissino alla caccia.
+  cs: |-
+    Na koni bez třmenů, s nekrytou tváří, s mečem, štítem {scudo} a kopím v ruce, lehce [vyzbrojení] – vypadali jako muži, kteří jedou na lov.
+poznamky:
+- n: 1
+  text: 'V obsahu (Tabula): „Capitolo primo, larme & armature che usauano gli antiqui“ – zbraně a zbroj, jichž užívali staří.'
+- n: 2
+  text: busi lanzoni (lanzoni bugi) – těžká jezdecká kopí, v zadní části vydlabaná (dutá), aby byla lehčí; zbraň těžké jízdy 15. století.
+- n: 3
+  text: cotto corame (cuir bouilli) – kůže vytvrzená vařením ve vodě nebo vosku, užívaná na lehkou zbroj.

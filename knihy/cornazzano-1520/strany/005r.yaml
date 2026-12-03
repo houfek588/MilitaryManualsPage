@@ -1,0 +1,84 @@
+id: 005r
+list: '5'
+strana: recto
+sken: 13
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: CAPITOLO PRIMO DEL PRIMO LIBRO DEL ARTE MILITARE DE MESSER ANTONIO CORNAZANO
+  cs: Kapitola první první knihy o válečném umění pana Antonia Cornazzana[^1]
+- typ: odstavec
+  de: |-
+    FRA larte che si fan degne dhonore
+    A cui longegno human se industriato
+    Militia el frutto et la scientia il fiore
+  cs: |-
+    Mezi uměními, která se stávají hodnými cti a o něž se lidský důvtip přičinil, je vojenství {Militia} plodem a věda květem.[^2]
+- typ: odstavec
+  de: |-
+    Tant'è piu di militia el principato
+    Quant'è di questi doi lhonor piu altero
+    O dun trombetta, o dun principe armato.
+  cs: |-
+    Vojenství má [před vědou] o tolik větší přednost, o kolik je z těchto dvou vznešenější čest ozbrojeného knížete než čest trubače {trombetta}.[^3]
+- typ: odstavec
+  de: |-
+    Milciade constretto à dire il uero
+    Qual per elettion prima toglesse
+    Dessere il forte Achille ol saggio Homero.
+  cs: |-
+    Když byl Miltiadés přinucen říci po pravdě, co by si raději zvolil, zda být silným Achillem, či moudrým Homérem,
+- typ: odstavec
+  de: |-
+    Disse al domandator ch'alui dicesse
+    Qual fora meglio o ritornar uincente
+    Dolympia o banditor di chi uincesse.
+  cs: |-
+    odpověděl tazateli, ať mu sám řekne, co by bylo lepší: vrátit se z Olympie jako vítěz, nebo být hlasatelem toho, kdo zvítězil.[^4]
+- typ: odstavec
+  de: |-
+    Onde mi à par che molto differente
+    Quasi Mercurio lun toccato à piede,
+    Marte laltro à caual fra i ferri ardente.
+  cs: |-
+    Proto se mi zdá, že je mezi nimi velký rozdíl: jeden je jako Merkur s křidélky u nohou, druhý jako Mars, který na koni plane mezi zbraněmi.[^5]
+- typ: odstavec
+  de: |-
+    Al arte militar principio diede
+    Vn desio dacquistar o gloria o fama,
+    O daltri subiugar sotto sua fede.
+  cs: |-
+    Válečnému umění dala počátek touha získat slávu či věhlas, nebo podrobit jiné své vládě.
+- typ: odstavec
+  de: |-
+    Del primo che inuentor darmi si chiama,
+    Mi par chalcun historico saccorde
+    Che Calybe formo la ferrea lama.
+  cs: |-
+    Pokud jde o toho, kdo se nazývá prvním vynálezcem zbraní, zdá se mi, že se někteří dějepisci shodují, že železnou čepel vykoval Chalyb.[^6]
+- typ: odstavec
+  de: |-
+    Chi da gli Atheniesi prima exorde
+  cs: |-
+    Jiný praví, že od Athéňanů vzaly [zbraně]
+poznamky:
+- n: 1
+  text: |-
+    Kniha I nemá zvláštní nadpis „Libro primo“; tento titulek otevírá zároveň první knihu i její první kapitolu. V obsahu (Tabula): „le laudi del arte Militare, li primi inuentori di quella, li modi diuersi ne liquali fu exercitata, & che la uirtu non il numero fa la uittoria“ – chvála válečného umění, jeho první vynálezci, rozličné způsoby, jimiž bylo provozováno, a že vítězství nedává počet, nýbrž zdatnost. Velká zdobná iniciála F na začátku kapitoly nebyla vytištěna (místo je prázdné, na okraji jen drobná předtištěná písmena „f“ pro iluminátora); slovo „FRA“ je doplněno.
+- n: 2
+  text: |-
+    „Militia“ zde znamená vojenské umění (lat. militia, vojenská služba); „scientia“ jsou zřejmě vědy a učenost, tedy litery, které autor dále staví pod zbraně.
+- n: 3
+  text: |-
+    Trubač, tj. hlasatel, který jen vyhlašuje cizí slávu, tu zastupuje literáty a básníky, ozbrojený kníže válečníka; vojenství převyšuje vědu tak, jako kníže převyšuje svého hlasatele. Slovo „altero“ je v tisku rozděleno: „alte“ na konci verše a „(ro“ vpravo na konci následujícího řádku.
+- n: 4
+  text: |-
+    Anekdotu vypráví Plútarchos (Výroky králů a vojevůdců) o Themistokleovi; Cornazzano ji připisuje Miltiadovi, athénskému vítězi od Marathónu (490 př. n. l.). Vítěz olympijských her byl vyhlašován hlasatelem (praeco).
+- n: 5
+  text: |-
+    Merkur (Hermés), posel bohů s okřídlenými střevíci, je patronem výmluvnosti a slova; Mars je bůh války. „Toccato à piede“ doslova „dotčený na noze“, tj. s křidélky na kotnících.
+- n: 6
+  text: |-
+    Chalybové byli starověký národ na jižním pobřeží Černého moře (Pontos), proslulý těžbou a zpracováním železa (Vergilius, Georgica I, 58; Plinius); řecky chalybs znamená ocel. Cornazzano z nich činí osobu „Calybe“.

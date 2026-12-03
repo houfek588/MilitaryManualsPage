@@ -1,0 +1,53 @@
+id: 003v
+list: '3'
+strana: verso
+sken: 10
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - da condurre un exercito.
+  - Cap.secondo, le scolte spie guide, & insidie.
+  - Cap iij. la noticia del paese che se ricerca al capitanio, e come si deue gouernare faccendo correria, & come uscire di mano del inimico.
+  - Cap.quarto tutti li modi di passare fiumi.
+  - Capitolo quinto, el modo de furare passi in terra è in acqua.
+  - Cap.vi. lastutie in passare fiumi & altri passi.
+  cs:
+  - když se má vést vojsko {exercito}.
+  - Kapitola druhá – hlídky {scolte}, zvědové {spie}, průvodci {guide} a léčky {insidie}.
+  - Kap. III. – znalost krajiny {paese}, které je kapitánovi {capitanio} třeba, jak si má počínat při nájezdu {correria} a jak uniknout z rukou nepřítele.
+  - Kapitola čtvrtá – všechny způsoby přecházení řek.
+  - Kapitola pátá – způsob, jak se lstí zmocnit průchodů na souši i na vodě.
+  - Kap. VI. – lsti při přecházení řek a jiných průchodů.
+- typ: nadpis
+  uroven: 2
+  de: LIBRO QVINTO.
+  cs: Kniha pátá.
+- typ: seznam
+  de:
+  - Cap.primo, le consideratione & prouisione di chi uole alloggiare à la campagna, & come se conosce la pioua.
+  - Cap.secondo, la diligentia di condurre el campo in terra è in acqua.
+  - Cap. terzo, doue siano buoni luochi ad alloggiare, & li segni del buono aere & acque, & el modo de trouare acque.
+  - Cap.quarto, el modo del caminare del campo ad omne tempo.
+  - Cap.quinto, de la intelligentia de zifre.
+  - Cap.vi. diuersi astuti modi de scriuere.
+  cs:
+  - Kapitola první – úvahy a opatření toho, kdo se chce utábořit v poli, a jak se pozná [blížící se] déšť.
+  - Kapitola druhá – péče při vedení vojska {campo} na souši i na vodě.
+  - Kapitola třetí – kde jsou dobrá místa k utáboření, znamení dobrého vzduchu a vod a způsob, jak nalézt vodu.
+  - Kapitola čtvrtá – způsob pochodu vojska za každého počasí.
+  - Kapitola pátá – o luštění šifer.
+  - Kap. VI. – rozličné důmyslné způsoby psaní.
+- typ: nadpis
+  uroven: 2
+  de: LIBRO SEXTO.
+  cs: Kniha šestá.
+- typ: seznam
+  de:
+  - Cap.primo, laduertentia de hauerse inante el capitanio se attacche à fatto darme.
+  - Cap.ij. li modi chel capitanio deue tenere con li suoi soldati inante el fatto darme.
+  cs:
+  - Kapitola první – jakou opatrnost má kapitán zachovávat, než se pustí do bitvy {fatto darme}.
+  - Kap. II. – jak si má kapitán počínat se svými vojáky {soldati} před bitvou.

@@ -1,0 +1,89 @@
+id: 051v
+list: '51'
+strana: verso
+sken: 105
+sken_jinde:
+  obrazek: |-
+    https://iiif.archive.org/iiif/bub_gb_e0R1vuCTjuIC%24118/full/{sirka},/0/default.jpg
+  strana: https://archive.org/details/bub_gb_e0R1vuCTjuIC/page/n118/mode/1up
+  popis: přetisk Florencie 1536, sken 118
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Era statuto à tutti i cauaglieri.
+    Portar ciascun la parte sua del uallo,
+    Che si piantaua per chiuder le schieri.
+  cs: |-
+    Všem jezdcům[^1] bylo nařízeno, aby každý nesl svůj díl kůlů na val {uallo}, které se zarážely, aby uzavřely šiky {schieri}.
+- typ: odstavec
+  de: |-
+    Non marauiglia se tanto interuallo
+    Passauan di terreno in pochi giorni,
+    Come si legge armati & à cauallo.
+  cs: |-
+    Není divu, že za málo dní překonávali tak velkou vzdálenost, jak se čte, ozbrojení a na koních.
+- typ: odstavec
+  de: |-
+    Dicono alcun, che solo erano adorni
+    Di coro, e darmi piastra non haueano,
+    Eccetto ne i bagordi e ne i cotorni.
+  cs: |-
+    Někteří říkají, že byli odění jen kůží a plátovou zbroj neměli, leda při turnajích a slavnostních hrách.[^2]
+- typ: odstavec
+  de: |-
+    Ma parte pur di fer portar soleano,
+    Come se legge in molte insidie poste,
+    Che per splendor di larmi si scopreano.
+  cs: |-
+    Ale něco železa přece nosívali, jak se čte o mnoha nastražených léčkách {insidie}, které se prozradily leskem zbraní.
+- typ: odstavec
+  de: |-
+    E spesso in strada assaltati da coste
+    Si troua che gittauan el ual giuso,
+    Presa la spada per rebuttar lhoste.
+  cs: |-
+    A často, když je na pochodu napadli z boku, jak se nachází [v dějinách], odhazovali kůl a chápali se meče, aby nepřátelské vojsko {hoste} odrazili.
+- typ: odstavec
+  de: |-
+    Che non portasser de armi el uolto chiuso,
+    Si proua per essempio el qual non erra,
+    Che sol per questo fu Pompeo confuso.
+  cs: |-
+    Že neměli tvář krytou zbrojí, dokazuje příklad, který nemýlí: jen kvůli tomu byl Pompeius poražen.
+- typ: odstavec
+  de: |-
+    Hauendo tratti fuora della terra
+    Ne la pugna ciuil gioueni molti,
+    Piu atti ad uagheggiar chaffar la guerra.
+  cs: |-
+    Do občanské bitvy vyvedl z Města mnoho mladíků, schopnějších dvořit se než vést válku.
+- typ: odstavec
+  de: |-
+    Cesar uedendo quei tumulti stolti,
+    Comando a suoi che curassero solo
+    Impiagar quelli abardassati uolti.
+  cs: |-
+    Caesar, když viděl ty pošetilé zástupy, přikázal svým, aby dbali jen na to, jak zranit ty chlapecké tváře.[^3]
+- typ: odstavec
+  de: |-
+    Con tal arti assaltando, e con tal dolo,
+    Concio quel campo in guisa, che (a dir presto)
+    Trista la matre che ui hauea el figliolo.
+  cs: |-
+    Útoče takovým uměním a takovou lstí, naložil s tím vojskem {campo} tak, že – abych to řekl krátce – běda matce, která tam měla syna.
+- typ: odstavec
+  de: |-
+    Quel modo di ferir tanto molesto
+    Fu a garzoni non anchor barbati,
+    Chen fuga entrando fen fuggir el resto.
+  cs: |-
+    Ten způsob boje byl mladíkům, ještě bezvousým, tak nepříjemný, že se dali na útěk a strhli k útěku i ostatní.
+poznamky:
+- n: 1
+  text: Strana v exemplářích vydání 1520 chybí; text podle přetisku Florencie 1536. Drobné pravopisné rozdíly přetisku (např. cauaglieri, schieri) ponechány. – Cauaglieri jsou zde bojovníci starých Římanů, které si Cornazzano představuje na koních (srov. „à cauallo“ v další tercíně); zprávu o kůlech (valli), které nesl každý voják na pochodu, má Vegetius (I, 24; III, 8).
+- n: 2
+  text: bagordi – rytířské hry, turnaje; cotorni (coturni) – vysoké obutí antických herců, zde zřejmě obrazně pro slavnostní představení a průvody. Výklad nejistý.
+- n: 3
+  text: Bitva u Farsálu (48 př. n. l.) – podle Plútarcha (Pompeius 69, Caesar 45) a Frontina (Strategemata IV, 7, 32) přikázal Caesar svým pěšákům bodat Pompeiovy mladé urozené jezdce do obličeje, protože se budou bát o svou krásu; jejich útěk rozhodl bitvu. Abardassati – od bardassa „chlapec, výrostek“; čtení nejisté.

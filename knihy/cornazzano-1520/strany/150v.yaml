@@ -1,0 +1,97 @@
+id: 150v
+list: '150'
+strana: verso
+sken: 300
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Sel resta linferior segua Demitrio
+    Et uedi raccoglendo ogni brigata
+    Ò prepari pestar solfo e salnitrio.
+  cs: |-
+    Zůstane-li [vojevůdce] poražen, ať následuje Démétria a hledí sebrat každou družinu, anebo ať se chystá tlouci síru {solfo} a ledek {salnitrio}.[^1][^2]
+- typ: odstavec
+  de: |-
+    Spesso ancho ual la fabula trouata
+    Mostrar polue darmento, e smaccar lhoste
+    Di nuoua turba per laria assoldata.
+  cs: |-
+    Často také pomůže vymyšlená bajka: ukázat prach zvířený stády a zahanbit nepřítele {hoste} novým zástupem, najatým jakoby ze vzduchu.[^3]
+- typ: odstavec
+  de: |-
+    Braccio otto squadre per remote coste
+    Fe piu uolte iterare el camin tondo,
+    Hor queste hor quelle in mezo e inanzi poste.
+  cs: |-
+    Braccio nechal osm oddílů {squadre} několikrát obejít kruhem po odlehlých stráních, jednou ty, jindy ony postavené doprostřed a do čela.[^4]
+- typ: odstavec
+  de: |-
+    Grimoaldo sue reliquie messe al fondo
+    Anzi i legati del nimico urgente
+    Muto piu fiate dhabito secondo.
+  cs: |-
+    Grimoald, když mu zbyly jen poslední zbytky [vojska], je před posly dotírajícího nepřítele několikrát za sebou převlékl do jiného oděvu.[^5]
+- typ: odstavec
+  de: |-
+    Con queste uanitade el preualente
+    Vinsero, e pur chi uuol parer gaglardo
+    Boiamodo & Facino habbia presente,
+    Questo in Soria, e quello à bel reguardo.
+  cs: |-
+    Takovými klamy přemohli silnějšího. A kdo se chce přesto ukázat chrabrým, ať má na paměti Bohemunda a Facina, jednoho v Sýrii, druhého u Belriguarda.[^6]
+- typ: nadpis
+  uroven: 1
+  de: LIBRO OTTAVO.
+  cs: Kniha osmá.
+- typ: nadpis
+  uroven: 2
+  de: CAPITOLO I.
+  cs: Kapitola první.[^7]
+- typ: odstavec
+  de: |-
+    SI bel secreto darmi e delle guerre
+    Al cauto uincitore è la presaglia
+    De castelli inimici, e delle terre.
+  cs: |-
+    Tak krásným tajemstvím zbraní a válek je pro obezřetného vítěze dobývání nepřátelských hradů {castelli} a měst {terre}.[^8]
+- typ: odstavec
+  de: |-
+    Perche non basta uincer per battagla
+    Se ritornando con lhauuta gloria
+    El can de toi ribelli anchor tabaglia.
+  cs: |-
+    Nestačí totiž zvítězit v bitvě, jestliže na tebe, když se vracíš s dobytou slávou, ještě štěká pes tvých vzbouřenců.
+- typ: odstavec
+  de: |-
+    Sdegnosa da natura è la uittoria
+    Incontra el capitan che non sa usarla
+    Come di molti anchor ne uien memoria.
+  cs: |-
+    Vítězství je od přirozenosti nevraživé ke kapitánovi {capitan}, který je neumí využít, jak se dodnes vzpomíná o mnohých.
+poznamky:
+- n: 1
+  text: |-
+    Démétrios – patrně Démétrios Poliorkétés (asi 337–283 př. n. l.), který po porážkách (Gaza 312, Ipsos 301 př. n. l.) vždy znovu sebral zbytky vojsk; konkrétní narážka není jistá.
+- n: 2
+  text: |-
+    Tlouci síru a ledek = připravovat střelný prach, tj. zbrojit k obnovení války.
+- n: 3
+  text: |-
+    Lest známá z Frontina (Strategemata II, 4): prach zvířený stády dobytka nebo vlečenými větvemi předstírá příchod posil. „Smaccar“ = zahanbit, zmást.
+- n: 4
+  text: |-
+    Braccio da Montone (Andrea Fortebracci, 1368–1424), umbrijský kondotiér. Opakovaným přeskupováním týchž oddílů předstíral větší počet vojska.
+- n: 5
+  text: |-
+    Grimoald, langobardský král (662–671). Pavel Diakon (Historia Langobardorum V, 21) vypráví, že poslům Avarů ukazoval své malé vojsko několikrát za sebou v jiném oděvu a zbroji, aby se zdálo početné. „Messe al fondo“ (doslova „přivedené na dno“) – výklad „zmenšené na poslední zbytky“ je odhad.
+- n: 6
+  text: |-
+    Bohemund z Tarentu (asi 1054–1111), vůdce první křížové výpravy a kníže antiochijský; Facino Cane (asi 1350–1412), kondotiér ve službách Viscontiů. „À bel reguardo“ je nejasné – snad místní jméno (Belriguardo u Ferrary, vila Estenských postavená však až 1435), snad obrat „s dobrou rozvahou“. Tímto osamoceným veršem končí kapitola i sedmá kniha.
+- n: 7
+  text: |-
+    V obsahu (Tabula): jak se má využít vítězství a jak spravovat a bránit obležené město.
+- n: 8
+  text: |-
+    Iniciála S je v tisku zdobná.

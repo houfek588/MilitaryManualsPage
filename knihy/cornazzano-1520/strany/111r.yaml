@@ -1,0 +1,85 @@
+id: 111r
+list: '111'
+strana: recto
+sken: 222
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Et uaglono tal sagacie in ogni guerra
+    Quando in cittade assediato stassi,
+    Et quando in fame un gran campo si serra.
+  cs: |-
+    A takové chytrosti mají cenu v každé válce, když je člověk obležen ve městě a když je velké vojsko {campo} sevřeno hladem.
+- typ: odstavec
+  de: |-
+    Obseruaron gli egyptij altri compassi
+    In lor secreti scritti che formaro
+    Fiere, serpenti, ucelli, arbori, & sassi.
+  cs: |-
+    Egypťané zachovávali ve svých tajných písmech jiná pravidla: tvořili [z nich] zvěř, hady, ptáky, stromy a kameny.
+- typ: odstavec
+  de: |-
+    Come à notar ingrato impio, & auaro
+    Haurian pinto un colombo, un rospo, un tigre
+    Che prima tutte à memoria le mandaro.
+  cs: |-
+    Například aby označili nevděčníka, bezbožníka a lakomce, namalovali by holubici, ropuchu a tygra; to všechno si [zasvěcení] nejprve vštípili do paměti.[^1]
+- typ: odstavec
+  de: |-
+    Cio che sian ditte astutie ò bianche ò nigre
+    La punta del tuo cerebro glintomba
+    Che assai fanno queste arti occulte & pigre.
+    Piu charmi e fier caual bombarda & tromba.
+  cs: |-
+    Ať se tyto chytrosti nazývají bílé nebo černé, ať je hrot tvého rozumu uloží do paměti, neboť tato skrytá a pomalá umění zmohou mnoho. Mně je však milejší divoký kůň, bombarda {bombarda} a trubka {tromba}.[^2]
+- typ: nadpis
+  uroven: 1
+  de: |-
+    LIBRO SEXTO.
+  cs: |-
+    Kniha šestá.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAPITOLO I.
+  cs: |-
+    Kapitola první.[^3]
+- typ: odstavec
+  de: |-
+    PRudente capitano apri lorecchie
+    Che in quel chor segue infino al ciel stellato
+    Conuien chel tuo intelletto sapparechie.
+  cs: |-
+    Rozvážný kapitáne {capitano}, otevři uši, neboť k tomu, co nyní následuje až k hvězdnému nebi, se musí připravit tvůj rozum.
+- typ: odstavec
+  de: |-
+    Se in tua liberta sei, ne ua lo stato,
+    Se se subietto teneua lhonore
+    El lutil di colui che tha soldato.
+  cs: |-
+    Jsi-li svým pánem, jde o tvé panství; jsi-li poddaný, šlo by o čest a prospěch toho, kdo tě najal do žoldu.[^4]
+- typ: odstavec
+  de: |-
+    Alla fede del duce, & al ualore
+    Se stessa ogni republica commette
+    E i popul et le terre ogni signore.
+  cs: |-
+    Víře a udatnosti vojevůdce {duce} svěřuje každá republika samu sebe a každý pán své národy a města {terre}.
+- typ: odstavec
+  de: |-
+    Pero in douer uenire à quelle strette,
+    Che ti dien dar perduto e uinto el gioco
+    Procedi per le uie che son piu nette.
+  cs: |-
+    Proto až máš dospět k oné tísni, která ti má přinést prohranou nebo vyhranou hru, postupuj cestami, které jsou nejčistší.
+poznamky:
+- n: 1
+  text: 'Egyptské hieroglyfy byly v renesanci vykládány jako symbolické obrazy (podle Horapollóna, Hieroglyphica, objevených roku 1419): holubice jako znamení nevděku, tygr chamtivosti apod.'
+- n: 2
+  text: „Piu charmi“ = più car mi [è], je mi milejší. Tímto osamoceným veršem končí pátá kniha.
+- n: 3
+  text: 'V obsahu (Tabula): „laduertentia de hauerse inante el capitanio se attacche à fatto darme“ – jakou opatrnost má kapitán zachovávat, než se pustí do bitvy.'
+- n: 4
+  text: „Se in tua liberta sei, ne ua lo stato“ – jsi-li svobodný (samostatný vládce), jde v bitvě o tvůj stát; „Se se subietto teneua“ = jestliže se [kdo] má za poddaného, tj. slouží-li jinému jako kondotiér – pak jde o čest a prospěch jeho zaměstnavatele.

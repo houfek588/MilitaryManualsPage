@@ -59,7 +59,9 @@ se zprávou téže dávce (ne novým agentem) – strany se stavem `prelozeno` /
 
 **Ověř úplnost skenu dřív, než mu uvěříš.** U Fronspergera starší digitalizace (= Google Books) tiše
 vynechala tři dvojstrany a vypadalo to jako chyba foliace. Kontroluj návaznost textu, kustody (první slovo další
-strany pod sazbou) a signatury archů. Když existuje víc digitalizací, vyber tu úplnou.
+strany pod sazbou) a signatury archů. Když existuje víc digitalizací, vyber tu úplnou. Když žádná úplná není,
+založ chybějící stranu ručně se `sken` sousední strany (řazení) a polem `sken_jinde` (obrázek, odkaz a popis
+jiného exempláře nebo přetisku – vzor `knihy/cornazzano-1520/strany/051v.yaml`).
 
 ---
 

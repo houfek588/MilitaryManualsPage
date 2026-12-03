@@ -1,0 +1,79 @@
+id: 091r
+list: '91'
+strana: recto
+sken: 182
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Laltra turba che inanzi non ardiua,
+    Detro ando al primo, e tal ingegni presi
+    Gli elefanti passor da laltra riua.
+  cs: |-
+    Ostatní stádo, které se předtím neodvažovalo, šlo za prvním, a tak se užitím takových úskoků sloni dostali na druhý břeh.
+- typ: odstavec
+  de: |-
+    Tal modo di tal bruti albor trasciesi
+    In altro à nostri puo tornar acconzo,
+    Essi hor non entran gli nostri paesi.
+    Per una donna che ha testa di bronzo.
+  cs: |-
+    Tento způsob [zacházení] s takovými zvířaty jsem tu vybral, protože se nám může hodit při něčem jiném; ona totiž dnes do našich zemí nevstupují kvůli jedné ženě, která má hlavu z bronzu.[^1]
+- typ: nadpis
+  uroven: 1
+  de: LIBRO QVINTO.
+  cs: Kniha pátá.
+- typ: nadpis
+  uroven: 2
+  de: CAPITOLO. I.
+  cs: Kapitola první.[^2]
+- typ: odstavec
+  de: |-
+    QVel choggi piu fra noi negletto ueggio,
+    Mi par piu necessario in tutta larte
+    E chi non lusa non potria far peggio.
+  cs: |-
+    To, co dnes mezi námi vidím nejvíce zanedbávané, se mi zdá v celém [válečném] umění nejpotřebnější, a kdo to nepoužívá, nemohl by udělat nic horšího.
+- typ: odstavec
+  de: |-
+    Per consequentia accade à farne carte,
+    Che quando un campo ben uolteggia & erra,
+    Pur fermarsi talhora in qualche parte.
+  cs: |-
+    Proto je třeba o tom psát, neboť i když vojsko {campo} hodně krouží a bloudí, musí se přece někdy někde zastavit.
+- typ: odstavec
+  de: |-
+    Ne conuien che quel duce che ua à guerra
+    Expetti sempre e per alloggiamento
+    Trouar cittade, ouer murata terra.
+  cs: |-
+    A vojevůdce {duce}, který táhne do války, nesmí vždy očekávat, že k ubytování {alloggiamento} najde město {cittade} nebo hrazené místo.
+- typ: odstavec
+  de: |-
+    Forza è farsi da se prouedimento,
+    Che posto chel te assedij el tuo nimico,
+    Vagliono in casa sua duo contra cento.
+  cs: |-
+    Je nutné, aby se zaopatřil sám, neboť i kdyby tě nepřítel oblehl, doma platí dva proti stu.
+- typ: odstavec
+  de: |-
+    Prudentissimo in questo el tempo antico
+    Fu sopramodo, chel uallo con esso
+    De uia in uia porto, de uico in uico.
+  cs: |-
+    Dávný věk byl v tom nesmírně prozíravý, neboť nosil val {uallo} s sebou od cesty k cestě, od vsi ke vsi.[^3]
+- typ: odstavec
+  de: |-
+    E fitto quel dal caualier ben spesso
+    Secondo lordine era gli pareua
+    In fortissima terra essersi messo.
+  cs: |-
+    A když jej voják {caualier} hustě a podle řádu zarazil, zdálo se mu, že se usadil ve velmi pevném městě.
+poznamky:
+- n: 1
+  text: 'Smysl posledních veršů kapitoly je nejistý. „trasciesi“ chápeme jako „trascelsi“ (vybral jsem); „una donna che ha testa di bronzo“ – snad narážka na nějakou alegorii (Fortunu? bronzovou sochu?), kterou nedokážeme určit.'
+- n: 2
+  text: 'V obsahu (Tabula): „Cap.primo, le consideratione & prouisione di chi uole alloggiare à la campagna, & come se conosce la pioua“ – co musí uvážit a obstarat ten, kdo chce tábořit v poli, a jak se pozná [blížící se] déšť.'
+- n: 3
+  text: Římští vojáci nosili na pochodu kůly (valli, pila muralia) a každý večer jimi opevňovali tábor (Vegetius 1,24; 3,8).

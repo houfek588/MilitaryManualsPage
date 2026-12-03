@@ -1,0 +1,84 @@
+id: 070v
+list: '70'
+strana: verso
+sken: 141
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: LIBRO QVARTO.
+  cs: Kniha čtvrtá.
+- typ: nadpis
+  uroven: 2
+  de: CAPITOLO PRIMO.
+  cs: Kapitola první.[^1]
+- typ: odstavec
+  de: |-
+    QVESTA arte illustre che tanto excellente
+    Fa gli sequaci suoi duchi e tyrone
+    Tutta consiste per armi, e per gente.
+  cs: |-
+    Toto vznešené umění, které své stoupence, vojevůdce {duchi} i nováčky {tyrone}, činí tak znamenitými, spočívá celé ve zbraních a v lidech.[^2]
+- typ: odstavec
+  de: |-
+    Queste dua parte han tal diuisione,
+    Che gliè terrestre, & è pugna nauale,
+    Et è armato à cauallo, & è pedone.
+  cs: |-
+    Obě tyto části se dále dělí tak, že je boj pozemní i námořní a ozbrojenec jízdní i pěší {pedone}.
+- typ: odstavec
+  de: |-
+    Tu che gouerni el sceptro imperiale
+    Dhuomini eletti, e de caualli in ponto,
+    E di regole in tutto uniuersale.
+  cs: |-
+    Ty, jenž vládneš vladařským žezlem nad vybranými muži a pohotovými koňmi a ve všech pravidlech jsi veskrze zběhlý,[^3]
+- typ: odstavec
+  de: |-
+    Inclyto duce hor mai partir fa conto.
+    E saltro gliè darticular scrittura
+    Te ne darò, chio teco à caual monto.
+  cs: |-
+    slavný vojevůdce, pomýšlej už na vytažení. A je-li ještě třeba něco podrobně sepsat, dám ti to, neboť s tebou nasedám na koně.
+- typ: odstavec
+  de: |-
+    Ma (perche piu limpresa sia sicura)
+    Resta una cosa à dire chera gran uitio
+    Presso gli antiqui non ui hauendo cura.
+  cs: |-
+    Ale aby byl podnik tím bezpečnější, zbývá říci ještě jednu věc, kterou bylo u starých velikou vinou zanedbat.
+- typ: odstavec
+  de: |-
+    Visitar Ioue al tempio, e tor lauspitio
+    Ne di partire soleno, e gia fu urtato
+    Chi sprezo el rito à pessimo iuditio.
+  cs: |-
+    Ve dnech odchodu do pole navštěvovali Jova v chrámu a brali věštbu z ptáků;[^4] a kdo obřadem pohrdl, toho už stihl nejhorší osud.
+- typ: odstavec
+  de: |-
+    Varrone à Canne fu disgratiato,
+    Per certi sacri, à cui si fe ribello,
+    Cadde Flaminio anchor per tal peccato.
+  cs: |-
+    Varro měl u Kann neštěstí pro jisté posvátné obřady, proti nimž se vzepřel; pro takový hřích padl i Flaminius.[^5]
+- typ: odstavec
+  de: |-
+    Et quellaltro che fe beuer lucello
+    Nellalto mare perche mangiar disdisse
+    Donde che fu & rotto & morto quello.
+  cs: |-
+    A také onen druhý, který dal na širém moři ptáka napít, protože odmítl žrát; proto byl poražen i zahynul.[^6]
+poznamky:
+- n: 1
+  text: 'V obsahu (Tabula): „Cap. primo quali respetti & modi se deueno hauere da condurre un exercito“ – jaké ohledy a způsoby je třeba zachovávat při vedení vojska.'
+- n: 2
+  text: „Duchi e tyrone“ – vojevůdce i nováčky (lat. tiro, rekrut); jednotné číslo „tyrone“ si vynutil rým s „diuisione“ a „pedone“.
+- n: 3
+  text: Oslovení panovníka, jemuž je skladba věnována (patrně Ercole I. d'Este, vévoda ferrarský). Věta pokračuje v další tercíně. „In ponto“ = in punto, v pohotovosti.
+- n: 4
+  text: „Tor lauspitio“ – vzít auspicia, římské věštění z letu a krmení ptáků před vojenským podnikem. „Ne di partire“ = ne' dì di partire, ve dnech odchodu.
+- n: 5
+  text: Gaius Terentius Varro byl poražen Hannibalem u Kann (216 př. n. l.); Gaius Flaminius padl u Trasimenského jezera (217 př. n. l.) poté, co pohrdl nepříznivými znameními (Livius 22, 3; Cicero, De divinatione 1, 77). U Varrona míní Cornazzano patrně nepříznivá znamení před Kannami (Livius 22, 42).
+- n: 6
+  text: Publius Claudius Pulcher dal před námořní bitvou u Drepana (249 př. n. l.) hodit do moře posvátná kuřata, která nechtěla žrát, se slovy „ať tedy pijí“; bitvu prohrál (Cicero, De natura deorum 2, 7; Valerius Maximus 1, 4, 3). V bitvě nepadl, zemřel však brzy po odsouzení.

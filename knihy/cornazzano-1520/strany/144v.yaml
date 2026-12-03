@@ -1,0 +1,97 @@
+id: 144v
+list: '144'
+strana: verso
+sken: 288
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Visto cio Agesilao, ui corse auanti
+    E laudolli del fatto, e come tolto
+    Per lui quel loco anchor gli aggionse fanti.
+  cs: |-
+    Když to Agésiláos uviděl, běžel tam napřed, pochválil je za ten čin, a jako by to místo obsadili pro něj, přidal jim ještě pěšáky {fanti}.
+- typ: odstavec
+  de: |-
+    Syphace dai Roman fede disciolto
+    Scriuendo à Scipio che per lui non gisse,
+    Quel fece à lembasciate unaltro uolto.
+  cs: |-
+    Když Syfax vypověděl Římanům věrnost a psal Scipionovi, aby kvůli němu netáhl, dal tento poselstvu jinou tvář
+- typ: odstavec
+  de: |-
+    E come alhor chiamato in mar si misse,
+    Simil fu Braccio anchor contra il Tartaglia
+    Che fattogli hoste non uenir gli scrisse.
+  cs: |-
+    a jako by byl povolán, vyplul na moře.[^1] Podobně si počínal i Braccio vůči Tartagliovi, který se stal jeho nepřítelem a psal mu, ať nechodí.[^2]
+- typ: odstavec
+  de: |-
+    In lettere pose Antigono la taglia
+    Sopra el capo de Eumene, e sparger felle
+    Nel campo desso à trar la populaglia.
+  cs: |-
+    Antigonos vypsal v listech odměnu na Eumenovu hlavu a dal je rozházet v jeho ležení, aby zlákal prostý lid.
+- typ: odstavec
+  de: |-
+    Trouate è presentate Eumene quello
+    Disse hauerle fatte ei, che prouar uolse
+    Se haueua fra gli suoi gente rebelle.
+  cs: |-
+    Když je našli a předložili Eumenovi, řekl, že je sepsal on sám, protože chtěl vyzkoušet, zda má mezi svými vzbouřence.[^3]
+- typ: odstavec
+  de: |-
+    Questa è quella forteza che non tolse
+    Mai sangue, à duce, & questa è quella sbarra
+    Senza cui seggio mai stendardo sciolse.
+    Capitan che di lei non nedessi arra.
+  cs: |-
+    To je ta statečnost, která vojevůdce {duce} nikdy nestála krev, a to je ta závora, bez níž žádná vláda nikdy nerozvinula korouhev {stendardo} kapitánovi, který by z ní nedal závdavek.[^4]
+- typ: nadpis
+  uroven: 2
+  de: CAPITOLO. VII.
+  cs: Kapitola sedmá.[^5]
+- typ: odstavec
+  de: |-
+    ALtra uirtu dignissima di lauro
+    Fra simplici soldati anchor sè uista
+    Che dessi in guerra ognun che scusa un centauro.
+  cs: |-
+    Jiná ctnost, nanejvýš hodná vavřínu, se ukázala i mezi prostými vojáky {soldati}: ta, kterou by měl ve válce mít každý, kdo slouží jako kentaur [tj. jezdec].[^6]
+- typ: odstavec
+  de: |-
+    E non parlo di corpo che consista
+    Ognun in sbarra, ma chi in guerra densa
+    Con ardir forza e con industria ha mista.
+  cs: |-
+    A nemluvím o tělesné síle, jakou každý předvádí na kolbišti {sbarra}, ale o tom, kdo v hustém válečném boji spojil sílu se smělostí a důvtipem.
+- typ: odstavec
+  de: |-
+    Benso che in Grecia per la forza immensa
+    Milon Polydamante cose fero,
+    Chalcun senza ueder non è chil pensa.
+  cs: |-
+    Vím dobře, že v Řecku Milón a Polydamás pro svou nesmírnou sílu dokázali věci, které by si nikdo nedovedl představit, kdyby je neviděl.[^7]
+poznamky:
+- n: 1
+  text: |-
+    Frontinus, Strategemata I, 2, 2 a Livius XXIX, 24: Scipio zatajil Syfaxův dopis a vojákům tvrdil, že ho Syfax naopak volá, aby se rychle přeplavil do Afriky.
+- n: 2
+  text: |-
+    Angelo Tartaglia (Angelo Broglio da Lavello, † 1421), kondotiér, druh a později soupeř Braccia da Montone.
+- n: 3
+  text: |-
+    Justinus XIV, 1, 9–13 a Polyainos IV, 8: Antigonos dal v Eumenově ležení rozhodit listy s odměnou za jeho hlavu; Eumenés vojákům řekl, že je napsal sám, aby vyzkoušel jejich věrnost.
+- n: 4
+  text: |-
+    „À duce“ lze číst i jako oslovení („ó vojevůdce“). „Seggio“ – sídlo, vláda (městská rada); smysl: žádný stát nesvěřil kapitánovi korouhev (tj. velení, kondotu), aniž dal důkaz této ctnosti.
+- n: 5
+  text: |-
+    V obsahu (Tabula): „chel capitanio deue hauere noto li suoi secondo che uno uale in una cosa uno in laltra“ – že kapitán má znát své lidi podle toho, k čemu se kdo hodí.
+- n: 6
+  text: |-
+    „Scusare“ ve staré italštině též „zastávat místo, sloužit jako“: „ognun che scusa un centauro“ = každý, kdo slouží jako kentaur, tj. jezdec (výklad pravděpodobný, ne jistý). Slovo „centauro“ je v tisku pro nedostatek místa rozděleno: „cē“ na konci verše a „(tauro.“ na konci verše následujícího.
+- n: 7
+  text: |-
+    Milón z Krotónu, slavný zápasník 6. stol. př. n. l., a Polydamás ze Skotussy, olympijský vítěz roku 408 př. n. l. (Pausaniás VI, 5 a VI, 14). „Benso“ = ben so, vím dobře.

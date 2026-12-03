@@ -1,0 +1,84 @@
+id: 066r
+list: '66'
+strana: recto
+sken: 133
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Anche diceua alchun non douer farla,
+    Se non gliera del util piu speranza
+    Che non fosse la spesa ad cominciarla.
+  cs: |-
+    Říkával také, že se nemá svádět žádná [bitva], není-li naděje na zisk větší než náklad na její zahájení.
+- typ: odstavec
+  de: |-
+    Chi fa altrimenti prende per usanza
+    Pescar con lhamo doro chel spiccato
+    Molti guadagni una perdita auanza
+    Questo impari qualunque regge stato.
+  cs: |-
+    Kdo jedná jinak, ten si zvyká lovit ryby na zlatý háček, jehož utržení jako jediná ztráta převáží mnoho zisků. To ať se naučí každý, kdo vládne státu.[^1]
+- typ: nadpis
+  uroven: 2
+  de: CAPITOLO. V.
+  cs: Kapitola pátá.[^2]
+- typ: odstavec
+  de: |-
+    FAccesi far di prudenza una armatura
+    Inanzi che si uada à la battaglia,
+    Che e miglior che di ferro & uia piu dura.
+  cs: |-
+    Dříve než se jde do bitvy {battaglia}, je třeba ukovat si z rozvážnosti zbroj, která je lepší než železná a mnohem tvrdší.
+- typ: odstavec
+  de: |-
+    Questa per urto o punta non si smaglia
+    E son gli auisi in un sommario noti
+    Di cui piu el duce in gurreggiar si uaglia.
+  cs: |-
+    Té se nárazem ani bodnutím nerozpárají kroužky. Ve stručném souhrnu tu jsou rady, jichž vojevůdce {duce} při válčení[^3] nejvíce užívá.
+- typ: odstavec
+  de: |-
+    Regula generale e in tutti i moti
+    Che cosa che à te gioui à laduersario,
+    Nociua sia, e sempre lo percuoti.
+  cs: |-
+    Obecné pravidlo, a to ve všech podnicích: co prospívá tobě, ať škodí protivníkovi, a stále ho bij.[^4]
+- typ: odstavec
+  de: |-
+    Quel medesimo intendi per contrario
+    Onde deue esser sempre il tuo pensiero
+    Da lo inimico tuo difforme & uario.
+  cs: |-
+    Totéž chápej i obráceně; proto má být tvůj úmysl vždy odlišný a rozdílný od úmyslu tvého nepřítele.
+- typ: odstavec
+  de: |-
+    Mai ad arbitrio suo non fare un zero
+    Che offender se da se stesso comenza,
+    Chi imita il suo nimico in tal mestiero.
+  cs: |-
+    Nikdy neudělej podle jeho vůle ani to nejmenší, neboť kdo v tomto řemesle napodobuje svého nepřítele, začíná škodit sám sobě.
+- typ: odstavec
+  de: |-
+    Ne poi prender consiglio con prudenza
+    Miglior, di quel del qual anzi che facci
+    Non habbia il tuo nimico intelligenza.
+  cs: |-
+    A nemůžeš rozvážně přijmout lepší rozhodnutí než to, o kterém se tvůj nepřítel nedozví dřív, než ho provedeš.
+- typ: odstavec
+  de: |-
+    Questo fa cha lurechia ben te allacci,
+    Chel tuo secreto altrui giamai non dichi,
+    lhostil sempre à perscrutar ti cacci.
+  cs: |-
+    Tohle si dobře přivaž k uchu: své tajemství nikdy nikomu neříkej a nepřátelské [tajemství] se vždycky snaž vyzkoumat.
+poznamky:
+- n: 1
+  text: Podle Suetonia (Augustus 25) říkal Augustus, že se bitva ani válka nemá podnikat, není-li naděje na zisk větší než obava ze ztráty; kdo usiluje o malý zisk s velkým rizikem, je jako ten, kdo loví zlatým háčkem, jehož ztrátu nevyváží žádný úlovek.
+- n: 2
+  text: 'V obsahu (Tabula) odpovídá kapitole sedmé: „che el capitanio deue celare el suo pensamento & cercare intendere quello del inimico, el modo de trouare le spie, & de pigliare i uantaggi con lhoste“ – že kapitán má skrývat svůj úmysl a snažit se poznat úmysl nepřítele, o způsobu, jak nalézt zvědy, a jak získat výhody nad nepřítelem. Kapitoly pátá („che non se deue offendere li templi ne fare impresa contra santa chiesa“) a šestá („quali deueno essere li ambasciatori“), které Tabula uvádí, v tisku chybějí; kniha třetí má jen pět kapitol a tato pátá končí na listu 70 r.'
+- n: 3
+  text: Tisk „gurreggiar“ – tisková chyba za „guerreggiar“.
+- n: 4
+  text: Následující tercíny volně parafrázují obecná pravidla války u Vegetia (3, 26), např. „co prospívá tobě, škodí nepříteli“ a „nejlepší jsou ta rozhodnutí, o nichž nepřítel neví dřív, než se provedou“.

@@ -89,6 +89,10 @@ def zkontroluj_knihu(kniha, ids=None, prisne=False):
             warns.append(f'overeno_clovekem: true, ale stav je {d.get("stav")}')
         elif ov and not d.get('overeno_datum'):
             warns.append('overeno_clovekem: true bez overeno_datum')
+        sj = d.get('sken_jinde')
+        if sj is not None and not (isinstance(sj, dict) and all(sj.get(k) for k in ('obrazek', 'strana', 'popis'))
+                                   and '{sirka}' in str(sj.get('obrazek'))):
+            errs.append('sken_jinde musí mít obrazek (s {sirka}), strana a popis')
         hotovo = d.get('stav') in ('prelozeno', 'zkontrolovano')
         refs = set()
         for k, b in enumerate(d.get('bloky') or [], 1):

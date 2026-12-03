@@ -1,0 +1,137 @@
+# Knižní specifika a přepisy glosáře pro cornazzano-1520 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/<jazyk>.yaml.
+# Knižní hesla mají přednost před sdílenými (homonyma it.yaml: ponte, scala, squadra, balestra, tromba, steccato, soldo).
+# Přehled rozhodnutí a otevřených bodů: zdroje/kontrola/glosar.md.
+
+hesla:
+# --- Kolize s it.yaml (Tartaglia, Della Valle): v této knize jiný význam
+- id: oddil
+  tvary: [squadra, squadre, squadrette]
+  pozn: Squadra – oddíl vojska, zvláště oddíl kondotiérské jízdy 15. století o několika desítkách kopí; nikoli měřický kvadrant (Tartaglia).
+- id: kvadrant
+  vynechat: true
+- id: kuse
+  tvary: [balestra, balestre, balestro]
+- id: balista
+  tvary: [balista, baliste]
+  nahradit_tvary: true
+- id: palisada
+  tvary: [steccato, steccati, pallancato]
+  pozn: Steccato – ohrada ležení či opevnění ze zaražených zahrocených kůlů; u Cornazzana nikoli kolbiště.
+- id: kolbiste
+  tvary: [campo franco, sbarra, sbarramento]
+  nahradit_tvary: true
+  pozn: Sbarra, campo franco – ohrazené kolbiště (bariéra) pro klání a soudní souboj.
+- id: trubka
+  tvary: [tromba, trombe]
+- id: ohniva-trouba
+  tvary: [tromba de fuoco, trombe de fuoco, tromba di fuoco]
+  nahradit_tvary: true
+- id: zold
+  tvary: [soldo, soldi]
+  pozn: Soldo – u Cornazzana žold a vůbec žoldnéřská služba (al soldo = ve službě za žold, arte del soldo = vojenské řemeslo); nikoli mince sold.
+- id: sold
+  vynechat: true
+- id: rana
+  vynechat: true
+- id: mozdir
+  vynechat: true
+- id: most          # ponte/ponti: v it.yaml homonymum s bodem kvadrantu (ponto) – zde vždy most
+- id: zebrik        # scale: v it.yaml homonymum s měřítkem – zde žebřík
+- id: strettnuti
+  cs: bitva
+  tvary: [battaglia, battaglie, battagla, fatto darmi]
+  hledat: [\bbitv\w*, \bstřetnutí\w*]
+  pozn: Battaglia, fatto d'arme – bitva, srážka s nepřítelem. Battaglia znamená u Cornazzana podle smyslu bitvu i šik (ten jinak schiera, squadrone); odkaz vede na bitvu, kde jde o šik, je slovo bez odkazu.
+- id: rytir
+  tvary: [cauaglier, cauaglieri]
+  pozn: Caualiero, caualier – rytíř, urozený voják; u Cornazzana i obecně ozbrojený jezdec či válečník (caualier antico = starověký válečník).
+- id: velitel-oddilu
+  tvary: [capi di squadra, capo di squadra, squadriere, squadrieri, squadrero, squadreri, squadrer]
+- id: stit
+  tvary: [scudo, scudi]
+  pozn: Scudo – štít jezdce i pěšáka; targone, tarcone = velký štít.
+
+# --- Významy obecných italských slov, které platí jen v této knize
+- id: vojevudce
+  tvary: [duce, duci, duca, duchi, imperador, imperadore, imperatore, imperator, limperadore]
+- id: vojsko
+  tvary: [campo, campi, hoste, hosti, oste, lhoste, glihosti, lexercito]
+  pozn: 'U Cornazzana exercito = vojsko; campo = vojsko v poli, podle smyslu i ležení (tábor); hoste, oste (lat. hostis) = vojsko, zpravidla nepřátelské, i nepřítel.'
+- id: korouhev
+  tvary: [gonfalone]
+  hledat: [korouh, \bstandart]
+  pozn: Stendardo – hlavní korouhev (standarta) vojska, vojevůdce nebo kondotiéra; udělení korouhve znamenalo svěření velení. Odlišit od praporu (bandiera).
+- id: princeps
+  tvary: [principi, principe]
+- id: lodstvo
+  tvary: [armata, armate, darmata]
+- id: prisaha
+  tvary: [sacramento, iureiurando]
+  pozn: Sacramentum – vojenská přísaha římského vojáka.
+- id: vykupne
+  tvary: [taglia, taglie]
+  pozn: Taglia – výkupné za zajatce.
+- id: mesto
+  tvary: [terra, terre]
+  pozn: Città, terra – město; terra u italských autorů 15. století zvláště hrazené město či městečko.
+- id: hloucek-sik
+  tvary: [globo]
+- id: kruh-sik
+  tvary: [orbe]
+- id: kocka
+  tvary: [gatto, gatti, vinea, vinee]
+  pozn: Gatto – krytá pojízdná obléhací střecha (lat. vinea, musculus), pod níž se útočníci přibližují k hradbě, aby ji podkopali nebo bořili.
+- id: kastelan
+  tvary: [castellanotto]
+  pozn: Castellano – velitel a správce hradu (pevnosti).
+
+# --- Knižní hesla
+- id: seneschal
+  cs: správce (seneschal)
+  kategorie: velitele
+  tvary: [seschalchi, seschalco, siniscalchi, siniscalco]
+  hledat: [\bsprávc\w*]
+  pozn: Seschalco (siniscalco) – u Cornazzana dozorce nad oddílem kondotiérské jízdy a jeho čeledí na pochodu i v ležení.
+- id: tajna-dohoda
+  cs: tajná dohoda
+  kategorie: opevneni
+  tvary: [trattato, trattati]
+  hledat: [tajn\w* dohod]
+  pozn: Trattato – tajné vyjednávání se stranou uvnitř obleženého města nebo hradu o jeho vydání (zradou).
+
+# --- Doplněné tvary z revize (zdroje/kontrola/revize-*.md)
+- id: kabatec
+  tvary: [zuppon, zupponi]
+- id: buben
+  tvary: [tambur]
+- id: sekera
+  tvary: [secure]
+- id: hradba
+  tvary: [mur, muri, mure, muragle]
+- id: lucistnik
+  tvary: [saggittarij]
+- id: stan
+  tvary: [padiglon, padigloni, tende]
+- id: lecka
+  tvary: [laguato, laguaito, guati]
+- id: palcat
+  tvary: [maza, maze]
+- id: prak
+  tvary: [fonda, fonde]
+- id: prilba
+  tvary: [lelmetto]
+- id: posadka
+  tvary: [presidij]
+- id: nasep
+  tvary: [argin, aggere]
+- id: zved
+  tvary: [explorator]
+- id: korek
+  tvary: [suberi]
+- id: puklir
+  tvary: [broccoliero]
+- id: odvod
+  tvary: [lectione, electione]
+- id: kusinik
+  tvary: [balestriero]

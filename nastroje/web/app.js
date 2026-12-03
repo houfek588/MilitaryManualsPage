@@ -142,8 +142,10 @@ const strop = (s, n) => s.length > n ? s.slice(0, n - 1) + '…' : s;
 const folio = p => !p.list ? p.id : (/^([IVXLC]+|\d+)$/.test(p.list) && M.strankovani !== 'strany') ? `fol. ${p.list} ${p.strana === 'verso' ? 'v' : 'r'}` : /^\d+$/.test(p.list) ? `str. ${p.list}` : p.list;
 const folioDlouze = p => !p.list ? p.id : (/^([IVXLC]+|\d+)$/.test(p.list) && M.strankovani !== 'strany') ? `list ${p.list}, ${p.strana === 'verso' ? 'rub (verso)' : 'líc (recto)'}` : /^\d+$/.test(p.list) ? `strana ${p.list}` : p.list;
 const eraraId = p => (M.sken.zaklad_id || 0) + Number(p.sken);
-const skenUrl = p => M.sken.url_strana.replace('{sken}', p.sken).replace('{erara_id}', eraraId(p));
-const skenObr = (p, w) => M.sken.url_obrazek.replace('{sken}', p.sken).replace('{sken5}', String(p.sken).padStart(5, '0')).replace('{sken4}', String(p.sken).padStart(4, '0')).replace('{erara_id}', eraraId(p)).replace('{sirka}', w);
+// strana s polem sken_jinde (chybí v hlavním skenu) ukazuje sken jiného exempláře nebo vydání
+const skenPopis = p => p.sj ? esc(p.sj.popis) : `sken č. ${p.sken}`;
+const skenUrl = p => p.sj ? p.sj.strana : M.sken.url_strana.replace('{sken}', p.sken).replace('{erara_id}', eraraId(p));
+const skenObr = (p, w) => p.sj ? p.sj.obrazek.replace('{sirka}', w) : M.sken.url_obrazek.replace('{sken}', p.sken).replace('{sken5}', String(p.sken).padStart(5, '0')).replace('{sken4}', String(p.sken).padStart(4, '0')).replace('{erara_id}', eraraId(p)).replace('{sirka}', w);
 const hlavniOddil = s => { while (s && s.rodic) s = oddil[s.rodic]; return s; };
 const cestaOddilu = s => { const c = []; while (s) { c.unshift(s); s = s.rodic ? oddil[s.rodic] : null; } return c; };
 
@@ -195,7 +197,7 @@ const ovZnacka = p => p.ov
   : ' · <span class="neov" title="Stranu zatím neověřil člověk">neověřeno člověkem</span>';
 function predel(p, prvni, extraTrida = '') {
   const strn = p.strana === 'verso' ? 'levá strana' : 'pravá strana';
-  return `<div class="predel${extraTrida ? ' ' + extraTrida : ''}" id="p-${p.id}"><span class="ik">📄</span><span>${prvni ? 'Strana' : 'Začátek strany'} <b>${M.strankovani === 'strany' && /^\d+$/.test(p.list) ? p.list : folio(p)}</b> (sken č. ${p.sken}, ${strn})</span>
+  return `<div class="predel${extraTrida ? ' ' + extraTrida : ''}" id="p-${p.id}"><span class="ik">📄</span><span>${prvni ? 'Strana' : 'Začátek strany'} <b>${M.strankovani === 'strany' && /^\d+$/.test(p.list) ? p.list : folio(p)}</b> (${skenPopis(p)}, ${strn})</span>
     <a href="#/strana/${p.id}">samostatná strana</a><a href="${skenUrl(p)}" target="_blank" rel="noopener">sken ↗</a><a href="${hlasit(p)}" data-hlasit="${p.id}" title="Poslat opravu nebo připomínku k této straně">nahlásit chybu</a>
     <span class="stav"><span class="tecka" style="background:var(--st-${p.stav})"></span>${STAVY[p.stav] || p.stav}${ovZnacka(p)}</span></div>`;
 }
@@ -340,11 +342,11 @@ V.strana = id => {
   const sekce = s ? `<p class="m">Kapitola: ${cestaOddilu(s).map(x => `<a href="#/kap/${x.id}">${esc(strop(plain(x.cs || x.de), 60))}</a>`).join(' › ')}</p>` : '';
   const skenZap = !document.body.classList.contains('bez-sken');
   return `<p class="drobky"><a href="#/">Obsah</a> › <a href="#/strany">Strany</a></p>
-    <div class="strana-hlava"><h1>${folio(p)}<span class="de">${folioDlouze(p)} · sken č. ${p.sken}</span></h1>
+    <div class="strana-hlava"><h1>${folio(p)}<span class="de">${folioDlouze(p)} · ${skenPopis(p)}</span></h1>
     <button type="button" class="tl" id="prepinac-sken" aria-pressed="${skenZap}">${skenZap ? 'Skrýt sken' : 'Zobrazit sken'}</button></div>${sekce}${nav}
     <div class="strana-layout"><div class="ctecka">${zahlaviSloupcu}${obsah}</div>
     <aside class="sken-panel"><a href="${skenUrl(p)}" target="_blank" rel="noopener"><img src="${skenObr(p, 700)}" alt="Sken ${folio(p)}" loading="lazy" onerror="this.alt='Náhled skenu není dostupný (offline?)'"></a>
-    <p class="m">Náhled skenu (${esc(M.sken.kratce || M.sken.instituce)}, ${esc(M.sken.id)}, sken ${p.sken}). <a href="${skenUrl(p)}" target="_blank" rel="noopener">Otevřít na ${esc(M.sken.portal || 'webu knihovny')} ↗</a></p></aside></div>${nav}`;
+    <p class="m">${p.sj ? `Strana v hlavním skenu chybí – náhled: ${esc(p.sj.popis)}.` : `Náhled skenu (${esc(M.sken.kratce || M.sken.instituce)}, ${esc(M.sken.id)}, sken ${p.sken}).`} <a href="${skenUrl(p)}" target="_blank" rel="noopener">Otevřít na ${esc(M.sken.portal || 'webu knihovny')} ↗</a></p></aside></div>${nav}`;
 };
 
 V.strany = () => {

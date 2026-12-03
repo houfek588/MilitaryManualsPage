@@ -1,0 +1,93 @@
+id: 012v
+list: '12'
+strana: verso
+sken: 28
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Et hor da lato dextro, hor da man manca
+    Con bello acto gentil subito accesi.
+    Euaginauan la spada da lanza,
+  cs: |-
+    A hned z pravé, hned z levé strany na ně pěkným a ladným pohybem rázem vyskakovali.[^1] Tasili meč od boku[^2]
+- typ: odstavec
+  de: |-
+    Facieno si gran suon di furia accesi
+    Tal che diresti udendo è non uedendo
+    Esser duo in guerra insieme alarme presi.
+  cs: |-
+    a v zápalu zuřivosti dělali takový hluk, že bys podle sluchu, a ne podle zraku řekl, že se tu v boji utkala dvě [vojska].
+- typ: odstavec
+  de: |-
+    Talhor ad un medesmo segno stando
+    Faceuan pruoua alchuni assai magiore,
+    Ad gara i cauai uiui exercitando.
+  cs: |-
+    Jindy zase někteří, stojíce u téže značky, podávali ještě mnohem větší důkaz [obratnosti], když o závod cvičili na živých koních.
+- typ: odstavec
+  de: |-
+    Et in tal gratia Papyrio cursore
+    Ottenne il principato, si chel nome
+    Sempre fu testimonio del suo honore.
+  cs: |-
+    A touto obratností získal Papirius Cursor nejvyšší moc,[^3] takže jeho jméno bylo navždy svědectvím jeho cti.
+- typ: odstavec
+  de: |-
+    Non marauiglia dunque se for dome
+    Laltre genti da tali, è se lor terra
+    Del mondo tutto incorono sue chiome
+    Che sol qui integrita uide la guerra.
+  cs: |-
+    Není tedy divu, že takoví muži zkrotili ostatní národy a že jejich země ověnčila své vlasy celým světem, neboť jen zde spatřila válka [pravou] dokonalost.
+- typ: nadpis
+  uroven: 2
+  de: CAPITOLO. IIII.
+  cs: Kapitola čtvrtá.[^4]
+- typ: odstavec
+  de: |-
+    Metter tra le uirtu non mi uergogno
+    Saper notare chogni Roman sapeua
+    Credendo hauer de quel talhor bisogno.
+  cs: |-
+    Nestydím se zařadit mezi ctnosti umění plavat, které znal každý Říman, neboť věřil, že ho někdy bude potřebovat.
+- typ: odstavec
+  de: |-
+    Di tal mestier la schuola si teneua
+    Di sotto à campo Martio al tibro fiume
+    Che sempre la largissimo correua.
+  cs: |-
+    Škola tohoto umění se konala pod Martovým polem při řece Tibeře, která tam vždy tekla velmi široká.[^5]
+- typ: odstavec
+  de: |-
+    Giouo à tre chio so questo costume,
+    Tanto che senza, giorno auanti sera
+    Potean finire, & mai non ueder lume.
+  cs: |-
+    Tento zvyk pomohl třem [mužům], o nichž vím, a to tolik, že bez něho mohli skončit svůj den ještě před večerem a už nikdy nespatřit světlo.
+- typ: odstavec
+  de: |-
+    Sertorio dimprouiso infra la schiera
+    colto de gli inimici, el Rhodan oltre
+    Noto con la coraza, è la panziera.
+  cs: |-
+    Sertorius, nenadále zaskočen uprostřed nepřátelského šiku {schiera}, přeplaval Rhônu v kyrysu {coraza} a pancíři {panziera}.[^6]
+poznamky:
+- n: 1
+  text: |-
+    „Accesi“ zde ve významu „ascesi“ (vyšvihli se), ne „zapálení“. Parafráze Vegetia (I, 18): nováčci naskakovali na dřevěné koně zprava i zleva, nejprve beze zbraně, pak ozbrojeni.
+- n: 2
+  text: |-
+    Tisk má „la spada da lanza“, ale rým (manca – franca na předchozí straně) žádá tvar na -anca; čteme jako tiskovou chybu za „da lanca“ (= da l'anca, od boku). Čtení „meč a kopí“ (lanza = kopí) nelze vyloučit – i Vegetius uvádí cvičení s tasenými meči či kopími.
+- n: 3
+  text: |-
+    Lucius Papirius Cursor, římský vojevůdce za samnitských válek, pětkrát konzul a dvakrát diktátor (4. stol. př. Kr.); přízvisko Cursor („běžec“) měl podle Livia (IX, 16) pro svou rychlost v běhu. „Principato“ = nejvyšší velení (diktatura).
+- n: 4
+  text: 'V obsahu (Tabula): „quanto sia utile al soldato larte del notare, come se scriueuano li soldati, & se li daua el sacramento“ – jak je vojákovi užitečné umění plavat, jak se vojáci zapisovali a jak skládali přísahu.'
+- n: 5
+  text: |-
+    Podle Vegetia (I, 10) se římská mládež po výcviku na Martově poli (Campus Martius) myla a učila plavat v Tibeře, která pole obtéká.
+- n: 6
+  text: |-
+    Quintus Sertorius (asi 123–72 př. Kr.), římský vojevůdce; podle Plútarcha (Sertorius 3) po porážce Římanů od Kimbrů a Teutonů (bitva u Arausia 105 př. Kr.) přeplaval raněný Rhônu i s pancířem a štítem.

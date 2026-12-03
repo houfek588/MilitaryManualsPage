@@ -1,0 +1,84 @@
+id: 123v
+list: '123'
+strana: verso
+sken: 247
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Lui presto inteso il mal uolse le spalle
+    Per glinfirmati cor de gliafri altieri
+    Et redrizonsi i nostri in miglor calle.
+  cs: |-
+    [Hannibal], jakmile pochopil to neštěstí, obrátil se k ústupu, protože srdce hrdých Afričanů ochabla, a naši se dali na lepší cestu.
+- typ: odstavec
+  de: |-
+    Cosi satterran gli animi piu fieri
+    Chi nel principio po indurli terrore
+    Et figmenti à trouare che parean ueri.
+  cs: |-
+    Tak se srážejí k zemi i ty nejdivočejší duše, dokáže-li jim kdo hned na začátku nahnat strach a vymyslet výmysly, které se zdají pravdivé.
+- typ: odstavec
+  de: |-
+    Cato non è dexempio inferiore
+    Quando gia in Spagna al fatto darmi accinto
+    Alcuni amici gli chiedean fauore.
+  cs: |-
+    Cato není horším příkladem: když se kdysi ve Španělsku chystal k bitvě, žádali ho někteří spojenci o pomoc.[^1]
+- typ: odstavec
+  de: |-
+    Lui sminuendo i suoi esser po uinto
+    Temea negando à ditti amici aiuto
+    Doppio danno era & peggior laberinto.
+  cs: |-
+    Obával se, že kdyby oslabil své [vojsko], mohl by být poražen; a odepřít pomoc těm spojencům byla dvojí škoda a ještě horší bludiště.
+- typ: odstavec
+  de: |-
+    Prese partito alhor di duce astuto
+    Che in ponto in naue pose alcun squadroni
+    Presente il messo che uiera uenuto.
+  cs: |-
+    Tehdy učinil rozhodnutí lstivého vojevůdce: v přítomnosti posla, který tam přišel, pohotově nalodil několik oddílů.[^3]
+- typ: odstavec
+  de: |-
+    Poi dindustria lasso quattro pregioni
+    De glinimici à fin che la nouella
+    Del soccorso gliandassi à i padigloni.
+  cs: |-
+    Pak úmyslně propustil čtyři zajatce {pregioni} z řad nepřátel, aby novina o pomoci došla k jejich stanům.
+- typ: odstavec
+  de: |-
+    Dinascosto poi indreto chiama quella
+    Gente che hauea mandata, & la ritiene
+    Pur gi la fama chel soccorso è in sella.
+  cs: |-
+    Potom potají povolá zpět ten lid, který vyslal, a ponechá si ho; přesto se rozšířila pověst, že pomoc je už v sedle.
+- typ: odstavec
+  de: |-
+    Poi che lorecchie hostil furon ben piene
+    De limpresso terrore, gli amici face
+    Appiccar guerra & le cose andar bene.
+  cs: |-
+    Když byly uši nepřátel plné vštípeného strachu, přiměl spojence, aby se pustili do války, a věci se vydařily.
+- typ: odstavec
+  de: |-
+    Hauendo Masinissa anchor Syphace
+    Preso, & uolendo presto hauer limpero
+    Del popul suo feroce & contumace.
+  cs: |-
+    Také Massinissa, když zajal Syfaka a chtěl rychle získat vládu nad jeho divokým a vzpurným lidem,
+- typ: odstavec
+  de: |-
+    De Cirra ando alle mura ogni primero
+    Fatto chiamar lor re prigion ostende
+    Siche in instante la citta gli diero.
+  cs: |-
+    šel k hradbám Cirty, dal svolat všechny přední muže a ukázal jim jejich krále v zajetí, takže mu okamžitě vydali město.[^2]
+poznamky:
+- n: 1
+  text: Marcus Porcius Cato starší jako konzul ve Španělsku (195 př. n. l.); spojenečtí Ilergeti ho žádali o pomoc a on předstíral, že jim posílá třetinu vojska na lodích, a zprávu nechal doputovat k nepřátelům (Livius XXXIV, 11–12).
+- n: 2
+  text: Massinissa, numidský král a spojenec Římanů, zajal roku 203 př. n. l. krále Syfaka a ukázal ho v poutech obyvatelům jeho sídelního města Cirty, kteří se pak vzdali (Livius XXX, 12). „Cirra“ je tisková chyba za „Cirta“.
+- n: 3
+  text: „Squadroni“ zde znamená vojenské oddíly naložené na lodě, nikoli bitevní šiky; proto „oddíly“.

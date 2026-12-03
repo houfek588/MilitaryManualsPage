@@ -94,7 +94,10 @@ a `cataneo-1574` (Girolamo Cataneo, Most briefe tables, Londýn 1574 – **angli
 sken Boston Public Library v Internet Archive mostbriefetables00cata; číselné tabulky zatím jen jako obrázky)
 a `ryff-1558` (Walther Hermann Ryff, Der Geometrischen Büxenmeisterey, Norimberk 1558 – kniha II Ryffovy „Architektury“,
 německý převod Tartaglii: dělostřelectvo, opevňování a Turín, šiky; sken BSB bsb00087691; poznámky odkazují na
-paralelní místa v `tartaglia-1554`).
+paralelní místa v `tartaglia-1554`)
+a `cornazzano-1520` (Antonio Cornazzano, De re militari, Florencie 1520 – italská báseň v tercínách, originál po
+tercínách, překlad prózou; sken Biblioteca Nazionale Centrale di Roma v Internet Archive bub_gb_4ZoqHCi4uhkC,
+chybějící listy podle druhého exempláře a přetisku 1536 – pole `sken_jinde`).
 
 ## Web
 - čtení po **kapitolách** (`#/kap/<id>`) i po **stranách tisku** (`#/strana/018r`), šipky ← → listují,

@@ -208,6 +208,26 @@ class TestBuildSyntetickaKniha(unittest.TestCase):
             self.assertEqual(k['glosar'][0]['tvary'], {'de': ['Tvar']})
             self.assertEqual(k['kategorie'], {'hodnosti': 'Hodnosti'})
 
+    def test_build_sken_jinde(self):
+        """Strana chybějící v hlavním skenu nese náhled z jiného exempláře (pole sken_jinde → `sj`)."""
+        with tempfile.TemporaryDirectory() as td:
+            root = pathlib.Path(td)
+            out_root = root / 'docs'
+            kdir = self._vytvor_knihu(root)
+            (kdir / 'strany' / '001v.yaml').write_text(
+                'id: 001v\nsken: 1\nlist: titul\nstrana: verso\nstav: chybi_original\n'
+                'overeno_clovekem: false\nbloky: []\nsken_jinde:\n'
+                '  obrazek: "https://example.org/jiny/5/{sirka}.jpg"\n'
+                '  strana: "https://example.org/jiny/5"\n'
+                '  popis: "jiný exemplář, sken 5"\n', encoding='utf-8')
+            build.build_kniha(kdir, prisne=True, out_root=out_root)
+            raw = (out_root / 'test-1555' / 'data.js').read_text(encoding='utf-8')
+            data = json.loads(raw.removeprefix('window.EDICE = ').rstrip().rstrip(';'))
+            st = {s['id']: s for s in data['stranky']}
+            self.assertEqual([s['id'] for s in data['stranky']], ['001v', 'titul'])   # stejný sken → podle id
+            self.assertEqual(st['001v']['sj']['popis'], 'jiný exemplář, sken 5')
+            self.assertNotIn('sj', st['titul'])
+
     def test_build_prisne_odmitne_rozbity_yaml(self):
         with tempfile.TemporaryDirectory() as td:
             root = pathlib.Path(td)

@@ -26,6 +26,10 @@ stav: zkontrolovano    # chybi_original | chybi_preklad | castecne | prelozeno |
 overeno_clovekem: false  # true = stranu prošel a schválil člověk (nastavuje JEN člověk, viz § 5)
 # overeno_datum: '2026-11-13'   # doplní nástroj overeno_clovekem.py
 # overeno_kdo: 'jméno'          # volitelné
+# sken_jinde:          # jen u strany, která v hlavním skenu chybí: náhled z jiného exempláře / vydání
+#   obrazek: https://…/{sirka}/…   # IIIF obrázek s {sirka}
+#   strana: https://…             # stránka v prohlížeči
+#   popis: přetisk 1536, sken 118  # zobrazí se místo „sken č. N“; `sken` strany = soused (kvůli řazení)
 bloky:
 - typ: nadpis          # nadpis | odstavec | seznam | verse | obrazek | tabulka
   uroven: 2            # jen u nadpisu: 1 = kniha/hlavní část, 2 = kapitola, 3 = podkapitola

@@ -1,0 +1,96 @@
+id: 151v
+list: '151'
+strana: verso
+sken: 302
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    E chi del legger mio non haura tedio
+    O uinca, o perda da'diffesa e offesa
+    Onde si uaglia à retrouar rimedio.
+  cs: |-
+    A kdo se mým čtením nenechá omrzet, ať vítězí, či prohrává, [pozná] z obrany i útoku, čím si pomoci, aby našel nápravu.[^1]
+- typ: odstavec
+  de: |-
+    Ogni terra o castel doue limpresa
+    Dassedio tira, o da natura e forte,
+    Ouer per arte è fatta, & per gran spesa.
+  cs: |-
+    Každé město {terra} nebo hrad {castel}, na něž se vede obléhací {assedio} tažení, je buď pevné od přírody, nebo je takové učiněno uměním a s velkým nákladem.
+- typ: odstavec
+  de: |-
+    Naturalmente son che hanno per sorte
+    Paludi, fiumi, e come linsulate
+    Col circonfuso mar sopra le porte.
+  cs: |-
+    Od přírody pevná jsou ta, která mají údělem bažiny a řeky, nebo – jako ostrovní – moře rozlité kolem až k branám.
+- typ: odstavec
+  de: |-
+    Soleano ben le prime esser murate
+    A trianguli, o quadri, ma da poi,
+    Per piu tutela si son sgullimbrate.
+  cs: |-
+    První [města] bývala obezděna v trojúhelník nebo čtverec, ale později se jejich hradby pro větší ochranu zalamují.[^2]
+- typ: odstavec
+  de: |-
+    Babylonia quadri hebbe i muri soi
+    Troia triangular le guerre incette
+    Mutonsi, e torti se obseruano anchoi.
+  cs: |-
+    Babylon měl své hradby čtvercové, Trója trojúhelníkové; když se začaly [nové] války, změnily se, a dnes se drží křivolaké.[^3]
+- typ: odstavec
+  de: |-
+    Perche le mura à le citta distrette
+    Àlariete troppo erano exposte,
+    Et per propria uilta molto sospette.
+  cs: |-
+    Neboť rovné hradby {mura} měst byly příliš vydány beranidlu {ariete} a pro svou vlastní slabost velmi nespolehlivé.[^4]
+- typ: odstavec
+  de: |-
+    Anchor ne canton soi ual contra lhoste
+    Per le machine admosse e per le scale
+    Le torri por, donde si gli tra in coste.
+  cs: |-
+    Proti nepříteli {hoste}, který přisune stroje a žebříky {scale}, se také osvědčí stavět v nárožích hradeb věže {torri}, odkud se na něj střílí z boku.[^5]
+- typ: odstavec
+  de: |-
+    Le forti à nostri di tutte son tale,
+    Con i fossi grandi sei sono in pianura
+    Che fanno obietto e scudo à ogni male.
+  cs: |-
+    Pevná města jsou za našich dnů všechna taková, a leží-li na rovině, mají velké příkopy {fossi}, které jsou překážkou a štítem proti každému zlu.
+- typ: odstavec
+  de: |-
+    Citta bene affossata ha doppie mura,
+    Cosi seppe dalcune aguagliar larte
+    El sito in monte che gli da natura.
+  cs: |-
+    Dobře obkopané město má dvojité hradby; tak dokázalo umění u některých vyrovnat polohu na hoře, kterou jiným dává příroda.
+- typ: odstavec
+  de: |-
+    E fossa copiosa dacque sparte
+    Se tor non possi à lhoste prohibisse
+    La caua exterior, un cieco Marte.
+  cs: |-
+    A příkop hojně naplněný rozlitou vodou, nemůže-li mu ji nepřítel odejmout, zabrání mině {caua} vedené zvenčí, té slepé válce.[^6]
+poznamky:
+- n: 1
+  text: |-
+    „Da'diffesa“ podle tisku (apostrof za „da“). Smysl tercíny je volný: čtenář se dozví prostředky k obraně i k útoku.
+- n: 2
+  text: |-
+    „Sgullimbrate“ – vzácné slovo, patrně od „sghimbescio, sghembo“ (křivý, šikmý); míněny hradby se zalomenými úseky, odkud lze zasáhnout útočníka z boku. Podle Vegetia (Epitoma rei militaris IV, 2), který žádá hradby „sinuosis anfractibus“.
+- n: 3
+  text: |-
+    Čtvercové hradby Babylonu popisuje Hérodotos (I, 178). „Incette“ chápu jako „začaté“ (lat. incepta); „anchoi“ = dnes (lat. hodie).
+- n: 4
+  text: |-
+    „Distrette“ zde ve smyslu „dirette“, přímé: Vegetius (IV, 2) píše, že staří nevedli hradby rovně, aby nebyly vydány ranám beranidel („ne ad ictus arietum esset expositus“), a věže stavěli v nárožích.
+- n: 5
+  text: |-
+    „Ne canton soi“ = v jejich nárožích, tj. v rozích hradeb (Vegetius IV, 2).
+- n: 6
+  text: |-
+    „Slepá válka“ (cieco Marte) – podzemní boj minami a protiminami; vodní příkop podkopání zabraňuje (Vegetius IV, 5).

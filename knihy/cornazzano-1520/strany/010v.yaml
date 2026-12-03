@@ -1,0 +1,88 @@
+id: 010v
+list: '10'
+strana: verso
+sken: 24
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Che se da i corpi in armi hauer tal uanto
+    Si douea Roma, non potrai monstrare
+    In cielo alchun de suoi che fusse santo
+  cs: |-
+    Neboť kdyby Řím měl takovou slávu ve zbrani odvozovat od tělesné síly, nemohl bys na nebi ukázat nikoho z jeho [mužů], kdo by byl svatý.[^1]
+- typ: odstavec
+  de: |-
+    Chi non sa che di numer non fu pare
+    Roma con galli, anzi fur differenti
+    Tanto quanto è da piccol fiume al mare
+  cs: |-
+    Kdo neví, že se Řím počtem Galům nevyrovnal, ba že se od sebe lišili tolik jako malá řeka od moře?
+- typ: odstavec
+  de: |-
+    Gli spagnuoli di noi son piu possenti,
+    Piu formosi todeschi di natura,
+    Li afri piu cauti è piu i greci prudenti.
+  cs: |-
+    Španělé jsou silnější než my, Němci jsou od přírody urostlejší, Afričané lstivější a Řekové moudřejší.[^2]
+- typ: odstavec
+  de: |-
+    Pur i roman col studio e con la cura
+    Del soldo uinser tutti, che ogni dextra
+    A far larte sua propria è piu sicura,
+    Quando con exercitio samaestra.
+  cs: |-
+    Přece však Římané přemohli všechny pílí a péčí o vojenskou službu {soldo}, neboť každá pravice si je ve svém vlastním umění jistější, když se v něm cvikem vyškolí.
+- typ: nadpis
+  uroven: 2
+  de: CAPITOLO. III.
+  cs: Kapitola třetí.[^3]
+- typ: odstavec
+  de: |-
+    DI prato in prato uo coliendo fiori
+    Per tesser sopra lelmo una ghirlanda
+    A chi sol parmi che questa arte honori.
+  cs: |-
+    Z louky na louku chodím a trhám květy, abych upletl věnec na přilbu {elmo} tomu, kdo jediný, jak se mi zdá, toto umění ctí.
+- typ: odstavec
+  de: |-
+    Farammi hor forse alchun una dimanda
+    Qual fia questarte, che da i buon Romani
+    Come da fonte suo par che si spanda.
+  cs: |-
+    Snad se mě teď někdo otáže, jaké je to umění, které se, jak se zdá, rozlévá od dobrých Římanů jako ze svého pramene.
+- typ: odstavec
+  de: |-
+    Questa arte in prima altutto tien lontani
+    Pur gli studianti di tal disciplina,
+    Dalle spurche lasciuie e piacer uani.
+  cs: |-
+    Toto umění především zcela vzdaluje ty, kdo se této kázni učí, od špinavých chlípností a marných rozkoší.
+- typ: odstavec
+  de: |-
+    Pero che can nutrito alla cucina
+    Se fusse ben dun gran chacciator nato
+    Lassato in preda mai non indiuina.
+  cs: |-
+    Neboť pes vychovaný v kuchyni, i kdyby pocházel od velikého lovce, když ho pustí na zvěř, ji nikdy nevyslídí.
+- typ: odstavec
+  de: |-
+    Dunque i giouani sempre in campo ò in prato
+    erano, in giostra, in corso, in trar di dardi
+    O qualche peso à pie portar armato.
+  cs: |-
+    Mladí muži proto byli stále na poli nebo na louce, při klání, v běhu, při vrhání oštěpů {dardi} nebo při nošení nějakého břemene pěšky v plné zbroji.[^4]
+poznamky:
+- n: 1
+  text: |-
+    Smysl místa je nejistý; navazuje na předchozí tercínu o hvězdách a zdatnosti: kdyby Řím vděčil za svou válečnou slávu jen tělům (síle, počtu), nebyl by žádný Říman „svatý na nebi“, tj. nedosáhl by nesmrtelné slávy, kterou dává jen zdatnost. Následující tercíny parafrázují Vegetia (I, 1).
+- n: 2
+  text: |-
+    Vegetius, Epitoma rei militaris I, 1: Římané přemohli množství Galů, velikost Germánů, sílu Hispánců, lsti a bohatství Afričanů a moudrost Řeků jen výběrem branců, znalostí vojenské kázně a cvikem.
+- n: 3
+  text: |-
+    V obsahu (Tabula): „el modo nel quale se exercitauano li nuoui soldati di Roma“ – způsob, jakým se cvičili noví vojáci v Římě.
+- n: 4
+  text: |-
+    Římská mládež se cvičila na Martově poli (Campus Martius) u Tibery (Vegetius I, 10–11; I, 19 o nošení břemen). „Dunq;“ v tisku = Dunque.

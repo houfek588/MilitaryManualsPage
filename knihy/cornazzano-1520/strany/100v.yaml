@@ -1,0 +1,80 @@
+id: 100v
+list: '100'
+strana: verso
+sken: 201
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Bene è in ogni atto tuo tentar la copia
+    Distrame, biade, & maximo consilio.
+    E lhoste se tu poi trarlo ad inopia.
+  cs: |-
+    Je dobré při každém svém počínání usilovat o hojnost slámy a obilí, a největší rada je přivést nepřítele {hoste}, můžeš-li, k nouzi.
+- typ: odstavec
+  de: |-
+    Vince chi assedia altrui senza periglio
+    Et chi el proprio campo assediar lassa
+    Se stesso rompe e poi fugge in exiglio.
+  cs: |-
+    Kdo obléhá jiného, vítězí bez nebezpečí; a kdo nechá obléhat vlastní ležení {campo}, sám sebe zničí a pak prchá do vyhnanství.
+- typ: odstavec
+  de: |-
+    Lordine adunque in cotal forma passa
+    Inanzi che alla guerra si dia initio
+    De uittuagle insieme habbi la massa.
+  cs: |-
+    Pořádek tedy jde takto: dříve než se dá válce počátek, měj pohromadě zásobu potravin.
+- typ: odstavec
+  de: |-
+    Proueder questo anticamente officio.
+    Era delle prouincie tributarie,
+    Et diuiso per teste era in iudicio.
+  cs: |-
+    Opatřovat to bylo za starých časů povinností poplatných provincií a úředně se to rozvrhovalo podle počtu hlav.[^1]
+- typ: odstavec
+  de: |-
+    Le guerre de moderni son disuarie,
+    Conuiene amici hauer che te le die,
+    Et le monete ui son necessarie.
+  cs: |-
+    Války současníků jsou jiné: je třeba mít přátele, kteří ti [potraviny] dodají, a jsou k tomu nutné peníze.
+- typ: odstavec
+  de: |-
+    Assicurar come ho detto le uie,
+    Di scorte, e di presidij, ne castelli,
+    Oue terre non son far le bastie.
+  cs: |-
+    [Je třeba,] jak jsem řekl, zabezpečit cesty doprovody {scorte} a posádkami v hradech {castelli}, a kde nejsou města, postavit pevnůstky {bastie}.
+- typ: odstavec
+  de: |-
+    Et in tal parti usanza è tener quelli
+    Che son men prompti e dotti alla battaglia
+    Con buon schiopetti e balestre con elli.
+  cs: |-
+    A na takových místech je zvykem držet ty, kdo jsou k bitvě méně pohotoví a zkušení, a s nimi dobré ručnice {schiopetti} a kuše {balestre}.
+- typ: odstavec
+  de: |-
+    Torre ancho el modo della uittuaglia,
+    Conuienti al tuo nimico in quanto puoi,
+    Pan, uin, sale, aqua, legne, e strame, e paglia.
+  cs: |-
+    Také musíš svému nepříteli, nakolik můžeš, odejmout možnost [opatřit si] potraviny: chléb, víno, sůl, vodu, dříví, píci i slámu.
+- typ: odstavec
+  de: |-
+    Ognun saita con gli ferri suoi
+    Dice el prouerbio, pero che souente
+    Stretto sei piu, di quel che pensi ò uuoi.
+  cs: |-
+    Každý si pomáhá svými nástroji, říká přísloví, neboť často jsi v užších, než si myslíš nebo chceš.
+- typ: odstavec
+  de: |-
+    Spesso el nimico tuo che rode el dente
+    Di fame, con tante arte ti sta intorno,
+    Che ti prolonga lassedio, e le stente.
+  cs: |-
+    Často tvůj nepřítel, kterému hladem cvakají zuby, stojí kolem tebe s takovým uměním, že ti prodlužuje obléhání {assedio} i strádání.
+poznamky:
+- n: 1
+  text: Srov. Vegetius III, 3 – zásoby pro vojsko vybírali Římané od provincií jako daň (annona) podle soupisu obyvatel. Tisk má zkratku „adunq;“ (rozepsáno adunque) a tečku za „officio“.

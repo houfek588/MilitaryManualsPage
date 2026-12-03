@@ -1,0 +1,88 @@
+id: 180v
+list: '180'
+strana: verso
+sken: 360
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Di Catilina poi chel discoperse,
+    Fu coronato, che parea el tutto.
+  cs: |-
+    Catilinově a odhalil ji, ověnčen, a to se zdálo vrcholem všeho.[^1]
+- typ: odstavec
+  de: |-
+    Mural corona al caualier se offerse
+    Qual prima montaua il mur, ne la nauale
+    O castrense da queste eran diuerse.
+  cs: |-
+    Hradební věnec se uděloval válečníkovi {caualier}, který první vystoupil na hradbu {mur}; a věnec lodní či táborový se od něho [v tom] nelišily.[^2]
+- typ: odstavec
+  de: |-
+    Ciascuna pregio al primo era pur quale
+    Cesar, Mario, Tito, ogni primiero
+    Meritoro altramente à la regale.
+  cs: |-
+    Každý z nich byl cenou pro prvního; avšak takoví jako Caesar, Marius či Titus, každý z předních, si jinak zasloužili [věnec] královský.[^3]
+- typ: odstavec
+  de: |-
+    Mario nel marte cymbrico si fiero
+    Di certe compagnie da Camerino,
+    Che sopra gli altri benissimo fero.
+  cs: |-
+    Marius v tak krutém kimberském boji z jistých oddílů z Camerina, které si nade všechny ostatní vedly výtečně,
+- typ: odstavec
+  de: |-
+    Creo di Roma ogni buon cittadino,
+    Ripreso essendo poi che gli statuti
+    Nol comportaua dalcun pelegrino.
+  cs: |-
+    učinil každého udatného římským občanem; a když mu pak bylo vytýkáno, že zákony to u žádného cizince nedovolují,
+- typ: odstavec
+  de: |-
+    Gli scritti rispose ei non gli ho ueduti
+    Chel strepito de le arme el suono extinse
+    Io come duce guardo à le uirtute.
+  cs: |-
+    odpověděl: „Psané [zákony] jsem neviděl, protože třesk zbraní přehlušil jejich hlas; já jako vojevůdce {duce} hledím na udatnost.“[^4]
+- typ: odstavec
+  de: |-
+    Di torque aurate à Hierusalem cinse
+    Tito el collo à ciascun che ben facesse
+    Credendol sempre, & con questa arte el uinse.
+  cs: |-
+    Titus u Jeruzaléma ovinul zlatými náhrdelníky krk každému, kdo si dobře počínal, a vždy se na to spoléhal; tímto uměním [město] přemohl.[^5]
+- typ: odstavec
+  de: |-
+    Cesar questor, & soprastanti messe
+    In sue battaglie, & per relatione
+    Par che ciascun de suoi riconoscesse.
+  cs: |-
+    Caesar ustanovil ve svých bitvách {battaglie} kvestory a dozorce a podle jejich zpráv, jak se zdá, odměňoval každého ze svých [lidí].
+- typ: odstavec
+  de: |-
+    In guerre in pace à ognun uarie ragione
+    A nostri di per contracambio fansi
+    Caualier, Conti, & capi di squadrone.
+  cs: |-
+    Ve válkách i v míru se za našich dnů z různých důvodů každý na oplátku [za zásluhy] stává rytířem {Caualier}, hrabětem nebo velitelem šiku {squadrone}.
+- typ: odstavec
+  de: |-
+    Cosi gli antichi anchor seguendo uansi,
+    Et come le uirtute ancho i defetti
+    Albora & hoggi al suo merito transi
+  cs: |-
+    Tak se stále jde ve stopách starých; a jako ctnosti, tak i nedostatky dostávaly tehdy i dnes svou zaslouženou odplatu.
+poznamky:
+- n: 1
+  text: Marcus Tullius Cicero byl po odhalení Catilinova spiknutí (63 př. n. l.) na návrh Q. Catula nazván otcem vlasti a podle Gellia (5, 6, 15) mu byl nabídnut občanský věnec.
+- n: 2
+  text: Corona muralis (hradební věnec) pro prvního na hradbách dobývaného města, corona navalis (lodní) pro prvního na palubě nepřátelské lodi, corona castrensis (vallaris, táborová) pro prvního na valu nepřátelského ležení (Gellius 5, 6).
+- n: 3
+  text: 'Nejasné místo: „pur quale / Cesar, Mario, Tito, ogni primiero / Meritoro altramente à la regale“ – chápu jako „ale ti první mezi muži jako Caesar, Marius, Titus si zasloužili spíše [čest] královskou“.'
+- n: 4
+  text: Marius udělil po vítězství nad Kimbry (101 př. n. l.) občanství tisícovce mužů z Camerina a na výtku odpověděl, že pro hřmot zbraní neslyšel zákony (Plútarchos, Marius 28; Valerius Maximus 5, 2, 8).
+- n: 5
+  text: Titus po dobytí Jeruzaléma (70) slavnostně vyznamenal vojáky zlatými korunami, náhrdelníky a jinými dary (Iosephus Flavius, Válka židovská 7, 1, 3). „Credendol sempre“ – výklad nejistý.

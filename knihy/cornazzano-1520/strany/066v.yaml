@@ -1,0 +1,95 @@
+id: 066v
+list: '66'
+strana: verso
+sken: 133
+sken_jinde:
+  obrazek: |-
+    https://iiif.archive.org/iiif/bub_gb_4pKseZU5cbMC%24132/full/{sirka},/0/default.jpg
+  strana: https://archive.org/details/bub_gb_4pKseZU5cbMC/page/n132/mode/1up
+  popis: druhý exemplář BNCR, sken 132
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Ad exempio di cio porton gli antichi
+    Minotauro in stendardo in laberinto
+    Con le uie tortuose & calli oblichi,
+  cs: |-
+    Na doklad toho nosili staří na standartě {stendardo} Mínótaura v labyrintu s klikatými cestami a křivolakými stezkami,[^1]
+- typ: odstavec
+  de: |-
+    Che cosi deue el duce in petto cinto
+    Hauer el suo secreto, e par che sia
+    Per soa fragilita chi il dice uinto.
+  cs: |-
+    neboť tak má mít vojevůdce {duce} své tajemství uzavřené v hrudi; a zdá se, že kdo je vysloví, toho přemohla vlastní slabost.
+- typ: odstavec
+  de: |-
+    Metello in Spagna da la compagnia
+    Interrogato chel sequente giorno
+    Contra el rebel deliberato hauia.
+  cs: |-
+    Metellus, když se ho v Hispánii družina tázala, co proti vzbouřenci na příští den rozhodl,
+- typ: odstavec
+  de: |-
+    Rispose à tutti (e fu tacito scorno)
+    Se questa ueste el mio pensier sapesse,
+    I marderei gli panni cho dintorno.
+  cs: |-
+    odpověděl všem (a bylo to mlčky dané pokárání): „Kdyby tento šat znal mou myšlenku, spálil bych šaty, které mám na sobě.“[^2]
+- typ: odstavec
+  de: |-
+    Crasso richiesto anchor quando el mouesse
+    Campo, disse à quel tal se hauea paura
+    Che la trombetta à tempo non sentesse.
+  cs: |-
+    Když se Crassa také kdosi ptal, kdy pohne ležením {Campo}, zeptal se ho, zda se bojí, že trubku neuslyší včas.[^3]
+- typ: odstavec
+  de: |-
+    Catone in Spagna à la gente periura
+    Volendo occorrer che non rebellasse
+    Di sua man propria lui fece scrittura.
+  cs: |-
+    Cato v Hispánii, chtěje předejít tomu, aby se křivopřísežný lid vzbouřil, napsal vlastní rukou listy,
+- typ: odstavec
+  de: |-
+    E per chel spatio non gli inanimasse,
+    In un medesimo di lettere à tutte
+    Mando, chognuna le nure spianasse.
+  cs: |-
+    a aby jim prodlení nedodalo odvahy, poslal je všem [obcím] v jediném dni, aby každá srovnala své hradby[^4] se zemí.
+- typ: odstavec
+  de: |-
+    Nessuna non credea cha simil frutte
+    Fosse inuitata laltra, onde obediro
+    Tutte in un di, temendo esser destrutte.
+  cs: |-
+    Žádná nevěřila, že k takovému ovoci byla pozvána i ta druhá, a proto všechny v jediném dni uposlechly ze strachu, že budou zničeny.[^5]
+- typ: odstavec
+  de: |-
+    Fu tenuto el consiglio occulto e miro,
+    Che se pur da una desse egliera inteso,
+    El conspirar potea dargli sospiro.
+  cs: |-
+    Ten úmysl byl držen v tajnosti a byl podivuhodný, neboť kdyby ho byla prohlédla byť jen jedna z nich, mohlo mu jejich spiknutí přidělat starosti.
+- typ: odstavec
+  de: |-
+    Questo, proprio Caton per esser reso
+    Chiar del consiglio hostil mando un squadrone
+    A cauar un de lor campo di peso.
+  cs: |-
+    Tentýž Cato, aby se dozvěděl o úmyslech nepřítele, poslal oddíl, aby jednoho z nich vytáhl z jejich ležení živého a celého.[^6]
+poznamky:
+- n: 1
+  text: Strana v hlavním exempláři chybí; text podle druhého exempláře vydání 1520 v téže knihovně (BNCR, Internet Archive bub_gb_4pKseZU5cbMC, sken 132). Rým tercín na předchozí i následující stranu navazuje. – Mínótaurus na standartách legií měl podle Vegetia (3, 6) připomínat, že úmysl vojevůdce má být skryt jako Mínótaurus v nejtajnějším nitru labyrintu.
+- n: 2
+  text: Quintus Caecilius Metellus Pius ve válce proti Sertoriovi v Hispánii (Frontinus, Strategemata 1, 1, 12).
+- n: 3
+  text: Marcus Licinius Crassus (Frontinus 1, 1, 13).
+- n: 4
+  text: Tisk „le nure“ – tisková chyba za „le mure“ (hradby).
+- n: 5
+  text: Marcus Porcius Cato starší v Hispánii (195 př. n. l.) poslal všem obcím zapečetěné listy, které měly být otevřeny téhož dne, s rozkazem zbořit hradby; každá se domnívala, že rozkaz dostala jen ona, a uposlechla (Frontinus 1, 1, 1; Livius 34, 17).
+- n: 6
+  text: Squadrone – zde oddíl vyslaný na výpad, ne šik. Cato podle Frontina (1, 2, 5) poslal tři sta vojáků, aby zajali nepřítele, a zajatce pak mučením přiměl vyzradit plány. Di peso – „celého, vcelku“, tj. živého.

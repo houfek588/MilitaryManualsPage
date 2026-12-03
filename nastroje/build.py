@@ -539,6 +539,9 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
         pages.append(dict(id=pid, list=d.get('list'), strana=d.get('strana'), sken=d.get('sken'),
                           stav=d.get('stav'), od=od, do=len(blocks),
                           pozn={str(n['n']): n['text'] for n in d.get('poznamky') or []}))
+        if d.get('sken_jinde'):  # strana chybí v hlavním skenu – náhled z jiného exempláře / vydání
+            sj = d['sken_jinde']
+            pages[-1]['sj'] = dict(obrazek=sj.get('obrazek'), strana=sj.get('strana'), popis=sj.get('popis'))
         if d.get('overeno_clovekem'):  # ruční kontrola člověkem
             pages[-1]['ov'] = dict(datum=str(d.get('overeno_datum') or ''), kdo=d.get('overeno_kdo') or '')
     for i in stack:
