@@ -1,0 +1,63 @@
+id: 011v
+list: '11'
+strana: verso
+sken: 234
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    gleich sein müssen / daraus dann volgt / das die sechs winckel / der beiden Triangel der vierungen / den 4 winckel solcher vierung gleich sind / als der winckel ABD des Triangels ABD / zu dem winckel genomen mit DBC im Triangel DBC verzeichnet / vergleichen sie sich beide gantz vnd gar dem winckel ABC / der vierung / deßgleichen die anderen beide / welche sich schliessen bey D / vergleichen sich dem gantzen winckel ADC gemelter vierung / vnd die anderen beide A vnd C sind eben dieselbigen winckel der vierung / daraus dann vnser fürhaben erwisen wirdt.
+  cs: |-
+    musí rovnat. Z toho pak plyne, že šest úhlů obou trojúhelníků čtyřúhelníku se rovná čtyřem úhlům tohoto čtyřúhelníku: úhel ABD trojúhelníku ABD spolu s úhlem označeným DBC v trojúhelníku DBC se oba dohromady zcela rovnají úhlu ABC čtyřúhelníku; stejně tak se ostatní dva, které se stýkají u D, rovnají celému úhlu ADC řečeného čtyřúhelníku; a zbývající dva, A a C, jsou právě tytéž úhly čtyřúhelníku. Tím je náš záměr dokázán.[^1]
+- typ: nadpis
+  uroven: 3
+  de: Die ander proposition oder auffgab.
+  cs: Druhá věta čili úloha.
+- typ: odstavec
+  de: |-
+    SO vom Centro eins Zirckelkreiß zwo linien gezogen werden / biß auff den kreiß / oder Circumferentz / solches Circkels / wirdt die gantz Circumferentz / in solcher proportion stehen / gegen dem Zirckelbogen / zwischen den beiden linien eingeschlossen / wie sich vier gerechte winckel halten gegen dem winckel / welchen die beiden linien beim Centro schliessen.
+  cs: |-
+    Vedou-li se ze středu kruhu {Zirckelkreiß} dvě čáry až k obvodu tohoto kruhu, bude celý obvod v takové proporci {proportion} k oblouku sevřenému mezi oběma čarami, v jaké jsou čtyři pravé úhly k úhlu, který obě čáry svírají ve středu.
+- typ: odstavec
+  de: |-
+    ZVm exempel setzen wir den Circkelkreiß ABC / vnd desselbigen Centrum oder mittelpuncten D / von welchem Centro zwo linien gezogen werden / DA / vnd DB / so sprich ich das die gantze Circumferentz oder vmbkreiß / solches Circkels / in solcher proportion stande gegen dem Circkelbogen AB / von beiden linien eingeschlossen / wie sich vier gerechte winckel gegen dem winckel ADB halten. Dann der vorgesetzten linien eine erstrecke biß auff die Circumferentz / die sich AD biß zu E erstreckt / so wirdt (nach außweisung der letzten proposition des sechsten buchs Euclidis) der bogen EB gegen dem bogen BA in gleicher proportion stehen / wie der winckel EDB sich gegen dem winckel BDA haltet / (nach außweisung der 18 proposition des fünfften buchs Euclidis) das zusamen gethon theil gemelter beider Circkelbogen EB vnd AB (das ist der gantz Circkelbogen EBA) gegen dem Circkelbogen BA sich gleicher gestalt halten / wie das zusamen genomen theil / beider winckel EDB vnd BDA sich haltet gegen dem winckel BDA.
+  cs: |-
+    Jako příklad klademe kruh ABC a jeho střed čili středový bod D, z něhož se vedou dvě čáry, DA a DB. Pravím tedy, že celý obvod čili okruh tohoto kruhu je v takové proporci k oblouku AB sevřenému oběma čarami, v jaké jsou čtyři pravé úhly k úhlu ADB. Neboť prodlouží-li se jedna z řečených čar až k obvodu, totiž AD až k E, bude (podle poslední věty šesté knihy Eukleidovy) oblouk EB k oblouku BA ve stejné proporci, v jaké je úhel EDB k úhlu BDA; [a proto] (podle 18. věty páté knihy Eukleidovy) bude součet obou řečených oblouků EB a AB (to jest celý oblouk EBA) k oblouku BA ve stejném poměru jako součet obou úhlů EDB a BDA k úhlu BDA.[^2]
+- typ: odstavec
+  de: |-
+    Dieweil nun der Circkelbogen / EBA / der halbe theil ist der Circumferentz oder kreiß / des gantzen Zirckels / vnd das zusamen genomen theil / beider winckel / EDB vnd BDA (nach außweisung der 14 proposition des ersten buchs Euclidis) gleich ist zweyen gerechten wincklen / volgt das in gleicher gestalt / wie sich haltet der halb theil des Circkelkreiß / gegen gemeltem Circkelbogen BA haltet / das sich eben in solcher gestalt vnnd proportion die zwen gerechten winckel gegen dem winckel BDA halten werden.
+  cs: |-
+    Protože tedy oblouk EBA je polovinou obvodu čili okruhu celého kruhu a součet obou úhlů EDB a BDA se (podle 14. věty první knihy Eukleidovy)[^3] rovná dvěma pravým úhlům, plyne z toho, že v jakém poměru je polovina kruhu k řečenému oblouku BA, v právě takovém poměru a proporci budou i dva pravé úhly k úhlu BDA.
+- typ: obrazek
+  soubor: drevorez-234.jpg
+  popis: |-
+    Geometrický nákres: kruh se středem D; na obvodu body B (nahoře), A (vpravo), C (dole) a E (vlevo). Ze středu vede poloměr DB a průměr AE (poloměr DA prodloužený přes střed až k E). Úhel ADB ve středu přísluší oblouku AB, úhel EDB oblouku EB.
+- typ: odstavec
+  de: |-
+    Dieweil aber nun die gantz Circumferentz des Circkelkreiß / gegen seinem halben theil (das ist gegen dem Circkelbogen EBA) sich haltet / wie vier gerechte winckel gegen zweyen gerechten winckel sich halten. So wirdt (nach außweisung der 22 proposition des 5 buchs Euclidis) in solcher gestalt / wie sich die gantz Circumferentz / gemeldts Circkelkreis / gegen dem Circkelbogen AB haltet / sich auch vier gerechte winckel halten werden / gegen dem winckel BDA / welches vnser fürhaben erwisen ist.
+  cs: |-
+    Protože je však celý obvod kruhu ke své polovině (to jest k oblouku EBA) v takovém poměru jako čtyři pravé úhly ke dvěma pravým úhlům, budou (podle 22. věty páté knihy Eukleidovy)[^4] čtyři pravé úhly k úhlu BDA v takovém poměru, v jakém je celý obvod řečeného kruhu k oblouku AB. Tím je náš záměr dokázán.
+- typ: nadpis
+  uroven: 3
+  de: Die dritt proposition oder auffgab.
+  cs: Třetí věta čili úloha.
+- typ: odstavec
+  de: |-
+    WAnn zwo linien in einen winckel zusamen gestossen / ein Zirckelkreiß begriffen / vnd solcher linien eine / erstreckt wurde an dem ort / da sie sich in winckel schliessen / wirdt die gantz Circumferentz des Zirckelkreiß / in solcher proportion stehen / gegen dem Circkelbogen / den sie in sich
+  cs: |-
+    Když dvě čáry sbíhající se v úhel zachytí kruh a jedna z těchto čar se prodlouží v místě, kde se stýkají v úhel, bude celý obvod kruhu v takové proporci k oblouku, který v sobě
+poznamky:
+- n: 1
+  text: |-
+    V tisku „als de winckel A I D“ (poškozené písmo); podle smyslu a nákresu na předchozí straně čteno „der winckel ABD“. Úhly „A und C“ jsou úhly čtyřúhelníku u vrcholů A a C, které úhlopříčka BD nedělí.
+- n: 2
+  text: |-
+    Eukleidés, Základy VI, 33 (poslední věta šesté knihy): ve stejných kruzích jsou středové úhly v poměru oblouků, na nichž stojí; V, 18: skládání poměrů (componendo). Závorky jsou v tisku sázeny nepřesně („Euclidis ( der bogen … haltet / ( nach …“); v přepisu upraveny podle smyslu.
+- n: 3
+  text: |-
+    Ve skutečnosti jde o Eukleidovu větu I, 13 (úhly, které přímka svírá s jinou přímkou, na níž stojí, dávají dohromady dva pravé úhly); I, 14 je věta k ní obrácená. Ponecháno podle tisku.
+- n: 4
+  text: |-
+    Eukleidés, Základy V, 22: věta o rovnosti poměrů „ex aequali“ (z rovného). Celá tato pomocná geometrická věta pochází z druhé knihy Tartagliovy Nova scientia (1537).

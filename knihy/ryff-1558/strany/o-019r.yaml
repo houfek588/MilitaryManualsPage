@@ -1,0 +1,39 @@
+id: o-019r
+list: '19'
+strana: recto
+sken: 345
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    die inn jrer verbindung einander wol ergreiffen / vnnd vberlegen mögen / gibt ein vest / starck / vnnd gut Gemeur / welches Gemeur auch nit also dick sein darff / als die andern Mauren / so von den kleinen Steinen gemacht werden.
+  cs: |-
+    které se ve vazbě navzájem dobře zachytí a překryjí, vznikne pevné, silné a dobré zdivo; takové zdivo také nemusí být tak tlusté jako jiné zdi, které se dělají z malých kamenů.
+- typ: odstavec
+  de: |-
+    So findet man Stein / die brechen gemeinglichen in Steingruben / der Sandstein / die sindt gar nahe geuiert / aber solche müssen mancherley versetzet werden / Dann wo sie zu nahendt zusammen gelegt werden / kommen die fügen alle auff einander / vnnd mögen sich nicht verbinden / oder vberlegen / darumb solche Gemeur kein stercke haben mögen.
+  cs: |-
+    Nacházejí se také kameny, které se obvykle lámou v lomech – pískovec –, jsou skoro čtyřhranné; ty se však musejí klást rozmanitě střídavě. Kladou-li se totiž příliš těsně k sobě [ve stejném řádu], přijdou všechny spáry nad sebe a kameny se nemohou provázat ani překrýt, takže takové zdivo nemůže mít žádnou pevnost.
+- typ: odstavec
+  de: |-
+    Doch ist dieses orts mit vnsers fürnemens / weiter zu handlen / oder beschreiben / was zum Maurwerck von nöten / dann dasselbig vom Vitruuio fast fleissig vnd eigentlichen / an vielen orten / seiner zehen Bücher der Architectur / gehandlet wirt / so haben wir auch solche meinung Vitruuij / auffs aller eigentlichst vnnd verstendlichst / in vnseren Commentarien darüber / außgelegt vnd erkleret / vnnd gentzlichen auff vnseren yetzigen brauch / mancherley Gebew geordnet vnd verwendet. Damit du aber zu einem augenscheinlichen Exempel / solcher mancherley vnterschiedlicher manieren der groben Gebew diese vnsere meinung erlernen vnnd mercken mögest / haben wir dir allein mancherley art der Gemeur / so dir zu solchen fürgesetzten Gebewen / dienstlichen sein mögen / volgendts auffreissen wöllen / doch on allen weiteren bericht / damit du solches an oberzelten orten selbst suchen vnd lesen / vnd dein fürnemen ersettigen mögest / dann ob solchs gleichwol dises orts gantz füglich / vnd zum theil auch notwendig eingefürt werden möchte / haben wir es doch vmb kurtze willen / zum teyl vnterlassen / vnd auch fürnemlichen der vrsachen halb / das wir von einer sachen / nicht an viel orten gegedencken vberflüssigklichen zu handlen / darumb du dich dieses orts volgender Figuren / allein als zu kurtzem bericht / augenscheinlicher Exempel / gebrauchen solt / vnd was dir weiter darinn zu wissen von nöten / beim Vitruuio selbst ersuchen magst.
+  cs: |-
+    Na tomto místě však není naším záměrem[^1] dále jednat či popisovat, co je ke zdivu zapotřebí, neboť o tom velmi pilně a přesně jedná Vitruvius na mnoha místech svých deseti knih o architektuře; i my jsme toto Vitruviovo mínění co nejpřesněji a nejsrozumitelněji vyložili a vysvětlili ve svých komentářích k nim a rozmanité stavby jsme zcela uspořádali a uplatnili podle našeho nynějšího obyčeje. Abys však tento náš názor mohl poznat a zapamatovat si na názorném příkladu takových rozmanitých rozdílných způsobů hrubých staveb, chtěli jsme ti dále narýsovat jen rozmanité druhy zdiva, které ti mohou posloužit k takovým zamýšleným stavbám, avšak bez jakéhokoli dalšího výkladu, abys to sám vyhledal a přečetl na výše uvedených místech a učinil tak svému záměru zadost. Ačkoli by se to totiž na tomto místě dalo uvést zcela vhodně a zčásti i nutně, vynechali jsme to přece zčásti pro stručnost, a především také z té příčiny, že nechceme o jedné věci zbytečně jednat na mnoha místech. Proto máš na tomto místě užívat následujících vyobrazení jen jako krátkého poučení a názorných příkladů, a co ti v tom je dále potřeba vědět, můžeš vyhledat u samého Vitruvia.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Volgen etliche Augenscheinliche Exempel / vnnd Figuren / mancherley art / vnnd manier / starcker / vester / rauher / vnd grober Gebew / wie solche zu den Stadtmauren / Walhen / Schütten / Pasteyen / Bollwercken / Fütterung der Gräben / gebraucht werden mögen / nach der leer vnd vnterweisung Vitruuij / vnd jetziger erfarner Bawmeister.
+  cs: |-
+    Následují některé názorné příklady a vyobrazení rozmanitých druhů a způsobů silných, pevných, drsných a hrubých staveb, jak se mohou užívat k městským hradbám, valům {Walhen}, náspům {Schütten}, baštám {Pasteyen}, bolverkům {Bollwercken}[^2] a k obkládání příkopů {Gräben}, podle učení a návodu Vitruvia a dnešních zkušených stavitelů[^3]
+poznamky:
+- n: 1
+  text: |-
+    V tisku „mit vnsers fürnemens“ – zřejmě tisková chyba za „nit“; přeloženo podle smyslu.
+- n: 2
+  text: |-
+    Pastey i Bollwerck glosář sjednocuje pod „bašta“; kde stojí ve výčtu vedle sebe, rozlišuje se „bašty – bolverky“ jako na [[o-001r|listu I r]].
+- n: 3
+  text: |-
+    Následující dřevořezy (listy XIX v–XXI v) jsou převzaty z Ryffova komentovaného Vitruvia (Vitruvius Teutsch, 1548), kde ilustrují Vitruviův výklad o druzích zdiva (II, 8), o základech a opěrných zdech (III, 4; VI, 8) a o hradbách (I, 5).

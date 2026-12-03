@@ -1,0 +1,42 @@
+id: 048v
+list: '48'
+strana: verso
+sken: 308
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Augenscheinliche auffreisung des künstlichen Visierstabs zum grossen Geschütz / das gewicht vnd grösse der Kuglen zu findn / eins yeden Rors.
+  cs: |-
+    Názorné vyobrazení důmyslné kalibrové měrky {Visierstabs} pro velká děla {Geschütz}, jíž se najde váha a velikost koulí {Kuglen} každé hlavně {Rors}.[^1]
+- typ: nadpis
+  uroven: 3
+  de: Wie man disen künstlichen Visierstab verstehen sol.
+  cs: Jak se má této důmyslné kalibrové měrce rozumět.
+- typ: odstavec
+  de: |-
+    DJsen Visierstab soltu also versteen / die erst seit / in 12 teil vnd jeder 12 teil wider in 4 theil abgeteilet / ist die lenge des Nürnbergischen stadt schuchs / in Zol vnd Minuten vnterschieden. Die ander seyten nechst diser / von 5 pfund auff 1000 lb. begreifft die Diameter der pleyen kugel. Die drit seiten / von 5 pfunden zu 40 pfunden / begreifft die Diameter der steinen kuglen. Die eusserste vierdt seiten / von 5 pfunden zu 100 pfunden / begreifft die Diameter / der eysen kugel / vnd sind die zalen aller Diameter / ye von 5 pfunden zu 5 pfunden allein verzeichnet worden / von enge wegen des spaciums.
+  cs: |-
+    Této kalibrové měrce rozuměj takto: první strana, rozdělená na 12 dílů a každý z těch 12 dílů znovu na 4 díly, je délka norimberské městské stopy {stadt schuchs}, rozlišená na palce {Zol} a minuty.[^2] Druhá strana vedle ní, od 5 liber {pfund} do 1000 liber,[^3] obsahuje průměry olověné koule {kugel}. Třetí strana, od 5 liber do 40 liber, obsahuje průměry kamenných koulí. Krajní, čtvrtá strana, od 5 liber do 100 liber, obsahuje průměry železné koule; čísla všech průměrů jsou přitom pro těsnost místa vyznačena jen vždy po 5 librách.
+- typ: obrazek
+  soubor: drevorez-308.jpg
+  popis: |-
+    Kalibrová měrka (Visierstab) – úzký svislý pruh při pravém okraji strany, vyobrazený ve skutečné velikosti jako čtyři souběžné stupnice vedle sebe (zleva doprava): 1. stupnice stopy s velkými čísly 1–10 (zdola nahoru), každý palec dělený čárkami na čtvrtiny; 2. stupnice olověných koulí s čísly 5–100 po pěti, dílky se směrem nahoru zhušťují; nad číslem 100 zůstává stupnice prázdná; 3. stupnice kamenných koulí s čísly 5–30 v řídkých dílcích; 4. stupnice železných koulí s čísly 5–100. Horní konce stupnic jsou přerušeny okrajem přilepeného proužku papíru či přeloženého listu, takže horní část měrky (11. a 12. palec stopy a zbytek kamenné stupnice) není na skenu vidět.
+- typ: odstavec
+  de: End des vierdten Buchs / Geometrischer Büchsenmeisterey.
+  cs: Konec čtvrté knihy Geometrického puškařství.[^4]
+poznamky:
+- n: 1
+  text: |-
+    Srov. Tartaglia, Quesiti II, 12 (list 36 v): Tartaglia připojuje jen nákres průměrů koulí (úseček) pro Iacoma di Achaia, samotnou kalibrovou měrku nevyobrazuje. Vyobrazení se stupnicemi pro olovo, kámen a železo podle norimberských měr je Ryffovo (podle měrky připisované Georgu Hartmannovi, viz [[047v|list XLVII v]]). Měrka je v tisku vyobrazena jako úzký pruh při okraji strany; nahoře na skenu je přilepený proužek papíru nebo přeložený okraj, který horní konec stupnic zakrývá.
+- n: 2
+  text: |-
+    „Minuten“ – zde čtvrtiny palce: každý z 12 palců stopy je rozdělen na 4 díly. Norimberská městská stopa měřila asi 30,4 cm, palec tedy asi 2,5 cm.
+- n: 3
+  text: |-
+    Tisk (ověřeno ve skenu) má zřetelně „1000 lb.“, olověná stupnice ve vyobrazení však končí číslem 100 (stejně jako železná); jde nejspíš o tiskovou chybu za 100. U kamenné stupnice udává text 5–40 liber, na skenu je však vidět jen 5–30 (horní konec je zakryt, viz pozn. 1).
+- n: 4
+  text: |-
+    Zde končí čtvrtá kniha a s ní dělostřelecká část díla (první část Geometrického puškařství).

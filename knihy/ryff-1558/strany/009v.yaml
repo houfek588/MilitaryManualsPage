@@ -1,0 +1,66 @@
+id: 009v
+list: '9'
+strana: verso
+sken: 230
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    EIn solchen trib / der mit gewalt geschickt / oder schuß eins gleichlich schweren Cörpers / oder Büchsenkugel / nennen wir 45. grad vber den Horizonten erhöhet / wann er sich zu anfang dermassen erstrecket / das er den geraden oder gerechten winckel / von der perpendicular lini verursacht / so pleyrecht auff den Horizonten fallet) in zwey gleiche theil abtheilet.
+  cs: |-
+    Hnaní {trib}, které se děje násilím, čili výstřel {schuß} rovnoměrně těžkého tělesa {gleichlich schweren Cörpers} nebo dělové koule {Büchsenkugel} nazýváme zvýšeným o 45 stupňů {grad} nad obzor {Horizonten}, když se na počátku táhne tak, že dělí na dvě stejné části přímý čili pravý úhel, který vytváří kolmice {perpendicular lini} dopadající olovně na obzor.[^1]
+- typ: nadpis
+  uroven: 3
+  de: Die eilfft definition.
+  cs: Jedenáctá definice.
+- typ: odstavec
+  de: |-
+    EIn solchen trib / der mit gewalt ein gleichlich schwer Corpus treibt / oder ein Büchsenkugel wirdt in einem bogen vnter dem Horizonten genennet / wann er sich zu anfang solcher massen erstreckt / das er ein scharpffen winckel gibt / vnterhalb dem Horizonten / mit dem vntersten halben Diameter. Vnd ye grösser solcher winckel ist / ye mehr solcher tryb oder schuß im bogen gehen wirdt / wann er aber ein gerechten geraden winckel gibt / wirdt solcher trib ein gerader schuß / vnter dem Horizonten genandt.
+  cs: |-
+    Hnaní, které násilím žene rovnoměrně těžké těleso nebo dělovou kouli, se nazývá [hnaním] v oblouku pod obzor, když se na počátku táhne tak, že pod obzorem svírá ostrý úhel s dolním poloměrem. A čím větší je tento úhel, tím více půjde takové hnaní čili výstřel v oblouku; svírá-li však pravý úhel, nazývá se takové hnaní výstřelem přímo dolů pod obzor.[^2]
+- typ: nadpis
+  uroven: 3
+  de: Die zwölfft definition.
+  cs: Dvanáctá definice.
+- typ: odstavec
+  de: |-
+    MAn nennet ein solchen trib / der von gewalt beschicht (oder ein schuß) zweyer gleichlicher schweren Cörper / oder Büchsenkugel / in gleicher erhöhung vber dem Horizonten / wann sie beide zu jrem anfang / sich dermassen erstrecken / das sie gleiche scharpffe winckel geben / mit dem oberen halben Diameter des Horizonten / mit dem Horizonten / sie werden auch beide schlimme schüß genandt / die im bogen geent / wann sie in solchem anfang ires tribs scharpffe winckel geben / in gleicher weite / mit dem halben Diameter vnter dem Horizonten.
+  cs: |-
+    Hnaní, které se děje násilím (čili výstřel), dvou rovnoměrně těžkých těles nebo dělových koulí se nazývá [hnaním] ve stejné elevaci {erhöhung} nad obzor, když se obě na svém počátku táhnou tak, že svírají s horním poloměrem obzoru [čili] s obzorem stejné ostré úhly. Obě se také nazývají [stejně] šikmými výstřely, které jdou v oblouku [pod obzor], když na takovém počátku svého hnaní svírají stejně velké ostré úhly s poloměrem pod obzorem.[^3]
+- typ: nadpis
+  uroven: 3
+  de: Die dreyzehendt definition.
+  cs: Třináctá definice.
+- typ: odstavec
+  de: |-
+    EIn solchen trib oder schuß / eins gleichlich schweren Cörpers / oder büchsenkugel / nennen wir pleyrichtig ob dem Horizonten / von dem anfang vnd ende solches schuß / so nach der pleyrichtigen lini gehet / das ist wann solcher gerad vbersich / oder vntersich vnter dem Horizonten geet.
+  cs: |-
+    Hnaní čili výstřel rovnoměrně těžkého tělesa nebo dělové koule nazýváme kolmým {pleyrichtig} nad obzorem, když jde od počátku do konce takového výstřelu po kolmici, to jest když jde přímo nahoru, nebo přímo dolů pod obzor.
+- typ: nadpis
+  uroven: 3
+  de: Die vierzehendt vnd letzt definition.
+  cs: Čtrnáctá a poslední definice.
+- typ: odstavec
+  de: |-
+    DIe gantz distantz des tribs / so mit gewalt beschicht / eins gleichlichen schweren Corpus / oder yedes schuß einer büchsenkugel / wirt nach dem Interuallo / oder zwischplatz ermessen / von anfang zum ende des schuß.
+  cs: |-
+    Celá vzdálenost {distantz} hnaní rovnoměrně těžkého tělesa, které se děje násilím, čili každého výstřelu dělové koule, se měří podle intervalu čili mezery od počátku do konce výstřelu.[^4]
+- typ: odstavec
+  de: |-
+    Ende der definition des andern Buchs / darin alles was hernach in volgenden propositionen / auffs kurtzest gehandelt wirdt / zu besserem verstand auß gelegt worden ist.
+  cs: |-
+    Konec definic druhé knihy, v nichž bylo pro lepší porozumění vyloženo vše, co se dále v následujících větách co nejstručněji pojednává.
+poznamky:
+- n: 1
+  text: |-
+    Tj. elevace 45° – polovina pravého úhlu mezi vodorovným poloměrem obzoru a kolmicí. V Tartagliově kvadrantu odpovídá šestému bodu z dvanácti (srov. Tartaglia, Quesiti I, dotaz 1, list 6 r a 6 v: šestý bod, dělo dostřelí nejdál při elevaci 45°). V tisku je uzavírací závorka bez otevírací; ponecháno.
+- n: 2
+  text: |-
+    „Gerader schuß vnter dem Horizonten“ – výstřel svisle dolů (např. z věže), protějšek výstřelu přímo vzhůru z 9. definice.
+- n: 3
+  text: |-
+    „Schlimm“ znamená v raně novohorní němčině „šikmý, křivý“ (srov. Tartaglia „tiri egualmente obliqui“ – stejně šikmé výstřely, tj. pod obzor). Věta je v tisku stylisticky neobratná („mit dem oberen halben Diameter des Horizonten / mit dem Horizonten“); doplňky v hranatých závorkách vystihují smysl podle odpovídajících definic druhé knihy Tartagliovy Nova scientia (1537).
+- n: 4
+  text: |-
+    Tj. dostřel se měří vzdáleností (po zemi) mezi místem výstřelu a místem dopadu. Srov. definice druhé knihy Tartagliovy Nova scientia; v Quesiti se dostřel (it. tiro) udává v krocích (passa).

@@ -1,0 +1,50 @@
+id: 008r
+list: '8'
+strana: recto
+sken: 227
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Eygentliche vnterrichtung / wie ein yedes Geschoß oder Ror / kleiner oder grösser Büchsen / auff ein gewissen schuß zurichten / vnnd die eigenschafft / natur / vnd stercke / oder nachlassen eins yeden schusses in mancherley richtung vnd ladung / auß Geometrischem grund zuersuchen.
+  cs: |-
+    Důkladné poučení, jak každou střelnou zbraň čili hlaveň {Ror} menšího i většího děla {Büchsen} zamířit na jistý výstřel {schuß} a jak z geometrického základu vyšetřit vlastnost, povahu a sílu nebo slábnutí každého výstřelu při rozličném namíření a nabíjení.[^1]
+- typ: nadpis
+  uroven: 2
+  de: Das II. Buch Geometrischer Büxenmeisterey.
+  cs: Kniha II. geometrického puškařství {Büxenmeisterey}.[^2]
+- typ: nadpis
+  uroven: 3
+  de: Die erst definiton oder Regel der außlegung.
+  cs: První definice čili pravidlo výkladu.
+- typ: odstavec
+  de: |-
+    DAs nennen wir aber ein geraden tryb / eins Cörpers / der gleichlicher schwere ist / als ein rond lod oder Büchsenkugel / wann solchs schnurschlecht / von einem ort zum andern getrieben wirdt / in gerader lini.
+  cs: |-
+    Přímým hnaním {geraden tryb} tělesa rovnoměrné tíhy, jako je okrouhlá kulka nebo dělová koule {Büchsenkugel}, nazýváme to, když je takové těleso hnáno jako po šňůře z jednoho místa na druhé v přímé čáře.
+- typ: odstavec
+  de: |-
+    ALs wo ein solcher trib / oder schuß beschehe vom puncten A / zum puncten B / nach der lenge der lini AB / wie dise figur außweiset.
+  cs: |-
+    Jako když se takové hnaní čili výstřel {schuß} děje z bodu A do bodu B po délce čáry AB, jak ukazuje tento obrazec.
+- typ: obrazek
+  soubor: drevorez-227.jpg
+  popis: |-
+    Dvě děla střílejí přímou drahou na hrad. Vlevo nahoře na skalní plošině stojí za šancovními koši velké dělo na kolové lafetě se zdobenou hlavní; obsluhují je dva muži, jeden s halapartnou, druhý s pikou či zapalovací holí, ze zápalu stoupá dým. Od ústí děla (bod A) vede vodorovná přímka k bodu B u paty hradní věže na protější skále. Níže vlevo v křoví stojí menší dělo na kolech, z něhož vede šikmo vzhůru přímka ke skále pod hradem. V pozadí údolí s vesnicí, kostelem a hradem na kopci.
+- typ: nadpis
+  uroven: 3
+  de: Die ander definition.
+  cs: Druhá definice.
+- typ: odstavec
+  de: |-
+    EIn krummer trib / oder der bogen eins schuß / wirdt genandt eins gleichlichen schweren Corpus / oder Büchsen kugel / welcher nach der krümme gehet / von einem ort zum anderen / das ist in einem bogen.
+  cs: |-
+    Zakřiveným hnaním {krummer trib} čili obloukem výstřelu {bogen eins schuß} rovnoměrně těžkého tělesa nebo dělové koule se nazývá to [hnaní], které jde po křivce z jednoho místa na druhé, to jest v oblouku.
+poznamky:
+- n: 1
+  text: |-
+    Tisk opakuje na začátku druhé knihy celý nadpis dělostřelecké části z listu 2 r (s drobnými pravopisnými rozdíly); edice jej zde proto neuvádí jako nový nadpis oddílu, ale jako odstavec.
+- n: 2
+  text: |-
+    Kniha II odpovídá druhé knize Tartagliovy Nova scientia (1537): definice a věty o přímé a zakřivené části dráhy střely a o jejich vzájemném poměru. Ryffovo „gerader trib“ / „krummer trib“ odpovídá Tartagliovu přímému a zakřivenému pohybu (it. moto retto / moto curvo; v překladu Quesiti „přímá dráha“ – retto tramite, např. dotaz I, 15, list 22 r).

@@ -1,0 +1,34 @@
+id: o-038r
+list: '38'
+strana: recto
+sken: 383
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: drevorez-383.jpg
+  popis: |-
+    Ostře zašpičatělý šik (klín) ze 100 knechtů, vysázený z figurek knechtů s píkou na rameni – trojúhelník se špicí nahoře vpravo, řady o 1, 3, 5 … 19 mužích jsou kresleny kosoúhle (šikmo), takže klín vypadá jako pravoúhlý trojúhelník; nejdelší řada (19 mužů) tvoří lomenou základnu dole a vlevo.
+- typ: odstavec
+  de: |-
+    Wo aber die zal nit quadrat ist / so werden allezeit also vil knecht vberbleiben / als viel die zal die grösser quadrat zal / in solcher summa der knecht vbertriffet / als so ich 120 knecht in ein scharpff gespitzte ordnung bringen wolt / so bleiben mir 20 knecht ausserhalb der ordnung / die das letzte glid nit erfüllen mögen / dann diese summa vbertrifft / die nechst quadratur in 20. wo aber die zal der Knecht 123 wer / so bleiben nicht mehr dann 2 Knecht vber / dann diese zal vbertrifft die gröste quadratur allein in zweyen / dann in 123 ist das gröst quadrat 21. vnd mag solches in aller summa / wie groß die zal / inn diser Regel verstanden werden.
+  cs: |-
+    Není-li však počet čtvercový, zbude vždy tolik knechtů {knecht}, o kolik ten počet převyšuje největší čtvercové číslo obsažené v takovém počtu knechtů. Kdybych například chtěl postavit 120 knechtů do ostře zašpičatělého šiku {scharpff gespitzte ordnung}, zbude mi 20 knechtů mimo šik, kteří nestačí naplnit poslední řadu {glid}, neboť tento počet převyšuje nejbližší čtverec o 20. Kdyby však knechtů bylo 123, nezbudou víc než 2 knechti, protože toto číslo převyšuje největší čtverec jen o dva; neboť ve 123 je největší čtverec 21.[^1] A tak lze tomuto pravidlu rozumět u každého počtu, ať je jakkoli velký.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Wie ein andre ordnung zu stellen / von zweyen scharpffen spitzen / gegen der ordnung eins solchen scharpffen Triangels. Das VI. Capitel.
+  cs: |-
+    Jak postavit jiný šik o dvou ostrých špicích proti šiku takového ostrého trojúhelníku. Kapitola VI.[^2]
+- typ: odstavec
+  de: |-
+    ES haben die alten erfarnen Kriegßleuth weiter auch ein andere ordnung / von zweyen scharpffen spitzen / wider ein solche ordnung ( wie erst gemelt ) eins scharpffen Triangels zu richten / vnd also dem Feindt tapffer vnter augen zu ziehen / vnnd dardurch inn die lucken / zwischen jren beiden spitzen / die ordnung gegen sie vnterstanden zu fassen / vnnd einschliessen / vnd damit dasselbig durch verstendtliche Exempel klerer werd / wöllen wir die obgesetzte summa der Kriegßknecht / wider für vnns nemen / Nemlichen die 100. die wir inn nechst fürgehendem Capitel / inn den scharpffen Spitz des Triangels / zu der Schlacht ordnung gestellet haben / inn sonderheit aber ist solches beschehen / der vrsachen halb / damit man sehe vnnd spüren möchte / wo der ein hauff / die Schlacht ordnung in ein einigen scharpffen spitz / aber der ander hauff inn ein doplen spitz richten wurde / welcher den grösten vortheil haben möchte / Darumb setzen wir erstlichen ein solche Regel / wo ich die gemelte summa der Kriegßknecht in ein Schlacht ordnung bringen wil / die zween scharpff spitzen hab / das ich erstlichen den hauffen in zwey gleiche theil / abtheilen muß / so kommen mir 50. yedes theils / von diesen beiden theilen ordne ich / von yedem theil ein spitz / nach der vnterrichtung des nechst fürgehenden Capitels / die richte ich in solcher ordnung gegen dem Feindt / wie dir diese volgende Figur
+  cs: |-
+    Staří zkušení válečníci {Kriegßleuth} uměli dále také postavit proti takovému šiku ostrého trojúhelníku (jak byl právě popsán) jiný šik o dvou ostrých špicích {scharpffen spitzen}, a tak udatně táhnout nepříteli vstříc a pokoušet se tím protivný šik zachytit a sevřít do mezery mezi oběma svými špicemi. Aby to bylo na srozumitelném příkladu jasnější, vezmeme opět výše uvedený počet válečných knechtů {Kriegßknecht}, totiž 100, které jsme v nejblíže předcházející kapitole postavili do bitevního šiku {Schlacht ordnung} v ostré špici trojúhelníku. Stalo se tak zvláště proto, aby bylo vidět a poznat, který z obou houfů by měl největší výhodu, kdyby jeden houf sestavil svůj bitevní šik do jediné ostré špice a druhý do dvojité špice. Proto nejprve stanovíme toto pravidlo: chci-li zmíněný počet válečných knechtů postavit do bitevního šiku, který má dvě ostré špice, musím nejprve houf rozdělit na dva stejné díly; vyjde mi 50 na každý díl. Z obou dílů postavím z každého jednu špici podle poučení nejblíže předcházející kapitoly a tyto [špice] obrátím v takovém šiku proti nepříteli, jak ti názorně
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „21“; správně 121 (11²), jak vyplývá ze zbytku 123 − 121 = 2 a jak má Tartaglia (Quesiti IV, 5, list 47 v). U 120 je největší čtverec 100, zbytek 20.
+- n: 2
+  text: |-
+    Srov. Tartaglia, Quesiti IV, 6 (list 47 v – 48 r) – tvar zvaný nůžky (forfice), který staří stavěli proti klínu. Ryff termín „nůžky“ nepoužívá a mluví o šiku „o dvou ostrých špicích“ (dvojité špici).

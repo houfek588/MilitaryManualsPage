@@ -1,0 +1,59 @@
+id: 004v
+list: '4'
+strana: verso
+sken: 220
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Die erst Proposition / oder auffgab des ersten Buchs.
+  cs: První věta čili úloha první knihy.[^1]
+- typ: odstavec
+  de: |-
+    EIn yedes gleichlich schwer Corpus / so es in natürlicher bewegung / ye ferner getrieben wirdt / von seinem anfang / oder sich dem end solcher bewegung nehet / ye schneller es gehet.
+  cs: |-
+    Každé rovnoměrně těžké těleso {gleichlich schwer Corpus} jde v přirozeném pohybu {natürlicher bewegung} tím rychleji, čím dále je hnáno od svého počátku čili čím více se blíží ke konci takového pohybu.
+- typ: odstavec
+  de: |-
+    ZV einem exempel (vmb bessers verstandts willen diser proposition oder auffgab) Nimme für dich drey vngleicher höhe / als A B C / in gerader lini / wie dir volgendts für augen gestellet wirdt / in einer sonderlichen figur eins Thurns. So nun von der höhe A / vngeferd für sich selber / ein gleichlich schwer Corpus herab fiele / wurd on zweiffel solchs gleichlich schwer Corpus / dieweil es kein widerstand findet / von seiner natürlichen bewegung / gar hinab / biß auff den Erdboden herab fallen / schnur schlecht / nach der lini / wie mit DEFG bezeichnet ist.
+  cs: |-
+    Jako příklad (pro lepší porozumění této větě čili úloze) si vezmi tři nestejné výšky A, B, C na přímé čáře, jak ti bude dále předvedeno na zvláštním obrazci věže. Kdyby tedy z výšky A náhodou samo od sebe spadlo rovnoměrně těžké těleso, padalo by bezpochyby svým přirozeným pohybem, protože nenachází žádný odpor, až dolů na zem, přímo jako po šňůře podle čáry, která je označena DEFG.
+- typ: odstavec
+  de: |-
+    Nu sprich ich aber / das solcher fal der gestalt beschehen wurde / das ye weiter vom ersten anfang des fals (das wir instantzien nennen) mit dem puncten D verzeichnet / oder ye neher solchs Corpus dem ende des fals nehen wurde (das ist bey dem puncten der Instantzien G) das es schneller bewegt werde. Dann dises Corpus in solcher bewegung (nach außweisung des ersten gemeinen sententz) grösseren effect / gegen seinem widerstand thun wirdt / wann solcher widerstandt bey C / oder B herauß wer / Darauß dann volgt / das solchs Corpus (nach außweisung der ersten Supposition) schneller fallen wirdt / durch das spacium EF / dann durch das spacium DE / vnd gleicher weiß / dieweil eben solchs Corpus (durch obgemeltem ersten gemeinen sententz) grösseren effect thun wirdt gegen seinem widerstand / im puncten G / dann von der höhe C / volgt darauß (durch vorgemelte supposition) das solches Corpus schneller fallen wirdt / durch das spacium FG / dann durch das spacium EF.
+  cs: |-
+    Pravím však, že takový pád by probíhal tak, že čím dále by těleso bylo od prvního počátku pádu (který nazýváme okamžikem a který je označen bodem D), čili čím více by se blížilo ke konci pádu (to jest k bodu okamžiku G), tím rychleji by se pohybovalo. Neboť toto těleso vykoná v takovém pohybu (podle první obecné zásady) proti svému odporu větší účinek, kdyby byl tento odpor u C, [než] kdyby byl výše u B. Z toho pak plyne (podle prvního předpokladu), že bude úsekem EF padat rychleji než úsekem DE. A stejně tak, protože totéž těleso (podle zmíněné první obecné zásady) vykoná proti svému odporu větší účinek v bodě G než ve výšce C, plyne z toho (podle řečeného předpokladu), že bude úsekem FG padat rychleji než úsekem EF.[^2]
+- typ: obrazek
+  soubor: drevorez-220.jpg
+  popis: |-
+    Vysoká čtyřhranná věž z kvádrů s cimbuřím na krakorcích; v průčelí jsou nad sebou tři okénka označená A (nahoře), B a C. Z horního okénka A visí koule a od ní vede svisle dolů přímka až k zemi s body D (pod koulí), E (pod okénkem B), F (pod okénkem C) a G (u paty věže na zemi) – dráha volného pádu tělesa. V pozadí vlevo strom a městská hradba s branou, vpravo další věž.
+- typ: odstavec
+  de: |-
+    Wo auch solchs Corpus tiffer herab fallen möchte / dann der punct G / also das jm das Erdrich wie der Lufft / platz geben wurde / fiele es also fort an mit stettigem zunemen / in schnelligkeyt des fals / biß herab zum Ceutro / oder mittel puncten der Welt / bey welchem Centro es stil bleiben wurde / nach der gemeinen meinung vnd sententz aller Philosophen / also das solchs Corpus ye neher es dem Centro / am aller schnellesten fallen wurde / welches dann vnser fürgenommen meinung ist.
+  cs: |-
+    A kdyby takové těleso mohlo padat hlouběji než do bodu G, totiž kdyby mu země dávala místo jako vzduch, padalo by dále s ustavičně rostoucí rychlostí pádu až dolů ke středu čili středovému bodu světa, u něhož by se podle obecného mínění a názoru všech filozofů zastavilo; takže by toto těleso padalo tím nejrychleji, čím blíže by bylo středu – a to je právě náš předsevzatý výrok.[^3]
+- typ: odstavec
+  de: |-
+    Solches mercken wir bey einem yeden / der gegen einem ding / dahin er begert / gehet / das er ye neherer zu dem selbigen kompt / ye schneller vnd freidiger dahin gehet / mit vnuerdrossenheit / Wie auch die / so lang aus gewesen / vnd wider zu jrer gewonlichen wonung kommen / ye neher sie der selbigen kommen / ye schneller sie sich auff die füß machen / vnd daruon eylen / natürlichen also getrieben / Solcher gestalt sol auch von den gleichlich schweren Cörperen verstanden werden / so yetzund zum begerten zil fallen / das ist zu dem Centro oder mittel puncten der welt / ye ferner sie vom selbigen herkomen / ye schneller sie fallen / ye mehr sie dem selbigen nehen.
+  cs: |-
+    To pozorujeme u každého, kdo jde k nějaké věci, po níž touží: čím blíže k ní přichází, tím rychleji a čileji k ní kráčí, bez únavy. Tak i ti, kdo byli dlouho z domova a vracejí se do svého obvyklého obydlí: čím blíže k němu přicházejí, tím rychleji pospíchají a spěchají dál, takto přirozeně puzeni. Stejně se to má rozumět i o rovnoměrně těžkých tělesech, která padají k žádanému cíli, to jest ke středu čili středovému bodu světa: čím z větší dálky od něho přicházejí, tím rychleji padají, čím více se k němu blíží.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Das erst Corallarium / das ist zu merem bericht ein kurtz schliessender zusatz.
+  cs: |-
+    První důsledek, to jest krátký závěrečný dodatek k hlubšímu poučení.[^4]
+poznamky:
+- n: 1
+  text: |-
+    Srov. Tartaglia, Nova scientia (1537), kniha I, věta (propositione) 1: čím dále se rovnoměrně těžké těleso v přirozeném pohybu vzdaluje od počátku, tím rychleji jde. Nova scientia v knihovně není; Tartagliovy Quesiti se na její první knihu odvolávají např. v dotazu I, 15 (list 22 r).
+- n: 2
+  text: |-
+    Pravý okraj sazby je v tomto exempláři rozmazaný (dvojitý otisk); čtení „DE“ (tisk rozmazaně „D [E]“), „Thurns“, „wie dir“ a uzavírací závorky jsou doplněny podle smyslu a podle obrazce. Ve větě „wann solcher widerstandt bey C / oder B herauß wer“ jde o srovnání odporu umístěného níže u C a výše u B; slovo „než“ je doplněno.
+- n: 3
+  text: |-
+    V tisku „Ceutro“ – převrácené písmeno, tisková chyba za „Centro“. Představa, že těžká tělesa směřují ke středu světa (totožnému se středem Země) jako ke svému přirozenému místu, je aristotelská.
+- n: 4
+  text: |-
+    „Corallarium“ (lat. corollarium) – důsledek vyplývající z dokázané věty; Ryff sám vykládá slovo jako „krátký závěrečný dodatek“. Text důsledku následuje na dalším listu.

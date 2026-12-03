@@ -94,6 +94,11 @@ hesla:
   kategorie: mista
   hledat: [aquilei]
   pozn: Římské město v severní Itálii, roku 452 zničené Attilou.
+- id: architekt
+  cs: architekt
+  kategorie: velitele
+  hledat: ['\barchitekt\w*']
+  pozn: 'Architectus – znalec stavitelství a geometrie, který stavbu navrhuje (Vitruvius I,1); u Ryffa jeden z mluvčích rozhovoru o opevňování.'
 - id: arduser
   cs: Johann Ardüser
   kategorie: osoby
@@ -945,6 +950,11 @@ hesla:
   kategorie: sluzba
   hledat: [\bhlídk, \bhlídk\w*]
   pozn: Schildwacht – stálá hlídka na pevném stanovišti.
+- id: hnani
+  cs: hnaní
+  kategorie: delostrelectvo
+  hledat: ['\bhnaní\w*']
+  pozn: 'Trib, Trieb – pohyb vrženého tělesa (Tartaglia „moto“); přirozené hnaní = volný pád, násilné hnaní = pohyb udělený vrhačem (dělem).'
 - id: hodiny
   cs: hodiny
   kategorie: mereni
@@ -1192,6 +1202,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [kalafun]
   pozn: Řecká smůla (Colophonia), tvrdá pryskyřice do ohnivých koulí a prachových tmelů.
+- id: kalibrova-merka
+  cs: kalibrová měrka
+  kategorie: delostrelectvo
+  hledat: ['\bkalibrov\w* měrk\w*']
+  pozn: 'Visierstab – dřevěná měrka se stupnicemi, podle níž puškař z průměru hlavně nebo koule určí váhu koule z železa, olova či kamene (podle G. Hartmanna).'
 - id: kamenna-koule
   cs: dělový kámen
   kategorie: delostrelectvo
@@ -1361,6 +1376,11 @@ hesla:
   kategorie: zbrane
   hledat: [\bkolečkov\w* zám\w*]
   pozn: Zámek palné zbraně, v němž ocelové kolečko křeše jiskry o pyrit.
+- id: kolmice
+  cs: kolmice
+  kategorie: mereni
+  hledat: ['\bkolmic\w*']
+  pozn: 'Perpendicular, pleyrechte lini – přímka svislá k obzoru, jak ji ukazuje olovnice.'
 - id: kolubrina
   cs: kolubrina
   kategorie: delostrelectvo
@@ -1895,6 +1915,11 @@ hesla:
   cs: merlon (zub cimbuří)
   kategorie: opevneni
   hledat: [\bmerlon\w*]
+- id: mestecko
+  cs: městečko
+  kategorie: mista
+  hledat: ['\bměstečk\w*']
+  pozn: 'Flecken – menší sídlo s trhem, často opevněné, uváděné vedle měst a zámků.'
 - id: mesto
   cs: město
   kategorie: opevneni
@@ -1956,6 +1981,11 @@ hesla:
   kategorie: velitele
   hledat: [místodržíc]
   pozn: Statthalter – v bernské správě zástupce městského či zemského úřadu (zemského fojta či šultyse).
+- id: mistr-dila
+  cs: mistr díla
+  kategorie: velitele
+  hledat: ['\bmistr\w* díla\b']
+  pozn: 'Werckmeister – vedoucí řemeslníků na stavbě, který provádí návrh architekta.'
 - id: mistr-lodniho-mostu
   cs: mistr lodního mostu
   kategorie: velitele
@@ -2233,6 +2263,11 @@ hesla:
   kategorie: pravo
   hledat: [\bobžalovan\w*]
   pozn: Strana, která se má hájit.
+- id: obzor
+  cs: obzor
+  kategorie: mereni
+  hledat: ['\bobzor\w*']
+  pozn: 'Horizont – vodorovná rovina, od níž se měří elevace hlavně a vůči níž se popisuje dráha střely.'
 - id: ochoz-valu
   cs: ochoz valu
   kategorie: opevneni
@@ -2413,6 +2448,11 @@ hesla:
   kategorie: sluzba
   hledat: [\bparád(a|y|ě|u|ou)\b, seřadišt]
   pozn: Večerní nástup posádky na seřadišti, kde se rozděluje stráž a vydává heslo a rozkaz.
+- id: parkan
+  cs: parkán
+  kategorie: opevneni
+  hledat: ['\bparkán\w*']
+  pozn: 'Zwinger – nižší předsunutá hradba nebo prostor mezi hlavní a vnější hradbou.'
 - id: partyzana
   cs: partyzána
   kategorie: zbrane
@@ -3021,6 +3061,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [puškař]
   pozn: Dělostřelec, mistr obsluhy děla (Büchsenmeister); „puška“ znamenala ve staré češtině i dělo.
+- id: puskarstvi
+  cs: puškařství
+  kategorie: delostrelectvo
+  hledat: ['\bpuškařstv\w*']
+  pozn: 'Büchsenmeisterey – umění puškaře: zacházení s děly, míření a střelba.'
 - id: puskovy-strelec
   cs: puškový střelec
   kategorie: jednotky
@@ -3155,6 +3200,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [rovnac\w* pravítk]
   pozn: Měřické dřevěné či kované pravítko vkládané do vývrtu hlavně k ověření souososti jádra a ústí.
+- id: rovnomerne-tezke-teleso
+  cs: rovnoměrně těžké těleso
+  kategorie: mereni
+  hledat: ['\brovnoměrně těžk\w* těles\w*']
+  pozn: 'Gleichlich schwer Corpus (Tartaglia „corpo egualmente grave“) – těleso, jemuž pro tíhu a tvar vzduch znatelně nepřekáží, např. dělová koule.'
 - id: rozclenit
   cs: rozčlenění (šiku)
   kategorie: jednotky
@@ -3519,6 +3569,16 @@ hesla:
   kategorie: zold
   hledat: [(zvláštní|čestn)\w* stav\b, následuje stav, vyžaduje stav]
   pozn: Stath – vydržování (čeleď, drabanti, koně, vozy), které náleží veliteli podle hodnosti na účet válečného pána.
+- id: stavebnik
+  cs: stavebník
+  kategorie: velitele
+  hledat: ['\bstavebník\w*']
+  pozn: 'Bawherr – pán stavby, který ji objednává a platí.'
+- id: stavitel
+  cs: stavitel
+  kategorie: velitele
+  hledat: ['\bstavitel\w*']
+  pozn: 'Bawmeister – správce stavby, u Ryffa druhý mluvčí rozhovoru o opevňování (vedle architekta).'
 - id: stir
   cs: štír (šik)
   kategorie: jednotky
@@ -3739,6 +3799,16 @@ hesla:
   kategorie: sluzba
   hledat: [\btemp(o|u|em|a)\b]
   pozn: Termin / zeit – jeden takt pohybu při cvičení se zbraní (tempo, doba); jednotlivé hmaty (griff) se provádějí po tempech.
+- id: terc
+  cs: terč
+  kategorie: delostrelectvo
+  hledat: ['\bterč(|e|i|em|ů|ích)\b']
+  pozn: 'Scheibe, Blat – střelecký terč; jeho bílý střed (Weiß) je „střed cíle“.'
+- id: tercovnice
+  cs: terčovnice
+  kategorie: zbrane
+  hledat: ['\bterčovnic\w*']
+  pozn: 'Zilbüchse, Zilror – přesná ruční puška ke střelbě do terče.'
 - id: terpentyn
   cs: terpentýn
   kategorie: delostrelectvo

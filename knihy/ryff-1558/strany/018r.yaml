@@ -1,0 +1,42 @@
+id: 018r
+list: '18'
+strana: recto
+sken: 247
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Grund vnd Fundament der bewegung gleichlich schwerer Cörper (das ist der Büchsenkugel kleiner vnd grosser Ror) daraus man durch new erfundene Instrument/ein yedes Geschoß/Ror vnd Mörser/nit allein künstlichen vnd gewiß (kuglen vnd Fewerwerck zuschiessen) zurichten/sonder auch eins yeden Geschoß/art/vnd eygenschafft/stercke vnd gewalt des tribs/auff yede richtung gründtliche vrsach erfaren/vnd den vnterschiedt in rechter proportion zuuergleichen.
+  cs: |-
+    Základ a podstata pohybu rovnoměrně těžkých těles {gleichlich schwerer Cörper} (to jest dělových koulí z malých i velkých hlavní), z níž lze pomocí nově vynalezeného nástroje nejen umně a jistě namířit každé dělo, hlaveň {Ror} i moždíř {Mörser} (ke střelbě koulemi i ohňostroji {Fewerwerck}), ale také důkladně poznat příčinu povahy a vlastnosti každého děla, síly a moci jeho hnaní {tribs} při každém namíření a porovnat rozdíl ve správné proporci {proportion}.
+- typ: nadpis
+  uroven: 2
+  de: Das III. Buch des I. theils der Geometrischen Büchsenmeistery.
+  cs: Třetí kniha první části Geometrického puškařství {Büchsenmeistery}.[^1]
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Von künstlicher bereitung/eins new erfundenen Inments darmit ein yedes Geschoß/Ror oder Mörser/gewiß zurichten auff ein yeden schuß. Das I. Capitel.
+  cs: |-
+    O umném zhotovení nově vynalezeného nástroje,[^2] jímž lze každé dělo, hlaveň nebo moždíř jistě namířit na každý výstřel. Kapitola I.
+- typ: odstavec
+  de: |-
+    VOr vnd ee wir (vnser fürgenomenen ordnung nach) weiter fürfaren/von der proportion der schüß/in die nehe vnd ferne/eins yeden stuck Büchsen/mit was kugel man wil/beschehen/zuschreiben/vnd weiteren bericht geben/wöllen wir erstlichen die rechte bereitung eins new erfundenen künstlichen Instruments/darnach die Büchsen gericht werden sollen/mit fleiß anzeigen/vnd ist dises Instrument geformirt wie ein Winckelmaß/von Holtz oder bequemem Metal/mit gantzem fleiß/in Winckelhacken gerichtet/wie dann dise volgende figur/ABC/augenscheinlichen anzeigt.
+  cs: |-
+    Dříve než budeme (podle našeho zamýšleného pořádku) pokračovat a psát o proporci výstřelů {schüß} na blízko i na dálku u každého děla {stuck Büchsen}, s jakoukoli koulí {kugel} se z něho střílí, a podávat další zprávu, chceme nejprve pečlivě ukázat správné zhotovení nově vynalezeného umělého nástroje, podle něhož se mají děla {Büchsen} mířit. Tento nástroj je utvořen jako úhelník[^3] ze dřeva nebo z vhodného kovu a s veškerou pečlivostí zhotoven do pravého úhlu, jak názorně ukazuje následující obrazec ABC.
+- typ: obrazek
+  soubor: drevorez-247.jpg
+  popis: |-
+    Tartagliův dělostřelecký kvadrant (úhelník): dvě ramena svírající pravý úhel s vrcholem A nahoře, delší rameno vede šikmo dolů vpravo k B, kratší dolů vlevo k C. Ve vnitřním rohu H je upevněna olovnice – nit, která volně visí a končí závažíčkem u D. Mezi rameny je vložen čtvrtkruh se středem H; jeho stupnice mezi dvěma oblouky (od E vlevo přes G dole k F vpravo) je rozdělena na střídavě černá a bílá pole (body). Písmena I a K, o nichž mluví text na další straně, na obrazci chybějí. V tisku je dřevořez umístěn až pod signaturou a kustodou strany.
+poznamky:
+- n: 1
+  text: |-
+    Zde začíná část odpovídající Tartagliovým Quesiti, kniha I, dotaz 1 (list 5 r–7 r: popis kvadrantu, bodů a minut, užitek tabulky dostřelů), dále dotazy 2–3 (list 7 v–10 v). Ryff Tartagliův rozhovor s vévodou z Urbina převádí do souvislého výkladu; terminologie převzata z českého překladu Quesiti (kvadrant, čtvrtkruh, body, minuty, olovnice, poloha rovnosti). Ryffovo „třetí kniha první části“ ukazuje, že dělostřeleckou část chápe jako „první díl“ celého díla.
+- n: 2
+  text: |-
+    V tisku zkomoleně „Inments“ (při dělení slova vypadla slabika), míněno „Instruments“.
+- n: 3
+  text: |-
+    Tartaglia (Quesiti I, 1) nazývá celý přístroj „squadra“ (v českém překladu kvadrant), vepsaný čtvrtkruh se stupnicí „quadrante“ (čtvrtkruh). Ryff říká nástroji „Instrument“ a přirovnává ho k tesařskému úhelníku (Winckelmaß, Winckelhacken); slovo „quadrant“ užívá pro vepsaný čtvrtkruh i pro celý nástroj.

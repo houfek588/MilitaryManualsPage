@@ -91,7 +91,10 @@ sken BSB bsb11221340; přeloženy knihy I–VI s dodatkem)
 `della-valle-1528` (Battista della Valle, Vallo, Benátky 1528 – italsky; sken Getty Research Institute v Internet
 Archive vallolibrocotine00dell)
 a `cataneo-1574` (Girolamo Cataneo, Most briefe tables, Londýn 1574 – **anglický překlad** z italštiny, `jazyk: en`;
-sken Boston Public Library v Internet Archive mostbriefetables00cata; číselné tabulky zatím jen jako obrázky).
+sken Boston Public Library v Internet Archive mostbriefetables00cata; číselné tabulky zatím jen jako obrázky)
+a `ryff-1558` (Walther Hermann Ryff, Der Geometrischen Büxenmeisterey, Norimberk 1558 – kniha II Ryffovy „Architektury“,
+německý převod Tartaglii: dělostřelectvo, opevňování a Turín, šiky; sken BSB bsb00087691; poznámky odkazují na
+paralelní místa v `tartaglia-1554`).
 
 ## Web
 - čtení po **kapitolách** (`#/kap/<id>`) i po **stranách tisku** (`#/strana/018r`), šipky ← → listují,

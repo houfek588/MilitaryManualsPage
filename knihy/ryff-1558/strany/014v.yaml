@@ -1,0 +1,31 @@
+id: 014v
+list: '14'
+strana: verso
+sken: 240
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    als EPF/vnd HQI/werden solche winckel/nach außweisung der vmbgewandten letzten proposition des 3 buchs Euclidis/einander gleich sein/welcher vrsach halb auch/nach außweisung der 31 proposition des 3 buchs Euclidis/der winckel FEA dem winckel IHE/auch gleich sein wirdt/darumb nach außweisung der 28 proposition des 1 buchs Euclidis/die bogen lini/oder Chorda EF/in gleicher weit stehen wirdt/mit der bogen lini oder Chorda IH/welcher vrsach halb der winckel EFA/gleich sein wirdt nach außweisung der 29 proposition des 1 buchs Euclidis/dem winckel FIH/darumb der Triangel AEF gleiche winckel haben wirdt/mit dem Triangel AHI/vnd wie von notwegen volgt/dem selbigen gleich sein muß/darumb solche proportion des geraden theils des schuß/von AE/gegen dem geraden theil des schuß IH/gefunden wirdt/in welcher propor. die bogen lini oder Chorda EF gegen der bogen lini HI gefunden wirt/vnd die distantz AF/gegen der distantz AI/vnd der bogen EF gegen dem bogen HI/welches die auffgab ist diser proposition. In gleicher manier vnd gestalt/mag auch solchs demonstrirt vnd bezeugt werden in den schüssen/welche gleichlich vntersich gerichtet werden/vnter den Horizonten/oder gerichts nach nach dem Horizonten/dann die beiden eussersten winckel/werden allezeit einander gleich sein/desgleichen auch die bogen solcher schüsse/darumb auch die gleichlichen auff gehabnen theil/vom Zirckelkreiß/gegen einander gleich sein werden/vnd nach obgesetzter demonstration mag bewisen werden/das die beide gerade theil solcher schüß/auch einander gleich sein werden/einer gegen dem andren/in der proportion vnnd von einer distantz zu der anderen/vnnd von einem bogen zum andren/vnnd durch die verwechslung der proportion/wirdt klarlich deomnstrirt/das ein solche proportion gefunden werde/von dem geraden theil/des einen schuß zu der distantz desselbigen/oder zu seinem eignen bogen/welche proportion/von dem geraden teil/des andren schuß gegen seiner distantz oder bogen/gefunden wirdt/welches dann vnser fürhaben ist.
+  cs: |-
+    jako EPF a HQI, budou tyto úhly (podle obrácené poslední věty 3. knihy Eukleidovy) navzájem rovny. Z té příčiny bude také (podle 31. věty 3. knihy Eukleidovy) úhel FEA roven úhlu IHE, a proto (podle 28. věty 1. knihy Eukleidovy) bude tětiva {Chorda} EF rovnoběžná s tětivou IH. Z té příčiny bude (podle 29. věty 1. knihy Eukleidovy) úhel EFA roven úhlu FIH, a proto bude mít trojúhelník AEF stejné úhly jako trojúhelník AHI a nutně mu musí být podobný. Proto se přímá část výstřelu {schuß} AE má k přímé části výstřelu IH[^1] v téže proporci {proportion}, v jakém se má tětiva EF k tětivě HI, vzdálenost AF ke vzdálenosti AI[^2] a oblouk EF k oblouku HI; a to je úloha této věty. Týmž způsobem a postupem to lze dokázat a doložit i u výstřelů, které jsou stejně namířeny dolů pod obzor {Horizonten} nebo vodorovně podél obzoru: oba vnější úhly budou totiž vždy navzájem rovny, stejně tak oblouky těchto výstřelů, a proto budou podobné i stejně vyňaté části kruhu {Zirckelkreiß}. A podle výše uvedeného důkazu lze dokázat, že i obě přímé části takových výstřelů budou sobě podobné, totiž jedna k druhé v témž poměru jako jedna vzdálenost k druhé a jeden oblouk k druhému; a záměnou poměru se jasně dokáže, že v jakém poměru je přímá část jednoho výstřelu k jeho vzdálenosti nebo k jeho vlastnímu oblouku, v takovém poměru je i přímá část druhého výstřelu k jeho vzdálenosti či oblouku. A to je náš záměr.
+- typ: obrazek
+  soubor: drevorez-240.jpg
+  popis: |-
+    Dřevořez k sedmé větě (dvě stejně namířené dráhy): vpravo dole moždíř v dřevěném lůžku, z jeho ústí A stoupá dým; vedle stojí dva muži v kloboucích, jeden opřený o hůl, na zemi hromádka koulí. Z bodu A vycházejí po téže šikmé přímce dvě dráhy: kratší AEF (přímý úsek AE, za ním oblouk s vyznačenou úsečí P a tětivou EF) a delší AHI (přímý úsek AH, oblouk s úsečí Q a tětivou HI); šikmá přímka pokračuje až ke skále s věží M vlevo nahoře. Svislé čáry přirozeného pádu končí dole v bodech G (uprostřed) a K (vlevo), svislice nad moždířem končí bodem D; další písmena C (vlevo nahoře), N a L (na prodloužených svislicích), O a B (vlevo). V pozadí vlevo vysoká skála, uprostřed vesnice s kostelem, vpravo zalesněný kopec.
+- typ: nadpis
+  uroven: 3
+  de: Die acht proposition oder auffgab.
+  cs: Osmá věta čili úloha.
+- typ: odstavec
+  de: |-
+    SO durch ein geschoß gleiche Kuglen geschossen werden/doch in vngleicher richtung des geschoß/wirdt der schuß auff 45 grad gerichtet vber den Horizonten/am weitisten gehen/auff der ebne des Horizonten/dann in keiner anderen richtung.
+  cs: |-
+    Střílí-li se z děla stejnými koulemi {Kuglen}, avšak s nestejným namířením děla, dostřelí výstřel namířený na 45 stupňů {grad} nad obzor {Horizonten} po rovině obzoru nejdál, dál než při kterémkoli jiném namíření.
+poznamky:
+- n: 1
+  text: Tak v tisku; míněna je přímá část AH druhého výstřelu.
+- n: 2
+  text: Druhé písmeno je v tisku nezřetelné („A /“); podle smyslu AI.

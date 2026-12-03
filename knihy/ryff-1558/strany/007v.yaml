@@ -1,0 +1,37 @@
+id: 007v
+list: '7'
+strana: verso
+sken: 226
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: drevorez-226.jpg
+  popis: |-
+    Krajina s řekou, vesnicí s kostelem v pozadí a domem se zahradou vlevo. Vpravo dole stojí na dřevěném podstavci moždíř obsluhovaný puškařem, vedle hromádka koulí; z ústí šlehá plamen a dým. Dráha koule stoupá od moždíře šikmo v přímce k bodu B, přechází v oblouk s nejvyšším bodem C, sklání se vlevo (písmena D a G, či snad C, u sestupné části oblouku) a pak klesá svisle dolů kolem bodu E až k bodu F, kde je u konce čáry vyznačena koule (u ní opět písmeno D). Obrazec patří k páté větě („v následujícím obrazci“) a k šesté větě, která pracuje s čárou ABCDEF; písmena v dřevořezu s textem plně nesouhlasí.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Die sechst vnd letzt Proposition / des ersten Buchs der Geometrischen Büchsenmeisterey.
+  cs: |-
+    Šestá a poslední věta první knihy geometrického puškařství {Büchsenmeisterey}.[^1]
+- typ: odstavec
+  de: |-
+    EIn yeder widerstand / von einem gleichlichen schweren Corpus (als einer Büchsenkugel) getroffen / wirdt am wenigsten beschedigt in der instantzien / in welcher der natürlich trib / vom trib / so mit gewalt beschicht vnterschieden wirdt / vor allen anderen orten / des gantzen tribs oder schuß.
+  cs: |-
+    Každý odpor zasažený rovnoměrně těžkým tělesem {gleichlichen schweren Corpus} (jako dělovou koulí {Büchsenkugel}) je ze všech míst celého hnaní čili výstřelu {schuß} nejméně poškozen v tom okamžiku, v němž se přirozené hnaní {natürlich trib} odděluje od hnaní, které se děje násilím.
+- typ: odstavec
+  de: |-
+    ZV einem exempel / setz ich ein gewalt / der treibt ein kugel im puncten A / durch den Lufft / also das der gantz schuß / sey die lini ABCDEF / vnd der punct D sey das ort / der instantz / in welcher der natürlich trib / von dem / so mit gewalt beschicht / vnterschieden wirdt. So sprich ich das der widerstandt / an keinem ort weniger / dann im puncten D / von der kugel verletzet werde / in dem gantzen trib / solchs schuß. Dann solchs Corpus oder kugel / am aller langsamsten / vnnd schwechisten / durch die instantz D getriben wirdt / dann durch den gantzen schuß ABCD (nach außweisung des ersten Corollarij der dritten proposition) darumb sie / wie endtlich volgen muß / deste vnkrefftigeren vnd geringeren effect darinnen würcken muß. Zu gleicher weiß / dieweil solchs Corpus oder kugel / durch die instantz D (nach außweisung des ersten Corollarij der ersten proposition) am aller langsamsten vnd schwechisten getriben wirdt / dann durch den anderen gantzen theil des natürlichen tribs DEF / Wirdt darauß folgen / das solcher schuß / weniger krefftiger antreffen werde / dann wo solche betreffung in C oder E geschehen wer / dann solchs Corpus / Kugel oder lod / wirdt vil schneller geen / durch den puncten C / durch den trib des gewalts / vnd durch den puncten E / durch den natürlichen trib / denn durch den puncten D / welches vnser fürhaben was dises orts zu erweisen.
+  cs: |-
+    Jako příklad kladu sílu, která žene kouli {kugel} z bodu A vzduchem tak, že celým výstřelem je čára ABCDEF, a bod D je místem okamžiku, v němž se přirozené hnaní odděluje od hnaní, které se děje násilím. Pravím tedy, že odpor není v celém hnaní tohoto výstřelu nikde poškozen koulí méně než v bodě D. Neboť toto těleso čili koule je okamžikem D hnána nejpomaleji a nejslaběji z celého výstřelu ABCD (podle prvního důsledku třetí věty); proto v něm, jak nutně musí plynout, působí tím slabší a menší účinek. Stejně tak, protože toto těleso čili koule je okamžikem D (podle prvního důsledku první věty) hnána nejpomaleji a nejslaběji z celé druhé části přirozeného hnaní DEF, bude z toho plynout, že tento výstřel zasáhne méně silně, než kdyby k zásahu došlo v C nebo v E; neboť toto těleso, koule čili kulka, půjde bodem C násilným hnaním a bodem E přirozeným hnaním mnohem rychleji než bodem D – což jsme zde chtěli dokázat.[^2]
+- typ: odstavec
+  de: Ende des ersten Buchs der Geometrischen Buchsenmeisterey.
+  cs: Konec první knihy geometrického puškařství.
+poznamky:
+- n: 1
+  text: |-
+    Srov. Tartaglia, Nova scientia (1537), kniha I, věta 6 (poslední věta první knihy): koule zasahuje nejslaběji v místě, kde násilný pohyb přechází v přirozený. Ryff převzal celou první knihu Nova scientia (definice, předpoklady, zásady a šest vět) patrně téměř beze změny; zřejmě vlastní jsou rozvádějící vsuvky (výklady podle Aristotela, Avicenny a Averroa, přirovnání k člověku spěchajícímu domů a k člověku vedenému proti vůli).
+- n: 2
+  text: |-
+    Závorky jsou v tisku sázeny nedůsledně („ABCD) nach … proposition)“ a „D (nach … proposition (“); v přepisu sjednoceny.

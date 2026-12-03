@@ -1,0 +1,45 @@
+id: 006r
+list: '6'
+strana: recto
+sken: 223
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    gemeinen sententz) grösseren effect thut / das ist stercker antrifft / auff den widerstand C / dann wo solches im D gesetzet wer / darumb dann (nach außweisung der ersten supposition) das gemelt Corpus / vil schneller durch den puncten C / dann durch B getrieben wirdt / vnd gleicher weiß schneller durch das spacium DC / dann durch das spacium BC / also wirdt eben auch / auß gleicher vrsach / das gemelt Corpus schneller / durch das spacium ED / dann durch das spacium CD / getrieben werden / vnd durch das spacium GF schneller / dann durch das spacium FE / vnd durch das spacium GF schneller / dann durch das spacium EF / vnnd durch das spacium GH schneller / dann durch das spacium GF / vnnd durch AH schneller / dann durch GH. Vnd noch mehr / wo der anfang solchs gewaltigen tribs / noch ferner hindan were / wurde ye neher solchem anfang die Kugel / oder gleich gewichtig Corpus / ye schneller von gewalt getrieben werden / welches dann vnser fürgenomene meinung ist / welche wir dises orts haben demonstrieren wöllen. Solches mögen wir auch bey vns selber mercken / vnd natürlicher weiß erkennen / dann so wir mit gewalt / oder wider vnseren willen an ein orth gefüret werden / dohin wir nit wöllen / sondern vns auffs höchste zu wider ist / ye neher wir dahin komen / ye verdrießlicher vnd vnmutiger wir werden / vnd am meisten wir abweg begeren zusuchen.
+  cs: |-
+    obecné zásady) vykoná větší účinek, to jest silněji udeří, na odpor v C, než kdyby byl odpor umístěn v D,[^1] je proto (podle prvního předpokladu) řečené těleso hnáno bodem C mnohem rychleji než bodem B, a stejně tak úsekem DC rychleji než úsekem BC. Právě tak bude z téže příčiny řečené těleso hnáno rychleji úsekem ED než úsekem CD, a úsekem GF rychleji než úsekem FE, a úsekem GF rychleji než úsekem EF,[^2] a úsekem GH rychleji než úsekem GF, a úsekem AH rychleji než GH. A co víc: kdyby počátek takového násilného hnaní {gewaltigen tribs} ležel ještě dále vzadu, byla by koule {Kugel} čili rovnoměrně těžké těleso {gleich gewichtig Corpus} hnána násilím tím rychleji, čím blíže by byla tomuto počátku – a to je náš předsevzatý výrok, který jsme zde chtěli dokázat. To můžeme pozorovat i sami na sobě a přirozeně poznat: když jsme násilím nebo proti své vůli vedeni na místo, kam nechceme a které je nám krajně protivné, čím blíže tam přicházíme, tím jsme mrzutější a malomyslnější a tím více toužíme najít cestu pryč.
+- typ: obrazek
+  soubor: drevorez-223.jpg
+  popis: |-
+    Krajina s dráhou dělové střely. Vpravo je vojenský tábor se stany; dělo na kolové lafetě, obsluhované puškaři, střílí šikmo vzhůru. Od ústí (bod A) vede dráha koule nejprve v přímce přes body H a G, pak se stáčí do oblouku přes F, E (nejvyšší bod) a D a klesá přes C k bodu B na vodorovné čáře vedené napříč obrazem; odtud padá svisle dolů do města vlevo (věže, hradby, okrouhlá bašta), kde visí koule. Uprostřed na pahorku strom a povalený kamenný kříž; nad hradbou letí další střela s ohnivou stopou. Písmena odpovídají úsekům HA, GH, FG, EF, DE, CD a BC, na něž text dělí dráhu násilného hnaní AB.
+- typ: nadpis
+  uroven: 3
+  de: Das erst Corollarium / oder kurtz schliessender zusatz.
+  cs: První důsledek čili krátký závěrečný dodatek.
+- typ: odstavec
+  de: |-
+    HIerauß ist nun klarlichen vnnd augenscheinlichen zuuernemen / warumb ein Büxen kugel / oder gleichlich schwer Corpus / zu anfang mit gewalt getriebner bewegung / schneller / vnd zum ende solchs tribs / langsamer getrieben werde / dann an allen anderen orten des gantzen schuß / vnd ye weiter solcher trib geschehe / ye schneller er zum anfang / oder antrib / sey.
+  cs: |-
+    Z toho je nyní jasně a zřetelně patrné, proč je dělová koule {Büxen kugel} čili rovnoměrně těžké těleso na počátku pohybu vyvolaného násilím hnána rychleji a na konci takového hnaní pomaleji než na všech ostatních místech celého výstřelu {schuß}; a čím dále takové hnaní sahá, tím je na počátku čili při vypuzení rychlejší.
+- typ: nadpis
+  uroven: 3
+  de: Das ander Corollarium.
+  cs: Druhý důsledek.
+- typ: odstavec
+  de: |-
+    HIeraus ist nun auch noch weiter zuuernemen / das ein Lod / oder Büchsen kugel / oder dergleichen Corpus / gleichlicher schwere / durch ein trib von gewalt / zwo gleicher Instantzien / inn gleicher schnelligkeit / nicht durchgeen mag.
+  cs: |-
+    Z toho lze dále vyrozumět, že olověná kulka[^3] nebo dělová koule {Büchsen kugel} či podobné těleso rovnoměrné tíhy nemůže při hnaní násilím projít dvěma stejnými [úseky mezi] okamžiky stejnou rychlostí.
+poznamky:
+- n: 1
+  text: |-
+    Tak v tisku („auff den widerstand C / dann wo solches im D gesetzet wer“). Podle dalšího textu („vil schneller durch den puncten C / dann durch B“) se má srovnávat odpor v C s odporem v B (bod D leží blíže počátku A než C); „D“ je patrně tisková chyba. „Čtvrtá obecná zásada“ je u Ryffa [[004r|třetí]] (čím blíže počátku násilného hnaní, tím větší účinek): Ryff spojil dvě Tartagliovy zásady (o stejných a nestejných výškách) pod jedno číslo jako druhou, ale v odkazech ponechal Tartagliovo číslování (srov. „třetí zásadu“ na 005v).
+- n: 2
+  text: |-
+    V tisku se srovnání „GF … FE“ a „GF … EF“ opakuje; podle postupu důkazu má jedno z nich znít „FE rychleji než ED“. Ponecháno podle tisku.
+- n: 3
+  text: |-
+    „Lod“ (Lot) – zde olověná kulka (střela do ručnice), nikoli váhová jednotka lot.

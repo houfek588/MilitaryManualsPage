@@ -1,0 +1,53 @@
+id: 005v
+list: '5'
+strana: verso
+sken: 222
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    So nun ein Corpus von der höhe A / ein grösseren anstoß / vnd effect thut / gegen seinem widerstand im F (nach außweisung der dritten gemeinen Regel oder sententz) wann ein ander Corpus / so von der höhe C / auff ein andren gleichen widerstandt fiele / in E / wird solchs Corpus (nach außweisung der ersten Proposition) so von der höhe A fallet / ye neher es dem ende seiner bewegung / oder fals kompt (das ist auff die instantz oder puncten F) ye schneller es bewegt oder fallen wird / wann das ander / so von der höhe C / auff die Instantzien oder den puncten E fallet / weches vnser fürnemen was.
+  cs: |-
+    Vykoná-li tedy těleso z výšky A proti svému odporu v F větší náraz a účinek (podle třetího obecného pravidla čili zásady)[^1] než jiné těleso, které by z výšky C padlo na jiný stejný odpor v E, pak se toto těleso padající z výšky A bude (podle první věty) pohybovat čili padat tím rychleji, čím více se blíží ke konci svého pohybu čili pádu (to jest k okamžiku čili bodu F), než to druhé, které padá z výšky C na okamžik čili bod E – a to byl náš záměr.
+- typ: odstavec
+  de: |-
+    Vnd mag aber solchs noch auff ein andere manier bezeuget werden / als so wir von der gantzen linien (oder dem grösseren fal GF) (nach außweisung der dritten proposition des ersten Buchs Euclidis) die lenge GM abschneiden / der lini des kleineren fals IE gleich / So nun alle gleichliche schwere Cörper die einander gleich sind / von dem anfang jrer natürlichen bewegung / gleichen schnellen fal haben / (als wir droben gnugsam verstendlichen demonstrirt haben) wirdt das Corpus so von der höhe A getrieben wirdt / inn seiner bewegung / also schnell faren / durch das spacium GM / wie das ander / so von der höhe C / durch das spacium IE gefürt wirdt. Das ist / sie werden solchen fal oder trib / in gleichem spacio der zeit volbringen / dieweil nun gemelt Corpus / so von der höhe A außgehet (nach außweisung der nechst fürgeenden proposition) schneller getrieben wirdt / durch das spacium MF / dann durch das spacium GM / so wirdt (nach außweisung gemeines sententz) das selbig auch schneller getrieben werden / durch das spacium MF / dann das ander durch das spacium IE / welches eben vnser ander fürnemen ist / so wir zu besserem verstandt volgender vnterrichtung haben erweisen / vnd auß Ceometrischem grund demonstriren wöllen.
+  cs: |-
+    To lze však doložit ještě jiným způsobem: odřízneme-li z celé čáry (čili z většího pádu GF) délku GM rovnou čáře menšího pádu IE (podle třetí věty první knihy Eukleidovy),[^2] pak – protože všechna rovnoměrně těžká tělesa {gleichliche schwere Cörper}, která jsou sobě rovna, mají od počátku svého přirozeného pohybu stejně rychlý pád (jak jsme výše dostatečně a srozumitelně dokázali) – poběží těleso hnané z výšky A ve svém pohybu úsekem GM stejně rychle jako to druhé, které je vedeno z výšky C úsekem IE. To jest, vykonají tento pád čili hnaní ve stejném časovém úseku. Protože je tedy řečené těleso vycházející z výšky A (podle nejbližší předchozí věty) hnáno úsekem MF rychleji než úsekem GM, bude (podle obecné zásady) hnáno úsekem MF také rychleji než to druhé úsekem IE. A to je právě náš druhý záměr, který jsme chtěli pro lepší porozumění následujícímu poučení prokázat a z geometrického základu dokázat.
+- typ: obrazek
+  soubor: drevorez-222.jpg
+  popis: |-
+    Hranolová věž s nárožními válcovými věžičkami na krakorcích a se střílnami v horním patře. Na průčelí jsou okénka označená A (nahoře vpravo) a C (níže vlevo); z obou visí koule. Od koule v A vede svisle dolů k zemi čára s body G (u koule), H (pod okénkem B) a M (níže na čáře) až k zemi, kde má být bod F (písmeno v otisku není zřetelné); od koule v C vede rovnoběžná čára s body I (u koule) a K (u okénka D) a končí na zemi v E. Výška A–B je stejná jako výška C–D, takže úsek GH odpovídá úseku IK a úsek GM se rovná celému menšímu pádu IE. Mezi oběma čarami jsou ještě dvě menší okénka s krátkými svislými čárami (bez popisu).
+- typ: nadpis
+  uroven: 3
+  de: Die drit Proposition.
+  cs: Třetí věta.[^3]
+- typ: odstavec
+  de: |-
+    JE ferner ein gleichlich schwer Corpus sich erlengert / von seinem anfang eins trybs / so mit gewalt beschicht / oder ye neher es zum ende kompt / solchs trybs / ye langsamer / vnd gemacher / es getrieben wirdt.
+  cs: |-
+    Čím dále se rovnoměrně těžké těleso vzdaluje od počátku hnaní {tryb}, které se děje násilím, čili čím blíže přichází ke konci takového hnaní, tím pomaleji a volněji je hnáno.
+- typ: odstavec
+  de: |-
+    ZV besserem verstand / nimb zu einem exempel / ein stercke / die mit gewalt treibt / (als den gewaltigen dunst des puluers in den Roren der geschoß) auß dem puncten A / diese stercke soltu nun mit gewalt ein gleichlich schwer Corpus treiben / durch den lufft / vnd sol der gantz trib solchs Corpus / die leng sein der gantzen linien AB / So sprich ich / das solchs Corpus / ye ferner es kompt vom anfang / von dannen es mit gewalt getrieben wirdt (nemlichen von der Instantzien A / oder ye neher es dem ende kompt / solchs triebs / nemlichen in den puncten oder Instantz B) das es ye lenger / ye schwecherer / vnd langsamer getrieben werd.
+  cs: |-
+    Pro lepší porozumění si vezmi za příklad sílu, která hání násilím (jako je prudký výpar {dunst} prachu {puluers} v hlavních {Roren} děl),[^4] z bodu A; tato síla nechť nyní násilím žene vzduchem rovnoměrně těžké těleso a celé hnaní toho tělesa nechť má délku celé čáry AB. Pravím tedy, že čím dále se toto těleso dostává od počátku, odkud je násilím hnáno (totiž od okamžiku A), čili čím blíže přichází ke konci takového hnaní (totiž k bodu čili okamžiku B), tím je hnáno čím dál slaběji a pomaleji.
+- typ: odstavec
+  de: |-
+    Solches mag aber volgender gestalt demonstriert werden / Man theile erstlichen ab die gemelten lini / oder den trib AB / in vil spacia / als BC / CD / DE / EF / FG / GH / vnnd HA / Dieweil nun das gemelt Corpus (nach außweisung des vierdten
+  cs: |-
+    To lze však dokázat takto: Nejprve se řečená čára čili hnaní AB rozdělí na mnoho úseků, jako BC, CD, DE, EF, FG, GH a HA. Protože tedy řečené těleso (podle čtvrté
+poznamky:
+- n: 1
+  text: |-
+    Tak v tisku („der dritten gemeinen Regel“). U Ryffa jde o druhý odstavec [[004r|druhé obecné zásady]] (z větší výšky větší účinek); Ryff tu spojil dvě zásady pod jedno číslo, v odkazech však zachoval číslování předlohy (Tartaglia má zásady zřejmě čtyři, srov. „čtvrtou zásadu“ na 006r). „Wann“ zde znamená „než“; „weches“ je tisková chyba za „welches“.
+- n: 2
+  text: |-
+    Eukleidés, Základy, kniha I, věta 3: od větší ze dvou daných nestejných úseček odříznout úsečku rovnou menší.
+- n: 3
+  text: |-
+    Srov. Tartaglia, Nova scientia (1537), kniha I, věta 3 (násilný pohyb se s rostoucí vzdáleností od počátku zpomaluje). Tartaglia na první knihu Nova scientia odkazuje v Quesiti I, dotaz 15 (list 22 r), kde vysvětluje, proč koule ručnice letí nablízko rychleji.
+- n: 4
+  text: |-
+    „Dunst des puluers“ – výpar čili plyn vznikající hořením prachu; v překladu Tartagliových Quesiti „výpar (větrnost)“ (it. essalatione, uentosita). „Geschoß“ znamená zde střelnou zbraň (dělo), nikoli střelu. Závorka je v tisku neuzavřená, v přepisu doplněna. V posledním odstavci tisk sází výčet úseků nepřesně („als B/C D/D E/EF/FG GH“); přepis sjednocen. V posledním řádku druhého odstavce tisk „Ceometrischem“ (za „Geometrischem“), ponecháno.

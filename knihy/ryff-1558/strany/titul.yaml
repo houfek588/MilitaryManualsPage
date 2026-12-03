@@ -1,0 +1,61 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Der Architectur fürnembsten / notwendigsten / angehörigen Mathematischen vnd Mechanischen künst / eygentlicher bericht / vnd verstendliche vnterrichtung / zu rechtem verstandt der lehr Vitruuij / in drey fürneme Bücher abgetheilet. Als
+  cs: |-
+    Důkladná zpráva a srozumitelné poučení o nejpřednějších a nejpotřebnějších matematických a mechanických uměních, která náležejí k architektuře, ke správnému porozumění Vitruviovu učení,[^1] rozdělené do tří hlavních knih, totiž:
+- typ: odstavec
+  de: Der newen Perspectiua das. I. Buch.
+  cs: Nové perspektivy kniha I.[^2]
+- typ: odstavec
+  de: |-
+    Vom rechten gewissen Geometrischen grund / alle Regulierte vnd Vnregulirte Cörperliche ding / deßgleichen ein yeden Baw / vnd desselbigen angehörige Glider / vnd was vns im gesicht fürkomen mag / künstlichen durch mancherley vortheil vnd gerechtigkeit Zirckels vnnd Richtscheidts auff zureissen / in grundt zu legen / vnd nach Perspectiuischer art auff zu ziehen / mit weiterem bericht des grundts der abkürtzung / oder vermerung aller ding nach verendrung der distantz / mit erklerung der fürnembsten puncten / Künstlichs vnd Perspectiuischen Reissens vnd Malens / verstandt der Farben / Mit getrewer vnterweisung / der gantzen Sculptur oder künstlicher Bildung / ein yedes ding aus gewissem grund in rechter Proportion vnd Simmetria / artlichen vnd gerecht zu formiren vnnd Bilden / vnnd was weiter zu der Kunst der Perspectiua erfordert werden mag.
+  cs: |-
+    O pravém a jistém geometrickém základu, jak všechny pravidelné i nepravidelné tělesné věci, rovněž každou stavbu a její příslušné články i cokoli nám přijde před oči, rozličnými umělými postupy a přesným užitím kružidla {Zirckel} a pravítka {Richtscheidt} narýsovat, vynést do půdorysu a perspektivním způsobem vystavět; s další zprávou o základu zkracování či zvětšování všech věcí podle změny vzdálenosti, s vysvětlením nejpřednějších bodů umělecké a perspektivní kresby a malby a s výkladem o barvách; s věrným poučením o celém sochařství čili uměleckém tvarování, jak každou věc z jistého základu ve správné proporci a souměrnosti úhledně a správně formovat a tvarovat, a cokoli dalšího je k umění perspektivy zapotřebí.
+- typ: odstavec
+  de: |-
+    Weiteren inhalt des II. vnd III. Buchs der Geometrischen Büxenmeisterey / vnd Geometrischen Messung / sampt den kurtzen Summarien des gantzen begriffs der selbigen vnterscheidnen theil / findestu hernach nechst der Vorred verzeichnet / vnd alles mit schönen Figuren für augen gestellet.
+  cs: |-
+    Další obsah II. a III. knihy, totiž geometrického puškařství {Büxenmeisterey} a geometrického měření, spolu s krátkými souhrny celého obsahu jejich jednotlivých částí, najdeš zaznamenán dále hned za předmluvou; a vše je názorně předvedeno pěknými obrazy.[^3]
+- typ: odstavec
+  de: |-
+    Allen Künstlichen Handtwerckern / Werckmeistern / Steinmetzen / Bawmeistern / Zeug oder Büxenmeisteren / Maleren / Bildhaweren / Goldtschmiden / Schreineren / vnd was sich des Zirckels vnd Richtscheidts künstlichen gebraucht / zu sonderlichem nutz vnd vilfeltigem vortheil in Truck verordnet / Durch
+  cs: |-
+    Všem uměleckým řemeslníkům, mistrům díla {Werckmeistern}, kameníkům, stavitelům {Bawmeistern}, zbrojmistrům čili puškařům {Büxenmeisteren},[^4] malířům, sochařům, zlatníkům, truhlářům a všem, kdo uměle užívají kružidla a pravítka, ke zvláštnímu užitku a mnohonásobnému prospěchu dáno do tisku od
+- typ: odstavec
+  de: Gualtherum H. Riuium Medi. & Math.
+  cs: Gualthera H. Rivia, lékaře a matematika.[^5]
+- typ: odstavec
+  de: Zu Nürmberg Truckts Gabriel Heyn. Anno 1558.
+  cs: V Norimberku tiskl Gabriel Heyn léta 1558.
+- typ: odstavec
+  de: |-
+    Mit Keiserlicher Maiest. Priuilegio / in vj. Jaren nit nach zu Trucken.
+  cs: |-
+    S privilegiem Jeho císařského Veličenstva, aby se po šest let nepřetiskovalo.[^6]
+poznamky:
+- n: 1
+  text: |-
+    Vitruvius – římský architekt a teoretik 1. stol. př. n. l., autor spisu „Deset knih o architektuře“ (De architectura libri decem). Ryff vydal roku 1548 jeho první úplný německý překlad s komentářem; tento svazek („Architektura“, 1. vydání 1547) chápe jako matematický a mechanický základ k porozumění Vitruviovi. Latinský genitiv „Vitruuij“ = Vitruviova.
+- n: 2
+  text: |-
+    První kniha díla (perspektiva, kreslení a sochařství) a třetí kniha (geometrické měření) do této edice nepatří; edice obsahuje jen tento hlavní titulní list svazku a celou druhou knihu („Geometrické puškařství“ s částí o opevňování měst a o šicích).
+- n: 3
+  text: |-
+    Souhrny a předmluva stojí v úplném svazku za tímto titulem; edice je nepřebírá. Titulní list je tištěn červeně a černě; v pozadí sazby prosvítá z rubu listu dřevořez.
+- n: 4
+  text: |-
+    „Zeug oder Büxenmeisteren“ = Zeugmeistern oder Büxenmeistern, tj. zbrojmistrům čili puškařům.
+- n: 5
+  text: |-
+    Gualtherus Hermenius Rivius – polatinštěné jméno autora, štrasburského lékaře a matematika Walthera Hermanna Ryffa (asi 1500–1548). „Medi. & Math.“ = Medicum et Mathematicum (lékaře a matematika); latinský akuzativ závisí na předchozím „Durch“ (od).
+- n: 6
+  text: |-
+    Císařské tiskové privilegium zakazovalo jiným tiskařům dílo po dobu šesti let („in vj. Jaren“) přetisknout.

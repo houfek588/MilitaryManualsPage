@@ -1,0 +1,73 @@
+id: ryff-1558
+nazev: Geometrické puškařství
+nazev_orig: Der Geometrischen Büxenmeisterey (Das ander Buch der Architectur fürnembsten … Mathematischen vnd Mechanischen künst)
+podtitul: Von rechtem grund vnd fundament der bewegung gleichlich schwerer Cörper … wie ein yedes Geschoß oder Rhor künstlichen vnd gewiß gerichtet … Befestigung der Stedt, Schlösser vnd Flecken … Schlachtordnung
+autor: Walther Hermann Ryff
+autor_razeni: 'Ryff, Walther Hermann'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: asi 1500–1548, štrasburský lékař, kompilátor a překladatel (Gualtherus H. Rivius)
+vydani: Norimberk, Gabriel Heyn, 1558 (2. vydání; 1. vydání 1547)
+rok: 1558
+katalog: VD16 R 4002
+rozsah: '[4], C, XLVIII, XLIIII, [4], XLVI [i.e. 47], [3], XVII, X, [1] listů, 2° (edice: kniha II = listy I–XLVIII a I–XLIIII)'
+jazyk_orig: raná nová horní němčina (norimberský tisk)
+popis: >-
+  Druhá kniha Ryffovy „Architektury“: dělostřelectví „z geometrického základu“, z velké části volný německý převod
+  spisů Niccolò Tartaglii (Nova scientia, Quesiti et inventioni diverse) – míření děl, porovnání střel z koulí
+  různých kovů, kalibrová měrka, zbrojnice a posádka, opevňování měst s popisem Turína a sestavování šiků.
+  Srovnávací materiál k Tartagliovým „Rozličným otázkám a vynálezům“ v této knihovně.
+prekladatel: Přepis z OCR a překlad s pomocí LLM, 2026.
+strankovani: folio
+strany_poznamka: >-
+  Edice obsahuje hlavní titulní list svazku (sken 5) a celou druhou knihu díla (skeny 213–395). Kniha má dvě řady
+  foliace: dělostřelecká část listy I–XLVIII (titulní list knihy = list [1] r, sken 213; list N r = sken 2N + 211;
+  id 001r … 048v) a část o opevnění a šicích znovu od listu I (list N r = sken 2N + 307; id o-001r … o-044r).
+  Sken 396 (prázdný rub listu XLIIII) se vynechává; první a třetí kniha díla (perspektiva, geometrické měření) a
+  přívažky o vahách a o prachu do edice nepatří.
+zdroj_textu: 'Německý text je přepsán podle digitalizace Bayerische Staatsbibliothek München (Res/2 A.civ. 162, bsb00087691) z OCR s opravenými chybami podle skenu;'
+
+sken:
+  instituce: Bayerische Staatsbibliothek München
+  kratce: BSB
+  portal: digitale-sammlungen.de
+  paticka: 'Sken: Bayerische Staatsbibliothek München (Public Domain Mark 1.0)'
+  signatura: 'Res/2 A.civ. 162'
+  id: bsb00087691
+  urn: urn:nbn:de:bvb:12-bsb00087691-8
+  url_dilo: https://www.digitale-sammlungen.de/de/view/bsb00087691
+  url_strana: https://www.digitale-sammlungen.de/de/view/bsb00087691?page={sken}
+  url_obrazek: https://api.digitale-sammlungen.de/iiif/image/v2/bsb00087691_{sken5}/full/{sirka},/0/default.jpg
+  licence: 'Public Domain Mark 1.0 (volné dílo); digitalizace: Bayerische Staatsbibliothek München'
+  poznamka: 'Kniha II: list N r = sken 2N + 211 (listy I–XLVIII, skeny 213–308), druhá řada list N r = sken 2N + 307 (listy I–XLIIII, skeny 309–395).'
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  ZDROJ ORIGINÁLU: OCR BSB (zdroje/ocr_bsb/NNNN.txt) – švabach, porovnej každou stranu se skenem. Zachovej pravopis
+  tisku (vnd, Büxenmeisterey, Geschütz, Rhor, Kuglen), rozepiš zkratky (vñ → vnd, ē → en, ꝛc. → etc.), vynech živé
+  záhlaví („Die new Büchsenmeisterey“ / „auß Geometrischem grund“, „Von befestigung der Stedt“ / „Schlösser vnd
+  Flecken“, „Wie ein Kriegßvolck behendt in ein Veldt“ / „oder Schlacht ordnung zu stellen“), číslo listu, signatury
+  a kustody; slovo rozdělené přes hranici stran patří celé na stranu, kde končí. Marginálie jako poznámky.
+
+  STRUKTURA: titul (sken 5) = hlavní titulní list celého díla (úroveň 1). Kniha II: titulní list knihy 001r (sken
+  213, úroveň 1) s dřevořezem na 001v; dělostřelecká část je rozdělena na „Bücher“ I–IV (Das I. Buch Geometrischer
+  Büxenmeisterey 002r, II. Buch 008r, III. a IV. Buch dále; úroveň 2), definice, „suppositiones“ a kapitoly
+  úroveň 3; konec dělostřelecké části 048v (vyobrazení kalibrové měrky – Visierstab). Druhá řada: „Von der
+  grundlegung, erbawung vnd befestigung der Stedt“ o-001r (úroveň 2; mezititulky Architectus / Bawmeister jako
+  rozhovor – mluvčí tučně na začátku bloku: **Architekt.** / **Stavitel.**), popis Turína asi od o-024r, volba
+  místa pro město asi od o-029r, šiky („Wie ein Kriegßvolck behendt in ein Veldt oder Schlacht ordnung zu stellen“)
+  asi od o-034r do o-044r. Přesné hranice urči podle skenu.
+
+  SROVNÁNÍ S TARTAGLIEM: Ryff přejímá Tartagliu (Nova scientia 1537; Quesiti 1546/1554) – jeho Quesiti jsou
+  v knihovně přeloženy (knihy/tartaglia-1554: kniha I střelba, II koule z různých kovů, III ledek a prach, IV šiky,
+  V zaměřování, VI opevnění a Turín). U pasáží, které odpovídají Tartagliovi, PŘEBÍREJ JEHO ČESKOU TERMINOLOGII
+  a v poznámce u nadpisu oddílu uveď paralelu („Srov. Tartaglia, Quesiti, kniha I, quesito 3, list 5 r“ – podle
+  tamních stran). Kde Ryff přidává vlastní text (zbrojnice, posádka, stavitelské pasáže podle Vitruvia), uveď to.
+
+  TERMINOLOGIE (výchozí, glosář ji upřesní): Büxenmeister = puškař (dělostřelec), Büxenmeisterey = puškařství,
+  Geschütz = dělostřelectvo / děla, Rhor / Rohr = hlaveň (u ručnic ručnice), Kugel = koule, Puluer = prach,
+  Zeughauß = zbrojnice, Zeugmeister = zbrojmistr, Zeugwart = zbrojní správce, Visierstab = kalibrová měrka,
+  Quadrant = kvadrant, Elevation / auffhebung = elevace, Schuß = výstřel / dostřel, gerader schuß = přímý výstřel,
+  Bogenschuß = obloukový výstřel, Mörser = moždíř, Bollwerck / Pastey = bašta, Wahl = val, Graben = příkop,
+  Streichwehr = bok (flankovací stanoviště), Ringmaur = hradební zeď, Architectus = architekt, Bawmeister =
+  stavitel, Schlachtordnung = šik (bitevní šik), Hauffen = šik / houf, Glied = řada, Spieß = píka, Hakenschütz =
+  hákovnice / střelec. Míry: Schuch = stopa, Elen = loket, Pfund = libra, Zentner = cent.

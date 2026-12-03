@@ -1,0 +1,307 @@
+# Knižní specifika a přepisy glosáře pro ryff-1558 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/<jazyk>.yaml.
+# Tvary zde jsou Ryffův pravopis; Scheibe = terč (jinde kotouč) má v této knize přednost.
+
+hesla:
+- id: aspid
+  tvary:
+  - Aspid
+- id: bocni-obrana
+  cs: boční obranné místo
+  tvary:
+  - Streichwehr
+  - strich wehr
+  - strich wehren
+  - zwerch were
+  - zwerch wehr
+- id: borice-hradeb
+  tvary:
+  - Mauren brecher
+  - mauren brecherin
+- id: brana
+  tvary:
+  - Thor
+  - Stadtporten
+- id: cil
+  tvary:
+  - zil
+  - zweck
+- id: delo
+  tvary:
+  - Büxen
+  - Büx
+  - stuck Büxen
+  - gering Geschütz
+  - stucks Büchsen
+- id: dostrel
+  tvary:
+  - schuß
+  - Schüß
+  - Schüssen
+  - trib oder schuß
+- id: elevace
+  tvary:
+  - erhöhung
+- id: falkona
+  tvary:
+  - Falck
+- id: hejtman
+  tvary:
+  - Haubtman
+- id: hlavni-delo
+  tvary:
+  - haubt stuck
+- id: hnani
+  tvary:
+  - trieb
+  - natürlichem trib
+- id: hradba
+  tvary:
+  - Mauer
+  - maur
+  - Zwerchmauren
+- id: kavalir
+  tvary:
+  - Cauallere
+  - Cauallieren
+- id: kolubrina
+  tvary:
+  - Colubrina
+- id: kortald
+  tvary:
+  - Cortaldi
+- id: kosoctverec
+  tvary:
+  - rauten
+  - Raute
+- id: koule
+  tvary:
+  - Büchsenkugel
+  - Buchsen kugel
+  - Büxen kugel
+  - Buxen kugel
+  - Bücksenkugel
+  - Büxenkugeln
+  - Büchsen kugel
+  - 20 pfundige kugel
+  - pleykugel
+- id: kruh
+  tvary:
+  - Circkelkreiß
+  - Zirckelkreis
+  - Circkels
+  - Circkel ronde
+- id: kruzidlo
+  tvary:
+  - Circkel
+  - Zircklen
+- id: kvadrant
+  tvary:
+  - Welschen Quadranten
+- id: lancknecht
+  tvary:
+  - Landßknecht
+- id: ledek
+  tvary:
+  - Salniter
+  - Salniters
+- id: merlon
+  tvary:
+  - Merlon
+- id: mile
+  tvary:
+  - Welscher meilen
+- id: miridlo
+  tvary:
+  - absehen
+  - absehens
+  - forder absehen
+  - vorder absehen
+- id: mozdir
+  tvary:
+  - Mörser oder Böler
+- id: nabijeci-lopatka
+  tvary:
+  - ladung schauffel
+- id: nasep
+  tvary:
+  - Schütten
+  - Schütt
+  - Schüt
+  - Schütte
+  - Maurschütten
+- id: nasilny-pohyb
+  tvary:
+  - durch gewalt
+  - von gewalt
+- id: obloukovy-vystrel
+  tvary:
+  - bogen eins schuß
+- id: obvodova-hradba
+  tvary:
+  - Ringmauren
+  - Ringmaur
+  - Ringmaurn
+- id: odmocnina
+  tvary:
+  - Radix quadrata
+  - Radicem quadratam
+  - Radicem
+  - Radix
+  - Radix Cuba
+- id: olovnice
+  tvary:
+  - bleyschnur
+  - Bleywag
+  - Pley
+  - pleyschnur
+  - pleywag
+- id: palec
+  tvary:
+  - Zol
+- id: passavolante
+  tvary:
+  - Passauolante
+- id: plocha-basta
+  tvary:
+  - Piata forme
+- id: predprsen
+  tvary:
+  - Parapeti
+  - Parapetto
+- id: prikop
+  tvary:
+  - Land graben
+- id: prima-strela
+  tvary:
+  - geraden schuß
+- id: prirozeny-pohyb
+  tvary:
+  - natürliche bewegung
+  - natürliche bewegungen
+  - natürlicher bewegung
+- id: proporce
+  tvary:
+  - proportion
+  - proportz
+- id: protimina
+  tvary:
+  - Contramina
+- id: pudorys
+  tvary:
+  - grundt
+  - in grund legen
+- id: puskar
+  tvary:
+  - Büxenmeister
+  - Rüxenmeistern
+  - Büxenmeisteren
+- id: rada
+  tvary:
+  - glidren
+  - glidlang
+  - glidweiß
+- id: rondel
+  tvary:
+  - Rondel
+- id: rovnomerne-tezke-teleso
+  tvary:
+  - gleichlich schweren Cörper
+  - Corpus gleichlicher schwere
+- id: sakr
+  tvary:
+  - Sacri
+- id: sarvatka
+  tvary:
+  - scharmützlen
+- id: sik
+  tvary:
+  - geuierdten ordnung
+  - geuierten ordnung
+  - geuierdten Schlacht ordnung
+  - gefierdte Schlacht ordnung
+  - gefierten Schlacht ordnung
+  - Veldschlacht ordnung
+  - ordnung des Veldzugs
+  - ordnung eins Veldzugs
+  - vberlengte geuierdte ordnung
+- id: spice-siku
+  tvary:
+  - scharpffen spitzen
+  - scharpffe spitz
+  - gespitzte ordnung
+  - scharpff gespitzte ordnung
+- id: stopa
+  tvary:
+  - Stadtschuch
+  - stadt schuchs
+  - Werckschuch
+- id: stred-cile
+  tvary:
+  - weiß
+  - weissen
+  - Blat
+  - Plat
+  - plats
+  - plates
+  - blats
+- id: strelec
+  tvary:
+  - veldtschützen
+- id: strilna
+  tvary:
+  - Schießloch
+  - Schießlöcher
+  - Büchsenlöcher
+  - Büxenloch
+- id: stupen
+  tvary:
+  - grad
+- id: terc
+  tvary:
+  - Scheibe
+  - Scheiben
+  - blat oder scheiben
+- id: unce
+  tvary:
+  - Vntzien
+- id: usti
+  tvary:
+  - mundloch
+  - mundtloch
+  - mundstuck
+- id: vahadlo
+  tvary:
+  - Wagbalckens
+  - balckens
+- id: val
+  tvary:
+  - Walh
+  - Wahl
+  - Waal
+  - Wael
+  - Walhen
+  - Wähl
+  - Wälh
+- id: vez
+  tvary:
+  - Thurn
+  - Thürn
+  - Thurnen
+  - Thurns
+  - wart Thürnen
+- id: vypar
+  tvary:
+  - dunst
+  - dunsts
+  - dunstigen tribs
+- id: vyvrt
+  tvary:
+  - höle des Rors
+- id: zebrik
+  tvary:
+  - Sturmleiteren
+- id: zorna-cara
+  tvary:
+  - auglini
+  - lini des gesichts

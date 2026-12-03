@@ -1,0 +1,40 @@
+id: o-038v
+list: '38'
+strana: verso
+sken: 384
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    augenscheinlichen anzeigt / vnd merck aber / das in diser zal der 50. so yeder spitz allein ein Mann hatt / zween Mann ausserhalb der ordnung bleiben müssen / dann die 50. ist kein geuierdte oder quadrat zal / aber die gröst quadratzal in 50 ist / 49. darumb bleibt auff yeder seyten ein knecht vbrig / das gibt in beiden spitzen 2. Mann / wie dir dise nechst volgende Figur anzeigt.
+  cs: |-
+    ukazuje tento obrazec. Pamatuj však, že při tomto počtu 50, kdy má každá špice {spitz} na hrotu jen jednoho muže, musí dva muži zůstat mimo šik {ordnung}; neboť 50 není „čtverhranné“ čili čtvercové číslo, ale největší čtvercové číslo v 50 je 49. Proto na každé straně zbude jeden knecht {knecht}, což u obou špic dělá 2 muže, jak ti ukazuje hned následující obrazec.
+- typ: obrazek
+  soubor: drevorez-384.jpg
+  popis: |-
+    Klín proti šiku o dvou špicích (nůžkám), vysázený z figurek knechtů s píkou kosoúhle, takže orientace je obtížně čitelná. Vlevo velký trojúhelníkový šik se špicí nahoře (klín ze 100 mužů), vpravo dva menší klíny (po 49 mužích), přiléhající k sobě základnami, se špicemi nahoře a dole vpravo; u každého z nich stojí stranou jeden přebývající muž – celkem 2, o nichž mluví text.
+- typ: odstavec
+  de: |-
+    Vnnd ob es sich gleich wol ansehen lasset / als ob des Volcks / in der ordnung der zweyer spitzen / gar nahe anderhalb mal also vil wer / als der andern / in der ordnung deß ersten scharpffen spitzes / so befindet sich doch die rechte warheit auß der zal / So ist auch wol zuerachten / das die ordnung der zweien spitzen / mehr vortheils hab / die also den einigen spitz vmbringt / das er sich zu beyder seiten weren muß / so sich die ordnung allein an einer seiten weren darff / wie in nechst volgendem Capitel weiter gehandelt wirt.
+  cs: |-
+    A ačkoli to vypadá, jako by lidu v šiku o dvou špicích bylo skoro půldruhakrát tolik co v druhém šiku, totiž v šiku první ostré špice, skutečnou pravdu ukazuje počet.[^1] Lze také dobře usoudit, že šik o dvou špicích má větší výhodu, neboť tak obklíčí onu jedinou špici, že se musí bránit na obě strany, kdežto [každý díl] tohoto šiku se musí bránit jen na jedné straně, jak se dále pojednává v hned následující kapitole.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Was vortheils ein scharpff gespitzte ordnung haben mag / wann sich der Feindt nit dargegen / in ein solche ordnung der zweyen scharpffen spitzen stellen mag. Das VII. Cap.
+  cs: |-
+    Jakou výhodu může mít ostře zašpičatělý šik, nedovede-li se mu nepřítel postavit do takového šiku o dvou ostrých špicích. Kapitola VII.[^2]
+- typ: odstavec
+  de: |-
+    WA es sich aber zutragen wurde / das der Feindt ein solche Schlacht ordnung / in einem scharpffen spitz / angehen vnd bestehen müste / aber anders dann durch ein ordnung der zweyen spitzen / als in einer geuierdten ordnung / nach obgesetzter Regel gesetzet / wie dann diser zeit der gemein brauch ist / bey erfarnen Kriegßleuthen / wurde derselbig theil / so in der scharpff gespitzten ordnung stehen wurde / ob gleich zu beyden theilen / ein gleiche summa Volcks sein
+  cs: |-
+    Kdyby se však přihodilo, že by nepřítel musel takový bitevní šik {Schlacht ordnung} v ostré špici napadnout a obstát proti němu jinak než šikem o dvou špicích – totiž čtvercovým šikem {geuierdten ordnung} postaveným podle výše uvedeného pravidla, jak je dnes u zkušených válečníků {Kriegßleuthen} obecným zvykem –, měla by ta strana, která by stála v ostře zašpičatělém šiku, i kdyby na obou stranách byl stejný počet lidu,
+poznamky:
+- n: 1
+  text: |-
+    Oba šiky mají 100 mužů (2 × 49 + 2 = 100). Ryff zkracuje Tartagliovu repliku převora (Quesiti IV, 6, list 48 r), že by nikdo nevěřil, že je v nůžkách stejně mužů jako v klínu, kdyby je sám nespočítal.
+- n: 2
+  text: |-
+    Srov. Tartaglia, Quesiti IV, 7 (list 48 r – 48 v), převorův dotaz na výhodu klínu, nedovede-li nepřítel vytvořit nůžky; proti klínu stojí šik „čtvercový co do plochy“ (forma quadra di terreno), jak je dnes zvykem.

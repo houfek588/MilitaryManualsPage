@@ -1,0 +1,76 @@
+id: 004r
+list: '4'
+strana: recto
+sken: 219
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Die drit Suppositiom oder satzung.
+  cs: Třetí předpoklad čili ustanovení.[^1]
+- typ: odstavec
+  de: |-
+    MAn vermisset oder mutmasset / wo zwey gleichlich schwere Cörper gleichen effect / oder endtliche wirckung thun werden (nach gemeinem sententz) gegen irem widerstand / wo solche auch gleich / das sie in gleicher schnelligkeit / das spacium beider instantzien durchgehen werden.
+  cs: |-
+    Usuzuje se čili dohaduje, že vykonají-li dvě rovnoměrně těžká tělesa {gleichlich schwere Cörper} (podle obecného mínění) stejný účinek čili konečné působení proti svému odporu, a je-li i ten [odpor] stejný, projdou úsek mezi oběma okamžiky stejnou rychlostí.
+- typ: nadpis
+  uroven: 3
+  de: Die vierdt Supposition oder satzung.
+  cs: Čtvrtý předpoklad čili ustanovení.
+- typ: odstavec
+  de: |-
+    SO aber solche vngleichliche effect oder endliche wirckung thun werden / wird daraus warhafftiglichen vermessen vnd gemutmasset / das sie in vngleicher schnelligkeit getrieben werden / vnd das dasselbig seinen effect oder endtliche wirckung krefftiger thun werd / welches am schnellisten getrieben worden.
+  cs: |-
+    Vykonají-li však taková tělesa nestejné účinky čili konečná působení, usuzuje se a dohaduje se z toho právem, že jsou hnána nestejnou rychlostí a že svůj účinek čili konečné působení vykoná silněji to těleso, které bylo hnáno nejrychleji.
+- typ: nadpis
+  uroven: 3
+  de: Die fünfft vnd letzt suppotion oder satzung.
+  cs: Pátý a poslední předpoklad čili ustanovení.
+- typ: odstavec
+  de: |-
+    DIe effect oder krefftige wirckung der gleichlich schweren Cörper / die einander gleich sind / vnd in gleicher distantz geschehen des gewaltigen trib / gegen gleichem widerstand / die werden einander gleich geachtet.
+  cs: |-
+    Účinky čili silná působení rovnoměrně těžkých těles, která jsou sobě rovna a [jsou vržena] na stejnou vzdálenost {distantz} od násilného vrhače {gewaltigen trib} proti stejnému odporu, se pokládají za sobě rovné.
+- typ: nadpis
+  uroven: 3
+  de: Der erst gemein sententz.
+  cs: První obecná zásada.[^2]
+- typ: odstavec
+  de: |-
+    SO ein yedes gleichlich schwer Corpus höher herab fallet / on gewalt durch natürlichen trib / ye krefftigeren effect es thut gegen seinem widerstand.
+  cs: |-
+    Čím z větší výšky padá každé rovnoměrně těžké těleso bez násilí, přirozeným hnaním {natürlichen trib}, tím silnější účinek vykoná proti svému odporu.
+- typ: odstavec
+  de: Solche höhe sol gegen dem widerstand verstanden werden.
+  cs: Tato výška se má rozumět [jako výška] nad odporem.
+- typ: nadpis
+  uroven: 3
+  de: Der ander gemein sententz.
+  cs: Druhá obecná zásada.
+- typ: odstavec
+  de: |-
+    WO gleichlich schwere Cörper die ein ander gleich sind von gleicher höhe / komen gegen gleichem widerstand in natürlichem trieb / werden sie gleichen effect thun.
+  cs: |-
+    Padají-li rovnoměrně těžká tělesa, která jsou sobě rovna, přirozeným hnaním ze stejné výšky na stejný odpor, vykonají stejný účinek.
+- typ: odstavec
+  de: |-
+    WO aber solche von vngleicher höhe kommen / werden sie auch vngleichlichen effect thun / vnnd das so vom höchsten kompt / das thut den krefftigsten effect / vnd sol allezeit verstanden werden / das solche höhe gegen dem widerstand genommen werden sol.
+  cs: |-
+    Padají-li však z nestejné výšky, vykonají také nestejný účinek, a to, které padá z nejvyššího místa, vykoná účinek nejsilnější; přitom je třeba vždy rozumět, že se tato výška má brát nad odporem.
+- typ: nadpis
+  uroven: 3
+  de: Der dritt gemein sententz.
+  cs: Třetí obecná zásada.
+- typ: odstavec
+  de: |-
+    SO ein gleichlich schwer Corpus in einem tryb / von gewalt beschehen / einen widerstand antrifft / je neher derselbig widerstand / dem anfang solches trybs / ye grösseren effect solches Corpus gegen dem selbigen widerstand thut.
+  cs: |-
+    Narazí-li rovnoměrně těžké těleso hnané násilím {von gewalt} na odpor, vykoná proti tomuto odporu tím větší účinek, čím blíže je tento odpor k počátku takového hnaní.
+poznamky:
+- n: 1
+  text: |-
+    V tisku „Suppositiom“ a níže „suppotion“ – tiskové chyby za „Supposition“; ponecháno podle tisku.
+- n: 2
+  text: |-
+    Obecné zásady (lat. sententiae communes, u Tartaglii „comune sententie“) jsou axiómy, z nichž se dokazují následující věty (propositiones). Třetí zásada je jádrem Tartagliova učení, že koule vystřelená z děla působí nejsilněji nablízko, protože se násilný pohyb s rostoucí vzdáleností od počátku zpomaluje (srov. Tartaglia, Quesiti I, dotaz 15, list 22 r, kde se odvolává na 4. větu I. knihy Nova scientia).

@@ -1,0 +1,62 @@
+id: 010r
+list: '10'
+strana: recto
+sken: 231
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Die erst supposition oder satzung.
+  cs: První předpoklad čili ustanovení.[^1]
+- typ: odstavec
+  de: |-
+    ALle natürliche bewegungen der Cörper / die gleichliche schwere haben / beschehen vnter jn selber auch gegen der Perpendicular des Horizonten / in gleicher distantz.
+  cs: |-
+    Všechny přirozené pohyby {natürliche bewegungen} těles, která mají rovnoměrnou tíhu, probíhají navzájem i vůči kolmici {Perpendicular} obzoru {Horizonten} ve stejné vzdálenosti {distantz} [tj. rovnoběžně].
+- typ: odstavec
+  de: |-
+    WIewol zwo natürliche bewegungen oder trieb / gleichlich schwerer Cörper vnter einander selber / nimmer mehr / desgleichen auch nicht gegen der Perpendicular lini / des Horizonten gantz perfect vnnd eigentlich inn gleicher weite stehen mögen / darumb das sie / wo das Erdrich dem Lufft wolt weichen / on zweiffel zusamen stossen wurden beim Centro / oder mittel puncten der Welt (nach außweisung der letzten proposition Euclidis im ersten Buch) werden sie doch alle in gleicher weite von einander steen / verstanden werden mögen (als wir in diser ersten satzung fürgeben vnd gesetzet haben) Dieweil solcher yrthumb gantz vnmercklichen vnd nit gespürt werden mag / in solchem kleinen spacio / darumb setzen wir solche alle gleicher distantz / gegen einander / vnd auch mit des Horizonten perpendicular lini.
+  cs: |-
+    Ačkoli dva přirozené pohyby čili hnaní {trieb} rovnoměrně těžkých těles nemohou nikdy být od sebe navzájem, a stejně tak ani od kolmice obzoru, zcela dokonale a přesně ve stejné vzdálenosti – protože by se, kdyby země ustupovala jako vzduch, bezpochyby setkaly ve středu čili středovém bodu světa (podle poslední věty první knihy Eukleidovy)[^2] –, lze je přece všechny chápat tak, že stojí od sebe ve stejné vzdálenosti (jak jsme v tomto prvním ustanovení předložili a stanovili). Protože je taková chyba na tak malém úseku zcela neznatelná a nelze ji postřehnout, klademe je všechny ve stejné vzdálenosti od sebe navzájem i od kolmice obzoru.
+- typ: nadpis
+  uroven: 3
+  de: Die ander supposition oder satzung.
+  cs: Druhý předpoklad čili ustanovení.
+- typ: odstavec
+  de: |-
+    EIn yeder trib / so von gewalt getriben wirdt / eins gleichlich schweren Cörpers (oder schuß einer Büchsenkugel) der ausserhalb der Perpendicular lini / des Horizonten gehet / ist zum theil gerad oder stracks / vnnd zum theil krumb / oder gehet im bogen / vnd gibt der bogen ein ronden bogen eines Zirckelkreiß.
+  cs: |-
+    Každé hnaní rovnoměrně těžkého tělesa (čili výstřel {schuß} dělové koule {Büchsenkugel}), které je vedeno násilím a jde mimo kolmici obzoru, je zčásti přímé čili rovné a zčásti zakřivené, totiž jde v oblouku; a tento oblouk tvoří okrouhlý oblouk kruhu.[^3]
+- typ: odstavec
+  de: |-
+    WIewol in keinem trib der mit gewalt beschicht / der schuß eins gleichlich schweren Cörpers / oder Büchsenkugel / der ausserhalb der Perpendicular beschicht des Horizonten / nimmer mehr ein gerade lini haben mag / die perfect oder vollkomenlich gerad sey / von wegen der schwere solches Corpus / welche allein sich zeucht / vnd neigt gegen dem Centro oder mittel puncten der Welt / doch nit deste weniger wirdt / der selbig theil / so am wenigsten krumb ist / also das wir seine krümme sichtbarlichen nit mercken oder warnemen / ein gerade lini genant / durch die satzung / aber die so scheinbarlich krumb / oder gebogen ist / setzen wir ein Circkelbogen eins ronden Circkelkreiß.
+  cs: |-
+    Ačkoli při žádném hnaní, které se děje násilím, nemůže mít výstřel rovnoměrně těžkého tělesa čili dělové koule, jdoucí mimo kolmici obzoru, nikdy čáru, která by byla dokonale čili úplně přímá – kvůli tíze takového tělesa, která sama táhne a sklání se ke středu čili středovému bodu světa –, přesto se ta část, která je nejméně zakřivená, takže její zakřivení viditelně nepostřehneme ani nezpozorujeme, podle tohoto ustanovení nazývá přímou čarou; tu část, která je zřetelně zakřivená čili prohnutá, však klademe za kruhový oblouk okrouhlého kruhu.
+- typ: nadpis
+  uroven: 3
+  de: Die dritt satzung oder supposition.
+  cs: Třetí ustanovení čili předpoklad.
+- typ: odstavec
+  de: |-
+    EIn yedes gleichlich schwer Corpus (als ein Lod oder Büchsenkugel) wirdt zu end solchs trybs / der von gewalt beschicht ausserhalb der perpendicular lini / des Horizonten am nechsten natürlicher bewegung seinen tryb haben / biß zu end des schuß / vnd sich mit dem bogen solchs schuß erstrecken.
+  cs: |-
+    Každé rovnoměrně těžké těleso (jako kulka nebo dělová koule) bude mít na konci takového hnaní, které se děje násilím mimo kolmici obzoru, hned nato až do konce výstřelu své hnaní přirozeným pohybem, a ten bude navazovat na oblouk takového výstřelu.[^4]
+- typ: odstavec
+  de: |-
+    ZV besserem verstandt diser supposition oder satzung / setze ich ein exempel / So ein schuß beschicht / also das ein gleichlich schwer Corpus mit gewalt durch die Lufft getrieben wirdt / ausserhalb der perpendicular lini des Horizonten / so sprich vnd setz ich / das zum end solcher schuß (wo kein widerstand darzwischen / da er antreffen mag) solchs Corpus inn natürlicher bewegung getriben werde / welche bewegung anhengig sey / oder sich erstrecke in den bogen / oder krummen theil des gantzen schuß / von dem trib an der mit gewalt beschicht / wie in volgender figur durch die lini mit ABCD anzeigt wirdt / in welcher der gantz trib / so mit gewalt beschicht / von A zu BC sich erstreckt / vnd das vberig teil von C zu D / das theil der natürlichen bewegung gibt vnd ist dise lini der anderen / so von gewalt getriben wirdt angehenckt / welches vnser fürhaben dises orts zu erweisen.
+  cs: |-
+    Pro lepší porozumění tomuto předpokladu čili ustanovení uvádím příklad: Děje-li se výstřel tak, že rovnoměrně těžké těleso je hnáno násilím vzduchem mimo kolmici obzoru, pravím a stanovím, že na konci takového výstřelu (není-li mezi tím odpor, na který by narazilo) je toto těleso hnáno přirozeným pohybem, a tento pohyb navazuje čili se připojuje k oblouku čili zakřivené části celého výstřelu, počínaje od hnaní, které se děje násilím – jak je v následujícím obrazci ukázáno čarou ABCD. V ní se celé hnaní, které se děje násilím, táhne od A k BC a zbývající část od C k D tvoří část přirozeného pohybu; a tato čára je připojena k té druhé, která je hnána násilím. To jsme zde chtěli prokázat.
+poznamky:
+- n: 1
+  text: |-
+    Předpoklady druhé knihy odpovídají „suppositioni“ druhé knihy Tartagliovy Nova scientia (1537). Druhý předpoklad je jádrem Tartagliovy teorie dráhy: přímá násilná část, kruhový oblouk a svislý přirozený pád.
+- n: 2
+  text: |-
+    Odkaz na „poslední větu první knihy Eukleidovy“ je nepřesný – poslední věty první knihy Základů (I, 47–48) jsou Pythagorova věta a věta k ní obrácená. Myšlenka, že svislice se sbíhají ve středu Země, s nimi nesouvisí; Ryff (či jeho předloha) se zřejmě odvolává na Eukleida jen obecně. Ponecháno podle tisku.
+- n: 3
+  text: |-
+    Tartaglia v Nova scientia předpokládá, že zakřivená část dráhy je oblouk kružnice, na který přímá část navazuje jako tečna. V tisku „bogenein“ (spojeno) rozděleno na „bogen ein“; „vokomenlich“ (chybějící nadtržení) rozepsáno „vollkomenlich“.
+- n: 4
+  text: |-
+    Smysl: na konci násilného hnaní přechází koule do přirozeného pohybu (svislého pádu), který plynule navazuje na oblouk dráhy. Závorky jsou v tisku sázeny nedůsledně („darzwischen / da er antreffen mag (“); v přepisu sjednoceny. „von dem trib ander mit gewalt“ rozděleno „an der“.

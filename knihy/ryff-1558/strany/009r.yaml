@@ -1,0 +1,81 @@
+id: 009r
+list: '9'
+strana: recto
+sken: 229
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Die vierdt definition.
+  cs: Čtvrtá definice.
+- typ: odstavec
+  de: |-
+    DEn Horizonten / nennen wir ein Circkelronde lini / welche nit allein die vnterste halbe Spher / vom oberen halben theil vnterscheidet / sonder ein yedes gleichlich schwer Corpus / als ein Lod / oder Büchsenkugel / wann solche mit gewalt getriben / oder geschossen ist / in zwey gleiche halbe theil vnterscheidet / vnd hat diser ronder Zirckelkreiß ein gleich Centrum mit dem selbigen Corpus.
+  cs: |-
+    Obzorem {Horizonten} nazýváme kruhově okrouhlou čáru, která nejen odděluje dolní polovinu sféry od horní poloviny, ale dělí na dvě stejné poloviny i každé rovnoměrně těžké těleso {gleichlich schwer Corpus}, jako kulku nebo dělovou kouli {Büchsenkugel}, když je hnáno čili vystřeleno násilím; a tento okrouhlý kruh má týž střed jako ono těleso.[^1]
+- typ: nadpis
+  uroven: 3
+  de: Die fünfft definition.
+  cs: Pátá definice.
+- typ: odstavec
+  de: |-
+    EIn halber Diameter des Horizonten / ist die lini / welche vom Centro erstreckt / sich in den ronden Circkelkreis endet / gegen derselbigen seiten / dahin das Corpus / oder Büchsenkugel / sol getriben werden / durch den gewalt.
+  cs: |-
+    Poloměrem obzoru je čára, která se táhne ze středu a končí v okrouhlém kruhu na té straně, kam má být těleso čili dělová koule hnána silou.
+- typ: nadpis
+  uroven: 3
+  de: Die sechst definition.
+  cs: Šestá definice.
+- typ: odstavec
+  de: |-
+    EIn Perpendicular lini / oder Pley rechte lini / des Horizonten / wirdt die lini genandt / welche vom Polo des Horizonten / den man den end puncten nennet / gezogen wirdt / gerad auff das mittel Centrum / desselbigen biß herab auff das Centrum / oder mittel puncten der Welt.
+  cs: |-
+    Kolmicí {Perpendicular lini} čili olovnou čarou {Pley rechte lini} obzoru se nazývá čára, která se vede od pólu obzoru, jenž se nazývá koncovým bodem,[^2] přímo na jeho prostřední střed a odtud dolů až ke středu čili středovému bodu světa.
+- typ: nadpis
+  uroven: 3
+  de: Die sibend definition.
+  cs: Sedmá definice.
+- typ: odstavec
+  de: |-
+    ABer das theil / so oberhalb vom Centro / zum Polo gezogen wirdt / nennen wir die Pleyrichtig oder Perpendicular lini / ob dem Horizonten / wie die ander / von solchem Centro des Horizonten / biß auff das Centrum der welt gezogen / die perpendicular / oder pleyrecht lini vnterhalb dem Horizonten genandt wirdt.
+  cs: |-
+    Tu část, která se vede nahoru od středu k pólu, nazýváme olovnou čili kolmou čarou nad obzorem, tak jako se ta druhá, vedená od tohoto středu obzoru až ke středu světa, nazývá kolmou čili olovnou čarou pod obzorem.
+- typ: nadpis
+  uroven: 3
+  de: Die acht definition.
+  cs: Osmá definice.
+- typ: odstavec
+  de: |-
+    EIn solcher trib / der mit gewalt beschicht / als ein schuß / wirdt genant ein trib nach der ebne eins Horizonten / wann sich solcher schuß zu anfang erstreckt / nach der lini des halben Diameters des Horizonten.
+  cs: |-
+    Hnaní {trib}, které se děje násilím, jako výstřel {schuß}, se nazývá hnaním v rovině obzoru,[^3] když se takový výstřel na počátku táhne podél čáry poloměru obzoru.
+- typ: nadpis
+  uroven: 3
+  de: Die neundt definition.
+  cs: Devátá definice.
+- typ: odstavec
+  de: |-
+    WIr nennen aber ein solchen trib / oder schuß / ein erhabnen oder erhöchten trib / vber den Horizonten / wo er solcher gestalt getriben wird das er zum theil ein scharpffen winckel geb / mit dem halben Diameter des Horizonten / vnd oberhalb dem Horizonten / ye grösser solcher scharpfer winckel sein wirdt / ye höher solche erhöhung gesetzet wirdt / wann aber solcher winckel / ein gerechter winckel ist / nennet man solchen schuß / ein geraden schuß / vber den Horizonten.
+  cs: |-
+    Takové hnaní čili výstřel nazýváme zdviženým čili zvýšeným hnaním nad obzor, když je hnáno tak, že svírá s poloměrem obzoru, a to nad obzorem, ostrý úhel; čím větší bude tento ostrý úhel, tím vyšší je taková elevace {erhöhung}.[^4] Je-li však tento úhel pravý, nazývá se takový výstřel výstřelem přímo vzhůru nad obzor.[^5]
+- typ: nadpis
+  uroven: 3
+  de: Die zehendt definition.
+  cs: Desátá definice.
+poznamky:
+- n: 1
+  text: |-
+    Srov. Tartaglia, Nova scientia (1537), kniha II, definice obzoru: obzor je kruh, jehož středem je střed vrženého tělesa. Ryff převádí Tartagliovu „orizonte“ jako „Horizont“; s obzorem (vodorovnou rovinou) souvisí v překladu Quesiti „vodorovná poloha“ (it. a livello) a „poloha rovnosti“ (sito della equalita).
+- n: 2
+  text: |-
+    Pól obzoru = zenit, bod přímo nad pozorovatelem (či nad tělesem); „end puncten“ – koncový bod kolmice.
+- n: 3
+  text: |-
+    Tj. vodorovný výstřel; Tartaglia: tiro „per il piano dell’orizzonte“, v Quesiti „v poloze rovnosti“ (sito della equalita), kdy dělo stojí vodorovně.
+- n: 4
+  text: |-
+    „Erhöhung“ (doslova zvýšení, zdvih) odpovídá Tartagliově „elevatione“; úhel mezi osou hlavně a vodorovným poloměrem obzoru je úhel elevace. Tisk tu sází „ye höher solche erhöhung gesetzet wirdt“ (tím výše je taková elevace postavena).
+- n: 5
+  text: |-
+    „Gerader schuß vber den Horizonten“ – výstřel kolmo vzhůru (elevace 90°), Tartagliův „tiro perpendicolare“. Nezaměňovat s „přímým výstřelem“ (geraden schuß), tj. přímou částí dráhy střely, ani s Tartagliovým „punto in bianco“.

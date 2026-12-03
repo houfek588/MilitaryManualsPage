@@ -1,0 +1,41 @@
+id: 008v
+list: '8'
+strana: verso
+sken: 228
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    ALs so ein schuß beschehe vom puncten C / zum puncten D / wie volgende lini CD anzeigt.
+  cs: |-
+    Jako když se výstřel {schuß} děje z bodu C do bodu D, jak ukazuje následující čára CD.
+- typ: obrazek
+  soubor: drevorez-228.jpg
+  popis: |-
+    Krajina s řekou; vlevo dole stojí na podstavci krátký moždíř, k němuž přistupují dva muži, přední s doutnající zapalovací holí. Z ústí moždíře šlehá vysoký plamen a stoupá z něj oblouk – zakřivená dráha střely, která se stáčí doprava a končí nahoře u pravého okraje obrazu tečkou (koulí). Uprostřed kamenný pilíř a povalený kříž, vpravo velký listnatý strom a suchý strom, v pozadí hrad, věž a domy. Písmena C a D v otisku nejsou zřetelná (u plamene je snad malé D).
+- typ: nadpis
+  uroven: 3
+  de: Die drit definition.
+  cs: Třetí definice.
+- typ: odstavec
+  de: |-
+    EIn bewegung oder schuß der zum theil gerad / vnd zum theil krumb oder im bogen gehet / nennen wir den / so ein Corpus / oder Buchsen kugel / zum theil in der geraden lini / vnd zum theil im bogen geet im schuß / von einem ort zum andern durch gewalt getriben.
+  cs: |-
+    Pohybem čili výstřelem, který jde zčásti přímo a zčásti zakřiveně čili v oblouku, nazýváme ten, při němž jde těleso čili dělová koule {Buchsen kugel} hnaná násilím z jednoho místa na druhé ve výstřelu zčásti po přímé čáře a zčásti v oblouku.
+- typ: odstavec
+  de: |-
+    ZV einem exempel beschaw volgende Figur / als wo solcher trib oder schuß / vom A außgieng / gegen G / ist die lini EGF halb gerad vnnd halb gebogen / der gerad theil ist bezeichnet mit EF / der bogen mit FG / Aber darumb das dise beide linien / beim F / ein krümme inn ein Eck geben wirdt / darumb solcher schuß für ein gantzen trib gerechnet / Wo aber an gemeltem F / ein winckel entstünd / von der zusamen stossung solcher beider lini / gebe anzeigung / das solcher trieb / von zweyerley vngleicher bewegung beschehe / wie dann auch gleicher gestalt nit gesetzet werden mag / das EFG ein gantze lini sey / allein / sonder zwo linien aneinander gestossen / als ein gerade lini / vnnd krumme oder bogen lini.
+  cs: |-
+    Jako příklad si prohlédni následující obrazec: kdyby takové hnaní {trib} čili výstřel vycházel z A[^1] směrem ke G, je čára EGF napůl přímá a napůl zakřivená; přímá část je označena EF, oblouk FG. Ale protože tyto dvě čáry u F dávají zakřivení [a ne] roh,[^2] počítá se takový výstřel za jedno celé hnaní. Kdyby však na řečeném místě F vznikl ze styku obou čar úhel, ukazovalo by to, že se takové hnaní děje dvojím nestejným pohybem. Stejně tak nelze tvrdit, že EFG je jediná celá čára, nýbrž jsou to dvě čáry k sobě připojené, totiž přímá čára a křivá čili oblouková čára.
+- typ: obrazek
+  soubor: drevorez-228b.jpg
+  popis: |-
+    Dělo na kolové lafetě vpravo, u něho puškař a před ním muž, který ukazuje rukou k cíli; vedle děla leží koule. Z ústí (bod E) vychází dým a dráha koule stoupá šikmo v přímce, nad pahorkem přechází v oblouk s vrcholem F a klesá vlevo až k bodu G, kde koule dopadá na úpatí kopce před městem s věžemi.
+poznamky:
+- n: 1
+  text: |-
+    Tak v tisku („vom A außgieng“); na obrazci vychází dráha z bodu E u ústí děla, „A“ je patrně chyba za „E“. Rovněž „die lini EGF“ má podle dalšího textu znít „EFG“. Ponecháno podle tisku.
+- n: 2
+  text: |-
+    „ein krümme inn ein Eck geben wirdt“ – doslova „dávají zakřivení v roh“; podle následující věty („kdyby však v F vznikl úhel …“) se míní, že se přímá a oblouková část v bodě F stýkají plynule, bez úhlu (u Tartaglii se přímá čára oblouku dotýká). Proto je doplněno „[a ne]“. Srov. definice druhé knihy Tartagliovy Nova scientia (1537).

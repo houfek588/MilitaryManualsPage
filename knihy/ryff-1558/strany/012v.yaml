@@ -1,0 +1,40 @@
+id: 012v
+list: '12'
+strana: verso
+sken: 236
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    ZV merem verstand diser proposition setze ich den halben Diameter/der ebne des Horizonten/die lini AB/vnd die perpendicular lini des Horizonten/CAD/vnnd die lini oder trib des schuß/durch welchem die kugel getriben wirdt/die lini AEF/vnd für den bogen/oder krümme des schuß/des Zirckeltrums EF/vnd die lini FG/den gang/welchem solches gleich schwer Corpus (oder Büchsenkugel) auß natürlicher bewegung/durchgeet/die lini FG/so sprich ich nun das der bogen EF der vierdt teil sey der Circumferentz desselbigen Zirckelkreiß/daruon er entsprungen. Dann so ich die lini der natürlichen bewegung GF erstreck gegen dem halben Diameter des Horizonten/in solcher gestalt/das sie zusamen treffen im puncten H/vnnd aber der natürlich trib C GH (nach außweisung der ersten supposition dises Buchs) inn gleicher weite stehet gegen der Perpendicular lini CAD/wirdt derhalben der winckel FHA (nach außweisung der 19 proposition des ersten buchs Euclidis) gleich sein dem winckel HAC/welcher ein gerechter winckel ist/darumb auch der eusser winckel FHB (nach außweisung der 13 proposition des ersten buchs Euclidis (ein gerechter winckel sein wirdt/darumb vier gerechter winckel/in geuierter proportion steen werden gegen dem eussersten winckel/darumb auch nun die gantz Circumferentz von welcher gemelter bogen EF entsprungen (nach außweisung der dritten proposition dises buchs auch in geuierdter proportion steen wirdt/gegen solchem bogen EF/darumb wirdt solcher bogen der vierdt theil sein müssen/der gantzen Circumferentz/solchs Zirckelkreiß/welches vnser fürhaben ist/das wir haben erweisen wöllen.
+  cs: |-
+    Pro lepší porozumění této větě kladu za poloměr roviny obzoru {Horizonten} čáru AB a za kolmici {perpendicular lini} k obzoru čáru CAD; za čáru čili hnaní {trib} výstřelu, jímž je koule hnána, čáru AEF; za oblouk čili zakřivení výstřelu úsek kruhu EF; a čáru FG za dráhu, kterou takové rovnoměrně těžké těleso (čili dělová koule {Büchsenkugel}) prochází přirozeným pohybem {natürlicher bewegung}. Pravím tedy, že oblouk EF je čtvrtinou obvodu toho kruhu, z něhož vznikl. Neboť prodloužím-li čáru přirozeného pohybu GF k poloměru obzoru tak, aby se s ním setkala v bodě H, a protože přirozené hnaní C GH[^1] je (podle prvního předpokladu této knihy) rovnoběžný s kolmicí CAD, bude tedy úhel FHA (podle 19. věty první knihy Eukleidovy)[^2] roven úhlu HAC, který je pravý; proto bude i vnější úhel FHB (podle 13. věty první knihy Eukleidovy) pravý. Čtyři pravé úhly tedy budou k tomuto vnějšímu úhlu ve čtyřnásobném poměru, a proto (podle třetí věty této knihy) bude i celý obvod, z něhož řečený oblouk EF vznikl, k tomuto oblouku EF ve čtyřnásobném poměru. Proto musí být tento oblouk čtvrtinou celého obvodu onoho kruhu, což jsme chtěli dokázat.
+- typ: obrazek
+  soubor: drevorez-236.jpg
+  popis: |-
+    Dřevořez s krajinou jako ilustrace ke čtvrté větě: na pahorku vpravo stojí dělo na dvoukolové lafetě se dvěma muži obsluhy, ústí hlavně je v bodě A. Z bodu A vede doleva vodorovná přímka (poloměr roviny obzoru) přes body E a H až k B na levém okraji; bodem A prochází svislá kolmice CAD (C nahoře v oblacích, D dole na svahu). Dráha koule: přímý úsek AE po vodorovné přímce, od E zakřivený oblouk EF klesající doleva dolů a od F svislý pád až k G u dolního okraje; prodloužením přímky GF vzhůru vzniká na vodorovné přímce bod H. V krajině skalnatý ostroh s velkou vrbou a stojícím halapartníkem, vlevo pahorek a městečko s kostelní věží u vody, vpravo na klikaté cestě postava v plášti a klobouku ukazující k dělu.
+- typ: nadpis
+  uroven: 3
+  de: Die fünfft proposition oder auffgab.
+  cs: Pátá věta čili úloha.
+- typ: odstavec
+  de: |-
+    SO ein tryb/oder schuß/der durch gewalt beschicht/eins gleichlich schweren Corpus/oder büchsenkugel/vber den Horizonten gerichtet wirdt/wirdt der bogen des selbigen/den vierdten theil grösser sein/dann ein viertheil/der gantzen Circumferentz des Circkelkreiß/von welchem er verursacht wirdt/oder in die ronde zogen/vnd ye höher solcher schuß vbersich gerichtet wirdt/ye grösser solcher bogen sein wirdt/vber den vierdten theil der gantzen Circumferentz/doch mag er nimmer mehr dahin gerichtet werden/das solcher bogen gerad ein halben Zirckelkreiß gebe.
+  cs: |-
+    Je-li hnaní {tryb} čili výstřel {schuß} rovnoměrně těžkého tělesa {gleichlich schweren Corpus} čili dělové koule, který se děje násilím, namířen nad obzor, bude jeho oblouk větší[^3] než čtvrtina celého obvodu kruhu, z něhož vzniká čili podle něhož se zakřivuje do kola; a čím výše je takový výstřel namířen vzhůru, tím víc bude takový oblouk přesahovat čtvrtinu celého obvodu. Nikdy však nemůže být namířen tak, aby takový oblouk dal přesně půlkruh.
+- typ: odstavec
+  de: |-
+    ZV mererem verstandt nimb zu einem exempel des halben Diameters der ebne des Horizonten/die lini AB/vnnd die perpendicular des Horizonten/die lini CAD/vnd den trib so von gewalt beschicht/eins gleichlichen schweren Corpus oder schuß einer büchsenkugel/die lini AEF/vnd der bogen solchs schuß sey EF/vnd die lini des vberigen schuß FG/sey der trib/so nach nachlassung des gewalts von natürlicher bewegung beschicht.
+  cs: |-
+    Pro lepší porozumění vezmi za příklad: za poloměr roviny obzoru čáru AB, za kolmici k obzoru čáru CAD a za hnaní rovnoměrně těžkého tělesa, které se děje násilím, čili výstřel dělové koule čáru AEF; oblouk tohoto výstřelu budiž EF a čára zbývající části výstřelu FG budiž hnaní, které se po ochabnutí násilí děje přirozeným pohybem.
+poznamky:
+- n: 1
+  text: |-
+    Tak v tisku („trib C GH“); míněna je přímka GH (prodloužení svislého pádu FG až k vodorovné přímce v bodě H), písmeno C je patrně omyl sazby.
+- n: 2
+  text: |-
+    Rovnost střídavých úhlů u rovnoběžek dokazuje 29. věta první knihy Základů (tak ji Ryff cituje i na listu 13 r); „19“ je patrně tisková chyba.
+- n: 3
+  text: |-
+    Tisk má nadbytečně „den vierdten theil grösser sein/dann ein viertheil“ (o čtvrtinu větší než čtvrtina); smysl věty – oblouk je větší než čtvrtina obvodu – plyne z důkazu, přeloženo podle smyslu.

@@ -1,0 +1,70 @@
+id: 021v
+list: '21'
+strana: verso
+sken: 254
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    dieweil sie in gleicher schwere sind/vnnd in gleicher weite vom Centro angehenckt/auff aciden armen AC/vnd CB/der fürgenomenen Wag (welche/wie zu anfang bedingt worden) beide in gleicher lenge sein müssen/nach außweisung der ersten petition/vom Archimede angezogen/im buch vom Centro der schwere/volgt darauß das solche beide angehenckte Cörper in der wag insteen werden/on allen außschlag wie dir dise hie bey gesetzte figur glarlichen anzeigt.
+  cs: |-
+    jsou stejně těžká a jsou zavěšena ve stejné vzdálenosti od středu na obou[^1] ramenech AC a CB navržené váhy, která (jak bylo na začátku ustanoveno) musí být obě stejně dlouhá, plyne z toho podle prvního postulátu, který uvádí Archimédés v knize o těžišti,[^2] že obě zavěšená tělesa budou stát v rovnováze, bez jakékoli výchylky, jak ti zřetelně ukazuje zde připojený obrazec.
+- typ: odstavec
+  de: |-
+    WEiter sol aus dem Centro C ein Circkelkreiß auffgerissen werden/in der weite als lang der ein arm sein wirdt/obgesetztes Wagbalckens/vnd sey diser Circkel bezeichnet EAFB/Nun setzen wir dises Circkels Circumferentz für den gang/im auff vnnd niderwegen/der mittel punckten beider angehefften Cörper/der beiden arm des wagbalckens/vmb jr Centrum C/auff vnd nider geend/wie dir dise figur anzeigt/damit dir aber dise volgende einleitung klarer vnd verstendtlicher/wöllen wir dir volgends etliche kurtze Regel der außlegung oder definition sampt etlichen gewisen satzungen erzelen/so von den Mathematicis Suppositiones genant werden.
+  cs: |-
+    Dále se má ze středu C opsat kruh {Circkelkreiß} o poloměru rovném délce jednoho ramene výše uvedeného vahadla {Wagbalckens} a tento kruh budiž označen EAFB. Obvod tohoto kruhu nyní pokládáme za dráhu, kterou by při pohybu nahoru a dolů opsaly středy obou těles připevněných na obou ramenech vahadla, otáčejících se nahoru a dolů kolem svého středu C, jak ti ukazuje tento obrazec. Aby ti však byl následující úvod jasnější a srozumitelnější, vyjmenujeme ti dále několik krátkých pravidel výkladu čili definic spolu s několika jistými ustanoveními, která matematikové nazývají předpoklady.
+- typ: obrazek
+  soubor: drevorez-254.jpg
+  popis: |-
+    Kruh EAFB se středem C: svislý průměr EF (E nahoře, F dole) a vodorovný průměr AB, tj. vahadlo vah, na jehož koncích jsou malá kruhová tělesa A a B. Obvod velkého kruhu představuje dráhu, kterou opisují středy těles při otáčení vahadla kolem C. Odpovídá Tartagliovu obrazci v Quesiti I, 2 (list 8 v).
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Die erste definition oder Regel der außlegung/diser kurtzen einleitung/von rechtem verstandt der Gewicht.
+  cs: |-
+    První definice čili pravidlo výkladu tohoto krátkého úvodu o správném pochopení tíže.
+- typ: odstavec
+  de: |-
+    WAnn die beide obgemelte Cörper/zu end beyder ärmlein der wagen/gerad in der wagen instend/so sprechen wir das solche gleichlichen instandent/in der Wag/wie die fürgesetzte figur eigentlichen anzeigt.
+  cs: |-
+    Když obě výše zmíněná tělesa na koncích obou ramének vah stojí přímo v rovnováze, říkáme, že stojí v poloze rovnosti, ve vodorovné poloze vah, jak náležitě ukazuje předchozí obrazec.[^3]
+- typ: nadpis
+  uroven: 3
+  de: Die ander definition.
+  cs: Druhá definice.
+- typ: odstavec
+  de: |-
+    SO von den oben herab in mitte/durch solchen Circkel ein gerade lini nach der Bleywag gezogen wirdt/durch das Centrum C/als in obgesetzter figur/solche Perpendicular lini ECE bezeichnet ist/wird in diser einleitung dieselbige lini/die lini des geraden instands/oder direction genandt.
+  cs: |-
+    Vede-li se shora dolů středem tohoto kruhu přímá čára podle olovnice {Bleywag}, procházející středem C – v předchozím obrazci je tato kolmice {Perpendicular lini} označena ECE[^4] –, nazývá se tato čára v tomto úvodu čárou přímého stání čili čárou směru.
+- typ: nadpis
+  uroven: 3
+  de: Volgend die satzungen.
+  cs: Následují předpoklady.
+- typ: nadpis
+  uroven: 3
+  de: Die erste satzung oder suppsition.
+  cs: První ustanovení čili předpoklad.
+- typ: odstavec
+  de: |-
+    WEiter ist wol vnd eigentlichen zu mercken/das für gewiß gesetzet wirt/das ein yedes Corpus (das ein schwere hat/vmb souil schwerer ist/ye weniger die wag von dem ort da solches schwer Corpus gefunden wirdt/im abfal/oder absteigen/krum oder gebogen ist/am selbigen ort/da sich dann solchs schwer Corpus findet/vnnd wirdt dise Supposition oder gewise satzung augenscheinliches Exempel/hernach in volgender figuren erkleret vnd angezeigt.
+  cs: |-
+    Dále je třeba dobře a náležitě poznamenat, že se za jisté klade, že každé těleso, které má tíži, je tím těžší, čím méně je dráha[^5] jeho pádu čili klesání zakřivená čili ohnutá v tom místě, kde se takové těžké těleso nachází. Názorný příklad tohoto předpokladu čili jistého ustanovení bude dále vysvětlen a ukázán na následujícím obrazci.
+poznamky:
+- n: 1
+  text: V tisku „aciden“, tisková chyba za „beiden“ (oběma).
+- n: 2
+  text: |-
+    Archimédův spis O rovnováze rovin (De aequiponderantibus, též De centris gravium); jeho první postulát zní, že stejné váhy ve stejných vzdálenostech jsou v rovnováze. Celý tento úvod (definice a předpoklady) odpovídá Tartagliovi, Quesiti I, 2 (list 8 r–9 v), a vychází ze středověké nauky o vahách Jordana de Nemore.
+- n: 3
+  text: |-
+    Tartaglia: „sito della equalita“ (poloha rovnosti, v českém překladu Quesiti tak i zde), tj. vodorovná poloha vahadla.
+- n: 4
+  text: |-
+    Tak v tisku; svislý průměr je na obrazci označen E a F (ECF). Tartaglia tuto čáru nazývá „linea della direttione“ (čára směru).
+- n: 5
+  text: |-
+    V tisku „die wag“ (váha), patrně tisková chyba za „der weg“ (cesta, dráha); Tartaglia: „čím méně šikmé, tj. čím méně zakřivené je jeho klesání“. Přeloženo podle smyslu.
