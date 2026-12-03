@@ -137,7 +137,7 @@ def skeny_zdroje_html(zdroje):
     return ', '.join(polozky)
 
 
-def staticka_stranka(sablona, knihy=None, zdroje_skenu=None, seo=''):
+def staticka_stranka(sablona, knihy=None, zdroje_skenu=None, seo='', katalog_js=''):
     """Rozcestník a O projektu: doplní údaje z projekt.yaml."""
     P = PROJEKT
     sk = P.get('skupina') or {}
@@ -163,7 +163,7 @@ def staticka_stranka(sablona, knihy=None, zdroje_skenu=None, seo=''):
     hlaseni = (f'Najdete-li chybu, nahlaste ji prosím přes <a href="{esc(formular.replace("/formResponse", "/viewform"))}" '
                f'target="_blank" rel="noopener">formulář</a> (v knize je u každé strany odkaz „nahlásit chybu“, který stranu '
                f'předvyplní sám), nebo napište na {mail_oprava}.' if formular else f'Najdete-li chybu, dejte prosím vědět na {mail_oprava}.')
-    paticka = (f'<a href="index.html">Knihovna</a> · <a href="o-projektu.html">O projektu</a> · '
+    paticka = (f'<a href="index.html">Knihovna</a> · <a href="hledani.html">Hledání</a> · <a href="o-projektu.html">O projektu</a> · '
                f'{esc(P["autor"])}, <a href="mailto:{esc(P["email"])}">{esc(P["email"])}</a> · '
                f'pro skupinu <a href="{esc(sk.get("url"))}" target="_blank" rel="noopener">{esc(sk.get("nazev"))}</a> · '
                f'<span class="verze">verze {esc(P.get("verze"))}</span>')
@@ -176,7 +176,8 @@ def staticka_stranka(sablona, knihy=None, zdroje_skenu=None, seo=''):
         t = t.replace(k, v)
     if knihy is not None:
         t = t.replace('/*KNIHY*/[]', json.dumps(knihy, ensure_ascii=False))
-    return s_verzemi(t, {'app.css': WEB / 'app.css', 'tema.js': WEB / 'tema.js'})
+    return s_verzemi(t, {'app.css': WEB / 'app.css', 'tema.js': WEB / 'tema.js', 'jadro.js': WEB / 'jadro.js',
+                         'hledani.js': WEB / 'hledani.js', 'katalog.js': katalog_js})
 
 
 def slug(s, maxlen=48):
@@ -247,6 +248,66 @@ def jazyk_info(kod):
     if kod in JAZYKY:
         return JAZYKY[kod]
     return dict(nazev=kod.upper(), orig='Originál', titul='Titulní list', norm=norm_obecna, koncovky=())
+
+
+def folio_text(p, strankovani=None):
+    """Krátké označení strany jako folio() v app.js: „fol. XII v“, „str. 12“, jinak id strany."""
+    lst = p.get('list')
+    if not lst:
+        return str(p.get('id'))
+    lst = str(lst)
+    if re.fullmatch(r'[IVXLC]+|\d+', lst) and strankovani != 'strany':
+        return f"fol. {lst} {'v' if p.get('strana') == 'verso' else 'r'}"
+    return f'str. {lst}' if lst.isdigit() else lst
+
+
+def titul_oddilu(s):
+    """Název oddílu bez značek edice ({Termín}, poznámky, zvýraznění) pro výpisy mimo knihu."""
+    t = re.sub(r'\{[^}]*\}\*?', '', str(s.get('cs') or s.get('de') or ''))
+    return ' '.join(plain(t).split())
+
+
+def hledaci_data(meta, jazyk, ji, pages, blocks, sections, hesla, out_root=None):
+    """Data pro stránku Hledání: plný text knihy do docs/hledani/<kniha>.js (načítá se až při dotazu)
+    a souhrn knihy (kapitoly, hesla rejstříku) do společného katalogu."""
+    idx_oddilu = {s['id']: i for i, s in enumerate(sections)}
+    folia = [folio_text(p, meta.get('strankovani')) for p in pages]
+    text = dict(p=folia, b=[[plain(b.get('cs')), plain(b.get('de')), idx_oddilu.get(b.get('s'), -1), b['p']] for b in blocks])
+    js = (f"window.HLEDANI_TEXT({json.dumps(meta['id'])},"
+          + json.dumps(text, ensure_ascii=False, separators=(',', ':')) + ');\n')
+    cil = (pathlib.Path(out_root) if out_root is not None else DOCS) / 'hledani'
+    cil.mkdir(parents=True, exist_ok=True)
+    (cil / f"{meta['id']}.js").write_text(js, encoding='utf-8')
+    return dict(id=meta['id'], nazev=meta['nazev'], autor=meta['autor'], rok=meta['rok'], jazyk=jazyk, jazyk_nazev=ji['nazev'],
+                bloku=len(blocks), f=f"hledani/{meta['id']}.js?v={otisk(js)}",
+                oddily=[[s['id'], titul_oddilu(s), folia[s['p']] if s.get('p') is not None and s['p'] < len(folia) else ''] for s in sections],
+                hesla=[[h['id'], h['cs'], (h['de'] or [])[:4], len(h['v'])] for h in hesla])
+
+
+def katalog_hledani(knihy_hledani, glosar_dir=None):
+    """Společný katalog stránky Hledání: knihy (kapitoly, hesla) a společný glosář ze základní vrstvy
+    glosar/zaklad.yaml – jen hesla, která se vyskytují aspoň v jedné knize, s tvary z jazykových vrstev."""
+    gdir = pathlib.Path(glosar_dir) if glosar_dir is not None else KOREN / 'glosar'
+    zaklad = nacti_yaml((gdir / 'zaklad.yaml').read_text(encoding='utf-8')) if (gdir / 'zaklad.yaml').exists() else {}
+    jazyky = sorted({k['jazyk'] for k in knihy_hledani})
+    tvary = {}
+    for j in jazyky:
+        f = gdir / 'jazyky' / f'{j}.yaml'
+        tvary[j] = (nacti_yaml(f.read_text(encoding='utf-8')) or {}).get('tvary') or {} if f.exists() else {}
+    pocty = defaultdict(list)                 # id hesla → [[index knihy, počet výskytů], …]
+    for ki, k in enumerate(knihy_hledani):
+        for hid, _, _, n in k['hesla']:
+            pocty[hid].append([ki, n])
+    glosar = []
+    for h in zaklad.get('hesla') or []:
+        vyskyty = pocty.get(h['id'])
+        if not vyskyty:
+            continue
+        glosar.append(dict(id=h['id'], cs=h.get('cs', ''), kat=h.get('kategorie'), pozn=h.get('pozn') or '',
+                           tvary={j: list(tvary[j].get(h['id']) or []) for j in jazyky if tvary[j].get(h['id'])},
+                           knihy=vyskyty))
+    return dict(knihy=knihy_hledani, glosar=glosar, kategorie=zaklad.get('kategorie') or {},
+                jazyky={j: jazyk_info(j)['nazev'] for j in jazyky})
 
 
 def orig_bloku(b):
@@ -551,8 +612,9 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
                 koncovky=koncovky, orig_nazev=ji['orig'], stav=stats, overeno=sum(1 for p in pages if p.get('ov')), titul_zaloha=titul_zaloha)
     js = 'window.EDICE = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n'
     (out / 'data.js').write_text(js, encoding='utf-8')
+    hledani = hledaci_data(meta, jazyk, ji, pages, blocks, sections, hesla, out_root=out_root)
     html = (WEB / 'kniha.html').read_text(encoding='utf-8')
-    html = s_verzemi(html, {'data.js': js, 'app.js': WEB / 'app.js', 'app.css': WEB / 'app.css', 'tema.js': WEB / 'tema.js'})
+    html = s_verzemi(html, {'data.js': js, 'jadro.js': WEB / 'jadro.js', 'app.js': WEB / 'app.js', 'app.css': WEB / 'app.css', 'tema.js': WEB / 'tema.js'})
     kniha_popis = meta.get('popis') or f"{meta['nazev']} ({meta['autor']}, {meta['rok']}) – dvojjazyčná edice s českým překladem a věcným rejstříkem."
     kniha_og_img = f"{meta['id']}/obrazky/{titul_zaloha}" if titul_zaloha else 'assets/logo.png'
     html = html.replace('{{SEO}}', seo_hlava(f"{meta['nazev']} – {meta['autor']} ({meta['rok']})", kniha_popis, f"{meta['id']}/", kniha_og_img))
@@ -567,7 +629,7 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
     print(f"web {PROJEKT.get('verze')} · {meta['id']}: {len(pages)} stran (ověřeno člověkem {data['overeno']}), {len(blocks)} bloků, {len(sections)} oddílů, {len(hesla)} hesel, data.js {len(js) // 1024} kB, {stats}")
     return dict(id=meta['id'], nazev=meta['nazev'], nazev_orig=meta['nazev_orig'], autor=meta['autor'], autor_razeni=meta.get('autor_razeni') or meta['autor'], rok=meta['rok'],
                 jazyk=jazyk, jazyk_nazev=ji['nazev'], popis=meta.get('popis', ''), stav=stats, stran=len(pages), overeno=data['overeno'],
-                _sken=(meta['sken'].get('instituce'), meta['sken'].get('portal')))
+                _sken=(meta['sken'].get('instituce'), meta['sken'].get('portal')), _hledani=hledani)
 
 
 def main():
@@ -575,7 +637,7 @@ def main():
     sys.stdout.reconfigure(encoding='utf-8')
     DOCS.mkdir(exist_ok=True)
     (DOCS / 'assets').mkdir(exist_ok=True)
-    for f in ('app.js', 'app.css', 'tema.js', 'logo.png', 'favicon.png', 'fonts.css'):
+    for f in ('jadro.js', 'app.js', 'hledani.js', 'app.css', 'tema.js', 'logo.png', 'favicon.png', 'fonts.css'):
         shutil.copy2(WEB / f, DOCS / 'assets' / f)
     shutil.copytree(WEB / 'fonts', DOCS / 'assets' / 'fonts', dirs_exist_ok=True)
     if (PROJEKT.get('dar') or {}).get('qr'):
@@ -584,6 +646,13 @@ def main():
     zdroje_skenu = [k.pop('_sken') for k in knihy]
     # rozcestník: knihy chronologicky podle roku vydání (rok z kniha.yaml; bez roku na konec)
     knihy.sort(key=lambda k: (int(m.group()) if (m := re.search(r'\d{3,4}', str(k.get('rok') or ''))) else 9999, k['id']))
+    katalog = katalog_hledani([k.pop('_hledani') for k in knihy])
+    katalog_js = 'window.HLEDANI_KATALOG = ' + json.dumps(katalog, ensure_ascii=False, separators=(',', ':')) + ';\n'
+    (DOCS / 'hledani').mkdir(exist_ok=True)
+    (DOCS / 'hledani' / 'katalog.js').write_text(katalog_js, encoding='utf-8')
+    for stary in (DOCS / 'hledani').glob('*.js'):     # texty knih, které už v knihovně nejsou
+        if stary.stem != 'katalog' and stary.stem not in {k['id'] for k in knihy}:
+            stary.unlink()
     seo_idx = seo_hlava(
         PROJEKT['nazev'],
         f"{PROJEKT.get('podtitul') or PROJEKT['nazev']}. Dvojjazyčné edice {len(knihy)} vojenských traktátů ze 16. a 17. století s věcným rejstříkem a odkazy na skeny.",
@@ -596,9 +665,15 @@ def main():
     )
     (DOCS / 'index.html').write_text(varovani(staticka_stranka('index.html', knihy, seo=seo_idx), 'nastroje/web/index.html'), encoding='utf-8')
     (DOCS / 'o-projektu.html').write_text(varovani(staticka_stranka('o-projektu.html', zdroje_skenu=zdroje_skenu, seo=seo_o), 'nastroje/web/o-projektu.html'), encoding='utf-8')
+    seo_h = seo_hlava(
+        f"Hledání a glosář – {PROJEKT['nazev']}",
+        f"Hledání v překladech i originálech všech {len(knihy)} knih a společný glosář vojenských termínů 16. a 17. století s výskyty v jednotlivých knihách.",
+        'hledani.html',
+    )
+    (DOCS / 'hledani.html').write_text(varovani(staticka_stranka('hledani.html', seo=seo_h, katalog_js=katalog_js), 'nastroje/web/hledani.html'), encoding='utf-8')
     base = str(PROJEKT.get('url') or '').rstrip('/')
     if base:
-        cesty = [f'{base}/', f'{base}/o-projektu.html'] + [f'{base}/{k["id"]}/' for k in knihy]
+        cesty = [f'{base}/', f'{base}/hledani.html', f'{base}/o-projektu.html'] + [f'{base}/{k["id"]}/' for k in knihy]
         sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
                    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                    + ''.join(f'  <url><loc>{esc(u)}</loc></url>\n' for u in cesty)

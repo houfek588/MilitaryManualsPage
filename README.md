@@ -46,7 +46,8 @@ nastroje/
   odkazy_rytiny.py          Lavater: označení odkazů na mědirytiny v překladu značkou [[tab-NN|text]]
   odkazy_strany.py          označení odkazů na čísla stran („Čti s. 5“) značkou [[id|text]] (knihy se stránkováním)
   archiv/                   jednorázové importy a migrace (import_*.py, migrace_sken_45899.py, solms_*.py)
-  web/                      šablony a aplikace (app.js, app.css, kniha.html, index.html, o-projektu.html, logo.png, payment_qr.png, fonts/)
+  web/                      šablony a aplikace (app.js, app.css, kniha.html, index.html, o-projektu.html, hledani.html + hledani.js,
+                            jadro.js = čisté funkce sdílené čtečkou a hledáním, logo.png, payment_qr.png, fonts/)
 testy/                      automatické testy (python -m unittest discover -s testy -v) – build, validátor, parita Python↔JS, invarianty docs/
 docs/                       VYGENEROVANÝ web – není v gitu (.gitignore), sestavuje se lokálně i v GitHub Actions; needitovat ručně
 .claude/agents/             specializovaní agenti: prepisovac (volitelný přepis/audit OCR proti skenu), prekladatel, kontrola-prekladu
@@ -68,6 +69,10 @@ Fronsberger/                původní pracovní překlad (export z Google Docs) 
    to, co se opravdu změnilo, a nezměněná kniha nevytvoří změnu v gitu. Rejstřík v `data.js` ukládá výskyty jako
    `[blok, začátek, konec]` a úryvky skládá prohlížeč; mapa tvarů obsahuje jen tvary z glosáře + výjimky, koncovky
    dopočítá `app.js` (`najdiHeslo`) stejným pravidlem jako `build.py` (`odvod_tvar`).
+   Stránka Hledání (`docs/hledani.html`) čte katalog `docs/hledani/katalog.js` (knihy, kapitoly, hesla rejstříků a společný
+   glosář = hesla `glosar/zaklad.yaml` použitá aspoň v jedné knize) a plné texty `docs/hledani/<kniha>.js` načítá až při dotazu
+   (funguje i z `file://`). Stav je v hashi: `hledani.html#q=…&jazyk=de&stoleti=16&j=cs`, detail hesla `#heslo/<id>`;
+   filtry knihovny na `index.html` obdobně `#jazyk=it&stoleti=17&raz=autor`.
 5. Náhled: otevři `docs/index.html`, nebo `python -m http.server 8766 --directory docs` a http://localhost:8766/
 
 Nová kniha: vytvoř `knihy/<id>/` se stejnou strukturou (kniha.yaml, glosar.yaml, strany/) – build ji přidá do rozcestníku.

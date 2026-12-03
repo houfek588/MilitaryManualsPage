@@ -13,14 +13,16 @@ if str(KOREN) not in sys.path:
 from nastroje import build
 
 APP_JS = KOREN / 'nastroje' / 'web' / 'app.js'
+HLEDANI_JS = KOREN / 'nastroje' / 'web' / 'hledani.js'
+JADRO_JS = KOREN / 'nastroje' / 'web' / 'jadro.js'
 
 
-def _spust_node(skript, vstup):
+def _spust_node(skript, vstup, soubor=APP_JS):
     node = shutil.which('node')
     if not node:
         raise unittest.SkipTest('Node.js není dostupný v PATH')
     res = subprocess.run(
-        [node, '-e', skript, str(APP_JS)],
+        [node, '-e', skript, str(soubor)],
         input=json.dumps(vstup, ensure_ascii=False),
         text=True,
         encoding='utf-8',
@@ -157,6 +159,67 @@ class TestParitaPyJs(unittest.TestCase):
         self.assertEqual(out['jedna'], [1])
         self.assertEqual(out['pres'], [0, 1])
         self.assertEqual(out['vse'], [0, 1, 2])
+
+
+
+class TestHledaniJs(unittest.TestCase):
+    """Čisté funkce stránky Hledání (nastroje/web/hledani.js) a sdíleného jádra (jadro.js)."""
+
+    def test_stoleti(self):
+        skript = ("const J=require(process.argv[1]);"
+                  "console.log(JSON.stringify(['1528','1601','1600','kolem 1588','asi 1530?','',null,'1700'].map(J.stoleti)));")
+        self.assertEqual(_spust_node(skript, {}, JADRO_JS), [16, 17, 16, 16, 16, None, None, 17])
+
+    def test_stav_hash_tam_a_zpet(self):
+        skript = (
+            "const H=require(process.argv[1]);"
+            "const a=H.nactiStav('#q=%C5%A1turm&jazyk=de&stoleti=16&j=cs','');"
+            "const b=H.nactiStav('','?q=Feldhauptman');"
+            "const c=H.nactiStav('#heslo/polni-hejtman','');"
+            "const d=H.nactiStav('#q=x&j=nesmysl','');"
+            "console.log(JSON.stringify({a, b, c, d, ha: H.stavNaHash(a), hb: H.stavNaHash(b), prazdny: H.stavNaHash(H.nactiStav('',''))}));"
+        )
+        out = _spust_node(skript, {}, HLEDANI_JS)
+        self.assertEqual(out['a'], {'q': 'šturm', 'jazyk': 'de', 'stoleti': '16', 'j': 'cs', 'heslo': None})
+        self.assertEqual(out['b']['q'], 'Feldhauptman')
+        self.assertEqual(out['c']['heslo'], 'polni-hejtman')
+        self.assertEqual(out['d']['j'], 'vse')
+        self.assertEqual(out['ha'], '#q=%C5%A1turm&jazyk=de&stoleti=16&j=cs')
+        self.assertEqual(out['hb'], '#q=Feldhauptman')
+        self.assertEqual(out['prazdny'], '')
+
+    def test_filtry_a_hledani_v_textu_a_glosari(self):
+        skript = (
+            "const H=require(process.argv[1]);"
+            "const knihy=[{id:'a',jazyk:'de',rok:1564},{id:'b',jazyk:'it',rok:'1528'},{id:'c',jazyk:'de',rok:1615}];"
+            "const f=st=>H.filtrujKnihy(knihy,Object.assign({jazyk:'vse',stoleti:'vse'},st)).map(k=>k.id);"
+            "const text={b:[['Šturmhaubu nosí hejtman.','Sturmhaub tregt der Hauptman.',0,0],['Nic.','Nichts.',0,1],['Polní hejtman','Feldhauptman',1,1]]};"
+            "const vse=H.hledejVKnize(text,'hejtman','vse');"
+            "const orig=H.hledejVKnize(text,'hauptman','de');"
+            "const cs=H.hledejVKnize(text,'hauptman','cs');"
+            "const lim=H.hledejVKnize(text,'hejtman','cs',1);"
+            "const glosar=[{id:'h',cs:'polní hejtman',tvary:{de:['Feldhauptman']},knihy:[[0,3]]},{id:'s',cs:'šturmhaub',tvary:{},knihy:[[1,2]]}];"
+            "console.log(JSON.stringify({"
+            "de:f({jazyk:'de'}), st16:f({stoleti:'16'}), it17:f({jazyk:'it',stoleti:'17'}),"
+            "vse, orig, cs, lim,"
+            "g1:H.hledejGlosar(glosar,'feldhaupt',null).map(h=>h.id),"
+            "g2:H.hledejGlosar(glosar,'sturm',new Set([0])).map(h=>h.id),"
+            "g3:H.hledejGlosar(glosar,'',new Set([1])).map(h=>h.id)"
+            "}));"
+        )
+        out = _spust_node(skript, {}, HLEDANI_JS)
+        self.assertEqual(out['de'], ['a', 'c'])
+        self.assertEqual(out['st16'], ['a', 'b'])
+        self.assertEqual(out['it17'], [])
+        self.assertEqual(out['vse']['pocet'], 2)
+        self.assertEqual(out['vse']['vys'][0], {'i': 0, 'jaz': 0, 'od': 16, 'do': 23})
+        self.assertEqual(out['orig']['pocet'], 2)
+        self.assertTrue(all(v['jaz'] == 1 for v in out['orig']['vys']))
+        self.assertEqual(out['cs']['pocet'], 0)
+        self.assertEqual((out['lim']['pocet'], len(out['lim']['vys'])), (2, 1))
+        self.assertEqual(out['g1'], ['h'])
+        self.assertEqual(out['g2'], [])
+        self.assertEqual(out['g3'], ['s'])
 
 
 if __name__ == '__main__':

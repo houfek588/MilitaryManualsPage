@@ -41,7 +41,7 @@ class TestDataInvarianty(unittest.TestCase):
             raise unittest.SkipTest('Složka docs/ neexistuje – spusť nejdřív python -I nastroje/build.py')
 
     def test_staticke_stranky_bez_nenahrazenych_placeholdu(self):
-        for nazev in ('index.html', 'o-projektu.html'):
+        for nazev in ('index.html', 'o-projektu.html', 'hledani.html'):
             cesta = DOCS / nazev
             self.assertTrue(cesta.exists(), f'Chybí {cesta}')
             html = cesta.read_text(encoding='utf-8')
@@ -52,7 +52,7 @@ class TestDataInvarianty(unittest.TestCase):
         self.assertIn('Universitätsbibliothek Bern', o_proj)
         self.assertIn('Getty Research Institute', o_proj)
         # SEO: meta description, Open Graph, sitemap.xml a robots.txt
-        for nazev in ('index.html', 'o-projektu.html'):
+        for nazev in ('index.html', 'o-projektu.html', 'hledani.html'):
             html = (DOCS / nazev).read_text(encoding='utf-8')
             self.assertIn('<meta name="description"', html)
             self.assertIn('property="og:title"', html)
@@ -106,6 +106,40 @@ class TestDataInvarianty(unittest.TestCase):
                         self.assertLess(bi, len(bloky))
                         self.assertGreaterEqual(od, 0)
                         self.assertLess(od, do_)
+
+
+    def test_hledani_katalog_a_texty_knih(self):
+        raw = (DOCS / 'hledani' / 'katalog.js').read_text(encoding='utf-8')
+        kat = json.loads(raw.removeprefix('window.HLEDANI_KATALOG = ').rstrip().rstrip(';'))
+        self.assertEqual(sorted(k['id'] for k in kat['knihy']), self.knihy)
+        from nastroje import build
+        zaklad = build.nacti_yaml((KOREN / 'glosar' / 'zaklad.yaml').read_text(encoding='utf-8'))
+        zaklad_ids = {h['id'] for h in zaklad['hesla']}
+        for k in kat['knihy']:
+            with self.subTest(kniha=k['id']):
+                self.assertIn(k['jazyk'], kat['jazyky'])
+                data = _nacti_edici(k['id'])
+                self.assertEqual(k['bloku'], len(data['bloky']))
+                soub = DOCS / k['f'].split('?')[0]
+                prefix = f'window.HLEDANI_TEXT({json.dumps(k["id"])},'
+                traw = soub.read_text(encoding='utf-8').strip()
+                self.assertTrue(traw.startswith(prefix) and traw.endswith(');'))
+                text = json.loads(traw[len(prefix):-2])
+                self.assertEqual(len(text['b']), k['bloku'])
+                self.assertEqual(len(text['p']), len(data['stranky']))
+                for cs, orig, oi, pi in text['b']:
+                    self.assertTrue(0 <= oi < len(k['oddily']))
+                    self.assertTrue(0 <= pi < len(text['p']))
+                self.assertEqual([o[0] for o in k['oddily']], [s['id'] for s in data['oddily']])
+        for h in kat['glosar']:
+            self.assertIn(h['id'], zaklad_ids)
+            self.assertTrue(h['knihy'])
+            for ki, n in h['knihy']:
+                self.assertTrue(0 <= ki < len(kat['knihy']))
+                self.assertGreater(n, 0)
+        # žádné osiřelé texty po smazaných knihách
+        texty = {f.stem for f in (DOCS / 'hledani').glob('*.js')} - {'katalog'}
+        self.assertEqual(sorted(texty), self.knihy)
 
 
 if __name__ == '__main__':

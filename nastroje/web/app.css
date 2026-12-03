@@ -246,6 +246,26 @@ body.bez-sken .sken-panel{display:none}
 .vysledek{display:block;padding:9px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
 .vysledek:hover{background:var(--hover)}
 .hledat-filtr{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.hledat-filtr .m{align-self:center;margin-right:2px}
+
+/* Hledání napříč knihovnou a společný glosář (hledani.html) + filtry knih v Knihovně */
+.hledani.clanek{max-width:1000px}
+.hledani-pole input{width:100%;padding:10px 14px;font:17px var(--serif);border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);margin:6px 0 4px}
+.hledani-pole input:focus{outline:none;border-color:var(--accent)}
+.hledani-filtry{margin:4px 0 6px}
+.hledani .kat h3.sekce{font-size:17px;margin:22px 0 8px;border-bottom-width:1px}
+.hledani .souhrn{margin-top:18px}
+.kniha-vysl h2.sekce a{color:inherit;text-decoration:none}
+.kniha-vysl h2.sekce a:hover{color:var(--link)}
+.kniha-vysl h2.sekce .m,.hledani h2.sekce .m{font:13px var(--text);font-weight:normal;margin-left:6px}
+.kniha-vysl .chip .m{font-weight:normal;margin-left:3px}
+.hledani .chip .m{color:inherit;opacity:.75}
+dl.tvary{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:6px 0 14px}
+dl.tvary dt{font-weight:700}
+dl.tvary dd{margin:0}
+.filtry-knih{margin-top:12px}
+.filtry-knih:empty{display:none}
+.filtry-knih .oddelit{margin-left:14px}
 
 /* PDF */
 .tisk-volby{display:grid;grid-template-columns:1fr 1fr;gap:24px}

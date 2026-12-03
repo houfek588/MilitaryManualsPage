@@ -175,6 +175,39 @@ class TestBuildSyntetickaKniha(unittest.TestCase):
             data2 = json.loads(raw2.removeprefix('window.EDICE = ').rstrip().rstrip(';'))
             self.assertEqual(data2['titul_zaloha'], 'drevorez-1.jpg')
 
+    def test_build_data_pro_hledani(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = pathlib.Path(td)
+            out_root = root / 'docs'
+            kdir = self._vytvor_knihu(root, s_drevorezem=False)
+            souhrn = build.build_kniha(kdir, prisne=True, out_root=out_root)
+            kat = souhrn['_hledani']
+            self.assertEqual(kat['id'], 'test-1555')
+            raw = (out_root / 'hledani' / 'test-1555.js').read_text(encoding='utf-8')
+            prefix = 'window.HLEDANI_TEXT("test-1555",'
+            self.assertTrue(raw.startswith(prefix))
+            text = json.loads(raw.strip()[len(prefix):-2])
+            self.assertEqual(len(text['b']), kat['bloku'])
+            for cs, orig, oi, pi in text['b']:
+                self.assertNotIn('{', cs)                       # bez značek edice
+                self.assertTrue(0 <= oi < len(kat['oddily']))
+                self.assertTrue(0 <= pi < len(text['p']))
+            self.assertTrue(kat['f'].startswith('hledani/test-1555.js?v='))
+            # společný glosář bere jen hesla základní vrstvy, která mají výskyt v nějaké knize
+            gdir = root / 'glosar'
+            (gdir / 'jazyky').mkdir(parents=True)
+            hid = kat['hesla'][0][0]
+            (gdir / 'zaklad.yaml').write_text(
+                'kategorie:\n  hodnosti: Hodnosti\n'
+                f'hesla:\n  - id: {hid}\n    cs: ověřené heslo\n    kategorie: hodnosti\n'
+                '  - id: nepouzite\n    cs: nikde\n    kategorie: hodnosti\n', encoding='utf-8')
+            (gdir / 'jazyky' / 'de.yaml').write_text(f'tvary:\n  {hid}: [Tvar]\n', encoding='utf-8')
+            k = build.katalog_hledani([kat], glosar_dir=gdir)
+            self.assertEqual([h['id'] for h in k['glosar']], [hid])
+            self.assertEqual(k['glosar'][0]['knihy'], [[0, kat['hesla'][0][3]]])
+            self.assertEqual(k['glosar'][0]['tvary'], {'de': ['Tvar']})
+            self.assertEqual(k['kategorie'], {'hodnosti': 'Hodnosti'})
+
     def test_build_prisne_odmitne_rozbity_yaml(self):
         with tempfile.TemporaryDirectory() as td:
             root = pathlib.Path(td)

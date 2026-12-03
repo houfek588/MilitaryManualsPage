@@ -9,8 +9,8 @@ const normIt = s => { const x = String(s || '').toLowerCase().replace(/ſ/g,'s')
 // obecná normalizace pro další jazyky (FR, LA, ES, NL, EN…) – jako norm_obecna v build.py
 const normObecna = s => String(s || '').toLowerCase().replace(/ſ/g,'s').replace(/ß/g,'ss').replace(/œ/g,'oe').replace(/æ/g,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]/g,'');
 const vyberNorm = jaz => jaz === 'de' ? normNem : jaz === 'it' ? normIt : normObecna;
-const bezDiakritiky = s => String(s || '').toLowerCase().replace(/ſ/g,'s').replace(/ß/g,'ss').replace(/œ/g,'oe').replace(/æ/g,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-const plain = v => v == null ? '' : Array.isArray(v) ? v.map(plain).join(' ') : String(v).replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g,'$1').replace(/\[\^\d+\]/g,'').replace(/\{([^}]*)\}\*?/g,'[$1]').replace(/[*_]/g,'');
+// bezDiakritiky, plain a najdiPozici jsou ve společném jádru (jadro.js) – sdílí je čtečka, Knihovna i Hledání
+const {bezDiakritiky, plain, najdiPozici} = typeof window !== 'undefined' && window.JADRO ? window.JADRO : require('./jadro.js');
 
 function vytvorNajdiHeslo(demap, demapx, koncovky) {
   const poradi = {};
@@ -46,29 +46,6 @@ function slucTiskoveRozsahy(vybraneOddily, pocetBloku) {
     else if (z >= 0) { rozsahy.push([z, i]); z = -1; }
   }
   return rozsahy;
-}
-
-function najdiPozici(text, nq) {
-  if (!text || !nq) return null;
-  let norm = '';
-  const mapOd = [], mapDo = [];
-  for (let i = 0; i < text.length; ) {
-    const cp = text.codePointAt(i);
-    const len = cp > 0xffff ? 2 : 1;
-    let konec = i + len;
-    // připojit navazující kombinační diakritiku k základnímu znaku (NFD)
-    while (konec < text.length && /[\u0300-\u036f]/.test(text[konec])) konec++;
-    const n = bezDiakritiky(text.slice(i, konec));
-    for (let j = 0; j < n.length; j++) {
-      norm += n[j];
-      mapOd.push(i);
-      mapDo.push(konec);
-    }
-    i = konec;
-  }
-  const idx = norm.indexOf(nq);
-  if (idx < 0) return null;
-  return {od: mapOd[idx], do: mapDo[idx + nq.length - 1]};
 }
 
 function vypoctiPoziciBubliny(rect, bub, vp, scroll) {

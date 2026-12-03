@@ -4,7 +4,7 @@
 - **Revize k verzi:** `5.0.0` (`projekt.yaml`)
 - **Rozsah projektu při revizi:** 8 knih, `1 740` YAML stran, `265` obrázků, `3 159` glosářových záznamů napříč knihami, `knihy/` `85,8 MB`, generované `docs/` `77,9 MB`
 - **Ověřené prostředí:** Python 3 (`PyYAML`, `Pillow 10.0.1`), Node.js (`node`), bez nutnosti instalovat další závislosti (`pytest` není nainstalován → ideální je stdlib `unittest` + `node`)
-- **Průběžný stav:** ✅ Fáze 0, ✅ Fáze 1, ✅ Fáze 2, ✅ Fáze 3, ✅ Fáze 5, ✅ Mezikrok 4.1 a ✅ Mezikrok 4.2 hotové; ⬜ Mezikrok 4.3 (vyhledávání napříč knihami a filtry na `index.html`) zatím nezačal. Testy: 31/31 OK (ověřeno 2026-12-03).
+- **Průběžný stav:** ✅ Fáze 0, ✅ Fáze 1, ✅ Fáze 2, ✅ Fáze 3, ✅ Fáze 5, ✅ Mezikrok 4.1, ✅ Mezikrok 4.2 a ✅ Mezikrok 4.3 hotové. Testy: 36/36 OK (ověřeno 2026-12-03).
 
 ---
 
@@ -66,7 +66,7 @@ Než se pustíme do změn, je důležité pojmenovat jádro návrhu, které je n
 
 | ID | Stav | Závažnost | Soubor / místo | Popis problému |
 |---|---|---|---|---|
-| **D1** | ⬜ Zbývá | Vysoká | `nastroje/web/index.html` | **Chybí vyhledávání napříč všemi knihami a filtrování knihovny.** V hlavičce rozcestníku už je připraven prázdný placeholder `<span class="hledat"></span>`, ale uživatel nemůže hledat pojem ani citát napříč celou knihovnou (8 knih) ani filtrovat knihy podle jazyka, století nebo tématu. |
+| **D1** | ✅ Vyřešeno (4.3) | Vysoká | `nastroje/web/index.html` | **Chybí vyhledávání napříč všemi knihami a filtrování knihovny.** V hlavičce rozcestníku už je připraven prázdný placeholder `<span class="hledat"></span>`, ale uživatel nemůže hledat pojem ani citát napříč celou knihovnou (8 knih) ani filtrovat knihy podle jazyka, století nebo tématu. |
 | **D2** | ✅ Hotovo | Střední | `nastroje/web/kniha.html`, `app.css`, `app.js` | **Ztráta ovládací lišty na mobilu.** Opraveno — `.kniha-lista` vytažena jako samostatná kompaktní sticky lišta (na mobilu 1 řádek: `☰`, název knihy, `Originál`, rozbalovací `🔍` s menu a hledáním; na desktopu šetří 70 px na výšku). |
 | **D3** | ✅ Hotovo | Střední | `nastroje/web/kniha.html`, `app.js`, `app.css` | **Chybí rychlá navigace v obsahu během čtení.** Opraveno — přidán vysouvací panel obsahu (`#obsah-drawer`, tlačítko `☰` / klávesa `T`) se zvýrazněním aktuální kapitoly a tlačítko „Rozbalit vše / Sbalit vše“ v TOC i v panelu. |
 | **D4** | ✅ Hotovo | Střední | `nastroje/web/app.css` | **Typografie dlouhých historických textů.** Opraveno — dlouhý text originálu (`.radek > .de`) používá vzpřímený `Open Sans` (`--orig: var(--text)`, `font-style: normal`) místo celoplošné kurzívy; originál je odlišen barvou a jemnou velikostí, vnořené `<i>` zůstává kurzívou. |
@@ -198,7 +198,7 @@ Fáze 5 (Výkon, optimalizace médií a SEO)
 
 ---
 
-### 🟡 Fáze 4 — Vícejazyčnost, sdílený glosář (Varianta A) a vyhledávání napříč knihovnou *(4.1 HOTOVO, 4.2 HOTOVO, 4.3 NEZAČATO)*
+### ✅ Fáze 4 — Vícejazyčnost, sdílený glosář (Varianta A) a vyhledávání napříč knihovnou *(HOTOVO)*
 
 **Cíl:** Připravit projekt na libovolné další jazyky (FR, LA, ES, NL…), odstranit duplikaci a drift glosářů přes třívrstvý pojmový model (podrobná specifikace v [`GLOSAR.md`](GLOSAR.md)) a doplnit vyhledávání + filtry na úvodní stránce knihovny.
 
@@ -240,14 +240,17 @@ Fáze je rozdělena do **3 samostatných mezikroků**, které na sebe čistě na
   - Známé omezení: italská normalizace (odříznutí koncové samohlásky) slévá *bombardiere* × *bombardiera* a *ponte* × *ponto*. Dvojice ponto/ponti je vedená jako homonymum a Della Valle má knižní přednost „most“; *bombardiera* v textech nemá žádný odkaz `{…}`, takže dnes nemá dopad. Jemnější pravidlo by vyžadovalo změnu i v `app.js` (hlídá ji test parity).
 - **Definition of Done:** ✅ Splněno (31/31 testů OK, `over_strany.py --prisne` 0 chyb, `build.py --prisne` OK, `k_rozhodnuti` prázdné, pokyny agentům aktualizované).
 
-#### ⬜ Mezikrok 4.3 — Vyhledávání napříč knihami a filtry na `index.html` (`D1`)
+#### ✅ Mezikrok 4.3 — Vyhledávání napříč knihami a filtry na `index.html` (`D1`) *(HOTOVO)*
+- **Rozhodnutí (2026-12-03):** hledá se v překladu i v originálu (přepínač „Hledat v“); hledání má vlastní kartu **Hledání** v menu vedle „Knihovna“ a „O projektu“; součástí stránky je **společný glosář** vycházející jen ze základní vrstvy `glosar/zaklad.yaml`.
 - **Úkoly:**
-  - [ ] **Generování lehkého globálního indexu v `build.py`:** `docs/hledani-index.js` (`window.HLEDANI_INDEX = ...`, 100% kompatibilní s `file://`, načítaný dynamicky až při zadání dotazu, aby nezpomaloval první vykreslení `index.html`). Index pokryje názvy/popisy knih, nadpisy kapitol, hesla glosáře i kompaktní ukázky textů bloků (nebo kapitolové bloky) s přímým odkazem `<slug>/index.html#/kap/<id>/<bi>` a `<slug>/index.html#/heslo/<id>`.
-  - [ ] **Zapojení vyhledávacího pole na `index.html`:** oživit prázdný `<span class="hledat"></span>` v hlavičce rozcestníku (vyhledávání napříč všemi 8 knihami s filtry podle knihy/jazyka, zvýrazňováním shod a stavem v URL/hashi).
-  - [ ] **Datově řízené filtry knihovny na `index.html`:** přidat čisté filtry nad kartami knih generované automaticky z `KNIHY` — podle **jazyka** (`Vše`, `Němčina`, `Italština`, automaticky i budoucí jazyky) a **století** (`16. stol.`, `17. stol.`) v kombinaci s existujícím řazením (`Rok ↑/↓`, `Autor A–Z/Z–A`).
-  - [ ] **Testy:** kontrola existence a struktury `docs/hledani-index.js`, přítomnosti `jazyk` v `KNIHY` a absence rozbitých odkazů v `testy/test_data_invarianty.py`.
-- **Dotčené soubory:** `nastroje/build.py`, `nastroje/web/index.html`, `nastroje/web/app.css`, `testy/test_data_invarianty.py`.
-- **Definition of Done:** Z úvodní stránky `docs/index.html` (na `file://` i HTTP) lze okamžitě filtrovat knihy podle jazyka/století a vyhledat jakýkoli pojem či pasáž napříč celou knihovnou s proklikem přímo na konkrétní místo v knize.
+  - [x] **Data pro hledání v `build.py`** (`hledaci_data`, `katalog_hledani`): `docs/hledani/katalog.js` (`window.HLEDANI_KATALOG` – knihy s jazykem a rokem, kapitoly s foliem, hesla rejstříků, společný glosář s tvary originálu a počty výskytů v knihách) a plné texty `docs/hledani/<kniha>.js` (`window.HLEDANI_TEXT`), které se načítají až při dotazu – funguje i z `file://`; osiřelé texty smazaných knih build odstraní.
+  - [x] **Stránka `hledani.html` + `hledani.js`:** pole s průběžným hledáním (bez ohledu na diakritiku), filtry Jazyk originálu / Století / Hledat v (vše, jen překlad, jen originál), shody v glosáři, kapitolách a rejstřících knih, úryvky se zvýrazněním a proklikem `<kniha>/index.html#/kap/<oddíl>/<blok>`, odkaz „Všech N výsledků v knize“ do hledání uvnitř knihy, detail hesla `#heslo/<id>` s odkazy do rejstříků knih; stav v hashi (sdílitelný odkaz).
+  - [x] **Vyhledávací pole v hlavičce** `index.html` a `o-projektu.html` (formulář → `hledani.html?q=…`), odkaz „Hledání“ v menu všech stránek včetně čtečky knihy.
+  - [x] **Datově řízené filtry knihovny na `index.html`:** Jazyk a Století generované z `KNIHY` (nový jazyk/století přibude sám), kombinovatelné s řazením, stav v hashi (`#jazyk=it&stoleti=17&raz=autor`), počet „N z M knih“.
+  - [x] **Sdílené jádro `jadro.js`** (`bezDiakritiky`, `plain`, `najdiPozici`, `stoleti`, `esc`) pro čtečku, knihovnu i hledání – jedna implementace, parita s Pythonem dál testovaná.
+  - [x] **Testy:** invarianty `docs/hledani/` (katalog ↔ knihy, počty bloků, indexy oddílů a stran, glosář jen z `zaklad.yaml`, žádné osiřelé texty, SEO `hledani.html`), build syntetické knihy (`test_build_data_pro_hledani`), čisté funkce `hledani.js` a `jadro.stoleti` v Node.js.
+- **Dotčené soubory:** `nastroje/build.py`, `nastroje/web/{jadro.js,hledani.js,hledani.html,index.html,o-projektu.html,kniha.html,app.js,app.css}`, `testy/`.
+- **Definition of Done:** ✅ Splněno (36/36 testů OK, `over_strany.py --prisne` 0 chyb, `build.py --prisne` OK; v prohlížeči ověřeno hledání, filtry, detail hesla, proklik na blok v knize a mobilní zobrazení).
 
 ---
 
@@ -279,7 +282,7 @@ Fáze je rozdělena do **3 samostatných mezikroků**, které na sebe čistě na
 | **Fáze 1** — Opravy chyb (A1, A3–A10) | ✅ Hotovo | Okamžité odstranění viditelných bugů a XSS | Malá | po Fázi 0 |
 | **Fáze 2** — Refaktoring a úklid | ✅ Hotovo | Čistý kód, uklizená `nastroje/`, sjednocení agenti | Malá–střední | po Fázi 0 |
 | **Fáze 3** — UX, mobil, přístupnost | ✅ Hotovo | Funkční mobilní čtení a dotykové tooltipy | Střední | po Fázi 2 |
-| **Fáze 4** — Sdílený glosář + globální hledání | 🟡 4.1 a 4.2 hotovo, 4.3 nezačato | Konec terminologického driftu + hledání v knihovně | Střední–vyšší | po Fázi 0 a 2 |
+| **Fáze 4** — Sdílený glosář + globální hledání | ✅ Hotovo | Konec terminologického driftu + hledání v knihovně | Střední–vyšší | po Fázi 0 a 2 |
 | **Fáze 5** — Výkon, obrázky, SEO | ✅ Hotovo | Rychlost u velkých knih a vyhledatelnost | Střední–vyšší | po Fázi 0 |
 
-**Doporučení pro nejbližší krok:** **Mezikrok 4.3** (vyhledávání napříč všemi knihami a datově řízené filtry na `index.html`); souběžně lze dořešit zbylé terminologické otázky v `glosar/REVIZE_GLOSARE.md`.
+**Doporučení pro nejbližší krok:** všechny fáze plánu jsou hotové; zbývá dořešit otevřené terminologické otázky v `glosar/REVIZE_GLOSARE.md` (B4–B6, C, E) a pokračovat v ručním ověřování stran.
