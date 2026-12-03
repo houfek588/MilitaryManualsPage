@@ -22,7 +22,7 @@ platí řešení uvedené v textu edice.
 - *richtung* = namíření, nebo elevace jako u Tartaglii? *lini* = čára (dávka B) vs. přímka (A, C) – nejednotné.
 - *Schuch* tam, kde Tartaglia má kroky (020v, 023v, 024r): ponecháno „stopy“ s poznámkou.
 - *Artelareymeister* = dělostřelecký mistr (glosář: zbrojmistr); *Gesell* = mladý muž (glosář: rotní druh).
-- *Hacken schützen* = hákovníci (odkaz na heslo hákovnice); případně samostatné heslo „hákovník“.
+- *Hacken schützen* = střelec z hákovnice (rozhodnutí autora; odkaz vede na heslo hákovnice).
 
 ## Nejasná místa textu
 - **002r** porušená věta o rovnoměrně těžkém tělese, doplněno v hranatých závorkách.

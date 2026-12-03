@@ -22,7 +22,7 @@ termín navrhni do zprávy.
   *Absehen* = mířidlo, *Auglini* = zorná čára, *Zil / Zweck* = cíl, *Scheibe / Blat* = terč, *Weiß* = bílý střed
   (střed cíle), *Mundloch* = ústí, *höle des Rors* = vývrt, *Dunst* = výpar, *Ladung* = nálož (bez `{…}`, glosář
   má odměrku nálože), *Leger* děla = postavení (bez `{…}`), *Visierstab* = kalibrová měrka, *Zilbüchse / Zilror* =
-  terčovnice, *Handror* = ručnice, *Hacken schützen* = hákovníci.
+  terčovnice, *Handror* = ručnice, *Hacken schützen* = střelec z hákovnice (ne „hákovník“).
 - Geometrie a výklad: *Definition* = definice, *Supposition / satzung* = předpoklad, *gemein sententz* = obecná
   zásada, *Proposition* = věta, *auffgab* = úloha, *Corollarium* = důsledek („Důsledek čili …“ jako na 015v),
   *Instantz* = okamžik, *spacium* = úsek, *Proportion* = proporce (poměr), *Radix (quadrata)* = (druhá) odmocnina.
