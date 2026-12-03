@@ -1,0 +1,74 @@
+id: 005r
+list: '[5] r'
+strana: recto
+sken: 13
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: A Declaracion of the Columnes of the tables following.
+  cs: Výklad sloupců následujících tabulek
+- typ: odstavec
+  de: |-
+    THe firste nombers, placed in the first Columne, do signifie the footemen, armed with Corslettes, as vnarmed, or vnarmed Pikes.
+  cs: |-
+    První čísla, uvedená v prvním sloupci[^1], značí pěšáky {footemen} v korzetech {Corslettes} i bez nich, čili neozbrojené pikenýry {Pikes}.
+- typ: odstavec
+  de: |-
+    The second nombers, in the seconde Columne, do signifie so manye footemen in a rancke, as is required that the footemen of the first Columne do go in araye.
+  cs: |-
+    Druhá čísla ve druhém sloupci značí, kolik pěšáků v řadě {rancke} je třeba, aby pěšáci z prvního sloupce šli v pochodovém šiku {araye}[^2].
+- typ: odstavec
+  de: |-
+    The thirde nombers in the thirde Columne, do signifye so many ranckes, as the footemen of the firste Columne do go in araye.
+  cs: |-
+    Třetí čísla ve třetím sloupci značí, v kolika řadách jdou pěšáci z prvního sloupce v pochodovém šiku.
+- typ: odstavec
+  de: |-
+    The fourth nomber in the fourth Columne, do signifie, the footemen that do exceede, the aray being made.
+  cs: |-
+    Čtvrté číslo ve čtvrtém sloupci značí pěšáky, kteří přebývají, když je pochodový šik sestaven.
+- typ: odstavec
+  de: |-
+    The fifte nombers in the fifte Columne, do signifie so manye maniples or partes, the raye is to be made into, so that doubling them, shoulder to shoulder, it maye make a square battayle of nomber of people.
+  cs: |-
+    Pátá čísla v pátém sloupci značí, na kolik manipulů {maniples} neboli částí se má pochodový šik rozdělit, aby z nich, když se zdvojí rameno vedle ramene[^3], mohl vzniknout šik čtvercový co do mužstva {square battayle of nomber of people}.
+- typ: odstavec
+  de: |-
+    The sixte nombers, in the sixt Columne, do signifie so many footemen in a rancke, as shalbe set to the shoulder of the maniples, and these rancks are made of those ranckes that did exceede in the last of the raye, because they are not one entier maniple, and this is done for to performe an entier battaile of nomber of people.
+  cs: |-
+    Šestá čísla v šestém sloupci značí, kolik pěšáků v řadě se přistaví k manipulům z boku, rameno vedle ramene. Tyto řady se utvoří z těch řad, které přebyly na konci pochodového šiku, protože nedají jeden celý manipul; a to se dělá proto, aby vznikl úplný šik [čtvercový] co do mužstva.
+- typ: odstavec
+  de: |-
+    The seuenth nombers, in the seuenth Columne, do signifie the nomber of people in length, and breadth of a battayle, that is, the first nomber doth signifie the people in length, and the seconde the people in breadth of that battaile.
+  cs: |-
+    Sedmá čísla v sedmém sloupci značí počet mužů do hloubky a do šířky šiku {battayle}, to jest první číslo značí muže do hloubky a druhé muže do šířky tohoto šiku[^4].
+- typ: odstavec
+  de: |-
+    The eight nombers, in the eight Columne do signifie the footemen that do exceede, out of a square battayle of nomber of people.
+  cs: |-
+    Osmá čísla v osmém sloupci značí pěšáky, kteří přebývají mimo šik čtvercový co do mužstva.
+- typ: odstavec
+  de: |-
+    The ninth nombers, in the ninth Columne, do signifie so manye maniples, or partes, as the araye of the footemen, of the first Columne is to be made into, so that doubling the one maniple to the other, from shoulder to shoulder, they do make a square battaile of grounde.
+  cs: |-
+    Devátá čísla v devátém sloupci značí, na kolik manipulů neboli částí se má rozdělit pochodový šik pěšáků z prvního sloupce, aby, když se jeden manipul zdvojí s druhým rameno vedle ramene, vytvořily šik čtvercový co do plochy {square battaile of grounde}.
+- typ: odstavec
+  de: |-
+    The tenth nombers, in the tenth Columne, do signifie
+  cs: |-
+    Desátá čísla v desátém sloupci značí,
+poznamky:
+- n: 1
+  text: |-
+    Sloupce [[007r|tabulek]] (list [7] r – [20] r) jsou nadepsány římskými číslicemi I–XVI. Sloupec I udává celkový počet pěšáků (100, 150, 200 … až 20 000), pro každou skupinu je v tabulce několik řádků podle šířky pochodového šiku (3, 5, 7, 9 … mužů v řadě, od 1200 mužů začínají řadou po 5). Sloupce II–IV patří k pochodovému šiku, V–VIII k šiku čtvercovému co do mužstva, IX–XII k šiku čtvercovému co do plochy, XIII–XVI k dvojnásobnému šiku. Ozdobná iniciála T je doplněna do slova.
+- n: 2
+  text: |-
+    Pochodový šik („araye“, „aray“, „raye“): vojsko jde v dlouhém zástupu řad o stejném počtu mužů (sloupec II), řada za řadou (sloupec III). Šik se z něj pak sestaví tak, že se zástup rozdělí na manipuly – úseky o stejném počtu řad – a ty se postaví vedle sebe.
+- n: 3
+  text: |-
+    „Doubling them, shoulder to shoulder“ – postavit oddělené části (manipuly) pochodového šiku vedle sebe, takže se šířka šiku znásobí a hloubka zkrátí.
+- n: 4
+  text: |-
+    V originále „length“ a „breadth“ (viz poznámku k [[004r|výkladu o čtvercích šiku]]): první číslo je hloubka šiku (počet řad), druhé šířka (počet mužů v řadě). Příklad z první strany tabulek pro 100 mužů v pochodovém šiku po 3 v řadě: sloupec III = 33 řad, IV = 1 přebývá; V = 3 manipuly po 3 mužích v řadě, VI = 1 muž v řadě přistavený z boku, VII = 10 řad po 10 mužích (3 × 3 + 1 = 10), VIII = 0 přebývá.

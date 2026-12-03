@@ -88,7 +88,7 @@ Nejjednodušší je zkopírovat `kniha.yaml` z knihy s podobným číslováním 
 | `id` | stejné jako název složky |
 | `nazev`, `nazev_orig`, `podtitul` | český název (vybírá autor projektu), původní název, podtitul z titulního listu |
 | `autor`, `autor_zivot`, `vydani`, `rok`, `katalog`, `rozsah`, `jazyk_orig` | bibliografické údaje (VD16/VD17, počet listů/stran) |
-| `jazyk` | jazyk originálu: `de` (výchozí) nebo `it`; řídí normalizaci tvarů v glosáři (`build.py` → `NORM`, `app.js` → `normDe`), popisky webu a kontrolu OCR. Nový jazyk = doplnit normalizaci v obou souborech a `KONCOVKY_JAZYK` |
+| `jazyk` | jazyk originálu: `de` (výchozí), `it`, `en` (vlastní normalizace raně novověké angličtiny `norm_en` / `normEn` s koncovkami -s/-es) nebo jiný kód z registru `JAZYKY` v `build.py` (obecná normalizace); řídí normalizaci tvarů v glosáři (`build.py` → `NORM`, `app.js` → `vyberNorm`), popisky webu a kontrolu OCR. Vlastní normalizace jazyka = doplnit ji v obou souborech, `JAZYKY` a paritní test |
 | `popis` | 2–3 věty o obsahu – zobrazí se v rozcestníku |
 | `prekladatel` | kdo/jak překládal |
 | `strankovani` | `folio` (tisk číslovaný po listech → „fol. XII r“, id stran `012r`) nebo `strany` (→ „str. 12“, id `012`) |

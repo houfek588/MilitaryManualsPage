@@ -1,0 +1,31 @@
+id: 023v
+list: '[23] v'
+strana: verso
+sken: 50
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    AND so 44. other ranckes of the next that are spoken of, shall approche in maner as is already sayd, doing orderly the like vnto the ende of the whole araye of the vnarmed Pikes: because in this sort the whole battaile shall come to be framed, as you hane an example by the fourth figure.
+  cs: |-
+    A tak se způsobem již popsaným přiblíží i dalších 44 řad {ranckes}[^1] z těch, o nichž byla řeč, a po pořádku se tak postupuje až do konce celého pochodového šiku {araye} neozbrojených pikenýrů {Pikes}; neboť tímto způsobem se sestaví celý šik {battaile}, jak máš příklad na čtvrtém obrazci.[^2]
+- typ: nadpis
+  uroven: 3
+  de: The fourth figure.
+  cs: Čtvrtý obrazec
+- typ: obrazek
+  soubor: obrazec-50.jpg
+  popis: 'Čtvrtý obrazec: šik po přistoupení neozbrojených řad. Obdélník, v jehož horní části je oddělen úzký pruh, nad nímž stojí číslo „7“ (sedm řad ozbrojených pikenýrů na čele); pod ním velké pole neozbrojených. U pravého dolního rohu je připojen malý svislý obdélník – patrně pochodový šik ozbrojených pikenýrů, kteří teprve přistupují do týlu. Nahoře nápis „Brode 115. footemen in a rancke“ – šířka 115 pěšáků v řadě; svisle vlevo „Long 51. ranckes.“ – hloubka 51 řad (7 ozbrojených + 44 neozbrojených).'
+- typ: odstavec
+  de: |-
+    WHen the raye of the vnarmed Pikes shalbe thus framed & made into a battaile, from brest to backe after the armed Pikes at the head of the battaile, as is aboue saide. A raye of armed Pikes shalbe caused to march behind the vnarmed Pikes, making fiue rancks in length at the taile of the battaile, the whiche in thus doing, thou shalte finde to bee 56. ranckes long, or as it pleaseth some to saye 56. men, and 115. men brode in a rancke, with seuen ranckes of the armed Pikes at the head, and fiue ranckes also of the same armed Pikes at the tayle, as maye be seene set forth by the fift figure, wherein I do not put the tenne that do excede, because these and suche like maye be placed, where it shal best please him that commaundeth.
+  cs: |-
+    Když bude pochodový šik {raye} neozbrojených pikenýrů takto sestaven a uspořádán do šiku, od prsou k zádům za ozbrojenými pikenýry na čele {head} šiku, jak bylo řečeno výše, dá se pochodovému šiku ozbrojených pikenýrů rozkaz, aby táhl za neozbrojenými a udělal v týlu {taile} šiku pět řad do hloubky. Když se tak stane, zjistíš, že šik je 56 řad hluboký, nebo jak někteří rádi říkají 56 mužů, a má v řadě 115 mužů do šířky, se sedmi řadami ozbrojených pikenýrů na čele a pěti řadami týchž ozbrojených pikenýrů v týlu, jak je vidět na pátém obrazci.[^3] Do něho nekladu oněch deset přebývajících, protože tyto a jim podobné lze umístit tam, kde se to nejlépe zalíbí tomu, kdo velí.
+poznamky:
+- n: 1
+  text: 'Počet 44 je celkový počet řad neozbrojených (viz [[022r|výpočet]]), nikoli dalších 44 řad navíc; věta zřejmě říká, že stejným způsobem jako první úsek ([[023r|třetí obrazec]]) se postupně přiřadí všech 44 řad neozbrojených. Anglický text je tu nejasný, patrně vlivem doslovného překladu z italštiny.'
+- n: 2
+  text: V tisku „as you hane an example“ – převrácené u (haue); ponecháno.
+- n: 3
+  text: 'Kontrola: 7 + 44 + 5 = 56 řad; 7 + 5 = 12 řad ozbrojených, jak vyšlo ve [[022r|výpočtu]] (70 přebývajících ozbrojených se umísťuje mezi neozbrojené).'

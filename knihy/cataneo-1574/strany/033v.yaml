@@ -1,0 +1,34 @@
+id: 033v
+list: '[33] v'
+strana: verso
+sken: 70
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    And this battaile abouesayde hathe his breadthe to his leangthe, as 3. is to 1. and these selfe same rules are to bee made in any sorte of battaile, and in any proporcion that you will. The whiche aduices, with many other, entreated of by others, maye with the helpe of God, bring this parte of warfare enterprises to a good ende.
+  cs: |-
+    A tento výše uvedený šik {battaile}[^1] má šířku k hloubce jako 3 k 1. Tatáž pravidla je třeba užít u jakéhokoli druhu šiku a v jakémkoli poměru {proporcion}, jaký si přejete. Tyto rady spolu s mnoha jinými, o nichž pojednali jiní, mohou s pomocí Boží přivést tuto část válečných podniků k dobrému konci.
+- typ: odstavec
+  de: FINIS.
+  cs: KONEC.
+- typ: odstavec
+  de: |-
+    Imprinted at London in Paules Churchyarde, by W. Williamson for Iohn Wight.
+  cs: |-
+    Vytištěno v Londýně na hřbitově u svatého Pavla[^2] u W. Williamsona pro Johna Wighta.[^3]
+- typ: odstavec
+  de: Anno. 1574.
+  cs: Léta 1574.
+- typ: obrazek
+  soubor: ozdoba-70.jpg
+  popis: |-
+    Tiskařská ozdoba pod tiráží: dvouřadá lišta ze šesti typografických fleuronů s rozvilinami a lilijkovitými květy.
+poznamky:
+- n: 1
+  text: 'Kustoda na konci předchozí strany zní „Ha-“, a neodpovídá tedy prvnímu slovu této strany („And“). Text přesto plynule navazuje (závěr druhého příkladu o poměru 3 : 1), jde zřejmě o chybu sazby, nikoli o chybějící list.'
+- n: 2
+  text: 'Paul’s Churchyard – prostranství kolem katedrály sv. Pavla v Londýně, v 16. století hlavní středisko londýnských knihkupců a tiskařů.'
+- n: 3
+  text: 'William Williamson, londýnský tiskař činný v 70. letech 16. století; John Wight (Wyght), knihkupec a nakladatel v Paul’s Churchyard (činný asi 1551–1589), na jehož náklad byla kniha vytištěna. V tisku „VV. VVilliamson“ a „Iohn VVight“ (VV = W).'

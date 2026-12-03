@@ -46,6 +46,10 @@ class TestParitaPyJs(unittest.TestCase):
             'Cœur', 'œuvres', 'Siège', 'garçon', 'Præsidium', 'Æquus', 'ſoldats',
             'artillería', 'cañón', 'Bataillon', 'Veldtleger', 'Kriegßleut', 'van',
         ]
+        en_vzorky = [
+            'Corslettes', 'harkabuzers', 'Harquebuzers', 'battayle', 'Battaile', 'ranckes', 'rancke',
+            'VVinges', 'fleeue', 'ſleeues', 'footemen', 'Pikes', 'Iustice', 'manyple', 'be', 'ſquare',
+        ]
         plain_vzorky = [
             'Viz [[002r|tabule I]] a **velitel** *čety* {Oberst}[^1].',
             ['první *položka*', 'druhá {Landsknecht}*'],
@@ -60,6 +64,7 @@ class TestParitaPyJs(unittest.TestCase):
             "de: inp.de.map(api.normNem),"
             "it: inp.it.map(api.normIt),"
             "obec: inp.obec.map(api.normObecna),"
+            "en: inp.en.map(api.vyberNorm('en')),"
             "frV: api.vyberNorm('fr')('Veldtleger'),"
             "laV: api.vyberNorm('la')('Præsidium'),"
             "lig: api.najdiPozici('Le cœur du régiment', 'coeur'),"
@@ -67,10 +72,13 @@ class TestParitaPyJs(unittest.TestCase):
             "plain: inp.plain.map(api.plain)"
             "}));"
         )
-        out = _spust_node(skript, {'de': de_vzorky, 'it': it_vzorky, 'obec': obecne_vzorky, 'plain': plain_vzorky})
+        out = _spust_node(skript, {'de': de_vzorky, 'it': it_vzorky, 'obec': obecne_vzorky, 'en': en_vzorky, 'plain': plain_vzorky})
         self.assertEqual(out['de'], [build.norm_de(s) for s in de_vzorky])
         self.assertEqual(out['it'], [build.norm_it(s) for s in it_vzorky])
         self.assertEqual(out['obec'], [build.norm_obecna(s) for s in obecne_vzorky])
+        self.assertEqual(out['en'], [build.norm_en(s) for s in en_vzorky])
+        self.assertEqual(build.norm_en('battayle'), build.norm_en('Battaile'))
+        self.assertEqual(build.norm_en('ranckes'), build.norm_en('rancke') + 'es')
         # FR nesmí použít německé v→f / dt→t!
         self.assertEqual(out['frV'], 'veldtleger')
         self.assertEqual(out['laV'], 'praesidium')

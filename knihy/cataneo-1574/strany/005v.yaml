@@ -1,0 +1,45 @@
+id: 005v
+list: '[5] v'
+strana: verso
+sken: 14
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    so many footemen in a ranke, as is to be set to the shoulder of the maniples, and these rankes are made of those ranks that do exceede in the last of the raye, because those ranckes do not make an entier maniple, for to be able to performe a square battaile of grounde: so these ranckes that are to be set to the shoulder of the maniples, are made of fewer men in a rancke, to the ende they may make the length equal to that of the maniples, for to be able to performe the same battaile square of grounde. And this battaile commeth to be two times and a thirde more brode then long, as experte warriers, both auncient & moderne will haue it. And this maner of battaile is square of grounde, that is, as long as brode.
+  cs: |-
+    kolik pěšáků {footemen} v řadě {ranke} se má přistavit k manipulům {maniples} z boku, rameno vedle ramene. Tyto řady se utvoří z těch řad, které přebývají na konci pochodového šiku {raye}, protože tyto řady nedají celý manipul, aby se dal vytvořit šik čtvercový co do plochy {square battaile of grounde}. Řady, které se mají přistavit k manipulům, se proto skládají z menšího počtu mužů v řadě, aby měly stejnou hloubku jako manipuly a dal se tak vytvořit tentýž šik čtvercový co do plochy. A tento šik má do šířky dvakrát a třetinu tolik [mužů] co do hloubky[^1], jak to chtějí zkušení válečníci dávní i nynější. A tento způsob šiku je čtvercový co do plochy, to jest stejně hluboký jako široký.
+- typ: odstavec
+  de: |-
+    The eleuenth nombers in the eleuenth Columne, do signifie, so many men in length and breadth as are in a square battaile of grounde, that is to say, the first nomber is the length, and the seconde the breadth.
+  cs: |-
+    Jedenáctá čísla v jedenáctém sloupci značí, kolik mužů je do hloubky a do šířky v šiku čtvercovém co do plochy, to jest první číslo je hloubka a druhé šířka.
+- typ: odstavec
+  de: |-
+    The twelfe nombers, in the twelfth Columne, do signifie the excesse of the footemen, of a square battaile of grounde.
+  cs: |-
+    Dvanáctá čísla ve dvanáctém sloupci značí přebytek pěšáků ze šiku čtvercového co do plochy.
+- typ: odstavec
+  de: |-
+    The thirteenth nombers, in the thirteenth Columne, do signifie so many maniples or parts as the aray ought to be made into, for to make a twofolde battaile.
+  cs: |-
+    Třináctá čísla ve třináctém sloupci značí, na kolik manipulů neboli částí se má pochodový šik {aray} rozdělit, aby vznikl dvojnásobný šik {twofolde battaile}[^2].
+- typ: odstavec
+  de: |-
+    The fourthteenth nombers, in the fourthtenth Columne do signifie so many footemen in a rancke, as is to be set to the shoulder of the maniples, and these rankes are made of those rancks, that do exceede in the last of the raye, because they do not make one entier maniple, to the length of the others. And these ranckes that are made, of fewer men in a rancke, to the ende they maye be equal in length to the maniples, to be able to ioyne shoulder with those maniples, to performe a twofolde battaile, that is, that the breadth be of two times so manye men as the length.
+  cs: |-
+    Čtrnáctá čísla ve čtrnáctém sloupci značí, kolik pěšáků v řadě se má přistavit k manipulům z boku. Tyto řady se utvoří z těch řad, které přebývají na konci pochodového šiku, protože nedají jeden celý manipul o hloubce ostatních. A tyto řady se skládají z menšího počtu mužů v řadě, aby byly hloubkou rovny manipulům a mohly se k nim připojit rameno vedle ramene a vytvořit dvojnásobný šik, to jest aby do šířky bylo dvakrát tolik mužů jako do hloubky.
+- typ: odstavec
+  de: |-
+    The fifteenthe nombers in the fifteenthe Columne, do signifie the lengthe and breadth of a square twoo folde
+  cs: |-
+    Patnáctá čísla v patnáctém sloupci značí hloubku a šířku čtvercového dvojnásobného
+poznamky:
+- n: 1
+  text: |-
+    „Two times and a thirde more brode then long“ – šířka (počet mužů v řadě) je 2⅓krát větší než hloubka (počet řad), což odpovídá poměru 7 : 3 mezi hloubkou a šířkou prostoru jednoho pěšáka (viz [[004v|výklad o odstupech]]); šik tak zabírá stejně hluboký jako široký kus země. V tabulkách je poměr jen přibližný, např. pro 100 mužů po 3 v řadě: sloupec IX = 5 manipulů (5 × 3 = 15), X = 1 muž v řadě přistavený z boku, XI = 6 řad po 16 mužích, XII = 4 přebývají (6 × 16 + 4 = 100).
+- n: 2
+  text: |-
+    Příklad z tabulek pro 100 mužů po 3 v řadě: XIII = 4 manipuly (4 × 3 = 12), XIV = 2 muži v řadě přistavení z boku, XV = 7 řad po 14 mužích, XVI = 2 přebývají (7 × 14 + 2 = 100). Ozbrojené řady z čela a týlu dvojnásobného šiku se pak přesunou na boky, takže výsledkem je opět šik čtvercový co do plochy (viz [[006r|závěr výkladu]]).

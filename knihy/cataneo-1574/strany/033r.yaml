@@ -1,0 +1,39 @@
+id: 033r
+list: '[33] r'
+strana: recto
+sken: 69
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    52. ranckes long, and 125. footemen in a rancke broade, as in a figure shalbe seene,
+  cs: |-
+    52 řad {ranckes} hluboký a 125 pěšáků {footemen} v řadě široký, jak bude vidět na obrazci.[^1]
+- typ: odstavec
+  de: |-
+    Another example, if you woulde make a battaile, that had the breadthe to the leangthe, as 3. is to 1, that is, that the breadth were three times more then the leangth, wee will set forth a rule, that is, one for the firste, 3. for the seconde, and the nomber of menne for the thirde, as heare vnderneath is to bee seene.
+  cs: |-
+    Další příklad: chcete-li postavit šik {battaile}, jehož šířka by se měla k hloubce jako 3 k 1, to jest aby šířka byla třikrát větší než hloubka, sestavíme pravidlo: jednička jako první, 3 jako druhé a počet mužů jako třetí, jak je vidět níže.
+- typ: tabulka
+  de:
+  - [The first., The seconde., The third.]
+  - ['1.', '3.', '5600.']
+  cs:
+  - [První, Druhé, Třetí]
+  - ['1', '3', '5600']
+- typ: odstavec
+  de: |-
+    Nowe the seconde shalbe multiplied by the thirde, and it will make 16800, and 16800. shalbe deuided by the first, that is, 1. whereof shall come but 16800. because one dothe neyther deuide nor multiplye, and of 16800. we wil take the square roote which shalbe 129. and there dothe exceede 159. whereof there is made no reconing. and 5600. which is the nomber of the people, shalbe deuided by 129. whereof doth come 43. which is the leangth. and there doth exceede 53. men, & of the 53. men wee will sette one in a rancke, whiche will make 43. ranckes at 130. footemen in a rancke, and there doth exceede 10. footemen, as is seene here in this figure.
+  cs: |-
+    Nyní se druhé číslo vynásobí třetím, což dá 16800, a 16800 se vydělí prvním, to jest jedničkou, z čehož vyjde opět jen 16800, protože jednička ani nedělí, ani nenásobí. Z 16800 vezmeme druhou odmocninu {square roote}, která bude 129, a zbude 159, s nimiž se nepočítá. A 5600, což je počet lidí, se vydělí 129; vyjde 43, což je hloubka, a zbude 53 mužů. Z těch 53 mužů přidáme do každé řady {rancke} po jednom, což dá 43 řad po 130 pěšácích v řadě, a zbude 10 pěšáků, jak je vidět zde na tomto obrazci.[^2]
+- typ: obrazek
+  soubor: obrazec-69.jpg
+  popis: |-
+    Prostý obdélník šiku bez vnitřního členění. Nápisy: „Broade 130. men in a rancke.“ – šířka 130 mužů v řadě; „Long 43. ranckes.“ – hloubka 43 řad. Obrazec je jen schematický: přestože šik má být třikrát širší než hlubší, je nakreslen vyšší než širší. Spodní hrana je v tisku přerušená a v horní části prosvítá ozdoba z rubu listu.
+poznamky:
+- n: 1
+  text: 'Slíbený obrazec šiku o 52 řadách po 125 mužích v tisku chybí; hned za touto větou následuje druhý příklad. Obrazec pod ním patří k druhému příkladu (43 řad po 130 mužích).'
+- n: 2
+  text: 'Ověření výpočtu: 5600 × 3 = 16 800; √16 800 ≈ 129,6, tedy 129 (129² = 16 641, zbytek 159); 5600 : 129 = 43, zbytek 53 (43 × 129 = 5547); po přidání jednoho muže do každé ze 43 řad zbude 53 − 43 = 10 mužů (43 × 130 = 5590 + 10 = 5600); 130 : 43 ≈ 3,02, tedy téměř 3 : 1. Všechna čísla tisku souhlasí.'

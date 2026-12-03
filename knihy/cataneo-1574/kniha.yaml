@@ -1,0 +1,78 @@
+id: cataneo-1574
+nazev: Nejstručnější tabulky k sestavení šiku
+nazev_orig: 'Most briefe tables to knovve redily hovve manye ranckes of footemen … go to the making of a iust battayle'
+podtitul: armed with Corslettes, as vnarmed, go to the making of a iust battayle, from an hundred vnto twentye thousande. Next a very easye, and approued vvay to arme a battaile vvith Harkabuzers, and winges of horsemen according to the vse at these daies. Nevvlye increased, and largelye amplified both in the tables, as in the declarations of the same, by the Authour him selfe. Tourned out of Italian into English by H. G.
+autor: Girolamo Cataneo
+autor_razeni: 'Cataneo, Girolamo'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 'činný asi 1540–1584, vojenský inženýr a spisovatel z Novary; přeložil H. G. (podle STC Henry Grantham)'
+vydani: Londýn, William Williamson pro Johna Wighta, 1574
+rok: 1574
+katalog: 'STC (2nd ed.); ESTC; Boston Public Library, Rare Books (svázáno s Machiavelliho The arte of warre)'
+rozsah: '[34] listů (A⁶ B–D⁴ E² F–H⁴ I², I² prázdný, v exempláři chybí), 4°'
+jazyk: en          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ANGLICKÝ text a tvary
+jazyk_orig: angličtina (1574, překlad z italštiny)
+popis: >-
+  Anglický překlad Cataneových „Tavole brevissime“: číselné tabulky, podle nichž velitel rychle zjistí, kolik řad
+  a mužů v řadě dá šik pikenýrů v korzetech i bez nich pro 100 až 20 000 pěšců, dále způsob, jak šik obestavět
+  rukávy arkebuzírů a křídly jízdy, jak táhnout s vojskem a jak stavět šiky v libovolném poměru stran.
+prekladatel: Přepis ze skenu (OCR jen pomocně) a překlad s pomocí LLM, 2026.
+strankovani: folio
+strany_poznamka: >-
+  Tisk není foliován (jen signatury archů A–I); edice čísluje listy v hranatých závorkách: titulní list = [1] r
+  (sken 5), list [N] r = sken 2N + 3. Věnování [2] r–v, předmluva ke čtenáři [3] r, výklad o šicích a sloupcích
+  [4] r – [6] r, číselné tabulky [7] r – [20] r (sken 17–43), obecný výpočet, příklady a obrazce [21] r – [29] r,
+  „A way to marche“ a poměry stran šiku [29] v – [33] r, tiráž [33] v (sken 70). Prázdné strany [1] v, [3] v, [6] v
+  a [20] v se vynechávají; poslední prázdný list I² v exempláři Boston Public Library chybí.
+zdroj_textu: 'Anglický text je přepsán podle digitalizace Boston Public Library v Internet Archive (mostbriefetables00cata), OCR archivu sloužilo jen pomocně;'
+
+sken:
+  instituce: Boston Public Library (Internet Archive)
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Boston Public Library / Internet Archive'
+  signatura: Boston Public Library, Rare Books Department
+  id: mostbriefetables00cata
+  zaklad_id: -1          # stránka v prohlížeči archive.org má číslo n = sken − 1
+  url_dilo: https://archive.org/details/mostbriefetables00cata
+  url_strana: https://archive.org/details/mostbriefetables00cata/page/n{erara_id}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/mostbriefetables00cata%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Volné dílo (tisk 1574); digitalizace Boston Public Library, zpřístupněno v Internet Archive'
+  poznamka: 'Sken = číslo listu skenu v archivu (soubor _NNNN.jp2, IIIF …%24NNN). List [N] r = sken 2N + 3. Skeny 1–4 a 71–78 jsou desky, předsádky a prázdné listy.'
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK: originál je ANGLICKY (1574, překlad H. G. z italštiny). Pole `de` obsahuje anglický text. Sazba je převážně
+  švabachová anglická fraktura (black letter), předmluvy kurzívou. OCR archivu (zdroje/ocr_ia/NNNN.txt) je slabé –
+  text přepisuj ZE SKENU, OCR použij jen k orientaci. Zachovej pravopis tisku (u/v: vnarmed, haue; i/j: iust;
+  y/i; koncová -e; VV/vv pro w přepiš jako w), dlouhé ſ převáděj na s, zkratky rozepiš (þe, þt, ẏ → the, that;
+  tilda nad samohláskou → n/m: cõmaunded → commaunded; & ponech), vynech živé záhlaví (Examples to arme a battaile.,
+  A way to marche., Declara. of the Columnes.), signatury (B.ij) a kustody. Marginální glosy (Marbrato,
+  Disáborare, straagante – italská slova ponechaná překladatelem) jako `poznamka` u odstavce nebo poznámka pod čarou.
+
+  STRUKTURA: titul [1] r (sken 5); věnování hraběti Aloigi Avogadrovi [2] r–v (sken 7–8, datováno Brescia 5. 7. 1563);
+  „Girolamo Cataneo, to the gentle Reader“ [3] r (sken 9); „A declaracion of the squares of a Battayle“ [4] r–v
+  (sken 11–12); „A Declaracion of the Columnes of the tables following“ [5] r – [6] r (sken 13–15); TABULKY [7] r –
+  [20] r (sken 17–43; 16 sloupců I–XVI, skupiny po 100 až 20 000 mužích); „A generall reconing“ [21] r – [22] r
+  (sken 45–47); příklady „The first / seconde / thirde example“ s obrazci „The first … nineteenth figure“
+  [22] v – [29] r (sken 48–61); „A way to marche“ [29] v – [31] r (sken 62–65) se schématy poměrů („Two times … AS
+  2 to 1“); výklad poměrů a dva příklady výpočtu [31] v – [33] r (sken 66–69); FINIS a tiráž [33] v (sken 70).
+  Úroveň 1 = věnování, předmluva, oba výklady, tabulky, A generall reconing, A way to marche; úroveň 2 = příklady
+  (The first example …); úroveň 3 = obrazce (The first figure …).
+
+  TABULKY: každá strana tabulky je blok `obrazek` (výřez celé sazby) s českým popisem: rozsah počtu mužů (sloupec I)
+  na straně, význam sloupců podle výkladu [5] r – [6] r. Čísla se zatím nepřepisují (rozhodne autor projektu).
+  OBRAZCE (figure): blok `obrazek` s popisem (tvar šiku, počty řad a mužů v řadě, nápisy přeložené). Text zmiňuje
+  barvy (žlutá = ozbrojení pikenýři, bílá = neozbrojení, zelená = arkebuzíři, červená = kyrysníci, „murrey“ =
+  lehcí jezdci), exemplář však obrazce kolorované nemá – uveď to v poznámce u prvního výskytu.
+
+  TERMINOLOGIE (výchozí, glosář ji upřesní): battaile / battayle = šik, square battaile of people = šik čtvercový co do
+  mužstva, square battaile of grounde = šik čtvercový co do plochy, twofolde battaile = dvojnásobný šik, rancke =
+  řada (řada mužů vedle sebe; „long 56 ranckes“ = hloubka 56 řad, „115 footemen in a rancke“ = 115 mužů v řadě),
+  footeman = pěšák, armed Pikes = ozbrojení pikenýři (v korzetech), vnarmed Pikes = neozbrojení pikenýři,
+  Corslet = korzet, harkabuzer = arkebuzír, sleeue (fleeue) of harkabuzers = rukáv arkebuzírů, horne = roh
+  (malý oddíl arkebuzírů v rohu šiku), maniple = manipul, flancke = bok (šiku), heade / taile = čelo / týl,
+  men at armes = kyrysníci, light horsemen = lehcí jezdci, winge = křídlo, Captaine = kapitán, Sargeant Maior =
+  nejvyšší šikovatel, Generall = generál, Maister of the Campe = polní maršálek, Ensigne = prapor, Vantgarde =
+  předvoj, Retroguarde = zadní voj, Scoutes = zvědové, Labourers = zákopníci, square roote = (druhá) odmocnina,
+  aray / raye = pochodový šik (řad za sebou), host / hoste = vojsko.

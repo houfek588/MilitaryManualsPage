@@ -1,0 +1,29 @@
+id: 024r
+list: '[24] r'
+strana: recto
+sken: 51
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The fift figure.
+  cs: Pátý obrazec
+- typ: obrazek
+  soubor: obrazec-51.jpg
+  popis: 'Pátý obrazec: šik obestavěný na čele a v týlu. Obdélník s úzkým pruhem nahoře (nad obrazcem číslo „7“ – sedm řad ozbrojených pikenýrů na čele) a úzkým pruhem dole (pod obrazcem „5“ – pět řad ozbrojených v týlu); prostřední pole neozbrojených pikenýrů je pěti svislými čarami rozděleno na šest pruhů. Nahoře nápis „Brode 115. footemen in a rancke“ – šířka 115 pěšáků v řadě; svisle vlevo „Long 56. rankes.“ – hloubka 56 řad.'
+- typ: odstavec
+  de: |-
+    NOwe that one hath in this sorte appoincted his battayle as aboue, a couple expert in the art of warre shall goo the one to the head, and the other to the taile, and take awaye one or twoo ranckes from the breadth of the battayle for the one, for to arme twoo flanckes, that is, that each one of them take care to arme one flancke: one rancke in breadth, doth make twoo and somewhat more in length, & if there were people there it woulde make litle more then one: thus taking one rancke from the head, and an other from the tayle, there shalbe twoo in a rancke for eache flancke, and so according to the nomber that shalbe taken awaye in breadth, it shalbe double in length, wherefore a battaile well appoincted, woulde bee double in breadth to the length, according to the iudgemente of scilfull warriers, aswell auncient as moderate.
+  cs: |-
+    Když tedy někdo takto sestavil svůj šik {battayle}, jak bylo řečeno výše, půjdou dva muži zkušení ve válečném umění, jeden na čelo {head} a druhý do týlu {taile}, a každý pro sebe odejmou ze šířky šiku jednu nebo dvě řady {ranckes}, aby obestavěli {arme} oba boky {flanckes}, totiž aby se každý z nich postaral o obestavění jednoho boku. Jedna řada do šířky dá do hloubky dvě [řady] a něco víc, a kdyby tam byli lidé, dala by o málo víc než jednu.[^1] Odejme-li se tedy jedna řada z čela a druhá z týlu, budou pro každý bok dva [muži] v řadě; a podle počtu [řad] odňatých ze šířky jich bude [na bocích] dvojnásobek do hloubky. Proto má mít dobře sestavený šik podle soudu zkušených válečníků, jak dávných, tak nynějších[^2], dvojnásobnou šířku proti hloubce.
+- typ: odstavec
+  de: |-
+    And thus wee will suppose that there is taken from the headde, and from the taile twoo ranckes according to the iudgement of him, that shall arme the twoo flankes of the battaile, or more or lesse, as occasion shal happen, and thus the battaile shalbe 52. rankes long at 123.
+  cs: |-
+    A tak předpokládejme, že se z čela i z týlu odejmou dvě řady podle úsudku toho, kdo bude obestavovat oba boky šiku, nebo více či méně, jak si to okolnosti vyžádají; a tak bude šik 52 řad hluboký po 123
+poznamky:
+- n: 1
+  text: 'Nejasné místo. Šik má 115 mužů do šířky a 56 řad do hloubky; řada odňatá z čela (115 mužů) postavená podél boku o hloubce 56 řad dá „dvě a něco víc“ (2 × 56 = 112, zbývají 3). Dovětek „& if there were people there it woulde make litle more then one“ se snad týká šiku čtvercového co do mužstva, kde je řada jen o málo delší než hloubka šiku; překlad je doslovný.'
+- n: 2
+  text: 'V tisku „aswell auncient as moderate“ – „moderate“ je patrně zkomolené „moderne“ (novodobí, srov. [[005v|„auncient & moderne“]]); přeloženo podle smyslu.'

@@ -1,0 +1,16 @@
+# Knižní specifika a přepisy glosáře pro cataneo-1574 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/<jazyk>.yaml.
+
+hesla:
+- id: avogadro
+  cs: Luigi Avogadro
+  kategorie: osoby
+  tvary: [Aloigi Auogardo, Auogardo, Avogadro]
+  hledat: [\bAvogadr\w*]
+  pozn: Hrabě Luigi (Aloigi) Avogadro z Brescie, jemuž Cataneo věnoval italské vydání (Brescia 1563).
+- id: brescia
+  cs: Brescia
+  kategorie: mista
+  tvary: [Brescia]
+  hledat: [\bBresci\w*]
+  pozn: Lombardské město pod vládou Benátek; Cataneo tam působil a vydával své spisy.

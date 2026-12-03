@@ -1,0 +1,28 @@
+id: 032v
+list: '[32] v'
+strana: verso
+sken: 68
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    and a thirde, as is aboue declared, which shalbe as 7. to 3. whose proporcion shalbe 2 and 1/3 that is, twoo and a thirde: And because wee will haue the breadth greater then the lengthe: the lesser number shalbe taken for the firste, and the greater for the seconde, and the nomber of the people that are to bee set in battaile, let vs put the case they were 6500. men betweene vnarmed Pikes, and Corslettes, as heareafter is to bee seene.
+  cs: |-
+    a jedné třetiny, jak bylo vyloženo výše, totiž 7 ku 3, jejichž poměr bude 2 a 1/3, to jest dvě a jedna třetina. A protože chceme mít šířku větší než hloubku, vezme se menší číslo jako první a větší jako druhé a [jako třetí] počet lidí, kteří se mají postavit do šiku {battaile} – předpokládejme, že by to bylo 6500 mužů, neozbrojených pikenýrů {Pikes} i pikenýrů v korzetech {Corslettes} –, jak je vidět dále.
+- typ: tabulka
+  de:
+  - [The firste., The seconde., The thirde.]
+  - ['3', '7', '6500.']
+  cs:
+  - [První, Druhé, Třetí]
+  - ['3', '7', '6500']
+- typ: odstavec
+  de: |-
+    After let the seconde bee multiplied by the thirde, that is, 6500. by 7. will make 45500, and 45500. shalbe deuided by three, whiche is the firste, and thereof shall come 15166, and there exceedeth 2. the whiche shalbe let goe, and no accounte to bee made thereof at all, after there shalbe taken the square roote of 15166, which shalbe 123. in a rancke, & that whiche dothe exceede aboue the square roote, shalbe let goo, as aboue, and for to haue the length of the battaile, the nomber of the men shalbe deuided, that is, 6500. by 123. the breadthe of the battayle, thereof shall come 52 for the leangthe of the battaile, and 104. footemenne shall excede, and 104. footemenne are twoo times 52. and there exceedeth neuer a footeman, and if there did exceede any, they shoulde bee footemenne, whiche are not to bee accompted in the battayle: but yet for the seruice thereof, and twoo shalbe ioyned in a rancke, whiche shall make 125. footemenne in a rancke: thus wee shall haue our battayle 52. ranckes long at 125. footemenne in a rancke broade, which shall haue almoste the proporcion of breadthe to the length, as 7. to 3. for in deuiding 125. by 52. it maketh 2. 21/52 whiche is a litle more then 7. deuided by 3. which make 2. and a thirde: thus wee shall saye that oure battaile is
+  cs: |-
+    Potom se druhé číslo vynásobí třetím, to jest 6500 sedmi, což dá 45500, a 45500 se vydělí třemi, což je první číslo; vyjde 15166 a zbývají 2, které se pominou a vůbec se s nimi nepočítá. Potom se vezme druhá odmocnina {square roote} z 15166, která bude 123 [mužů] v řadě {rancke}, a co přesahuje nad odmocninu, se pomine jako výše. A chceme-li zjistit hloubku šiku {battaile}, vydělí se počet mužů, to jest 6500, číslem 123, šířkou šiku; vyjde 52 jako hloubka šiku a zbude 104 pěšáků {footemenne}. A 104 pěšáků je dvakrát 52, takže nezbude ani jeden pěšák; a kdyby nějací zbyli, byli by to pěšáci, kteří se do šiku nezapočítávají, ale přesto [slouží] k jeho potřebě. Do každé řady se tedy přidají dva, což dá 125 pěšáků v řadě. Tak budeme mít svůj šik 52 řad hluboký po 125 pěšácích v řadě do šířky a ten bude mít poměr šířky k hloubce téměř jako 7 ku 3, neboť když vydělíme 125 číslem 52, vyjde 2 21/52, což je o málo víc než 7 děleno 3, což dává 2 a třetinu.[^1] Řekneme tedy, že náš šik je
+poznamky:
+- n: 1
+  text: 'Ověření výpočtu: 6500 × 7 = 45 500; 45 500 : 3 = 15 166, zbytek 2; √15 166 ≈ 123,15, tedy 123 (123² = 15 129, zbytek 37); 6500 : 123 = 52, zbytek 104 (52 × 123 = 6396); 104 = 2 × 52, takže po přidání dvou mužů do každé řady je 52 × 125 = 6500 bez zbytku; 125 : 52 = 2 21/52 ≈ 2,40 proti 7 : 3 ≈ 2,33. Všechna čísla tisku souhlasí. Postup: šířka (muži v řadě) = √(N × druhé : první), hloubka (řady) = N : šířka; pak šířka : hloubka ≈ druhé : první.'

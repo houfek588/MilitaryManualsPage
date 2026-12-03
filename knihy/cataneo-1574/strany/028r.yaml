@@ -1,0 +1,41 @@
+id: 028r
+list: '[28] r'
+strana: recto
+sken: 59
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    THerof also aduertising the reader that the greene color signifieth the harkabuzers, and the red, the men at armes, and the murreye the light horsemen.
+  cs: |-
+    Přitom také upozorňuji čtenáře, že zelená barva značí arkebuzíry {harkabuzers}, červená kyrysníky {men at armes} a morušová[^1] lehké jezdce {light horsemen}.[^2]
+- typ: odstavec
+  de: |-
+    After at the head of these sleeues, on the one side may be made hornes of harkabuzers: as is in the sixteenth figure.
+  cs: |-
+    Potom lze na čele těchto rukávů {sleeues}, na jedné straně, utvořit rohy {hornes} z arkebuzírů, jak je tomu na šestnáctém obrazci.[^3]
+- typ: nadpis
+  uroven: 3
+  de: The sixteenth figure.
+  cs: Šestnáctý obrazec
+- typ: obrazek
+  soubor: obrazec-59.jpg
+  popis: |-
+    Šestnáctý obrazec: šik obestavěný ozbrojenými pikenýry (čísla 5 u čela, 3 u týlu, 4 a 4 u boků) mezi dvěma rukávy arkebuzírů s nápisem „A sleeue“ – rukáv. Šikmo vně horního i dolního konce obou rukávů stojí malý čtverec s nápisem „A horne“ – roh; celkem čtyři rohy arkebuzírů, dva před čelem a dva za týlem šiku. V pozadí prosvítá text z rubu listu.
+- typ: odstavec
+  de: |-
+    AND if by any meanes there shoulde excede harkabuzers, they shalbe set togethers on one side for a succour to the horsemen, or where it were most expedient for the defence of them selues, or for the offence of the enemie. Not omitting to tell you, that the sleeues of the harkabuzers maye be made more long then is the battayle, as is abouesayde: in suche sort as they shoulde excede beyonde the heade and tayle of the battaile, because they might serue for hornes: as in the seuententh figure is to be founde.
+  cs: |-
+    A kdyby snad arkebuzíři nějak přebývali, postaví se pohromadě na jednu stranu na pomoc jízdě {horsemen}, nebo tam, kde by to bylo nejvýhodnější k jejich vlastní obraně či k napadení nepřítele. Nesmím vám také zamlčet, že rukávy arkebuzírů lze udělat delší, než je šik {battayle}, jak bylo řečeno výše, a to tak, aby přesahovaly za čelo {heade} a týl {tayle} šiku, protože by pak mohly sloužit jako rohy; jak je vidět na sedmnáctém obrazci.
+- typ: nadpis
+  uroven: 3
+  de: The seuententh figure.
+  cs: Sedmnáctý obrazec
+poznamky:
+- n: 1
+  text: 'Murrey – tmavá purpurově červená barva (barva moruší).'
+- n: 2
+  text: 'Ani zde exemplář Boston Public Library obrazce kolorované nemá (viz [[023r|list 23 r]]); zelená, červená a morušová v nich nejsou vidět.'
+- n: 3
+  text: 'Text uvádí rohy „na jedné straně“, obrazec však ukazuje rohy u obou konců obou rukávů, tedy čtyři.'

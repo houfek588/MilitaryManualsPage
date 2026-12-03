@@ -1,0 +1,39 @@
+id: 026v
+list: '[26] v'
+strana: verso
+sken: 56
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The eleuenth figure.
+  cs: Jedenáctý obrazec
+- typ: odstavec
+  de: THe raye wherein doth goo maniple by maniple, one part of the armed Pikes at the headde, and the other parte at the tayle of the maniples.
+  cs: Pochodový šik {raye}, v němž jde manipul {maniple} za manipulem, s jednou částí ozbrojených pikenýrů {Pikes} na čele {headde} a s druhou v týlu {tayle} manipulů.
+- typ: obrazek
+  soubor: obrazec-56.jpg
+  popis: 'Jedenáctý obrazec: pochodový šik jako dlouhý úzký vodorovný pruh, rozdělený zdvojenými svislými čarami na sedm úseků – manipuly jdoucí za sebou, každý s ozbrojenými pikenýry na čele a v týlu (naznačeno dvojicemi čar). Pravý konec pruhu sahá až k okraji skenu. Bez nápisů.'
+- typ: odstavec
+  de: |-
+    BEcause these maniples happening after to bee set in battaile, they shalbe set by three in a rancke in breadth, and straighte there shalbe ioyned vnto them the rest of the battaile: the whiche being needefull to reduce into forme, none other is to bee done, but that the armed Pikes, that doo marche before the whole maniples, doo streatche them selues forthe to fowre in a rancke in breadthe, making. 52. ranckes in length, for a flancke of the battaile: as in the twelfth figure maye clearely bee perceyued.
+  cs: |-
+    Protože se tyto manipuly, až budou potom stavěny do šiku {battaile}, postaví po třech v řadě {rancke} do šířky[^1] a hned se k nim připojí zbytek šiku, je třeba šik uvést do tvaru. K tomu nezbývá nic jiného, než aby se ozbrojení pikenýři, kteří táhnou před všemi manipuly, roztáhli po čtyřech v řadě do šířky a utvořili 52 řad do hloubky jako bok {flancke} šiku, jak je zřetelně vidět na dvanáctém obrazci.[^2]
+- typ: nadpis
+  uroven: 3
+  de: The twelfth figure.
+  cs: Dvanáctý obrazec
+- typ: obrazek
+  soubor: obrazec-56b.jpg
+  popis: 'Dvanáctý obrazec: první bok šiku – úzký svislý obdélník ozbrojených pikenýrů. Nahoře nápis „Broade. 4. footemen in a rancke.“ – šířka 4 pěšáků v řadě; svisle vlevo „Long. 52. ranckes.“ – hloubka 52 řad a vedle toho „The first flancke.“ – první bok.'
+- typ: odstavec
+  de: |-
+    AND to cause after that the maniples bee drawen forth to the shoulder of this flancke, the one being armed to the side of the other. As in the thirtenth figure is shewed forth vnto vs.
+  cs: |-
+    A potom se manipuly nechají přitáhnout těsně k tomuto boku, každý obestavěný, jeden vedle druhého, jak nám ukazuje třináctý obrazec.
+poznamky:
+- n: 1
+  text: 'Nejasné místo: „they shalbe set by three in a rancke in breadth“ – manipuly podle [[026r|předchozího výkladu]] táhnou po pěti v řadě (po třech jen přebývající manipul, který má však také jít po pěti). Údaj „po třech“ je snad tisková chyba; překlad je doslovný.'
+- n: 2
+  text: 'Bok o 4 mužích v řadě a 52 řadách má 4 × 52 = 208 ozbrojených pikenýrů; s ním je šik na [[027r|třináctém obrazci]] široký 115 + 4 = 119 mužů.'

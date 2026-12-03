@@ -1,0 +1,38 @@
+id: 024v
+list: '[24] v'
+strana: verso
+sken: 52
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    footemen in breadth for euerye rancke, and there doth excede tenne footemen, which are not in the bodye of the battayle, with fiue ranckes of armed Pikes at the head, and three ranckes at the tayle, with foure in a rancke to the twoo flanckes of the armed Pikes, in such sorte as is seene ordered by the sixt figure.
+  cs: |-
+    pěšácích {footemen} do šířky v každé řadě {rancke}, přičemž přebývá deset pěšáků, kteří nejsou v těle šiku {battayle}; na čele {head} bude pět řad ozbrojených pikenýrů {Pikes}, v týlu {tayle} tři řady a na obou bocích {flanckes} po čtyřech ozbrojených pikenýrech v řadě, tak jak je to vidět uspořádáno na šestém obrazci.[^1]
+- typ: nadpis
+  uroven: 3
+  de: The sixte figure.
+  cs: Šestý obrazec
+- typ: obrazek
+  soubor: obrazec-52.jpg
+  popis: 'Šestý obrazec: šik obestavěný ze všech čtyř stran. Dva soustředné obdélníky – vnější pás tvoří ozbrojení pikenýři: nad obrazcem „5“ (pět řad na čele), pod ním „3“ (tři řady v týlu), po stranách „4“ a „4“ (čtyři muži v řadě na každém boku); vnitřní pole jsou neozbrojení. Nahoře nápis „Brode 123. footemen in a rancke“ – šířka 123 pěšáků v řadě; svisle vlevo „Long 52. rankes.“ – hloubka 52 řad.'
+- typ: nadpis
+  uroven: 2
+  de: The seconde example.
+  cs: Druhý příklad
+- typ: odstavec
+  de: |-
+    BEing willing to arme a battayle quickely, according to the seconde maner aboue sayd, in marching companie by companye of euery perticuler Captayne, and that eache companie haue the one halfe of their armed Pikes at the head, and the other at the tayle: The which maye be expressly seene by the seuenth figure.
+  cs: |-
+    Chceme-li rychle obestavět {arme} šik podle druhého výše uvedeného způsobu, totiž když se táhne kompanie {companie} po kompanii každého jednotlivého kapitána {Captayne} a každá kompanie má jednu polovinu svých ozbrojených pikenýrů na čele a druhou v týlu: to je zřetelně vidět na sedmém obrazci.
+- typ: obrazek
+  soubor: obrazec-52b.jpg
+  popis: 'Sedmý obrazec (v tisku bez nadpisu): pochodový šik jako dlouhý úzký vodorovný pruh, rozdělený šesti dvojicemi svislých čar na sedm úseků – jednotlivé kompanie; dvojice čar mezi úseky naznačují ozbrojené pikenýry v týlu jedné a na čele další kompanie. Bez nápisů.'
+- typ: odstavec
+  de: A Raye wherin there goeth company by companye, with the one halfe of their armed Pikes at the head and the other at the tayle.
+  cs: Pochodový šik {Raye}, v němž se táhne kompanie po kompanii, s jednou polovinou jejich ozbrojených pikenýrů na čele a s druhou v týlu.
+poznamky:
+- n: 1
+  text: 'Kontrola: z čela i z týlu se odejmou po dvou řadách (7 − 2 = 5, 5 − 2 = 3), hloubka 5 + 44 + 3 = 52 řad. Čtyři odňaté řady (4 × 115 = 460 mužů) obestaví boky po 4 mužích v řadě: 115 + 2 × 4 = 123 do šířky. Na boky však připadne jen 2 × 4 × 52 = 416 mužů; 52 × 123 = 6396, s deseti přebývajícími 6406, takže 44 ozbrojených z odňatých řad zůstává mimo šik a text o nich mlčí.'

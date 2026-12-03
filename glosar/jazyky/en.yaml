@@ -1,0 +1,49 @@
+# Tvary originálu pro jazyk "en" (2. vrstva – viz GLOSAR.md).
+# Každý klíč v `tvary` musí existovat v glosar/zaklad.yaml. Normalizace: build.norm_en (vv/w, u/v, i/j/y, ck/k,
+# z/s, zdvojená písmena, koncové e); množné -s/-es se doplní samo, ostatní pravopisné varianty je třeba vypsat.
+
+bez_odkazu: []
+
+# Kolize tvarů – viz glosar/jazyky/it.yaml.
+homonyma: {}
+k_rozhodnuti: {}
+tvary:
+  arkebuzir: [Harkabuzer, Harkabuzers, Harquabuzer, Harquebuzer, Harkebuzer, harkabus shotte, Harquabuzers, harquabuzer]
+  bok-siku: [flancke, flanke, flanck]
+  celo: [heade, headde]
+  ctverec-muzstva: [square battaile of people, square battaile of number of people, square battayle of people, square battayle of nomber of people, square battaile of nomber of people, square of people]
+  ctverec-plochy: [square battaile of grounde, square battaile of ground, square battayle of grounde, square of grounde]
+  dvojnasobny-sik: [twofolde battaile, twoo folde battaile, two folde battaile, twofold battaile, twoo folde, twofolde]
+  general: [Generall]
+  jizda: [horsemen, horseman]
+  kapitan: [Captaine, Capitaine, Captayne, Capitayne, capitaine]
+  kompanie: [Companie, Companye, company]
+  korzet: [Corslet, Corslette, Corslettes, Corselet, Corsletes, Corsletts]
+  kridlo: [wing, winge, wyng]
+  kyrysnik: [men at armes, man at armes, men at arms, horsemen at armes, menne at armes]
+  lecka: [imbushment, ambushment]
+  lehky-jezdec: [light horsemen, light horseman, lighte horsemen]
+  manipul: [maniple, manyple]
+  nejvyssi-sikovatel: [Sargeant Maior, Seargiant Maier, Seargiant Maior]
+  obestaveni-siku: [arme a battaile, arme the battaile, arming, arme]
+  odmocnina: [square roote, square rote, roote]
+  pechota: [footemen, footeman, foteman, fotemen, footmen]
+  pikenyr: [Pike, Pikes, armed Pikes, vnarmed Pikes]
+  pochodovy-sik: [aray, araye, arraye, raye]
+  polni-marsalek: [Maister of the Campe]
+  pomer: [proporcion, proportion]
+  prapor: [Ensigne, Ensign, Ansigne, Ansignes]
+  predvoj: [Vantgarde, Vauntgarde, vanguard]
+  rada: [rancke, ranke, rank]
+  roh-strelcu: [horne]
+  rukav-strelcu: [sleeue, sleeve, sleue]
+  sik: [battaile, battayle, battaille, battell, battel, maine battaile]
+  sikovatel: [Sargeant, Seargiant, Sargiant, Sergeant, Seargiantes, Sargiantes]
+  stopa: [foote, fote]
+  tren: [baggage, bagage]
+  tyl: [taile, tayle]
+  vojsko: [hoste, hooste, host]
+  vyzvedac: [spye, spie]
+  zadni-voj: [Retroguarde, rereward]
+  zakopnik: [Labourer, Labourers, Pioner]
+  zved: [Scoute, Scout]

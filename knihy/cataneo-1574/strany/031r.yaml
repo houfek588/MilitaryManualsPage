@@ -1,0 +1,38 @@
+id: 031r
+list: '[31] r'
+strana: recto
+sken: 65
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Letting you also to wit, that if it shall goo to any enterprise vnder the colour of one spye, there oughte not to bee geuen suche credite to the spye, but that it goeth well prouided and warye, because many times spyes are double.
+  cs: |-
+    Dávám vám také na vědomí, že vyráží-li se k nějakému podniku na základě zprávy jediného vyzvědače {spye}, nemá se vyzvědači dávat tolik víry, aby se nešlo dobře připraveno a obezřetně, protože vyzvědači bývají mnohdy dvojí.[^1]
+- typ: odstavec
+  de: |-
+    If you will make a battayle, that the breadth maye haue what proporcion you will to the length, as for example, I woulde haue my battaile twoo times more large then long of men, three, fowre, fiue, sixe, one and a halfe, one and a thirde, one and a fowrthe, one and a fifte, or in any other proporcion, as heare vnderneathe shalbe declared.
+  cs: |-
+    Chcete-li postavit šik {battayle} tak, aby jeho šířka měla k hloubce jakýkoli poměr {proporcion}, jaký si přejete – například bych chtěl mít svůj šik co do počtu mužů dvakrát širší než hlubší[^2], nebo třikrát, čtyřikrát, pětkrát, šestkrát, jedenapůlkrát, nebo jedna a třetina, jedna a čtvrtina, jedna a pětina ku jedné, anebo v jakémkoli jiném poměru –, [postupujte], jak bude vyloženo níže.
+- typ: obrazek
+  soubor: obrazec-65.jpg
+  popis: |-
+    Schéma poměrů stran šiku (šířka ku délce, tj. počet mužů v řadě ku počtu řad): pět nápisů vlevo se sbíhá v paprscích ke slovu „AS“ (jako) a odtud se rozbíhá k pěti poměrům vpravo. „Two times – AS – 2 to 1“ = dvakrát = 2 : 1; „Three times“ (třikrát) = 3 : 1; „Foure times“ (čtyřikrát) = 4 : 1; „Fiue times“ (pětkrát) = 5 : 1; „Sixe times“ (šestkrát) = 6 : 1. Nad schématem je skvrna v papíře.
+- typ: obrazek
+  soubor: obrazec-65b.jpg
+  popis: |-
+    Schéma poměrů s jedním celkem a kmenným zlomkem: 1 1/2 = 3 : 2; 1 1/3 = 4 : 3; 1 1/4 = 5 : 4; 1 1/5 = 6 : 5; 1 1/6 = v tisku „6 to 6“ – tisková chyba, správně 7 : 6.
+- typ: obrazek
+  soubor: obrazec-65c.jpg
+  popis: |-
+    Schéma poměrů s jedním celkem a dalšími zlomky (šest řádků): v tisku „1 1/3“ = 5 : 3 (tisková chyba, správně 1 2/3, neboť 1 1/3 = 4 : 3 je už v předchozím schématu); 1 3/4 = 7 : 4; 1 2/5 = 7 : 5; 1 3/5 = 8 : 5; 1 4/5 = 9 : 5; v tisku „1 6/5“ = „1 to 6“ – obojí tisková chyba, správně 1 5/6 = 11 : 6.
+- typ: obrazek
+  soubor: obrazec-65d.jpg
+  popis: |-
+    Schéma poměrů s polovinami: 2 1/2 = 5 : 2; 3 1/2 = 7 : 2; 4 1/2 = 9 : 2; 5 1/2 = 11 : 2; 6 1/2 = 13 : 2.
+poznamky:
+- n: 1
+  text: 'Double spies – dvojí vyzvědači, kteří slouží oběma stranám a mohou nepřítele zpravit o chystaném podniku nebo vojsko úmyslně zavést.'
+- n: 2
+  text: '„Twoo times more large then long“ zde neznamená „o dvojnásobek víc“, nýbrž poměr 2 : 1 – na jednu řadu do hloubky připadají dva muži v řadě do šířky (viz schémata níže a výpočet na [[032v|listu 32 v]]). Jde o poměr počtu mužů, ne o poměr skutečných rozměrů v terénu.'

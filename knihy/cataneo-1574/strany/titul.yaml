@@ -1,0 +1,45 @@
+id: titul
+list: titulní list [1] r
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Most briefe Tables to knowe redily howe manye ranckes of footemen armed with Corslettes, as vnarmed, go to the making of a iust battayle, from an hundred vnto twentye thousande.
+  cs: Nejstručnější tabulky, z nichž lze snadno zjistit, kolik řad {ranckes} pěšáků {footemen} v korzetech {Corslettes} i bez nich je třeba k sestavení řádného šiku {battayle}, od sta až do dvaceti tisíc [mužů].[^1]
+- typ: odstavec
+  de: |-
+    Next a very easye, and approued way to arme a battaile with Harkabuzers, and winges of horsemen according to the vse at these daies
+  cs: |-
+    Dále velmi snadný a osvědčený způsob, jak obestavět {arme} šik arkebuzíry {Harkabuzers} a křídly {winges} jízdy {horsemen} podle nynějšího obyčeje.
+- typ: odstavec
+  de: |-
+    Newlye increased, and largelye amplified both in the tables, as in the declarations of the same, by the Aucthour him selfe.
+  cs: |-
+    Nově rozmnoženo a značně rozšířeno jak v tabulkách, tak v jejich výkladech, samým autorem.
+- typ: odstavec
+  de: Girolamo Cataneo Novarese.
+  cs: Girolamo Cataneo z Novary.[^2]
+- typ: odstavec
+  de: Tourned out of Italion into Englich by. H. G.
+  cs: Z italštiny do angličtiny převedl H. G.[^3]
+- typ: odstavec
+  de: |-
+    Imprinted at London, by W. Williamson: for Iohn Wight. Anno. M.D.LXXIIII.
+  cs: |-
+    Vytištěno v Londýně u W. Williamsona pro Johna Wighta. Léta 1574.[^4]
+poznamky:
+- n: 1
+  text: |-
+    Titul je sazen několika písmy (verzálky, antikva, kurziva, švabach); přepis je převeden do běžné sazby. „Iust battayle“ – řádný, úplný šik (it. „giusta battaglia“). Čísla 100 až 20 000 odpovídají rozsahu [[007r|tabulek]] (list [7] r – [20] r).
+- n: 2
+  text: |-
+    „Novarese“ – rodák z Novary (tehdy součást Milánského vévodství). Pod titulem je drobný dřevořezový ornament (květinová ozdoba) a dvě linky; ornament se jako obrázek nevyřezává.
+- n: 3
+  text: |-
+    V tisku „Italion into Englich“ (švabachová ligatura ch, tisková chyba za „English“); ponecháno. H. G. – podle STC Henry Grantham, známý též jako překladatel italské mluvnice Scipiona Lentula (1575). Předlohou byly Cataneovy „Tavole brevissime“, vydané v Brescii (věnování je datováno 1563, viz [[002v|věnování]]).
+- n: 4
+  text: |-
+    William Williamson, londýnský tiskař; John Wight, londýnský knihkupec a nakladatel, pro něhož byl náklad tištěn.

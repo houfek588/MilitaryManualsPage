@@ -1,0 +1,48 @@
+id: 023r
+list: '[23] r'
+strana: recto
+sken: 49
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The first figure.
+  cs: První obrazec
+- typ: odstavec
+  de: A raye, where one parte of the armed Pikes doo goo before, and the other behind with the vnarmed Pikes in the middest.
+  cs: Pochodový šik {raye}, v němž jedna část ozbrojených pikenýrů {Pikes} jde vpředu a druhá vzadu, s neozbrojenými pikenýry uprostřed.
+- typ: obrazek
+  soubor: obrazec-49.jpg
+  popis: 'První obrazec: pochodový šik nakreslený jako dlouhý úzký vodorovný pruh, rozdělený svislými čarami na tři pole – krátké pole na každém konci (ozbrojení pikenýři vpředu a vzadu) a dlouhé pole uprostřed (neozbrojení pikenýři). Bez nápisů.'
+- typ: odstavec
+  de: |-
+    LEtting the readers to vnderstande, that the yellowe Color, dothe signifie the armed footemen with Corslettes, and the white the vnarmed. The whiche being supposed, there is committed to those armed rankes that goo before, that of them there be made seuen rankes for the length, from brest to backe, at 115. men for the breadth, from shoulder to shoulder, as by the seconde figure is made manifest.
+  cs: |-
+    Čtenáři budiž oznámeno, že žlutá barva[^1] značí pěšáky {footemen} v korzetech {Corslettes} a bílá neozbrojené. Při tomto předpokladu se ozbrojeným řadám {rankes}, které jdou vpředu, uloží, aby se z nich udělalo sedm řad do hloubky, od prsou k zádům, po 115 mužích do šířky, rameno vedle ramene, jak je zřejmé z druhého obrazce.[^2]
+- typ: nadpis
+  uroven: 3
+  de: The seconde figure.
+  cs: Druhý obrazec
+- typ: obrazek
+  soubor: obrazec-49b.jpg
+  popis: 'Druhý obrazec: sedm řad ozbrojených pikenýrů, které tvoří čelo šiku, jako úzký vodorovný obdélník. Nahoře nápis „Broade 115 men.“ – šířka 115 mužů; svisle vlevo „Long 7 ranckes.“ – hloubka 7 řad.'
+- typ: odstavec
+  de: |-
+    Straight after let 44 ranckes of vnarmed Pikes in length, be bestowed behind these armed rankes, at as many in a ranke in breadth, for so many as are in the raye, as you see to be in the thirde figure.
+  cs: |-
+    Hned potom ať se za tyto ozbrojené řady postaví 44 řad neozbrojených pikenýrů do hloubky, po tolika mužích v řadě do šířky, kolik jich je v pochodovém šiku[^3], jak vidíš na třetím obrazci.
+- typ: nadpis
+  uroven: 3
+  de: The thirde figure.
+  cs: Třetí obrazec
+- typ: obrazek
+  soubor: obrazec-49c.jpg
+  popis: 'Třetí obrazec: schéma postupného přistupování neozbrojených pikenýrů. Vlevo svislý úzký obdélník spojený u dolního okraje s vodorovným pruhem, od něhož doprava schodovitě stoupá šest na sebe navazujících vodorovných úseků – patrně pochodový šik neozbrojených, který po úsecích přistupuje za ozbrojené řady a řadí se do šiku. Bez nápisů.'
+poznamky:
+- n: 1
+  text: 'Text počítá s kolorovanými obrazci (žlutá = ozbrojení pikenýři v korzetech, bílá = neozbrojení; později zelená = arkebuzíři, červená = kyrysníci, „murrey“ = lehcí jezdci). Obrazce v exempláři Boston Public Library kolorované nejsou, jde o prosté obrysové nákresy.'
+- n: 2
+  text: Z 12 řad ozbrojených (viz [[022r|výpočet]]) jde 7 řad na čelo (7 × 115 = 805 mužů) a zbylých 5 do týlu, jak říká text na [[023v|následující straně]].
+- n: 3
+  text: 'Doslova „for so many as are in the raye“; míněno nejspíš tolik mužů v řadě, kolik jich má řada šiku (115), aby neozbrojené řady navazovaly na ozbrojené.'

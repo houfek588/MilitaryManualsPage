@@ -217,6 +217,19 @@ def norm_it(s):
     return re.sub(r'[aeiou]$', '', s) if len(s) > 3 else s
 
 
+def norm_en(s):
+    """Raně novověká angličtina → klíč glosáře (vv/w, u/v, i/j/y, ck/k, z/s, zdvojená písmena, koncové e);
+    stejné pravidlo jako normEn v app.js. Množné -s/-es doplní KONCOVKY_EN."""
+    s = str(s or '').lower().replace('ſ', 's').replace('vv', 'w')
+    s = re.sub(r'[^a-z]', '', s)
+    s = s.replace('v', 'u').replace('j', 'i').replace('y', 'i').replace('ck', 'k').replace('z', 's')
+    s = re.sub(r'(.)\1+', r'\1', s)
+    return s[:-1] if len(s) > 3 and s.endswith('e') else s
+
+
+KONCOVKY_EN = ('s', 'es')   # množné číslo a přivlastňovací tvar (ranckes, Pikes, harkabuzers)
+
+
 def norm_obecna(s):
     """Obecná normalizace pro další jazyky (FR, LA, ES, NL, EN…); stejná jako normObecna v app.js."""
     s = str(s or '').lower().replace('ſ', 's').replace('ß', 'ss').replace('œ', 'oe').replace('æ', 'ae')
@@ -233,7 +246,7 @@ JAZYKY = {
     'la': dict(nazev='Latina', orig='Latinský originál', titul='Titulus', norm=norm_obecna, koncovky=()),
     'es': dict(nazev='Španělština', orig='Španělský originál', titul='Portada', norm=norm_obecna, koncovky=()),
     'nl': dict(nazev='Nizozemština', orig='Nizozemský originál', titul='Titelblad', norm=norm_obecna, koncovky=()),
-    'en': dict(nazev='Angličtina', orig='Anglický originál', titul='Title page', norm=norm_obecna, koncovky=()),
+    'en': dict(nazev='Angličtina', orig='Anglický originál', titul='Title page', norm=norm_en, koncovky=KONCOVKY_EN),
     'pl': dict(nazev='Polština', orig='Polský originál', titul='Karta tytułowa', norm=norm_obecna, koncovky=()),
     'cs': dict(nazev='Čeština', orig='Český originál', titul='Titulní list', norm=norm_obecna, koncovky=()),
 }

@@ -279,6 +279,11 @@ hesla:
 - id: bok
   cs: bok (bašty)
   kategorie: opevneni
+- id: bok-siku
+  cs: bok (šiku)
+  kategorie: jednotky
+  hledat: []
+  pozn: Boční strana šiku (angl. flancke); obsazuje ji „ozbrojené“ pikenýrstvo v korzetech nebo rukáv střelců. Odlišuj od boku bašty.
 - id: bolleta
   cs: propustka
   kategorie: sluzba
@@ -615,6 +620,11 @@ hesla:
   kategorie: zold
   hledat: [dvojit\w* žold, dvojžold]
   pozn: Doppelsold – dvojnásobný měsíční žold pro dvojžoldnéře a některé úřady.
+- id: dvojnasobny-sik
+  cs: dvojnásobný šik
+  kategorie: jednotky
+  hledat: ['dvojnásobn\w* šik']
+  pozn: Šik, jehož řada má dvakrát tolik mužů, kolik je řad do hloubky (Cataneo, twofolde battaile); ozbrojené řady z čela a týlu přejdou na boky.
 - id: dvojzoldner
   cs: dvojžoldnéř
   kategorie: jednotky
@@ -793,6 +803,11 @@ hesla:
   kategorie: osoby
   hledat: ['gede[oó]n']
   pozn: Izraelský soudce, který s malou družinou v noci přepadl a porazil Midjánce (Sd 7).
+- id: general
+  cs: generál
+  kategorie: velitele
+  hledat: ['\bgenerál(a|ovi|em|ové|ů|y)?\b']
+  pozn: Vrchní velitel vojska (it. generale).
 - id: generalmajor
   cs: generálmajor
   kategorie: velitele
@@ -1471,6 +1486,11 @@ hesla:
   kategorie: opevneni
   hledat: [korunní\w* díl]
   pozn: Kronwerck – vnější dílo s jednou celou a dvěma polobaštami („koruna“).
+- id: korzet
+  cs: korzet
+  kategorie: zbrane
+  hledat: ['\bkorzet\w*']
+  pozn: Lehčí plátová zbroj pěšáka (kyrys s plátováním stehen a ramen); „ozbrojení“ pikenýři v korzetech stojí v čele, týlu a po bocích šiku, „neozbrojení“ uvnitř.
 - id: kos
   cs: koš (gabion)
   kategorie: opevneni
@@ -1794,6 +1814,11 @@ hesla:
   cs: magnetovec
   kategorie: mereni
   hledat: [\bmagnetovc\w*, \bmagnetovec\b]
+- id: manipul
+  cs: manipul
+  kategorie: jednotky
+  hledat: ['\bmanipul\w*']
+  pozn: Díl šiku (podle římského vzoru), na který se pěchota rozdělí při pochodu a z něhož se šik znovu skládá.
 - id: marcel
   cs: marcel
   kategorie: miry
@@ -2094,6 +2119,11 @@ hesla:
   cs: nejvyšší poručík
   kategorie: velitele
   pozn: Vrchní zástupce válečného pána nebo nejvyššího polního hejtmana (Oberster Leutenant).
+- id: nejvyssi-sikovatel
+  cs: nejvyšší šikovatel
+  kategorie: velitele
+  hledat: ['nejvyšší\w* šikovatel\w*']
+  pozn: Sargeant Maior (it. sergente maggiore) – důstojník, který podle rozkazu velitele staví šik a řídí jeho rozdělení.
 - id: nejvyssi-vachmistr
   cs: nejvyšší vachmistr
   kategorie: velitele
@@ -2156,6 +2186,11 @@ hesla:
   kategorie: velitele
   hledat: [obecn\w* šikovatel]
   pozn: Volený zástupce obce (mužstva) praporce, který přednáší jejich stížnosti a požadavky hejtmanovi.
+- id: obestaveni-siku
+  cs: obestavění (šiku)
+  kategorie: jednotky
+  hledat: ['\bobestav\w*']
+  pozn: Opatřit šik lemem ozbrojených pikenýrů, arkebuzírů nebo jízdy (angl. arme a battaile, it. armare).
 - id: obleheni
   cs: obléhání
   kategorie: opevneni
@@ -3080,6 +3115,11 @@ hesla:
   kategorie: mista
   hledat: [\bříš(e|i|í)\b]
   pozn: Svatá říše římská.
+- id: roh-strelcu
+  cs: roh (arkebuzírů)
+  kategorie: jednotky
+  hledat: []
+  pozn: Malý oddíl arkebuzírů na konci rukávu před čelem nebo za týlem šiku (angl. horne).
 - id: rohaty-sik
   cs: rohatý šik
   kategorie: jednotky
@@ -3138,6 +3178,11 @@ hesla:
   kategorie: zbrane
   hledat: [ručnic, \bručnic\w*]
   pozn: Ruční palná zbraň pěšáka (Handrohr, Handbüchse), lehčí než hákovnice.
+- id: rukav-strelcu
+  cs: rukáv (střelců)
+  kategorie: jednotky
+  hledat: ['\brukáv\w*']
+  pozn: Dlouhý pruh arkebuzírů podél boku šiku pík (angl. sleeve, it. manica, něm. Ermel).
 - id: rukavice
   cs: rukavice (výzva)
   kategorie: pravo
@@ -4227,6 +4272,11 @@ hesla:
   kategorie: pravo
   hledat: [\bvyzvan\w*]
   pozn: Reo – vyzvaný (obžalovaný), který volí zbraně.
+- id: vyzvedac
+  cs: vyzvědač
+  kategorie: sluzba
+  hledat: ['\bvyzvědač\w*']
+  pozn: Tajný vyzvědač (špeh), na rozdíl od jízdního zvěda.
 - id: vyzyvaci-list
   cs: vyzývací list
   kategorie: pravo
