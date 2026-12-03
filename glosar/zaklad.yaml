@@ -283,7 +283,7 @@ hesla:
   cs: bok (šiku)
   kategorie: jednotky
   hledat: []
-  pozn: Boční strana šiku (angl. flancke); obsazuje ji „ozbrojené“ pikenýrstvo v korzetech nebo rukáv střelců. Odlišuj od boku bašty.
+  pozn: Boční strana šiku (angl. flancke); obsazuje ji „ozbrojené“ pikenýrstvo v půlzbroji nebo rukáv střelců. Odlišuj od boku bašty.
 - id: bolleta
   cs: propustka
   kategorie: sluzba
@@ -1486,11 +1486,6 @@ hesla:
   kategorie: opevneni
   hledat: [korunní\w* díl]
   pozn: Kronwerck – vnější dílo s jednou celou a dvěma polobaštami („koruna“).
-- id: korzet
-  cs: korzet
-  kategorie: zbrane
-  hledat: ['\bkorzet\w*']
-  pozn: Lehčí plátová zbroj pěšáka (kyrys s plátováním stehen a ramen); „ozbrojení“ pikenýři v korzetech stojí v čele, týlu a po bocích šiku, „neozbrojení“ uvnitř.
 - id: kos
   cs: koš (gabion)
   kategorie: opevneni
@@ -3016,6 +3011,11 @@ hesla:
   kategorie: jednotky
   hledat: [\bpůlměsíc\w*]
   pozn: Půlměsíčitý bojový šik (mezza luna) pro krytí křídel či obklíčení.
+- id: pulzbroj
+  cs: půlzbroj
+  kategorie: zbrane
+  hledat: ['\bpůlzbroj\w*']
+  pozn: Lehčí plátová zbroj pěšáka (kyrys s plátováním stehen a ramen, angl. corslet, it. corsaletto); „ozbrojení“ pikenýři v půlzbroji stojí v čele, týlu a po bocích šiku, „neozbrojení“ uvnitř.
 - id: puskar
   cs: puškař
   kategorie: delostrelectvo

@@ -12,8 +12,8 @@ plynulost („středně“), správnost výpočtů a jednotnost napříč knihou
   do hloubky (počet řad), *in breadth* = do šířky (mužů v řadě), *from shoulder to shoulder* = rameno vedle ramene,
   *from breast to backe* = od prsou k zádům (hloubka), *maniple* = manipul, *heade / taile* = čelo / týl,
   *flancke* = bok, *ouerplus* = přebytek, *exceede* = přebývat.
-- Muži a zbraně: *footeman* = pěšák, *armed Pikes* = ozbrojení pikenýři (v korzetech), *vnarmed Pikes* =
-  neozbrojení pikenýři, *Corslet* = korzet, *harkabuzer* = arkebuzír, *sleeue of harkabuzers* = rukáv arkebuzírů,
+- Muži a zbraně: *footeman* = pěšák, *armed Pikes* = ozbrojení pikenýři (v půlzbroji), *vnarmed Pikes* =
+  neozbrojení pikenýři, *Corslet* = půlzbroj, *harkabuzer* = arkebuzír, *sleeue of harkabuzers* = rukáv arkebuzírů,
   *horne* = roh, *men at armes* = kyrysníci, *light horsemen* = lehcí jezdci, *winge* = křídlo, *Ensigne* = prapor.
 - Velitelé: *Captaine* = kapitán, *Generall* = generál, *Maister of the Campe* = polní maršálek, *Sargeant Maior* =
   nejvyšší šikovatel, *Sargeant* = šikovatel. Pochod: *Vantgarde* = předvoj, *Retroguarde* = zadní voj,

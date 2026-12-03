@@ -28,5 +28,5 @@ Rozhoduje autor projektu; do rozhodnutí platí řešení uvedené v textu edice
 
 ## Terminologie (k potvrzení)
 - *length / breadth* = hloubka / šířka (počet řad / mužů v řadě), *arme a battaile* = obestavět šik,
-  *Corslet* = korzet, *sleeue* = rukáv, *horne* = roh, *Maister of the Campe* = polní maršálek,
+  *Corslet* = půlzbroj, *sleeue* = rukáv, *horne* = roh, *Maister of the Campe* = polní maršálek,
   *Sargeant Maior* = nejvyšší šikovatel, *Pikes* = pikenýři (u zbraně bez odkazu do glosáře).
