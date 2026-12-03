@@ -153,6 +153,11 @@ Glosář je třívrstvý (podrobně viz [GLOSAR.md](GLOSAR.md)): `glosar/zaklad.
 
 - **Nová kniha už nekopíruje stovky společných hesel:** stačí založit minimalistický `knihy/<kniha>/glosar.yaml` (`hesla: []`)
   a přidat jen lokální osoby/místa nebo homonymní priority.
+- **Zákazy (`nepouzivat`) platí jen pro svůj pojem:** validátor hlásí zakázaný výraz jen v bloku, jehož originál obsahuje
+  tvar daného hesla (např. „desátník“ u Rottmeister, ne u Corporal). Proto musí mít heslo vyplněné tvary originálu.
+- **Kolize tvarů** (tvar vede na dvě hesla) hlídá `testy/test_glosar.py`; podklad k rozhodnutí s výskyty a skutečnými překlady
+  vygeneruje `python -I nastroje/kolize_glosare.py` → `glosar/KOLIZE_K_ROZHODNUTI.md`.
+- **Přehled závazné terminologie knihy** (sloučené všechny tři vrstvy): `python -I nastroje/glosar_io.py knihy/<kniha>` (`--pozn` i s poznámkami).
 - **Nové obecné pojmy a tvary** doplň do `glosar/zaklad.yaml` a `glosar/jazyky/<jazyk>.yaml` (pro nový jazyk založ `glosar/jazyky/<jazyk>.yaml`).
 - `tvary` (nebo zpětně `de`) = tvary z tisku. Německé pádové koncovky (‑n, ‑en, ‑e, ‑s, ‑es, ‑er, ‑ern, ‑em) build doplní sám,
   ostatní varianty pravopisu (Ygel/Igel, Lärmen/Lermen) je třeba vypsat.
@@ -235,7 +240,7 @@ python -I nastroje/build.py
 - [ ] text originálu po snímcích v `zdroje/` (OCR nebo DTA) a převod strana → snímek ověřený na několika místech
 - [ ] import pracovního překladu, `import_report.txt` prošlý, chybějící strany založené – nebo bez pracovního
       překladu všechny strany založené `zaloz_strany.py` (převod ověřený `--zkouska`)
-- [ ] glosář (kopie + specifické termíny, `nepouzivat`, `bez_odkazu`)
+- [ ] glosář: knižní `glosar.yaml` jen se specifiky (lokální osoby/místa, homonymní priority, `bez_odkazu`), obecné pojmy do `glosar/`
 - [ ] obrázky: dřevořezy vyříznuté a zkontrolované, tabule jako `tab-NN` s popisem
 - [ ] `zdroje/ZADANI_AGENTUM.md` a `ZADANI_REVIZE.md`, dávky přeloženy a zkontrolovány, zprávy v `zdroje/kontrola/`
 - [ ] terminologie sjednocená, hranice dávek vyřešené, `SPORNA_MISTA.md` sepsané

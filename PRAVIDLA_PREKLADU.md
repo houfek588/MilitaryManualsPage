@@ -94,7 +94,9 @@ poznamky:              # poznámky překladatele k této straně
   „německý slovosled“, ale ani převyprávění. Dlouhá souvětí se lomítky smíš rozdělit na víc vět.
 - Zachovej obsah úplně: nic nevypouštěj, nic nepřidávej. Doplněk nutný pro srozumitelnost dej do
   hranatých závorek: „má [uvážit], jaká města…“.
-- **Terminologie podle `glosar.yaml`** (pole `cs`) – závazná. Termíny z rubriky `nepouzivat` nepoužívej.
+- **Terminologie podle glosáře** – závazná. Glosář je třívrstvý (`glosar/zaklad.yaml` ← `glosar/jazyky/<jazyk>.yaml` ←
+  `knihy/<kniha>/glosar.yaml`, viz GLOSAR.md); samotný knižní `glosar.yaml` obsahuje jen výjimky. Sloučený přehled pro knihu:
+  `python -I nastroje/glosar_io.py knihy/<kniha>` (český termín ← tvary originálu ✗ zakázané varianty). Varianty za ✗ nepoužívej.
 - Původní termín uveď ve **složených závorkách** `{…}` v podobě z tisku, a to **při prvním výskytu na stránce**:
   „profous {Profoß}“. Dál na stránce už bez závorky. Web z {…} udělá odkaz do glosáře.
 - `{…}` smíš dát i u odborného termínu, který v glosáři není (web ho zobrazí bez odkazu) – a navrhni ho do glosáře.

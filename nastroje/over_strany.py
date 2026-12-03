@@ -4,6 +4,8 @@ Použití:
   python -I nastroje/over_strany.py knihy/fronsberger-1564            # všechny strany
   python -I nastroje/over_strany.py knihy/fronsberger-1564 018r 018v  # vybrané
   … --prisne   # u stran se stavem prelozeno/zkontrolovano hlásí i varování terminologie
+Terminologie: zakázaný výraz (`nepouzivat`) se hlásí jen v bloku, jehož originál obsahuje tvar téhož hesla
+(nebo na heslo ukazuje {Termín}) – „desátník“ je chyba u Rottmeister (rotmistr), ne u Corporal (desátník).
 Výstup: CHYBA = musí se opravit; VAROVÁNÍ = zkontroluj.
 """
 import re, sys, pathlib
@@ -12,7 +14,7 @@ import yaml
 KOREN = pathlib.Path(__file__).resolve().parent.parent
 if str(KOREN) not in sys.path:
     sys.path.insert(0, str(KOREN))
-from nastroje import glosar_io
+from nastroje import build, glosar_io
 
 TYPY = {'nadpis', 'odstavec', 'seznam', 'verse', 'obrazek', 'tabulka'}
 STAVY = {'chybi_original', 'chybi_preklad', 'castecne', 'prelozeno', 'zkontrolovano'}
@@ -32,7 +34,20 @@ def zkontroluj_knihu(kniha, ids=None, prisne=False):
     kniha = pathlib.Path(kniha)
     jazyk = (yaml.safe_load((kniha / 'kniha.yaml').read_text(encoding='utf-8')) or {}).get('jazyk', 'de')
     glos = glosar_io.nacti_glosar(kniha, jazyk=jazyk)
-    zakaz = [(re.compile(r'\b' + re.escape(x) + r'\b', re.I), h['cs']) for h in glos['hesla'] for x in h.get('nepouzivat', [])]
+    zakaz = [(re.compile(r'\b' + re.escape(x) + r'\b', re.I), h['id'], h['cs'])
+             for h in glos['hesla'] for x in h.get('nepouzivat', [])]
+    ji = build.jazyk_info(jazyk)
+    norm = ji['norm']
+    de_map, _ = build.mapa_tvaru(glos, norm, ji['koncovky'])
+    max_slov = max([len(re.findall(r'\w+', str(v))) for h in glos['hesla'] for v in h['de']] + [1])
+
+    def pojmy_bloku(orig, cs):  # heslo → tvar z originálu (nebo {Termín}), k němuž se zákaz vztahuje
+        pojmy = build.hesla_v_originalu(build.plain(orig), de_map, norm, max_slov)
+        for m in re.finditer(r'\{([^}]*)\}', cs):
+            hid = de_map.get(norm(m.group(1).split('/')[0])) or de_map.get(norm(m.group(1)))
+            if hid:
+                pojmy.setdefault(hid, m.group(1))
+        return pojmy
     files = [kniha / 'strany' / f'{i}.yaml' for i in ids] if ids else sorted((kniha / 'strany').glob('*.yaml'))
     ocr = not (kniha / 'zdroje' / 'dta').exists()
     ids_stran = {x.stem for x in (kniha / 'strany').glob('*.yaml')}
@@ -129,10 +144,11 @@ def zkontroluj_knihu(kniha, ids=None, prisne=False):
                     warns.append(f'blok {k}: nepoměr délek CS/DE {r:.2f} – chybí nebo přebývá text?')
             if hotovo and (prisne or d['stav'] == 'zkontrolovano'):
                 ct_bez = re.sub(r'\{[^}]*\}', ' ', ct)
-                for rx, spr in zakaz:
-                    m = rx.search(ct_bez)
-                    if m:
-                        warns.append(f'blok {k}: „{m.group(0)}“ → podle glosáře „{spr}“')
+                nalez = [(m, hid, spr) for rx, hid, spr in zakaz for m in [rx.search(ct_bez)] if m]
+                pojmy = pojmy_bloku(de, ct) if nalez else {}
+                for m, hid, spr in nalez:
+                    if hid in pojmy:
+                        warns.append(f'blok {k}: „{m.group(0)}“ → podle glosáře „{spr}“ (v originálu „{pojmy[hid]}“)')
             if ocr and jazyk == 'de' and re.search(r'\bf(oll|ift|ein)\b', text_of(de)):
                 warns.append(f'blok {k}: v de možná chyba OCR (foll/ift/fein)')
             if ocr and jazyk == 'it' and re.search(r'\bf(i|e|ono|opra|ua|ue|econdo)\b|ſ', text_of(de)):

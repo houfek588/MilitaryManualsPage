@@ -2,25 +2,11 @@
 # Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/<jazyk>.yaml.
 
 hesla:
-- id: flanka
-  tvary: [Streychwehr, Streychwehren, Streychen]
-- id: pikenyr
-  tvary: [Spiesser]
-- id: poplachove-shromazdiste
-  tvary: [Lermenplatz]
-- id: pozarni-mistr
-  tvary: [Brandtmeister]
-- id: proviant
-  tvary: [Commiß]
 - id: pika
   tvary: [Spiess, Spies, langer Spieß, langen Spiessen, Langspieß, Spiessen]
-- id: obchuzka
-  tvary: [Scharwacht]
-- id: sikovatel
-  tvary: [Weibel]
-- id: spravce-koristi
-  tvary: [Beuthmeister]
 - id: stopa
   tvary: [Fuß]
-- id: utocna-prilba
-  tvary: [Sturmhauben]
+- id: zapalny-prach
+  tvary: [Zündpulver, Zündtpuluer]
+- id: pozarni-mistr
+  tvary: [Brandtmeister]

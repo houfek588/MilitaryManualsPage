@@ -23,7 +23,7 @@ Revize probíhá **postupně po knihách** (nejdřív První kniha).
 - **Fendlin / Fendlein u jízdy = „korouhev“**, u pěchoty „praporec“; u smíšených míst („zu roß oder zu fůß“) obojí.
 - *Kriegßleut* = „válečníci“; *Justitien* = „justice / spravedlnost“ (heslo `justice`, ne `soud`).
 - Knihy 6–9: *Fendrich / Fenderich* u jízdy = „korouhevník“; *Durchleuchtig* (knížata) = „osvícený“;
-  *Drosser / Droß* = „trénní kůň“; *Summa lat.* = „součet strany“; *Veldoberster* = „polní plukovník“;
+  *Drosser / Droß* = „trénní kůň“; *Summa lat.* = „součet strany“; *Veldoberster* = „polní hejtman“ (změněno 2026-12-03);
   *Gerüster pferd* = „zbrojný kůň“; *Feurpfeil* = „zápalný šíp“; *Büchsenpulver* = „střelný prach“.
 - **Revize knih 6–9** (strany ve stavu `prelozeno`, přeložené od nuly z OCR): ověř přepis `de` proti skenu u všech
   nejistých míst a tabulek (čísla, jména, součty), věrnost a plynulost překladu; po kontrole nastav `stav: zkontrolovano`.

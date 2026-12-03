@@ -7,27 +7,15 @@ hesla:
   kategorie: mista
   tvary: [Landschafft, Landschafften, Landtschafft]
   pozn: Landschaft – ve švýcarských městských republikách poddanské venkovské území spravované z města, z něhož se stavěla zemská milice.
-- id: flanka
-  tvary: [Streychwehr, Streychwehren, Streychen]
 - id: pazba
   tvary: [Laden, Schafft]
-- id: pikenyr
-  tvary: [Spiesser]
-- id: poplachove-shromazdiste
-  tvary: [Lermenplatz]
-- id: pozarni-mistr
-  tvary: [Brandtmeister]
-- id: proviant
-  tvary: [Commiß]
 - id: pika
   tvary: [Spiess, Spies, langer Spieß, langen Spiessen, Langspieß, Spiessen]
-- id: obchuzka
-  tvary: [Scharwacht]
-- id: spravce-koristi
-  tvary: [Beuthmeister]
 - id: stopa
   tvary: [Fuß]
-- id: utocna-prilba
-  tvary: [Sturmhauben]
 - id: zelezo-piky
   tvary: [Eysen]
+- id: biric
+  tvary: [Weibel]   # bernský civilní Weibel = biřic (predmluva-01); jinde Weibel = šikovatel
+- id: pozarni-mistr
+  tvary: [Brandtmeister]

@@ -153,7 +153,7 @@ Funkce `nacti_glosar(kniha_dir)` provádí deterministické sloučení v pořad�
 | `cs`, `kategorie` (u hesla), `pozn` | Pokud je pole v knize uvedeno, **přepíše** sdílenou hodnotu; jinak se dědí ze `zaklad.yaml`. |
 | `tvary` / `de` | **Přidají se** ke sdíleným tvarům z `jazyky/<jazyk>.yaml` (s deduplikací). Chce-li kniha tvary plně nahradit, použije `nahradit_tvary: true`. |
 | `hledat` | Pokud je v knize uvedeno, **přepíše** sdílené `hledat` (nutné právě při změně `cs`, např. `bašta` → `bolverk`). |
-| `nepouzivat` | Pokud je v knize uvedeno a kniha mění `cs`, přepíše sdílené `nepouzivat`; jinak se sloučí (a z výsledku se automaticky vyřadí slova odpovídající aktuálnímu `cs`, aby si knižní přepis nehlásil varování sám proti sobě). |
+| `nepouzivat` | Pokud je v knize uvedeno a kniha mění `cs`, přepíše sdílené `nepouzivat`; jinak se sloučí (a z výsledku se automaticky vyřadí slova odpovídající aktuálnímu `cs`, aby si knižní přepis nehlásil varování sám proti sobě). Zákaz se vztahuje k pojmu, ne ke slovu: `over_strany.py` ho hlásí jen v bloku, jehož originál obsahuje tvar téhož hesla (nebo na heslo ukazuje `{Termín}`), takže „desátník“ zakázaný u rotmistra nevadí u Corporal. |
 | `vynechat: true` | Volitelný příznak v knižním glosáři, pokud kniha výjimečně nechce zdědit konkrétní sdílené heslo. |
 
 ---
@@ -196,5 +196,10 @@ Funkce `nacti_glosar(kniha_dir)` provádí deterministické sloučení v pořad�
 - **Automatická ochrana v `testy/`:**
   1. Žádné duplicitní `id` v `zaklad.yaml` ani v rámci jedné knihy.
   2. Každé `id` v `glosar/jazyky/*.yaml` existuje v `glosar/zaklad.yaml`.
-  3. Žádný normalizovaný tvar originálu nesmí v témže jazyce kolidovat na dvě různá `id` (neúmyslný konflikt aliasů).
+  3. Žádný normalizovaný tvar originálu nesmí v témže jazyce kolidovat na dvě různá `id` (neúmyslný konflikt aliasů),
+     pokud kolize není vědomě zapsaná v `glosar/jazyky/<jazyk>.yaml`: `homonyma` = záměrné homonymum (např. *Laden* =
+     lafeta / pažba; v knize rozhodne priorita knižního glosáře), `k_rozhodnuti` = kolize z migrace, které čekají na
+     rozhodnutí (seznam se má jen zmenšovat). Build přiřadí kolidující tvar prvnímu heslu v pořadí glosáře, takže
+     nerozhodnutá kolize = náhodný výsledek. Test (`test_kolize_tvaru_jsou_rozhodnute`) selže při nové kolizi
+     i při zastaralém záznamu.
   4. Každé použité `kategorie` existuje v `kategorie`.

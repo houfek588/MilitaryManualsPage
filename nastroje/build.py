@@ -301,6 +301,84 @@ def komprimuj_demap(presne_vse, de_map, koncovky=KONCOVKY):
     return presne, dict(sorted(vyjimky.items()))
 
 
+def mapa_tvaru(glos, norm, koncovky=KONCOVKY):
+    """Mapa normalizovaný tvar originálu → id hesla; jediné pravidlo pro build (rejstřík, odkazy) i validátor.
+
+    Vrací (de_map, presne): `presne` = tvary přímo z glosáře (při shodě vyhrává první heslo v pořadí glosáře),
+    `de_map` = navíc tvary s pádovými koncovkami (Oberst → Obersten) a bez chybně odvozených tvarů z `bez_odkazu`.
+    """
+    de_map = {}
+    for h in glos['hesla']:
+        for v in h.get('tvary') or h.get('de') or []:
+            de_map.setdefault(norm(v), h['id'])
+    # německé termíny stojí v textu v různých pádech (Oberst → Obersten, Reutter → Reuttern):
+    # k tvarům z glosáře doplň běžné koncovky; přesný tvar z glosáře má vždy přednost
+    presne = dict(de_map)
+    for k, hid in presne.items():
+        for suf in koncovky:
+            de_map.setdefault(k + suf, hid)
+    # tvary, které se odvodily chybně (Massen = měrky na prach, ne máz) – v glosáři klíč bez_odkazu
+    for v in glos.get('bez_odkazu') or []:
+        de_map.pop(norm(v), None)
+    return de_map, presne
+
+
+def hesla_v_originalu(text, de_map, norm, max_slov=4):
+    """Pojmy glosáře, které se vyskytují v textu originálu: {id hesla: tvar, jak stojí v textu}.
+
+    Najde i víceslovné tvary (Oberst Hauptman, Key: May:). Přednost má nejdelší slovní spojení: slova, která
+    tvoří „Oberste Feldhauptman“ (nejvyšší polní hejtman), se už nepočítají jako samostatné „Feldhauptman“
+    (polní hejtman). Text se prochází zleva a na každém místě se zkouší nejdřív nejdelší úsek (max_slov slov).
+    """
+    slova = re.findall(r'[^\W\d_]+', text or '')   # jen slova z písmen – čísla (Artickel 54) nejsou součástí tvaru
+    nalez = {}
+    i = 0
+    while i < len(slova):
+        for n in range(min(max_slov, len(slova) - i), 0, -1):
+            hid = de_map.get(norm(' '.join(slova[i:i + n])))   # s mezerou jako tvar v glosáři (norm_de: „st h“ ≠ „th“)
+            if hid:
+                nalez.setdefault(hid, ' '.join(slova[i:i + n]))
+                i += n
+                break
+        else:
+            i += 1
+    return nalez
+
+
+def vyskyty_hesel(hesla, texty, zavorky, klice_hesla):
+    """Výskyty hesel v českých textech bloků: {id: [(blok, začátek, konec)]}, nejvýše jeden na blok.
+
+    Výskyt je {Termín} hesla (zavorky = [(match, norm)] z plain textu), jinak první shoda výrazu `hledat`,
+    kterou nepřekrývá delší shoda jiného hesla – „polní hejtman“ uvnitř „nejvyšší polní hejtman“ se tedy
+    nepočítá polnímu hejtmanovi, „pluk“ uvnitř „plukovník“ pluku atd. (obdoba nejdelší shody tvarů originálu)."""
+    rx = [(h['id'], [(re.compile(x, re.I), povinny_zacatek(x)) for x in h.get('hledat') or []]) for h in hesla]
+    vysledek = {h['id']: [] for h in hesla}
+    for bi, cs in enumerate(texty):
+        if not cs:
+            continue
+        mala = cs.lower()
+        znacky, shody = {}, []
+        for hid, vzory in rx:
+            dn = klice_hesla.get(hid, set())
+            m = next((m for m, n in zavorky[bi] if n in dn), None)
+            if m:
+                znacky[hid] = (m.start(), m.end())
+            for r, lit in vzory:      # shody i u hesel se značkou – jejich delší spojení zastíní kratší hesla
+                if lit and lit not in mala:
+                    continue                      # pevný začátek výrazu v bloku není → výraz nemůže zabrat
+                shody.extend((m.start(), m.end(), hid) for m in r.finditer(cs) if m.end() > m.start())
+        prvni = {}
+        for s, e, hid in sorted(shody):
+            if hid in prvni:
+                continue
+            if any(s2 <= s and e <= e2 and e2 - s2 > e - s for s2, e2, h2 in shody if h2 != hid):
+                continue                          # leží uvnitř delšího spojení jiného hesla
+            prvni[hid] = (s, e)
+        for hid, (s, e) in {**prvni, **znacky}.items():
+            vysledek[hid].append((bi, s, e))
+    return vysledek
+
+
 def poradi(kniha_dir, meta=None):
     """Pořadí stran edice = pořadí skenů (pole `sken`); funguje pro foliaci i stránkování."""
     klice = []
@@ -393,21 +471,8 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
         sections[i]['do'] = len(blocks)
 
     # ---- glosář / rejstřík: výskyty
-    de_map = {}
-    for h in glos['hesla']:
-        for v in h.get('tvary') or h.get('de') or []:
-            de_map.setdefault(norm(v), h['id'])
-    # německé termíny stojí v textu v různých pádech (Oberst → Obersten, Reutter → Reuttern):
-    # k tvarům z glosáře doplň běžné koncovky; přesný tvar z glosáře má vždy přednost
-    presne = dict(de_map)
-    for k, hid in presne.items():
-        for suf in koncovky:
-            de_map.setdefault(k + suf, hid)
-    # tvary, které se odvodily chybně (Massen = měrky na prach, ne máz) – v glosáři klíč bez_odkazu
-    for v in glos.get('bez_odkazu') or []:
-        de_map.pop(norm(v), None)
+    de_map, presne = mapa_tvaru(glos, norm, koncovky)
     texty = [plain(b.get('cs')) for b in blocks]        # čistý český text bloků – jednou, ne pro každé heslo zvlášť
-    texty_mala = [cs.lower() for cs in texty]
     zavorky = [[(m, norm(m.group(1).split('/')[0])) for m in re.finditer(r'\[([^\]]+)\]', cs)] if cs else [] for cs in texty]
     klice_hesla = defaultdict(set)
     for k, hid in de_map.items():
@@ -433,28 +498,13 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
                 if hid:
                     pouzite_termy.add(hid)
 
+    vybrana = [h for h in glos['hesla'] if (h.get('tvary') or h.get('de')) and h['id'] in pouzite_termy]
+    vyskyty = vyskyty_hesel(vybrana, texty, zavorky, klice_hesla)
     hesla = []
-    for h in glos['hesla']:
-        tvary = h.get('tvary') or h.get('de') or []
-        if not tvary or h['id'] not in pouzite_termy:
-            continue
-        rx = [(re.compile(x, re.I), povinny_zacatek(x)) for x in h.get('hledat', [])]
-        dn = klice_hesla.get(h['id'], set())
-        vys = []
-        for bi, cs in enumerate(texty):
-            if not cs:
-                continue
-            hit = next((m for m, n in zavorky[bi] if n in dn), None)
-            if not hit:
-                for r, lit in rx:
-                    if lit and lit not in texty_mala[bi]:
-                        continue                  # pevný začátek výrazu v bloku není → výraz nemůže zabrat
-                    hit = r.search(cs)
-                    if hit:
-                        break
-            if hit:   # výskyt = [blok, začátek, konec]; úryvek kolem něj složí prohlížeč z textu bloku
-                vys.append([bi, u16(cs, hit.start()), u16(cs, hit.end())])
-        hesla.append(dict(id=h['id'], cs=h['cs'], de=tvary, kat=h.get('kategorie'), pozn=h.get('pozn', ''), v=vys))
+    for h in vybrana:
+        vys = [[bi, u16(texty[bi], s), u16(texty[bi], e)] for bi, s, e in vyskyty[h['id']]]
+        hesla.append(dict(id=h['id'], cs=h['cs'], de=h.get('tvary') or h.get('de'), kat=h.get('kategorie'),
+                          pozn=h.get('pozn', ''), v=vys))
     zustava = {h['id'] for h in hesla}
     de_map = {k: v for k, v in de_map.items() if v in zustava}
     demap_presne, demap_vyjimky = komprimuj_demap(presne, de_map, koncovky)

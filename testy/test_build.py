@@ -1,5 +1,6 @@
 """Jednotkové a integrační testy pro nastroje/build.py."""
 import json
+import re
 import pathlib
 import sys
 import tempfile
@@ -53,6 +54,24 @@ class TestBuildPomocne(unittest.TestCase):
         self.assertEqual(build.povinny_zacatek(r'\bplukovní[kc]'), 'plukovní')
         self.assertEqual(build.povinny_zacatek(r'dělo|kanón'), '')
         self.assertEqual(build.povinny_zacatek(r'ab?'), '')
+
+    def test_vyskyty_delsi_spojeni_zastini_kratsi_heslo(self):
+        hesla = [dict(id='polni-hejtman', hledat=[r'poln\w* hejtman']),
+                 dict(id='nejvyssi', hledat=[r'nejvyšš\w* poln\w* hejtman']),
+                 dict(id='pluk', hledat=[r'\bpluk(u|em)?\b', r'\bpluk']),
+                 dict(id='plukovnik', hledat=[r'plukovní[kc]'])]
+        texty = ['Nejvyšší polní hejtman [Oberste Feldhauptman] a plukovník.',
+                 'Polní hejtman velí; nejvyšší polní hejtman radí.',
+                 'Nejvyšší polní hejtman, pluk.']
+        zavorky = [[(m, build.norm_de(m.group(1))) for m in re.finditer(r'\[([^\]]+)\]', t)] for t in texty]
+        klice = {'nejvyssi': {build.norm_de('Oberste Feldhauptman')}}
+        v = build.vyskyty_hesel(hesla, texty, zavorky, klice)
+        self.assertEqual([b for b, _, _ in v['polni-hejtman']], [1])        # blok 0 a 2 jen uvnitř delšího spojení
+        self.assertEqual(v['polni-hejtman'][0][1], 0)                       # samostatný výskyt na začátku bloku 1
+        self.assertEqual([b for b, _, _ in v['nejvyssi']], [0, 1, 2])
+        self.assertEqual(texty[0][v['nejvyssi'][0][1]:v['nejvyssi'][0][2]], '[Oberste Feldhauptman]')  # značka
+        self.assertEqual([b for b, _, _ in v['pluk']], [2])                 # „plukovník“ není pluk
+        self.assertEqual([b for b, _, _ in v['plukovnik']], [0])
 
     def test_komprimuj_demap_shoda(self):
         presne_vse = {'oberst': 'oberst', 'mas': 'maz'}

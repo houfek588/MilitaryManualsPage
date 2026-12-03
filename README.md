@@ -31,10 +31,11 @@ knihy/
 nastroje/
   build.py                  sestavení webu do docs/ (--prisne = chyba YAML shodí build)
   over_strany.py            kontrola dat (struktura, párování, poznámky, terminologie, obrázky; --prisne pro CI)
+  kolize_glosare.py         podklad k rozhodnutí kolizí tvarů glosáře (k_rozhodnuti) → glosar/KOLIZE_K_ROZHODNUTI.md
   over_glosar_odkazy.py     kontrola nefunkčních odkazů {Termín} do glosáře napříč knihami (--souhrn / --detail)
   overeno_clovekem.py       označení stran, které ručně ověřil člověk (pole overeno_clovekem)
   yaml_io.py                sdílené ukládání YAML stran v jednotném formátu (funkce dump)
-  glosar_io.py              třívrstvé slučování glosáře (zaklad ← jazyk ← kniha) pro build i validátory
+  glosar_io.py              třívrstvé slučování glosáře (zaklad ← jazyk ← kniha); samostatně vypíše terminologii knihy
   zaloz_strany.py           založení prázdných stran knihy bez pracovního překladu (převod snímek → list/strana)
   stahni_ocr_bsb.py         stažení OCR z digitale-sammlungen.de
   stahni_ocr_ia.py          stažení OCR z Internet Archive (djvu.xml) po stranách → zdroje/ocr_ia/NNNN.txt

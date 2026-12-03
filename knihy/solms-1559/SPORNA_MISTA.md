@@ -151,7 +151,7 @@ Prázdné strany 492, 548, 584, 586, 588, 618, 620 a listy 682–687 se nezařaz
 
 **Rozhodnutí a sjednocení:** výjimka autora – v Deváté knize *Oberst* ve smyslu vrchního velitele celého vojska =
 „vrchní velitel“ (9-004v, 9-005v, 9-007v, 9-011r, 9-018v); *Fendrich* u jízdy = korouhevník; *Durchleuchtig* (knížata) = osvícený; *Drosser* = trénní
-kůň, *Droß* (souhrnně) = trén; *Summa lat.* = součet strany; *Veldoberster* = polní plukovník; karty Sedmé knihy =
+kůň, *Droß* (souhrnně) = trén; *Summa lat.* = součet strany; *Veldoberster* / *Feldoberster* = polní hejtman (změněno 2026-12-03, dříve polní plukovník); karty Sedmé knihy =
 obrázek + tabulka nápisů s překladem; v Šesté knize „Drosser wägen“ = „kvůli trénním koním“ (ne vozy, 6-015v/6-016v).
 
 **Otevřená místa k rozhodnutí:**

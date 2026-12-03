@@ -2,6 +2,27 @@
 # Každý klíč v `tvary` musí existovat v glosar/zaklad.yaml.
 
 bez_odkazu: [Massen]
+
+# Kolize tvarů: tvar, který po normalizaci (build.NORM) vede na víc hesel. Build přiřadí tvar prvnímu heslu
+# v pořadí glosáře (knižní hesla mají přednost), takže každá kolize musí být vědomé rozhodnutí.
+# Hlídá testy/test_glosar.py (test_kolize_tvaru_jsou_rozhodnute): nová kolize i zastaralý záznam shodí testy.
+#   homonyma      – záměrná homonyma (stejný tvar, různé pojmy); kniha rozhodne prioritou ve svém glosar.yaml
+#   k_rozhodnuti  – kolize z migrace glosáře (Mezikrok 4.2), které ještě nikdo nerozhodl. Vyřešit = buď tvar
+#                   odebrat z jednoho hesla (případně hesla sloučit), nebo záznam přesunout do `homonyma`.
+#                   Tento seznam se má jen zmenšovat.
+homonyma:
+  Commiß: [komis, proviant]   # Solms, Lavater: komis (výchozí)
+  Commis: [komis, proviant]
+  Zündpulver: [prach, zapalny-prach]   # Fronsberger, Lavater, Ott, Solms: zápalný prach (knižní přednost)
+  Zündtpuluer: [prach, zapalny-prach]
+  Brantmeister: [brantmeister, pozarni-mistr]   # Solms, Wintzenberger: výpalný mistr (výchozí); Lavater, Bern: požární mistr
+  Laden: [lafeta, pazba]
+  Schafft: [lafeta, pazba]
+  Banck: [banket, soudni-ohrada]
+  Eysen: [okovy, zelezo-piky]
+  fůß: [pechota, stopa]
+  Standt: [postoj, stav]
+k_rozhodnuti: {}
 tvary:
   abraham: [Abraham]
   absolon: [Absalon]
@@ -68,11 +89,10 @@ tvary:
   batterie: [Batterie, Batterey, Battereyen, Batteries, agger tormentarius, Batterieren]
   bazilisek: [Basilisk, Basilisck, Basiliscus, Rana, Basilisceen, Basiliscen]
   berma: [Berm, Berme, lisiere, margovalli, zehen, füß am Wal]
-  beutmeister: [Beutmeister, Beutmeyster]
   bezci: [Leuffer, Leuffern, verlorne Leuffer]
   bezici-houf: [lauffende hauffen, lauffenden hauffen, lauffende Hauffen]
   bezpecny-pruvod: [Sicherung, Troestung, Tröstung]
-  biric: [Weibel, Weiblen, Weybel]
+  biric: [Weiblen]
   blida: [Bliden, pleiden]
   bocni-obrana: [Streichwehr, Streichwehren, Streychwehren, Streichwehrn, streichwern, streichen]
   bod-hrdla: [Kälpunct, Kälpuncten, angle polygone, angulus polygoni]
@@ -83,7 +103,7 @@ tvary:
   brana: [Porte, Porten]
   brandli: [Brändlj]
   braniborska-marka: [Marck]
-  brantmeister: [Brantmeister, Brandtmeister, Brandtmeyster]
+  brantmeister: [Brantmeister, Brandtmeyster]
   brenfanen: [Brenfanen, Brennfanen]
   budicek: [Reveille, Trauaille, Travaille]
   budin: [Ofen]
@@ -106,7 +126,7 @@ tvary:
   dareios: [Darius, Dario]
   david: [Dauid]
   decius: [Decio]
-  dela:
+  delo:
   - Geschütz
   - Geschüß
   - Geschuß
@@ -117,17 +137,13 @@ tvary:
   - Stücken
   - Büchs
   - Büchßen
-  - Feldgeschütz
-  - Feldtgeschütz
   - Canon
   - Feldstück
-  - Feld Geschütz
   - kleinen Geschütz
   - Büchen
   - stück Büchsen
   - Wagenbürg geschütz
   - Handtgeschütz
-  - Veldgeschütz
   - vier Büchsen
   delmistr: [Geschützmeister]
   delostrelectvo:
@@ -214,13 +230,8 @@ tvary:
   - Falckana
   - Falkone
   - Falckaun
-  - Falckanet
-  - Falkonet
   - Falckona
   - Falckonen
-  - Falckonet
-  - Falckonnet
-  - Falckanetlin
   - Falcka
   - Falkon
   - Valckon
@@ -251,7 +262,7 @@ tvary:
   feyerabend: [Sigmund Feyerabend, Sigmundt Feyerabendt, Sigemundt Feyerabendt]
   finta: [Finantz, finantzen, finanz, finansen, Finank]
   fiskal: [Fiscal]
-  flanka: [Flancke, Flanck, Flancken, Streychwehr, Streychwehren, Streychen, Streychwehrinen, Flanc, espaule, Espaulen, humerus propugnaculi]
+  flanka: [Flancke, Flanck, Flancken, Streychwehrinen, Flanc, espaule, Espaulen, humerus propugnaculi]
   fojt: [Landvogt, Landvögten, Vogt, Vögte, Undervogt, Undervögten, Landtvögten, Vögten, Vndervögten]
   frankfurt: [Franckfurt am Mayn, Franckfurt am Meyn]
   freuelklage: [Freuelklage, Frevelklage]
@@ -269,23 +280,17 @@ tvary:
   gedeon: [Gedeon]
   generalmajor: [General Major]
   glacis: [Glacis, Esplanade]
-  glejt: [Geleidt, Geleydt, Geleyt, Paßbort, Compaßbriff, Glayt, Glait]
+  glejt: [Geleidt, Geleydt, Geleyt, Compaßbriff, Glayt, Glait]
   gloriat: [Gloriet, Gloriat, gloriat, Glaret]
   granat: [Granaten, Granaden, Handgranaten, Sprengkuglen]
   guverner: [Gubernator, Gubernatorn, Gouverneur, Gubernators]
   hadovnice:
   - Schlange
   - Schlangen
-  - Notschlange
-  - Nothschlange
   - Feldschlange
-  - halbe Schlange
-  - halb Schlangen
-  - Nothschlangen
   - Tracana
   - Schlauckana
   - Feldschlangen
-  - Notschlang
   - Schlang
   - Feltschlenglein
   - Veldschlangen
@@ -361,7 +366,7 @@ tvary:
   hospodar: [Wirt, Wirte, Wirten]
   hostinske-pravo: [Gastrecht, Gastrechter, gastrechter]
   houfnice: [Haufnitz, Hauffnitz]
-  hradby: [Vehste, Vheste, Vehsten]
+  hradba: [Vehste, Vheste, Vehsten]
   hradni-mir: [Burckfrieden, Burgfrieden]
   hrdelni: [peinlich, peinliche, peinlichen]
   hrdelni-pravo: [Malefitz Recht, Malefitzrecht, Malefitz vnd lange Spies Recht, Malefitz vnd langen Spies Recht]
@@ -455,7 +460,6 @@ tvary:
   - Viertheyl Büchß
   - Carthonen
   - Carthaunen
-  - halbe Carthaunen
   - Cartaunen
   - doppel Cartaun
   - Quartana
@@ -464,7 +468,7 @@ tvary:
   kastel: [Castell]
   kastelan: [Tschachtlan, Tschachtlanen]
   kat: [Nachrichter, Freymann, freyen Mann, Hencker, Scharpffrichter, Scharpffrichrer, Henckern, Nachrichters, Nachtrichter]
-  kavalir: [Cavallier, Cavalier, Katz, Katze, Cavalieurs, Cavalieur]
+  kavalir: [Cavallier, Cavalier, Katz, Cavalieurs, Cavalieur]
   kazansti-tatari: [Kozausca]
   kladkostroj: [hohen zügen, Hebzeug, Hebezeug, Hepzeug]
   kladnice: [kloben]
@@ -479,7 +483,6 @@ tvary:
   komandant: [Commandant, Commandanten]
   komis: [Commis, Commiß, Commis Ordnung, Commiß Ordnung]
   komisar: [Commissari, Commissarien, Commissarius, Comissarius]
-  komisni-pan: [Commißherrn]
   komorove-delo: [Kamerbüchse, Kamerbüchsen]
   kompanie: [Compagnie, Compagnien, Companie]
   kompas: [Combaß, Compaß]
@@ -579,7 +582,7 @@ tvary:
   lodni-mistr: [Meisterman]
   lodni-rad: [Schiffs Ordnung, SchiffsOrdnung, Schiffordnung, Schieffordnung]
   loket: [Elen, elen]
-  losament: [Losament, Losement, Losamenter, Losamenten, Quartier, Losamentern, losiern, losiert, lastierung, vorlosieren]
+  losament: [Losament, Losement, Losamenter, Losamenten, Losamentern, losiern, losiert, lastierung, vorlosieren]
   lot: [Lot, Loth]
   lukas: [Lucas]
   marcel: [Marcell, Marzel]
@@ -635,13 +638,16 @@ tvary:
   - oberste Hauptman
   - oberster Heuptman
   - Obersten Heuptman
+  - Oberst Hauptmann
+  - OberstHauptman
+  - Obersten Hauptmans
   nejvyssi-hejtmanstvi: [Obersten Hauptmanschafft]
   nejvyssi-polni-hejtman:
+  - Kriegesobersten
   - General Oberst
   - General Obersten
   - Oberster Feldhauptmann
   - Oberster Feldthauptmann
-  - Oberst Hauptmann
   - General Oberst Hauptmann
   - Oberster General Hauptmann
   - General Oberster
@@ -652,24 +658,35 @@ tvary:
   - Obersten Feldhauptman
   - Oberst Feldhauptman
   - Oberst Veldhauptman
-  - Feldhauptman
-  - OberstHauptman
-  - Feldhauptmans
-  - Feldhauptmanschafft
+  - Oberste Feldhauptman
+  - Oberste Velthauptleut
+  - Obersten Feldhauptmanns
+  - Obersten Feldthauptleuth
+  - Obersten VeldtHauptman
+  - Obersten VeldtHauptmans
+  - Obersten Veldt Hauptman
+  - oberstersten Veldhauptman
+  - oberst Feldhauptmanschafft
+  - öberst Veldthauptman
+  - General Oberst Feldthauptmann
+  - obersten Feldhaupt
+  - oberste Feldheuptman
+  - oberster Feldheuptman
+  - obriste Feldhauptman
+  - obristen Feldtheuptmans
+  - obrister Feldheuptman
+  - obrister Feldthauptman
+  - Obrister Feldtheuptman
+  - Obensten Feldhauptmans
   - ober Feldhauptman
-  - Oberst Hauptman
-  - Obersten Hauptmans
   - obersten Feldhaupman
   - obersten Feldhauptleut
   - Obersten Feldhauptmans
   - oberster Feldhauptman
-  - Feldoberster
-  - Feldobersten
-  - Feldoberst
-  - Feldöbersten
-  - Veldoberster
   - Obersten Veldhauptman
   - Kriegs Oberster
+  - Kriegs Obersten
+  - KriegsObersten
   nejvyssi-porucik: [obersten Leutenant, Obersten Leutenants]
   nejvyssi-vachmistr:
   - Oberste Wachtmeister
@@ -766,7 +783,7 @@ tvary:
   olovene-delo: [Bleyen Büchsen]
   oranzsky: [Printzen]
   ort: [ort, Ort, Orth, Ortsgülden]
-  osobni-lekar: [Leibartzet, Leibartzt]
+  osobni-lekar: [Leibartzet, Leibartzt, Leibartz]
   otocny-kotouc: [zwerch wendtscheiblin, zwerch wentscheiblin, schweiben, wendscheiblein, wendscheib]
   pacholek: [Jung, Junge, Jungen, buben, Bůben]
   padaci-mriz: [Schutzgatter, Schußgetter]
@@ -826,7 +843,7 @@ tvary:
   - Picken oder Spieß
   - Spiesses
   - Spieses
-  pikenyr: [Pickenierer, Pickenirer, Pikenier, Spiesser, Spießknecht, Spießknechten, Picquenier, Pickquenierer, Picquenierer]
+  pikenyr: [Pickenierer, Pickenirer, Pikenier, Spießknecht, Spießknechten, Picquenier, Pickquenierer, Picquenierer]
   pionyr: [Bineurs, Bioneurs]
   pisar: [Schreiber, Musterschreiber, Schreibers]
   platce-zoldu: [Zahlherr, Zahlherren]
@@ -849,7 +866,7 @@ tvary:
   - Regiments Obersten
   pobocnik: [General Adjutant, Adjutant, Adjutor]
   pobuda: [Meutzkopff]
-  pochodovy-sik: [Zugordnung]
+  pochodovy-sik: [Zugordnung, zug ordnungen]
   podhejtman:
   - Vnterhauptmann
   - Vnterhauptleuth
@@ -872,7 +889,7 @@ tvary:
   pokladnik: [Pfennigmeister, Pfennigmeyster, Pfenningmeyster, Pfenningmeister, Pfennigmeysters]
   pokuta: [Peen]
   polni-dela: [Feldgeschütz, Feltgeschos, Feldtgeschütz]
-  polni-hejtman: [Feldhaubtman, Feldhauptmann]
+  polni-hejtman: [Feldhaubtman, Feldhauptmann, Feldhauptman, Feldhauptmans, Feldthauptman, Feldhauptmanschafft, VeldHauptleütten, Feldoberster, Feldobersten, Feldoberst, Feldöbersten, Veltoberster, Veldt Oberster, Veldtoberster]
   polni-kuchar: [Sudler, Garkoch]
   polni-lekar: [Feldartzet, Feldtartzet, Feld arzt, feldt Artzt]
   polni-marsalek:
@@ -892,7 +909,6 @@ tvary:
   - VeldtMarschalck
   - Veldt Marschalck
   - Veldtmarschalck
-  polni-plukovnik: [Veltoberster, Veldt Oberster, Veldoberster, Veldtoberster]
   polni-sance: [Feldschantz, Feldschantzen, Munitio Campestris, Castellum Campestre, fortino]
   polni-znameni: [Kreide, Kreiden, Kreyde, Kreidenschuß, Kreidenschoß]
   polobasta: [halbe Bollwerck, halben Bollwercken]
@@ -901,8 +917,8 @@ tvary:
   pomer: [theilung, teilung]
   pompeius: [Pompeio]
   pontonovy-most: [Schiffbrücke, Schiff brucken, Schiffbrucken, Schiffbrücken, Schiffbürcken, Schiffbrück]
-  poplach: [Lermen, Lärmen, Lermenplatz, Lermen platz, Lermenplatzes, Lerman]
-  poplachove-shromazdiste: [Lermenplatz, Lermenplätzen]
+  poplach: [Lermen, Lärmen, Lerman]
+  poplachove-shromazdiste: [Lermenplatz, Lermenplätzen, Lermenplatzes]
   poplachovy-zvon: [sturm glock]
   porucik:
   - Leutenant
@@ -987,7 +1003,7 @@ tvary:
   prehlidkovy-komisar: [Musterherr, Musterherren, Musterherrn, Musterherm, General-Musterherr, Muster Herr]
   prehlidkovy-mistr: [Mustermeister, Mustermeyster]
   prijezdne: [anreyt gelt, Anrittgeld, reitgelt, anrit, anrit geld, anrit gelts, anrit gelt, Anritgelt, Anrit gelt, anritgelt]
-  prikop: [Graben, Gräben, Wassergraben, Fossé, fosse, fossa]
+  prikop: [Graben, Gräben, Fossé, fosse, fossa]
   prikryty-pokrm: [verdeckt Essen, verdeckten stücke]
   pripijeni: [zůtrincken, zůtrinckens, Zutrinken]
   prisaha: [Eyd, Eydt, Eid, Endt, eyds, eydts, schweren]
@@ -1030,7 +1046,7 @@ tvary:
   protipisar: [Gegenschreiber, Controlleurs]
   protivnik: [Gegentheil, gegentheil, gegentheils]
   provazove-ovazani: [schnürgebendt, schnürgebent]
-  proviant: [Profandt, Profand, Prouandt, Proviant, Prouand, Commiß, Vivres, Viures, Prouiant, Prouant, Proutant, Prouiandt, Poruiant]
+  proviant: [Profandt, Profand, Prouandt, Proviant, Prouand, Commiß, Commis, Vivres, Viures, Prouiant, Prouant, Proutant, Prouiandt, Poruiant]
   proviantmistr:
   - Profandtmeister
   - Profandtmeyster
@@ -1065,7 +1081,7 @@ tvary:
   prulomova-dela: [Prechgeschütz, Brechgeschütz, Prech]
   prusmyk: [Paß, peß, Pessen]
   prut: [Ruthe, Ruhte, Ruhten, Ruthen, Růden, růdt]
-  pruvodni-list: [Paßport, Paßporten, Paßborten, Paßworten, Pasport, Passeport, Pasporten, Paßpfort, Passporten, Basporten, Pastport]
+  pruvodni-list: [Paßport, Paßbort, Paßporten, Paßborten, Paßworten, Pasport, Passeport, Pasporten, Paßpfort, Passporten, Basporten, Pastport]
   pruzkum: [recognoscieren, Recognoscierer]
   prvni-list: [erste Blat, ersten Blat, ersten Blats, erst Blat]
   pulmesic: [halber Mond, halben Mönen, Halbmön, halbe Mön, halbe Mönd, Halber Mon, demies lunes, luna dimidiata]
@@ -1193,8 +1209,6 @@ tvary:
   - Bataille
   - Haupt-Battaille
   - Schlachtordenung
-  - Zugordnung
-  - zug ordnungen
   - gewaltigen hauffen
   - geuierdte Ordnung
   - hauff
@@ -1343,10 +1357,10 @@ tvary:
   ukolnik: [Verdinger, Verdingeren]
   ukolove-dilo: [Geding, geding]
   unce: [vntz, Vntz]
-  urad-vojensky: [Ampt]
+  urad-vojensky: [Ampt, Empter]
   uradnici: [Amptleuth, Amptleute, Amptleuten]
   utocna-palice: [Sturmkolben, Sturmschlägel]
-  utocna-prilba: [Sturmhut, Sturmhauben]
+  utocna-prilba: [Sturmhut]
   utocne-naradi: [Stormzeug, Sturmzeug]
   utocny-hrnec: [Sturmhäfelein, Häfelein]
   utocny-kul: [Sturmpfäl, Sturmpfälen]
@@ -1419,7 +1433,6 @@ tvary:
   - obersten Feldherrn
   - Herr des Kriegs
   - oberster Feldherr
-  valecny-plukovnik: [KriegsOberster, Kriegs Oberster, Kriegs Obersten, KriegsObersten]
   valecny-rad: [Kriegsordnung, Kriegßordnung, Kriegs ordnung, Kriegs Regiment, Kriegsordenung]
   valecny-rada:
   - Kriegsrath
@@ -1479,6 +1492,7 @@ tvary:
   vnejsi-polygon: [Polygonal-linien, vill-egk, polygone exterieur, Latus polygoni exterioris]
   vodni-mech: [Wasserplaßbalch]
   vodni-prikop: [Wassergraben]
+  vojsko: [Heer]
   vozka: [Fürmann, Fürleuth, Fuhrleuth, Wagenleuth, Fuhrmann, Führleuhten, Fürleuthen, Furleuten, Fürleut, Wagen leut, Wagenleuten, Wagenman]
   vozmistr: [Geschirrmeister, Geschirrmeyster, Wagenmeister, Wagenmeyster, Geschirrmeysters, General-Wagenmeister, wagenmeisters]
   vozova-hradba: [Wagenburg, Wagenburgk]

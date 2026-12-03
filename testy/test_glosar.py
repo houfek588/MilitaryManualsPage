@@ -9,10 +9,25 @@ KOREN = pathlib.Path(__file__).resolve().parent.parent
 if str(KOREN) not in sys.path:
     sys.path.insert(0, str(KOREN))
 
-from nastroje import glosar_io
+from nastroje import build, glosar_io
 
 GLOSAR_DIR = KOREN / 'glosar'
 KNIHY_DIR = KOREN / 'knihy'
+
+
+def kolize_tvaru(hesla, norm):
+    """Vrátí {normalizovaný tvar: [id hesel v pořadí]} pro tvary, které vedou na víc než jedno heslo.
+
+    `hesla` je posloupnost dvojic (id, seznam tvarů) v pořadí, v jakém je čte build – první id vyhrává
+    (build.py: de_map.setdefault).
+    """
+    mapa = {}
+    for hid, tvary in hesla:
+        for t in tvary or []:
+            ids = mapa.setdefault(norm(t), [])
+            if hid not in ids:
+                ids.append(hid)
+    return {k: ids for k, ids in mapa.items() if len(ids) > 1}
 
 
 class TestSdilenaStrukturaGlosare(unittest.TestCase):
@@ -76,8 +91,55 @@ class TestSdilenaStrukturaGlosare(unittest.TestCase):
                     self.assertTrue(h.get('cs'), f'{k.name}: chybí cs u {h["id"]}')
                     self.assertIn(h.get('kategorie'), kats, f'{k.name}: neznámá kategorie u {h["id"]}')
 
+    def _deklarovane_kolize(self, data, norm, soubor):
+        """Načte `homonyma` a `k_rozhodnuti` z jazykové vrstvy jako {norm. tvar: (seznam, množina id)}."""
+        dekl = {}
+        for seznam in ('homonyma', 'k_rozhodnuti'):
+            for tvar, ids in (data.get(seznam) or {}).items():
+                k = norm(tvar)
+                self.assertNotIn(k, dekl, f'{soubor}: tvar „{tvar}“ je v `homonyma` i `k_rozhodnuti` (nebo dvakrát)')
+                self.assertIsInstance(ids, list, f'{soubor}: {seznam}.{tvar} musí být seznam id')
+                for hid in ids:
+                    self.assertIn(hid, self.zaklad_ids, f'{soubor}: {seznam}.{tvar} – neznámé id „{hid}“')
+                dekl[k] = (seznam, set(ids), tvar)
+        return dekl
+
+    def test_kolize_tvaru_jsou_rozhodnute(self):
+        """Tvar originálu, který po normalizaci vede na dvě hesla, musí být vědomé rozhodnutí (GLOSAR.md § 5, bod 3).
+
+        Každá kolize v glosar/jazyky/<jazyk>.yaml je uvedena v `homonyma` nebo `k_rozhodnuti` a žádný záznam tam
+        není navíc. Knižní vrstvu netestujeme: glosar_io řadí knižní hesla vždy první, takže kolizi, kterou
+        přidá kniha, vždy vědomě vyhraje knižní heslo.
+        """
+        for sf in sorted((GLOSAR_DIR / 'jazyky').glob('*.yaml')):
+            jazyk = sf.stem
+            norm = build.jazyk_info(jazyk)['norm']
+            data = yaml.safe_load(sf.read_text(encoding='utf-8')) or {}
+            dekl = self._deklarovane_kolize(data, norm, sf.name)
+            skutecne = kolize_tvaru((data.get('tvary') or {}).items(), norm)
+
+            nove = [f'{k}: {ids}' for k, ids in sorted(skutecne.items()) if k not in dekl]
+            self.assertFalse(nove, f'{sf.name}: nové kolize tvarů (tvar → více hesel). Odeber tvar z jednoho hesla, '
+                                   f'nebo kolizi zapiš do `homonyma`: ' + '; '.join(nove))
+            zastarale = [f'{t} ({seznam}: {sorted(ids)})' for k, (seznam, ids, t) in sorted(dekl.items())
+                         if set(skutecne.get(k, [])) != ids]
+            self.assertFalse(zastarale, f'{sf.name}: záznamy kolizí, které už neplatí nebo nesedí id '
+                                        f'(smaž je nebo oprav seznam id): ' + '; '.join(zastarale))
+
 
 class TestGlosarMergeLogika(unittest.TestCase):
+    def test_detekce_kolizi_tvaru(self):
+        hesla = [('falkonet', ['Falckonet', 'Falkonet']), ('falkona', ['Falckona', 'Falckonet']),
+                 ('lafeta', ['Laden']), ('pazba', ['Laden', 'Schafft'])]
+        kol = kolize_tvaru(hesla, build.norm_de)
+        self.assertEqual(kol, {'falckonet': ['falkonet', 'falkona'], 'laden': ['lafeta', 'pazba']})
+        # pořadí id = pořadí v glosáři, první vyhrává stejně jako v build.py
+        # kolize se hledá až po normalizaci (dt → t, v → f, ü → u)
+        self.assertEqual(kolize_tvaru([('a', ['Feldtgeschütz']), ('b', ['Veltgeschütz'])], build.norm_de),
+                         {'feltgeschutz': ['a', 'b']})
+        self.assertEqual(kolize_tvaru([('most', ['ponte']), ('bod', ['punto'])], build.norm_it), {})
+
+
     def test_trivrstve_slouceni_a_priorita_knihy(self):
         with tempfile.TemporaryDirectory() as td:
             root = pathlib.Path(td)

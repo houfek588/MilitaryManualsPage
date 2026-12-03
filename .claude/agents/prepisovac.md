@@ -35,7 +35,7 @@ Nejdřív si přečti:
    - V režimu auditu OCR ponech stávající `stav` (a `cs` nedotčené).
    - Spusť `python -I nastroje/over_strany.py knihy/<kniha> <id> …` a oprav všechny CHYBY související s formátem/originálem.
 
-Ukládej po každé straně (Write celého souboru; YAML, dlouhé texty jako `|-` bloky, UTF-8). Neměň jiné strany ani `glosar.yaml`.
+Ukládej po každé straně (Write celého souboru; YAML, dlouhé texty jako `|-` bloky, UTF-8). Neměň jiné strany ani glosář (`glosar/`, `knihy/<kniha>/glosar.yaml`).
 
 ## Zpráva
 Na konci zapiš zprávu do souboru určeného zadáním (jinak `knihy/<kniha>/zdroje/kontrola/prepis-<prvni>-<posledni>.md`):

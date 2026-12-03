@@ -2,6 +2,19 @@
 # Každý klíč v `tvary` musí existovat v glosar/zaklad.yaml.
 
 bez_odkazu: []
+
+# Kolize tvarů: tvar, který po normalizaci (build.NORM) vede na víc hesel. Build přiřadí tvar prvnímu heslu
+# v pořadí glosáře (knižní hesla mají přednost), takže každá kolize musí být vědomé rozhodnutí.
+# Hlídá testy/test_glosar.py (test_kolize_tvaru_jsou_rozhodnute): nová kolize i zastaralý záznam shodí testy.
+#   homonyma      – záměrná homonyma (stejný tvar, různé pojmy); kniha rozhodne prioritou ve svém glosar.yaml
+#   k_rozhodnuti  – kolize z migrace glosáře (Mezikrok 4.2), které ještě nikdo nerozhodl. Vyřešit = buď tvar
+#                   odebrat z jednoho hesla (případně hesla sloučit), nebo záznam přesunout do `homonyma`.
+#                   Tento seznam se má jen zmenšovat.
+homonyma:
+  ponto: [bod-kvadrantu, most]
+  scala: [meritko, zebrik]
+  piazza: [plosina, prostranstvi]
+k_rozhodnuti: {}
 tvary:
   arkebuza: [archibuso, archibugio, arcobuso, archibusi, arcobusi]
   arkebuzir: [archibusiero, archibusieri, archibugiero, archibugieri, archibuseri, archibusero]
@@ -95,7 +108,7 @@ tvary:
   kukla: [pappafico, papafico]
   kurtina: [cortina, cortine]
   kvadrant: [squadra, squadra del bombardiero]
-  kyrysnik: [huomo d'arme, huomini d'arme, homo d'arme, homini d'arme, huomo darme, huomini darme]
+  kyrysnik: [huomo d'arme, homo d'arme, homini d'arme, huomo darme]
   lafeta: [carretta, cassa, ceppo]
   lance-spezzate: [lanze spezate, lance spezzate, lancie spezzate, lanze spezzate]
   lecka: [imboscata, imboscate, aguato]
@@ -206,7 +219,7 @@ tvary:
   stred-cile: [brocca, in brocca]
   strelec: [Schioppettero, schioppettero, schioppetteri, scopetteri, scoppetteri, scopettero, scoppettero]
   strelka: [lancetta, lanzetta]
-  strilna: [cannoniera, cannoniere, troniera, troniere, canonere, canonera, cannonera, bombardera, bombardiera, candonere, candonera, candoner]
+  strilna: [cannoniera, cannoniere, troniera, troniere, canonere, canonera, cannonera, candonere, candonera, candoner]
   stroj: [modello, modelli]
   stupen: [grado, gradi]
   svah-hradba: [scarpa]

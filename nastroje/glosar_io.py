@@ -124,3 +124,30 @@ def nacti_glosar(kniha_dir, jazyk=None, glosar_dir=None):
             vysledna_hesla.append(hesla_mapa[hid])
 
     return dict(kategorie=kategorie, bez_odkazu=_dedup(bez_odkazu), hesla=vysledna_hesla)
+
+
+def vypis(kniha_dir, s_poznamkami=False):
+    """Textový přehled sloučeného glosáře knihy (pro překladatele a agenty): jedno heslo na řádek."""
+    g = nacti_glosar(kniha_dir)
+    radky = []
+    for h in sorted(g['hesla'], key=lambda h: str(h['cs']).lower()):
+        if not h['de'] and not h['nepouzivat']:
+            continue  # heslo bez tvarů jazyka knihy i bez zákazů agentovi nic neřekne
+        r = f"{h['cs']}  ← {', '.join(map(str, h['de'])) or '–'}"
+        if h['nepouzivat']:
+            r += f"  ✗ nepoužívat: {', '.join(map(str, h['nepouzivat']))}"
+        if s_poznamkami and h['pozn']:
+            r += f"  · {h['pozn']}"
+        radky.append(r)
+    return '\n'.join(radky)
+
+
+if __name__ == '__main__':
+    import sys
+    if hasattr(sys.stdout, 'reconfigure'):
+        sys.stdout.reconfigure(encoding='utf-8')
+    argv = [a for a in sys.argv[1:] if not a.startswith('--')]
+    if len(argv) != 1:
+        sys.exit('Použití: python -I nastroje/glosar_io.py knihy/<kniha> [--pozn]\n'
+                 'Vypíše závaznou terminologii knihy (zaklad ← jazyk ← kniha): český termín ← tvary originálu ✗ zakázané varianty.')
+    print(vypis(argv[0], s_poznamkami='--pozn' in sys.argv))

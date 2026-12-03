@@ -4,7 +4,7 @@
 - **Revize k verzi:** `5.0.0` (`projekt.yaml`)
 - **Rozsah projektu při revizi:** 8 knih, `1 740` YAML stran, `265` obrázků, `3 159` glosářových záznamů napříč knihami, `knihy/` `85,8 MB`, generované `docs/` `77,9 MB`
 - **Ověřené prostředí:** Python 3 (`PyYAML`, `Pillow 10.0.1`), Node.js (`node`), bez nutnosti instalovat další závislosti (`pytest` není nainstalován → ideální je stdlib `unittest` + `node`)
-- **Průběžný stav:** ✅ Fáze 0, ✅ Fáze 1, ✅ Fáze 2, ✅ Fáze 3, ✅ Fáze 5 a ✅ Mezikroky 4.1 + 4.2 hotové (26/26 testů v `testy/` OK); zbývá už jen poslední **Mezikrok 4.3** (vyhledávání napříč knihami a filtry na `index.html`).
+- **Průběžný stav:** ✅ Fáze 0, ✅ Fáze 1, ✅ Fáze 2, ✅ Fáze 3, ✅ Fáze 5, ✅ Mezikrok 4.1 a ✅ Mezikrok 4.2 hotové; ⬜ Mezikrok 4.3 (vyhledávání napříč knihami a filtry na `index.html`) zatím nezačal. Testy: 31/31 OK (ověřeno 2026-12-03).
 
 ---
 
@@ -54,7 +54,7 @@ Než se pustíme do změn, je důležité pojmenovat jádro návrhu, které je n
 
 | ID | Stav | Závažnost | Soubor / místo | Popis problému |
 |---|---|---|---|---|
-| **C1** | ✅ Hotovo | Vysoká | `glosar/`, `nastroje/glosar_io.py`, `knihy/*/glosar.yaml` | **Duplikace glosářů a terminologický drift.** Opraveno (Varianta A dle `GLOSAR.md`) — zaveden `glosar/zaklad.yaml` (957 pojmů), `glosar/jazyky/{de,it}.yaml` (766/247 tvarů) a `nastroje/glosar_io.py`; 8 knižních glosářů ztenčeno z `3 159` na `78` záznamů (0 regresí, +204 dříve nefunkčních `{…}` automaticky opraveno, všech 13 kolizí vyřešeno, přidán `testy/test_glosar.py`). |
+| **C1** | ✅ Hotovo | Vysoká | `glosar/`, `nastroje/glosar_io.py`, `knihy/*/glosar.yaml` | **Duplikace glosářů a terminologický drift.** Opraveno (Varianta A dle `GLOSAR.md`) — zaveden `glosar/zaklad.yaml` (957 pojmů), `glosar/jazyky/{de,it}.yaml` (766/247 tvarů) a `nastroje/glosar_io.py`; 8 knižních glosářů ztenčeno z `3 159` na `78` záznamů (0 regresí, +204 dříve nefunkčních `{…}` automaticky opraveno, všech 13 kolizí vyřešeno, přidán `testy/test_glosar.py`). Doladěno 2026-12-03: rozhodnuty všechny kolize tvarů po migraci (`glosar/ROZHODNUTI.md`), kontextová kontrola zákazů a přednost delších spojení. |
 | **C2** | ✅ Hotovo | Střední | `nastroje/build.py`, `nastroje/web/app.js` | **Synchronní načítání celé knihy v jednom souboru.** Opraveno — knihy s `>= 1 000` bloky dělí bloky do dynamicky načítaných `casti/cN.js` (po 250 blocích, 100% funkční na `file://`): `solms-1559/data.js` klesl z `3 291 kB` na `619 kB` (5,3×), `fronsberger-1564` z `1 513 kB` na `299 kB`, `lavater-1651` z `1 100 kB` na `305 kB`, `tartaglia-1554` z `1 077 kB` na `150 kB`. |
 | **C3** | ✅ Hotovo | Střední | `nastroje/optimalizuj_obrazky.py`, `over_strany.py` | **Neoptimalizovaná obrazová data.** Opraveno — nový skript `optimalizuj_obrazky.py` zmenšil 207/265 obrázků (`68,20 MB` → `56,27 MB`, −17,5 %, celkové `docs/` `77,9 MB` → `65,99 MB`) při zachování názvů i čitelnosti 1200 px; do `over_strany.py` přidáno varování pro obrázky nad `500 kB`. |
 | **C4** | ✅ Hotovo | Střední | `projekt.yaml`, `build.py`, `index.html`, `o-projektu.html`, `kniha.html` | **Neviditelnost pro vyhledávače a slabé sdílení odkazů.** Opraveno — přidáno `url` do `projekt.yaml`, `<meta name="description">`, Open Graph (`og:title`, `og:description`, `og:url`, `og:image`), Twitter card, `canonical` a automatické generování `docs/sitemap.xml` a `docs/robots.txt`. |
@@ -198,7 +198,7 @@ Fáze 5 (Výkon, optimalizace médií a SEO)
 
 ---
 
-### 🟡 Fáze 4 — Vícejazyčnost, sdílený glosář (Varianta A) a vyhledávání napříč knihovnou *(4.1 + 4.2 HOTOVO)*
+### 🟡 Fáze 4 — Vícejazyčnost, sdílený glosář (Varianta A) a vyhledávání napříč knihovnou *(4.1 HOTOVO, 4.2 HOTOVO, 4.3 NEZAČATO)*
 
 **Cíl:** Připravit projekt na libovolné další jazyky (FR, LA, ES, NL…), odstranit duplikaci a drift glosářů přes třívrstvý pojmový model (podrobná specifikace v [`GLOSAR.md`](GLOSAR.md)) a doplnit vyhledávání + filtry na úvodní stránce knihovny.
 
@@ -225,9 +225,22 @@ Fáze je rozdělena do **3 samostatných mezikroků**, které na sebe čistě na
   - [x] **Testy integrity glosáře (`testy/test_glosar.py`):** 4 testy (`26/26 OK`).
   - [x] Aktualizace `README.md` a `PRIDANI_KNIHY.md`.
 - **Dotčené soubory:** `GLOSAR.md`, `glosar/*`, `nastroje/glosar_io.py`, `knihy/*/glosar.yaml`, `nastroje/{build.py,over_strany.py,over_glosar_odkazy.py}`, `testy/test_glosar.py`, `README.md`, `PRIDANI_KNIHY.md`.
-- **Definition of Done:** ✅ Splněno (26/26 testů OK, `over_strany.py --prisne` 0 chyb, `build.py --prisne` OK).
+- **Doladění (zjištěno revizí 2026-12-03, `revize02.md`):**
+  - [x] Test kolizí tvarů slíbený v `GLOSAR.md § 5` bod 3 doplněn (`test_kolize_tvaru_jsou_rozhodnute`); kolize jsou zapsané v `glosar/jazyky/{de,it}.yaml` (`homonyma` / `k_rozhodnuti`).
+  - [x] Rozhodnuto 36 německých a 6 italských kolizí z `k_rozhodnuti` (obě sekce jsou prázdné). Rozhodnutí jsou zapsaná v [`glosar/ROZHODNUTI.md`](glosar/ROZHODNUTI.md) a vygenerovaná přes `nastroje/kolize_glosare.py` → `glosar/KOLIZE_K_ROZHODNUTI.md`. Po rozhodnutí přeloženy i dotčené pasáže (Feldoberster, Lermenplatz, Zugordnung, Beutmeister, Kriegs Oberster).
+  - [x] Pokyny agentům (`.claude/agents/*.md`) a `PRAVIDLA_PREKLADU.md` § 3 odkazují na všechny tři vrstvy a na výpis sloučeného glosáře `python -I nastroje/glosar_io.py knihy/<kniha>`.
+  - [x] Zrušen parametr `povolit`. Zákazy `nepouzivat` se kontrolují kontextově: platí jen tam, kde originál obsahuje tvar hesla nebo kde na heslo vede `{Termín}`. Kontrola originálu i rejstřík dávají přednost nejdelšímu spojení (*Oberste Feldhauptman*, „nejvyšší polní hejtman“).
+  - [x] Logická revize glosáře ([`glosar/REVIZE_GLOSARE.md`](glosar/REVIZE_GLOSARE.md)) přinesla tyto opravy:
+    - zúžené výrazy `hledat`, které chytaly cizí slova;
+    - odstraněno 35 zbytečných knižních záznamů;
+    - sloučená hesla `delo`, `hradba` a `proviantni-pan`;
+    - homonyma Commiß, Zündpulver a Brantmeister.
 
-#### Mezikrok 4.3 — Vyhledávání napříč knihami a filtry na `index.html` (`D1`)
+    Zbylé věcné otázky (B4–B6, C, E) jsou terminologické a tuto fázi neblokují.
+  - Známé omezení: italská normalizace (odříznutí koncové samohlásky) slévá *bombardiere* × *bombardiera* a *ponte* × *ponto*. Dvojice ponto/ponti je vedená jako homonymum a Della Valle má knižní přednost „most“; *bombardiera* v textech nemá žádný odkaz `{…}`, takže dnes nemá dopad. Jemnější pravidlo by vyžadovalo změnu i v `app.js` (hlídá ji test parity).
+- **Definition of Done:** ✅ Splněno (31/31 testů OK, `over_strany.py --prisne` 0 chyb, `build.py --prisne` OK, `k_rozhodnuti` prázdné, pokyny agentům aktualizované).
+
+#### ⬜ Mezikrok 4.3 — Vyhledávání napříč knihami a filtry na `index.html` (`D1`)
 - **Úkoly:**
   - [ ] **Generování lehkého globálního indexu v `build.py`:** `docs/hledani-index.js` (`window.HLEDANI_INDEX = ...`, 100% kompatibilní s `file://`, načítaný dynamicky až při zadání dotazu, aby nezpomaloval první vykreslení `index.html`). Index pokryje názvy/popisy knih, nadpisy kapitol, hesla glosáře i kompaktní ukázky textů bloků (nebo kapitolové bloky) s přímým odkazem `<slug>/index.html#/kap/<id>/<bi>` a `<slug>/index.html#/heslo/<id>`.
   - [ ] **Zapojení vyhledávacího pole na `index.html`:** oživit prázdný `<span class="hledat"></span>` v hlavičce rozcestníku (vyhledávání napříč všemi 8 knihami s filtry podle knihy/jazyka, zvýrazňováním shod a stavem v URL/hashi).
@@ -266,7 +279,7 @@ Fáze je rozdělena do **3 samostatných mezikroků**, které na sebe čistě na
 | **Fáze 1** — Opravy chyb (A1, A3–A10) | ✅ Hotovo | Okamžité odstranění viditelných bugů a XSS | Malá | po Fázi 0 |
 | **Fáze 2** — Refaktoring a úklid | ✅ Hotovo | Čistý kód, uklizená `nastroje/`, sjednocení agenti | Malá–střední | po Fázi 0 |
 | **Fáze 3** — UX, mobil, přístupnost | ✅ Hotovo | Funkční mobilní čtení a dotykové tooltipy | Střední | po Fázi 2 |
-| **Fáze 4** — Sdílený glosář + globální hledání | 🟡 4.1–4.2 hotovo, zbývá 4.3 | Konec terminologického driftu + hledání v knihovně | Střední–vyšší | po Fázi 0 a 2 |
+| **Fáze 4** — Sdílený glosář + globální hledání | 🟡 4.1 a 4.2 hotovo, 4.3 nezačato | Konec terminologického driftu + hledání v knihovně | Střední–vyšší | po Fázi 0 a 2 |
 | **Fáze 5** — Výkon, obrázky, SEO | ✅ Hotovo | Rychlost u velkých knih a vyhledatelnost | Střední–vyšší | po Fázi 0 |
 
-**Doporučení pro nejbližší krok:** Dokončit poslední **Mezikrok 4.3** (vyhledávání napříč všemi knihami a datově řízené filtry na `index.html`).
+**Doporučení pro nejbližší krok:** **Mezikrok 4.3** (vyhledávání napříč všemi knihami a datově řízené filtry na `index.html`); souběžně lze dořešit zbylé terminologické otázky v `glosar/REVIZE_GLOSARE.md`.

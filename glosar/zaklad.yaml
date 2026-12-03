@@ -115,7 +115,7 @@ hesla:
 - id: artikulni-list
   cs: artikulní list
   kategorie: pravo
-  hledat: [artikul, článk]
+  hledat: [artikul]
   nepouzivat: [list vojenských článků, artikulový list]
   pozn: Artikelbrief – vojenský řád (články), na který žoldnéři přísahali při naverbování; stanovil povinnosti, zákazy a tresty.
 - id: arzenal
@@ -469,11 +469,6 @@ hesla:
   kategorie: osoby
   hledat: [\bdeci(us|a|ovi)\b]
   pozn: Publius Decius Mus, římský konzul, který se podle Livia v bitvě obětoval za vítězství Říma (totéž učinil i jeho syn).
-- id: dela
-  cs: děla
-  kategorie: delostrelectvo
-  hledat: ['\bděl(o|a|u|em|y|ům|ech|ami)?\b']
-  pozn: Geschütz / Büchse / Stück – obecně palné zbraně, zvl. děla; „kus“ (Stück) je jednotlivé dělo. POZOR – u pěchoty a jednotlivých vojáků je „Büchse“ (Handbüchse) ruční palná zbraň – puška, ručnice.
 - id: delmistr
   cs: dělmistr
   kategorie: delostrelectvo
@@ -482,7 +477,8 @@ hesla:
 - id: delo
   cs: dělo
   kategorie: delostrelectvo
-  hledat: [\bděl(o|a|u|em|ech|ům|y)\b, \bděl\b]
+  hledat: ['\bděl(o|a|u|em|y|ům|ech|ami)?\b']
+  pozn: Geschütz / Büchse / Stück – obecně palné zbraně, zvl. děla; „kus“ (Stück) je jednotlivé dělo. POZOR – u pěchoty a jednotlivých vojáků je „Büchse“ (Handbüchse) ruční palná zbraň – puška, ručnice.
 - id: delostrelec
   cs: dělostřelec
   kategorie: velitele
@@ -491,7 +487,7 @@ hesla:
 - id: delostrelectvo
   cs: dělostřelectvo
   kategorie: delostrelectvo
-  hledat: [dělostřel, artiler, \bdělostřelectv\w*]
+  hledat: [artiler, \bdělostřelectv\w*]
   pozn: Arckeley (z ital. artiglieria) – dělostřelectvo včetně vozů, munice a personálu; tvořilo samostatný „pluk“. Obdobně „Zeug“ = dělostřelectvo i jeho výzbroj (dělostřelecký park, materiál), u jízdy (reisiger Zeug) však vojenská hotovost.
 - id: delova-podlaha
   cs: dělová podlaha
@@ -893,7 +889,7 @@ hesla:
 - id: hlaven
   cs: hlaveň
   kategorie: delostrelectvo
-  hledat: ['\bhlav[eň]ň?\w*\b', \bhlav(eň|ně|ni|ní|ních)\b]
+  hledat: [\bhlaveň\b, \bhlavněmi\b]   # hlavně / hlavní / hlavních bývá i příslovce a přídavné jméno
 - id: hlavni-delo
   cs: hlavní dělo
   kategorie: delostrelectvo
@@ -932,7 +928,7 @@ hesla:
 - id: hlidka
   cs: hlídka
   kategorie: sluzba
-  hledat: [\bstráž, \bhlídk, \bhlídk\w*]
+  hledat: [\bhlídk, \bhlídk\w*]
   pozn: Schildwacht – stálá hlídka na pevném stanovišti.
 - id: hodiny
   cs: hodiny
@@ -1008,11 +1004,7 @@ hesla:
   cs: hradba
   kategorie: opevneni
   hledat: [\bhradb\w*, \bhradeb\b]
-- id: hradby
-  cs: hradby
-  kategorie: opevneni
-  hledat: [\bhradb\w*, \bhradeb\b]
-  pozn: Feste – hradby a opevnění města.
+  pozn: Hradba, hradby a opevnění města (něm. Feste, it. muro, muraglia).
 - id: hradni-mir
   cs: hradní mír
   kategorie: pravo
@@ -1282,7 +1274,7 @@ hesla:
 - id: kavalir
   cs: kavalír
   kategorie: opevneni
-  hledat: ['\bkaval[íi]r', \bkočk, \bkavalír\w*]
+  hledat: ['\bkaval[íi]r', \bkavalír\w*]
   pozn: Cavallier / Katze – vyvýšené dělostřelecké postavení na valu nebo baště, z něhož se střílí přes vlastní předprseň. Lavater ve výkladu klade Cavalieurs = Katzen (viz též kočka).
 - id: kazansti-tatari
   cs: Kazaňští Tataři (Kozausca)
@@ -1367,16 +1359,12 @@ hesla:
 - id: komis
   cs: komis
   kategorie: zold
-  hledat: [\bkomis]
+  hledat: ['\bkomis(u|em|y)?\b']
   pozn: Úředně stanovený zásobovací rozvrh a chlebový i masový řád vojska (Commis) včetně tax a dávek.
 - id: komisar
   cs: komisař
   kategorie: velitele
   hledat: [komisař]
-- id: komisni-pan
-  cs: komisní pán
-  kategorie: zold
-  pozn: Úředník pověřený dohledem nad komisem a zásobováním vojska vedle proviantního pána.
 - id: komora-miny
   cs: komora miny
   kategorie: opevneni
@@ -1709,7 +1697,7 @@ hesla:
 - id: lezeni
   cs: ležení
   kategorie: opevneni
-  hledat: [ležen]
+  hledat: [\bležen]
   pozn: Polní tábor vojska; vyměřoval ho kvartýrmistr podle pokynů polního maršálka.
 - id: lhar
   cs: lhář
@@ -2018,7 +2006,7 @@ hesla:
 - id: nabijak
   cs: nabiják
   kategorie: zbrane
-  hledat: ['\bnabijá[kc]', \bnabiják\w*, \bpěch\w*]
+  hledat: ['\bnabijá[kc]', \bnabiják\w*]
   pozn: Dřevěná tyč s hlavicí k zasouvání a utlačování prachu a ucpávky v hlavni děla.
 - id: nabijeci-lopatka
   cs: nabíjecí lopatka
@@ -2100,7 +2088,7 @@ hesla:
   cs: nejvyšší polní hejtman
   kategorie: velitele
   hledat: [nejvyšší\w* poln\w* hejtman, generál\w* poln\w* (kapitán|hejtman), generáln\w* velitel, nejvyšš\w* hejtman]
-  nepouzivat: [generální polní kapitán, generální polní hejtman, generální velitel, vrchní velitel]
+  nepouzivat: [generální polní kapitán, generální polní hejtman, generální velitel, vrchní velitel, válečný plukovník]
   pozn: Vrchní velitel celého vojska (General Oberst), kterého jmenuje válečný pán, nevede-li vojsko sám. Podléhají mu všechny tři „pluky“ – jízda, pěchota i dělostřelectvo.
 - id: nejvyssi-porucik
   cs: nejvyšší poručík
@@ -2472,7 +2460,7 @@ hesla:
 - id: pikenyr
   cs: pikenýr
   kategorie: jednotky
-  hledat: [pikenýr, \bpikenýr\w*, \bpík\w*]
+  hledat: [pikenýr, \bpikenýr\w*]
   pozn: Lavater pikenýra ztotožňuje s dvojžoldnéřem.
 - id: pila
   cs: pila (šik)
@@ -2514,7 +2502,7 @@ hesla:
 - id: pluk
   cs: pluk
   kategorie: jednotky
-  hledat: [\bpluk]
+  hledat: ['\bpluk(u|y|ů|em|ům|ích|ech|a)?\b']
   pozn: 'Regiment – jednak útvar o více praporcích pod plukovníkem, jednak „vláda, správa, zřízení, kázeň“ (tak v titulu knihy a často v 1. knize Solmse: „Regiment halten“ = udržovat kázeň); Fronsperger dělí vojsko na tři „regimenty“ – jízdu, pěchotu a dělostřelectvo.'
 - id: plukovni-delko
   cs: plukovní dělko
@@ -2543,6 +2531,7 @@ hesla:
   cs: pochodový šik
   kategorie: jednotky
   hledat: [pochodov\w* šik, šik\w* pochodov]
+  nepouzivat: [pochodový řád, tažný řád]
   pozn: Šik roztažený do délky k pochodu, jednoduchý nebo dvojitý.
 - id: podhejtman
   cs: podřízený hejtman
@@ -2612,7 +2601,8 @@ hesla:
   cs: polní hejtman
   kategorie: velitele
   hledat: [poln\w* hejtman]
-  pozn: Feldhauptmann – označení vrchního polního velitele vojska (v biblickém a historickém kontextu).
+  nepouzivat: [polní plukovník, nejvyšší polní hejtman]
+  pozn: Feldhauptmann – označení vrchního polního velitele vojska (v biblickém a historickém kontextu). Také Feldoberster / Veldoberster (Solms, Lavater, Wintzenberger) = „polní hejtman“ (rozhodnutí 2026-12-03; dříve „polní plukovník“ či „nejvyšší polní hejtman“). Samotné Feldhauptman(n) = polní hejtman; teprve spojení Oberster Feldhauptman = nejvyšší polní hejtman.
 - id: polni-kuchar
   cs: polní kuchař
   kategorie: zold
@@ -2631,7 +2621,7 @@ hesla:
   cs: polní plukovník
   kategorie: velitele
   hledat: [poln\w* plukovní]
-  pozn: 'Feldoberster – vrchní velitel vojska v poli (u Solmse na kartách karetní hry: Hannibal, Scipio); podle rozhodnutí edice „plukovník“.'
+  pozn: 'Nepoužívá se – Feldoberster se od 2026-12-03 překládá „polní hejtman“ (heslo polni-hejtman); heslo zůstává jen kvůli starším odkazům.'
 - id: polni-sance
   cs: polní šance
   kategorie: opevneni
@@ -2686,6 +2676,7 @@ hesla:
   cs: poplachové shromaždiště
   kategorie: sluzba
   hledat: [poplach\w* shromaždišt]
+  nepouzivat: [poplachové místo, poplašné shromaždiště]
   pozn: Určené místo, kde se mužstvo shromáždí při poplachu; v pevnosti se mění každý večer s heslem.
 - id: poplachovy-zvon
   cs: poplachový zvon
@@ -2744,7 +2735,7 @@ hesla:
 - id: prach
   cs: střelný prach
   kategorie: delostrelectvo
-  hledat: [\bprach, \bstřeln\w* prach\w*]
+  hledat: ['\bprach(u|em|y|ů)?\b', \bstřeln\w* prach\w*]
 - id: prachova-patrona
   cs: prachová patrona
   kategorie: delostrelectvo
@@ -2812,7 +2803,7 @@ hesla:
 - id: prehlidka
   cs: přehlídka
   kategorie: zold
-  hledat: [přehlíd, mustr]
+  hledat: ['\bpřehlíd(ka|ky|ce|ku|kou|ek|kám|kách|kami)\b', '\bmustr(u|em|y|ů)?\b']
   pozn: Musterung – soupis a prohlídka naverbovaných mužů a jejich zbraní; teprve po ní začínal běžet žold.
 - id: prehlidkovy-komisar
   cs: přehlídkový komisař
@@ -2910,7 +2901,7 @@ hesla:
 - id: proviant
   cs: proviant
   kategorie: zold
-  hledat: [provian]
+  hledat: ['\bproviant(u|em|y|ů)?\b']
 - id: proviantmistr
   cs: proviantmistr
   kategorie: zold
@@ -3203,7 +3194,7 @@ hesla:
 - id: sance
   cs: šance
   kategorie: opevneni
-  hledat: [šanc]
+  hledat: ['\bšanc(e|i|í|ím|emi|ích)\b']
   pozn: Polní opevnění z hlíny a proutí – val s příkopem, chránící děla a obléhatele.
 - id: sancir
   cs: šancíř
@@ -3380,7 +3371,7 @@ hesla:
 - id: soud
   cs: soud
   kategorie: pravo
-  hledat: [\bsoud]
+  hledat: ['\bsoud(u|em|y|ů|ům|ech)?\b']
   pozn: Vojenský soud pluku pod rychtářem (Schultheiß); „hrdelní soud“ (peinliches Gericht) soudil zločiny trestané na hrdle.
 - id: soudek
   cs: soudek
@@ -3439,6 +3430,7 @@ hesla:
   cs: správce kořisti
   kategorie: sluzba
   hledat: [správc\w* kořist]
+  nepouzivat: [mistr kořisti, kořistní mistr]
   pozn: Spravuje a rozděluje ukořistěné věci.
 - id: spravce-sypky
   cs: správce sýpky
@@ -3535,6 +3527,7 @@ hesla:
   pozn: Strana u soudu (žalobce nebo obžalovaný).
 - id: straz
   cs: stráž
+  hledat: ['\bstráž(e|i|í|emi|ích|ím)?\b']
   kategorie: sluzba
   pozn: Wacht – strážní služba i stráž jako oddíl; srov. stálá stráž (Schildwacht) a obchůzka (Scharwacht).
 - id: strazce-prachu
@@ -3964,7 +3957,7 @@ hesla:
   cs: válečný plukovník
   kategorie: velitele
   hledat: [\bválečn\w* plukovní\w*]
-  pozn: U Wintzenbergera obecně zkušený vojenský velitel (autor rad, předkové adresáta), ne úřad nejvyššího polního hejtmana.
+  pozn: Nepoužívá se – Kriegs Oberster se od 2026-12-03 překládá „nejvyšší polní hejtman“ (i Wintzenberger 002r, 027r).
 - id: valecny-rad
   cs: válečný řád
   kategorie: pravo
@@ -4421,7 +4414,7 @@ hesla:
 - id: zbroj
   cs: zbroj
   kategorie: zbrane
-  hledat: [zbroj\b, zbroje, zbrojí, brněn]
+  hledat: ['\bzbroj(e|í|i)?\b', brněn]
   pozn: Harnisch – brnění, zbroj. „Kriegsrüstung“ ve smyslu válečných příprav a výzbroje (např. „Von allerhand Kriegßrüstung“) překládej „výzbroj“.
 - id: zbrojmistr
   cs: zbrojmistr
@@ -4535,7 +4528,7 @@ hesla:
 - id: zold
   cs: žold
   kategorie: zold
-  hledat: [žold, \bžold\w*]
+  hledat: ['\bžold(u|em|y|ů|ům|ech)?\b']
   pozn: Sold – měsíční plat žoldnéře; měsíc se počítal na 30 dní. Jednoduchý žold pěšáka činil 4 zlaté.
 - id: zopyros
   cs: Zópyros

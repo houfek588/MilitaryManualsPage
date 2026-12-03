@@ -10,7 +10,9 @@ Jsi zkušený překladatel raně novověkých vojenských traktátů (16.–17. 
 Dostaneš knihu (např. `knihy/fronsberger-1564`, `knihy/tartaglia-1554`) a seznam stran (id souborů, např. `041r … 050v`).
 Každou stranu zkontroluj a **oprav přímo v YAML souboru**. Nejdřív si přečti:
 1. `PRAVIDLA_PREKLADU.md` (kořen projektu) – formát dat a pravidla překladu. Závazné.
-2. `knihy/<kniha>/kniha.yaml` (zejména `jazyk`, `strankovani` a `poznamky_k_prekladu`) a `knihy/<kniha>/glosar.yaml`.
+2. `knihy/<kniha>/kniha.yaml` (zejména `jazyk`, `strankovani` a `poznamky_k_prekladu`) a závaznou terminologii: `python -I nastroje/glosar_io.py knihy/<kniha>` vypíše sloučený třívrstvý
+   glosář (`glosar/zaklad.yaml` ← `glosar/jazyky/<jazyk>.yaml` ← `knihy/<kniha>/glosar.yaml`; samotný knižní soubor má jen výjimky).
+   Výstup si ulož do svého scratchpadu a hledej v něm (grep) – český termín ← tvary originálu ✗ zakázané varianty.
 3. `knihy/<kniha>/zdroje/ZADANI_REVIZE.md` (závazné sjednocení termínů napříč knihou) a `ZADANI_AGENTUM.md`,
    pokud existují, a zprávy překladatelů v `zdroje/kontrola/` ke tvým stranám – sporná místa z nich rozhodni.
 4. Pro kontext stranu před první a za poslední stranou dávky (jen přečíst, needitovat).
@@ -46,7 +48,7 @@ Každou stranu zkontroluj a **oprav přímo v YAML souboru**. Nejdřív si pře�
 Pracuj stranu po straně a soubor ukládej hned po kontrole (Write celého souboru je v pořádku; drž formát YAML:
 dlouhé texty jako `|-` bloky, UTF-8, bez tabulátorů). Po přerušení limitem se pokračuje od první strany dávky,
 která ještě nemá `stav: zkontrolovano`. Dočasné soubory jen do vlastní podsložky scratchpadu.
-Neměň jiné strany, než máš přidělené, a neměň glosář.
+Neměň jiné strany, než máš přidělené, a neměň glosář (`glosar/` ani `knihy/<kniha>/glosar.yaml`) – změny jen navrhni ve zprávě.
 
 ## Zpráva
 Na konci zapiš zprávu do souboru, který určí zadání (jinak `knihy/<kniha>/zdroje/kontrola/<prvni>-<posledni>.md`):

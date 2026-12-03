@@ -2,29 +2,9 @@
 # Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/<jazyk>.yaml.
 
 hesla:
-- id: basta
-  tvary: [Pastheien, Pastei]
-- id: falkonet
-  tvary: [Falckanet, Falkonet, Falckonet, Falckonnet, Falckanetlin]
 - id: kocka
   tvary: [Katze]
-- id: losament
-  tvary: [Quartier]
-- id: nejvyssi-polni-hejtman
-  tvary: [Oberst Hauptman]
-- id: polovicni-kartouna
-  tvary: [Halbe Cartaunen]
-- id: polovicni-kulverina
-  tvary: [halbe Schlange, halb Schlangen]
-- id: sik
-  tvary: [Zugordnung]
-- id: sikovatel
-  tvary: [Weibel]
 - id: stav
   tvary: [standt]
-- id: tezka-kulverina
-  tvary: [Notschlange, Notschlang, Notschlangen]
-- id: vodni-prikop
-  tvary: [Wassergraben]
 - id: zapalny-prach
   tvary: [Zündpulver, Zündtpuluer]
