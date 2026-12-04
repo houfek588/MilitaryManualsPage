@@ -1,0 +1,43 @@
+id: 251r
+list: '251'
+strana: recto
+sken: 500
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    bandes marchent.
+  cs: |-
+    roty {bandes} táhnou.
+- typ: odstavec
+  de: |-
+    Quiconque ranconne son oste ou autre, n'estant prisonnier de bonne guerre: & encores lors qu'il sera prins iustement, que la rancon n'excede point les chapitres qui auront esté faicts entre les chefs des deux osts, si tant est qu'ils en ayent faict: & en cas que non, il fauldra que ce soit le plus gratieusement qu'il sera possible: car le mesme nous pend a lœil.
+  cs: |-
+    Kdo vymáhá výkupné od svého hostitele nebo od kohokoli jiného, kdo není zajatcem podle řádného válečného práva.[^1] A i když bude zajat právem, ať výkupné nepřesáhne články, které byly sjednány mezi veliteli obou vojsk, pokud nějaké sjednali; a pokud ne, musí být tak mírné, jak jen to bude možné, neboť totéž hrozí i nám.
+- typ: odstavec
+  de: |-
+    Quiconque entre dedans un camp, ou dedans une place de guerre par autre part, que les portes que l'on a accoustumé d'entrer & sortir: car d'entrer ou sortir par dessus les murs, ou par dessus le rampar, est crime capital.
+  cs: |-
+    Kdo vstoupí do ležení {camp} nebo do opevněného místa jinudy než branami, jimiž se obvykle vchází a vychází: vstoupit nebo vyjít přes hradby nebo přes val {rampar} je totiž hrdelní zločin.[^2]
+- typ: odstavec
+  de: |-
+    Quiconque differe a soy retirer des incontinent que les trompettes de son party sonneront la retraicte, soit ce en sortie de uille, en escarmouche, ou en autre combat.
+  cs: |-
+    Kdo otálí s ústupem, jakmile trubači {trompettes} jeho strany zatroubí k ústupu, ať při výpadu z města, v šarvátce, nebo v jiném boji.
+- typ: odstavec
+  de: |-
+    Quiconque parle hault, & meine bruit ce temps pendant qu'il est en bataille, ou ailleurs qu'il faille garder silence, sinon que ce soyent les chefs & officiers.
+  cs: |-
+    Kdo mluví nahlas a dělá hluk v době, kdy stojí v bitevním šiku nebo jinde, kde je třeba zachovat ticho, vyjma velitelů a úředníků.
+- typ: odstavec
+  de: |-
+    Quiconque passera un seul iour sans soy estre exercité une partie d'iceluy aux armes qu'il porte, sinon qu'il soit embesongné ailleurs pour le seruice du Roy.
+  cs: |-
+    Kdo stráví jediný den, aniž by se po část toho dne cvičil ve zbraních, které nosí, leda by byl zaměstnán jinde v královské službě.
+poznamky:
+- n: 1
+  text: Fr. „prisonnier de bonne guerre“ – zajatec zajatý v řádném boji s nepřítelem, od něhož se podle válečného obyčeje smělo žádat výkupné; „oste“ (hôte) je hostitel, u něhož je voják ubytován.
+- n: 2
+  text: Zákaz odpovídá římskému vojenskému právu, podle něhož se přelezení valu nebo vstup do ležení přes hradbu trestal smrtí (srov. Digesta 49,16,3,17).

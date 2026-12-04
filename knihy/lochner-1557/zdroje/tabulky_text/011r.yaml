@@ -1,0 +1,39 @@
+id: 011r
+list: '[11] r'
+strana: recto
+sken: 25
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Haben.
+    Auß solchen knechten ein geuierdte schlachtordnung geschlossen / kommen inn ein gliedt.
+    Vnd in die flügel.
+  cs: |-
+    Mají.
+    Sestaví-li se z tolika knechtů čtvercový šik, přijde do jedné řady [uvedený počet knechtů].
+    A do křídel [zbude uvedený počet].
+- typ: tabulka
+  de:
+  - [Fendlein, Knecht, Knecht, Knecht]
+  - ['244', '97600', '312', '256']
+  - ['245', '98000', '313', '31']
+  - ['246', '98400', '313', '431']
+  - ['247', '98800', '314', '204']
+  - ['248', '99200', '314', '604']
+  - ['249', '99600', '315', '375']
+  - ['250', '100000', '316', '144']
+  cs:
+  - [Praporce, Knechti, 'Knechti [v jedné řadě]', 'Knechti [do křídel]']
+  - ['244', '97600', '312', '256']
+  - ['245', '98000', '313', '31']
+  - ['246', '98400', '313', '431']
+  - ['247', '98800', '314', '204']
+  - ['248', '99200', '314', '604']
+  - ['249', '99600', '315', '375']
+  - ['250', '100000', '316', '144']
+- typ: nadpis
+  uroven: 2
+  de: Ende des ersten Buchs.
+  cs: Konec první knihy.

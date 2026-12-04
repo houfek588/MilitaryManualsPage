@@ -1,0 +1,41 @@
+# Knižní specifika a přepisy glosáře pro lochner-1557 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/de.yaml.
+
+hesla:
+# --- Významy, které platí jen v této knize
+- id: vojevudce
+  tvary: [Feldtherr, Feldtherren, Feldherr, feldhern, Veldtherrn, Veldtherr]
+  pozn: Feldherr – u Lochnera velitel celého vojska v poli (vojevůdce).
+- id: valecny-pan
+  vynechat: true
+- id: odmocnina
+  tvary: [außzug des Quadraten, Quadraten, Quadrat]
+  pozn: „Außzug des Quadraten“ (vytažení čtverce) – celá část druhé odmocniny z počtu knechtů dává počet mužů v jedné řadě čtvercového šiku; zbytek jde do křídel.
+- id: kvadrant
+  vynechat: true
+
+# --- Doplněné tvary
+- id: pisar
+  tvary: [Feldtschreyber, Feldtschreybern, Feldschreiber]
+- id: velitele
+  tvary: [Beuelchhaber, Beuelchhabern, beuelch haber]
+- id: hejtman
+  tvary: [Haublewten, Haublewt]
+- id: rada
+  tvary: [gliedt, glied]
+- id: knecht
+  tvary: [Einfacher Knecht, Einfache Knecht]
+
+# --- Knižní hesla
+- id: sloupec-tabulky
+  cs: sloupec (tabulky)
+  kategorie: mereni
+  tvary: [feldt, veldt, feld]
+  hledat: []
+  pozn: Feld – u Lochnera sloupec tabulky (1. praporce, 2. knechti, 3. knechti v jedné řadě, 4. zbytek do křídel), nikoli pole či bojiště.
+- id: radek-tabulky
+  cs: řádek (tabulky)
+  kategorie: mereni
+  tvary: [Lini, lini]
+  hledat: []
+  pozn: Lini – řádek tabulky; „der Lini nach suchen“ = hledat po řádku napříč sloupci.

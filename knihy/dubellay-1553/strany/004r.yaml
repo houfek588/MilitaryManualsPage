@@ -1,0 +1,26 @@
+id: 004r
+list: '4'
+strana: recto
+sken: 15
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: '[Preface]'
+  cs: '[Předmluva vydavatele]'
+- typ: odstavec
+  de: |-
+    QVAND Messire Guillaume du Bellay Seigneur de Langeay, Cheualier de l'ordre, Lieutenant du Roy à Turin deceda, il laissa une tresbelle librairie, garnie d'un grand nombre de uolumes Grecs, Latins, & François, tous de bonne estoffe, qu'il auoit assemblez de toutes parts, auec une merueilleuse despense. Mais sur tous il en y auoit deux en la masse, qui luy auoyent plus cousté que le reste, & si n'auoit point enuoyé loing, ne baillé argent pour les recouurer. L'un estoit l'histoire des François, qu'il escriuoit en Latin, qui estoit desia bien aduancee, laquelle le feu Roy luy auoit commandé traduire en nostre langue. L'autre estoit le present traicté de la guerre, sur lequel plusieurs de ses seruiteurs tesmoignent l'auoir ueu besongner. Et l'un d'eulx en apporta tost apres un double à certain personnage, lequel se resentant du fruict qu'il auoit cueilly de l'amitié de ce uaillant Seigneur, & iugeant le liure estre du uray patrimoine de la noblesse Françoise qui suit les armes: pour satisfaire à la memoire de l'un, & au proufit de l'autre, a donné ce liure à l'imprimeur
+  cs: |-
+    Když zemřel pan Guillaume du Bellay, pán z Langey, rytíř řádu[^1] a královský místodržitel {Lieutenant du Roy} v Turíně,[^2] zanechal velmi krásnou knihovnu s velkým množstvím řeckých, latinských a francouzských svazků, vesměs dobré jakosti, které s podivuhodným nákladem shromáždil ze všech končin. Nade všemi však v té sbírce vynikaly dva, které ho stály víc než všechno ostatní, a přece kvůli nim nemusel nikam daleko posílat ani platit, aby je získal.[^3] Jedním byly dějiny Francouzů, které psal latinsky a které už byly značně pokročilé; zesnulý král[^4] mu poručil přeložit je do našeho jazyka. Druhým bylo toto pojednání o válce; několik jeho služebníků dosvědčuje, že ho viděli na něm pracovat. Jeden z nich brzy nato přinesl jeho opis jisté osobě. Ta byla pamětliva užitku, jaký jí vzešel z přátelství tohoto statečného pána, a soudila, že kniha náleží k pravému dědictví francouzské šlechty, jež se věnuje zbraním; i dala ji – k uctění památky prvního a k prospěchu druhé – tiskaři
+poznamky:
+- n: 1
+  text: „Cheualier de l'ordre“ – rytíř královského řádu svatého Michala, tehdy nejvyššího francouzského řádu.
+- n: 2
+  text: |-
+    Guillaume du Bellay, pán z Langey (1491–1543), diplomat a vojevůdce Františka I., bratr kardinála Jeana du Bellay a příbuzný básníka Joachima du Bellay. Od roku 1537 byl guvernérem Turína, od 1539 královským místodržitelem v Piemontu; zemřel 9. ledna 1543 cestou do Francie v Saint-Symphorien-de-Lay. Tisk píše „Langeay“.
+- n: 3
+  text: Hříčka – obě díla ho „stála“ víc než ostatní knihy, totiž mnoho práce, ale nemusel je shánět ani kupovat, protože je sám napsal.
+- n: 4
+  text: František I. (vládl 1515–1547). Du Bellayovy latinské dějiny (Ogdoades) se zachovaly jen ve zlomcích; jeho bratr Martin du Bellay je využil ve svých Mémoires (1569).

@@ -39,6 +39,7 @@ nastroje/
   zaloz_strany.py           založení prázdných stran knihy bez pracovního překladu (převod snímek → list/strana)
   stahni_ocr_bsb.py         stažení OCR z digitale-sammlungen.de
   stahni_ocr_ia.py          stažení OCR z Internet Archive (djvu.xml) po stranách → zdroje/ocr_ia/NNNN.txt
+  stahni_ocr_erara.py       stažení OCR z e-rara.ch (fulltext plain) po stranách → zdroje/ocr_erara/NNNN.txt + ids.tsv
   dta_strany.py             rozdělení přepisu Deutsches Textarchiv (TEI) po stranách → zdroje/dta/NNNN.txt
   vyrez_drevorezy.py        výřez dřevořezů ze skenu přes IIIF (bloky obrazek se souborem drevorez-*.jpg)
   optimalizuj_obrazky.py    bezpečná optimalizace obrázků v knihy/*/obrazky/ (--zkouska pro náhled úspory)
@@ -97,7 +98,13 @@ německý převod Tartaglii: dělostřelectvo, opevňování a Turín, šiky; sk
 paralelní místa v `tartaglia-1554`)
 a `cornazzano-1520` (Antonio Cornazzano, De re militari, Florencie 1520 – italská báseň v tercínách, originál po
 tercínách, překlad prózou; sken Biblioteca Nazionale Centrale di Roma v Internet Archive bub_gb_4ZoqHCi4uhkC,
-chybějící listy podle druhého exempláře a přetisku 1536 – pole `sken_jinde`).
+chybějící listy podle druhého exempláře a přetisku 1536 – pole `sken_jinde`)
+a `lochner-1557` (Zacharias Lochner, Zwey Büchlein der gerechneten Schlachtordnung, Norimberk 1557 – tabulky
+čtvercových šiků pro 1–250 praporců a 100–100 000 mužů; sken BSB bsb00032540; tabulky jako výřezy skenu s popisem,
+odchylky tisku od výpočtu uvedeny v popisu)
+a `dubellay-1553` (Guillaume du Bellay [připsáno; autorem je patrně Raymond de Fourquevaux], Instructions sur le
+faict de la guerre, Paříž 1553 – **francouzský originál**, `jazyk: fr`; sken ETH-Bibliothek Zürich na e-rara 10007720,
+id stran e-rara nejsou souvislá – `sken.id_skoky`; foliace přeskakuje listy 85–88).
 
 ## Web
 - čtení po **kapitolách** (`#/kap/<id>`) i po **stranách tisku** (`#/strana/018r`), šipky ← → listují,

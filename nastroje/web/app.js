@@ -10,7 +10,8 @@ const normIt = s => { const x = String(s || '').toLowerCase().replace(/ſ/g,'s')
 const normObecna = s => String(s || '').toLowerCase().replace(/ſ/g,'s').replace(/ß/g,'ss').replace(/œ/g,'oe').replace(/æ/g,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]/g,'');
 // raně novověká angličtina (jazyk: en): vv/w, u/v, i/j/y, ck/k, z/s, zdvojená písmena, koncové e – jako norm_en v build.py
 const normEn = s => { const x = String(s || '').toLowerCase().replace(/ſ/g,'s').replace(/vv/g,'w').replace(/[^a-z]/g,'').replace(/v/g,'u').replace(/j/g,'i').replace(/y/g,'i').replace(/ck/g,'k').replace(/z/g,'s').replace(/(.)\1+/g,'$1'); return x.length > 3 && x.endsWith('e') ? x.slice(0, -1) : x; };
-const vyberNorm = jaz => jaz === 'de' ? normNem : jaz === 'it' ? normIt : jaz === 'en' ? normEn : normObecna;
+const normFr = s => String(s || '').toLowerCase().replace(/ſ/g,'s').replace(/ß/g,'ss').replace(/œ/g,'oe').replace(/æ/g,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]/g,'').replace(/v/g,'u').replace(/[jy]/g,'i').replace(/(.)\1+/g,'$1');
+const vyberNorm = jaz => jaz === 'de' ? normNem : jaz === 'it' ? normIt : jaz === 'en' ? normEn : jaz === 'fr' ? normFr : normObecna;
 // bezDiakritiky, plain a najdiPozici jsou ve společném jádru (jadro.js) – sdílí je čtečka, Knihovna i Hledání
 const {bezDiakritiky, plain, najdiPozici} = typeof window !== 'undefined' && window.JADRO ? window.JADRO : require('./jadro.js');
 
@@ -71,7 +72,7 @@ function castiProRozsah(casti, od, doo) {
 }
 
 if (typeof module !== 'undefined' && module.exports && typeof document === 'undefined') {
-  module.exports = {normNem, normIt, normEn, normObecna, vyberNorm, bezDiakritiky, plain, vytvorNajdiHeslo, potomciOddilu, slucTiskoveRozsahy, najdiPozici, vypoctiPoziciBubliny, castiProRozsah};
+  module.exports = {normNem, normIt, normEn, normFr, normObecna, vyberNorm, bezDiakritiky, plain, vytvorNajdiHeslo, potomciOddilu, slucTiskoveRozsahy, najdiPozici, vypoctiPoziciBubliny, castiProRozsah};
   return;
 }
 
@@ -141,7 +142,12 @@ const strop = (s, n) => s.length > n ? s.slice(0, n - 1) + '…' : s;
 // označení strany: foliace (fol. XII r) nebo stránkování (str. 12) podle kniha.yaml → strankovani
 const folio = p => !p.list ? p.id : (/^([IVXLC]+|\d+)$/.test(p.list) && M.strankovani !== 'strany') ? `fol. ${p.list} ${p.strana === 'verso' ? 'v' : 'r'}` : /^\d+$/.test(p.list) ? `str. ${p.list}` : p.list;
 const folioDlouze = p => !p.list ? p.id : (/^([IVXLC]+|\d+)$/.test(p.list) && M.strankovani !== 'strany') ? `list ${p.list}, ${p.strana === 'verso' ? 'rub (verso)' : 'líc (recto)'}` : /^\d+$/.test(p.list) ? `strana ${p.list}` : p.list;
-const eraraId = p => (M.sken.zaklad_id || 0) + Number(p.sken);
+// id strany e-rara = základ + číslo skenu; `sken.id_skoky` ({sken: nový základ}) pro digitalizace, kde id stran nejsou souvislá
+const eraraId = p => {
+  let z = M.sken.zaklad_id || 0;
+  for (const [k, v] of Object.entries(M.sken.id_skoky || {}).sort((a, b) => a[0] - b[0])) if (Number(p.sken) >= Number(k)) z = v;
+  return z + Number(p.sken);
+};
 // strana s polem sken_jinde (chybí v hlavním skenu) ukazuje sken jiného exempláře nebo vydání
 const skenPopis = p => p.sj ? esc(p.sj.popis) : `sken č. ${p.sken}`;
 const skenUrl = p => p.sj ? p.sj.strana : M.sken.url_strana.replace('{sken}', p.sken).replace('{erara_id}', eraraId(p));

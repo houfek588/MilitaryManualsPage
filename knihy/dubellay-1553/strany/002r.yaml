@@ -1,0 +1,37 @@
+id: 002r
+list: '2'
+strana: recto
+sken: 11
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: S'ENSVYVENT LES CHApitres de ce present traicté, contenant trois liures.
+  cs: Následují kapitoly tohoto pojednání, které obsahuje tři knihy.[^1]
+- typ: nadpis
+  uroven: 2
+  de: Ceulx du premier liure.
+  cs: Kapitoly první knihy.
+- typ: seznam
+  de:
+  - COMMENT le Roy deuroit faire ses guerres a tout la force de ses subiects. Chapitre I.
+  - Du nombre de gens qui pourroit estre leué en France, pour nous defendre contre noz uoisins. Chap. II.
+  - 'Comment c''est qu''il fauldroit leuer ces gens, & les enroller: & des qualitez requises communement en un nouueau soldart. Chap. III.'
+  - Comment c'est qu'ils deuroyent estre armez, & embastonnez selon la facon des anciens & des modernes. Chap. IIII.
+  - La maniere de distribuer un bon nombre de gens par bandes, & consequemment plusieurs bandes en un nombre principal. Chap. V.
+  - Comment il fault exerciter premierement ces nouueaux soldars en diuers exercices, & en apres les bandes, auant que les assembler. Chap. VI.
+  - Pour ranger une bande a part en bataille, & l'ordre qu'elle doit garder en allant par pais, &
+  cs:
+  - Jak by měl král vést své války silou vlastních poddaných. Kapitola I.
+  - O počtu lidí, který by bylo možno odvést ve Francii, abychom se ubránili proti svým sousedům. Kapitola II.
+  - Jak by se měli tito lidé odvádět a zapisovat a o vlastnostech, které se obecně žádají od nového vojáka. Kapitola III.
+  - Jak by měli být opatřeni zbrojí a zbraněmi[^2] podle způsobu starých i nových. Kapitola IV.
+  - Jak rozdělit větší počet mužů do rot {bandes} a dále několik rot do jednoho hlavního útvaru. Kapitola V.
+  - Jak je třeba nejprve cvičit tyto nové vojáky v rozličných cvičeních a potom roty, dříve než se shromáždí dohromady. Kapitola VI.
+  - Jak seřadit jednotlivou rotu k bitvě, jaký pořádek má zachovávat na pochodu krajinou a
+poznamky:
+- n: 1
+  text: Obsah uvádí jen názvy kapitol bez odkazů na listy. Jejich znění se místy liší od nadpisů v textu knihy; překlad se drží nadpisů v textu a odchylky originálu (jiné sloveso, „general“ místo „lieutenant“ apod.) překládá.
+- n: 2
+  text: V originále „armez, & embastonnez“ – „armé“ se týká obranné zbroje, „embastonné“ (od „baston“, hůl, ruční zbraň) útočných zbraní (píka, halapartna, meč, arkebuza).

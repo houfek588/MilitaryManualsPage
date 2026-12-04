@@ -1,0 +1,66 @@
+id: dubellay-1553
+nazev: Poučení o vedení války
+nazev_orig: Instructions sur le faict de la guerre
+podtitul: extraictes des liures de Polybe, Frontin, Vegece, Cornazan, Machiauelle, & plusieurs autres bons autheurs
+autor: Guillaume du Bellay, pán z Langey (připisováno; dnes se za autora považuje Raymond de Fourquevaux)
+autor_razeni: 'Du Bellay, Guillaume'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 1491–1543
+vydani: Paříž, Michel de Vascosan, 1553
+rok: 1553
+katalog: 'e-rara DOI 10.3931/e-rara-30978'
+rozsah: '[1], 292 listů (foliace přeskakuje listy 85–88), 8°'
+jazyk: fr
+jazyk_orig: střední francouzština
+popis: >-
+  Francouzská příručka válečného umění vydaná anonymně roku 1548 a připsaná Guillaumu du Bellay, pánu z Langey,
+  místodržiteli v Turíně: podle Polybia, Frontina, Vegetia, Cornazzana a Machiavelliho radí, jak by francouzský
+  král měl postavit vlastní pěchotu z poddaných po vzoru římských legií. Tři knihy: odvod, výzbroj, organizace
+  a výcvik; pochod, ležení a šiky; bitva, obléhání a válečné lsti.
+prekladatel: Přepis z OCR a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Tisk je foliován od listu 2 (titulní list = [1] r, sken 9); obsah 2 r – 3 v, předmluva vydavatele 4 r,
+  Proeme 5 r – 11 v, kniha I 12 r – 113 r, kniha II 113 r – 203 r, kniha III 203 v – 292 v. Foliace přeskakuje
+  čísla 85–88 (po listu 84 následuje list 89, text navazuje) a list 200 je chybně označen 100. Rozkládací obrazec
+  šiku na dvojstraně 82 v – 83 r je v digitalizaci jedním snímkem (sken 172). Prázdná strana [1] v (sken 10, razítko)
+  a předsádky se vynechávají. Nadpisy v hranatých závorkách (předmluva vydavatele na 4 r, první kniha na 12 r) doplnil editor – v tisku nejsou.
+zdroj_textu: 'Francouzský text je přepsán podle digitalizace ETH-Bibliothek Zürich (Rar 7952, e-rara.ch) z OCR s opravenými chybami podle skenu;'
+
+sken:
+  instituce: ETH-Bibliothek Zürich
+  kratce: ETH / e-rara
+  portal: e-rara.ch
+  signatura: Rar 7952
+  doi: https://doi.org/10.3931/e-rara-30978
+  zaklad_id: 10007720
+  id_skoky: {4: 10007721, 146: 10007723}   # id stran e-rara nejsou souvislá (viz zdroje/ocr_erara/ids.tsv)
+  url_dilo: https://www.e-rara.ch/zut/content/titleinfo/10007720
+  url_strana: https://www.e-rara.ch/zut/content/zoom/{erara_id}
+  url_obrazek: https://www.e-rara.ch/i3f/v20/{erara_id}/full/{sirka},/0/default.jpg
+  licence: 'Volné dílo (Public Domain Mark); digitalizace: ETH-Bibliothek Zürich / e-rara.ch'
+  paticka: 'Sken: ETH-Bibliothek Zürich / e-rara.ch (Public Domain)'
+  poznamka: 'List N r = sken 2N + 7 (do listu 82 r); 82 v a 83 r = sken 172; 83 v – 84 v = sken 173–175; od listu 89: N r = sken 2N − 2, N v = sken 2N − 1.'
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  ZDROJ ORIGINÁLU: OCR e-rara (zdroje/ocr_erara/NNNN.txt, NNNN = sken) – antikva a kurziva, poměrně dobré, ale
+  s chybami (u/n, c/e, ſ, slitá slova, marginálie a živá záhlaví vmíchaná do textu); každou stranu porovnej se
+  skenem. Zachovej pravopis tisku (u/v a i/j podle tisku: liures, ueulent, iusques; faict, souldars, &), apostrofy
+  a akcenty podle tisku, rozepiš zkratky (q̃ → que, cõ → con, ẽ → en, ꝑ → per). Vynech živé záhlaví (PREMIER LIVRE
+  DE LA / DISCIPLINE MILITAIRE), číslo listu, signatury (B iiij) a kustody. Marginálie (glosy na okraji), pokud
+  jsou, přidej jako poznámku překladatele s překladem.
+
+  STRUKTURA NADPISŮ: uroven 1 = titul, obsah, předmluva vydavatele („Quand messire Guillaume de Bellay …“),
+  Proeme de l'autheur, Le premier / second / tiers liure; uroven 2 = kapitoly („… Chap. I.“ – nadpis kapitoly je
+  věta, „Chap. I.“ k němu patří), uroven 3 = drobné nadpisy uvnitř kapitol.
+
+  TERMINOLOGIE (výchozí; glosář glosar/jazyky/fr.yaml): capitaine = hejtman (velitel roty / praporce; kapitán
+  jen u Římanů a cizích vojsk podle smyslu), colonnel = plukovník, lieutenant = poručík, enseigne = prapor
+  (praporec jako útvar, porte-enseigne = praporečník), sergent = šikovatel, capporal = kaprál, dizenier = desátník, centenier =
+  setník, bande = rota, bataillon = šik, bataille = bitva (jako část vojska „hlavní voj“, řada legie „voj“), capitaine general / general = nejvyšší hejtman (u antiky vojevůdce), lieutenant general = generální místodržitel, auantgarde = předvoj,
+  arrieregarde = zadní voj, legion = legie, cohorte = kohorta, hommes d'armes / gendarmes = kyrysníci, cheuaux
+  legers = lehká jízda, harquebouziers = arkebuzíři, picquiers = pikenýři, hallebardiers = halapartníci,
+  corselet = půlzbroj, rang = řada, camp = ležení, mareschal de camp = polní maršálek, preuost = profous,
+  solde = žold, artillerie = dělostřelectvo. Římské hodnosti a útvary (hastaires, princes, triaires, velites,
+  manipule) podle glosáře. Antická jména česky v ustálené podobě (Scipio, Caesar, Hannibal, Vegetius, Frontinus).

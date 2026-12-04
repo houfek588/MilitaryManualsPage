@@ -1,0 +1,63 @@
+id: lochner-1557
+nazev: Dvě knížky vypočteného šiku
+nazev_orig: Zwey Büchlein der gerechneten Schlachtordnung
+podtitul: Allen Feldtherren, Generalobersten, Obersten, Haublewten, Fendrichen, Feldtschreybern, Feldtwebeln, Fürern vnd Beuelchhabern etc. zum besten geordnet, durch rechten quadraten außgezogen vnnd gesucht
+autor: Zacharias Lochner
+autor_razeni: 'Lochner, Zacharias'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: činný v Ingolstadtu kolem 1557, Artium magister
+vydani: Norimberk, Gabriel Hayn, 1557
+rok: 1557
+katalog: VD16 L 2245
+rozsah: '[32] listů (A–H⁴, poslední list prázdný), 4°'
+jazyk_orig: raná nová horní němčina
+popis: >-
+  Početní příručka ingolstadtského mistra svobodných umění Zachariase Lochnera, věnovaná markraběti Jiřímu Fridrichovi
+  Braniborskému: tabulky čtvercových šiků pěchoty. První knížka počítá po celých praporcích (po 400 knechtech) od 1 do
+  250 praporců, druhá po stovkách mužů od 100 do 100 000 – pro každý počet udává, kolik knechtů přijde do jedné řady
+  čtvercového šiku a kolik jich zbude do křídel.
+prekladatel: Přepis z OCR a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Tisk není foliován (jen signatury archů A–H); edice čísluje listy v hranatých závorkách [1]–[31]: titulní list =
+  [1] r (sken 5), věnování [2] r – [4] v, Zum Leser [5] r, První knížka [5] v – [11] r (tabulky od [6] v),
+  Druhá knížka [11] v – [30] v (tabulky od [12] v), Beschluß a tiráž [31] r – [31] v. Prázdné strany [1] v (sken 6,
+  jen razítko) a prázdný poslední list [32] (skeny 67–68) se vynechávají.
+zdroj_textu: 'Německý text je přepsán podle digitalizace Bayerische Staatsbibliothek München (Sc.mil. 233 p, bsb00032540) z OCR s opravenými chybami podle skenu; tabulky jsou uvedeny jako výřezy skenu s českým popisem (čísla nejsou přepsána).'
+
+sken:
+  instituce: Bayerische Staatsbibliothek München
+  kratce: BSB
+  portal: digitale-sammlungen.de
+  paticka: 'Sken: Bayerische Staatsbibliothek München (Public Domain Mark 1.0)'
+  signatura: Sc.mil. 233 p
+  id: bsb00032540
+  urn: urn:nbn:de:bvb:12-bsb00032540-6
+  url_dilo: https://www.digitale-sammlungen.de/de/view/bsb00032540
+  url_strana: https://www.digitale-sammlungen.de/de/view/bsb00032540?page={sken}
+  url_obrazek: https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032540_{sken5}/full/{sirka},/0/default.jpg
+  licence: 'Public Domain Mark 1.0 (volné dílo); digitalizace: Bayerische Staatsbibliothek München'
+  poznamka: 'List [N] r = sken 2N + 3, list [N] v = sken 2N + 4. Skeny 1–4 a 67–72 jsou desky, měřítko a prázdné strany.'
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  ZDROJ ORIGINÁLU: OCR BSB (zdroje/ocr_bsb/NNNN.txt) – fraktura, porovnej každou stranu se skenem. Zachovej
+  pravopis tisku (vnnd, Fendlein, Schlachtordenung, geuierdt, E. F. G.), rozepiš zkratky (vñ → vnnd, ꝛc. → etc.),
+  vynech signatury archů a kustody; slovo rozdělené přes hranici stran patří celé na stranu, kde končí.
+
+  STRUKTURA: uroven 1 = titul, věnování markraběti Jiřímu Fridrichovi ([2] r), Zum Leser ([5] r), Das Erste Buch
+  ([5] v), Das ander Buch ([11] v), Beschluß ([31] r); uroven 2 = „Innhalt des … Buchs“ a „Ende des ersten Buchs“.
+
+  TABULKY ([6] v – [11] r a [12] v – [30] v): čtyři sloupce Fendlein | Knecht | Knecht | Knecht = počet praporců,
+  počet knechtů, knechtů v jedné řadě čtvercového šiku (celá část druhé odmocniny), zbytek do křídel. Každá strana
+  tabulky = blok `obrazek` (výřez celé sazby, obrazky/tabulka-<sken>.jpg) s českým popisem: rozsah počtů na straně,
+  na první straně každé knihy význam sloupců a překlad textu vsazeného do tabulky, odchylky tisku od výpočtu.
+  Čísla se nepřepisují (volba autora projektu); dřívější ověřený textový přepis tabulek je archivován
+  v zdroje/tabulky_text/.
+
+  TERMINOLOGIE: Fendlein = praporec, Knecht = knecht, Schlachtordnung = šik, geuierdte Schlachtordnung = čtvercový
+  šik, Glied = řada, Flügel = křídlo, Feldherr = vojevůdce, Generaloberster = nejvyšší polní hejtman, Oberster =
+  plukovník, Hauptman = hejtman, Fendrich = praporečník, Feldschreiber = polní písař, Feldweibel = šikovatel,
+  Fürer = vůdce, Beuelchhaber = velitel, Hackenschützen = střelci z hákovnic (nikdy „hákovníci“),
+  Doppelsöldner = dvojžoldnéř, Einfache Knecht = prostí knechti, Quadrat = čtverec (výpočet „außzug des Quadraten“
+  = druhá odmocnina), Lini = řádek (tabulky), Feld = sloupec (tabulky), E. F. G. = Vaše knížecí Milost.

@@ -230,6 +230,19 @@ def norm_en(s):
 KONCOVKY_EN = ('s', 'es')   # množné číslo a přivlastňovací tvar (ranckes, Pikes, harkabuzers)
 
 
+def norm_fr(s):
+    """Francouzština 16. století → klíč glosáře (bez diakritiky, u/v, i/j/y, zdvojená písmena jednoduše);
+    stejné pravidlo jako normFr v app.js. Množné -s/-x doplní KONCOVKY_FR."""
+    s = str(s or '').lower().replace('ſ', 's').replace('ß', 'ss').replace('œ', 'oe').replace('æ', 'ae')
+    s = unicodedata.normalize('NFD', s)
+    s = ''.join(ch for ch in s if not unicodedata.combining(ch))
+    s = re.sub(r'[^a-z]', '', s).replace('v', 'u').replace('j', 'i').replace('y', 'i')
+    return re.sub(r'(.)\1+', r'\1', s)
+
+
+KONCOVKY_FR = ('s', 'x')   # množné číslo (soldats, cheuaux → vypsat zvlášť)
+
+
 def norm_obecna(s):
     """Obecná normalizace pro další jazyky (FR, LA, ES, NL, EN…); stejná jako normObecna v app.js."""
     s = str(s or '').lower().replace('ſ', 's').replace('ß', 'ss').replace('œ', 'oe').replace('æ', 'ae')
@@ -242,7 +255,7 @@ def norm_obecna(s):
 JAZYKY = {
     'de': dict(nazev='Němčina', orig='Německý originál', titul='Titelblatt', norm=norm_de, koncovky=KONCOVKY),
     'it': dict(nazev='Italština', orig='Italský originál', titul='Frontespizio', norm=norm_it, koncovky=()),
-    'fr': dict(nazev='Francouzština', orig='Francouzský originál', titul='Page de titre', norm=norm_obecna, koncovky=()),
+    'fr': dict(nazev='Francouzština', orig='Francouzský originál', titul='Page de titre', norm=norm_fr, koncovky=KONCOVKY_FR),
     'la': dict(nazev='Latina', orig='Latinský originál', titul='Titulus', norm=norm_obecna, koncovky=()),
     'es': dict(nazev='Španělština', orig='Španělský originál', titul='Portada', norm=norm_obecna, koncovky=()),
     'nl': dict(nazev='Nizozemština', orig='Nizozemský originál', titul='Titelblad', norm=norm_obecna, koncovky=()),

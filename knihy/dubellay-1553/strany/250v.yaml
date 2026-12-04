@@ -1,0 +1,43 @@
+id: 250v
+list: '250'
+strana: verso
+sken: 499
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    d'autres armes que de son espee, s'il n'est chef, ou ayant office en l'ost.
+  cs: |-
+    jinými zbraněmi než svým mečem, není-li velitelem nebo nemá-li ve vojsku nějaký úřad.
+- typ: odstavec
+  de: |-
+    Quiconque s'essayera uenger quelque iniure, iacoit qu'il l'ait receue sur l'heure, ou de plus longue main par aucune autre uoye que du droit. Il n'est pas dict aussi qu'il ne puisse demander le combat corps a corps, si tant est que le different ne se puisse desmesler en autre sorte, qui est un poinct reserué a la congnoissance du general.
+  cs: |-
+    Kdo se pokusí pomstít nějakou urážku, ať ji utrpěl právě teď, nebo už dávno, jinou cestou než cestou práva. Tím ovšem není řečeno, že by nemohl žádat souboj muže proti muži, jestliže se spor nedá urovnat jinak; o tom však přísluší rozhodnout nejvyššímu hejtmanovi {general}.
+- typ: odstavec
+  de: |-
+    Quiconque ruera coup contre son aduersaire, ayant querelle a luy pour chaulde colle ou autrement, si un tiers crie hola, en intention de les despartir: sinon que deux homes eussent bataille en camp cloz: car alors n'y a home si hardy qui osast auoir crié ce mot, si ce n'est le general.
+  cs: |-
+    Kdo udeří na svého protivníka, s nímž se pře v prudkém hněvu nebo jinak, když třetí zvolá „dost!“ s úmyslem je rozdělit – leda by dva muži bojovali na uzavřeném kolbišti;[^1] tehdy totiž není nikdo tak smělý, aby se odvážil to slovo zvolat, leda nejvyšší hejtman.
+- typ: odstavec
+  de: |-
+    Quiconque en emporte l'argent du ieu qu'un autre aura gaigné loyaument, ou bien qui prend sa derniere main, autrement que du bon gré de celluy qui aura gaigné. Tant y a que pour bien faire, & pour obuier a plusieurs inconueniens, il fauldroit defendre les ieux de tout en tout.
+  cs: |-
+    Kdo odnese peníze ze hry, které jiný poctivě vyhrál, nebo kdo si vezme zpět svůj poslední vklad[^2] bez dobré vůle toho, kdo vyhrál. Nejlepší by ovšem bylo, aby se předešlo mnoha nesnázím, hry úplně zakázat.
+- typ: odstavec
+  de: |-
+    Quiconque faict piperie ou faulx ieux en quelque sorte que ce soit, par laquelle quelqu'un soit trompé.
+  cs: |-
+    Kdo při hře podvádí nebo hraje falešně jakýmkoli způsobem, jímž je někdo oklamán.
+- typ: odstavec
+  de: |-
+    Quiconque s'aduancera d'aller deuant les batailles, soit ce pour arriuer le premier au logis, ou pour autre fin, ou qui s'escarte ca & la tandiz que les
+  cs: |-
+    Kdo se opováží jít napřed před voji {batailles}, ať proto, aby dorazil první do nocležiště, nebo z jiného důvodu, nebo kdo se toulá sem a tam, zatímco
+poznamky:
+- n: 1
+  text: Fr. „camp cloz“ – ohrazené kolbiště soudního nebo čestného souboje povoleného panovníkem či velitelem; zde boj směl zastavit jen ten, kdo souboj povolil.
+- n: 2
+  text: Fr. „sa derniere main“ – nejspíš poslední sázka (vklad) ve hře; smysl je, že prohrávající si nesmí vzít zpět vsazené peníze bez svolení vítěze.

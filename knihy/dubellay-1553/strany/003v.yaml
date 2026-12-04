@@ -1,0 +1,35 @@
+id: 003v
+list: '3'
+strana: verso
+sken: 14
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - 'ennemis, auec certaines ruses pour eschapper de leur danger quand on y est tombé: & autres ruses pour auoir l''aduantage sur eulx. Chap. VI.'
+  - 'La maniere pour loger ces quatre legions en camp: & des guets, auec quelques autres poincts concernans la susdicte mode de loger en camp, & tandiz que l''on l''assiet. Chap. VII.'
+  cs:
+  - nepřátel; s některými lstmi, jak uniknout z nebezpečí, do něhož se člověk dostal, a jinými lstmi, jak nad nimi získat převahu. Kapitola VI.
+  - Způsob, jak utábořit tyto čtyři legie {legions} v ležení {camp}, o strážích {guets} a o několika dalších bodech týkajících se zmíněného způsobu táboření i doby, kdy se ležení zakládá. Kapitola VII.
+- typ: nadpis
+  uroven: 2
+  de: LES CHAPITRES DV TIERS LIVRE.
+  cs: Kapitoly třetí knihy.
+- typ: seznam
+  de:
+  - COMMENT le general se peult aider de plusieurs cautelles en demenant le mestier de la guerre. Chapitre. I.
+  - L'ordre que le general doit garder pour conquerir une uille. Chap. II.
+  - 'Comment il fault que les soldars se gouuernent selon les loix militaires: & des loix principales, ensemble la forme de iuger un criminel. Chap. III.'
+  - 'Comment plusieurs crimes ont esté puniz aigrement le temps passé: & qu''il est necessaire qu''un general soit un peu cruel, s''il ueult iouir de ses soldars, & en estre bien obey. Chap. IIII.'
+  - Comment il conuient recompenser les homes apres qu'ils ont bien seruy, & finablement l'excuse de l'autheur. Chap. V.
+  cs:
+  - Jak si může nejvyšší hejtman {general} pomáhat rozličnými lstmi při provozování válečného řemesla. Kapitola I.
+  - Jakého postupu se má nejvyšší hejtman držet při dobývání města. Kapitola II.
+  - Jak se mají vojáci řídit vojenskými zákony; o hlavních zákonech a též o způsobu, jak soudit provinilce. Kapitola III.
+  - Jak byly v minulosti přísně trestány mnohé zločiny a že je nutné, aby nejvyšší hejtman byl poněkud krutý, chce-li mít ze svých vojáků užitek a být jimi dobře poslouchán. Kapitola IV.
+  - Jak je třeba odměňovat muže, kteří dobře sloužili, a nakonec omluva autora. Kapitola V.
+- typ: odstavec
+  de: Fin des chapitres.
+  cs: Konec seznamu kapitol.

@@ -1,0 +1,35 @@
+id: 113r
+list: '113'
+strana: recto
+sken: 224
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    trompette pour commencer le combat, ou au contraire: car il est tresdifficile que les trompettes signifient tant de choses auec un mesme instrument. Veu aussi que la sonnerie d'une retraicte approche quelque peu a celle de sonner a l'estandart, de sorte qu'alors que lon est troublé, & comme hors de soy mesme il y a beaucoup d'affaire, a scauoir discerner laquelle des deux choses est ce que le trompette sonne.
+  cs: |-
+    trubka k zahájení boje, nebo naopak. Je totiž velmi obtížné, aby trubky jedním a týmž nástrojem ohlašovaly tolik věcí. Navíc se troubení k ústupu trochu podobá troubení ke korouhvi,[^1] takže když je člověk zmatený a jakoby bez sebe, dá mu velkou práci rozeznat, kterou z obou věcí trubač {trompette} troubí.
+- typ: odstavec
+  de: Fin du premier liure.
+  cs: Konec první knihy.
+- typ: nadpis
+  uroven: 1
+  de: S'ensuit le second liure.
+  cs: Následuje druhá kniha
+- typ: nadpis
+  uroven: 2
+  de: 'Comment un Chef general peult ranger ses batailles en diuerses sortes a son aduantage: ensemble quelques ruses qui peuuent seruir toutes & quantesfois que lon est sur le poinct de combatre ses ennemis. Chapitre premier.'
+  cs: Jak může nejvyšší hejtman {Chef general} rozestavit své voje {batailles} různými způsoby ke své výhodě; spolu s několika lstmi, které se hodí pokaždé, když se chystá utkat s nepřáteli. Kapitola I.[^2]
+- typ: odstavec
+  de: |-
+    LA partie precedente n'a trauaillé iusques icy en autre chose, que seulement a dresser un bon nombre de gens ensemble, duquel nous nous peussions seruir la, & quand le bon uouloir du Roy seroit qu'une leuee de gens se feist en son
+  cs: |-
+    Předchozí část se až dosud nezabývala ničím jiným než tím, jak sestavit dobrý počet lidí, jichž bychom mohli použít, kde a kdy by se králi zlíbilo, aby se v jeho
+poznamky:
+- n: 1
+  text: Troubení „ke korouhvi“ (sonner à l'estendart) je signál, jímž se vojáci svolávají a shromažďují u své korouhve.
+- n: 2
+  text: |-
+    Druhá kniha pojednává o vedení vojska v poli: o šikování k bitvě, válečných lstech, pochodu a ležení. Tato kapitola volně překládá a rozvádí čtvrtou knihu Machiavelliho Umění války (Dell'arte della guerra, 1521) – šíře fronty, volba místa, slunce a vítr, lsti antických vojevůdců – a prokládá ji autorovými postřehy z francouzských válek v Itálii.

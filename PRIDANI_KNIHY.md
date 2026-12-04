@@ -90,7 +90,7 @@ Nejjednodušší je zkopírovat `kniha.yaml` z knihy s podobným číslováním 
 | `id` | stejné jako název složky |
 | `nazev`, `nazev_orig`, `podtitul` | český název (vybírá autor projektu), původní název, podtitul z titulního listu |
 | `autor`, `autor_zivot`, `vydani`, `rok`, `katalog`, `rozsah`, `jazyk_orig` | bibliografické údaje (VD16/VD17, počet listů/stran) |
-| `jazyk` | jazyk originálu: `de` (výchozí), `it`, `en` (vlastní normalizace raně novověké angličtiny `norm_en` / `normEn` s koncovkami -s/-es) nebo jiný kód z registru `JAZYKY` v `build.py` (obecná normalizace); řídí normalizaci tvarů v glosáři (`build.py` → `NORM`, `app.js` → `vyberNorm`), popisky webu a kontrolu OCR. Vlastní normalizace jazyka = doplnit ji v obou souborech, `JAZYKY` a paritní test |
+| `jazyk` | jazyk originálu: `de` (výchozí), `it`, `fr` (`norm_fr` / `normFr`: bez diakritiky, u/v, i/j/y, œ → oe, zdvojená písmena, koncovky -s/-x), `en` (vlastní normalizace raně novověké angličtiny `norm_en` / `normEn` s koncovkami -s/-es) nebo jiný kód z registru `JAZYKY` v `build.py` (obecná normalizace); řídí normalizaci tvarů v glosáři (`build.py` → `NORM`, `app.js` → `vyberNorm`), popisky webu a kontrolu OCR. Vlastní normalizace jazyka = doplnit ji v obou souborech, `JAZYKY` a paritní test |
 | `popis` | 2–3 věty o obsahu – zobrazí se v rozcestníku |
 | `prekladatel` | kdo/jak překládal |
 | `strankovani` | `folio` (tisk číslovaný po listech → „fol. XII r“, id stran `012r`) nebo `strany` (→ „str. 12“, id `012`) |
@@ -116,6 +116,10 @@ překladatel i kontrola úplnosti.
   archive.org má číslo n = sken − 1 (`sken.zaklad_id: -1` a `{erara_id}` v `url_strana`; vzor `knihy/della-valle-1528`).
   OCR archivu bývá u starých tisků špatné – agenti pak přepisují ze skenu. Nástroj `vyrez_drevorezy.py` umí jen BSB;
   u jiných zdrojů vyříznou obrázky přímo překladatelé (zadání v `ZADANI_AGENTUM.md` Della Valla).
+- **OCR z e-rara:** `python -I nastroje/stahni_ocr_erara.py knihy/<kniha> <titleinfo-id> [portál=zut]` →
+  `zdroje/ocr_erara/NNNN.txt`, `ids.tsv` (sken → id strany) a `zdroje/manifest_<id>.json`. Id stran e-rara nejsou
+  vždy souvislá: v `kniha.yaml` je `sken.zaklad_id` + `sken.id_skoky: {sken_od: id_prvni_strany − sken_od}` (výpočet
+  `erara_id` v `app.js`, vzor `knihy/dubellay-1553`). Obrázky přes IIIF `https://www.e-rara.ch/i3f/v20/<id>/…`.
 - **Přepis DTA:** stáhnout TEI XML ručně v prohlížeči (web DTA má ochranu proti robotům – neobcházet ji),
   uložit do `zdroje/` a `python -I nastroje/dta_strany.py knihy/<kniha> zdroje/<soubor>.xml` → `zdroje/dta/NNNN.txt`
   (typografické znaky se rovnou převedou: ſ→s, uͤ→ü, ꝛ→r).

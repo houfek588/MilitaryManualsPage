@@ -1,0 +1,57 @@
+id: 249r
+list: '249'
+strana: recto
+sken: 496
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    rangé en bataille.
+  cs: |-
+    stojí sešikován k bitvě.
+- typ: odstavec
+  de: |-
+    Quiconque fauldra de soy trouuer au guet, quand il luy aura esté commandé, & qui l'abandonnera.
+  cs: |-
+    Kdo se nedostaví na stráž {guet}, když mu to bylo rozkázáno, a kdo ji opustí.
+- typ: odstavec
+  de: |-
+    Quiconque reuelera le mot du guet aux ennemis, ou a autruy d'ou puisse uenir quelque mal a l'ost.
+  cs: |-
+    Kdo prozradí heslo nepřátelům nebo někomu jinému, z čehož by mohlo vojsku vzejít něco zlého.
+- typ: odstavec
+  de: |-
+    Quiconque sera trouué dormant en faisant les escoutes.
+  cs: |-
+    Kdo bude přistižen, že spí, když drží naslouchací hlídku {escoutes}.
+- typ: odstavec
+  de: |-
+    Quiconque abandonnera le lieu ou il aura esté colloqué par le sergent de bande, ou autre officier, soit ce en guet, ou en escoute, ou en autre part, sinon que celuy qui l'y aura mis, l'en oste, ou autre qui scache bien auoir ceste charge.
+  cs: |-
+    Kdo opustí místo, kam ho postavil šikovatel roty {sergent de bande} nebo jiný úředník, ať na stráži, na naslouchací hlídce, nebo jinde – leda by ho odtamtud odvolal ten, kdo ho tam postavil, nebo jiný, o kom ví, že k tomu má pravomoc.
+- typ: odstavec
+  de: |-
+    Quiconque soubs couleur d'espier, ou estant aux escoutes hors du camp, ne se trouue a l'affaire, s'il est cas que les ennemis assaillent l'ost.
+  cs: |-
+    Kdo se pod záminkou zvědování nebo proto, že drží naslouchací hlídku mimo ležení {camp}, nedostaví k boji, napadnou-li nepřátelé vojsko.
+- typ: odstavec
+  de: |-
+    Quiconque ayant charge de faire les escoutes, ou bien le guet au dehors, ou au dedans du camp, faict si mal son deuoir, que les ennemis assaillent ledict camp au despourueu, & le surprenent.
+  cs: |-
+    Kdo, maje za úkol držet naslouchací hlídku nebo stráž vně či uvnitř ležení, plní svou povinnost tak špatně, že nepřátelé řečené ležení nečekaně napadnou a překvapí.
+- typ: odstavec
+  de: |-
+    Quiconque est deputé pour defendre une bresche, ou quelque tranchee, ou aucun pas, & l'abandonne du tout en tout, combien qu'il soit forcé par les ennemis.
+  cs: |-
+    Kdo je určen k obraně průlomu, nějakého zákopu {tranchee} nebo průsmyku a zcela je opustí, i kdyby na něj nepřátelé doléhali.[^1]
+- typ: odstavec
+  de: |-
+    Quiconque en entrant dedans une uille prinse
+  cs: |-
+    Kdo se při vstupu do města dobytého
+poznamky:
+- n: 1
+  text: |-
+    Fr. „combien qu'il soit forcé par les ennemis“ – doslova „ačkoli je nepřáteli přinucen“; ani tlak nepřítele tedy neomlouvá úplné opuštění svěřeného místa (jinak u vydání místa na [[248r|listu 248 r]]: „s'il n'est contrainct par trop“).

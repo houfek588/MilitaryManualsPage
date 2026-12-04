@@ -1,0 +1,33 @@
+# Knižní specifika a přepisy glosáře pro dubellay-1553 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/fr.yaml.
+# Přepisy poznámek: francouzské útvary a hodnosti 16. století mají jinou velikost a náplň než německé vzory.
+
+hesla:
+- id: nejvyssi-hejtman
+  pozn: Capitaine général, général, chef général – vrchní velitel královského vojska v poli; u antických vojsk se týž výraz překládá „vojevůdce“. Nejvyšší hejtman jízdy a pěších velí celé jízdě, resp. pěchotě.
+- id: hejtman
+  pozn: Capitaine – velitel roty (bande, enseigne); u Du Bellaye velí rotě legie o 510 mužích. Capitaine général viz nejvyšší hejtman.
+- id: rota
+  pozn: Bande (compagnie) – rota pěchoty nebo jízdy pod hejtmanem; u Du Bellaye má rota legie 510 mužů, nikoli 6–10 jako německá Rotte.
+- id: prapor
+  pozn: Enseigne – prapor jako korouhev i jako útvar (rota) pod ním.
+- id: desatnik
+  pozn: Dizenier – velitel světnice asi deseti mužů; u Du Bellaye nejnižší stupeň pod kaprálem a velitelem družstva.
+- id: korouhev
+  pozn: Guidon – korouhev jízdní roty (kyrysníků, stradiotů, jízdních arkebuzírů), kterou nese korouhevník.
+- id: porucik
+  pozn: Lieutenant – zástupce hejtmana v rotě. Královský lieutenant général viz generální místodržitel.
+- id: celedin
+  pozn: Saccomant, vallet – sluha a čeledín vojáků, který se stará o koně a zavazadla.
+- id: zold
+  pozn: Solde, gaiges – žold (služné) vojáků; Du Bellay požaduje, aby se vyplácel pravidelně a v plné výši.
+- id: kvartyr
+  pozn: Quartier – u Du Bellaye úsek ležení přidělený rotě, legii nebo jízdě (v překladu „kvartýr“ i „čtvrť“); při obraně města též úsek hradeb.
+- id: stit
+  pozn: Bouclier, rondelle – kulatý štít pěšáka (rondelle se nosí s mečem, srov. španělské rodeleros); velký obdélný štít pauois viz pavéza.
+- id: buben
+  pozn: Tabourin – buben i bubeník; u Du Bellaye má každá rota bubeníky a hlavního bubeníka, signály bubnu řídí pochod a šikování.
+- id: nakrcnik
+  pozn: Haulcecoul, gorgerin – ochrana krku; u pikenýrů a arkebuzírů často kroužkový nákrčník, u kyrysníků plátový.
+- id: kornet
+  pozn: Cornette – prapor velitelů vojska (nejvyššího hejtmana a nejvyšších hejtmanů jízdy) a oddíl jezdců, který ho doprovází.

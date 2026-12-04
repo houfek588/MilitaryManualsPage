@@ -4930,3 +4930,168 @@ hesla:
   kategorie: delostrelectvo
   hledat: [zvedací\w* koz]
   pozn: Trojnohý dřevěný zvedák s kladnicemi ke zvedání těžkých hlavní děl z vozů na lafety.
+- id: generalni-mistodrzitel
+  cs: generální místodržitel
+  kategorie: velitele
+  hledat: ['generáln\w* místodržitel', 'královsk\w* místodržitel']
+  pozn: 'Lieutenant général – královský zástupce s vrchní mocí nad vojskem nebo nad provincií (Guillaume du Bellay byl místodržitelem v Piemontu).'
+- id: halapartnik
+  cs: halapartník
+  kategorie: jednotky
+  hledat: ['\bhalapartní[kc]']
+  pozn: 'Pěšák ozbrojený halapartnou; u Du Bellaye má každá rota legie vedle pikenýrů a arkebuzírů i halapartníky.'
+- id: stradiot
+  cs: stradiot
+  kategorie: jednotky
+  hledat: ['\bstradiot']
+  pozn: 'Estradiot – lehký jezdec balkánského (albánského, řeckého) původu v benátských a francouzských službách, ozbrojený lehkým kopím.'
+- id: jizdni-arkebuzir
+  cs: jízdní arkebuzír
+  kategorie: jednotky
+  hledat: ['jízdn\w* arkebuzír']
+  pozn: 'Harquebusier à cheval – arkebuzír, který se přesouvá a často i bojuje na koni.'
+- id: ordonancni-arkebuzir
+  cs: ordonanční arkebuzír
+  kategorie: jednotky
+  hledat: ['ordonanční\w* arkebuzír']
+  pozn: 'Harquebusier d''ordonnance – arkebuzír stálých královských rot placených i v době míru.'
+- id: ordonance
+  cs: ordonance (stálé roty)
+  kategorie: jednotky
+  hledat: ['\bordonanc']
+  pozn: 'Compagnies d''ordonnance – stálé jízdní roty kyrysníků francouzského krále, zřízené Karlem VII. roku 1445.'
+- id: voj
+  cs: voj
+  kategorie: jednotky
+  hledat: ['\bvoj(e|i|ů|em|ům|ích)?\b']
+  pozn: 'Bataille – samostatná část vojska nebo šiku (předvoj, hlavní voj, zadní voj); u Du Bellaye též každá ze tří řad legie (hastáti, principové, triárové).'
+- id: velitel-druzstva
+  cs: velitel družstva
+  kategorie: velitele
+  hledat: ['velitel\w* družst']
+  pozn: 'Cap d''escadre – velitel družstva; u Du Bellaye má každý kaprál pod sebou čtyři velitele družstev.'
+- id: druzstvo
+  cs: družstvo
+  kategorie: jednotky
+  hledat: ['\bdružst(vo|va|vu|vem|ev|vy|vech|vům)\b']
+  pozn: 'Escouade (esquadre) – družstvo, menší oddíl roty pod velitelem družstva.'
+- id: velitel-svetnice
+  cs: velitel světnice
+  kategorie: velitele
+  hledat: ['velitel\w* světnic']
+  pozn: 'Chef de chambre – velitel světnice, tj. skupiny vojáků, kteří spolu bydlí a jedí; u Du Bellaye totožný s desátníkem (dizenier).'
+- id: svetnice
+  cs: světnice
+  kategorie: jednotky
+  hledat: ['\bsvětnic']
+  pozn: 'Chambrée – skupina asi deseti vojáků, kteří sdílejí ubikaci, stan a kotel.'
+- id: kapral
+  cs: kaprál
+  kategorie: velitele
+  hledat: ['\bkaprál']
+  pozn: 'Caporal (capporal) – u Du Bellaye velitel asi 85 mužů, tj. pětiny roty legie, se čtyřmi veliteli družstev; vyšší stupeň než desátník.'
+- id: mistr-lezeni
+  cs: mistr ležení
+  kategorie: velitele
+  hledat: ['\bmistr\w* ležení']
+  pozn: 'Maistre de camp – velitel pluku pěchoty a správce jeho ležení; u Du Bellaye jeden z vyšších důstojníků legie.'
+- id: kabaset
+  cs: kabaset
+  kategorie: zbrane
+  hledat: ['\bkabaset']
+  pozn: 'Cabasset – otevřená pěchotní přilba bez hledí s vysokou, mandlovitě zašpičatělou kotlí a úzkou krempou.'
+- id: halekret
+  cs: halekret
+  kategorie: zbrane
+  hledat: ['\bhalekret']
+  pozn: 'Hallecret – lehká pěchotní plátová zbroj (kyrys s šosy), typická pro pikenýry 16. století.'
+- id: korouhevnik
+  cs: korouhevník
+  kategorie: velitele
+  hledat: ['\bkorouhevní[kc]']
+  pozn: 'Porte-guidon – nositel korouhve (guidon) jízdní roty.'
+- id: dekurie
+  cs: dekurie
+  kategorie: jednotky
+  hledat: ['\bdekuri(e|í|ím|ích|emi)\b']
+  pozn: 'Décurie – oddíl deseti jezdců pod dekurionem, po římském vzoru.'
+- id: dekurion
+  cs: dekurion
+  kategorie: velitele
+  hledat: ['\bdekurion']
+  pozn: 'Décurion – velitel dekurie, tj. deseti jezdců.'
+- id: vudce-jizdy
+  cs: vůdce (conducteur)
+  kategorie: velitele
+  hledat: ['\bvůdc(e|i|em|ové|ů|ům)\b']
+  pozn: 'Conducteur – velitel oddílu lehké jízdy nebo stradiotů (obdoba poručíka u kyrysníků).'
+- id: falanga
+  cs: falanga
+  kategorie: jednotky
+  hledat: ['\bfalang']
+  pozn: 'Phalange – hluboký sevřený šik makedonských kopiníků se sarisami.'
+- id: velit
+  cs: velit (velites)
+  kategorie: jednotky
+  hledat: ['\bvelit(é|ů|y|ům|ech)\b']
+  pozn: 'Velites – lehkooděnci římské legie: mladí a chudší vojáci se štítem a vrhacími oštěpy, kteří zahajovali boj.'
+- id: aventurier
+  cs: aventuriér
+  kategorie: jednotky
+  hledat: ['\baventuri[ée]r']
+  pozn: 'Aventurier – francouzský pěší dobrovolník sloužící za žold bez stálého závazku; Du Bellay jejich nekázeň kritizuje.'
+- id: svobodni-lucistnici
+  cs: svobodní lučištníci
+  kategorie: jednotky
+  hledat: ['svobodn\w* lučištní']
+  pozn: 'Francs-archers – pěší milice zřízená Karlem VII. roku 1448, za službu osvobozená od daně (taille).'
+- id: lenni-hotovost
+  cs: šlechtická hotovost
+  kategorie: jednotky
+  hledat: ['\bhotovost']
+  pozn: 'Ban et arrière-ban (Riereban) – svolání lenní šlechty a jejích manů k vojenské službě králi.'
+- id: vrchni-spravce-financi
+  cs: vrchní správce financí
+  kategorie: zold
+  hledat: ['správc\w* financí']
+  pozn: 'Général des finances – královský úředník, který řídil finance jedné z finančních oblastí Francie.'
+- id: hlavni-bubenik
+  cs: hlavní bubeník
+  kategorie: velitele
+  hledat: ['hlavn\w* bubení']
+  pozn: 'Tambour-major – vrchní bubeník, který vydává signály bubnů pro celý útvar.'
+- id: pistec
+  cs: pištec
+  kategorie: velitele
+  hledat: ['\bpišt(ec|ci|ce|cem|ců|cům)\b']
+  pozn: 'Fifre – hráč na příčnou píšťalu, který s bubeníkem doprovází rotu pěchoty.'
+- id: stehenice
+  cs: stehenice
+  kategorie: zbrane
+  hledat: ['\bstehenic']
+  pozn: 'Cuissot – plátová ochrana stehna.'
+- id: predloketnice
+  cs: předloketnice
+  kategorie: zbrane
+  hledat: ['předloketnic']
+  pozn: 'Avant-bras – plátová ochrana předloktí.'
+- id: platove-rukavice
+  cs: plátové rukavice
+  kategorie: zbrane
+  hledat: ['plátov\w* rukavic']
+  pozn: 'Gantelet – plátová rukavice zbroje.'
+- id: roh-siku
+  cs: roh (šiku)
+  kategorie: jednotky
+  hledat: ['\broh(u|em|y)? šiku']
+  pozn: 'Pointe, corne – roh neboli křídlo šiku; u Du Bellaye pravý a levý krajní díl bitevního postavení (podle římského cornu).'
+- id: naslouchaci-hlidka
+  cs: naslouchací hlídka
+  kategorie: sluzba
+  hledat: ['naslouchac\w* hlíd']
+  pozn: 'Escoute – tichá noční hlídka vysunutá před stráže, která naslouchá pohybu nepřítele.'
+- id: letajici-lezeni
+  cs: létající ležení
+  kategorie: opevneni
+  hledat: ['létající\w* ležení']
+  pozn: 'Camp volant – pohyblivý oddíl vojska bez těžkého trénu, který se rychle přesouvá a zakládá dočasné ležení.'

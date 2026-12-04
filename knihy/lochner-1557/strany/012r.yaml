@@ -1,0 +1,20 @@
+id: 012r
+list: '[12] r'
+strana: recto
+sken: 27
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    feldt / find man wie viel Knecht inn ein gliedt kommen / auch im vierdten feldt / was die gliedt nicht erreicht / in die flügel genommen / vnnd also der Lini nach gesucht / wie zuuor den feldhern / wenn man weis wie viel Knecht verhanden / derselbigen Summa was hundert erreicht nach gesucht / so wirdt es recht angezeigt / als wenn ich hab zwey Tausent Mann / so such ichs im andern feldt / vnd sihe der Lini nach inns erste feldt / so find ich fünff Fendlein / dann fünff mal vier hundert macht zwey tausent / sihe darnach im dritten feldt auff der Lini / so find ich vier vnd viertzig Mann in ein glied / sihe auch auff die lini ins vierdte feldt / so find ich vier vnd sechtzig Knecht in die flügel / nach disem Exempel / mag man andere zalen auch suchen etc.
+  cs: |-
+    sloupci {feldt} se najde, kolik knechtů {Knecht} přijde do jedné řady {gliedt}, a ve čtvrtém sloupci to, co do řad nedosáhne, se bere do křídel {flügel}; a tak se hledá podle řádku {Lini} jako předtím. Vojevůdcům {feldhern} se to ukáže správně, když se ví, kolik knechtů je po ruce, a jejich počet, pokud dosahuje [celých] stovek, se vyhledá.[^1] Například mám-li dva tisíce mužů, vyhledám je ve druhém sloupci a podívám se po řádku do prvního sloupce; najdu pět praporců {Fendlein}, neboť pětkrát čtyři sta dělá dva tisíce. Potom se podívám ve třetím sloupci na tentýž řádek a najdu čtyřiačtyřicet mužů do jedné řady. Podívám se také po řádku do čtvrtého sloupce a najdu čtyřiašedesát knechtů do křídel.[^2] Podle tohoto příkladu lze hledat i jiné počty atd.
+poznamky:
+- n: 1
+  text: |-
+    „wie zuuor den feldhern / wenn man weis … derselbigen Summa was hundert erreicht nach gesucht / so wirdt es recht angezeigt“ – syntax je nejasná; „den feldhern“ chápeme jako dativ k „so wirdt es recht angezeigt“ (vojevůdcům se ukáže). Hledá se počet mužů zaokrouhlený na celé stovky, protože tabulka postupuje po stu mužích.
+- n: 2
+  text: |-
+    Výpočet souhlasí: 5 × 400 = 2000; 44² = 1936, 2000 − 1936 = 64; 45² = 2025 by už přesáhlo 2000. Srov. řádek 2000 [[012v|první tabulky Druhé knihy]].

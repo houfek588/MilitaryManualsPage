@@ -1,0 +1,27 @@
+id: titul
+list: titulní list [1] r
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Zwey Büchlein der gerechneten Schlachtordnung
+  cs: Dvě knížky vypočteného šiku
+- typ: odstavec
+  de: |-
+    Allen Feldtherren / Generalobersten / Obersten / Haublewten / Fendrichen / Feldtschreybern / Feldtwebeln / Fürern vnd Beuelchhabern / etc. zum besten geordnet / durch rechten quadraten außgezogen vnnd gesucht /
+  cs: |-
+    Všem vojevůdcům {Feldtherren}, nejvyšším polním hejtmanům {Generalobersten}, plukovníkům {Obersten}, hejtmanům {Haublewten}, praporečníkům {Fendrichen}, polním písařům {Feldtschreybern}, šikovatelům {Feldtwebeln}, vůdcům {Fürern} a velitelům {Beuelchhabern} atd. k užitku uspořádané, pomocí správné druhé odmocniny {quadraten} vypočtené a vyhledané
+- typ: odstavec
+  de: 'Durch Zachariam Lochner AM: zu Ingolstadt verfertiget.'
+  cs: Zhotovil Zacharias Lochner, AM,[^1] v Ingolstadtu.[^2]
+- typ: odstavec
+  de: M. D. LVII.
+  cs: M. D. LVII. [1557]
+poznamky:
+- n: 1
+  text: AM = Artium magister, mistr svobodných umění (akademický titul artistické fakulty).
+- n: 2
+  text: Ingolstadt v Bavorsku, sídlo bavorské zemské univerzity (založené 1472); s ní byl Lochner jako mistr svobodných umění nejspíš spojen.

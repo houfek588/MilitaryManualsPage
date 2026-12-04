@@ -1,0 +1,29 @@
+id: titul
+list: titulní list [1] r
+strana: recto
+sken: 9
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: INSTRVCTIONS SVR LE FAICT DE LA Guerre, extraictes des liures de Polybe, Frontin, Vegece, Cornazan, Machiauelle, & plusieurs autres bons autheurs.
+  cs: Poučení o vedení války, vybraná z knih Polybia, Frontina, Vegetia, Cornazzana, Machiavelliho a mnoha jiných dobrých autorů.[^1]
+- typ: odstavec
+  de: A PARIS De l'imprimerie de Michel de Vascosan, demourant à l'enseigne de la Fontaine, Rue S. Iacques.
+  cs: V Paříži, z tiskárny Michela de Vascosan, sídlícího pod znamením Studny v ulici Saint-Jacques.[^2]
+- typ: odstavec
+  de: M. D. LIII.
+  cs: M. D. LIII [1553].
+- typ: odstavec
+  de: AVEC PRIVILEGE DV ROY.
+  cs: S královským privilegiem.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Spis vyšel anonymně poprvé roku 1548 u téhož tiskaře; vydavatel ho v předmluvě (list 4 r) připisuje Guillaumu du Bellay, pánu z Langey (1491–1543), dnešní bádání Raymondovi de Beccarie de Pavie, pánu z Fourquevaux (1508–1574). Jmenované prameny: Polybios (Dějiny, zvl. kniha VI o římském vojsku), Sextus Julius Frontinus (Strategemata, sbírka válečných lstí), Flavius Vegetius Renatus (Epitoma rei militaris), Antonio Cornazzano (De re militari, italská skladba o válečném umění) a Niccolò Machiavelli (Dell'arte della guerra, 1521), z něhož kniha přebírá nejvíc.
+- n: 2
+  text: |-
+    Michel de Vascosan (asi 1500–1576), pařížský tiskař a královský typograf, proslulý vydáními antických autorů. Domy se tehdy označovaly domovními znameními (enseigne); jeho dílna nesla znamení studny či kašny (fontaine) v ulici Saint-Jacques, hlavní ulici pařížských tiskařů a knihkupců.
+- n: 3
+  text: Královské privilegium chránilo tiskaře na stanovenou dobu před přetiskem díla.

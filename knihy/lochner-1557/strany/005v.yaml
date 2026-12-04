@@ -1,0 +1,28 @@
+id: 005v
+list: '[5] v'
+strana: verso
+sken: 14
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Das Erste Buch.
+  cs: První kniha.
+- typ: nadpis
+  uroven: 2
+  de: Innhalt des Ersten Buchs der Schlachtordnung.
+  cs: Obsah první knihy o šiku.
+- typ: odstavec
+  de: |-
+    IN diesem Buch sein die schlachtordenung gestelt auff gantze Fendlein / das Fendlein anff vierhundert knecht / vnnd ist geordnet also / Im Ersten veldt steen die Fendlein / wie dann darüber verzeichnet / Im andern feldt stect die Summa der Fendlein / wieuiel knecht sie halten / Im dritten feld steet / wieuiel knecht inn eim gliedt der Schlacht ordenung kommen / Im vierdten feldt wirdt gefunden wieuiel Knecht vber die Ordenung vberbleiben / die mag man in die flügel oder wie einem bewust eintheiln / vnd wirdt alles der Lini nach gesucht / das Buch helt auch in sich / Hundert Tausent Man / oder zwey hundert vnnd fünfftzig Fendlein / ein Exempel nach zu suchen / ich hab 23. Fendlein daraus wil ich ein geuierdte schlacht ordnung schliesen / so such ich im ersten feldt (darüber fendlein stehet) 23. Vnnd such im andern feldt darüber Knecht steet / wieuil die 23. Fendlein knecht halten so find ich 9200. knecht / Nun such ich im dritten
+  cs: |-
+    V této knize jsou šiky {schlachtordenung} rozvrženy na celé praporce {Fendlein}, praporec po čtyřech stech knechtech {knecht},[^1] a je to uspořádáno takto: v prvním sloupci {veldt} stojí praporce, jak je nad ním poznamenáno; ve druhém sloupci je[^2] součet praporců, totiž kolik knechtů obnášejí; ve třetím sloupci stojí, kolik knechtů přijde do jedné řady {gliedt} šiku; ve čtvrtém sloupci se najde, kolik knechtů nad šik zbude; ty lze rozdělit do křídel {flügel}, nebo jak kdo uzná za vhodné. A vše se hledá podle řádku {Lini}. Kniha obsahuje také sto tisíc mužů čili dvě stě padesát praporců. Příklad, jak hledat: mám 23 praporců a chci z nich sestavit čtvercový šik. Vyhledám tedy v prvním sloupci (nad nímž stojí „Fendlein“) 23 a ve druhém sloupci, nad nímž stojí „Knecht“, hledám, kolik knechtů 23 praporců obnáší; najdu 9200 knechtů.[^3] Nyní hledám ve třetím
+poznamky:
+- n: 1
+  text: „anff“ – tisková chyba za „auff“ (převrácené u), v přepisu ponecháno podle tisku.
+- n: 2
+  text: |-
+    „stect“ – tak v tisku; buď „steckt“ (je obsažen), nebo tisková chyba za „steet“ (stojí) jako v okolních větách. Tvar „inn eim gliedt“ dále je běžné stažení „in einem“.
+- n: 3
+  text: 23 × 400 = 9200; srov. 23. řádek [[006v|první tabulky]].

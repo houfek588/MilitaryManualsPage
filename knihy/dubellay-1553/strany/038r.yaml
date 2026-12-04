@@ -1,0 +1,29 @@
+id: 038r
+list: '38'
+strana: recto
+sken: 83
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    mettre un certain terme, sicomme de XV ans ou enuiron, ou plus, a la discretion dudict Seigneur.
+  cs: |-
+    stanovit [této službě] určitou lhůtu, například 15 let nebo přibližně tolik, případně více, podle uvážení řečeného Pána.
+- typ: nadpis
+  uroven: 2
+  de: La maniere de distribuer un bon nombre de gens par bandes, & consequemment plusieurs bandes en un nombre principal. Chap. V.
+  cs: Jak rozdělit větší počet mužů do rot a dále několik rot do jednoho hlavního útvaru. Kapitola V.
+- typ: odstavec
+  de: |-
+    LEs nations qui ont eu autresfois ordonnance de gens de pied, ont faict un nombre principal des gens qu'ils leuoyent, lequel iacoit qu'ait esté nommé diuersement, si a il esté presque pareil en nombre, pource que tous l'ont ordonné de VI a VIII mil homes, lequel nombre estoit appellé Legion par les Romains, par les Grecs Phalange, par les Francois Caterue, & de nostre temps les Suisses & Allemans luy donnent un nom en leur langue, (Hourt) qui uault autant a dire que Bataillon en la nostre. Et de ce mot usent aussi les Italiens & les Espagnols: mais pour ce que les homes leuez par election meritent d'estre dicts Legionnaires, & leur nombre estre dict Legion, ioinct a ce que le Roy a uoulu user de ce terme comme du plus propre, i'en useray aussi comme il a faict. Et pource que les Romains (comme dict Vegece) faisoyent leurs Legions de VI mil & C homes,
+  cs: |-
+    Národy, které kdysi měly zřízenou pěchotu, vytvářely z lidí, které odváděly, jeden hlavní útvar. Ačkoli byl nazýván různě, počtem byl téměř stejný, neboť jej všichni stanovili na 6 až 8 tisíc mužů. Tento útvar nazývali Římané legií {Legion}, Řekové falangou {Phalange}, Francouzi katervou[^1] a v naší době mu Švýcaři a Němci dávají jméno ve svém jazyce (Hourt), což v našem jazyce znamená tolik co šik {Bataillon}.[^2] Toto slovo užívají také Italové a Španělé. Protože si však muži odvedení výběrem zaslouží jméno legionářů a jejich útvar jméno legie, a protože navíc král chtěl užívat tohoto termínu jako nejvhodnějšího, budu ho užívat i já, jak to učinil on. A protože Římané (jak říká Vegetius) sestavovali své legie ze 6100 mužů,[^3]
+poznamky:
+- n: 1
+  text: Celá pasáž je převzata z Machiavelliho (Arte della guerra II), který píše, že tento útvar „Římané nazývali legií, Řekové falangou, Francouzi (Franzesi) katervou“. Vegetius (II, 2) připisuje katervy (lat. caterva, houf) Galům a Keltiberům; „Francouzi“ jsou tu tedy staří Galové.
+- n: 2
+  text: „Hourt“ je zkomolené německé Haufen (Gewalthaufen), hlavní šik lancknechtů a Švýcarů. Machiavelli na tomtéž místě uvádí, že Švýcaři mu ve svém jazyce dávají jméno, které v italštině znamená „battaglione“.
+- n: 3
+  text: Vegetius (II, 6) uvádí pro legii deset kohort, z nichž první má 1105 a ostatní po 555 pěšácích, celkem 6100 pěšáků a k tomu 726 jezdců.
