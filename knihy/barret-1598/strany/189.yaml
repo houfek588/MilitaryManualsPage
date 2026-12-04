@@ -1,0 +1,18 @@
+id: '189'
+list: '189'
+strana: recto
+sken: 198
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The Tables of Battels in proportion of equalitie as, is 1, to 1.
+  cs: Tabulky šiků v poměru rovnosti, totiž 1 ku 1[^1]
+- typ: obrazek
+  soubor: obrazec-198.jpg
+  popis: |-
+    Početní tabulka šiků čtvercových co do mužstva od 10000 do 9025 pikenýrů (odmocniny 100 až 95, tj. 10000, 9801, 9604, 9409, 9216 a 9025); každý šik má 8 řádků pro pochod po 3, 5, 7, 9, 11, 13, 15 a 17 mužích v řadě. Sloupce jsou nahoře číslovány 1–11 a dole popsány: 1 „Number of pikes to be imbattailed“ (počet pikenýrů k našikování), 2 „The quadrate roote“ (čtvercová odmocnina), 3 „To march in ranke“ (pochod po [tolika] v řadě), 4 „Rankes how many“ (kolik řad), 5 „Remainder of men“ (zbytek mužů), 6 „Maniples of pikes“ (manipuly pikenýrů), 7 „Rankes of remainder“ (řady zbytku), 8 „The whole ouerplus of pikes, after the Manip[les]“ (celý přebytek pikenýrů po [sestavení] manipulů), 9 „How many pikes in ranke to march vp“ (kolik pikenýrů v řadě má přitáhnout), 10 „Number of shot to impale“ (počet střelců [v řadě] k obestavění: 3, 5, 7, 9), 11 „The whole number of shot that do impale“ (celkový počet obestavujících střelců). Příklad prvního řádku: 10000 mužů po 3 v řadě = 3333 řad, zbytek 1; 33 manipulů, 1 řada zbytku, přebytek 100, 1 v řadě; obestavění po 3 vyžaduje 1236 střelců. Viz výklad sloupců na [[185|str. 185]]. Čísla nejsou přepsána; tiskové chyby viz poznámka.
+poznamky:
+- n: 1
+  text: "Tiskové chyby v tabulce (ověřeno výpočtem a ve skenu): u 9801 po 9 v řadě má sloupec 6 „19“ místo 11 manipulů (99 : 9 = 11); u 9216 má sloupec 11 „1180“ místo 1188 (96 × 3 × 4 + 36) a „2780“ místo 3780 (96 × 9 × 4 + 324); u 9025 má sloupec 11 „2756“ místo 2856 (95 × 7 × 4 + 196). Ostatní kontrolované hodnoty sloupce 11 souhlasí."

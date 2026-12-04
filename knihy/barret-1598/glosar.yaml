@@ -1,0 +1,26 @@
+# Knižní specifika a přepisy glosáře pro barret-1598 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/en.yaml.
+# Výjimky: company / band = setnina (ne kompanie); Campe-maister = plukovník (španělský maestre de campo, velitel
+# pluku čili tercia – tak to vykládá sám Barret ve výkladu cizích slov); polním maršálkem je u Barreta
+# Campe-maister Generall čili Lord high Marshall; bataillon = batalion.
+
+hesla:
+- id: kompanie
+  vynechat: true
+- id: setnina
+  tvary: [company, companie, band, bande, foote company, foot-band, bandes and companies, bandes or companies]
+- id: plukovnik
+  tvary: [Campe-maister, Camp-maister, Maestre de Campo, Colonell generall, Camp-maister or Colonell]
+  pozn: 'Coronell, Colonell – velitel pluku. Barret užívá i španělské Campe-maister (maestre de campo, velitel tercia) jako synonymum plukovníka; proto u něj Campe-maister není polní maršálek.'
+- id: polni-marsalek
+  nahradit_tvary: true
+  tvary: [Campe-maister Generall, Camp-maister Generall, Campmaister Generall, Campe-master generall,
+    Lord high Marshall, Lord high Marshall of the field, high Marshall, high Marshall of the field, Lord Marshall,
+    Marshall, Maester del Campo Generall]
+  pozn: 'Campe-maister Generall čili Lord high Marshall – u Barreta druhý muž vojska po generálovi: rozvrhuje ležení a pochod a má soudní moc nad vojskem (4. kniha).'
+- id: bataillon
+  cs: batalion
+  pozn: 'Battallion – u Barreta menší šik, na který se rozdělí velký šik (6. kniha: tabulky batalionů po 3, 5 a 7).'
+- id: tiro
+  cs: zelenáč
+  pozn: 'Bisognio (šp. bisoño) – nově odvedený, nevycvičený voják, zelenáč; Barret ho vykládá ve slovníčku cizích slov.'

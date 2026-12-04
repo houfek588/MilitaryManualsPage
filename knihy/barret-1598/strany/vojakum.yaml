@@ -1,0 +1,41 @@
+id: vojakum
+list: předmluva
+strana: recto
+sken: 6
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: TO ALL MEN OF WARRE IN GENERALL.
+  cs: Všem válečníkům vůbec
+- typ: odstavec
+  de: |-
+    Honourable souldiers, and braue men of warre, of what degree soeuer, I am assured there is none of you that will spurne at these my paynes taken, as penned, not to instruct the experimented and Martiall sort, such as you are, but the vnexpert and yong Gentlemen, which haue not yet entred commons in Mars his Campe. For what good is herein contained, shall redound to your glorie and fame in generall: and what faults and errors be herein committed, must rest vpon me, beare them off as I may. Let vs loue one another, that God may loue vs all, and giue vs true Martiall valour to the seruice and defence of our dread Soueraigne and deare Countrie.
+  cs: |-
+    Ctihodní vojáci a stateční válečníci jakékoli hodnosti, jsem si jist, že nikdo z vás nebude pohrdat touto mou námahou, neboť jsem [tyto rozpravy] nepsal, abych poučoval zkušené a válečně zdatné, jako jste vy, nýbrž nezkušené a mladé šlechtice, kteří dosud nezasedli ke společnému stolu v Martově ležení[^1]. Co je zde dobrého, bude ke slávě a pověsti vás všech; a jaké chyby a omyly jsou zde učiněny, ty musí padnout na mne, ať se jich obráním, jak dovedu. Milujme jeden druhého, aby Bůh miloval nás všechny a dal nám pravou vojenskou statečnost ke službě a obraně naší velebné panovnice a drahé vlasti.
+- typ: odstavec
+  de: Yours in all loue, ROBERT BARRET.
+  cs: Váš ve vší lásce ROBERT BARRET.
+- typ: nadpis
+  uroven: 1
+  de: TO ALL GALLANT MINDED GENTLEMEN, and my good countriemen in generall.
+  cs: Všem šlechticům statečné mysli a mým dobrým krajanům vůbec
+- typ: odstavec
+  de: |-
+    Gallant minded young Gentlemen, and good countriemen in generall, which haue not yet marched vnder Mars his Colours, nor knowne the parts incident to his followers, for your instructions haue these discourses bene principally penned: the which although they be but rough, & not polished with schoole termes, yet happily not so barraine, but you may reape some good fruit from them, being read, and noted with due regard, to your behoofe (perhaps) in these behouefull times. I am not ignorant that sundry haue treated vpon the like subiect, and all to good end: but yet they obserue not all one method, neither I my self (happily) such as euery one wold wish. It is somewhat hard to please few, but harder to please many, and none can please all: although mine intent hath bene (as others no doubt, the like) both to please and profit the most. These approching times do require such vnpleasant matter, yet the necessitie is such: and therefore to be regarded. Accept it friendly, as I haue penned it willingly, so shall I hold my selfe both rewarded and satisfied.
+  cs: |-
+    Mladí šlechtici statečné mysli a dobří krajané vůbec, kteří jste dosud netáhli pod Martovými prapory {Colours}[^2] a nepoznali povinnosti, jež příslušejí jeho stoupencům: pro vaše poučení byly tyto rozpravy sepsány především. Jsou sice jen hrubé a neuhlazené učenými výrazy, ale snad nejsou tak neplodné, abyste z nich nemohli sklidit nějaké dobré ovoce, budete-li je číst a s náležitou pozorností si je zapamatujete – snad ku svému prospěchu v těchto časech, kdy je toho třeba. Vím dobře, že o podobné látce psali již mnozí, a všichni k dobrému cíli; nezachovávají však všichni jednu metodu, a ani já (snad) nepíšu tak, jak by si každý přál. Je dost těžké zalíbit se několika, ještě těžší mnohým a všem se nezalíbí nikdo; mým úmyslem však bylo (jako nepochybně i u jiných) zalíbit se většině a zároveň jí prospět. Nadcházející časy vyžadují takovou nepříjemnou látku; nutnost je však taková, a proto je třeba jí dbát. Přijměte to přátelsky, jako jsem to já ochotně sepsal, a budu se pokládat za odměněného i uspokojeného.
+- typ: odstavec
+  de: Your well wisher ROBERT BARRET.
+  cs: Váš příznivec ROBERT BARRET.[^3]
+poznamky:
+- n: 1
+  text: |-
+    „Entred commons“ – doslova „vstoupit do společného stravování“ (commons = společná strava kolejí a společenství); obrazně: dosud se nezařadili mezi Martovy druhy, nesloužili ve vojsku. „Paynes taken“ – vynaložená námaha, práce na knize.
+- n: 2
+  text: |-
+    „Colours“ – prapory (barevné korouhve setnin); obrazně služba ve vojsku. Barret v [[slovnik-3|tabulce cizích slov]] vykládá: „Colours, a word vsed by vs, for the Ensigne, being of variable colours“. Obě oslovení začínají zdobnou iniciálou (H, G), druhé je sázeno kurzívou.
+- n: 3
+  text: |-
+    V tisku jsou místy poškozené nebo slabě otištěné litery („they b: but rough“ = be, „neithe I“ = neither, „haue“ s poškozeným u); přepis je čte podle smyslu. „Happily“ v dobovém významu „haply“ – snad, možná.

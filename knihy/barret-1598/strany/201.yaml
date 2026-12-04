@@ -1,0 +1,19 @@
+id: '201'
+list: '201'
+strana: recto
+sken: 210
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The Table of Battels in proportion of equalitie.
+  cs: Tabulka šiků v poměru rovnosti[^1]
+- typ: obrazek
+  soubor: obrazec-210.jpg
+  popis: |-
+    Pokračování tabulky šiků v poměru rovnosti (sloupce 1–11 mají týž význam jako na [[191|str. 191]], svislé vysvětlivky sloupců jsou pod tabulkou na [[189|str. 189]], Barretův výklad na [[185|str. 185]]). Šiky o 4096, 3969, 3844, 3721, 3600, 3481, 3369 a 3249 pikenýrech (odmocnina 64 až 57); první čtyři mají 8 řádků pro pochod po 3 až 17 mužích v řadě, od šiku 3600 jen 5 řádků (po 3 až 11 v řadě) a obestavění jen 3, 5 a 7 řadami. Číslo 3369 je tisková chyba za 3364 (58²). Pod tabulkou zasahuje do výřezu signatura archu S 4. Čísla tabulky se nepřepisují; další tiskové chyby viz poznámka.
+poznamky:
+- n: 1
+  text: |-
+    Zjištěno přepočtem a ověřeno ve skenu („po 7“ = řádek pro pochod po 7 v řadě; v závorce správná hodnota): 3969 po 5: „0791“ (793); po 17: „223“ (233). 3721 po 17: sl. 5 „3“ (15). 3481 po 9: sl. 7–9 „4“, „296“, „4“ (5, 295, 5). 3249 po 7: „401“ (464).

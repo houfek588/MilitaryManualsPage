@@ -1,0 +1,24 @@
+id: '229'
+list: '229'
+strana: recto
+sken: 238
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The Table of seuen euen Battallions.
+  cs: Tabulka sedmi rovných batalionů {euen Battallions}[^1]
+- typ: obrazek
+  soubor: obrazec-238.jpg
+  popis: |-
+    Tabulka sedmi rovných batalionů ve dvou polovinách vedle sebe, každá o čtyřech sloupcích s čísly 1–4 v záhlaví; vysvětlivky sloupců jsou vytištěny svisle pod tabulkou: 1 – „The quadrat roote“ (odmocnina čtverce, tj. počet mužů v čele i počet řad jednoho batalionu; číslo je proto napsáno dvakrát pod sebou, např. 10/10); 2 – „The number of euery seuerall Battallion“, v pravé polovině „The number of each Battallion“ (počet mužů každého jednotlivého batalionu); 3 – „Battallions how many“ (kolik batalionů – vždy 7); 4 – „The whole number of the seuen Battallions“, vpravo „The whole number of the Battallions“ (celkový počet mužů všech sedmi batalionů). Levá polovina obsahuje odmocniny 10 až 24 (bataliony o 100 až 576 mužích, celkem 700 až 4032 mužů), pravá odmocniny 25 až 38 (625 až 1444 mužů, celkem 4375 až 10 108 mužů). Čísla tabulky se nepřepisují.
+- typ: odstavec
+  de: |-
+    In these Tables of 7 euen Battallions, I haue not set downe the 7 Battallions seuerally, as I haue done in the Tables of 5 and 3 Battallions: for it were superfluous; seeing that the seuerall number of euery one of them is to be seene in the 2 Columne.
+  cs: |-
+    V těchto tabulkách sedmi rovných batalionů jsem nevypsal všech sedm batalionů jednotlivě, jak jsem to učinil v tabulkách pěti a tří batalionů; bylo by to totiž zbytečné, neboť počet mužů každého z nich je vidět ve 2. sloupci.
+poznamky:
+- n: 1
+  text: |-
+    V řádku s odmocninou 20 chybí ve sloupci 3 číslo 7. Zjevné tiskové chyby: u odmocniny 17 stojí celkem 1923 místo 2023 (7 × 289) a u odmocniny 27 je počet mužů batalionu 739 místo 729 (27 × 27); celkový součet 5173 je pak spočten z chybného čísla 739 (7 × 729 = 5103). Táž chyba 739 se opakuje v [[231|tabulce batalionů pro křížové šiky]].

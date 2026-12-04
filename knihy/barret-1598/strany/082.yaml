@@ -1,0 +1,62 @@
+id: 082
+list: '82'
+strana: verso
+sken: 89
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: A Crosse battell of 5 battallions without their shot.
+  cs: Křížový šik z 5 batalionů bez jejich střelců
+- typ: obrazek
+  soubor: obrazec-89.jpg
+  popis: 'Pět čtverců do kříže: nahoře, dole, vlevo a vpravo čtverce s nápisem „Pikes“ (pikenýři), uprostřed čtverec „Short weapons & ensigns“ (krátké zbraně a prapory). Rohy mezi rameny kříže jsou prázdné.'
+- typ: nadpis
+  uroven: 3
+  de: A Crosse battell of 5 battallions with the shot in the foure angles.
+  cs: Křížový šik z 5 batalionů se střelci ve čtyřech rozích
+- typ: obrazek
+  soubor: obrazec-89b.jpg
+  popis: 'Devět čtverců ve třech řadách po třech (celek tvoří velký čtverec): kříž z pěti čtverců jako na předchozím obrazci – čtyři „Pikes“ (pikenýři) a uprostřed „Ensignes short weapons“ (prapory, krátké zbraně) – a ve čtyřech rozích čtverce s nápisem „Shott“ (střelci).'
+- typ: odstavec
+  de: |-
+    I haue here figured a Crosse battell compounded of 5 battallions, the middle battallion conteineth the Ensignes and short weapons without their shot. And in the second figure I haue set downe the sayd Crosse battell, with their shot bestowed, in the 4 voyde angles or corners, in 4 other battallions or squadrons, as may appeare. Now for as much as I intend to frame certaine Tables to the forming of euery sort & maner of all these foresayd battels & battallions of all numbers of men, from the smallest number vnto 10000 pikes, I will leaue at this instant to speake any more therof: hoping this already spoken to be sufficient for any willing minded Gentlemen, which haue not yet seene wars, & desirous to vnderstand some points of martiall matters: for vnto those do I write, & not vnto the expert souldier, whose skill and experience, annexed with learning I honour and reuerence. For surely speculation without Practise, is but halfe of the Arte, but both ioyntly together maketh the same perfect.
+  cs: |-
+    Zde jsem nakreslil křížový šik {Crosse battell} složený z 5 batalionů {battallions}; prostřední batalion obsahuje prapory {Ensignes} a krátké zbraně {short weapons}, bez jejich střelců {shot}.[^1] Na druhém obrazci jsem zakreslil týž křížový šik se střelci rozmístěnými ve 4 prázdných úhlech neboli rozích, ve 4 dalších batalionech neboli čtvercích {squadrons}, jak je vidět. Protože však zamýšlím sestavit jisté tabulky k sestavování každého druhu a způsobu všech těchto zmíněných šiků a batalionů o všech počtech mužů, od nejmenšího počtu až do 10000 pikenýrů {pikes}, přestanu o tom nyní mluvit. Doufám, že to, co již bylo řečeno, postačí všem dobře naladěným pánům, kteří ještě neviděli válku a touží porozumět něčemu z věcí vojenských; neboť pro ty píši, a ne pro zkušeného vojáka, jehož dovednost a zkušenost, spojenou s učeností, ctím a uznávám. Neboť zajisté úvaha bez praxe je jen polovina umění, ale obojí dohromady je činí dokonalým.[^2]
+- typ: odstavec
+  de: |-
+    Gent. Although we haue bin tedious vnto you, yet I pray let vs intreat you, to shew vs the order of the battell compounded of many battallions.
+  cs: |-
+    Šlechtic: Ačkoli jsme vás už unavili, přece vás snažně prosíme, abyste nám ukázal uspořádání šiku složeného z mnoha batalionů.
+- typ: odstavec
+  de: |-
+    Capt. To deuide a small power into many parts, were but dangerous: but hauing a sufficient and competent armie, the maner is now a dayes to deuide them but into 3, distinguished into Vantgard, Battell & Rereward; yet, if men were perfect and ready, a sufficient armie might well be reparted into sundry battallions, contained in two or three fronts, neare after the ancient Romanes, the one to supply and second the other: a matter of great importance, especially if it shold come to campall fight, by reason of the diuerse breathings and succouring one another; a thing seldome seene in our age.
+  cs: |-
+    Kapitán: Rozdělit malou sílu na mnoho částí by bylo jen nebezpečné.[^3] Máme-li však dostatečné a náležité vojsko, je dnes zvykem dělit je jen na 3 [části], rozlišené na předvoj {Vantgard}, hlavní voj {Battell} a zadní voj {Rereward}. Kdyby však muži byli dokonalí a pohotoví, mohlo by se dostatečné vojsko dobře rozdělit do několika batalionů ve dvou nebo třech liniích {fronts}, skoro po způsobu starých Římanů, aby jeden doplňoval a podpíral druhý.[^4] To je věc velké důležitosti, zvláště kdyby došlo k bitvě v otevřeném poli, protože si [bataliony] mohou střídavě oddechnout a navzájem si pomáhat; ale to se v našem věku vidí zřídka.
+- typ: odstavec
+  de: |-
+    Gent. What meane you by a sufficient and competent armie.
+  cs: |-
+    Šlechtic: Co rozumíte dostatečným a náležitým vojskem?
+- typ: odstavec
+  de: |-
+    Capt. Not a handfull of men of three or foure thousand, as we vse now a dayes: But I vnderstand that a sufficient and able armie should conteine 12000 pikes and short weapons or there abouts, and as many shot; making 24000 in both and also 6000 horse.
+  cs: |-
+    Kapitán: Ne hrstku tří nebo čtyř tisíc mužů, jak to dnes děláme. Rozumím tím, že dostatečné a schopné vojsko má obsahovat asi 12000 pikenýrů a krátkých zbraní a stejně tolik střelců, což dělá dohromady 24000, a k tomu 6000 jezdců.[^5]
+- typ: odstavec
+  de: |-
+    Gent. How would you repart these 12000 pikes and short weapon into 3 battallions, distinguished into vantgard, battell, and reareward: or into more
+  cs: |-
+    Šlechtic: Jak byste rozdělil těchto 12000 pikenýrů a krátkých zbraní do 3 batalionů, rozlišených na předvoj, hlavní voj a zadní voj, nebo do více
+poznamky:
+- n: 1
+  text: 'Marginálie: *A declaration of these Crosse battels.* – Výklad těchto křížových šiků.'
+- n: 2
+  text: 'Marginálie: *Speculation without practise, but halfe the Arte.* – Úvaha bez praxe je jen polovina umění.'
+- n: 3
+  text: 'Marginálie: *To deuide a small power into many parts, dangerous.* – Rozdělit malou sílu na mnoho částí je nebezpečné.'
+- n: 4
+  text: Narážka na římský manipulární šik ve třech liniích (hastati, principes, triarii), v nichž se přední linie mohla stáhnout mezerami do zadních a ty ji vystřídaly.
+- n: 5
+  text: 'Marginálie: *What to be a sufficient armie.* – Co je dostatečné vojsko.'

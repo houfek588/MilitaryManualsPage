@@ -1,0 +1,42 @@
+id: 084
+list: '84'
+strana: verso
+sken: 91
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The figure of 11000 pikes, reparted into 12 battallions.
+  cs: Obrazec 11000 pikenýrů rozdělených do 12 batalionů
+- typ: obrazek
+  soubor: obrazec-91.jpg
+  popis: 'Tři linie batalionů označené 1, 2 a 3. Linie 1: pět batalionů po 31 mužích v řadě, uvnitř 961 (31 × 31); linie 2: čtyři bataliony po 961 mužích, stojící proti mezerám první linie; linie 3: tři bataliony po 25 mužích v řadě, uvnitř 625 (25 × 25). Součet dvanácti batalionů je 9 × 961 + 3 × 625 = 10524 mužů. Na okraji marginálie „Into twelue battallions“ (do dvanácti batalionů).'
+- typ: odstavec
+  de: |-
+    Gent. The first or vantgard of the 11000 pikes reparted into 3 battels, containeth 4900 piquiers, whose square roote is 70, which is 70 rankes, and 70 men per ranke, or 70 in front, and 70 in flanke, or 70 ranks and 70 files: all which is all one. In the second of those 3 battels, distinguished by name of battell, is contained 3969 pikes whose square roote is 63 containing so many men in front and flanke. Lastly, the third of those battels, tearmed by the name of reareward, doth containe 1936 pikes, the cubike roote whereof is 44, and so many it containeth in front and flanke: being all square battels of men.
+  cs: |-
+    Šlechtic:[^1] První šik neboli předvoj {vantgard} z 11000 pikenýrů {pikes} rozdělených do 3 šiků {battels} obsahuje 4900 pikenýrů {piquiers}; druhá odmocnina {square roote} z toho je 70, to je 70 řad {rankes} a 70 mužů v řadě, neboli 70 na čele {front} a 70 na boku {flanke}, neboli 70 řad a 70 zástupů {files} – což je všechno jedno.[^2] Ve druhém z těchto 3 šiků, nazvaném hlavní voj {battell}, je obsaženo 3969 pikenýrů; druhá odmocnina z toho je 63 a tolik mužů má na čele i na boku.[^3] Konečně třetí z těchto šiků, nazvaný zadní voj {reareward}, obsahuje 1936 pikenýrů; třetí odmocnina {cubike roote} z toho je 44[^4] a tolik [mužů] má na čele i na boku. Všechno to jsou šiky čtvercové co do mužstva.
+- typ: odstavec
+  de: |-
+    Now in the marching of these battels vp to fight, there is great and many considerations to be had; both for the wind, the sunne, and aduantage of ground, and also the quantity and quality of the enemy: as whether he do exceede more in foote, then in horse; and also their maner and forme of embattailing. All which considerations, and many more, must proceede from the good capacity, sound intendement, and militarie skill of our Generall, and other commanders of our army; vnto whom if it shall so seeme necessary, and occasion so require, first to leade the vantgard alone to fight, the same is afterward to be seconded by the battel, marching vp by the right or left flanke of the vantgard, and ioyning with whom, may renew the fight a fresh. And then if it fall out, that they should be againe distressed, the rereward is then to march vp vpon either the right or left side, as cause shall most require, and so ioyning with the other two, to renew againe their encounter and fight, wherein both skill valour, and vertue must be shewed.
+  cs: |-
+    Při vedení těchto šiků do boje je třeba brát velké a mnohé ohledy – na vítr, na slunce a na výhodu terénu, a také na počet a jakost nepřítele: zda má větší převahu v pěchotě, nebo v jízdě, a také na jeho způsob a tvar šikování.[^5] Všechny tyto ohledy a mnoho dalších musí vycházet z dobrých schopností, zdravého úsudku a vojenské dovednosti našeho generála {Generall} a ostatních velitelů našeho vojska. Uznají-li za nutné a bude-li to příležitost vyžadovat, aby nejprve vedli do boje samotný předvoj, má jej potom podpořit hlavní voj, který přitáhne po pravém nebo levém boku předvoje a spolu s ním může obnovit boj nanovo. A stane-li se pak, že by byli opět v tísni, má přitáhnout zadní voj {rereward} po pravé nebo levé straně, jak to nejvíce bude vyžadovat potřeba, a spojen s oběma ostatními obnovit znovu jejich střetnutí a boj; v tom se musí ukázat dovednost, udatnost i ctnost.
+- typ: odstavec
+  de: |-
+    And whereas I haue in those battels proportioned 70 men to the depth of the vangard, and but 63 to the battell, and 44 to the rereward, the which drawne
+  cs: |-
+    A pokud jde o to, že jsem v těchto šicích určil předvoji hloubku 70 mužů, hlavnímu voji jen 63 a zadnímu voji 44,[^6] což, když se
+poznamky:
+- n: 1
+  text: 'Tisk uvádí jako mluvčího „Gent.“ (šlechtice), ačkoli výklad zjevně patří kapitánovi; snad tisková chyba místo „Capt.“. Ponecháno podle tisku.'
+- n: 2
+  text: 'Marginálie: *Vantgard.* – Předvoj.'
+- n: 3
+  text: 'Marginálie: *Battell.* – Hlavní voj.'
+- n: 4
+  text: 'Marginálie: *Reareward.* – Zadní voj. – „Cubike roote“ je i zde chybně místo druhé odmocniny (√1936 = 44), srov. [[073|str. 73]].'
+- n: 5
+  text: 'Marginálie: *Many considerations in bringing men to fight.* – Mnohé ohledy při vedení mužů do boje.'
+- n: 6
+  text: 'Marginálie: *A consideration.* – Úvaha.'

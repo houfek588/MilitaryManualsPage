@@ -1,0 +1,76 @@
+id: '015'
+list: '15'
+strana: recto
+sken: 22
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: THE SECOND BOOKE OF WARRE DISCOVRSES AND MARTIAL DISCIPLINE.
+  cs: Druhá kniha válečných rozprav a vojenské kázně
+- typ: nadpis
+  uroven: 2
+  de: 'The first Dialogue:'
+  cs: První rozhovor
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Wherein is declared the particular parts of sundrie Martiall Officers, from the Caporall to the Captaine of Infanterie.
+  cs: |-
+    V němž se vykládají jednotlivé povinnosti různých vojenských důstojníků od kaprála {Caporall} po kapitána {Captaine} pěchoty
+- typ: odstavec
+  de: |-
+    Gentleman. CVrteous Captaine, your yesterdayes Discourses, haue giuen vs such content, that we are now inflamed to know further herein. Wherefore I beseech you to proceede with your Martiall matters, describing vnto vs each office in particular, whereunto my selfe, and these other Gentlemen will giue our diligent attention.
+  cs: |-
+    Šlechtic: Laskavý kapitáne, vaše včerejší rozpravy nás tak potěšily, že nyní hoříme touhou dozvědět se o tom víc. Prosím vás proto, pokračujte ve svém výkladu o válečných věcech a popište nám každý úřad zvlášť; já i tito ostatní pánové vám budeme pozorně naslouchat.[^1]
+- typ: odstavec
+  de: |-
+    Capt. The orders obserued by Antiquitie I let passe, falling in few tearmes, to our Moderne customes, wherein you shall vnderstand, that all Campes are framed of Men, Weapons, Munition, and good Chieftaines, wherein there is some difference in euery Nation; but the course which herein I meane to follow, shal be most after the Italian & Spaniard, who haue had the chiefe managing of warres in Europe these 50. or 60. yeares; and with whom I haue most frequented and serued.
+  cs: |-
+    Kapitán: Řády zachovávané ve starověku pominu a přejdu několika slovy k našim novodobým zvyklostem. Vězte tedy, že každé vojsko {Campes}[^2] se skládá z mužů, zbraní, střeliva a dobrých velitelů, v čemž je u každého národa jistý rozdíl. Postup, který tu hodlám sledovat, se však bude nejvíce řídit Italy a Španěly, kteří posledních 50 či 60 let měli v Evropě hlavní slovo ve vedení válek a s nimiž jsem se nejvíce stýkal a u nichž jsem nejvíce sloužil.[^3]
+- typ: odstavec
+  de: |-
+    A Royall campe therefore, being leuied and gathered, the Prince with his Councell of warre, appointeth a most sufficient Generall, then a Campe-master generall, a Captaine generall of the Cauallerie, a Captaine generall of the Artillerie: the Campe is deuided into sundry Tertios or Regiments; ouer euery regiment a Campe-maister or Colonell; the Campe-maister deuides his regiment into companies, ouer euery company a Captaine, also euery Regiment hath his Sergeant Maior, and ouer the whole armie a Sergeant Maior Generall.
+  cs: |-
+    Když je tedy královské vojsko odvedeno a shromážděno, ustanoví panovník se svou válečnou radou nanejvýš schopného generála {Generall}, dále polního maršálka {Campe-master generall}, generálního kapitána {Captaine generall} jízdy a generála dělostřelectva {Captaine generall of the Artillerie}.[^4] Vojsko se dělí na několik tercií {Tertios} neboli pluků {Regiments}; nad každým plukem stojí plukovník {Campe-maister} neboli {Colonell}.[^5] Plukovník dělí svůj pluk na setniny {companies}[^6] a nad každou setninou stojí kapitán {Captaine}; každý pluk má též svého nejvyššího šikovatele {Sergeant Maior} a nad celým vojskem je generální nejvyšší šikovatel {Sergeant Maior Generall}.[^7]
+- typ: odstavec
+  de: |-
+    Touching the number of a seuerall Company, some thinke 100. some 150. sufficient; but whether it be of 100. 150. 200. 300. or more, or a Regiment of such seuerall companies, being fitted with Captaines and Officers of sufficiencie, it importeth not much: for some Captaines can better gouerne 300. then some others 150.
+  cs: |-
+    Co se týče počtu [mužů] jedné setniny, někteří pokládají za dostatečný počet 100, jiní 150. Ať je to však 100, 150, 200, 300 nebo více, anebo pluk z takových jednotlivých setnin, nezáleží na tom příliš, jen když jsou opatřeny schopnými kapitány a důstojníky: neboť někteří kapitáni dovedou lépe vést 300 [mužů] než jiní 150.[^8]
+- typ: odstavec
+  de: |-
+    Now the Captaine, hauing his company appointed which he is to direct, gouern and commaund, he chuseth his Lieutenant, Ensigne, Sergeant, Drumme, Phifes, & Cabos de squadra, or Caporals, and Cabos de camera. Now for sundry & often occasions offred in warre, the which must be encountred with order, policy & gouernment of numbers, more or lesse, it is necessary to deuide the companies into Squadras, as
+  cs: |-
+    Když tedy má kapitán přidělenu setninu, kterou má řídit, spravovat a jí velet, vybere si svého poručíka {Lieutenant}, praporečníka {Ensigne}, šikovatele {Sergeant}, bubeníka {Drumme}, pištce {Phifes}, kaprály (cabos de squadra) čili {Caporals} a velitele světnic (cabos de camera).[^9] Protože se ve válce naskýtají různé a časté příležitosti, jimž je třeba čelit pořádkem, rozvahou a řízením většího či menšího počtu [mužů], je nutné rozdělit setniny na družstva {Squadras},[^10] jak
+poznamky:
+- n: 1
+  text: |-
+    V tisku stojí nad replikou samostatný řádek „Gentleman.“ (jméno mluvčího vysázené celým slovem) a replika začíná zdobnou iniciálou C (rostlinný dřevořez), doplněnou do slova „CVrteous“. Nad nadpisem knihy je ozdobná dřevořezová lišta (rostlinné rozviliny s maskami).
+- n: 2
+  text: |-
+    „Campe“ (podle špan. *campo*) znamená u Barreta často celé polní vojsko, nejen ležení; tak i zde a níže („A Royall campe“, „the Campe is deuided“). Marginálie: *All Campes formed of men, weapons, munition, and good Chiefes.* – Každé vojsko se skládá z mužů, zbraní, střeliva a dobrých velitelů.
+- n: 3
+  text: |-
+    Barret sloužil řadu let v cizích službách, mj. ve španělském a italském vojsku; španělská pěchota (tercia) platila ve 2. polovině 16. století za vzor vojenského řádu. Proto Barret užívá mnoho španělských a italských termínů (vykládá je ve slovníčku na konci knihy).
+- n: 4
+  text: |-
+    Marginálie: *The Commaunders of a campe in degrees.* – Velitelé vojska podle hodností. „Campe-master generall“ (špan. *maestre de campo general*) je podle Barretova výkladu cizích slov „u nás nejvyšší maršálek“ (high Marshall of the field), tj. druhý muž po generálovi, který řídí ležení a pochod. „Captaine generall of the Artillerie“ – velitel dělostřelectva celého vojska.
+- n: 5
+  text: |-
+    Marginálie: *Armie is deuided into sundry Regiments.* – Vojsko se dělí na několik pluků. Tercio (špan.) – pluk španělské pěchoty. Campe-maister (špan. *maestre de campo*) – u Barreta velitel pluku, tedy plukovník (ve výkladu cizích slov: „Campe-maister, in Spanish Maestro del Campo, is a Colonell“).
+- n: 6
+  text: |-
+    Marginálie: *The Regiment into sundry bandes.* – Pluk [se dělí] na několik setnin.
+- n: 7
+  text: |-
+    Marginálie: *The officers of a Regiment.* – Důstojníci pluku. Nejvyšší šikovatel (Sergeant Maior) řídil šikování a výcvik pluku; generální nejvyšší šikovatel (Sergeant Maior Generall) totéž pro celé vojsko.
+- n: 8
+  text: 'Marginálie: *The number of a Band.* – Počet [mužů] setniny.'
+- n: 9
+  text: |-
+    Marginálie: *The Captaine and his officers of a Companie.* – Kapitán a jeho důstojníci setniny. „Cabo de escuadra“ (špan.) = velitel družstva čili kaprál, „cabo de camara“ = velitel světnice, podřízený kaprálovi, velí 10–12 mužům sdílejícím ubytování (*camarada*); viz Barretův výklad cizích slov na konci knihy.
+- n: 10
+  text: |-
+    „Squadra“ (špan. *escuadra*, it. *squadra*) – podle Barretova slovníčku část setniny o 20–25 mužích pod kaprálem; zde překládáno „družstvo“, na rozdíl od „squadron“ (šik, čtverec).

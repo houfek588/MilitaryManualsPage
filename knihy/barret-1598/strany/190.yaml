@@ -1,0 +1,18 @@
+id: '190'
+list: '190'
+strana: verso
+sken: 199
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The Table of Battallions of the grand square of men.
+  cs: Tabulka batalionů velkého čtverce co do mužstva[^1]
+- typ: obrazek
+  soubor: obrazec-199.jpg
+  popis: |-
+    Početní tabulka rozdělení velkých šiků čtvercových co do mužstva z protější [[189|str. 189]] (10000, 9801, 9604, 9409, 9216 a 9025 pikenýrů) na 3, 5 a 7 batalionů. Sloupce jsou v záhlaví číslovány podle výkladu na [[185|str. 185]]: 1 – celkový počet velkého šiku; 2 – na kolik batalionů se dělí (3, 5, 7; skupina sloupců 2–4 se pro každé dělení opakuje třikrát vedle sebe); 3 – počet mužů v každém jednotlivém batalionu (vždy čtverec celého čísla, např. pro 10000 na 3 bataliony 3481, 3249, 3249, tj. 59², 57², 57²); 4 – zbytek, nebo přebytek proti velkému čtverci (u 10000: 21 při 3, 35 při 5 batalionech). Bataliony k velkému šiku o 10000 ukazují obrazce na [[187|str. 187]] a [[188|188]]. Čísla nejsou přepsána; tiskové chyby viz poznámka.
+poznamky:
+- n: 1
+  text: "Tiskové chyby a nesrovnalosti (ověřeno výpočtem a ve skenu): u 10000 na 3 bataliony je třetí číslo „3299“ místo 3249 (viz obrazec na str. 187), na 5 batalionů první číslo „2340“ místo 2304 (48²); u 10000 na 7 batalionů je zbytek uveden „0“, ačkoli 5 × 1444 + 2 × 1369 = 9958 (zbytek 42). U 9604 na 7 je zbytek „17“, správně 21 (7 × 1369 = 9583); u 9216 na 5 a 7 batalionů a u 9409 na 5 batalionů součet batalionů velký čtverec přesahuje (o 20, 75 a 10), ale slovo *ouer* chybí a uvedená čísla 10 a 25 nesouhlasí (u 9409 je sloupec prázdný); u 9025 je sloupec 4 prázdný (zbytky by byly 59, 35 a 18)."

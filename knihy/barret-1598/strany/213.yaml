@@ -1,0 +1,21 @@
+id: '213'
+list: '213'
+strana: recto
+sken: 222
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    The Table of Broad square, or twyfold Battels.
+  cs: |-
+    Tabulka širokých {Broad square} čili dvojnásobných šiků {twyfold Battels}[^1]
+- typ: obrazek
+  soubor: obrazec-222.jpg
+  popis: |-
+    Tabulka širokých (dvojnásobných) šiků v poměru 2 : 1 o 11 sloupcích pro šiky od 10 082 mužů (71 v boku, 142 v čele) sestupně po 9800 (70/140), 9522 (69/138), 9248 (68/136), 8978 (67/134), 8712 (66/132), 8450 (65/130), 8192 (64/128), 7938 (63/126) až 7688 mužů (62/124); každý šik má 5 řádků pro pochod po 3, 5, 7, 9 a 11 mužích v řadě. Význam sloupců podle svislých vysvětlivek pod tabulkou na [[223|str. 223]]: 1 – počet pikenýrů, kteří se mají sešikovat; 2 – počet mužů v boku (horní číslo) a v čele (dolní číslo, dvojnásobek); 3 – kolik mužů jde v řadě při pochodu; 4 – kolik je řad; 5 – zbývající muži mimo řady; 6 – manipuly čili díly; 7 – zbytky manipulů čili dílů; 8 – celkový počet zbytků manipulů; 9 – pochod zbytků manipulů; 10 – počet řad, jimiž se šik obestaví čili obepne; 11 – celkový počet obepínajících střelců. U šiků 8192 a 7938 jsou řádky v tisku posunuté (čísla sloupců 9–11 šiku 7938 začínají o řádek výš než ostatní). Příklad: 10 082 mužů jde po 3 v řadě v 3360 řadách a 2 zbývají; obepnutí šiku 142 × 71 třemi řadami střelců vyžaduje 1314 střelců (2 × 3 × (142 + 71) + 4 × 3 × 3), pěti řadami 2230 atd. Čísla tabulky se nepřepisují.
+poznamky:
+- n: 1
+  text: |-
+    V záhlaví je místo čísla strany 213 vytištěno chybně „195“. Široký šik má vždy dvakrát tolik mužů v čele jako v boku, počet mužů je tedy dvojnásobkem druhé mocniny čísla v boku (10 082 = 2 × 71²).

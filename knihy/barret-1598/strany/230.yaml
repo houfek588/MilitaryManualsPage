@@ -1,0 +1,28 @@
+id: '230'
+list: '230'
+strana: verso
+sken: 239
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The figures and tables of sundry Battallions for Crosse battels.
+  cs: Obrazce a tabulky různých batalionů {Battallions} pro křížové šiky {Crosse battels}
+- typ: odstavec
+  de: |-
+    I Haue here ensuing figured & layd down diuerse euen Battallions, by 4, 8, 12, or 16, to make a Crosse battell without filling the center, so as euery 4 battallions do make a Crosse battel with center vnfilled: 8 maketh 2 Crosse battels; 12 maketh 3, and 16 maketh 4, without filling the center of either of them. Also there is for 5 battallions, to make a Crosse battell with the center filled, 10 to make 2, and 15 to make 3, and 20 to make 4, euen from the root of 5, which multiplied in it self maketh 25; and so vpwards vnto 1000, as by these figures & tables folowing may appeare. Where in the first columne is set downe the square root of euery seuerall battallion: in the 2 columne, the number contained in euery seuerall battallion: in the 3 columne, whether they be set by 4 battallions, with the center vnfilled; or by 5 battallions with the center filled: and in the 4 columne, the whole number contained in the whole Crosse battel. In the 5 columne, there is 8 to make 2 Crosse battels, with the center vnfilled; and 10 to make 2 Crosse battels, with the center filled. In the 6 columne, the number contained in the said crosse battels. In the 7 columne is 12 to make 3, with center vnfilled; and 15 to make 3 with the center filled. In the 8 columne, the number contained in each. And in the 9 columne is set downe 16 to make 4 Crosse battels with center vnfilled; and 20 to make 4 Crosse battels with center filled. The 10 columne signifieth the number of each of them Crosse battels. Note, that in the said void spaces of the 4 angles of each of these Crosse battels, is to be placed the shot belonging to the sayd Crosse battels, as in the two other small figures may appeare.
+  cs: |-
+    Zde níže jsem nakreslil a rozvrhl různé rovné bataliony po 4, 8, 12 nebo 16, aby z nich byl křížový šik bez vyplněného středu: každé 4 bataliony tak tvoří křížový šik s nevyplněným středem, 8 jich dá 2 křížové šiky, 12 tři a 16 čtyři, a to vesměs bez vyplnění středu. Dále jsou tu po 5 batalionech, aby z nich byl křížový šik s vyplněným středem; 10 jich dá 2, 15 tři a 20 čtyři. Začíná se od odmocniny {square root} 5, která násobena sama sebou dává 25, a pokračuje se výš až do 1000[^1], jak je patrné z následujících obrazců a tabulek. V prvním sloupci je uvedena odmocnina každého jednotlivého batalionu; ve 2. sloupci počet mužů v každém jednotlivém batalionu; ve 3. sloupci, zda se staví po 4 batalionech s nevyplněným středem, nebo po 5 batalionech s vyplněným středem; a ve 4. sloupci celkový počet mužů v celém křížovém šiku. V 5. sloupci je 8 [batalionů] na 2 křížové šiky s nevyplněným středem a 10 na 2 křížové šiky s vyplněným středem. V 6. sloupci je počet mužů v těchto křížových šicích. V 7. sloupci je 12 [batalionů] na 3 [šiky] s nevyplněným středem a 15 na 3 s vyplněným středem. V 8. sloupci počet mužů v každém z nich. A v 9. sloupci je uvedeno 16 [batalionů] na 4 křížové šiky s nevyplněným středem a 20 na 4 křížové šiky s vyplněným středem. 10. sloupec udává počet mužů každého z těchto křížových šiků. Pozn.: do prázdných prostor ve 4 rozích každého z těchto křížových šiků se mají postavit střelci {shot}, kteří k nim patří, jak je patrné ze dvou dalších malých obrazců.
+- typ: nadpis
+  uroven: 3
+  de: The figures of Crosse battels, with center vnfilled and filled.
+  cs: Obrazce křížových šiků s nevyplněným a vyplněným středem
+- typ: obrazek
+  soubor: obrazec-239.jpg
+  popis: |-
+    Dva velké křížové šiky z pikenýrů postavené nad sebou a po stranách dva malé křížové šiky se střelci. Velké kříže jsou složeny ze čtverců s nápisem „Pykes 100“ (pikenýrů 100) a čísly 10 u horní a pravé strany (10 mužů v čele, 10 řad). Horní kříž má čtyři takové bataliony (nahoře, vlevo, vpravo a dole) kolem prázdného středového pole – křížový šik s nevyplněným středem (400 pikenýrů). Dolní kříž má pět batalionů (nahoře, vlevo, uprostřed, vpravo a dole) – křížový šik s vyplněným středem (500 pikenýrů); spodní rameno horního kříže a horní rameno dolního kříže stojí pod sebou uprostřed obrazce. Po obou stranách mezi kříži je po jednom malém kříži 3 × 3 pole o 25 mužích (čísla 5 nahoře i po straně, tj. 5 × 5): v rozích „shott 25“ (střelců 25), na ramenech „pykes 25“ (pikenýrů 25). Levý malý kříž má prázdný střed (4 oddíly pikenýrů a 4 oddíly střelců v rozích), pravý má ve středu další oddíl s číslem 5 a nečitelným, patrně obráceně vysázeným nápisem („hEhEh“) – kříž s vyplněným středem. Malé obrazce ukazují, jak se střelci staví do prázdných rohů kříže.
+poznamky:
+- n: 1
+  text: |-
+    Tabulky ([[231|str. 231]]–[[232|232]]) ve skutečnosti vedou od odmocniny 5 až do odmocniny 50, tj. do batalionu o 2500 mužích a do křížových šiků o necelých 10 000 až 11 760 mužích; „1000“ je snad tisková chyba za 10 000 (srov. tabulku sedmi batalionů, která končí číslem 10 108).

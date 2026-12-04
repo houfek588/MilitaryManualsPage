@@ -1,0 +1,99 @@
+id: slovnik-6
+list: výklad cizích slov
+strana: recto
+sken: 262
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: Cariage.
+  cs: lafetu[^1].
+- typ: seznam
+  de:
+  - |-
+    Taisses, a French word, and is the arming of the thighes, annexed vnto the forepart of the Corslet.
+  - |-
+    Terraplene, an Italian word, and is the earth that is rampired and filled vp vnto the inside of any wall or bulwarke.
+  - Tertio, a Spanish word, and is a Regiment of souldiers.
+  - |-
+    Tertiare, a Spanish word, and is to third the pike, either to beare the same vpon his shoulder, or to charge the same ouer hand.
+  - Trauessa, a Spanish word, and is a flanker of a wall.
+  - Tragon, is the reareward of the squadron, or battell.
+  - Trench, a French word, is the ditch about the wall.
+  - |-
+    Tenaza, a Spanish word, is a little hold or Keepe made of one Curtine or Bulwarke.
+  cs:
+  - |-
+    Taisses – francouzské slovo; je to zbroj stehen, připojená k přední části půlzbroje {Corslet}[^2].
+  - |-
+    Terraplene – italské slovo; je to zemina navršená a nasypaná k vnitřní straně hradby nebo bašty {bulwarke}.
+  - Tertio – španělské slovo; je to pluk {Regiment} vojáků.
+  - |-
+    Tertiare – španělské slovo; znamená uchopit píku {pike} ve třetině, ať už ji nést na rameni, nebo ji sklopit k útoku vrchním úchopem[^3].
+  - Trauessa – španělské slovo; je to boční obranné dílo hradby[^4].
+  - Tragon – je to týl čtverce {squadron} nebo šiku {battell}.
+  - Trench – francouzské slovo; je to příkop kolem hradby[^5].
+  - |-
+    Tenaza – španělské slovo; je to malá tvrz čili opevnění tvořené jednou kurtinou {Curtine} nebo baštou[^6].
+- typ: odstavec
+  de: V
+  cs: V
+- typ: seznam
+  de:
+  - |-
+    Vanbraces, a French word, and is the armings for the arme from the pouldrons downeward to the hand wrest,
+  - Vanguard, a French word, and signifieth the forepart of the battell.
+  - |-
+    Vollie, a French word, and is when any kind of shot do discharge altogether.
+  cs:
+  - |-
+    Vanbraces – francouzské slovo; je to zbroj paže od náramenic {pouldrons} dolů až k zápěstí.
+  - Vanguard – francouzské slovo; znamená přední část vojska.
+  - |-
+    Vollie – francouzské slovo; je to, když jakýkoli druh střelců {shot} vypálí všichni najednou.
+- typ: odstavec
+  de: W
+  cs: W
+- typ: seznam
+  de:
+  - |-
+    The Word, which we call the watch Word, and is by the French called Mot de guet, and by the Spaniard Ennombre: wich is a word or name deliuered by the Generall or other high Commander, to be giuen vnto other officers and souldiers, standing Sentinell at their postes, whereby their watches are nightly gouerned, &c.
+  cs:
+  - |-
+    The Word – čemu my říkáme heslo {watch Word}, Francouzi Mot de guet a Španělé Ennombre: je to slovo čili jméno, které vydává generál {Generall} nebo jiný vysoký velitel, aby bylo předáno ostatním důstojníkům a vojákům stojícím na hlídce {Sentinell} na svých stanovištích; jím se každou noc řídí jejich stráže atd.[^7]
+- typ: odstavec
+  de: |-
+    Toute Puissance, honneur, glorie & louange, soit à nostre bon Dieu eternel.
+  cs: Všechna moc, čest, sláva a chvála buď našemu dobrému věčnému Bohu[^8].
+- typ: odstavec
+  de: FINIS.
+  cs: KONEC.
+- typ: obrazek
+  soubor: drevorez-262.jpg
+  popis: |-
+    Koncová ozdoba (viněta) pod závěrem knihy: dřevořezový pás s groteskami. Uprostřed v oválném rámu ze svinutého páskoví (rolverku) čelně hledící tvář s kadeřemi. Po obou stranách v kruhových úponcích groteskní hybridní tvor: z akantových listů vyrůstá lidská hlava (vlevo ženský profil, vpravo maska z listí), tělo má podobu spirálové ulity na ptačí noze, dole vlevo vybíhá úponek v dračí či rybí hlavu. Bez nápisu.
+poznamky:
+- n: 1
+  text: |-
+    Lafeta (angl. *carriage*). Špan. *taladro* znamená „vrták, nebozez“; Barret tím slovem patrně označuje zvedací stroj (zvedací kozu) k usazení hlavně na lafetu.
+- n: 2
+  text: |-
+    Stehenní plechy (fr. *tassettes*, angl. *tassets*) – lamelové plechy zavěšené na spodním okraji náprsníku, které kryjí stehna.
+- n: 3
+  text: |-
+    Špan. *terciar la pica* – uchopit píku asi v jedné třetině její délky (od zadního konce), jak se nesla na rameni nebo sklápěla k útoku vrchním úchopem (*ouer hand*, ruka nad ratištěm).
+- n: 4
+  text: |-
+    *Flanker* – dílo, z něhož se střílí podél hradby a příkopu (boční obrana). V textu knihy se *Trauesse / Trauasso* překládá „traverza“; v pozdější terminologii je traverza příčný val.
+- n: 5
+  text: |-
+    V textu knihy se *Trench* překládá „zákop“; Barret však slovo vykládá jako příkop kolem hradby (příkop a zákop v době splývají).
+- n: 6
+  text: |-
+    Tenaille – kleště, nízké dílo s dovnitř zalomenou frontou před kurtinou; srov. heslo Rauelline na předchozí straně.
+- n: 7
+  text: |-
+    *Ennombre* = špan. *el nombre* („jméno“), tj. heslo. *wich* = *which*. Čtení *nightly* je ve skenu nejisté (možné i *rightly*, „náležitě“).
+- n: 8
+  text: Závěrečná modlitba je v originále francouzsky.

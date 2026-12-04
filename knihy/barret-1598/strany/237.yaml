@@ -1,0 +1,51 @@
+id: '237'
+list: '237'
+strana: recto
+sken: 246
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: obrazec-246.jpg
+  popis: |-
+    Obdélník šiku s číslem 83 nad čelem a 28 u levého boku. Pikenýři v půlzbroji tvoří tvar písmene L: nahoře přes celou šířku pás s číslem 12 po obou stranách (12 řad v čele), podél levého boku pás s čísly 10 (10 zástupů na jediném boku); vpravo dole zbývá vnitřní obdélník pikenýrů bez zbroje.
+- typ: odstavec
+  de: |-
+    And moreouer, if with the sayd 1200 armed pikes, you would arme the front of your battell only, then deuide the 1200 pikes by 83, the number of men in front, and there will come foorth to be 14 rankes of armed pikes for the front, or head of the battell only, as in this figure following may be seene.
+  cs: |-
+    A dále: chcete-li řečenými 1200 pikenýry v půlzbroji {armed pikes}[^1] obestavět {arme} jen čelo {front} svého šiku {battell}, vydělte 1200 pikenýrů číslem 83, počtem mužů v čele, a vyjde 14 řad {rankes} pikenýrů v půlzbroji jen pro čelo čili hlavu šiku, jak je vidět na tomto následujícím obrazci.[^2]
+- typ: obrazek
+  soubor: obrazec-246b.jpg
+  popis: |-
+    Obdélník šiku s číslem 83 nad i pod ním, rozdělený vodorovnou čarou na dvě stejné poloviny. V horní polovině nápis „Armed pykes. 83. in fronte“ (pikenýři v půlzbroji, 83 v čele) a po stranách číslo 14; v dolní „Vnarmed pykes. 83. in breadth.“ (pikenýři bez zbroje, 83 na šířku) a čísla 14, vlevo svisle „14 rankes“ (14 řad). Podél celé levé strany nápis „All in Flanck. 28. rankes“ (v boku celkem 28 řad).
+- typ: odstavec
+  de: |-
+    And there remaineth 38 armed pikes, the which shall be placed, where the Sergeant Maior shall thinke most conuenient, within the body of the battell.
+  cs: |-
+    A zbývá 38 pikenýrů v půlzbroji; ti se postaví uvnitř těla šiku, kde to nejvyšší šikovatel {Sergeant Maior} uzná za nejvhodnější.
+- typ: odstavec
+  de: |-
+    Gent. We haue sufficiently vnderstood the order how to arme or embattell a peece of ground with pikes onely: wherefore I pray, shew vs now how to embattell the same seate or ground with shot or horsemen.
+  cs: |-
+    Šlechtic: Dostatečně jsme pochopili postup, jak obsadit čili sešikovat kus země samými pikenýry. Proto vás prosím, ukažte nám nyní, jak na témž místě či zemi sešikovat střelce {shot} nebo jízdu {horsemen}.
+- typ: odstavec
+  de: |-
+    Capt. Sir, to arme or imbattell a seate or peece of ground with shot, or horse, you must multiply the length of the sayd seate, and also the breadth of the same by 5 foote: putting downe (as is aforesayd) for the length, 50 pases, and for the hreadth 40 pases: & it produceth for the length 250 foote, & for the breadth, 200 foote. And now to know how many ranks, and how many shot per ranke will serue for this ground, you shall deuide the 250, and also the 200 foote by 4 foote, as before is said, to allow for euery hargubuzier his station of ground, 4 foote for length, and 4 foote for breadth. Then reparting 250 foote by 4, it produceth 50, not reckening the ouerplus: and willing to make the head of front or your battell vpon the longest breadth or part of the seate of ground, your front will come to containe 62 shot in front, and 50 rankes in flanke, as here in the figure following may appeare.
+  cs: |-
+    Kapitán: Pane, chcete-li obsadit čili sešikovat místo či kus země střelci nebo jízdou, musíte délku řečeného místa i jeho šířku vynásobit 5 stopami {foote}: zapíšete (jak bylo řečeno výše) na délku 50 kroků a na šířku 40 kroků a vyjde na délku 250 stop a na šířku 200 stop.[^3] Abyste věděl, kolik řad a kolik střelců v řadě postačí na tuto zemi, vydělíte 250 i 200 stop čtyřmi stopami, jak bylo řečeno výše, neboť každému arkebuzírovi dáváme na jeho stanoviště 4 stopy země do hloubky a 4 stopy do šířky.[^4] Rozdělíte-li tedy 250 stop po 4, vyjde 50[^5], nepočítaje přebytek; a chcete-li postavit hlavu čili čelo svého šiku na nejdelší šířku čili stranu místa, bude vaše čelo čítat 62 střelců v čele a 50 řad v boku {flanke}, jak je vidět zde na následujícím obrazci.
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *The empalement in front and on one flanke.* – Obestavění v čele a na jednom boku. (Stojí vedle horního obrazce.)
+- n: 2
+  text: |-
+    Marginálie: *The rule.* – Pravidlo. Vedle následujícího obrazce marginálie: *The front armed onely.* – Obestavěné jen čelo. – 1200 : 83 = 14, zbytek 38 (14 × 83 = 1162).
+- n: 3
+  text: |-
+    Marginálie: *To arme the sayd peece of ground with shot or horsemen.* – Jak obsadit řečený kus země střelci nebo jízdou. – V tisku „hreadth“ (tisková chyba za „breadth“).
+- n: 4
+  text: |-
+    Marginálie: *The rule. 4 foote for length, and 4 foote for breadth to euery shot for his station of ground.* – Pravidlo. Každému střelci 4 stopy do hloubky a 4 stopy do šířky na jeho stanoviště.
+- n: 5
+  text: |-
+    Tisková či početní chyba: 250 : 4 = 62 (zbytek 2), jak Barret sám uvádí v témže souvětí a na obrazci; 50 vychází z dělení 200 : 4 (počet řad). Také „head of front or your battell“ je zřejmě přehozené „head or front of your battell“.

@@ -1,0 +1,66 @@
+id: '183'
+list: '183'
+strana: recto
+sken: 192
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    shewne the orders of the embattailing of men now most in vse, with their order of impaling with armed pikes, their diuisions into Maniples, and the ready reframing of them againe into their grand square, as at large in the sayd third booke appeareth in many and diuerse places.
+  cs: |-
+    ukázal řády šikování mužů, které jsou nyní nejvíce v užívání, s jejich způsobem obestavění pikenýry v půlzbroji {armed pikes}, jejich dělením na manipuly {Maniples} a jejich pohotovým opětovným sestavením do velkého čtverce, jak je obšírně vidět ve zmíněné třetí knize na mnoha různých místech.
+- typ: odstavec
+  de: |-
+    Finally in the aforesaid third booke, in folio 89, and 90, and in the fourth booke in folio 99, I haue described the order to draw your army through straights, and difficult passages, by quartering the same into such proportions as the straights will permit: especially if the enemy do constraine you to fight in the same, as most commonly it falleth out: also in the fift booke, in folio 157 is dessigned a plat of encampement, with the arithmeticall rules of the same: in the consideration of all which, the value, and waight of this readinesse, may vnto the diligent regarders (perchance) in their seuerall descriptions, giue some manifest appearance.
+  cs: |-
+    Konečně ve zmíněné třetí knize na stranách 89 a 90 a ve čtvrté knize na straně 99 jsem popsal, jak provést vojsko soutěskami a obtížnými průchody tím, že se rozdělí na takové díly, jaké soutěsky dovolí[^1], zvláště donutí-li vás nepřítel v nich bojovat, jak se to nejčastěji stává. Také v páté knize na straně 157 je nakreslen plán ležení s aritmetickými pravidly k němu[^2]. Při uvážení toho všeho může hodnota a váha této pohotovosti v jejich jednotlivých popisech pozorným čtenářům (snad) zřetelně vyvstat.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    A declaration of the tables of battels and battallions with the arithmeticall rules to worke the same.
+  cs: |-
+    Výklad tabulek šiků a batalionů s aritmetickými pravidly k jejich výpočtu
+- typ: odstavec
+  de: |-
+    In these tables following, I haue begun with the number of 10000 armed pikes; besides the shot and short weapons, correspondent to these proportions, whereof I haue before sufficiently spoken in many places: for the diuision of which number of armed pikes, with all numbers downe ward, I haue reduced into certaine tables the proportions of diuerse battels, beginning with the square of men from the said number of 10000 pikes downward, and the same not decreasing, by 50 or 100 but by roote, as first beginning with the square roote of 10000, which is 100. The which multiplied into it selfe, maketh the said 10000: and so from the roote 100 vnto 099, and then 098, next 097, and so from roote to roote orderly, vnto the last square roote, which is 1.
+  cs: |-
+    V těchto následujících tabulkách jsem začal počtem 10000 pikenýrů v půlzbroji {armed pikes}[^3], kromě střelců {shot} a krátkých zbraní {short weapons} odpovídajících těmto poměrům, o nichž jsem již dříve na mnoha místech dostatečně mluvil. K rozdělení tohoto počtu pikenýrů v půlzbroji i všech menších počtů jsem do jistých tabulek uvedl poměry různých šiků {battels}[^4], počínaje čtvercem co do mužstva {square of men} od zmíněného počtu 10000 pikenýrů dolů, a to nikoli s úbytkem po 50 nebo 100, ale po odmocnině {roote}: nejprve od odmocniny {square roote} z 10000, která je 100 – ta vynásobená sama sebou dává zmíněných 10000 –, a tak od odmocniny 100 k 99, pak 98, dále 97 a tak po pořádku od odmocniny k odmocnině až k poslední odmocnině, která je 1.
+- typ: odstavec
+  de: |-
+    In which tables I haue directed the order of marching of an army, as the passage or way will permit: whether you shall march 3, 5, 7, 9, 11, 13, 15, or 17 in a ranke, and how many rankes they shall be. To do the which, worke thus. Deuide the whole number of men by so many in rank, as you will haue them to march in; as by 3, 5, 7, &c. The number here I haue supposed to be 10000 men, the which 10000 to haue them to march at 3 men per ranke, I do deuide 3, and it produceth 3333 rankes, and 1 man remaining, as in the margine appeareth. And if you wold haue them to march by 5, 7, 9, or any other number, per ranke, worke as you haue done with the number 3.
+  cs: |-
+    V těchto tabulkách jsem určil pořádek pochodu vojska, jak to průchod nebo cesta dovolí[^5]: zda budete pochodovat po 3, 5, 7, 9, 11, 13, 15 nebo 17 v řadě {ranke} a kolik řad to bude. Abyste to zjistili, počítejte takto[^6]: vydělte celý počet mužů počtem mužů v řadě, v jakém je chcete nechat pochodovat, například 3, 5, 7 atd. Počet jsem zde předpokládal 10000 mužů; chci-li těchto 10000 nechat pochodovat po 3 mužích v řadě, vydělím je 3 a vyjde 3333 řad a 1 muž zbude, jak je vidět na okraji[^7]. A chcete-li je nechat pochodovat po 5, 7, 9 nebo jiném počtu v řadě, počítejte stejně jako s číslem 3.
+- typ: odstavec
+  de: |-
+    Then how to deuide the battell into Maniples or parts, and so to march them vpon the way as strongly as the passage will permit; and how the Maniples comming vp shoulder to sholder, each weapon ioyneth with his like, making again the former square battell of men, with the remaines that make not vp a iust Maniple or part: and also how to march those sayd remaines that they may come vp shoulder to shoulder, with the rest of the Maniples, to make vp a iust square. To do the which, worke thus: deuide the roote of your grand number of men by so many as you would haue them to march in a Maniple, and the product will be the number of Maniples, with the remaines (if any such there bee) as for example, the square roote of 10000, is 100, the which 100 men, I do deuide by 3 and it produceth 33 Maniples, and one ranke remaining, the which 1 ranke is 100 men, the which 100 men, marching vp by 1 in a ranke, comming vp shoulder to shoulder with the grand square, maketh iust the same proportion of the grand square; as in the Tables plainly may appeare: So may you worke by 5, 7, 9, 11,
+  cs: |-
+    Dále [jsem uvedl], jak rozdělit šik na manipuly {Maniples} čili díly[^8] a nechat je tak pochodovat po cestě v takové síle, jakou průchod dovolí; a jak se manipuly, když se seřadí rameno k rameni, spojí tak, že se každá zbraň připojí k sobě podobné, a utvoří opět dřívější šik čtvercový co do mužstva {square battell of men}, i se zbytky, které nedají celý manipul čili díl; a také jak nechat tyto zbytky pochodovat, aby se mohly seřadit rameno k rameni s ostatními manipuly a doplnit celý čtverec. Abyste to zjistili, počítejte takto[^9]: vydělte odmocninu svého velkého počtu mužů počtem [mužů v řadě], v jakém je chcete nechat pochodovat v jednom manipulu, a podíl bude počet manipulů i se zbytky (jsou-li nějaké). Například odmocnina z 10000 je 100; těchto 100 mužů vydělím 3 a vyjde 33 manipulů a jedna řada zbude[^10]. Tato 1 řada je 100 mužů, a když těchto 100 mužů přitáhne po 1 v řadě a seřadí se rameno k rameni s velkým čtvercem, dá přesně týž poměr velkého čtverce, jak je zřetelně vidět v tabulkách. Tak můžete počítat s 5, 7, 9, 11
+poznamky:
+- n: 1
+  text: |-
+    Odkazy na str. [[089|89]]–[[090|90]] (třetí kniha) a [[099|99]] (čtvrtá kniha). Barret zde i jinde užívá slovo *folio* ve smyslu „strana“.
+- n: 2
+  text: |-
+    Marginálie: *In the fift booke.* – V páté knize. – Skládaná tabule ležení, viz [[157|str. 157]].
+- n: 3
+  text: |-
+    Marginálie: *The tables to 10000 armed pikes.* – Tabulky do 10000 pikenýrů v půlzbroji.
+- n: 4
+  text: |-
+    Marginálie: *The rules for the deuisions of the numbers.* – Pravidla k dělení počtů.
+- n: 5
+  text: 'Marginálie: *The order in marching.* – Pořádek pochodu.'
+- n: 6
+  text: 'Marginálie: *The rules to the same.* – Pravidla k tomu.'
+- n: 7
+  text: |-
+    Na okraji je dělení vysázené tzv. galejní (křížovou) metodou: dělenec 10000, pod ním dělitel 3333 (tj. trojka opakovaná pod každou číslicí), nad ním zbytek 1 a vpravo v závorce podíl 3333 1/3 *rankes* (řad).
+- n: 8
+  text: 'Marginálie: *To deuide it into Maniples.* – Rozdělit jej na manipuly.'
+- n: 9
+  text: 'Marginálie: *The rule to do it.* – Pravidlo, jak to udělat.'
+- n: 10
+  text: |-
+    Na okraji je opět vysázeno dělení galejní metodou: 100 děleno 33 (tj. 3) dává 33 1/3 *manip.* (manipulů), zbytek 1 [řada]. Manipul tu znamená pruh čtverce široký 3 muže v řadě a táhnoucí se celou jeho hloubkou (tj. 3 zástupy po 100 mužích); zbývající „řada“ (*ranke*) o 100 mužích je ve skutečnosti jeden zástup, který pochoduje po 1 muži v řadě.

@@ -1,0 +1,65 @@
+id: '049'
+list: '49'
+strana: recto
+sken: 56
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    or to defend; and also according to the situation of the ground, and shall serue only to haue in a readinesse and memory, all that which a battell well ordered would require, according to the ground where it shall be; so that there shall neede no more but to commaund the men to be marshalled into the order that shall bee appointed to the framing of the battell, according to the situation of the ground. But first I will set you downe orderly a table of proportionall numbers, in such proportion as one would make the breadth of the battell to haue vnto the length, and so many will I set downe of proportionall numbers, as shall suffice to make euery sort of battell, that may be more large then long, or equall; as hereafter shall appeare. And now of proportionall numbers, I will begin to speake of those which be in proportion of equality: as 1 to 1, 2 to 2, 3 to 3, 4 to 4, and 5 to 5, and 6 to 6, and so of more; prouided they bee of equall comparison the one to the other. But yet to frame a battell, those shall be taken which be in least proportion, as 1 to 1, and those numbers which are of equall comparison, as 1 to 1, doe serue onely to make the battell quadrat of number of men: that is, so many men in breadth as in depth of the battell. But when you will make a battell that may be of more men in breadth then in depth, then shall you take the numbers which be in proportion of inequality, so much as you wold haue the battell to be of more men in breadth then in depth; as 3 to 2, or 5 to 3, or 7 to 4, and such like, as shall be found in these tables following of numbers compared the one to the other in inequality: beginning with those of the least proportion.
+  cs: |-
+    nebo k obraně, a také podle povahy terénu; a budou sloužit jen k tomu, aby člověk měl pohotově a v paměti vše, co by dobře uspořádaný šik {battell} vyžadoval podle terénu, kde se bude nacházet, takže nebude zapotřebí nic víc než poručit, aby se muži seřadili do řádu, který bude pro sestavení šiku podle povahy terénu určen. Nejprve vám však po pořádku uvedu tabulku poměrných čísel v takovém poměru {proportion}, jaký by měla mít šířka šiku k jeho délce; a uvedu tolik poměrných čísel, kolik postačí k sestavení každého druhu šiku, který může být širší než dlouhý nebo stejný, jak se dále ukáže.[^1] Nyní tedy o poměrných číslech; začnu mluvit o těch, která jsou v poměru rovnosti, jako 1 ku 1, 2 ku 2, 3 ku 3, 4 ku 4, 5 ku 5, 6 ku 6 a tak dále, pokud jsou si navzájem rovna.[^2] K sestavení šiku se však berou ta, která jsou v nejmenším poměru, jako 1 ku 1; a čísla, která jsou si rovna, jako 1 ku 1, slouží jen k tomu, aby byl šik čtvercový co do počtu mužů, to jest aby měl tolik mužů na šířku jako do hloubky. Když však chcete sestavit šik, který by měl více mužů na šířku než do hloubky, vezmete čísla, která jsou v poměru nerovnosti, a to o tolik, o kolik chcete, aby měl šik více mužů na šířku než do hloubky, jako 3 ku 2, 5 ku 3, 7 ku 4 a podobně, jak se najdou v těchto následujících tabulkách čísel porovnaných v nerovnosti, počínaje těmi s nejmenším poměrem.[^3]
+- typ: nadpis
+  uroven: 3
+  de: A table of proportions, of so much as you would haue the battell to containe in breadth of number of men vnto the length.
+  cs: Tabulka poměrů – kolik mužů má šik obsahovat na šířku v poměru k délce
+- typ: nadpis
+  uroven: 3
+  de: Proportion of Equalitie.
+  cs: Poměr rovnosti
+- typ: odstavec
+  de: |-
+    As 1 to 1, that is, the battell to containe so many men in breadth as in length.
+  cs: |-
+    Jako 1 ku 1, to jest šik má obsahovat tolik mužů na šířku jako na délku.
+- typ: nadpis
+  uroven: 3
+  de: Proportions of Inequalitie.
+  cs: Poměry nerovnosti[^4]
+- typ: odstavec
+  de: |-
+    That is, the battell to be more broade then long, or more in front then in flanke.
+  cs: |-
+    To jest šik má být širší než dlouhý, čili mít více [mužů] v čele {front} než na boku {flanke}.
+- typ: seznam
+  de:
+  - As 2 to 1, that is, the battell twice so broade as long.
+  - 3 to 1, that is, three times so broade as long.
+  - 4 to 1, that is, foure times so broade as long.
+  - 5 to 1, that is, fiue times so broade as long,
+  - 6 to 1, that is, sixe times so broade as long.
+  cs:
+  - Jako 2 ku 1, to jest šik dvakrát tak široký jako dlouhý.
+  - 3 ku 1, to jest třikrát tak široký jako dlouhý.
+  - 4 ku 1, to jest čtyřikrát tak široký jako dlouhý.
+  - 5 ku 1, to jest pětkrát tak široký jako dlouhý.
+  - 6 ku 1, to jest šestkrát tak široký jako dlouhý.
+- typ: obrazek
+  soubor: obrazec-56.jpg
+  popis: |-
+    Tři tabulky poměrů nerovnosti; v každé stojí vlevo smíšené číslo, svorka a vpravo odpovídající poměr celých čísel („as … to …“). První tabulka: 1⅕ jako 6 ku 5, 1¼ jako 5 ku 4, 1⅓ jako 4 ku 3, 1⅖ jako 7 ku 5, 1½ jako 3 ku 2, 1⅗ jako 8 ku 5, 1⅔ jako 5 ku 3 (vytištěno chybně „11⅔“), 1¾ jako 7 ku 4, 1⅘ jako 9 ku 5. Druhá tabulka: 2⅕ jako 11 ku 5, 2¼ jako 9 ku 4, 2⅓ jako 7 ku 3, 2⅖ jako 12 ku 5, 2½ jako 5 ku 2, 2⅗ jako 13 ku 5, 2⅔ jako 8 ku 3, 2¾ jako 11 ku 4, 2⅘ jako 14 ku 5. Třetí tabulka: 3⅕ jako 16 ku 5, 3¼ jako 13 ku 4, 3⅓ jako 10 ku 3, 3⅖ jako 17 ku 5, 3½ jako 7 ku 2 (vytištěno „07 to 2“), 3⅗ jako 18 ku 5, 3⅔ jako 11 ku 3, 3¾ jako 15 ku 4, 3⅘ jako 19 ku 5. Tabulky pokračují na další straně.
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *Proportionall numbers seruing to the setting of battels.* – Poměrná čísla sloužící k šikování.
+- n: 2
+  text: |-
+    Marginálie: *Proportions of equality.* – Poměry rovnosti.
+- n: 3
+  text: |-
+    Marginálie: *Proportions of inequality.* – Poměry nerovnosti. Barret tu vyjadřuje poměr šířky k hloubce šiku počtem mužů, nikoli plochou (srov. str. [[050|50]]).
+- n: 4
+  text: |-
+    Obrazec je čten ze skenu mikrofilmu; drobné zlomky jsou místy zkomolené (např. „11⅔“ místo 1⅔, „07 to 2“ místo 7 to 2). V popisu jsou uvedeny hodnoty správné, odvozené z pravidla na str. [[050|50]].

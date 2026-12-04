@@ -1,0 +1,70 @@
+id: '150'
+list: '150'
+strana: verso
+sken: 157
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    the other, and the woods, hils, vallies, plaines, riuers, brookes, springs, fountaines, lakes, fennes, & Maris; & whether the ground be sandy, stony, or claie, dry, or wet, with all other particularities thereunto appertaining.
+  cs: |-
+    druhého a s lesy, kopci, údolími, pláněmi, řekami, potoky, prameny, studánkami, jezery, slatinami a močály; a [má vědět], zda je půda písčitá, kamenitá nebo jílovitá, suchá, nebo mokrá, se všemi ostatními podrobnostmi, které k tomu náležejí.[^1]
+- typ: nadpis
+  uroven: 2
+  de: THE SECOND DIALOGVE.
+  cs: Druhý rozhovor
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Wherin is entreated, what officers are attendant vpon the Camp-maister, when he goeth to encampe; the care to be had therein; the orders that he appointeth in setting the Corps de guards, Sentinels, and scouts; and placing the Artillerie and munition: the sure conuoying of the camp-victualers, and their duties for the same, &c.
+  cs: |-
+    V němž se pojednává o tom, jací důstojníci doprovázejí polního maršálka,[^2] když jede rozložit ležení, jaká péče se tomu má věnovat, jaké rozkazy vydává při rozestavení hlavních stráží, hlídek a zvědů a při umístění dělostřelectva a munice, o bezpečném doprovodu markytánů ležení a o jejich povinnostech v tom atd.
+- typ: odstavec
+  de: |-
+    Gentleman. I Pray, what order doth the high Marshall take to encampe the whole Army, both of horse and foote, with their seuerall quarters and alodgements?
+  cs: |-
+    Šlechtic: Prosím, jak postupuje nejvyšší maršálek {high Marshall}, aby rozložil v ležení celé vojsko, jízdu i pěchotu, s jejich jednotlivými kvartýry {quarters} a ubytováním?
+- typ: odstavec
+  de: |-
+    Capt. I haue not now the leasure to demonstrate the same particularly vnto you, but reseruing it vntill the end of these discourses: where I will shew you the best manner I haue learned from any encamper.
+  cs: |-
+    Kapitán: Nyní nemám čas vám to podrobně vyložit; odkládám to tedy až na konec těchto rozprav, kde vám ukážu nejlepší způsob, jaký jsem se od kteréhokoli stavitele ležení naučil.[^3]
+- typ: odstavec
+  de: |-
+    Gent. Well, vntill then be it; but in the meane time, what officers hath the Campe-maister Generall attendant on him, when hee goeth to encampe the Army?
+  cs: |-
+    Šlechtic: Dobře, budiž do té doby; ale zatím: jaké důstojníky má polní maršálek {Campe-maister Generall} při sobě, když jede rozložit vojsko v ležení?
+- typ: odstavec
+  de: |-
+    Capt. All the furriels maiors, or chiefe Harbingers of the Tertics of the Infantery, and the quarter maisters of all the Cauallery, and the ordinary Harbingers of all the companies of euery nation (if there be of more nations then one) and a sufficient guard, both of horse and foote about him, according as the enemy is to be suspected. Moreouer he carieth with him good and skilfull guides, and men well acquainted with the countrey, by whose opinions and intelligences (according to the seat & disposition) he formeth the encampement, & setteth euery thing in his due proportion & order, with al necessary aduertisements & regards: for it hath happened many times, that an army being encamped vpon a seat of great strength and force, and not to be assaulted, hath notwithstanding bin constrained to dislodge, by reason that their victuals, and other commodities haue bin disbarred and cut off; and so enforced of necessitie to come to the fact of armes and battell; as it succeded vnto Iames king of Scots, with our ancestours at Flodden field. And in the warres of Germany, did Charles the fift, with nothing more assure himselfe (before the arriuing of the bands of Flanders, and companies of infantery of Countie de Bury) as in knowing how to allodge his campe commodious and safe; as was to bee seene at Ingolstat, and in other alodgements: and with no other thing did he more dissolue, breake, and scatter the desseignes and forces of his enemies, as with cutting from them their victuals and commodities: causing them by such meanes to dislodge.
+  cs: |-
+    Kapitán: Všechny vrchní furýry čili hlavní kvartýrmistry {chiefe Harbingers} pěších tercií a kvartýrmistry {quarter maisters} veškeré jízdy a řadové kvartýrmistry {Harbingers} všech setnin každého národa (je-li [ve vojsku] víc národů než jeden) a dostatečnou stráž jízdy i pěchoty kolem sebe, podle toho, nakolik je třeba se nepřítele obávat.[^4] Kromě toho bere s sebou dobré a zkušené průvodce a muže dobře obeznámené se zemí; podle jejich mínění a zpráv (a podle polohy a uspořádání [terénu]) utváří ležení a staví každou věc v náležitém poměru a pořádku se všemi potřebnými výstrahami a ohledy.[^5] Mnohokrát se totiž stalo, že vojsko, které se utábořilo na místě velmi silném a pevném, na něž nebylo možno zaútočit, bylo přesto nuceno se z něho stáhnout, protože mu byly odříznuty a přerušeny potraviny a jiné potřeby; a tak bylo z nutnosti donuceno přistoupit k ozbrojenému střetu a k bitvě, jak se to přihodilo Jakubovi, králi skotskému, v boji s našimi předky [Angličany] u Floddenu.[^6] A ve válkách v Německu se Karel V. ničím jiným tak nezajistil (než dorazily setniny z Flander a pěší setniny hraběte z Bürenu) jako tím, že dovedl rozložit své ležení výhodně a bezpečně, jak bylo vidět u Ingolstadtu a v jiných leženích;[^7] a ničím jiným tak nerozvracel, nemařil a nerozptyloval záměry a síly svých nepřátel jako tím, že jim odřezával potraviny a potřeby, a tak je nutil, aby se stáhli ze svých ležení.
+- typ: odstavec
+  de: |-
+    Gent. What order doth he appoint in placing his Corps de guard, after that the Army be encamped.
+  cs: |-
+    Šlechtic: Jaký pořádek stanoví při rozestavení svých hlavních stráží {Corps de guard}, když je vojsko utábořeno?
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *Parts to be considered.* – Věci, které je třeba zvážit. Dokončení výčtu z předchozí strany (co má maršálek mít zakresleno v plánech a mapách). „Maris“ – močál, bažina (*marish*).
+- n: 2
+  text: |-
+    V podtitulu tisk píše zkráceně „Camp-maister“; míněn je polní maršálek (Campe-maister Generall), o jehož úřadu se v oddíle jedná, ne plukovník.
+- n: 3
+  text: |-
+    Barret slibuje výklad o rozložení ležení na konci knihy; skutečně ho podává v dalších rozhovorech páté knihy spolu se skládanými tabulemi ležení (str. 157–158).
+- n: 4
+  text: |-
+    Marginálie: *Officers attendant vpon the high Marshall.* – Důstojníci, kteří doprovázejí nejvyššího maršálka. „Furriels maiors“ (špan. *furrieles mayores*, fr. *fourriers majors*) – vrchní furýři, ubytovatelé tercie; „Tertics“ je tisková chyba za *Tertios* (špan. *tercios*) – španělské pěší pluky, tercie.
+- n: 5
+  text: |-
+    Marginálie: *Good and skilfull guides. Strong encampements, if commodities be cut off, not much auailable.* – Dobří a zkušení průvodci. Silná ležení, jsou-li jim odříznuty zásoby, mnoho neprospějí.
+- n: 6
+  text: |-
+    Marginálie: *Iames king of Scots at Flodden field.* – Jakub, král skotský, u Floddenu. Bitva u Floddenu (9. září 1513): Jakub IV. stál se skotským vojskem v silném postavení na Flodden Hill; hrabě ze Surrey je obešel, odřízl od Skotska a donutil Skoty sestoupit k bitvě, v níž byl král zabit.
+- n: 7
+  text: |-
+    Marginálie: *Charles the fift. To allodge a camp commodiously, is a point of great skill.* – Karel V. Výhodně rozložit ležení je věc velké dovednosti. Šmalkaldská válka 1546: Karel V. se u Ingolstadtu opevnil v ležení a odolal přesile šmalkaldského spolku, dokud mu z Nizozemí nepřivedl posily Maximilián z Egmondu, hrabě z Bürenu (v tisku „Countie de Bury“).

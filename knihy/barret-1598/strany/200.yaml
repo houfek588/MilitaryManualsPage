@@ -1,0 +1,19 @@
+id: '200'
+list: '200'
+strana: verso
+sken: 209
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The Table of Battallions of the battels of euen square.
+  cs: Tabulka batalionů šiků rovného čtverce[^1]
+- typ: obrazek
+  soubor: obrazec-209.jpg
+  popis: |-
+    Tabulka batalionů k šikům ze [[199|str. 199]] (4900, 4761, 4624, 4489, 4356 a 4225 pikenýrů), rozdělených na 3, 5 a 7 batalionů (sloupec 1 celkový počet šiku, v každé skupině sloupec 2 počet batalionů, sloupec 3 počty mužů v jednotlivých batalionech (čtvercová čísla) a sloupec 4 zbytek; význam viz [[192|str. 192]] a výklad na [[185|str. 185]]). Poslední šik je ve sloupci 1 chybně vytištěn jako 4252 místo 4225 (65²). Např. 4489 pikenýrů = 3 bataliony o 1444, 1444 a 1600 mužích (38², 38² a 40²) a zbytek 1. Čísla tabulky se nepřepisují; chyby viz poznámka.
+poznamky:
+- n: 1
+  text: |-
+    Zjištěno přepočtem a ověřeno ve skenu (v závorce správná hodnota; „přesah“ = součet batalionů je větší než šik, což má podle [[185|str. 185]] označovat slovo *ouer*): 4900 na 7: vytištěno jen 6 čísel – chybí druhé 676 (se 4 × 729 + 2 × 676 + 625 = 4893 souhlasí zbytek 7). 4761: na 3 třikrát „1520“ (zřejmě za 1521 = 39², zbytek by byl 198, tisk „20“); na 5 zbytek „28“ (17). 4624: na 3 zbytek „34“ (3 × 1521 = 4563, zbytek 61); na 7 přesah 6 neuveden. 4356: na 5 „739“ místo 729 (27²) – tištěné „5“ je přesah spočtený s 739, bez *ouer*; na 7 přesah 19 bez *ouer*. 4225 („4252“): na 3 zbytek „43“ (3 × 1369 = 4107, zbytek 118); na 7 bataliony (5 × 625 + 2 × 676 = 4477) šik přesahují o 252, tisk „3“ – čísla batalionů jsou zřejmě chybná.

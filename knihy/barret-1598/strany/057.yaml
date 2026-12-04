@@ -1,0 +1,35 @@
+id: '057'
+list: '57'
+strana: recto
+sken: 64
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The sixt figure.
+  cs: 6. obrazec
+- typ: obrazek
+  soubor: obrazec-64.jpg
+  popis: |-
+    Šestý obrazec: téměř čtvercový obdélník šiku v měřítku. Nahoře nápis „Brode 108 men in ranke“ (na šířku 108 mužů v řadě) a v obdélníku u horní hrany číslo 108; podél levého boku „Long rankes 46“ (na délku 46 řad) a číslo 46. Uprostřed nápis „A battell Quadrate of ground, containing 4968 men in number“ (šik čtvercový co do plochy o počtu 4968 mužů). Vpravo svislé měřítko dělené po 10 s nápisem „A scale of 50 pases of 5 foote to euery pase“ (měřítko 50 kroků, po 5 stopách na krok). Šik je čtvercový co do plochy: 108 mužů po 3 stopách = 324 stop, 46 řad po 7 stopách = 322 stop. Uvnitř obdélníku prosvítá text z rubu listu.
+- typ: odstavec
+  de: |-
+    Gent. Now hauing vnderstood how to frame this battaile of proportion of inequalitie, which is of more men in breadth then in length, in euerie proportion with facilitie, shew me how to arme the same with armed pikes.
+  cs: |-
+    Šlechtic: Když jsem nyní pochopil, jak snadno sestavit tento šik {battaile} v poměru {proportion} nerovnosti, tj. o více mužích na šířku než na délku, a to v každém poměru, ukažte mi, jak jej obestavět {arme} pikenýry v půlzbroji {armed pikes}.
+- typ: odstavec
+  de: |-
+    Capt. To arme this battell of inequalitie, that is, more men in front then in flanke, I wil shew you verie easily. Let vs suppose to arme this battel round about, the front, the traine, and the two sides proportionally, according to the proportion that the breadth of the said battell hath vnto the length of the same, which is, as 7 vnto 3. Adde the said 7 vnto 3, and it is 10: so shall it be as 10 to 3. Then see in 5000 men, how many be armed with corslets, and I set that there be 2000, as before is said in arming the Quadrat battell of number of men. Now shall you part these 2000 armed pikes into two proportionall parts, as 10 to 3, the one part to arme the two flanks, the other to arme the vaward and rereward of the battell; then place downe your rule in this sort. If 10 require 3, what 2000. Now multiplie 3 the second with 2000 the third, and it resulteth 6000: and this 6000 deuide by 10 the first, so will there come 600 armed men; and these 600 armed men shal be to arme the two sides: and deducting 600 out of 2000, there resteth 1400 armed men, the which are to arme the front and reregard of the battell. Now must these 600 armed men be reparted by the length of the battell, that is, by 46. so will there come 13 in ranke for the length. And of these 13 rankes, you shall place 7 per ranke on the one side, & 6 per ranke on the other side of the battel in length, as in the figure on the next page appeareth.
+  cs: |-
+    Kapitán: Jak obestavět tento šik nerovnosti, tj. o více mužích v čele než do boku {flanke}, vám ukážu velmi snadno. Předpokládejme, že chceme tento šik obestavět kolem dokola – čelo, týl {traine} a oba boky – poměrně, podle poměru, jaký má šířka řečeného šiku k jeho délce, totiž jako 7 ku 3.[^1] Sečtěte 7 a 3 a je to 10; bude to tedy jako 10 ku 3. Pak se podívejte, kolik z 5000 mužů má půlzbroj {corslets}; předpokládám, že jich je 2000, jak bylo řečeno při obestavění šiku čtvercového co do počtu mužů {Quadrat battell of number of men}. Nyní rozdělíte těchto 2000 pikenýrů v půlzbroji na dva poměrné díly, jako 10 ku 3: jeden díl k obestavění obou boků, druhý k obestavění čela a týlu šiku. Potom si sestavte trojčlenku takto: Jestliže 10 žádá 3, co 2000?[^2] Nyní vynásobte 3, druhý člen, číslem 2000, třetím členem, a vyjde 6000; těchto 6000 vydělte 10, prvním členem, a vyjde 600 obrněných mužů. Těchto 600 obrněných mužů bude obestavovat oba boky; a když odečtete 600 od 2000, zbývá 1400 obrněných mužů, kteří mají obestavět čelo a týl šiku. Nyní je třeba těchto 600 obrněných mužů rozdělit délkou šiku, tj. číslem 46; vyjde 13 v řadě {ranke} na délku. A z těchto 13 řad postavíte 7 v řadě na jednu stranu a 6 v řadě na druhou stranu šiku podél jeho délky, jak je vidět na obrazci na následující straně.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *The order how to empale with armed pikes the battels in proportion of inequalitie.* – Postup, jak obestavět pikenýry v půlzbroji šiky v poměru nerovnosti.
+- n: 2
+  text: |-
+    Tisk zde sází trojčlenku zkratkovitě s malými indexy členů: „If 10 require ²⁄₃, what ³⁄₂₀₀₀“ (horní číslice 2 a 3 označují druhý a třetí člen), tj. „jestliže 10 [žádá] 3, co [žádá] 2000?“. V přepisu jsou indexy vynechány.
+- n: 3
+  text: |-
+    Marginálie (početní výpočet): *10 — 3 — 2000; [by] 3 – 6000; 6000 [by 10] – 600; 2000 deduct 600 rest 1400; 600 [by] 46 – 13 [zbytek 2]* – „10 — 3 — 2000; [krát] 3 – 6000; 6000 [děleno 10] – 600; od 2000 odečti 600, zbývá 1400; 600 [děleno] 46 – 13.“ Zbylí 2 muži se přičtou k 1400 (s. 58).

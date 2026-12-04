@@ -1,0 +1,19 @@
+id: '204'
+list: '204'
+strana: verso
+sken: 213
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The Tables of Battallions of the battels of euen squares of men.
+  cs: Tabulky batalionů šiků rovných čtverců mužstva[^1]
+- typ: obrazek
+  soubor: obrazec-213.jpg
+  popis: |-
+    Tabulka batalionů k šikům ze [[203|str. 203]] (3136 až 2116 pikenýrů). Tabulka má už jen dvě skupiny sloupců – rozdělení na 3 a na 5 batalionů (sloupec 1 celkový počet šiku, v každé skupině sloupec 2 počet batalionů, sloupec 3 počty mužů v jednotlivých batalionech (čtvercová čísla) a sloupec 4 zbytek; význam viz [[192|str. 192]] a výklad na [[185|str. 185]]); dělení na 5 je vyplněno do šiku 2401 (u 2304 stojí jen číslo 5 bez údajů), šiky 2209 a 2116 se dělí jen na 3 bataliony. Např. 2704 pikenýrů = 3 bataliony po 900 mužích (30²) a zbytek 4. Číslo 739 ve sloupci 3 není čtvercové (27² = 729). Čísla tabulky se nepřepisují; chyby viz poznámka.
+poznamky:
+- n: 1
+  text: |-
+    Zjištěno přepočtem a ověřeno ve skenu (v závorce správná hodnota; „přesah“ = součet batalionů je větší než šik, což má podle [[185|str. 185]] označovat slovo *ouer*): 3136: na 3 přesah 1 neuveden; na 5 vytištěno šestkrát „625“ (pět batalionů = 3125, zbytek 11 neuveden). 3025: zbytky chybějí (na 3 zbytek 16, na 5 přesah 2). 2916: na 3 zbytek „14“ (1024 + 961 + 900 = 2885, zbytek 31); na 5 zbytek 36 neuveden. Na 5 neuvedeny ani zbytky u 2809 (23), 2704 (12) a 2601 (1). Přesahy bez *ouer*: 2809 na 3 (13), 2401 na 3 (8), 2304 na 3 (3), 2209 na 3 (8). „739“ (2304, 2209, 2116) místo 729; zbytky jsou spočteny s 739.

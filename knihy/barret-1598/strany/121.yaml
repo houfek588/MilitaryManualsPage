@@ -1,0 +1,57 @@
+id: '121'
+list: '121'
+strana: recto
+sken: 128
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Lege Manilia: declaring the partes of a great Commaunder in warre: which is, great experience in martiall actions; deepe knowledge in histories; a life not spotted with notable crimes; to be magnanimous and valiant; and to be beloued, feared, and followed of his souldiers: and finally to haue fortune to friend.
+  cs: |-
+    lege Manilia, kde vykládá vlastnosti velkého válečného velitele[^1]: totiž velkou zkušenost ve válečných činech, hlubokou znalost dějin, život neposkvrněný význačnými zločiny, být velkomyslný a statečný, být od svých vojáků milován, obáván a následován, a konečně mít štěstěnu za přítelkyni.
+- typ: odstavec
+  de: The end of the fourth Booke.
+  cs: Konec čtvrté knihy.
+- typ: nadpis
+  uroven: 1
+  de: THE FIFTH BOOKE OF WARRE DISCOVRSES AND MARTIAL DISCIPLINE.
+  cs: Pátá kniha válečných rozprav a vojenské kázně
+- typ: nadpis
+  uroven: 2
+  de: 'The first Dialogue:'
+  cs: První rozhovor
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Wherein is declared the election and office of a Captaine generall of the Artillerie, or Maister of the Ordinance: with certaine discourses touching fortifications, as well naturall as artificiall: and the confines of kingdomes or realmes, as well Maritime as Inland: the difficultie of their defences, to barre a strong enemie the entrie: with other particular points touching Fortes and fortified Townes.
+  cs: |-
+    V němž se vykládá o volbě a úřadu generála dělostřelectva čili mistra dělostřelectva, s několika rozpravami o opevněních přirozených i umělých a o hranicích království a říší, přímořských i vnitrozemských, o nesnadnosti jejich obrany, jak zabránit silnému nepříteli ve vstupu, a o jiných zvláštních věcech týkajících se pevností a opevněných měst
+- typ: nadpis
+  uroven: 2
+  de: |-
+    The Generall of the Artillerie, or Maister of the Ordinance, his election and office.
+  cs: Generál dělostřelectva čili mistr dělostřelectva, jeho volba a úřad
+- typ: odstavec
+  de: |-
+    Captaine. THE place and office of the Generall of the Artillerie, or Maister of the Ordinance, is appointed by the Prince. His function is of great qualitie and trust, for the reputation had of the same, and for the effects which the same performeth: and therefore is alwayes encommended and bestowed vpon personages of great grauitie and authority, and of great prudence, valour and experience: for besides the gouernement which he hath of the Artillerie of the Armie, when the same encampeth: it toucheth him, by reason and course of warre, to prouide for all the forts & strengths of the realme; and to appoint the orders for their fortification and defence.
+  cs: |-
+    Kapitán: Místo a úřad generála dělostřelectva {Generall of the Artillerie} čili mistra dělostřelectva {Maister of the Ordinance}[^2] obsazuje panovník. Jeho funkce je velké důležitosti a důvěry, pro vážnost, jaké se těší, i pro účinky, jichž dosahuje; proto se vždy svěřuje a uděluje osobám velké vážnosti a autority a velké rozvahy, statečnosti a zkušenosti[^3]. Neboť kromě správy dělostřelectva vojska, když vojsko táboří, mu podle rozumu a válečného obyčeje přísluší pečovat o všechny pevnosti a tvrze království a stanovit řády pro jejich opevnění a obranu[^4].
+- typ: odstavec
+  de: |-
+    Gent. These things are no doubt of great consideration, therefore we would
+  cs: 'Šlechtic: Tyto věci jsou bezpochyby velmi závažné, a proto bychom'
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *The parts to be in a great Commaunder in warre.* – Vlastnosti, které má mít velký válečný velitel. – Cicero, *De imperio Cn. Pompei* (*Pro lege Manilia*, 66 př. n. l.), § 28: dokonalý vojevůdce má mít znalost válečnictví, statečnost (ctnost), autoritu a štěstí; Barret Ciceronův výčet volně rozšiřuje.
+- n: 2
+  text: |-
+    *Maister of the Ordinance* – v Anglii hodnostář, který spravoval královské dělostřelectvo, zbrojnice a zásoby střeliva (Master of the Ordnance, za Alžběty I. Ambrose Dudley, hrabě z Warwicku); odpovídá německému *Zeugmeister* (zbrojmistr). Generál dělostřelectva (šp. *capitán general de la artillería*) a mistr dělostřelectva jsou u Barreta týž úřad.
+- n: 3
+  text: |-
+    Marginálie: *What personage to be chosen to be Maister of the Ordinance.* – Jaká osoba má být zvolena za mistra dělostřelectva.
+- n: 4
+  text: |-
+    Marginálie: *His dutie both abrode & at home.* – Jeho povinnost v poli i doma.

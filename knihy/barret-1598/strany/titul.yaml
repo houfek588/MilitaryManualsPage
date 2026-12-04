@@ -1,0 +1,41 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 0
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: THE THEORIKE AND PRACTIKE OF MODERNE WARRES, Discoursed in Dialogue wise.
+  cs: Teorie a praxe novodobých válek, vyložená formou rozhovoru[^1]
+- typ: odstavec
+  de: |-
+    WHEREIN IS DECLARED THE NEGLECT OF Martiall discipline: the inconuenience thereof: the imperfections of manie training Captaines: a redresse by due regard had: the fittest weapons for our Moderne Warre: the vse of the same: the parts of a perfect souldier in generall and in particular: the Officers in degrees, with their seuerall duties: the imbattailing of men in formes now most in vse: with figures and Tables to the same: with sundrie other martiall points. Written by ROBERT BARRET.
+  cs: |-
+    V níž se pojednává o zanedbávání vojenské kázně a o škodách, které z toho plynou; o nedostatcích mnoha kapitánů {Captaines}, kteří cvičí [lid]; o nápravě, bude-li tomu věnována náležitá péče; o nejvhodnějších zbraních pro naši novodobou válku a o jejich užívání; o vlastnostech dokonalého vojáka obecně i jednotlivě; o důstojnících podle hodností a o jejich jednotlivých povinnostech; o šikování mužů v sestavách nyní nejvíce užívaných, s obrazci a tabulkami k tomu; a o mnoha jiných vojenských věcech. Sepsal ROBERT BARRET.
+- typ: odstavec
+  de: Comprehended in sixe Bookes.
+  cs: Obsaženo v šesti knihách.
+- typ: odstavec
+  de: Ozar morir, da la vida.
+  cs: Odvážit se zemřít dává život.[^2]
+- typ: obrazek
+  soubor: znak-0.jpg
+  popis: |-
+    Tiskařský znak: oválný medailon s perlovcem v bohatě zdobeném kartušovém rámu s maskarony a rostlinnými úponky. Uprostřed ruka vycházející z oblaku drží kotvu za horní konec dříku nad příčníkem; kolem dříku se ovíjejí dvě listnaté ratolesti. Po obvodu nápis ANCHORA SPEI – „kotva naděje“ (podle listu Židům 6,19). Znak užíval londýnský tiskař Richard Field (převzal ho po svém mistrovi Thomasi Vautrollierovi); je to tedy pravděpodobně tiskař knihy, i když titul jmenuje jen nakladatele.
+- typ: odstavec
+  de: |-
+    LONDON, Printed for William Ponsonby. 1598.
+  cs: |-
+    V Londýně, vytištěno pro Williama Ponsonbyho. 1598.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Titul je sazen verzálkami různé velikosti a kurzívou („Discoursed in Dialogue vvise“), dvojité VV je přepsáno jako W. „Theorike and Practike“ – teorie a praxe, tj. znalost z knih a zkušenost z pole; obě slova Barret v knize staví proti sobě (viz [[005|rozdělení spisovatelů o válce]]). Rukopisné přípisky na listu se nepřepisují: vlevo nahoře signatura „416“, vpravo vedle hesla vlastnický zápis „Johannes Busby miles“ (Jan Busby, rytíř) a pod ním „Cauendo tutus“ (lat. „bezpečný opatrností“).
+- n: 2
+  text: |-
+    Španělsky, v tisku „Ozar“ místo spisovného „Osar“: „Osar morir da la vida“ – „Odvážit se zemřít dává život“, dobové španělské rčení a emblémové heslo. Barret je zde zřejmě užívá jako své osobní heslo; španělštinu, italštinu a francouzštinu znal ze služby mezi cizími národy, k níž se hlásí ve [[venovani-1|věnování]].
+- n: 3
+  text: |-
+    William Ponsonby (asi 1546–1604), přední londýnský knihkupec a nakladatel, vydavatel děl sira Philipa Sidneyho a Edmunda Spensera – tedy okruhu, k němuž patřila i rodina hrabat z Pembroke, jimž je kniha připsána. Tiskaře titul neuvádí; podle tiskařského znaku jím byl Richard Field.

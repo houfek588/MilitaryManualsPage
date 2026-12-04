@@ -1,0 +1,66 @@
+id: verse
+list: verše
+strana: verso
+sken: 7
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: William Sa. in praise of the Author and his worke.
+  cs: William Sa. ke chvále autora a jeho díla[^1]
+- typ: verse
+  de:
+  - Those that in quiet states do sing of warre,
+  - Or write instructions for the Martiall crue,
+  - Must neuer thinke t'escape the enuious iarre
+  - Of those, who wealth, not honour still pursue.
+  - For they do feare least souldiers growing strong,
+  - Commaund the pelfe which they haue gathered long.
+  cs:
+  - Kdo v pokojných státech o válce zpívá
+  - či píše naučení pro válečnou družinu,
+  - nesmí nikdy doufat, že unikne závistivé svárlivosti
+  - těch, kdo se vždy ženou za bohatstvím, ne za ctí.
+  - Bojí se totiž, aby vojáci, až zesílí,
+  - nevládli mamonem, který dlouho shromažďovali.[^2]
+- typ: verse
+  de:
+  - Then worthy Barret, honourd maist thou be,
+  - That dreadlesse all the teene of base conceipts,
+  - Hast writ a worke, shall still eternize thee,
+  - 'In spite of enuie with her slie deceipts:'
+  - For thou that oft in battell bold hast stood,
+  - Hast now done that, shall do thy countrie good.
+  cs:
+  - Proto buď ctěn, ty vzácný Barrete,
+  - jenž beze strachu před vší zlobou nízkých myslí
+  - jsi napsal dílo, které tě navždy zvěční
+  - navzdory závisti s jejími lstivými úskoky.
+  - Neboť ty, jenž jsi často smělý stál v bitvě,
+  - jsi nyní vykonal, co tvé vlasti prospěje.
+- typ: verse
+  de:
+  - For which his paynes let this suffice, to shew
+  - The loue one souldier ought to beare another,
+  - Kindly imbrace his worke, for well you know,
+  - 'A souldiers merits, doth exceede all other:'
+  - And say with me, as iustly say you may;
+  - His trauels do deserue our prayse for ay.
+  cs:
+  - Za jeho námahu ať to stačí na důkaz
+  - 'lásky, kterou má voják chovat k vojákovi:'
+  - přijměte laskavě jeho dílo, neboť dobře víte,
+  - že vojákovy zásluhy převyšují všechny jiné;
+  - 'a řekněte se mnou, jak právem říci smíte:'
+  - jeho práce zaslouží naši chválu navěky.
+- typ: odstavec
+  de: William Sa. Gentleman.
+  cs: William Sa., šlechtic.
+poznamky:
+- n: 1
+  text: |-
+    Pochvalná báseň o třech šestiverších (rým ababcc) od neznámého autora podepsaného zkratkou „William Sa.“ (snad Sampson, Savage apod.; totožnost nezjištěna). „Gentleman“ – urozený muž bez šlechtického titulu (gentry). Iniciála T prvního verše je zvětšená.
+- n: 2
+  text: |-
+    „Pelfe“ – hanlivě peníze, mamon, nakradené jmění. „Iarre“ – svár, hašteření; „teene“ – zloba, příkoří; „conceipts“ – smýšlení, nápady. Básník naráží na tehdy běžnou stížnost, že v míru jsou vojáci opovrhováni a bohatí měšťané se bojí jejich vlivu (srov. Barretovy stesky v [[007|prvním rozhovoru]]).

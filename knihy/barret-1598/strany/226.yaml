@@ -1,0 +1,33 @@
+id: '226'
+list: '226'
+strana: verso
+sken: 235
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    The Table of three euen Battallions.
+  cs: |-
+    Tabulka tří rovných batalionů {euen Battallions}
+- typ: obrazek
+  soubor: obrazec-235.jpg
+  popis: |-
+    Závěr tabulky tří rovných batalionů: odmocniny 45 až 51 (levá polovina) a 52 až 58 (pravá polovina), tj. bataliony o 2025 až 3364 mužích a celkové počty 6075 až 10 092 mužů. Sloupce: 1 – odmocnina, tj. počet mužů v čele nad čarou a v boku pod ní (oba stejné); 2 – počet mužů v jednom batalionu (druhá mocnina); 3 – počet batalionů (3); 4 – počty mužů v jednotlivých batalionech (číslo opakované 3krát); 5 – celkový počet mužů všech batalionů. Tabulka má dvě poloviny vedle sebe se stejnými sloupci 1–5. Poslední řádek (58 × 58 = 3364, třikrát 10 092) odpovídá [[224|obrazci tří batalionů]]. Čísla tabulky se nepřepisují.
+- typ: odstavec
+  de: |-
+    Here after do ensue the figures and Tables of 5 euen Battallions; beginning at the roote of 100, which is 10, and so continuing.
+  cs: |-
+    Dále následují obrazce a tabulky 5 rovných batalionů {euen Battallions}, počínaje odmocninou {roote} ze 100, což je 10, a tak dále.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    The figure of fiue Battallions.
+  cs: |-
+    Obrazec pěti batalionů
+- typ: obrazek
+  soubor: obrazec-235b.jpg
+  popis: |-
+    Pět rovných batalionů (tři nahoře, dva dole), každý s číslem 2025 (pikenýrů) a 45 v čele i v boku (45 × 45 = 2025); dohromady 10 125 mužů, jak uvádí tabulka pěti batalionů na [[228|str. 228]].
+poznamky: []

@@ -1,0 +1,36 @@
+id: '051'
+list: '51'
+strana: recto
+sken: 58
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: obrazec-58.jpg
+  popis: |-
+    První obrazec: vysoký prázdný obdélník znázorňující plochu šiku v měřítku. Nahoře uvnitř nápis „The first figure Broade 71. men per ranck“ (první obrazec; na šířku 71 mužů v řadě), uprostřed „A quadrat battell of number of men 4970.“ (šik čtvercový co do počtu mužů, 4970 [mužů]), podél levé strany svisle „Deepe or long 70 rankes.“ (do hloubky čili na délku 70 řad). Vpravo svislé měřítko s dílky a čísly 10–50 a nápisem „A scale of 50 pases, of 5 foote to euery pase.“ (měřítko 50 kroků po 5 stopách na krok). Obdélník je asi 2⅓krát vyšší než široký – šik, který je čtvercem co do mužstva, není čtvercem co do plochy.
+- typ: odstavec
+  de: |-
+    And the 30 men which do remaine out of the body of the battell, they shall be reserued for other purposes.
+  cs: |-
+    A 30 mužů, kteří zbudou mimo těleso šiku {battell}, se ponechá pro jiné účely.
+- typ: odstavec
+  de: |-
+    And this square battell of number of men may be done in a more shorter and readier way, thus. Take the quadrat roote of 5000 simply, which is 70, and with this 70 deuide the 5000 men, so will there come 71 for the breadth of the battel, and there will remaine 30 men. And thus your battell will containe 70 rankes in length, and 71 men per ranke in breadth, with 30 men remayning as aforesayd. Now although the battell be more broade then long, or more men in front then in flanke by one ranke, yet is it neuerthelesse, after the order of warre, called a square battell of men.
+  cs: |-
+    Tento šik čtvercový co do počtu mužů lze sestavit ještě kratším a pohotovějším způsobem, totiž takto: vezměte prostě druhou odmocninu {quadrat roote} z 5000, která je 70, a tímto číslem 70 vydělte 5000 mužů; vyjde 71 na šířku šiku a zbude 30 mužů. Tak bude váš šik mít 70 řad {rankes} na délku a 71 mužů v řadě na šířku a zbude 30 mužů, jak bylo řečeno. A třebaže je šik o jednu řadu širší než dlouhý, čili má o tolik více mužů v čele {front} než na boku {flanke}, přesto se podle válečného řádu nazývá čtvercovým šikem co do mužstva {square battell of men}.[^1]
+- typ: odstavec
+  de: |-
+    The table drawne aforesayd for the proportion of equality, that is, that the battell do containe so many men in breadth as in length, shall serue also to shew the order which is to bee obserued in the battels that are to be be made of more men in front then in flanke, that is, in proportion of inequality, as hereafter I will shew you, giuing you to vnderstand that all the figures shall haue their scala deuided into pases, and euery geometricall pase into 5 foote, of the which measure of feete I haue here vnder set downe the fourth part, which is three inches, for that
+  cs: |-
+    Tabulka, sestavená výše pro poměr {proportion} rovnosti, to jest aby šik obsahoval tolik mužů na šířku jako na délku, poslouží také k ukázání řádu, který se má zachovávat u šiků, jež se mají sestavit s více muži v čele než na boku, to jest v poměru nerovnosti, jak vám dále ukážu.[^2] Přitom vám dávám na vědomí, že všechny obrazce budou mít své měřítko rozdělené na kroky {pases} a každý geometrický krok na 5 stop {foote}; z této míry stop jsem níže uvedl čtvrtinu, což jsou tři palce, neboť[^3]
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *A more exquisit way to frame any square battell of men.* – Přesnější způsob, jak sestavit jakýkoli šik čtvercový co do mužstva. Na okraji jsou vysázeny pomocné výpočty: odmocnina z 5000 (70) a dělení „Deuide 5000 by 70“ (71, zbytek 30). 70 × 71 = 4970, což je počet mužů uvedený v obrazci.
+- n: 2
+  text: |-
+    V tisku je zdvojeno „to be be made“ (tisková chyba); v přepisu ponecháno.
+- n: 3
+  text: |-
+    Marginálie: *Geometricall scale. foote.* – Geometrické měřítko; stopa. Geometrický krok (*passus geometricus*) = 5 stop, tj. asi 1,5 m.

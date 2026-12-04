@@ -1,0 +1,46 @@
+id: '181'
+list: '181'
+strana: recto
+sken: 190
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: THE SIXT BOOKE OF WARRE DISCOVRSES AND MARTIAL DISCIPLINE.
+  cs: Šestá kniha rozprav o válce a válečné kázni
+- typ: nadpis
+  uroven: 2
+  de: 'The first Dialogue:'
+  cs: První rozhovor
+- typ: nadpis
+  uroven: 2
+  de: 'Wherein is briefly touched of the orders of our now vsed fights: the great commodity of due and skilfull trayning: the tables for the embattailing of men in graund square of men: and into battallions of the same kind: with proportioned figures to the same: and arithmeticall rules to the working thereof: and a declaration of euery the sayd tables.'
+  cs: V němž se stručně pojednává o řádech našich nyní užívaných bojů, o velkém prospěchu náležitého a zkušeného výcviku, o tabulkách k šikování mužů do velkého čtverce co do mužstva a do batalionů téhož druhu, s příslušnými obrazci k nim a s aritmetickými pravidly k jejich výpočtu, a o výkladu všech řečených tabulek
+- typ: odstavec
+  de: |-
+    Gentleman. WEll (Captaine) sith you haue in your former fiue bookes at large discoursed touching most martiall pointes; as well of souldiers, offices, officers, and Commanders, as also of most sorts of imbattailing of men, now most in vse; wherein you haue satisfied vs wonderfull well: yet, I pray (according to your promise) will you now describe vnto vs their seuerall tables, and figures to the same: whereby we (which are not skilled) may reape some knowledge from thence: and so shall haue good cause to yeelde you thankes for your great paines.
+  cs: |-
+    Šlechtic: Nuže, kapitáne, ve svých předchozích pěti knihách jste obšírně pojednal o většině válečných věcí, jak o vojácích, úřadech, důstojnících a velitelích, tak o většině způsobů šikování mužů, které jsou nyní nejvíce v užívání, a v tom jste nás podivuhodně dobře uspokojil. Přesto vás prosím, abyste nám nyní (podle svého slibu) popsal jejich jednotlivé tabulky a obrazce k nim[^1], abychom (my, kdo nejsme zběhlí) si z nich mohli odnést nějaké vědění; a tak budeme mít dobrý důvod vám za vaši velkou námahu poděkovat.
+- typ: odstavec
+  de: |-
+    Capt. Although that I haue in our former discourses, declared (at large) of most sorts of imbattailing, both auncient and moderne; yet for better declaration and vnderstanding of the tables following, I must of necessity repeate a great part thereof againe. Touching errors found in battels (according to mine opinion) by reason of sundry compound weapons within the body of the same, I haue spoken already. Wherefore now let vs consider, and declare, what kind of battels (by reason) may bee held for good and firme, considering our now vsed fights, and the weapons most befitting the same, & suted in so good sort as may become able to abide or performe a victory, whereunto they are appointed. Principally therfore if you will rest vpon one sole and entire battell, whether the same be square of men, or square of ground, or any other proportion, or forme, as hearst, crosse battell, or tryangle: the which two first (as I haue erst before sayd) do at this present day remaine chiefly in vse among vs: or deuide your army into many battallions of that kind, which your graund battell shall be formed of: then set your squadron of battell or battallions round about vnder the guard of the pikes, with such number of shot, as shall be best fitting vnto the proportion of the same; according to the Sergeant Maior his appointment; either by 3, 5, or 7 shot in a ranke: and the rest to be reparted into many small troupes, of 30, 40, or 50 in a troupe; trouping round
+  cs: |-
+    Kapitán: Ačkoli jsem v našich předchozích rozpravách (obšírně) vyložil většinu způsobů šikování, starověkých i novodobých, musím přesto k lepšímu výkladu a porozumění následujícím tabulkám nutně zopakovat velkou část toho znovu. O chybách, které (podle mého mínění) v šicích vznikají kvůli rozličným smíšeným zbraním uvnitř jejich těla, jsem již mluvil[^2]. Uvažme tedy nyní a vyložme, jaké šiky {battels} lze (podle rozumu) pokládat za dobré a pevné[^3] se zřetelem k našim nyní užívaným bojům a ke zbraním, které se pro ně nejlépe hodí, a uspořádané tak dobře, aby byly schopny obstát nebo dobýt vítězství, k němuž jsou určeny. Především tedy: chcete-li se spolehnout na jediný celistvý šik, ať je to šik čtvercový co do mužstva {square of men}, nebo čtvercový co do plochy {square of ground}, nebo jakéhokoli jiného poměru či tvaru, jako široký šik (hearst), křížový šik {crosse battell} nebo trojúhelník[^4] – z nichž první dva (jak jsem již dříve řekl) zůstávají u nás dnes hlavně v užívání –, anebo chcete-li své vojsko rozdělit na více batalionů {battallions}[^5] téhož druhu, z jakého má být utvořen váš velký šik, pak svůj šik {squadron} nebo bataliony, [sestavené] pod ochranou pikenýrů {pikes}[^6], obklopte ze všech stran takovým počtem střelců {shot}, jaký se nejlépe hodí k jejich poměru, podle rozhodnutí nejvyššího šikovatele {Sergeant Maior}, buď po 3, 5, nebo 7 střelcích v řadě {ranke}[^7]; a ostatní [střelce] je třeba rozdělit do mnoha malých oddílů {troupes} po 30, 40 nebo 50 mužích v oddílu[^8], které budou kroužit
+poznamky:
+- n: 1
+  text: "Marginálie: *A farther request for figures and tables of battels.* – Další prosba o obrazce a tabulky šiků."
+- n: 2
+  text: "Marginálie: *Errors found in battell.* – Chyby nalezené v šiku. – O míchání zbraní (střelců, halapartníků a pikenýrů) uvnitř šiku pojednala zejména třetí kniha."
+- n: 3
+  text: "Marginálie: *What kind of battels may be held for good and firme.* – Jaké šiky lze pokládat za dobré a pevné."
+- n: 4
+  text: "*Hearst* (herse) – v dobové angličtině šik se širokou frontou a malou hloubkou (podle brány, *herse*); *crosse battell* = šik ve tvaru kříže. O těchto tvarech jednala třetí kniha."
+- n: 5
+  text: "*Battallion* – u Barreta samostatný díl velkého šiku (*graund battell*), sestavený ve stejném tvaru; nejde ještě o pozdější pevný útvar praporu."
+- n: 6
+  text: "Marginálie: *To frame the squadron of pikes only.* – Čtverec sestavit jen z pikenýrů."
+- n: 7
+  text: "Marginálie: *To empale with shot.* – Obestavět střelci."
+- n: 8
+  text: "Marginálie: *Shot deuided into small troupes.* – Střelci rozdělení do malých oddílů."

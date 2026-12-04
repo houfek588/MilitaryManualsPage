@@ -1,0 +1,51 @@
+id: '233'
+list: '233'
+strana: recto
+sken: 242
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: THE SECOND DIALOGVE.
+  cs: Druhý rozhovor
+- typ: nadpis
+  uroven: 2
+  de: 'Wherein is set foorth the order and rules by going pases, to know any seate or peece of ground: and how to embattell men thereupon, either horse or foote, according to the proportion of the same: with the Arithmeticall rules to the working thereof: with sundrie other martiall points.'
+  cs: V němž se vykládá řád a pravidla, jak kroky chůze poznat [rozměr] kteréhokoli místa či kusu země a jak na něm sešikovat muže, ať jízdu, nebo pěchotu, podle jeho poměru; s početními pravidly k provedení toho a s různými jinými vojenskými věcmi
+- typ: odstavec
+  de: |-
+    Captaine. NOw haue I (Gentlemen) finished the figures and tables of most sorts of battels and battallions treated of in these our discourses: wherein, if I haue erred (for no man but erreth, some more, some lesse, in most of our opinions and actions) I submit my labour to the courteous censure and reformation of all martiall men better experimented then my selfe, crauing of all others an indifferent iudgement; considering my intent and purpose herein, is not to instruct the experimented souldier; but to shew vnto the vnskilled and willing minded Gentlemen, the most points vsed (or well wished to be vsed) and obserued, in these our moderne warres; penned like a souldier, and not like a scholler: and so I pray you accept it.
+  cs: |-
+    Kapitán: Nuže, pánové, dokončil jsem obrazce a tabulky většiny druhů šiků {battels} a batalionů {battallions}, o nichž jsme v těchto rozpravách jednali. Jestliže jsem se v tom zmýlil (neboť není člověka, který by se nemýlil, jeden více, druhý méně, ve většině našich mínění a činů)[^1], podrobuji svou práci laskavému posouzení a opravě všech válečníků zkušenějších, než jsem já, a od ostatních prosím o nestranný soud, neboť mým úmyslem a záměrem tu není poučovat zkušeného vojáka, nýbrž ukázat nezkušeným a ochotným šlechticům většinu věcí, které se v těchto našich novodobých válkách užívají a zachovávají (nebo by se užívat měly); je to sepsáno jako od vojáka, a ne jako od učence – a tak vás prosím, abyste to přijali.
+- typ: odstavec
+  de: |-
+    Gent. Truly (Captaine) wee are to giue you thanks for your great care and paines taken herein, especially sith you haue, at our entreatie, and for our instruction done the same. And surely in mine opinion, these figures and tables may giue a wonderful instruction & perceiuerance vnto such, as are not thoroughly experimented in most of your martial actions: & may also greatly aide & helpe all such martial officers as be not perfectly skilled in the art of arithmetik; which art I perceiue to be more important for a souldier, then many men would iudge or deeme. And although you haue beene a long time busied in these discourses, at our request, yet let vs entreate you to aunswere some more questions and demaundes, which yet we haue in mind to propound, for that we would willingly be instructed, in as much as should seeme needfull to a souldier; for we gather by your discourses, that this our age would so require it.
+  cs: |-
+    Šlechtic: Věru, kapitáne, musíme vám poděkovat za velkou péči a námahu, kterou jste tomu věnoval, zvláště když jste to učinil na naši prosbu a k našemu poučení. A jistě podle mého mínění mohou tyto obrazce a tabulky skvěle poučit a přivést k porozumění ty, kdo nejsou důkladně zkušení ve většině vašich válečných činností, a mohou také velmi pomoci všem vojenským důstojníkům, kteří nejsou dokonale zběhlí v umění počtů; a to umění, jak vidím, je pro vojáka důležitější, než by mnozí lidé soudili či mysleli. A ačkoli jste se těmito rozpravami na naši žádost zabýval dlouhou dobu, přece vás prosíme, abyste nám odpověděl ještě na několik otázek a dotazů, které vám zamýšlíme předložit; rádi bychom se totiž poučili ve všem, co se pro vojáka jeví potřebné, neboť z vašich rozprav vyvozujeme, že to tato naše doba vyžaduje.[^2]
+- typ: odstavec
+  de: |-
+    First, therefore we would gladly know the order to bee obserued to measure, onely with going pases, a plat or peece of ground to martiall your men to fight, or set a battell thereupon.
+  cs: |-
+    Nejprve bychom tedy rádi věděli, jakého postupu se má užít, aby se jen kroky chůze {going pases}[^3] vyměřil pozemek či kus země, na němž chcete sešikovat své muže k boji neboli postavit na něm šik.
+- typ: odstavec
+  de: |-
+    Capt. Your demaund is good and necessary. Therefore whosoeuer would with going pases measure a peece of ground to embattell vpon, it is needfull that the skilfull souldier doe acquaint himselfe very well with pasing the measure, which is called a geometricall pase: the which measure is deuided into 5 foote of length, and euery foote deuided into 12 inches, as here is to be seene designed the fourth part of a foot; which is 3 inches (the foote being of 12 inches) as here vnder appeareth.
+  cs: |-
+    Kapitán: Váš dotaz je dobrý a potřebný. Kdo tedy chce kroky chůze vyměřit kus země, na němž se má šikovat, je třeba, aby se zkušený voják dobře obeznámil s odkračováním míry, které se říká geometrický krok {geometricall pase}[^4]. Tato míra se dělí na 5 stop {foote} délky a každá stopa na 12 palců, jak je zde zakreslena čtvrtina stopy, tj. 3 palce (stopa má 12 palců), jak je vidět níže.[^5]
+- typ: obrazek
+  soubor: obrazec-242.jpg
+  popis: |-
+    Úzký vodorovný obdélník (měřítko) rozdělený svislými čarami na tři stejná pole – čtvrtina stopy čili 3 palce, rozdělené po jednom palci; měřítko je zřejmě vytištěno ve skutečné velikosti.
+poznamky:
+- n: 1
+  text: "Marginálie: *No man but erreth, some more, some lesse.* – Není člověka, který by se nemýlil, jeden více, druhý méně."
+- n: 2
+  text: "Marginálie: *Our age inclineth to warre.* – Naše doba tíhne k válce."
+- n: 3
+  text: |-
+    „Going pase“ je obyčejný krok při chůzi; Barret počítá dva kroky chůze na jeden „geometrický“ neboli měřický krok (*pase of measure*) o 5 stopách (viz další stranu). Anglická stopa měří asi 30,5 cm, geometrický krok tedy asi 1,52 m.
+- n: 4
+  text: "Marginálie: *To accustome the going pase to the geometricall pase of 5 foote to the pase.* – Přivyknout kroku chůze podle geometrického kroku o 5 stopách na krok."
+- n: 5
+  text: "Marginálie: *The foote deuided into twelue inches.* – Stopa rozdělená na dvanáct palců."

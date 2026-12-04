@@ -1,0 +1,78 @@
+id: 019
+list: '19'
+strana: recto
+sken: 26
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    which shall worke in the Rampier & Trenches. If any quarrels or brawles do arise amongst the company, it is his part to apprehend the offenders, yet in such sort, that he dismeasure himselfe with none, but execute the same with great moderation.
+  cs: |-
+    kdo budou pracovat na valu a v zákopech {Trenches}. Vzniknou-li v setnině {company} nějaké spory nebo rvačky, je jeho věcí zadržet provinilce, avšak tak, aby se vůči nikomu nedal unést, nýbrž to vykonal s velkou umírněností.
+- typ: odstavec
+  de: |-
+    It is also his office to set & remoue the watches, conducting them to the place where they are to remain, counselling the Caporals what they are to do, communicating his opinion in placing the Sentinels: and to giue them the Word with all circumspection and secrecie, as was deliuered to him by the Sergeant Maior.
+  cs: |-
+    Jeho úřadem je také stavět a odvolávat stráže, odvádět je na místo, kde mají zůstat, radit kaprálům {Caporals}, co mají činit, a sdělovat jim svůj názor na rozestavení hlídek {Sentinels};[^1] a dávat jim heslo {Word} se vší opatrností a v tajnosti, tak jak mu je vydal nejvyšší šikovatel {Sergeant Maior}.[^2]
+- typ: odstavec
+  de: |-
+    And although it toucheth the Caporals to knowe the prouisions which the Souldiers haue of powder, shot, and match, and other munitions and armes, yet the Superintendencie thereof resteth in him: for, besides that it importeth the Princes commodity, the bad distribution thereof doth hazard manie times the safetie of the whole Armie, comming to faile and want in time of necessitie.
+  cs: |-
+    A ačkoli kaprálům přísluší znát zásoby prachu, kulí, doutnáku a jiného střeliva a zbraní, které vojáci mají, vrchní dohled nad tím spočívá na něm.[^3] Neboť kromě toho, že jde o prospěch panovníkův, špatné rozdělování těchto věcí mnohokrát ohrožuje bezpečnost celého vojska, když se jich v čas nouze nedostává a chybějí.
+- typ: odstavec
+  de: |-
+    When occasion is offered, he is to fight as well as the rest, chusing his place, which shall seeme him fit to returne to his office, and accomplish the dutie of a true and perfect Souldier: therefore hee shall go alwayes gallantly armed with a faire Millan Corslet and Burgonet, and his weapon a Halbard or Partizan, but by reason of his continuall motion, not ouer heauie: his Halbard borne after him vnto his lodging, thereby to be the better respected and knowne.
+  cs: |-
+    Naskytne-li se příležitost, má bojovat stejně jako ostatní a zvolit si místo, které se mu bude zdát vhodné, aby se mohl vrátit ke svému úřadu, a plnit povinnost pravého a dokonalého vojáka. Proto má chodit vždy skvěle ozbrojen, v pěkné milánské půlzbroji {Corslet} a burgonetě {Burgonet},[^4] a jeho zbraní má být halapartna {Halbard} nebo partyzána, kvůli jeho ustavičnému pohybu však ne příliš těžká. Halapartnu ať mu nosí [sluha] až k jeho ubytování, aby byl tím více ctěn a znám.[^5]
+- typ: odstavec
+  de: |-
+    If there want victuals to bee sould in the Campe, it toucheth him to procure from the Armies store, to the end that his Companie fall not into want: the which being procured, he shall distribute the same vnto the Caporals, who are especially to diuide it amongst the Camaradas. The like he is to do for match, powder, and shot, and other conuenient things, that his Companie may bee well ordered, and well prouided.
+  cs: |-
+    Nedostává-li se v ležení {Campe} potravin na prodej, přísluší jemu, aby je opatřil ze zásob vojska, aby jeho setnina netrpěla nouzí; co opatří, má rozdělit kaprálům a ti to mají rozdělit jednotlivým světnicím {Camaradas}.[^6] Totéž má činit s doutnákem, prachem, kulemi a jinými potřebnými věcmi, aby jeho setnina byla v dobrém pořádku a dobře zásobena.
+- typ: odstavec
+  de: |-
+    In the absence of his Captaine he is to vse the like obedience vnto his Lieutenant, or Ensigne, who remaine in his roome to gouerne the Companie: and particularlie he ought to carie great respect vnto the Sergeant Maior, readilie accomplishing all his orders and commaunds, and verie often to come in his presence, reknowledging him for his superiour officer, well remembring and marking what he shall ordaine and command in all occasions offered: considering the desseignes and courses that are taken, to the end that by such semblable instructions and examples, and by his good diligence and valour, he may deserue and ascend to higher degree and place.
+  cs: |-
+    V nepřítomnosti svého kapitána {Captaine} má prokazovat stejnou poslušnost jeho poručíkovi {Lieutenant} nebo praporečníkovi {Ensigne}, kteří zůstávají na jeho místě, aby setninu řídili.[^7] Zvláště má prokazovat velikou úctu nejvyššímu šikovateli, pohotově plnit všechny jeho rozkazy a nařízení, velmi často se u něho hlásit a uznávat ho za svého nadřízeného důstojníka; má si dobře pamatovat a všímat, co nařídí a přikáže při všech příležitostech, a uvažovat o záměrech a postupech, které se volí, aby si takovými poučeními a příklady i svou dobrou pílí a statečností zasloužil postoupit k vyšší hodnosti a místu.[^8]
+- typ: nadpis
+  uroven: 2
+  de: The Ensigne-bearer or Alferes, his election and office.
+  cs: Volba a úřad praporečníka {Ensigne-bearer} čili alférese {Alferes}
+- typ: odstavec
+  de: |-
+    In the choise of the Ensigne bearer, the Captaine is to haue manie & great considerations, for that it is not onlie enough for such a one to be a good Souldier, bolde and valiant, but to be his equall (if it may be) in valour, discretion & counsell, because many times, in his, and his Lieutenants absence, the gouernement of the Companie doth belong to this Officer. And for as much as the Ensigne is the verie foundation of the Companie, and therein consisteth the honour, & his, & his souldiers reputation, it is necessarie, that he vnto whom this office is incommended & committed haue in him the parts of a perfect Castellano, or Captaine of a castle, in noblenesse & estimation of honor, to know how to keepe
+  cs: |-
+    Při výběru praporečníka musí kapitán vzít v úvahu mnoho závažných věcí, neboť nestačí, aby byl takový muž dobrý voják, smělý a statečný, nýbrž má mu být (je-li to možné) roven statečností, rozvahou i radou, protože mnohokrát v jeho nepřítomnosti a v nepřítomnosti jeho poručíka náleží řízení setniny tomuto důstojníkovi.[^9] A protože prapor {Ensigne} je samým základem setniny a v něm spočívá čest i pověst kapitánova a jeho vojáků, je nutné, aby ten, komu je tento úřad svěřen a odevzdán, měl v sobě vlastnosti dokonalého kastelána {Castellano} čili kapitána hradu, co do urozenosti a smyslu pro čest,[^10] aby uměl uchovat
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *To set & remoue the watches.* – Stavět a odvolávat stráže.
+- n: 2
+  text: |-
+    Marginálie: *To giue the word with all secrecy & circumspection.* – Dávat heslo se vší tajností a opatrností.
+- n: 3
+  text: |-
+    Marginálie: *To be careful for the souldiers prouision.* – Pečovat o zásoby vojáků.
+- n: 4
+  text: |-
+    Milánská zbroj (Millan Corslet) – milánské dílny platily za nejlepší výrobce zbrojí. „Burgonet“ (burgoneta) – podle Barretova výkladu cizích slov francouzské slovo pro druh přilby pro pěší i jezdce, kryjící hlavu a část obličeje a lící.
+- n: 5
+  text: |-
+    Marginálie: *The proper arming of a Sergeant.* – Náležitá výzbroj šikovatele. „Partizan“ – partyzána, kopí s širokým, dvojbřitým hrotem, zbraň důstojníků. Halapartna byla odznakem šikovatelovy hodnosti, proto ji za ním nosili i mimo službu.
+- n: 6
+  text: |-
+    Marginálie: *His care is to prouide and call for victuals for the souldiers.* – Jeho péčí je opatřovat a vyžadovat potraviny pro vojáky.
+- n: 7
+  text: |-
+    Marginálie: *In absence of the Captaine to be obedient to the Lieutenant.* – V nepřítomnosti kapitána být poslušen poručíka.
+- n: 8
+  text: |-
+    Marginálie: *By diligence, pains & industry to climbe to higher degree.* – Pílí, námahou a usilovností stoupat k vyšší hodnosti.
+- n: 9
+  text: |-
+    Alferes (špan. *alférez*) – praporečník; Barret ve výkladu cizích slov uvádí i tvar „Alterez“ a „Abanderado“ (voják, který nosí prapor). Marginálie: *The parts required to be in an Ensigne-bearer.* – Vlastnosti, které má mít praporečník.
+- n: 10
+  text: |-
+    Castellano (špan., it.) – kastelán, podle Barretova výkladu cizích slov kapitán či velitel citadely nebo hradu, jako v Miláně, Antverpách či Metách. Marginálie: *The Ensign is the foundation of the company, and in whom consisteth the honour and reputation of Captaine & souldiers.* – Prapor je základem setniny a v něm spočívá čest a pověst kapitána i vojáků.

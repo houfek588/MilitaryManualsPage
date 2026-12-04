@@ -1,0 +1,49 @@
+id: '001'
+list: '1'
+strana: recto
+sken: 8
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: THE FIRST BOOKE OF WARRE DISCOVRSES AND MARTIAL DISCIPLINE.
+  cs: První kniha válečných rozprav a vojenské kázně[^1]
+- typ: nadpis
+  uroven: 2
+  de: 'The first Dialogue:'
+  cs: První rozhovor
+- typ: odstavec
+  de: |-
+    Wherein is reasoned of the Neglect of Martiall Discipline, and inconueniences thereof: the comparison of Weapons ancient and moderne, with their different Executions: the imperfections of many training Captaines: the perfect training of men, to great effect: the due sortment of Weapons now vsed: the contempt of Souldiers, and causes thereof.
+  cs: |-
+    V němž se rozmlouvá o zanedbávání vojenské kázně a o škodách z něho plynoucích; o porovnání starých a nových zbraní a o jejich rozdílném účinku; o nedostatcích mnoha kapitánů {Captaines}, kteří cvičí [lid]; o dokonalém a velmi účinném výcviku mužů; o náležitém rozvržení zbraní nyní užívaných; o opovrhování vojáky a o jeho příčinách.
+- typ: odstavec
+  de: |-
+    Gentleman. Good Captaine, I pray, if your leysure will permit, let vs haue your companie some few dayes, familiarlie to discourse with you vpon such matter as time, cause, and occasion shall minister: for since the rumour of this troublesome world towards, I meane, besides the brables of Ireland, the great preparations of the ambitious Spaniard, pretended as is thought against vs, both my selfe, & other country Gentlemen, vnexperimented in such martiall causes, haue not a litle mused thereupon: and so much the more, by reason of the straite charges and commands directed from her Maiestie, and her honourable priuie Counsell vnto vs of euerie Shire, to make good prouision of furniture, and our people to be well trained: the which seemeth not done without some great occasions knowne, or matters greatly suspected: What thinke you of it?
+  cs: |-
+    Šlechtic: Dobrý kapitáne {Captaine}, prosím vás, dovolí-li vám to váš volný čas, dopřejte nám své společnosti na několik dní, abychom s vámi mohli důvěrně rozmlouvat o věcech, k nimž dá podnět doba, důvod a příležitost. Od té doby, co se šíří zvěsti o nastávajících neklidných časech – mám na mysli kromě zmatků v Irsku[^2] velké přípravy ctižádostivého Španěla, chystané prý proti nám[^3] –, jsme o tom já i jiní venkovští šlechtici, nezkušení v takových vojenských věcech, nemálo přemítali. A to tím spíš kvůli přísným příkazům a nařízením, která Její Veličenstvo a její ctihodná Tajná rada rozeslaly nám do každého hrabství, abychom se dobře zásobili výzbrojí a dali svůj lid dobře vycvičit[^4]. To se zřejmě neděje bez nějakých vážných známých důvodů nebo věcí, z nichž je silné podezření. Co si o tom myslíte?
+- typ: odstavec
+  de: |-
+    Captaine. Sir, I will drawe my leisure and poore skill to the vttermost, to satisfie, in what I can, your curteous request. And first, concerning mine opinion touching the ambitious and proud minded Spaniard, I say; that besides her Maiestie and her honourable Counsell, it is not vnknowne vnto a number of honest gentlemen and souldiers of our nation, that the Spaniard hath aboue these thirtie yeares, as well by his owne naturall imperious inclination, as by the Satanicall suggestion of the Romain Pope and Clergie, and continuall instigation of our English and Irish Papists, both desired, pretended and practised the vtter ruine, subuersion and conquest of our religion, state, and realme: the experiment whereof in Anno 1588. last, with his Inuincible Nauie, so by him tearmed, attempting our seas and coasts, we haue yet fresh in memorie: whereof wee may well say: Deus pro nobis pugnabat.
+  cs: |-
+    Kapitán: Pane, vynaložím svůj čas a své skromné umění do krajnosti, abych vaší zdvořilé žádosti vyhověl, jak jen dovedu. A nejprve k mému mínění o ctižádostivém a pyšném Španělovi: pravím, že kromě Jejího Veličenstva a její ctihodné Rady není neznámo ani mnoha poctivým šlechticům a vojákům našeho národa, že Španěl již přes třicet let – jak ze své vlastní přirozené panovačnosti, tak ze satanského našeptávání římského papeže a duchovenstva a z ustavičného podněcování našich anglických a irských papeženců – touží po naprosté zkáze, vyvrácení a podmanění našeho náboženství, státu a království, chystá ji a usiluje o ni[^5]. Zkušenost s tím máme dosud v čerstvé paměti z posledního roku 1588, kdy se svým Nepřemožitelným loďstvem, jak je sám nazval, napadl naše moře a pobřeží; o tom můžeme právem říci: Deus pro nobis pugnabat.[^6]
+poznamky:
+- n: 1
+  text: |-
+    Nad nadpisem je dřevořezová ozdobná lišta (táž jako nad druhým věnováním), první replika začíná velkou zdobnou iniciálou G s drakem; jméno mluvčího „Gentleman.“ stojí v tisku na samostatném řádku nad replikou. Shrnutí obsahu („Wherein is reasoned …“) je sázeno kurzívou. Dole signatura „A“.
+- n: 2
+  text: |-
+    Marginálie: *The cause of the beginning of these Discourses.* – Příčina, proč tyto rozpravy začaly. – „Brables of Ireland“ (brabbles = rozbroje, šarvátky): devítiletá válka v Irsku (1594–1603), povstání Hugha O'Neilla, hraběte z Tyrone; v srpnu 1598 utrpěli Angličané těžkou porážku u Yellow Ford.
+- n: 3
+  text: |-
+    „Pretended“ v dobovém významu „zamýšlené, chystané“. Po porážce Armady 1588 vypravil Filip II. další invazní loďstva v letech 1596 a 1597 (obě rozprášily bouře) a v Anglii se počítalo s dalším pokusem.
+- n: 4
+  text: |-
+    Rada (Privy Council) rozesílala lordům místodržitelům hrabství příkazy k přehlídkám, nákupu zbraní a výcviku vybraných mužů domobrany („trained bands“), který řídili místní šlechtici a měšťané jako kapitáni; jejich nedostatky jsou hlavním tématem tohoto rozhovoru. „Furniture“ – výzbroj a výstroj (zbraně, zbroj, prach).
+- n: 5
+  text: |-
+    Marginálie: *The Spaniard, as well by his owne imperious inclination, as by the Pope & Clergies suggestion, & instigation of English and Irish Papistes, hath these thirty years imagined Englands subuersion. Example, in Anno 1588.* – Španěl jak ze své vlastní panovačnosti, tak z našeptávání papeže a duchovenstva a z podněcování anglických a irských papeženců již třicet let pomýšlí na vyvrácení Anglie. Příklad roku 1588.
+- n: 6
+  text: |-
+    Lat. „Bůh bojoval za nás“ – ohlas biblického Ex 14,14 a Dt 1,30; ztroskotání Armady na bouřích bylo v Anglii všeobecně vykládáno jako Boží zásah. „Inuincible Nauie“ – Gran Armada, posměšně zvaná „Nepřemožitelná“ (la Invencible).

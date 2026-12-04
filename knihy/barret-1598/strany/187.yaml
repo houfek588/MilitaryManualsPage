@@ -1,0 +1,26 @@
+id: '187'
+list: '187'
+strana: recto
+sken: 196
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    at 100 rankes, and 100 men by ranke: girdled round about with seuen rankes of shot. The rest of the shot and short weapon, are bestowed in 165 small troupes, containing 50 in euerie troupe, trouping round about the battell, so shadowing the same, and readie for skirmish, on what part soeuer the enemie should offer fight: the rest of the shot and short weapon with some pikes, are for the guard of the Artillerie and Munition.
+  cs: |-
+    po 100 řadách {rankes} a 100 mužích v řadě, opásaných kolem dokola sedmi řadami střelců {shot}. Ostatní střelci a krátké zbraně {short weapon} jsou rozmístěni ve 165 malých oddílech {troupes} po 50 mužích v každém oddílu, které krouží kolem šiku {battell}, a tak jej zastiňují a jsou připraveny k šarvátce, ať nepřítel nabídne boj z kterékoli strany. Zbytek střelců a krátkých zbraní s několika pikenýry {pikes} slouží k ochraně dělostřelectva a střeliva[^1].
+- typ: nadpis
+  uroven: 3
+  de: |-
+    The figure of the grand square of 10000 Pikes, deuided into 3 battallions.
+  cs: Obrazec velkého čtverce o 10000 pikenýrech rozděleného na 3 bataliony
+- typ: obrazek
+  soubor: obrazec-196.jpg
+  popis: |-
+    Tři obdélníky (bataliony) rozmístěné do trojúhelníku: dva vpředu vedle sebe, každý s číslem 3249 uprostřed a s čísly 57 nahoře a 57 po straně (57 řad po 57 mužích, 57 × 57 = 3249), a jeden vzadu uprostřed s číslem 3481 a čísly 59 nahoře a 59 po straně (59 × 59 = 3481). Dohromady 9979 pikenýrů; do 10000 chybí 21 mužů, kteří podle výkladu tabulek patří do sloupce zbytků.
+poznamky:
+- n: 1
+  text: |-
+    Výpočet k obrazci na předchozí straně: opasek 7 řad střelců kolem čtverce o odmocnině 100 dává podle pravidla na [[184|str. 184]] 100 × 7 × 4 + 7 × 7 × 4 = 2996 střelců; 165 oddílů po 50 mužích je dalších 8250 střelců a krátkých zbraní.

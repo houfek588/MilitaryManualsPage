@@ -1,0 +1,55 @@
+id: slovnik-1
+list: výklad cizích slov
+strana: verso
+sken: 257
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    A Table, shewing the signification of sundry forraine words, vsed in these discourses.
+  cs: |-
+    Tabulka vykládající význam rozličných cizích slov užitých v těchto rozpravách
+- typ: odstavec
+  de: |-
+    GEntle Reader, for as much as in these Military discourses, I haue vsed some words and termes, somwhat straunge vnto such as haue not frequented forraine warres, nor haue anie great insight in forraine languages, I haue therefore thought good both to declare the signification of such words, and also to shew my reasons for vsing the same.
+  cs: |-
+    Laskavý čtenáři, poněvadž jsem v těchto vojenských rozpravách užil některých slov a výrazů poněkud neobvyklých pro ty, kdo nepoznali války v cizích zemích a nemají ani hlubší znalost cizích jazyků, uznal jsem za dobré vyložit význam těch slov a zároveň uvést, proč jich užívám.
+- typ: odstavec
+  de: |-
+    First you are to vnderstand that most of our termes now vsed in warres are deriued from straungers; as the French, the Italian, the Spaniard and the Dutch; wherin euery one almost haue their seuerall pronuntiation; therefore I hold it good, to vse such war termes and words, as we do borrow from straungers (as most languages doe borrow some, more or lesse, one of another) neare after the same nature, orthographie & accent, as those nations do, from whom they are deriued: and not to pronounce and vse them ouer corruptly, as we commonly doe. As for example. The word Caporall, which is a meere Italian, and also vsed by the French, we corruptly do both write and pronounce Corporall: for Caporall doth signifie the head and chiefe of a squadra, or small company of souldiers: and is an officer ensigning and gouerning (in his degree) the sayd company: and is in Spanish more aptly called Cabo de esquadra which is the head of a small squadra of 20 or 25 souldiers. And againe, wee vse both to pronounce and write, Core de guard; which by the French is written Corps de guard, and by the Italian and Spaniard, Corpo de guardia; which signifieth the body of a watch: the which French or Italian word I haue rather vsed in my writing, then our corrupt English terme. Moreouer wee both pronounce and write the word Canuasada, the which (in truth) ought to be written and pronounced Camisada, being a Spanish tearme; and doth signifie the inuesting a shirt ouer the soldiers apparell or armour; the which is vsed, in the night time when any suddaine exploit or peece of seruice is to be put in practise vpon the enemy, vnexpected or vnseene: to the end, that in the darkenesse of the night, the attempters may thereby the better one know and discerne another. These few words and termes, I suppose sufficient for my reasons. And for the signification of all other straunge and forraine words by me vsed, I will here following particularly set downe, in order of alphabet, as I shall call them to memory.
+  cs: |-
+    Předně třeba vědět, že většina našich výrazů, jichž se nyní ve válkách užívá, pochází od cizinců, totiž od Francouzů, Italů, Španělů a Nizozemců[^1], a skoro každý z nich je vyslovuje po svém. Proto pokládám za dobré užívat válečných výrazů a slov, která si od cizinců vypůjčujeme (jako si skoro všechny jazyky jeden od druhého něco vypůjčují, více či méně), co nejblíže jejich původní povaze, pravopisu a výslovnosti, jak je mají národy, od nichž pocházejí, a nevyslovovat a neužívat je příliš zkomoleně, jak to obvykle děláme. Například slovo Caporall [kaprál], které je čistě italské a užívají ho i Francouzi, my zkomoleně píšeme i vyslovujeme Corporall[^2]; neboť Caporall znamená hlavu a náčelníka squadry čili družstva {squadra}, malého oddílu vojáků; je to důstojník, který tento oddíl (na svém stupni) vede a řídí, a španělsky se mu případněji říká Cabo de esquadra, tj. hlava malého družstva o 20 nebo 25 vojácích. A dále: my vyslovujeme i píšeme Core de guard, kdežto Francouzi píší Corps de guard a Italové a Španělé Corpo de guardia, což znamená „tělo stráže“[^3]; toto francouzské či italské slovo jsem ve svém spise užíval raději než náš zkomolený anglický výraz. Kromě toho vyslovujeme i píšeme slovo Canuasada, které by se po pravdě mělo psát a vyslovovat Camisada, protože je to španělský výraz[^4]; znamená natažení košile přes vojákův oděv nebo zbroj, což se dělá v noci, když se má proti nepříteli nečekaně a nepozorovaně provést nějaký náhlý podnik či vojenský úkol, aby se útočníci v nočním temnu tím lépe navzájem poznali a rozlišili. Tato hrstka slov a výrazů myslím k vysvětlení mých důvodů postačí. Význam všech ostatních neobvyklých a cizích slov, jichž jsem užil, uvedu dále jednotlivě, v abecedním pořádku, jak si na ně vzpomenu.
+- typ: odstavec
+  de: A
+  cs: A
+- typ: seznam
+  de:
+  - |-
+    Abanderado, is a souldier which carrieth the Ensigne in steede of the Ensigne-bearer sometimes.
+  - |-
+    Al'arma, is a word vsed among men of warre, at times of the enemies suddaine approching, and at their discouerie, and doth signifie, to armes or weapons.
+  - Alferez, is a Spanish word, and signifieth the Ensigne bearer.
+  cs:
+  - |-
+    Abanderado – voják, který někdy nese prapor {Ensigne} místo praporečníka {Ensigne-bearer}.
+  - |-
+    Al'arma – slovo užívané mezi válečníky, když se nepřítel náhle přibližuje a když je zpozorován; znamená „do zbraně“ čili „ke zbraním“[^5].
+  - Alferez – španělské slovo, znamená praporečníka.
+poznamky:
+- n: 1
+  text: |-
+    Dutch – v angličtině 16. století souhrnně Nizozemci i Němci (srov. něm. *deutsch*); Barret tak označuje slova jako *Regiment*, *Skance* (šance) nebo *Forlorne* (ztracený). V této tabulce se překládá „nizozemský“.
+- n: 2
+  text: |-
+    Anglická podoba *Corporall* vznikla lidovým přikloněním k *corps* (tělo, sbor); Barret v knize píše *Caporall* i *Corporall*, obojí = kaprál.
+- n: 3
+  text: |-
+    *Core de guard* (též *court of guard*) – obvyklé alžbětinské zkomolení francouzského *corps de garde*; v překladu knihy hlavní stráž.
+- n: 4
+  text: |-
+    Čtení *Canuasada* je ve skenu nejisté (kurzíva rozmazaná, možné i *Cannasada*); jde o anglické zkomolení *canvasado* (lidově přikloněné k *canvas*, plátno) ze šp. *camisada* (od *camisa*, košile), tj. noční přepad, při němž si útočníci oblékli bílé košile přes šaty či zbroj.
+- n: 5
+  text: |-
+    Z it. *all’arme*, odtud angl. *alarm* a čes. „alarm“; v knize *Alarma* i *Alerta* (viz další strana) = poplach.

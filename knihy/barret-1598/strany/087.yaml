@@ -1,0 +1,54 @@
+id: 087
+list: '87'
+strana: recto
+sken: 94
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    deepe, embattailed by single files, of 10 men in euery file, the order and manner whereof is in folio 38, 42, 43, particularly described.
+  cs: |-
+    do hloubky, sešikovaných po jednotlivých zástupech {files} po 10 mužích v každém zástupu; pořádek a způsob toho je podrobně popsán na str. [[038|38]], [[042|42]] a [[043|43]].
+- typ: odstavec
+  de: |-
+    Gent. I pray, how should a regiment or many, or an army be martialled or embattailled after this maner?
+  cs: |-
+    Šlechtic: Prosím, jak by měl být tímto způsobem seřazen neboli sešikován jeden pluk {regiment} nebo více pluků, anebo celé vojsko?[^1]
+- typ: odstavec
+  de: |-
+    Capt. If you wold haue all your army deuided into battallions or squadrons of that kind, then are the Colonels of euery particular regiment, to cause the companies of their regiment to embattel themselues, vpon a sound of the drumme, in such smal battallions or squadrons of 100 pikes, in euery squadron 10 in front, and 10 deepe, as in folio 38, 39, and 4 may appeare.
+  cs: |-
+    Kapitán: Chcete-li mít celé své vojsko rozdělené do batalionů {battallions} neboli čtverců {squadrons} tohoto druhu, pak mají plukovníci {Colonels} každého jednotlivého pluku dát setninám {companies} svého pluku povel, aby se na zvuk bubnu {drumme} sešikovaly do takových malých batalionů neboli čtverců po 100 pikenýrech {pikes}, v každém čtverci 10 na čele a 10 do hloubky, jak je vidět na str. [[038|38]], [[039|39]] a 4[^2].
+- typ: odstavec
+  de: |-
+    And suppose that the 24000 footmen were reparted into 20 regiments, after 1200 into euery regiment: of the which 1200 men there is 600 picquiers, those 600 picquiers are to be embattailed into 6 small squadrons of 100 in each squadron, at 10 in front and 10 deepe. Being thus embattailed into sundry small squadrons of one kind, they may with great facility be brought into any proportion you will, as by these figures following may appeare. Where you see embattailed the picquiers of three regiments seueral into their smal squadrons, of 100 in each squadron, at 10 in front, and 10 deepe, all in one front.
+  cs: |-
+    A předpokládejme, že 24000 pěšáků {footmen} je rozděleno do 20 pluků, po 1200 do každého pluku. Z těchto 1200 mužů je 600 pikenýrů {picquiers} a těchto 600 pikenýrů se má sešikovat do 6 malých čtverců po 100 v každém čtverci, 10 na čele a 10 do hloubky. Takto sešikovaní do několika malých čtverců jednoho druhu mohou být velmi snadno převedeni do jakéhokoli poměru, jaký chcete, jak bude vidět na následujících obrazcích. Zde vidíte pikenýry tří pluků, sešikované každý pluk zvlášť do svých malých čtverců po 100 v každém čtverci, 10 na čele a 10 do hloubky, všechny v jedné linii.
+- typ: nadpis
+  uroven: 3
+  de: The figure of 3 regiments embattailed into sundry small squadrons, all in one front.
+  cs: Obrazec 3 pluků sešikovaných do několika malých čtverců, všech v jedné linii
+- typ: obrazek
+  soubor: obrazec-94.jpg
+  popis: 'Tři skupiny označené 1, 2 a 3 (tři pluky) v jedné linii vedle sebe; každá skupina má 6 obdélníčků s číslem 100 (čtverec 100 pikenýrů), nad každým číslo 10 (mužů na čele) a u levého boku každé skupiny číslo 10 (řad). Celkem 18 čtverců po 100 = 1800 pikenýrů.'
+- typ: nadpis
+  uroven: 3
+  de: The 2 figure of 3 regiments embattailed into a battell of double front.
+  cs: Druhý obrazec – 3 pluky sešikované do šiku s dvojnásobným čelem
+- typ: obrazek
+  soubor: obrazec-94b.jpg
+  popis: 'Týchž 18 čtverců po 100 pikenýrech (nad každým 10, uvnitř 100) sražených do jednoho šiku: 3 řady po 6 čtvercích, takže čelo má 60 mužů a hloubka 30 řad (u pravého boku každé řady čtverců číslo 10) – šik dvakrát širší než hluboký.'
+- typ: nadpis
+  uroven: 3
+  de: This 3 figure of 3 regiments embattailed into a iust square of men.
+  cs: Tento třetí obrazec – 3 pluky sešikované do šiku čtvercového co do mužstva
+- typ: obrazek
+  soubor: obrazec-94c.jpg
+  popis: 'Šik ze 4 × 4 = 16 čtverců po 100 pikenýrech (40 mužů na čele, 40 řad; u boku každé řady čtverců číslo 10), tedy šik čtvercový co do mužstva o 1600 mužích. Pod ním zvlášť 2 čtverce po 100 s nápisem „Two squadrons remaining.“ (Dva zbývající čtverce).'
+poznamky:
+- n: 1
+  text: 'Marginálie: *The maner.* – Způsob.'
+- n: 2
+  text: '„folio 38, 39, and 4“ – poslední číslo je v tisku asi neúplné (snad 40 nebo 43); ponecháno podle tisku. „Folio“ zde Barret užívá pro stranu tisku.'

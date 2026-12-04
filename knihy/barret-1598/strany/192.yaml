@@ -1,0 +1,19 @@
+id: '192'
+list: '192'
+strana: verso
+sken: 201
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The Table of Battallion to the grand square of men.
+  cs: Tabulka batalionů k velkému čtverci co do mužstva[^1]
+- typ: obrazek
+  soubor: obrazec-201.jpg
+  popis: |-
+    Tabulka batalionů – protějšek tabulky šiků na [[191|str. 191]] (Barret ji vykládá na [[184|str. 184]] a [[185|185]]). Sloupec 1 udává celkový počet velkého šiku (8836, 8649, 8464, 8281, 8100 a 7921 pikenýrů); následují tři skupiny sloupců pro rozdělení na 3, 5 a 7 batalionů: v každé skupině sloupec 2 počet batalionů, sloupec 3 počty mužů v jednotlivých batalionech (mají to být čtvercová čísla, aby byl každý batalion opět čtvercem co do mužstva; jeho odmocninu lze vyhledat v tabulce šiků) a sloupec 4 zbytek, o který je součet batalionů menší než velký šik, případně přesah. Např. 8649 pikenýrů se rozdělí na 3 bataliony o 2916, 2916 a 2809 mužích (54², 54² a 53²) a zbude 8 mužů. Čísla tabulky se nepřepisují; chyby viz poznámka.
+poznamky:
+- n: 1
+  text: |-
+    Zjištěno přepočtem a ověřeno ve skenu (v závorce správná hodnota; „přesah“ = součet batalionů je větší než šik, což má podle [[185|str. 185]] označovat slovo *ouer*): 8836: na 3 zbytek chybí (3025 + 3025 + 2704 = 8754, zbytek 82); na 5 zbytek „62“ (5 × 1764 = 8820, zbytek 16). 8649: na 5 a na 7 přesah 5 a 3, vytištěno „5“ a „7“ bez *ouer*. 8281 na 7: zbytek chybí (25). 8100: na 3 přesah 12 bez *ouer*, na 5 přesah 20 neuveden. 7921: na 3 přesah 1 neuveden; na 5 „1520“ místo 1521 (39², pak beze zbytku); na 7 zbytek „27“ (30).

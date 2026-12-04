@@ -107,7 +107,11 @@ faict de la guerre, Paříž 1553 – **francouzský originál**, `jazyk: fr`; s
 id stran e-rara nejsou souvislá – `sken.id_skoky`; foliace přeskakuje listy 85–88)
 a `cleve-1558` (Filip Klevský, pán z Ravensteinu, Instruction de toutes manieres de guerroyer, tant par terre que
 par mer, Paříž 1558 – **francouzský originál**, `jazyk: fr`, stránkováno; sken Google Books v Internet Archive
-bub_gb_qjs8AAAAcAAJ; přepis ze skenu, OCR archivu jen pomocně; německý překlad téže knihy je Devátá kniha `solms-1559`).
+bub_gb_qjs8AAAAcAAJ; přepis ze skenu, OCR archivu jen pomocně; německý překlad téže knihy je Devátá kniha `solms-1559`)
+a `barret-1598` (Robert Barret, The Theorike and Practike of Moderne Warres, Londýn 1598 – **anglický originál**,
+`jazyk: en`, stránkováno; dialog šlechtice s kapitánem v šesti knihách; mikrofilm Early English Books v Internet
+Archive; strana N = sken N + 7, od str. 159 sken N + 9 (dvě skládané tabule ležení); marginálie jako poznámky,
+obrazce a početní tabulky jako výřezy skenu s popisem; Barretův výklad cizích slov na konci knihy).
 
 ## Web
 - čtení po **kapitolách** (`#/kap/<id>`) i po **stranách tisku** (`#/strana/018r`), šipky ← → listují,

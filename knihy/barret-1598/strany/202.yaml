@@ -1,0 +1,19 @@
+id: '202'
+list: '202'
+strana: verso
+sken: 211
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The Tables of Battallions to the battels of euen squares.
+  cs: Tabulky batalionů k šikům rovných čtverců[^1]
+- typ: obrazek
+  soubor: obrazec-211.jpg
+  popis: |-
+    Tabulka batalionů k šikům ze [[201|str. 201]] (4096, 3969, 3844, 3721, 3600, 3481, 3364 a 3249 pikenýrů; zde správně 3364), rozdělených na 3, 5 a 7 batalionů (sloupec 1 celkový počet šiku, v každé skupině sloupec 2 počet batalionů, sloupec 3 počty mužů v jednotlivých batalionech (čtvercová čísla) a sloupec 4 zbytek; význam viz [[192|str. 192]] a výklad na [[185|str. 185]]); od šiku 3481 je skupina pro 7 batalionů prázdná. Např. 3721 pikenýrů = 3 bataliony po 1225 mužích (35²) a zbytek 46. Opakované číslo 739 ve sloupci 3 není čtvercové (27² = 729). Čísla tabulky se nepřepisují; chyby viz poznámka.
+poznamky:
+- n: 1
+  text: |-
+    Zjištěno přepočtem a ověřeno ve skenu (v závorce správná hodnota; „přesah“ = součet batalionů je větší než šik, což má podle [[185|str. 185]] označovat slovo *ouer*): „739“ (3844, 3721, 3600 a 3481 na 5) místo 729 = 27²; zbytky jsou spočteny s 739, jde tedy o autorovu početní chybu. Přesahy bez *ouer*: 4096 na 3 (11), 3969 na 5 (8), 3600 na 3 (6) a na 7 (13). 3481 na 5: zbytek „35“ (38). 3364: na 3 zbytek „9“ (2 × 1089 + 1156 = 3334, zbytek 30); na 5 zbytek „35“ (676 + 676 + 3 × 625 = 3227, zbytek 137 – čísla jsou zřejmě opsána od šiku 3249). 3249: na 3 „1“ (3 × 1089 = 3267, přesah 18); na 5 „11“ (22).

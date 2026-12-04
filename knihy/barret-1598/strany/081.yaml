@@ -1,0 +1,53 @@
+id: 081
+list: '81'
+strana: recto
+sken: 88
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: obrazec-88.jpg
+  popis: 'Pila: tři trojúhelníky vedle sebe (každý s řadami E / D I K / C H N O P / B G M R S T V / A F L Q W X Y Z &, tj. 25 mužů), hroty E obrácené k čelu (nad každým nápis „front“ – čelo), základny na jedné přímce, takže tvoří tři zuby pily. Za základnami stojí 2 řady po 27 znacích „0“ (pikenýři, kteří šik zezadu podpírají); celek je uzavřen obdélníkem.'
+- typ: odstavec
+  de: |-
+    Thus you see this Saw battell framed and reduced out of 6 square battallions. But there is another order yet to frame these Diamant, Triangle, Saw, and Sheere battels, which is thus: Place in the first angle or ranke, one man; in the second ranke 3 men, in the third ranke, 5 men, and in the fourth ranke 7 men; and so consequently adding vnto euery ranke 2 men, vntill you haue finished your battell into such proportion as you shall thinke good.
+  cs: |-
+    Tak vidíte tuto pilu {Saw battell} sestavenou a převedenou ze 6 čtvercových batalionů {battallions}.[^1] Je však ještě jiný způsob, jak sestavit tyto šiky – kosočtverec, trojúhelník, pilu a nůžky –, a to tento: postavte do prvního úhlu neboli řady {ranke} jednoho muže, do druhé řady 3 muže, do třetí řady 5 mužů a do čtvrté 7 mužů, a tak dále přidávejte do každé řady 2 muže, dokud nedokončíte svůj šik v takovém poměru, jaký uznáte za dobrý.[^2]
+- typ: odstavec
+  de: |-
+    Now, there haue I spent more time in those trifling formes and vnused proportions then I needed, but only to giue you content, and to the end to shew, that he, which is a Sergeant Maior, ought not to be ignorant in any manner of proportions, as well ancient as moderne; whereby he may be both able, skilfull and ready to frame, alter, and change his proportions, as occasion shall be offered; and that with facilitie and speed.
+  cs: |-
+    Nyní jsem tedy strávil u těchto malicherných tvarů a neužívaných poměrů víc času, než bylo třeba, ale jen abych vám vyhověl a abych ukázal, že ten, kdo je nejvyšším šikovatelem {Sergeant Maior}, nemá být neznalý žádného druhu poměrů, starých ani nových; aby byl schopen, dovedný a pohotový své poměry sestavovat, upravovat a měnit, jak se naskytne příležitost, a to snadno a rychle.[^3]
+- typ: odstavec
+  de: |-
+    Gent. To what intent and purpose were these proportions of Diamant, Triangle, Sheeres, and Saw battels first deuised?
+  cs: |-
+    Šlechtic: K jakému úmyslu a účelu byly tyto tvary šiků – kosočtverec, trojúhelník, nůžky a pila – původně vymyšleny?
+- typ: odstavec
+  de: |-
+    Capt. The Triangle and Diamant battels were inuented by antiquitie to encounter the square, the Sheeres battell to encounter the Triangle or Wedge battell, and the Saw battell to encounter the Sheeres battell. All the which are in small vse in our dayes.
+  cs: |-
+    Kapitán: Trojúhelník a kosočtverec {Diamant battels} vynalezli staří proti čtverci, nůžky {Sheeres battell} proti trojúhelníku neboli klínu {Wedge battell} a pilu proti nůžkám. Všechny se v naší době užívají jen málo.[^4]
+- typ: odstavec
+  de: |-
+    Gent. Will you speake nothing of the Crosse battell, so much commended by some men; nor of the battell compounded of sundry battallions?
+  cs: |-
+    Šlechtic: Nepovíte nic o křížovém šiku {Crosse battell}, který někteří tolik chválí, ani o šiku složeném z několika batalionů?
+- typ: odstavec
+  de: |-
+    Capt. The Crosse battels haue bene most vsed by the Swedens, and high Germaines. The forme whereof, be it in sundry battallions seuerally appointed, or in one whole and entire battell all together ioyned, is no doubt, of maruellous great strength and verie excellent conueyance: by reason of the sundry places of safegard and defence ministred to the shot and hurt persons therein. It is commonly framed of 5 battallions or squadrons, 4 in crosse wise, and one in the middle: the which middle battallion may conteine your Ensignes and short weapons: but if it be framed of 4 battallions, with the center vnfilled, then may the center containe the impedimentes and baggage of the armie.
+  cs: |-
+    Kapitán: Křížové šiky nejvíce užívali Švédové a Hornoněmci.[^5] Jejich tvar, ať v několika batalionech postavených odděleně, nebo v jednom celém šiku spojeném dohromady, je bezpochyby podivuhodně silný a velmi výborně uspořádaný, protože poskytuje střelcům {shot} a raněným několik míst k ochraně a obraně. Obvykle se sestavuje z 5 batalionů neboli čtverců {squadrons}, 4 do kříže a jednoho uprostřed; tento prostřední batalion může obsahovat vaše prapory {Ensignes} a krátké zbraně {short weapons}. Je-li však sestaven ze 4 batalionů s nevyplněným středem, pak může střed obsahovat vozy a trén {baggage} vojska.[^6]
+poznamky:
+- n: 1
+  text: 'Marginálie (u obrazce): *The Saw battell.* – Pila.'
+- n: 2
+  text: 'Marginálie: *An other order yet to frame their battels.* – Ještě jiný způsob, jak sestavit tyto šiky.'
+- n: 3
+  text: 'Marginálie: *A Sergeant maior ought not to be ignorant of any formes of embattailing as well ancient as moderne.* – Nejvyšší šikovatel nemá být neznalý žádných způsobů šikování, starých ani nových.'
+- n: 4
+  text: 'Marginálie: *To what purpose these termes were first deuised.* – K jakému účelu byly tyto tvary původně vymyšleny. – Barret čerpá z antické tradice (Vegetius, Epitoma rei militaris III, 19): klín (cuneus) proti šiku, nůžky (forfex) proti klínu, pila (serra) k obnovení rozrušené řady.'
+- n: 5
+  text: '„Swedens, and high Germaines“ – Švédové a Hornoněmci (obyvatelé jižního Německa); možná jde o záměnu se Švýcary (Switzers), jejichž šiky byly ve vojenské literatuře proslulé.'
+- n: 6
+  text: 'Marginálie: *The crosse battell, and order thereof.* – Křížový šik a jeho uspořádání. – „Impedimentes“ (lat. impedimenta) = vozy, náklad a doprovod vojska.'

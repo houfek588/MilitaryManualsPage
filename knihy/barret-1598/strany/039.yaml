@@ -1,0 +1,35 @@
+id: '039'
+list: '39'
+strana: recto
+sken: 46
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The square of men. The ranke doubled.
+  cs: Čtverec co do mužstva. – Zdvojené řady
+- typ: obrazek
+  soubor: obrazec-46.jpg
+  popis: |-
+    Dva obrazce vedle sebe. Vlevo „The square of men“ (čtverec co do mužstva): nad čísly řad nápis „Ranke.“ (řada), řady očíslované 1–10, v každé 10 kroužků (o = pikenýr); na pravé straně svisle nápis „file.“ (zástup). Vpravo „The ranke doubled“ (zdvojené řady): opět nápis „Ranke.“ a řady 1–10, ale jen liché řady 1, 3, 5, 7 a 9 jsou obsazeny 20 muži, sudé řady 2, 4, 6, 8 a 10 jsou prázdné, protože jejich muži vstoupili do mezer řady před sebou; vpravo svisle nápis „file.“. Výsledek je 5 řad po 20 mužích – šik s dvojnásobným čelem.
+- typ: odstavec
+  de: |-
+    Here you see the rankes doubled into 20 files and 5 rankes. Then cause them vpon another sound of the drumme, to fall off, or backe againe into their former places: and so to double againe vpon the other hand, and fall off againe. Now, to double the file; cause the second file to double the first either vpon the left or right hand, as it shall please you to begin, and the fourth file to double the third, and the sixt the fift, and the eight the seuenth, and the tenth file to double the ninth, as in these figures following may appeare.
+  cs: |-
+    Zde vidíte řady {rankes} zdvojené do 20 zástupů {files} a 5 řad. Potom je na další úder bubnu {drumme} přimějte rozestoupit se čili vrátit se zpět na svá dřívější místa, a pak znovu zdvojit na druhou stranu a zase se rozestoupit.[^1] Chcete-li pak zdvojit zástup, přimějte druhý zástup, aby zdvojil první, buď zleva, nebo zprava, jak se vám zalíbí začít, čtvrtý zástup ať zdvojí třetí, šestý pátý, osmý sedmý a desátý zástup ať zdvojí devátý, jak lze vidět na následujících obrazcích.[^2]
+- typ: nadpis
+  uroven: 3
+  de: The square of men.
+  cs: Čtverec co do mužstva
+- typ: obrazek
+  soubor: obrazec-46b.jpg
+  popis: |-
+    Dva obrazce vedle sebe. Vlevo čtverec co do mužstva: nahoře čísla zástupů 1–10, řady očíslované 1–10, v každé 10 kroužků (o = pikenýr). Vpravo zdvojené zástupy: nahoře zkomolený nápis „Fronte Rankes“ (čelo, řady; v tisku s rozházenými znaky „Fronts Rankes 1 . 3“), pod ním čísla zástupů 1–10, vlevo čísla řad 1–20; obsazeno je jen 5 zástupů (pod čísly 2, 4, 6–7, 8 a 10) po 20 mužích, protože sudé zástupy vstoupily za liché; vpravo svisle nápis „files doubled.“ (zástupy zdvojeny). Výsledek je 5 zástupů po 20 mužích. Šedá plocha vlevo nahoře je místo, kde v tisku stojí nadpis „The square of men.“ (přepsán výše).
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *To fall off.* – Rozestoupit se [zpět].
+- n: 2
+  text: |-
+    Marginálie: *To double the file.* – Zdvojit zástup.

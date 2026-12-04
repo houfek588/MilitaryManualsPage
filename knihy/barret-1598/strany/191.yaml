@@ -1,0 +1,22 @@
+id: '191'
+list: '191'
+strana: recto
+sken: 200
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The Table of Battels in proportions of equalitie.
+  cs: Tabulka šiků v poměrech rovnosti[^1][^2]
+- typ: obrazek
+  soubor: obrazec-200.jpg
+  popis: |-
+    Pokračování tabulky šiků v poměru rovnosti ze [[189|str. 189]], tj. šiků čtvercových co do mužstva (tolik řad, kolik mužů v řadě), o 11 sloupcích označených v záhlaví čísly 1–11. Jejich význam udávají svislé popisky pod tabulkou na [[189|str. 189]] a [[209|209]] a Barretův výklad na [[185|str. 185]]: 1 – počet pikenýrů v půlzbroji, kteří se mají sešikovat; 2 – odmocnina (počet mužů v čele i v boku); 3 – po kolika mužích v řadě se pochoduje (3, 5, 7 … 17); 4 – kolik řad; 5 – zbývající muži, kteří netvoří celou řadu; 6 – počet manipulů čili dílů, které po pochodu postoupí rameno k rameni a utvoří čtverec; 7 – přebytek (zástupy), který nedává celý manipul; 8 – celý přebytek pikenýrů, kteří nedávají plný manipul; 9 – kolik mužů z tohoto přebytku jde v řadě; 10 – kolika řadami střelců se šik obestaví (3, 5, 7, 9); 11 – celkový počet obestavujících střelců. Na této straně jsou šiky o 8836, 8649, 8464, 8281, 8100 a 7921 pikenýrech (odmocnina 94 až 89), každý s 8 řádky pro pochod po 3 až 17 mužích v řadě; odmocnina je ve sloupci 2 vytištěna dvakrát (u horní a dolní poloviny skupiny), sloupce 10 a 11 jsou vyplněny u prvních čtyř řádků skupiny. Např. 8836 pikenýrů = 94 × 94; při pochodu po 3 v řadě je to 2945 řad a 1 zbývající muž, 31 manipulů po 3 zástupech a 1 přebývající zástup o 94 mužích; k obestavení 3 řadami střelců je třeba 1164 střelců (94 × 3 × 4 = 1128 na čtyři strany a 4 × 9 = 36 v rozích). Čísla tabulky se nepřepisují; tiskové a početní chyby viz poznámka.
+poznamky:
+- n: 1
+  text: |-
+    Číslo strany je v tisku chybně vysázeno jako „203“ (sken 200); podle pořadí listů, kustody předchozí strany a navazujících čísel (8836 = 94² následuje po 9025 = 95² na [[189|str. 189]]) jde o str. 191. Liché (pravé) strany 189–209 nesou tabulku šiků, sudé (levé) strany 190–208 protější tabulku batalionů vyvozených z týchž šiků.
+- n: 2
+  text: |-
+    Zjištěno přepočtem a ověřeno ve skenu („po 7“ = řádek pro pochod po 7 v řadě; v závorce správná hodnota): 8836 po 7: sl. 8 „242“ (282). 8649 po 9: sl. 11 „3627“ (3672); po 11: sl. 8 „405“ (465), ve sl. 10 navíc „11“ bez počtu střelců. 8464 po 5: „1672“ (1692); po 17: „486“ a zbytek „2“ (497 a 15). 8281 po 7: „1187“ (1183). 8100 po 3: „2780“ (2700); po 5: „1420“ (1620); po 17: „499“ a „13“ (476 a 8). 7921 po 15: „529“ a „13“ (528 a 1). – Platí pro celou tabulku (str. 189–209): sloupec 11 Barret počítá jako 4 × odmocnina × počet řad a k tomu rohy, rohy však neurčuje jednotně (u 7 řad místo 4 × 49 = 196 často jen 176–186, u 5 řad na [[203|str. 203]] 120 místo 100), takže čísla ve sl. 11 se od přesného výpočtu často liší o 10–20 mužů; tyto odchylky se v poznámkách neuvádějí, jen zjevné tiskové chyby. U menších šiků jsou údaje sl. 10–11 v sazbě místy posunuty o řádek výš.

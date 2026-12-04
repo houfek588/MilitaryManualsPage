@@ -1,0 +1,52 @@
+id: '155'
+list: '155'
+strana: recto
+sken: 162
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: THE FOVRTH DIALOGVE.
+  cs: Čtvrtý rozhovor
+- typ: nadpis
+  uroven: 2
+  de: Wherein is set downe the forme, order, and Arithmeticall rules, for an encampement, both horse and foote, with the quantitie of ground for euery man and horse, his roome and station, and the plats to the same, &c.
+  cs: V němž se vykládá tvar, pořádek a početní pravidla ležení jízdy i pěchoty, s výměrou plochy pro každého muže a koně, jeho místem a stanovištěm, a plány k tomu atd.
+- typ: odstavec
+  de: |-
+    Captaine. Now for the better declaration of these allodgements and encamping, we will giue an example with his figure. To encampe therefore an Armie in Campania, with his due measures, well proportioned, according vnto the seate and place, it is necessarie to know the superficies or face of the quarters of the Cauallerie and Infanterie, with their due places and streets, and other things necessary to the seruice of the campe.
+  cs: |-
+    Kapitán: Abych tato ubytování a rozkládání ležení lépe objasnil, podám příklad s nákresem. Chceme-li tedy utábořit vojsko v otevřeném poli[^1] v náležitých rozměrech a dobrých poměrech podle polohy a místa, je nutné znát plochu neboli výměru kvartýrů {quarters} jízdy a pěchoty s jejich náležitými místy a ulicemi a s ostatními věcmi potřebnými k provozu ležení {campe}.
+- typ: odstavec
+  de: |-
+    And for example; Let vs suppose to make an encampement of 36000 fighting men: that is to say; 1000 men at armes; 3000 Lanciers, and 2000 light horse and Hargulutiers: and of footemen 15000 shot, 12000 pikes, and 3000 short weapons. Vnto euery man at Armes, we will allow 8 lodgings, and vnto euery Lancier and Hargulutier we will allow 4 lodgings: and vnto euery roome or lodging, as well of Lanciers and light horse, as men at Armes, we will giue 50 superficiall foote of ground, which shalbe 5 foot in breadth, and 10 foote in length, as in this figure may appeare.
+  cs: |-
+    Pro příklad předpokládejme, že máme rozložit ležení pro 36 000 bojovníků, totiž 1000 kyrysníků {men at armes}, 3000 kopiníků {Lanciers} a 2000 lehkých jezdců {light horse} a argoletýrů {Hargulutiers}; a z pěších 15 000 střelců {shot}, 12 000 pikenýrů {pikes} a 3000 [mužů s] krátkými zbraněmi.[^2] Každému kyrysníkovi přidělíme 8 ubytovacích míst a každému kopiníkovi a argoletýrovi 4 ubytovací místa;[^3] a každému místu neboli ubytování, ať kopiníků a lehké jízdy, nebo kyrysníků, dáme 50 čtverečních stop plochy, totiž 5 stop na šířku a 10 stop na délku, jak ukazuje tento nákres.[^4]
+- typ: obrazek
+  soubor: obrazec-162.jpg
+  popis: Nákres jednoho ubytovacího místa jízdy – obdélník se stranami označenými 5 (šířka, nahoře) a 10 (délka, vlevo), uprostřed číslo 50 = plocha 50 čtverečních stop.
+- typ: odstavec
+  de: |-
+    And vnto euery foote souldier, with his furniture, we will allow 64 superficiall foote of ground for his lodging: which shall be 8 foote in length, and 8 foote in breadth, as appeareth by this figure.
+  cs: |-
+    A každému pěšímu vojákovi s jeho výstrojí přidělíme k ubytování 64 čtverečních stop plochy, totiž 8 stop na délku a 8 stop na šířku, jak ukazuje tento nákres.[^5]
+- typ: obrazek
+  soubor: obrazec-162b.jpg
+  popis: Nákres ubytovacího místa pěšího vojáka – čtverec se stranami označenými 8 (nahoře) a 8 (vpravo), uprostřed číslo 64 = plocha 64 čtverečních stop.
+- typ: odstavec
+  de: |-
+    This being knowne, you shall then in the most commodious place about the
+  cs: |-
+    Když je toto známo, vztyčíte pak na nejvhodnějším místě kolem
+poznamky:
+- n: 1
+  text: '*In Campania* – v otevřeném poli; Barret ve slovníčku cizích slov vykládá italské *Campania* jako „pole“ a *Campania raza* jako „otevřené pole bez plotů, příkopů a jiných překážek, rovné“.'
+- n: 2
+  text: 'Marginálie: *An encampement of 36000. fighting men.* – Ležení pro 36 000 bojovníků. – Součet uvedených složek dává 36 000 (6000 jezdců a 30 000 pěších), jak je i na tabuli ležení (s. 157). Krátkými zbraněmi (*short weapons*) se míní halapartny a sudlice.'
+- n: 3
+  text: 'Marginálie: *8. allodgements to a man at armes. 4. allodgements to a Lancier.* – 8 ubytovacích míst na kyrysníka, 4 ubytovací místa na kopiníka. – Ubytovací místo (*lodging, allodgement*) je zde jednotka plochy; v jejím rámci se počítá i se sluhy, koňmi a „shromaždištěm“ jezdce (viz výpočet na s. 159).'
+- n: 4
+  text: 'Marginálie: *Euery allodgement, 50 superficiall foote, is 10 in length, 5 breadth.* – Každé ubytovací místo má 50 čtverečních stop, je 10 [stop] dlouhé a 5 široké.'
+- n: 5
+  text: 'Marginálie: *Euery foote mans allodgement 64 superficiall foote.* – Ubytovací místo pěšího má 64 čtverečních stop.'

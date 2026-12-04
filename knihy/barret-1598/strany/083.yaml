@@ -1,0 +1,35 @@
+id: 083
+list: '83'
+strana: recto
+sken: 90
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    battallions. I pray shew vnto vs the order thereof in figures.
+  cs: |-
+    batalionů {battallions}? Prosím, ukažte nám jejich uspořádání na obrazcích.
+- typ: odstavec
+  de: |-
+    Capt. Of these 12000 pikes and short weapon, behold here in figure 11000 of them (for there is 1000 reserued for other purposes) deuided, first into 3 battels, or squares of men, and then againe into 9 battallions, and lastly into 12, as by their seuerall figures shall appeare.
+  cs: |-
+    Kapitán: Z těchto 12000 pikenýrů {pikes} a krátkých zbraní {short weapon} vidíte zde na obrazci 11000 (neboť 1000 je vyhrazeno pro jiné účely) rozdělených nejprve do 3 šiků {battels} neboli čtverců mužů, potom znovu do 9 batalionů a nakonec do 12, jak bude vidět na jejich jednotlivých obrazcích.[^1]
+- typ: nadpis
+  uroven: 3
+  de: The figure of 11000 pikes, reparted into 3 battels.
+  cs: Obrazec 11000 pikenýrů rozdělených do 3 šiků
+- typ: obrazek
+  soubor: obrazec-90.jpg
+  popis: 'Tři obdélníky (šiky čtvercové co do mužstva) různé velikosti, odstupňované šikmo dozadu zprava doleva: vpravo nejvýše „Vangard“ (předvoj) – 70 na čele, 70 na boku, uvnitř 4900 mužů; uprostřed „Battaille“ (hlavní voj) – 63 × 63, 3969 mužů; vlevo nejníže „Rerewarde“ (zadní voj) – 44 × 44, 1936 mužů. Pod nimi měřítko s dílky 10, 20 … 100. Součet tří šiků je 10805 mužů.'
+- typ: nadpis
+  uroven: 3
+  de: The figure of 11000 pikes deuided into 9 battallions.
+  cs: Obrazec 11000 pikenýrů rozdělených do 9 batalionů
+- typ: obrazek
+  soubor: obrazec-90b.jpg
+  popis: 'Tři linie (fronty) batalionů označené 1, 2 a 3. Linie 1: čtyři bataliony po 35 × 35 = 1225 mužích; linie 2: tři bataliony po 36 × 36 = 1296 mužích, stojící proti mezerám první linie; linie 3: dva bataliony po 31 × 31 = 961 mužích na krajích a mezi nimi dva obdélníky s nápisy „Baggage and impediment“ (trén a vozy) a „Impediment baggage“ (vozy, trén). Na čele každého batalionu je počet mužů v řadě, na boku počet řad, uvnitř celkový počet. Součet devíti batalionů je 10710 mužů.'
+poznamky:
+- n: 1
+  text: 'Marginálie: *Into three battels.* – Do tří šiků. – Čísla obrazců: 70² + 63² + 44² = 4900 + 3969 + 1936 = 10805; 4 × 35² + 3 × 36² + 2 × 31² = 4900 + 3888 + 1922 = 10710. Zbytek do 11000 (195, resp. 290 mužů) Barret v obrazcích nerozmisťuje. Rozvržení devíti batalionů do tří linií s mezerami napodobuje římský šik (viz [[082|předchozí stranu]]).'

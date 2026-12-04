@@ -1,0 +1,27 @@
+id: '208'
+list: '208'
+strana: verso
+sken: 217
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The Table of Battallions, reduced out of the grand square of men.
+  cs: Tabulka batalionů vyvozených z velkého čtverce co do mužstva[^1]
+- typ: obrazek
+  soubor: obrazec-217.jpg
+  popis: |-
+    Poslední tabulka batalionů – k šikům ze [[207|str. 207]] (841 až 100 pikenýrů), rozdělených na 3 bataliony (sloupec 1 celkový počet, 2 počet batalionů, 3 počty mužů v batalionech, 4 zbytek; viz [[192|str. 192]]). Např. 784 pikenýrů = 3 bataliony po 256 mužích (16²) a zbytek 16. Ve skupině 121 není číslo 35 čtvercové (snad tisková chyba za 36). Čísla tabulky se nepřepisují; chyby viz poznámka.
+- typ: odstavec
+  de: |-
+    The end of the Table of Battallions reduced out of the battels of g. and squares of men: vpon the right side of euery leafe.
+  cs: |-
+    Konec tabulky batalionů vyvozených ze šiků g.[^2] a čtverců mužstva [uvedených] na pravé straně každého listu.
+poznamky:
+- n: 1
+  text: |-
+    Zjištěno přepočtem a ověřeno ve skenu (v závorce správná hodnota; „přesah“ = součet batalionů je větší než šik, což má podle [[185|str. 185]] označovat slovo *ouer*): 576: 3 × 196 = 588, přesah 12, tisk „15“. 484: 169 + 144 + 144 = 457, zbytek 27, tisk „17“. 121: „35“ zřejmě za 36 (pak 49 + 36 + 36 = 121 beze zbytku; tisk „6“). Přesahy bez *ouer*: 729 (8), 529 (5), 400 (9), 361 (2), 225 (1), 169 (8), 144 (3).
+- n: 2
+  text: |-
+    „of g.“ – v tisku zřetelně „g.“ (ověřeno ve zvětšeném výřezu); zřejmě zkomolená zkratka – snad „g[rand]“ (srov. nadpis „grand square of men“), nebo „eq.“ (equall, tj. šiky rovného poměru). Šiky, z nichž jsou bataliony vyvozeny, stojí vždy na pravé (liché) straně dvojstrany, bataliony na levé.

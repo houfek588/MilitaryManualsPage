@@ -1,0 +1,30 @@
+id: '212'
+list: '212'
+strana: verso
+sken: 221
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: The figure of 3 Battallions, reduced out of the Broade square.
+  cs: Obrazec 3 batalionů {Battallions} vyvozených ze širokého šiku[^1]
+- typ: obrazek
+  soubor: obrazec-221.jpg
+  popis: |-
+    Tři stejné bataliony, plochou téměř čtvercové (dva vedle sebe nahoře, třetí pod nimi uprostřed), každý s nápisem 3362 (počet pikenýrů), 82 v čele a 41 v boku (82 × 41 = 3362, poměr 2 : 1). Každý batalion obepíná pás střelců označený číslicí 3 (3 řady) na všech stranách.
+- typ: nadpis
+  uroven: 3
+  de: The figure of fiue Battallions, reduced out of the Broade square.
+  cs: Obrazec pěti batalionů vyvozených ze širokého šiku[^2]
+- typ: obrazek
+  soubor: obrazec-221b.jpg
+  popis: |-
+    Pět menších batalionů ve dvou řadách (tři nahoře, dva dole). Prostřední horní batalion má 2312 mužů, 68 v čele a 34 v boku (68 × 34 = 2312); ostatní čtyři mají po 1922 mužích, 62 v čele a 31 v boku (62 × 31 = 1922). Každý batalion je obepnut pásem střelců o 3 řadách (číslice 3 na všech stranách).
+poznamky:
+- n: 1
+  text: |-
+    Tři bataliony po 3362 mužích dávají 10 086 pikenýrů, o 4 víc, než má široký šik na [[211|předchozí straně]] (10 082 = 142 × 71); Barret volí nejbližší vhodné rozměry 2 : 1. Tabulka batalionů na [[214|str. 214]] uvádí u tohoto čísla ve sloupci zbytku 3.
+- n: 2
+  text: |-
+    Součet 4 × 1922 + 2312 = 10 000 pikenýrů; od 10 082 mužů širokého šiku zbývá 82 (tabulka batalionů na [[214|str. 214]] uvádí 83).

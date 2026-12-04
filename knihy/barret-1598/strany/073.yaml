@@ -1,0 +1,27 @@
+id: '073'
+list: '73'
+strana: recto
+sken: 80
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    And if you would fight with the same number of men in sundry battallions of the same kind; deuiding them into 3 battallions, distinguished by vangard, battell, and reareward, worke thus: first deuide your grand number of men, which is 4968, by 3 and the product will be 1656 men for euery battallion. Now, to frame their battallions in the same proportion that your grand square was of, which was, as 7 to 3, couch downe your number thus: 7—3—1656. Multiply, and deuide, and the product will come foorth 709, of the which extract the cubike roote, which is 26 men for the length or depth of the battallion; by this 26 deuide the number of men for your battallion being 1656, and the product will bee 63 men, for the breadth or front of each battallion. Now the order to march these battallions vp to fight (wherein must be considered the ground, and diuerse other aduantages) the one to second the other, behold here in figure, where the vangard (being formost) hauing encountred the enemy, and finding themselues weake, retireth orderly, and the battell aduanceth, who ioyning with the vangard, do both together giue a second charge, & being yet distressed, the reareward marcheth vp close by the battell, & renew the fight a fresh; of the which order of battell, and battallions, there shall be both figures & tables extant in our last booke. The shot & horse belonging to these numbers, are to be deuided, and placed by the Campe-Maister Generall, and Sergeant Maior Generall, on grounds of most aduantage,
+  cs: |-
+    A chtěl-li byste bojovat s týmž počtem mužů v několika batalionech {battallions} téhož druhu a rozdělit je do 3 batalionů, rozlišených na předvoj {vangard}, hlavní voj {battell} a zadní voj {reareward}, postupujte takto: nejprve vydělte svůj celkový počet mužů, totiž 4968, třemi a vyjde 1656 mužů na každý batalion. Abyste pak sestavil bataliony v témž poměru {proportion}, jaký měl váš velký čtverec, totiž 7 ku 3, zapište si čísla takto: 7—3—1656. Násobte a dělte a vyjde 709; z toho vytáhněte třetí odmocninu {cubike roote},[^1] což je 26 mužů na délku neboli hloubku batalionu. Tímto číslem 26 vydělte počet mužů batalionu, totiž 1656, a vyjde 63 mužů na šířku neboli čelo {front} každého batalionu.[^2] Jak pak tyto bataliony vést do boje (přičemž se musí uvážit terén a různé jiné výhody), aby jeden podpíral druhý, vidíte zde na obrazci: předvoj (jsa nejpřednější) se střetne s nepřítelem, a shledá-li se slabým, spořádaně ustoupí; hlavní voj postoupí, spojí se s předvojem a oba spolu podniknou druhý útok. A jsou-li ještě v tísni, přitáhne těsně vedle hlavního voje zadní voj a obnoví boj nanovo. K tomuto šikování ve více šicích a batalionech budou v naší poslední knize obrazce i tabulky.[^3] Střelce {shot} a jízdu, kteří k těmto počtům patří, rozdělí a rozmístí polní maršálek {Campe-Maister Generall} a generální nejvyšší šikovatel {Sergeant Maior Generall} na nejvýhodnějším terénu,
+- typ: obrazek
+  soubor: obrazec-80.jpg
+  popis: 'Tři bataliony za sebou, posunuté šikmo (vpravo nahoře, uprostřed a vlevo dole): horní obdélník bez nápisu (předvoj), prostřední s nápisem „Battaill“ (hlavní voj), dolní s nápisem „Rerewarde“ (zadní voj). V každém je nahoře číslo 63 (mužů v řadě, čelo), uprostřed 1638 (počet mužů, 63 × 26; u horního je číslo slabě vytištěno jako „163.“) a na pravém boku 26 (počet řad, hloubka). Předvoj stojí nejdál vpředu, hlavní voj a zadní voj za ním s odstupem, aby mohly jeden druhého podpořit.'
+- typ: odstavec
+  de: |-
+    or if it be thought good, the vantgard may be placed in the middle, the battell on the right wing, and the reareward on the left wing; as the ground, occasion, and the commanders opinion shall concurre, and euery battallion to haue his proportionall shot deuided into sundrie troupes, the one to second another, as before appeareth.
+  cs: |-
+    nebo, uzná-li se to za dobré, může být předvoj postaven uprostřed, hlavní voj na pravém křídle {wing} a zadní voj na levém křídle, jak to terén, příležitost a mínění velitele společně určí; a každý batalion má mít svůj poměrný díl střelců, rozdělený do několika oddílů {troupes}, aby jeden podpíral druhý, jak bylo ukázáno výše.
+poznamky:
+- n: 1
+  text: 'Chyba předlohy: „cubike roote“ (třetí odmocnina) stojí místo druhé odmocniny – √709 ≈ 26,6, tedy 26 řad. Na pravém okraji je vytištěn pomocný výpočet dělením (tzv. galejní metodou): 4968 : 3 = 1656; 1656 × 3 : 7 = 709; √709 = 26; 1656 : 26 = 63.'
+- n: 2
+  text: 'Ověření: 63 × 26 = 1638, z každého batalionu tedy zbývá 18 mužů (proto je v obrazci 1638, ne 1656). Poměr 63 : 26 ≈ 2,4 odpovídá zhruba 7 : 3.'
+- n: 3
+  text: Odkaz na šestou knihu, kde Barret podává tabulky a obrazce šiků.

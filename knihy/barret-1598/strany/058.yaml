@@ -1,0 +1,35 @@
+id: '058'
+list: '58'
+strana: verso
+sken: 65
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    And there remaineth 2 armed men, the which shall be ioyned with the 1400 armed men, and it maketh 1402, & with these 1402 shall the vaward and rereward of the battell be armed. Now for to arme this front & traine of the battell, there shall first be deducted 13 rankes of armed men of the length, out of 108 ranks, the breadth of the battell, and there will remaine 95, and the 1402 armed men shall be deuided by this 95, and there will come 14 ranks at 95 men per ranke of armed men. Now of these 14 rankes there shall be placed 7 rankes at the front, and 7 on the rereward of the battell. So the battell shall containe in length or by flanke 46 rankes at 108 men by ranke in front, with 7 armed men per ranke on the one side, and 6 armed men per ranke on the other side of the battell in flanke, and 72 armed men remaining, the which you shall place where you shall thinke best, as here appeareth in figure.
+  cs: |-
+    A zbývají 2 obrnění muži; ti se připojí k oněm 1400 obrněným mužům, což dá 1402, a těmito 1402 se obestaví čelo a týl šiku {battell}.[^1] Aby se toto čelo a týl {traine} šiku obestavěly, odečte se nejprve 13 řad {rankes} obrněných mužů podél délky od 108 řad, šířky šiku, a zbude 95; 1402 obrněných mužů se vydělí tímto číslem 95 a vyjde 14 řad obrněných mužů po 95 mužích v řadě. Z těchto 14 řad se pak postaví 7 řad do čela a 7 do týlu šiku. Šik tedy bude mít na délku čili do boku {flanke} 46 řad po 108 mužích v řadě v čele, se 7 obrněnými muži v řadě na jedné straně a 6 obrněnými muži v řadě na druhé straně šiku podél boku, a zbude 72 obrněných mužů, které postavíte, kam uznáte za nejlepší, jak je zde vidět na obrazci.[^2]
+- typ: nadpis
+  uroven: 3
+  de: The seuenth figure.
+  cs: 7. obrazec
+- typ: obrazek
+  soubor: obrazec-65.jpg
+  popis: |-
+    Sedmý obrazec: první krok obestavění šiku nerovnosti – obdélník šiku (čelo nahoře) jen s bočními pásy pikenýrů v půlzbroji. Nahoře nápis „Brode in front 108 men in ranke“ (na šířku v čele 108 mužů v řadě) a v obdélníku číslo 108; podél levého boku „Long in flanke 46 rankes“ (na délku do boku 46 řad). Úzký pás u levého boku označený 7 (7 obrněných v řadě), užší pás u pravého boku označený 6 (6 obrněných v řadě).
+- typ: nadpis
+  uroven: 3
+  de: The eight figure.
+  cs: 8. obrazec
+- typ: obrazek
+  soubor: obrazec-65b.jpg
+  popis: |-
+    Osmý obrazec: šik nerovnosti obestavěný kolem dokola. Nahoře nápis „In front 108 men by ranke“ (v čele 108 mužů v řadě), vlevo „In flanke 46 rankes“ (do boku 46 řad). Vnější obdélník (108 v čele) je obestavění pikenýry v půlzbroji: v rozích čísla 7 (vpředu i vzadu po 7 řadách), na levém boku 7, na pravém 6 (obrnění v řadě podél boků). Vnitřní obdélník pikenýrů bez zbroje je označen 95 nahoře i dole (95 mužů v řadě) a 32 na obou bocích (32 řad, tj. 46 − 2 × 7). Vpravo svislé měřítko bez nápisu, dělené na pět dílů (zřejmě 50 kroků jako u předchozích obrazců).
+poznamky:
+- n: 1
+  text: |-
+    Marginálie (početní výpočet): *Remaines. 1400 ad. 0002 – 1402; 108 [less] 13 – 95; 1402 [by] 95 – 14* (dělení škrtací metodou se zbytkem 72) – „Zbytky. K 1400 přičti 2 – 1402; 108 bez 13 – 95; 1402 děleno 95 – 14.“
+- n: 2
+  text: |-
+    Kontrola: 14 × 95 = 1330, 1402 − 1330 = 72. Šik tedy má po obou bocích 46 řad obrněných (7 a 6 v řadě = 598 mužů), v čele a týlu po 7 řadách po 95 mužích (1330), uvnitř 32 řad po 95 mužích bez zbroje (3040); celkem 4968 mužů.

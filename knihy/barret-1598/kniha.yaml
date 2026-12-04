@@ -1,0 +1,89 @@
+id: barret-1598
+nazev: Teorie a praxe novodobých válek
+nazev_orig: The Theorike and Practike of Moderne Warres
+podtitul: 'Discoursed in Dialogue wise. Wherein is declared the neglect of Martiall discipline: the inconuenience thereof: the imperfections of manie training Captaines: a redresse by due regard had: the fittest weapons for our Moderne Warre: the vse of the same: the parts of a perfect souldier in generall and in particular: the Officers in degrees, with their seuerall duties: the imbattailing of men in formes now most in vse: with figures and Tables to the same: with sundrie other martiall points. Written by Robert Barret. Comprehended in sixe Bookes.'
+autor: Robert Barret
+autor_razeni: 'Barret, Robert'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 'činný asi 1570–1607, anglický voják, sloužil ve Francii, Nizozemí, Španělsku a Itálii'
+vydani: Londýn, [Richard Field] pro Williama Ponsonbyho, 1598
+rok: 1598
+katalog: 'STC (2nd ed.) 1500; ESTC S100498; Early English Books 1475–1640 (mikrofilm)'
+rozsah: '[8], 247, [9] stran, 2 skládané tabule ležení (str. 157–158), 2°'
+jazyk: en          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ANGLICKÝ text a tvary
+jazyk_orig: raně novověká angličtina
+popis: >-
+  Rozhovor šlechtice (Gentleman) s kapitánem (Captaine) v šesti knihách o úpadku vojenské kázně v Anglii a jak ji
+  napravit: luk proti palným zbraním, výcvik a zbraně pěšáka, povinnosti vojáka a důstojníků od kaprála po generála,
+  pochod, ležení a stráže, šikování vojska s obrazci a početními tabulkami šiků. Na konci výklad cizích (španělských,
+  italských, francouzských a nizozemských) vojenských slov užívaných v knize.
+prekladatel: Přepis ze skenu (OCR jen pomocně) a překlad s pomocí LLM, 2026
+strankovani: strany
+strany_poznamka: >-
+  Úvod tvoří 8 nečíslovaných stran (sken 0–7): titulní list, erb hraběte z Pembroke, dvě věnování (hraběti Henrymu
+  z Pembroke a jeho synu Williamu Herbertovi; prázdná strana, sken 5, se vynechává), oslovení „všem válečníkům“ a pochvalné verše. Text je stránkován
+  1–247: strana N = sken N + 7 do str. 156 (sken 163); str. 157 a 158 jsou skládané tabule ležení (sken 165 a 166,
+  skeny 164 a 167 jsou neúplné dvojí snímky téže tabule a vynechávají se); od str. 159 (sken 168) je strana N =
+  sken N + 9 až do str. 247 (sken 256). Na konci je nestránkovaný výklad cizích slov (sken 257–262) a autorův
+  erb (sken 263); prázdná strana (sken 264) se vynechává.
+zdroj_textu: 'Anglický text je přepsán podle mikrofilmu Early English Books 1475–1640 v Internet Archive (bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598), OCR archivu sloužilo jen pomocně;'
+
+sken:
+  instituce: Early English Books 1475–1640 / Internet Archive
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Early English Books (mikrofilm) / Internet Archive'
+  signatura: 'STC 1500 (mikrofilm Early English Books 1475–1640)'
+  id: bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598
+  url_dilo: https://archive.org/details/bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598
+  url_strana: https://archive.org/details/bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598/page/n{sken}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Volné dílo (tisk 1598); digitalizace mikrofilmu Early English Books, zpřístupněno v Internet Archive'
+  poznamka: 'Sken = číslo snímku v archivu (IIIF …%24NNN, strana prohlížeče n NNN), počítáno od 0 = titulní list. Strana N = sken N + 7 (str. 1–156), str. 157–158 = sken 165–166, strana N = sken N + 9 (str. 159–247).'
+
+predsadka: [titul, erb, venovani-1, venovani-2, venovani-3, vojakum, verse]
+
+poznamky_k_prekladu: |
+  JAZYK: originál je ANGLICKY (Londýn 1598). Pole `de` obsahuje anglický text. Sazba je antikva (dialog) s kurzívou
+  (jména, cizí slova, marginálie). OCR archivu (zdroje/ocr_ia/NNNN.txt, NNNN = sken) je středně kvalitní, ale míchá
+  do textu marginálie a komolí slova – text přepisuj ZE SKENU, OCR použij jen k orientaci. Zachovej pravopis tisku
+  (u/v a i/j podle tisku: vse, haue, iudgement; koncová -e; Calliuer, hargubuze), VV/vv pro w přepiš jako w,
+  dlouhé ſ převáděj na s, zkratky rozepiš (tilda nad samohláskou → n/m: cõmaund → commaund; þe → the; & ponech).
+  Vynech živé záhlaví („THE THEORIKE AND PRACTIKE“ / „OF MODERNE WARRES. Booke N.“), čísla stran, signatury
+  (A 3, B ij) a kustody.
+
+  STRUKTURA: titul (sken 0), erb hraběte z Pembroke s heslem „VNG IE SERVIRAY“ (sken 1), věnování Henrymu, hraběti
+  z Pembroke (venovani-1–2, sken 2–3), věnování Williamu Herbertovi, lordu Herbertovi (venovani-3, sken 4; sken 5 je prázdný),
+  „To all men of warre in generall“ (vojakum, sken 6), verše „William Sa. in praise of the Author“ (verse, sken 7).
+  Šest knih (Booke): I od str. 1, II od str. 15, III od str. 31, IV od str. 92, V od str. 121, VI od str. 181;
+  každá kniha se dělí na rozhovory (Dialogue). Na konci „A Table shewing the signification of sundry forraine words“
+  (slovnik-1–6, sken 257–262) a autorův erb s heslem „Nella fidelta finiro la vita“ (znak, sken 263).
+  Úroveň 1 = titul, věnování, předmluvy, nadpis knihy („THE FIRST BOOKE …“), výklad cizích slov; úroveň 2 = rozhovor
+  („The first Dialogue“); úroveň 3 = nadpisy obrazců a tabulek. Jiné nadpisy tisk nemá – NEVYMÝŠLEJ je.
+
+  DIALOG: každá replika je samostatný `odstavec`; jméno mluvčího ponech v `de` jako v tisku („Gent.“, „Capt.“),
+  v `cs` piš celé „Šlechtic:“ a „Kapitán:“ (tučně ne). Gentleman = šlechtic (urozený tazatel), Captaine = kapitán.
+
+  MARGINÁLIE (glosy na okraji): do `de` je NEPIŠ do souvislého textu; připoj je jako poznámku překladatele
+  k místu, k němuž patří: v `cs` značka `[^n]`, v `poznamky` text „Marginálie: *anglické znění* – český překlad“.
+
+  OBRAZCE A TABULKY (šiky, ležení, početní tabulky): blok `obrazek` s výřezem ze skenu (soubor
+  `obrazky/obrazec-<sken>.jpg`, případně `-a`, `-b`), šířka nejvýš 1200 px, s českým popisem (tvar, počty, přeložené
+  nápisy). Číselné tabulky se nepřepisují, jsou jako obrázek. Skládané tabule ležení (str. 157–158) celé jako obrázek
+  s podrobným popisem a překladem nápisů.
+
+  TERMINOLOGIE (výchozí, glosář glosar/jazyky/en.yaml ji upřesní; Barretův vlastní výklad cizích slov je na sken
+  257–262): Captaine = kapitán, Lieutenant = poručík, Ensigne / Ancient (důstojník) = praporečník, Ensigne (korouhev)
+  = prapor, Sergeant = šikovatel, Sergeant Maior = nejvyšší šikovatel, Corporall / Caporall = kaprál, Lanspesado =
+  lancpesáda, Coronell / Colonell = plukovník, Campe-maister / Maister of the Campe = polní maršálek, Generall / Lord
+  Generall = generál, Lieutenant Generall = generálporučík, Harbinger / Quarter-maister = kvartýrmistr, Prouost
+  Marshall = profous, Treasurer = pokladník, Muster-maister = přehlídkový komisař, Scoutmaster = velitel zvědů;
+  souldier = voják, Pike / Pikeman = píka / pikenýr, Corslet = půlzbroj (i pikenýr v půlzbroji), shot = střelci,
+  Harquebuzier / hargubuzier = arkebuzír, Calliuer = kalivr, Musket / Musketier = mušketa / mušketýr, Halbard =
+  halapartna, Bill = sudlice, Target = štít, Lance / Launce = kopiník, Light horse = lehká jízda, Argoletiers =
+  argoletýři, Pistoletiers = pistolníci, men at armes = kyrysníci; band / company = setnina (rota), regiment = pluk,
+  troupe = oddíl, squadron = šik (čtverec), battell = šik (hlavní voj), Vantgard / Vaward = předvoj, Rereward =
+  zadní voj, wings = křídla, forlorne hope = ztracený houf, sleeue of shot = rukáv střelců, file / rank = řada za
+  sebou (zástup) / řada vedle sebe, Alerta = poplach, Sentinell = hlídka (stráž), Corps du guard = hlavní stráž,
+  Round = obchůzka, Watchword = heslo, Campe = ležení, Quarter = kvartýr, place of armes = shromaždiště, Trench =
+  zákop, Gabion = šancovní koš, Rampire = val, Bulwarke = bašta, Terraplene = násep, Muster = přehlídka, pay = žold,
+  pillage / spoile = kořist, Drum / Phife = buben / píšťala.

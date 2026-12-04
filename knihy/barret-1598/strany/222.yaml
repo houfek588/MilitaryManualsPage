@@ -1,0 +1,21 @@
+id: '222'
+list: '222'
+strana: verso
+sken: 231
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    The Table of Battallions reduced out of the Broad squares.
+  cs: |-
+    Tabulka batalionů {Battallions} vyvozených ze širokých šiků[^1]
+- typ: obrazek
+  soubor: obrazec-231.jpg
+  popis: |-
+    Tabulka rozdělení širokých šiků o 1922 až 392 mužích (táž čísla jako na protějších [[221|str. 221]] a [[223|223]]) na bataliony. Sloupce: 1 – počet mužů širokého šiku (táž čísla jako v 1. sloupci tabulky širokých šiků na protější straně); 2 – počet batalionů (3); 3 – počty mužů v jednotlivých batalionech (každý batalion je sám širokým šikem v poměru 2 : 1, jeho rozměry v čele a v boku se vyhledají v tabulce širokých šiků); 4 – rozdíl mezi daným počtem a součtem batalionů, zpravidla zbytek přebývajících mužů (s poznámkou „ouer“ – o tolik víc, když součet batalionů daný počet přesahuje; někdy je přesah uveden i bez této poznámky). V pravé části (za prázdným dělicím sloupcem) jsou ve sloupcích 2–4 táž údaje pro rozdělení na 5 batalionů. Rozdělení na 5 batalionů je uvedeno jen u 1922 a 1800 mužů (pravá část tabulky pak končí), u menších počtů jen dělení na 3 bataliony – např. 392 mužů = 162, 162 a 72 (rozdíl 4, součet 396 počet převyšuje). Čísla tabulky se nepřepisují.
+poznamky:
+- n: 1
+  text: |-
+    V 1. sloupci je mezi 648 a 512 vytištěno „587“ – patrně přehozené číslice za 578 (tak v tabulce na [[221|str. 221]]). U 512 mužů je mezi bataliony číslo 144, které není širokým šikem (2 × n²); zbytek 6 je však spočten právě z něj (144 + 200 + 162 = 506).

@@ -1,0 +1,58 @@
+id: '243'
+list: '243'
+strana: recto
+sken: 252
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Also the Captaine of a Castell or Fortresse, ought to prouide and procure all things necessary and fit for defence of the place, as wel for the munition & artillery, as for all prouision of victuals conuenient for their maintenance and foode: alwayes soliciting his Prince for the same; & that in good & conuenient times, that nothing be found wanting in time of neede & seruice: through which negligence, many times sundry strong Forts haue bin lost, & many braue actions ouerthrowne; whereof we haue too many examples extant before our eyes.
+  cs: |-
+    Dále má kapitán {Captaine} hradu či pevnosti {Fortresse} opatřit a obstarat všechny věci potřebné a vhodné k obraně místa, jak střelivo a dělostřelectvo {artillery}, tak všechny zásoby potravin náležité k jejich výživě a stravě[^1], a o to vždy svého vladaře žádat, a to v dobrý a příhodný čas, aby se v čas potřeby a služby nic nedostávalo. Pro takovou nedbalost bylo totiž mnohokrát ztraceno nejedno pevné místo a zmařeno mnoho statečných podniků; příkladů toho máme až příliš mnoho přímo před očima.[^2]
+- typ: odstavec
+  de: |-
+    Moreouer it behoueth the Captaine not to be ouer credulous: for many haue bin deceiued by counterfeit letters & false messages, as was Captaine Sansier, who being at the guard & defence of San Desyre for Francis the French king, & being beleaguerd by the Emperor Charles the fift, by meanes of counterfeit letters, surrendred vp the place, to the dammage of his king, and to his owne reproch & dishonour. The like stratageme was practised by the Marquis de Guasto vnto Carolus Drusio, Captaine of Mondeuy in Piemont; surrendring thereby the place committed to his charge.
+  cs: |-
+    Kromě toho se sluší, aby kapitán nebyl příliš důvěřivý.[^3] Mnozí byli totiž oklamáni podvrženými listy a falešnými zprávami, jako kapitán Sansier, který střežil a hájil Saint-Dizier pro francouzského krále Františka, a když ho obléhal císař Karel V., vzdal kvůli podvrženým listům místo ke škodě svého krále a k vlastní pohaně a hanbě.[^4] Podobnou lest použil markýz del Vasto proti Carolu Drusiovi, kapitánovi Mondovì v Piemontu, který tím vzdal místo svěřené jeho péči.[^5]
+- typ: odstavec
+  de: |-
+    Gent. If the Captaine do chance to dy, or be slaine in the defence of this Castel, what orders are the souldiers to obserue in their gouernement thereof, vntil their Prince do giue other order and commaund?
+  cs: |-
+    Šlechtic: Kdyby kapitán náhodou zemřel nebo padl při obraně tohoto hradu, jaký řád mají vojáci zachovávat ve správě [hradu], dokud jejich vladař nevydá jiné nařízení a rozkaz?
+- typ: odstavec
+  de: |-
+    Capt. The souldiers in garrison within such Fortresse or place of defence, are to elect & chuse the most sufficient & principallest man amongst them (except there be any Lieutenant, son, or other kinsman of the sayd Captaine, vnto whom by right the same doth appertaine) & such one preferred before the rest, him to sweare, according to the custome, to be loyal & true, & to do his best to defend the same from the enemies: & also to render the same again vnto the Prince or Lord thereof, whensoeuer it shall be demanded. The like order is to be taken by the Captaine of the Castel, towne, or Fortresse, with his Lieutenant, if at any time, vpon occasion, he is to depart out of his place of charge.
+  cs: |-
+    Kapitán: Vojáci, kteří leží v posádce {garrison} v takové pevnosti či obranném místě, mají zvolit a vybrat mezi sebou nejschopnějšího a nejpřednějšího muže[^6] (ledaže by tu byl poručík {Lieutenant}, syn nebo jiný příbuzný řečeného kapitána, jemuž to právem náleží); a toho, kdo je takto upřednostněn před ostatními, mají podle obyčeje zavázat přísahou, že bude věrný a pravý, že vynaloží všechny síly, aby místo hájil proti nepřátelům, a že je také vrátí vladaři nebo pánu, jemuž patří, kdykoli to bude žádáno. Týž řád má zachovat kapitán hradu, města či pevnosti se svým poručíkem, kdykoli musí z nějakého důvodu opustit místo svěřené jeho péči.
+- typ: odstavec
+  de: |-
+    Gent. And if it fortune that the Captaine be taken by the enemy at any sallying forth; & the enemy would constraine him to deliuer vp the sayd place, is the Lieutenant and souldiers bound to obey him, if he require the same?
+  cs: |-
+    Šlechtic: A kdyby se stalo, že kapitána zajme nepřítel při nějakém výpadu a nepřítel by ho chtěl přinutit, aby řečené místo vydal, jsou poručík a vojáci povinni ho poslechnout, bude-li to od nich žádat?
+- typ: odstavec
+  de: |-
+    Capt. No truly, although they should see the enemies to kill & murder him for the same: for their fidelity & alleageance is no more due vnto him, being taken, & held prisoner, as it was whilest he was free, but vnto their Prince, who oweth the Castell.
+  cs: |-
+    Kapitán: Věru nejsou, i kdyby viděli, že ho za to nepřátelé zabíjejí a vraždí. Jejich věrnost a poddanská povinnost totiž nepatří jemu, když je zajat a držen v zajetí, jako mu patřila, dokud byl svobodný, nýbrž jejich vladaři, jemuž hrad náleží.[^7]
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *To be carefull for all necessary prouisions.* – Pečovat o všechny potřebné zásoby.
+- n: 2
+  text: |-
+    Marginálie: *Wants in time of neede do hinder great actions.* – Nedostatek v čas potřeby maří velké podniky.
+- n: 3
+  text: 'Marginálie: *Not to be ouer credulous.* – Nebýt příliš důvěřivý.'
+- n: 4
+  text: |-
+    Marginálie: *Captaine Sansier deceiued.* – Kapitán Sansier oklamán. – Saint-Dizier (Barret: *San Desyre*) v Champagni hájil v létě 1544 proti vojsku Karla V. Louis de Bueil, hrabě de Sancerre (Barret: *Sansier*); podle dobového podání se 17. srpna 1544 vzdal poté, co mu císařští podstrčili podvržený list, údajně od vévody de Guise, s pokynem vyjednat kapitulaci.
+- n: 5
+  text: |-
+    Marginálie: *Marquis de Guasto, to Carolus Drusio at Mondeuy.* – Markýz del Vasto Carolu Drusiovi v Mondovì. – Alfonso d'Avalos, markýz del Vasto (it. *del Guasto*, 1502–1546), císařský místodržitel v Miláně, bojoval v letech 1542–1544 s Francouzi v Piemontu, kde dobyl i Mondovì (Barret: *Mondeuy*). Velitele „Carolus Drusio“ ani okolnosti této lsti se nepodařilo blíže ověřit.
+- n: 6
+  text: |-
+    Marginálie: *The Captaine slayne or dye, the souldiers what to doe.* – Padne-li nebo zemře kapitán, co mají vojáci dělat.
+- n: 7
+  text: |-
+    Marginálie: *The Captaine being taken, the souldiers what to doe.* – Je-li kapitán zajat, co mají vojáci dělat. – „Oweth“ (v tisku „owe th“) zde znamená „vlastní“ (owns).

@@ -5135,3 +5135,118 @@ hesla:
   kategorie: sluzba
   hledat: ['\blodivod\w*']
   pozn: 'Pilote – znalec pobřeží, mělčin a plavebních cest, který řídí kurz lodi; Filip Klevský radí mít jich na admirálské lodi několik.'
+- id: setnina
+  cs: setnina
+  kategorie: jednotky
+  hledat: ['\bsetnin\w*']
+  pozn: 'Band, company – základní útvar pěchoty pod kapitánem (u Barreta asi 150–200 mužů s poručíkem, praporečníkem, šikovateli a kapráli).'
+- id: kratka-zbran
+  cs: krátká zbraň
+  kategorie: zbrane
+  hledat: ['\bkrátk\w* zbra\w*']
+  pozn: 'Short weapon – zbraň pro boj zblízka v šiku (halapartna, sudlice, meč, krátká píka); Barret ji staví proti dlouhé píce a palným zbraním.'
+- id: shromazdiste
+  cs: shromaždiště
+  kategorie: sluzba
+  hledat: ['\bshromaždiš\w*']
+  pozn: 'Place of armes (plaza de armas) – prostranství v ležení, pevnosti nebo městě, kde se vojsko při poplachu a před pochodem shromažďuje ve zbrani.'
+- id: kalivr
+  cs: kalivr
+  kategorie: zbrane
+  hledat: ['\bkalivr\w*']
+  pozn: 'Calliuer (caliver, z „calibre“) – lehčí arkebuza jednotného kalibru, střílená z ruky bez vidlice; hlavní zbraň anglických střelců konce 16. století vedle těžší muškety.'
+- id: argoletyr
+  cs: argoletýr
+  kategorie: jednotky
+  hledat: ['\bargoletýr\w*']
+  pozn: 'Argoletier, hargulatier (it. archibusiere a cavallo) – lehký jízdní arkebuzír, jezdec s arkebuzou nebo krátkou ručnicí, který bojuje palbou ze sedla.'
+- id: tercio
+  cs: tercio
+  kategorie: jednotky
+  hledat: ['\btercii?\w*']
+  pozn: 'Tertio, tercio – španělský pluk pěchoty o několika setninách pod velením maestre de campo (u Barreta Campe-maister); vzor pro Barretův pluk.'
+- id: krizovy-sik
+  cs: křížový šik
+  kategorie: jednotky
+  hledat: ['\bkřížov\w* šik\w*']
+  pozn: 'Crosse battell – šik v podobě kříže; Barret ho uvádí mezi starými tvary šiků a počítá jeho rozměry v tabulkách 6. knihy.'
+- id: protiobchuzka
+  cs: protiobchůzka
+  kategorie: sluzba
+  hledat: ['\bprotiobchůz\w*']
+  pozn: 'Counter round, contra round – obchůzka, která jde proti řádné obchůzce a kontroluje ji i stráže na hradbách.'
+- id: citadela
+  cs: citadela
+  kategorie: opevneni
+  hledat: ['\bcitadel\w*']
+  pozn: 'Citadell – samostatná pevnost uvnitř nebo na okraji opevněného města, která ovládá město i jeho posádku.'
+- id: garita
+  cs: strážní věžička
+  kategorie: opevneni
+  hledat: ['\bstrážní\w* věžič\w*']
+  pozn: 'Garrita (garrit) – malá krytá strážní budka nebo věžička na hradbě či baště, v níž stojí hlídka.'
+- id: kamisada
+  cs: kamisáda
+  kategorie: sluzba
+  hledat: ['\bkamisád\w*']
+  pozn: 'Camisado, camisada – noční přepad, při němž si útočníci přetáhli košile (camisa) přes zbroj, aby se ve tmě poznali.'
+- id: pistolnik
+  cs: pistolník
+  kategorie: jednotky
+  hledat: ['\bpistolní[kc]\w*']
+  pozn: 'Pistoletier – jezdec ozbrojený pistolemi (německý reiter, Ruytter), bojující palbou z koně.'
+- id: luk
+  cs: luk
+  kategorie: zbrane
+  hledat: ['\bluk\w*']
+  pozn: 'Bow – dlouhý luk anglických lučištníků; Barret v 1. knize dokazuje, že ho palné zbraně předčí.'
+- id: sudlice
+  cs: sudlice
+  kategorie: zbrane
+  hledat: ['\bsudlic\w*']
+  pozn: 'Bill (black bill, brown bill) – anglická dřevcová zbraň se zahnutou čepelí a hroty, obdoba sudlice; Barret ji v šiku odmítá.'
+- id: pistole
+  cs: pistole
+  kategorie: zbrane
+  hledat: ['\bpistol[eíi]\w*']
+  pozn: 'Pistoll, pistolet – krátká jezdecká palná zbraň s kolečkovým zámkem.'
+- id: polni-kapral
+  cs: polní kaprál
+  kategorie: velitele
+  hledat: ['\bpolní\w* kaprál\w*']
+  pozn: 'Caporall of the field (cabo de campo) – pomocník nejvyššího šikovatele pluku, který pomáhá šikovat setniny a roznáší rozkazy.'
+- id: kavalgada
+  cs: kavalgáda
+  kategorie: sluzba
+  hledat: ['\bkavalgád\w*']
+  pozn: 'Caualgada (cavalgada) – jezdecký výpad nebo nájezd do nepřátelské země za kořistí a pící.'
+- id: salva
+  cs: salva
+  kategorie: delostrelectvo
+  hledat: ['\bsalv\w*']
+  pozn: 'Vollie, volley – současný výstřel celé řady nebo oddílu střelců.'
+- id: opasek-strelcu
+  cs: opasek střelců
+  kategorie: jednotky
+  hledat: ['\bopas\w*']
+  pozn: 'Girdle, girdling shot – řady střelců, které šik pikenýrů obepínají ze všech stran jako opasek.'
+- id: pulpika
+  cs: půlpíka
+  kategorie: zbrane
+  hledat: ['\bpůlpík\w*']
+  pozn: 'Halfe pike – krátká píka (asi poloviční délky), zbraň důstojníků a obránců na hradbách.'
+- id: tesak
+  cs: tesák
+  kategorie: zbrane
+  hledat: ['\btesák\w*']
+  pozn: 'Curtilax, curtilace (coutelas) – krátká široká sečná zbraň, tesák.'
+- id: kvartyrek
+  cs: kvartýrek
+  kategorie: opevneni
+  hledat: ['\bkvartýrk\w*']
+  pozn: 'Quarteret – menší kvartýr v ležení pro jednu setninu nebo skupinu jezdců, jak je Barret rozvrhuje na plánech ležení (str. 157–158).'
+- id: tenaza
+  cs: tenaza
+  kategorie: opevneni
+  hledat: ['\btenaz\w*']
+  pozn: 'Tenaza (tenaille) – nízké vnější dílo ve tvaru kleští, které kryje kurtinu mezi dvěma baštami.'
