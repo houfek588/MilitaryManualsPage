@@ -164,3 +164,26 @@ obrázek + tabulka nápisů s překladem; v Šesté knize „Drosser wägen“ =
 - Devátá kniha: *redt/redung*, *Puluer dareinn*, místo *Culffer*, *Naplos* (= Neapol?), *gab noch zeit*, „tři nebo čtyři muže“
   (9-008v, snad vypadlo *hundert*), *Leuttenant* u admirála; kustos 9-024v nenavazuje, chybná foliace listů 23 a 30.
 - Sedmá kniha: téměř zdvojený odstavec o 4000 knechtech (7-002r), součet 1970 místo 2000 koní (7-001v), význam karet A/B.
+
+## Opravy podle francouzské předlohy (Filip Klevský, Paříž 1558)
+
+Devátá kniha byla porovnána s francouzským originálem (`knihy/cleve-1558`, viz `knihy/cleve-1558/POROVNANI_SOLMS.md`
+a zprávy `knihy/cleve-1558/zdroje/kontrola/solms-1.md … solms-5.md`, souhrn `solms-zapracovano.md`). Zapracovány návrhy
+označené jako jisté, pravděpodobné a nové poznámky (2026-12-04). Pokud chybuje už německý překlad, zůstává `cs` podle
+němčiny a francouzské znění je uvedeno v poznámce.
+
+- 9-003v: „i z podnětu jiných lidí, nejen kvůli sobě“; pozn. 1 doplněna o FR *cinquante mil* (tisk 5 000).
+- 9-005r: „[vy] se máte řídit jeho radou“; nová pozn. *par ordonnance*; pozn. o poplatku maršálka přepsána (garda vyňata, *deux solz*).
+- 9-005v: nové pozn. *tranchis* → „talíře“, *preuost des mareschaulx*.
+- 9-006v, 9-007r: nové pozn. (polokruhy z vozů s falkony; korouhev kvartýrmistra; šancíři místo pěších knechtů); 9-007r „jako předjezdci“.
+- 9-008r „na sudech“ (*sur tonneaulx*); 9-008v „[Ti, kdo stojí u vody,]“, „vedle sebe víc než jeden vůz“.
+- 9-009r, 9-011r, 9-030v: *Leutenant* zástupce knížete = „místodržitel“ (bez odkazu); „vrchní velitel“ ponechán (výjimka výše).
+- 9-009v „přechody {päß}“; 9-010r „velitel této stráže“ (ne plukovník), kvartýrmistr jde rozdělit ubytování; 9-010v „Veliteli obchůzky“.
+- 9-011r „postavit silnou obchůzku“; 9-011v „nemají se hnout ze svého místa“; 9-012v profous dává doprovod, „malomocné nebo ženy“.
+- 9-013v „šancovní koše“, pozn. *sans plus de l'artillerie*; 9-014r/v pozn. (*nuyre*, *rebouter*, *fortune*, *rempars*, *longue main*, *gents à feu*).
+- 9-016r „kopou [pod hradbu]“, „přes vodu“, „prokopal skálu“; 9-016v *Culffer vnd Naplos* = Castel dell'Ovo v Neapoli.
+- 9-018r pozn. *double soulde* (dvojžoldnéři); 9-018v pozn. *saison*/*raison*; 9-019r „Nyní jste došli“.
+- 9-020r „když [vaši] začnou postupovat“, pozn. (*gents de traict*, *demylances & coustelliers*); 9-020v pozn. *branlez*, *en estre*/*en esté*.
+- 9-022v „dohlížet na ty na bolverkách“; 9-023v „hlavní houf“ + pozn. o venkovanech; 9-025v věta o dělech a výpadu přestavěna podle FR.
+- 9-026v „na bolverk zaútočit“; 9-027r „rozstříleno“ (*beschossen*), *Patron* = „lodní mistr“; 9-028r „přirazit“ (*aborder*).
+- 9-029r/v „praporec“ místo „praporek“, „lodní mistr“, „heslo stráže“; pozn. *rauher* potvrzena; 9-030r tři lucerny potvrzeny.

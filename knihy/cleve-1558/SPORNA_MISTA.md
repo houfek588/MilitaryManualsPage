@@ -4,6 +4,9 @@ Přepis ze skenu a překlad: 8 dávek překladatelů (`zdroje/kontrola/preklad-A
 (`zdroje/kontrola/revize-A…H.md`) a sjednocení vykání (`zdroje/kontrola/vykani.md`). Níže jsou místa, která korektura
 nechala k rozhodnutí člověkem, a tiskové chyby ponechané v originále. Všechny strany mají `overeno_clovekem: false`.
 
+**Porovnání s německým překladem u Solmse** (Devátá kniha) a co rozhodlo ve sporných místech níže: viz
+`POROVNANI_SOLMS.md` – mj. vyřešeno 099 (*monstres*), 018/033–034 (kvartýrmistr), 080 (Solms říká totéž).
+
 ## Rozhodnutí přijatá výchozím způsobem (lze změnit)
 
 - **Název edice** „Poučení o všech způsobech vedení války na zemi i na moři“ je jen návrh (doslova „Instrukce
