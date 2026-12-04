@@ -1,0 +1,46 @@
+id: '128'
+list: '128'
+strana: verso
+sken: 135
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    pourront venir vers vous.
+  cs: |-
+    k vám budou moci přijít.
+- typ: odstavec
+  de: |-
+    Et vostre grand escuyer doibt regarder de bien acoustrer vostre nauire, tant de banieres, estandarts, & panons, armoytures de hunes, pauez, & de toutes peinctures, & autres banieres que besoing est: & ce se doibt faire le plus honorablement que lon peult, car banieres & peinctures reparent fort vne nef, & en est plus fiere à regarder.
+  cs: |-
+    A váš nejvyšší štolba[^1] má dohlédnout, aby byla vaše loď {nauire} dobře vystrojena: prapory, standartami a praporci, erbovním obložením košů {hunes}[^2], pavézami {pauez}[^3] i všemi malbami a dalšími prapory, jak je třeba. To se má udělat co nejčestněji, neboť prapory a malby loď {nef} velmi zdobí a je pak pyšnější na pohled.
+- typ: odstavec
+  de: |-
+    D'autre part, mon treshonoré seigneur, ie vous veuil mettre, quelle doibt estre vostre nef, & comment elle doibt estre acoustrée.
+  cs: |-
+    Dále vám, můj nejctěnější pane, chci uvést, jaká má být vaše loď a jak má být vystrojena.
+- typ: odstavec
+  de: |-
+    Premierement vous doibt vostre Amiral liurer vostre nef, telle comme i'ay dict cy dessus, & la doibt on acoustrer comme s'ensuit: à scauoir, entre les deux tillasses à chacun costé quatre canons de fonte, ou de fer, iectant feu ou pierres: & aux deux costez du gouuernail, à chacun vn, affustez comme ils doibuent estre en tel cas. Et doibuent auoir les portes qui se lieuent à cordes, quand on veult, pour tirer desdicts bastons, quand le temps le peult porter.
+  cs: |-
+    Předně vám má váš admirál {Amiral} vydat vaši loď takovou, jak jsem řekl výše, a vystrojit se má takto: mezi oběma palubami po každé straně čtyři bronzová nebo železná děla {canons}, střílející oheň nebo kameny, a po obou stranách kormidla po jednom, osazená na lafetách, jak v takovém případě mají být. A [děla] mají mít [střílny s] víky, která se podle potřeby zvedají na provazech, aby se z řečených děl dalo střílet, když to počasí dovolí[^4].
+- typ: odstavec
+  de: |-
+    Pareillement, sur la voille de la nef, entre le mast & le chasteau deuant, doibt auoir à chacun costé deux canons & vne grosse coulouurine, tirant sur roues: sur le premier estage du chasteau derriere, lá ou lon tire le cabastain, debuez auoir deux grosses coulouurines, à chacun coste du mast vne, lesquelles tirent en deuant:
+  cs: |-
+    Stejně tak mají být na střední části paluby[^5], mezi stěžněm {mast} a předním kastelem {chasteau deuant}, po každé straně dvě děla a jedna velká kolubrina {coulouurine} střílející na kolech. V prvním patře zadního kastelu {chasteau derriere}, kde se točí kabestanem[^6], máte mít dvě velké kolubriny, po jedné z každé strany stěžně, které střílejí dopředu;
+poznamky:
+- n: 1
+  text: grand escuyer – nejvyšší štolba (velký koniuší), dvorský úředník, jemuž příslušely i panovníkovy prapory a korouhve.
+- n: 2
+  text: armoytures de hunes – erbovní obložení (závěsy) košů na stěžních; srov. „marmiotture“ na str. 130.
+- n: 3
+  text: pauez – pavézy rozestavené podél bortu a na kastelech jako ochranná stěna (pavesáda), pomalované erby (str. 130).
+- n: 4
+  text: Popis raných dělových střílen (portů) v boku trupu se sklopnými víky, které se za rozbouřeného moře musely zavírat; na počátku 16. století šlo o novinku.
+- n: 5
+  text: sur la voille de la nef – doslova „na plachtě lodi“; otevřená střední část horní paluby mezi kastely, viz pozn. na [[127|str. 127]].
+- n: 6
+  text: cabastain – kabestan, svislý naviják (vratidlo) na kotevní lano.

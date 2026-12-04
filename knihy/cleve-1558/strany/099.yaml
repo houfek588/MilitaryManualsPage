@@ -1,0 +1,32 @@
+id: 099
+list: '99'
+strana: recto
+sken: 106
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    tousiours deux hommes de guet sur chacune porte: & en esté, autant en faire au souper.
+  cs: |-
+    na každé bráně vždy dva muže na stráži {guet}; a v létě totéž dělat při večeři.
+- typ: odstavec
+  de: |-
+    Et s'il y a riuieres ou eaues portants bateaux, passants par dedans vostre ville, ou pres des portes, que vous nouurez pas voz barrieres ou portes, iusques à ce que quelque homme seur des vostres, ait esté veoir dedans tous les bateaulx, pour scauoir s'il n'y a nuls muches dedans: & s'ils sont chargez de foing, estrains, tourbes, ou bois, par pignes ou autrement, que lon taste par dedans, s'il n'y a point de faulseté: & quand vous serez bien acertainé qu'il n'en y a nuls, à ceste heure pourrez ouurir voz portes ou barrieres. Et si depuis lesdictes portes ouuertes venoient quelques nouueaux bateaux, les reclorre, iusques à ce que on scaiche ce qu'il y a dedans.
+  cs: |-
+    A tečou-li vaším městem nebo blízko bran řeky nebo vody splavné pro lodě, neotvírejte své závory {barrieres} ani brány, dokud se nějaký spolehlivý muž z vašich lidí nepodívá do všech lodí, aby zjistil, zda v nich nejsou nějaké skrýše.[^1] Jsou-li naloženy senem, slámou, rašelinou nebo dřívím, ať se náklad uvnitř prozkouší bodci[^2] nebo jinak, zda v něm není nějaká lest. A až se dobře ujistíte, že tam nic takového není, teprve pak můžete otevřít své brány nebo závory. A kdyby po otevření bran připluly nějaké další lodě, je třeba [brány] znovu zavřít, dokud se nezjistí, co v nich je.
+- typ: odstavec
+  de: |-
+    I'entens aussi que tout le guet qui se mettra, tant pour la nuict que pour le iour, se debura tousiours assembler à la maison, lá ou se doibt tenir le chief du guet par la nuict, qui doibt estre au milieu de la ville: & n'y doibt auoir lieu en ladicte ville, ny porte, ny tours, ne autre lieu, lá ou il n'y ait guet assis, qu'il n'en doibue auoir le nom. Et tous les soirs, quand ceulx qui doibuent faire les guets sont assemblez, vous ou vostre lieutenant s'y doibt trouuer, & le clerc du guet: & se doibuent tous ceulx qui sont venus passer lá leurs maistres, & ceulx qui ne sont idoines ne suffisans, comme trop ieunes ou trop vieulx, renuoyer, & y mettre d'autres: car il ne fault point que vostre guet demeure
+  cs: |-
+    Chci také, aby se celá stráž, která bude rozestavena, ať na noc, nebo na den, vždy shromažďovala v domě, kde má v noci sídlit velitel stráže a který má stát uprostřed města. Ve městě nemá být žádné místo, kde je postavena stráž – ani brána, ani věž, ani jiné místo –, které by nemělo své jméno.[^3] Každý večer, když jsou shromážděni ti, kdo mají držet stráže, máte tam být vy nebo váš místodržitel a také písař stráže. Všichni, kdo přišli, mají tam projít [přehlídkou] před svými pány;[^4] ty, kdo nejsou způsobilí ani dostateční, například příliš mladé nebo příliš staré, je třeba poslat zpět a dát na jejich místo jiné. Nesmí se totiž stát, aby vaše stráž zůstala
+poznamky:
+- n: 1
+  text: "„Muches“ (pikardsky muche, mucette) – skrýše, úkryty; míní se ozbrojenci ukrytí v nákladu."
+- n: 2
+  text: "„Par pignes“ – nejasné; snad tisková chyba za „par picques“ (píkami), případně „pigne“ jako hřeben, hrábě. Smysl je, že se náklad prohledá zevnitř propichováním. Německý překlad u Solmse 9-023r má jen „wol besehen“ (dobře prohlédnout)."
+- n: 3
+  text: Jména stanovišť slouží k losování, kdo kde bude stát na stráži (viz [[100|str. 100]]); Solms 9-023v mluví o lístcích se jménem každé brány, věže a bolverku.
+- n: 4
+  text: "„Se doibuent … passer lá leurs maistres“ – místo je nejasné. Může jít o přehlídku strážných před jejich veliteli, nebo o měšťany, kteří místo sebe poslali na stráž náhradníky („ceulx qui sont venus passer lá [pour] leurs maistres“); nezpůsobilé náhradníky je pak třeba poslat zpět. Německý překlad u Solmse 9-023v má jen přehlídku stráže, při níž se nezpůsobilí posílají pryč."

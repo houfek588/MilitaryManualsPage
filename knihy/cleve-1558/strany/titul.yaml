@@ -1,0 +1,35 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 0
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: 'INSTRVCTION DE TOVTES MANIERES DE GVERROYER, TANT par terre que par mer, & des choses y seruantes:'
+  cs: Poučení o všech způsobech vedení války na zemi i na moři a o věcech, které k tomu slouží.[^1]
+- typ: odstavec
+  de: Redigée par escript, par Messire Philippes duc de Cleues, comte de la Marche, & seigneur de Rauestain.
+  cs: Sepsal messire Filip, vévoda klevský, hrabě z Marky a pán z Ravensteinu.[^2]
+- typ: odstavec
+  de: A PARIS, M. D. LVIII.
+  cs: V Paříži, M. D. LVIII [1558].
+- typ: odstavec
+  de: Chez Guillaume Morel, imprimeur du Roy.
+  cs: U Guillauma Morela, královského tiskaře.[^3]
+- typ: odstavec
+  de: Auec priuilege pour cinq ans.
+  cs: S privilegiem na pět let.[^4]
+poznamky:
+- n: 1
+  text: |-
+    Mezi titulem a impresem je tiskařský znak Guillauma Morela: velké řecké písmeno théta (Θ), ovinuté dvěma okřídlenými hady (draky), jejichž hlavy se nahoře stýkají; na příčce písmene sedí nahý okřídlený putto s holí v ruce. Rukopisné přípisky exempláře: nahoře „A Conventu Monacensi Ord. Erem. S. Augustini“ (z mnichovského konventu augustiniánů eremitů) a signatura, dole nejistě čitelná poznámka o koupi v Paříži roku 1558 („… emit Parisiis 1558“).
+- n: 2
+  text: |-
+    Titul „duc de Cleues“ je nepřesný: Filip Klevský (1456–1528), pán z Ravensteinu, byl synem Adolfa Klevského, pána z Ravensteinu, a vnukem klevského vévody Adolfa I.; vévodou sám nebyl. Hrabství Marka (la Marche) patřilo klevským vévodům. Podrobněji o autorovi viz [[001|str. 1]].
+- n: 3
+  text: |-
+    Guillaume Morel (asi 1505–1564), pařížský tiskař a filolog, od roku 1555 královský tiskař pro řecké písmo (srov. [[privilegium|privilegium]]).
+- n: 4
+  text: Privilegium chránilo tiskaře na stanovenou dobu před přetiskem; jeho znění je otištěno na rubu titulního listu.

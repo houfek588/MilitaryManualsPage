@@ -1,0 +1,40 @@
+id: '015'
+list: '15'
+strana: recto
+sken: 22
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    tenu de donner pension & recompense audict mareschal: & doibt auoir ledict mareschal de chacun homme d'armes deux solz par moys, & vn sol de l'archier & des pietons à l'auenant.
+  cs: |-
+    povinen dát řečenému maršálkovi penzi a odměnu. Maršálek má dostávat od každého kyrysníka {homme d'armes} dvě sou měsíčně, od lučištníka {archier} jedno sou a od pěších {pietons} poměrně.[^1]
+- typ: odstavec
+  de: |-
+    Item tous butins, soient prisonniers, ou autres morts butins, qui se font par gents de l'armée, & amenez en l'host, dont pourroient sortir deniers, doibuent venir à la congnoissance dudict mareschal, pour en faire droict & raison, & doibt estre tenu tout ce qu'il en ordonnera: & de ce apartient audict mareschal pour son droict, la dixiesme part des deniers qui y peuuent venir, tant à la cause que dessus, comme des prisonniers, des bestiaulx, cheuaulx, beufs, vaches, pourceaulx, & autres bestailles.
+  cs: |-
+    Dále: všechna kořist, kterou lidé z vojska získají a přivedou do ležení, ať zajatci, nebo jiná mrtvá kořist,[^2] z níž by mohly plynout peníze, má přijít k vědomí řečeného maršálka, aby o ní rozhodl podle práva a slušnosti; a všechno, co o tom nařídí, se má dodržet. Z toho náleží maršálkovi jako jeho poplatek desetina peněz, které z toho mohou plynout, jak z výše uvedeného důvodu, tak ze zajatců, dobytka, koní, volů, krav, vepřů a jiných zvířat.
+- typ: odstavec
+  de: |-
+    Doibt aussi ledict mareschal de l'host pouruoir à tout ce que luy est raporté, & qu'il congnoist estre necessaire en l'host, tant de fortifications, de tranchis & barrieres, que d'autres toutes choses necessaires.
+  cs: |-
+    Řečený polní maršálek {mareschal de l'host} má také obstarat vše, co se mu ohlásí a co uzná ve vojsku za potřebné, ať jde o opevnění, zákopy {tranchis} a závory {barrieres}, nebo o všechny jiné potřebné věci.
+- typ: odstavec
+  de: |-
+    Item s'il fault renforcement aux escoutes ou guet du iour, renfors de tranchis, ou autre chose necessaire pour la garde de l'host, ledict mareschal de l'host apres en estre auerti y doibt preuoir incontinent & à diligence.
+  cs: |-
+    Dále: je-li třeba posílit naslouchací hlídky {escoutes} nebo denní stráž {guet}, zesílit zákopy nebo [obstarat] jinou věc potřebnou k ochraně vojska, má to řečený polní maršálek, jakmile je o tom zpraven, neprodleně a pilně zařídit.
+- typ: odstavec
+  de: |-
+    Item aussi doibt ledict mareschal de l'host & à luy apartient d'aller visiter les garnisons, & faire iustice à ceulx qui le requierent, soit de capitaines, gents de guerre, ou d'autres gents de la ville, comme bourgeois,
+  cs: |-
+    Dále má řečený polní maršálek – a jemu to také přísluší – navštěvovat posádky {garnisons} a vykonávat spravedlnost těm, kdo ji žádají, ať jsou to hejtmani {capitaines}, válečný lid nebo jiní lidé z města, jako měšťané,
+poznamky:
+- n: 1
+  text: |-
+    *sol* (sou) – drobná početní mince, dvacetina livry. *à l'auenant* – v poměru, tj. od pěšáka přiměřeně méně.
+- n: 2
+  text: |-
+    *mort butin* – neživá kořist (věci, peníze), na rozdíl od zajatců a dobytka; srov. [[012|str. 12]].

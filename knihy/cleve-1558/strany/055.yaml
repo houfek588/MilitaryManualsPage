@@ -1,0 +1,30 @@
+id: '055'
+list: '55'
+strana: recto
+sken: 62
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    & defences, tout ainsi que lon fait en vne ville & barrieres, & toutes autres choses necessaires.
+  cs: |-
+    a obranná místa, právě tak jako se to dělá ve městě, i závory {barrieres} a všechny ostatní potřebné věci.
+- typ: odstavec
+  de: |-
+    Vous fault aussi loger voz gents autour de la closture de vostre camp, & de voz barrieres & autres parties autour de vous au milieu de vostre camp, pour bailler ordre & prouision à tout, & faire le renfort lá ou il sera besoing, tant aux tranchis, aux saillies de la ville, que à ceulx qui vous pourront assaillir par les champs, & aussi pour empescher & rompre de grands debats qui peuuent sourdre entre tant de diuerses gents que vous auez.
+  cs: |-
+    Své lidi musíte také rozložit kolem ohrazení svého ležení {camp} a u svých závor, a další oddíly kolem sebe uprostřed ležení,[^1] abyste mohl všechno zařídit a opatřit a poslat posilu, kde bude třeba – ať k zákopům {tranchis}, proti výpadům z města, nebo proti těm, kdo by vás mohli napadnout z pole –, a také abyste zabránil velkým svárům, které mohou vzniknout mezi tolika různými lidmi, jaké máte, a urovnal je.
+- typ: odstavec
+  de: |-
+    Aussi si quelque saillie se faict de la ville, ceulx qui sont logez à voz tranchis, doibuent estre si forts, que pour resister, sans ce que ceulx qui sont logez autour de vous y voysent, si ce n'est toutesfois que le grand besoing y fust, & que ceulx desdicts tranchis fussent boutez dehors: en ce cas, deburiez marcher, & les rebouter le plus vigoureusement qu'il vous sera possible. Toutesfois monseigneur, i'ay bien veu assieger des villes lá ou ils estoient si puissants de gents dedans, que lon n'eust sceu faire les logis si puissants, que pour les soustenir sans secours: parquoy en tel cas, fault estre diligent de les secourir, & mettre peine de rompre leur saillies, de telle sorte qu'ils ne peuuent saillir que à leur desauantaige. Et quand vous vous pourrez passer d'assieger lá ou il y a si grande puissance, ie le vous conseilleroye: car peu souuent il en vient & prend bien, si vous auez affaire à bonnes gents de guerre. Et à telle ville pourrez vous auoir affaire, qu'il vous fauldroit auoir deux logis ou
+  cs: |-
+    Dojde-li z města k nějakému výpadu, mají být ti, kdo leží u vašich zákopů, tak silní, aby mu odolali, aniž by tam museli jít ti, kdo leží kolem vás – ledaže by toho bylo velmi třeba a ti ze zmíněných zákopů byli vytlačeni ven. V takovém případě byste měl vytáhnout a zahnat [nepřítele] zpět tak rázně, jak jen to bude možné. Avšak, můj pane, viděl jsem obléhat i města, v nichž bylo tolik lidu, že se ubytování {logis}[^2] obléhatelů nedala udělat tak silná, aby se bez pomoci udržela. V takovém případě je proto třeba pilně jim pomáhat a usilovat o to, aby se výpady [obránců] mařily tak, že by mohli vyrážet jen ke své škodě. A můžete-li se obejít bez obléhání tam, kde je tak veliká síla, radil bych vám to, neboť máte-li co dělat s dobrými válečníky, málokdy z toho vzejde něco dobrého. Můžete také narazit na takové město, že byste musel mít dvě ubytování nebo
+poznamky:
+- n: 1
+  text: |-
+    Věta je v originále nesouvislá („& de voz barrieres & autres parties autour de vous au milieu de vostre camp“); překlad volí smysl, že část lidí leží u ohrazení a závor ležení a část kolem vojevůdce uprostřed ležení. Solms (9-015r) má jen „kolem svého stanu máte mít také ležet lidi“.
+- n: 2
+  text: |-
+    „Logis“ zde znamená samostatná opevněná ležení obléhatelů; Solms (9-015r) má „Leger“ a mluví o dvou nebo třech leženích, každém s vlastním plukovníkem.

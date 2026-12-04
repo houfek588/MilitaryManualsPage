@@ -1,0 +1,33 @@
+id: '038'
+list: '38'
+strana: verso
+sken: 45
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    euiter maints debats.
+  cs: |-
+    zabrání mnoha sporům.
+- typ: odstavec
+  de: |-
+    Et au regard de vous monseigneur, ie vous conseille, que souuent montez sur vn cheual ou hacquenée, & que vous allez promener parmy vostre camp: car par cela, vous verrez s'il est bien clos & fortifié, & aussi voz gents vous verront voluntiers, & en serez tant mieulx aymé & crainct.
+  cs: |-
+    Pokud jde o vás, můj pane, radím vám, abyste často vsedl na koně nebo na mimochodníka a projížděl se po svém ležení {camp}. Tak totiž uvidíte, zda je dobře uzavřeno a opevněno, a také vaši lidé vás rádi uvidí a budete tím víc milován i obáván.
+- typ: odstavec
+  de: |-
+    Et au soleil couchant, doibt le mareschal de l'host auoir les acoustes prests, & bien regarder qu'il y en ait autant qu'il en doibt auoir, pour les faire partir & aller à leur garde: & doibt enuoyer auec, vn officier d'armes ou trompettes, deuers le seigneur ou lieutenant, & luy demander le coy qu'il luy plaist bailler pour la nuict: lequel quand il l'aura, le doibt bailler au mareschal des logis, pour le bailler au chief d'acoustes: lesquels se doibuent asseoir de grand iour, affin qu'ils voyent mieulx leurs auenues: & doibuent estre si pres de l'host, qu'ils ne puissent estre coupez de leurs ennemis: & ne doibt on dire le coy à nuls que aux chiefs desdictes acoustes, iusques à ce que lon soit asseuré que elles soient toutes assises, lá ou elles doibuent estre: & apres le peult on donner aux chiefs & capitaines qui l'enuoyeront demander: & specialement à ceulx qui seront ordonnez pour les gros guets de la nuict, & audict guet qui pourront estre ordonnez: & de lá en auant, ne pourront laisser les acoustes nulles gents passer qui veulent partir de l'host, qu'ils ne les renuoyent pour les dangiers qui en peuuent venir, s'ils n'ont
+  cs: |-
+    Při západu slunce má polní maršálek {mareschal de l'host} mít naslouchací hlídky {acoustes} připravené a dobře dbát, aby jich bylo tolik, kolik jich má být, a pak je vypravit na jejich stráž. Spolu s nimi má poslat herolda[^1] nebo trubače {trompettes} k pánovi nebo k místodržiteli a vyžádat si od něho heslo,[^2] které ráčí na tu noc vydat. Jakmile je dostane, má je předat kvartýrmistrovi {mareschal des logis}, aby je předal veliteli naslouchacích hlídek.[^3] Hlídky se mají rozestavit za bílého dne, aby lépe viděly přístupy [k ležení], a mají stát tak blízko vojska, aby je nepřítel nemohl odříznout. Heslo se nemá sdělit nikomu kromě velitelů zmíněných hlídek, dokud není jisté, že jsou všechny rozestaveny tam, kde mají být. Potom je lze dát velitelům a hejtmanům {capitaines}, kteří si pro ně pošlou, a zvláště těm, kdo budou určeni k hlavním nočním strážím {gros guets}, i [mužům] stráže, kteří k ní budou určeni. Od té chvíle nesmějí naslouchací hlídky pustit nikoho, kdo chce z vojska odejít, nýbrž ho mají kvůli nebezpečím, která by z toho mohla vzejít, poslat zpět, nemá-li
+poznamky:
+- n: 1
+  text: |-
+    „officier d'armes“ – herold (persevant), heraldický úředník sloužící jako posel. Solms (9-011r) má místo něho „Beuelchßman“ (velitele).
+- n: 2
+  text: |-
+    Tisk má na obou místech této strany „le coy“; errata na [[151|str. 151]] to opravují na „cry“, tj. heslo (pokřik, le mot du guet), podle něhož se stráže v noci poznávají. Překládáno opravené znění. Solms (9-011r) má „heimlichs warzeichen“ (tajné heslo).
+- n: 3
+  text: |-
+    Podle Solmse (9-011r) dostává heslo od maršálka profous, který je sděluje vachmistrovi; francouzský text jmenuje kvartýrmistra.

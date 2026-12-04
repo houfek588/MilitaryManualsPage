@@ -5095,3 +5095,43 @@ hesla:
   kategorie: opevneni
   hledat: ['létající\w* ležení']
   pozn: 'Camp volant – pohyblivý oddíl vojska bez těžkého trénu, který se rychle přesouvá a zakládá dočasné ležení.'
+- id: stezen
+  cs: stěžeň
+  kategorie: zbrane
+  hledat: ['\bstěž\w*']
+  pozn: 'Mast – stěžeň lodi; hlavní (velký) stěžeň nese koš a prapory, menší stěžně jsou přední a zadní (misana).'
+- id: lodni-kos
+  cs: koš (na stěžni)
+  kategorie: zbrane
+  hledat: ['\bkoš\w* na stěžn', 'v koši', 'velk\w* koš']
+  pozn: 'Hune – ohrazená plošina na vrcholu stěžně; slouží k rozhledu, k vyvěšení praporů a lucerny a v boji jako stanoviště střelců a vrhačů.'
+- id: lodni-kastel
+  cs: kastel (lodní)
+  kategorie: zbrane
+  hledat: ['\b(přední|zadní)\w* kastel']
+  pozn: 'Chasteau deuant / derriere – vyvýšená obranná nástavba na přídi a na zádi plachetní lodi (příďový a záďový kastel).'
+- id: galeasa
+  cs: galeasa
+  kategorie: zbrane
+  hledat: ['\bgaleas\w*']
+  pozn: 'Galleace – velká a těžká galéra, poháněná vesly i plachtami a vyzbrojená více děly než běžná galéra.'
+- id: karaka
+  cs: karaka
+  kategorie: zbrane
+  hledat: ['\bkarak\w*']
+  pozn: 'Carracque – velká vysokobokou plachetní loď s mohutnými kastely, nákladní i válečná (zvl. janovská a portugalská).'
+- id: hraz
+  cs: hráz
+  kategorie: opevneni
+  hledat: ['\bhráz\w*']
+  pozn: 'Bastardeau – zděná nebo zemní hráz napříč vodním příkopem, která zadržuje vodu a brání jejímu vypuštění; obléhatel ji ničí, aby příkop vysušil.'
+- id: namornik
+  cs: námořník
+  kategorie: sluzba
+  hledat: ['\bnámořní[kc]\w*']
+  pozn: 'Marinier, maronnier – člen lodní posádky, který obsluhuje plachty, lana a kotvy (na rozdíl od vojáků na lodi).'
+- id: lodivod
+  cs: lodivod
+  kategorie: sluzba
+  hledat: ['\blodivod\w*']
+  pozn: 'Pilote – znalec pobřeží, mělčin a plavebních cest, který řídí kurz lodi; Filip Klevský radí mít jich na admirálské lodi několik.'

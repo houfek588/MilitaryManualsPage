@@ -1,0 +1,31 @@
+id: '123'
+list: '123'
+strana: recto
+sken: 130
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    tonnelets de feu, que lon faict pleins de pierres: & quand on les iecte, le feu les rompt, & cheent toutes les pierres, & blessent des gents tout plein: doibuent auoir force chaussestrapes plantées, & iecter au dehors de la muraille. Aussi doibt on auoir force pierres & sercles, trois à trois, quatre à quatre, atachez l'vn à l'autre: lesquels seroient tous charpoyez atout des estoupes, & toutes bouillantes les iecter sur les assaillants, qui est vne chose qui les empesche fort: aussi force feux liez en cordes, & autres choses que lon iecte: & toutes ces choses mises, empeschent fort ceulx qui assaillent: aussi pareillement des lances à feu. Et doibuent auoir force femmes & hommes de la ville, qui seruent les gensd'armes de toutes ces choses, affin que nul ne se bouge de sa bresche: & ay veu maintes femmes aux assaults, faire autant ou plus que les hommes.
+  cs: |-
+    ohnivé soudky[^1], které se plní kameny: když se hodí, oheň je roztrhne, kameny se rozletí a zraní spoustu lidí. Mají mít také mnoho nastražených ježků[^2] a házet je ven za hradbu. Také je třeba mít mnoho kamenů a obručí svázaných k sobě po třech a po čtyřech; ty by měly být celé obalené koudelí[^3] a zcela rozpálené se mají házet na útočníky, což jim velmi překáží. Dále mnoho ohňů uvázaných na provazech a jiné věci, které se házejí; všechny tyto nachystané věci velmi překážejí těm, kdo útočí. Stejně tak ohnivá kopí[^4]. A mají mít mnoho žen a mužů z města, kteří budou vojákům všechny tyto věci donášet, aby se nikdo nemusel hnout od svého průlomu {bresche}. Viděl jsem při útocích {assaults} mnoho žen, které vykonaly stejně mnoho nebo více než muži.
+- typ: odstavec
+  de: |-
+    Monseigneur, celuy qui est chief en la ville, doibt estre à cheual, & auoir faict ses chemins, qu'il pense passer du long des murailles, & des bresches: & doibt reconforter ses gents, & parler à eulx, & aller regarder d'assault en assault, affin qu'il ne leur faille riens. Et s'ils ont affaire de renfort, leur en doibt faire venir de ceulx qu'il aura ordonné de tenir la place en la ville: car souuent vn frais renfort, est cause de la saulue d'vne ville. En toutes ces choses, l'artillerie & gents de traict doibuent faire leur debuoir, & les gents bien combatre, sans eulx esbahir, ny auoir paour: en tousiours appellant Dieu, nostre Dame, & madame saincte Barbe à leur ayde: & voyla tout ce que i'en scay. Et si par ce
+  cs: |-
+    Můj pane, ten, kdo je ve městě velitelem, má být na koni a mít připravené cesty, kudy hodlá projíždět podél hradeb a průlomů. Má své lidi povzbuzovat, mluvit k nim a obhlížet jedno útočené místo po druhém[^5], aby jim nic nechybělo. A potřebují-li posilu, má jim ji poslat z těch, které určí, aby drželi náměstí ve městě, neboť čerstvá posila bývá často záchranou města. Při tom všem mají dělostřelectvo {artillerie} a střelci {gents de traict} konat svou povinnost a lidé dobře bojovat, bez zděšení a beze strachu, a přitom stále vzývat o pomoc Boha, Pannu Marii a paní svatou Barboru[^6]. To je vše, co o tom vím. A jestliže se tímto
+poznamky:
+- n: 1
+  text: tonnelets de feu – malé soudky se zápalnou směsí a kamením, předchůdci pozdějších „ohnivých sudů“.
+- n: 2
+  text: chaussestrapes – „ježci“, železné čtyřhroty, z nichž jeden hrot vždy trčí vzhůru; proti pěším i koním.
+- n: 3
+  text: charpoyez atout des estoupes – smysl nejistý, asi „ovinuté koudelí“ (napuštěnou smolou a zapálenou); „toutes bouillantes“ pak znamená hořící, rozžhavené. Německý překlad u Solmse 9-027r má „mnoho kamenů svázaných k sobě železnými dráty a rozpálených dožhava“.
+- n: 4
+  text: lances à feu – ohnivá kopí, tyče se zápalnou náplní na konci.
+- n: 5
+  text: d'assault en assault – „od útoku k útoku“, tj. od jednoho napadeného úseku k druhému.
+- n: 6
+  text: Svatá Barbora – patronka dělostřelců, horníků (a tedy i podkopníků) a ochránkyně před náhlou smrtí.

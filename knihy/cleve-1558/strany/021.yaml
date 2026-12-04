@@ -1,0 +1,37 @@
+id: '021'
+list: '21'
+strana: recto
+sken: 28
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Et doibt vostre camp estre assis pres du bois, & des riuieres: & doibt estre clos de chariots tout à l'entour, ou lá ou il sera besoing: & y doibt auoir des demy ronds, faicts de carroy mesmes: & en iceulx doibuent estre faulcons, & autres legieres artilleries pour batre au long des fossez, & tranchis, qui seront faicts & reiettez contre vostredict carroy: y doibt aussi auoir barrieres à toutes les entrées de vostre camp: & doibt on faire ledict logis le plus beau que lon peult: car il doibt estre patron de faire les autres apres.
+  cs: |-
+    Vaše ležení {camp} má být položeno blízko lesa a řek a má být kolem dokola, nebo kde bude třeba, uzavřeno vozy. Mají v něm být polokruhové výstupky udělané přímo z vozové hradby {carroy}[^1] a v nich mají stát falkony {faulcons}[^2] a jiná lehká děla, aby postřelovala [prostor] podél příkopů a zákopů {tranchis}, které budou vykopány a jejichž zemina bude navršena k vaší vozové hradbě. U všech vchodů do vašeho ležení mají být také závory {barrieres}. Toto ubytování {logis} se má udělat co nejpěkněji, neboť má být vzorem, podle něhož se budou dělat další.
+- typ: odstavec
+  de: |-
+    Aussi doibt on prendre audict camp, la place pour faire le feu du guet, si grande & si spacieuse, que l'armée s'y puisse mettre en ordre, tant à pied que de cheual, quand elle s'y assemble aux alarmes de nuict, ou de iour: & y doibt auoir vne grande tante dressée empres ledict feu, pour y retirer ledict guet, s'il faisoit mauluais temps.
+  cs: |-
+    V řečeném ležení se má také vybrat místo pro oheň stráže {guet} tak veliké a prostorné, aby se na něm vojsko mohlo seřadit, pěší i jízdní, když se tam shromažďuje při poplachu v noci nebo ve dne. U řečeného ohně má být postaven veliký stan, aby se do něj řečená stráž mohla uchýlit, kdyby bylo špatné počasí.
+- typ: odstavec
+  de: |-
+    Empres ladicte place, enuers le millieu, doibt auoir le logis de vous monseigneur: & autour de vous, voz chambelans, cheualiers, & gentilshommes de vostre maison, voz archiers de corps, & ceulx de vostre garde: & en apres, ceulx qui doibuent estre de l'ordre de bataille: & tous ceulx lesdicts logis, tant tantes que pauillons mis par rues en ordre, affin qu'ils n'empeschent point les cheuaulx d'aller vers vous, & aussi à la place du guet.
+  cs: |-
+    U řečeného místa, směrem ke středu, má být vaše ubytování, můj pane, a kolem vás vaši komorníci, rytíři a šlechtici z vašeho dvora, vaši tělesní lučištníci {archiers de corps} a ti z vaší gardy; a dále ti, kdo mají náležet k bitevnímu šiku.[^3] A všechna řečená ubytování, stany i pavilony, mají být postavena v pořádku do ulic, aby nebránila koním dojet k vám a také na místo stráže.
+- typ: odstavec
+  de: |-
+    A l'vn des bouts de ladicte place, doibt estre logé vostre mareschal, auec luy le mareschal des logis, & les chiefs
+  cs: |-
+    Na jednom konci řečeného místa má být ubytován váš [polní] maršálek {mareschal} a s ním kvartýrmistr {mareschal des logis} a velitelé
+poznamky:
+- n: 1
+  text: |-
+    *demy ronds, faicts de carroy mesmes* – polokruhové výstupky (předsunuté oblouky) vozové hradby, z nichž lze boční palbou postřelovat příkopy a předpolí.
+- n: 2
+  text: |-
+    Falkon – lehké polní dělo malé ráže (koule zhruba o váze 1–3 liber), za pochodu i v ležení nejpohyblivější dělostřelectvo.
+- n: 3
+  text: |-
+    *ceulx qui doibuent estre de l'ordre de bataille* – patrně muži určení k hlavnímu voji, v němž stojí kníže; německý překlad u Solmse (9-006v) má „ti, kdo sestavují šiky v bitvách i v ležení“. Následující *tous ceulx lesdicts logis* je zřejmě porušené (snad místo *tous lesdicts logis*); překládáno podle smyslu.

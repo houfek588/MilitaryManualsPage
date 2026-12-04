@@ -1,0 +1,33 @@
+id: '012'
+list: '12'
+strana: verso
+sken: 19
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    auertir pour en faire vostre bon plaisir.
+  cs: |-
+    zpravit, abyste o ní naložil podle své libosti.
+- typ: odstavec
+  de: |-
+    Il est besoing aussi monseigneur, que vous ayez vn mareschal qui soit vaillant, sage, discret, & diligent: & qu'il soit droicturier, pour faire droict & iustice en vostre host & armée. Car de ce il doibt auoir la totale cure & charge soubs vous: & les graces & pardons apartiennent à vous, & non pas à autres: mais le iugement apartient audict mareschal, tant du criminel que du ciuil, des debats & diuisions, que peult venir entre gendarmes, tant pour prinses de prisonniers, de bestial, & d'autre mort butin, que aussi de toutes questions & debats, que peult mouuoir iournellement à cause des droicts & querelles qui suruiennent en faict de guerre: & pareillement de toutes questions qui peuuent sourdre entre voz ennemis & voz gents, touchant la foy donnée, comme souuent se donne à plusieurs, & dont se meult asses de fois entre ceulx de vostre partie & voz ennemis, debat & camp de bataille: qui se peut par plusieurs raisons donner & accorder: mais ie ne treuue point, ou peu, par iustice ne raison, que camp de bataille se puist accorder entre deux tout d'vne partie, que ce ne soit chose bien difficile, pour le faire selon Dieu: parquoy ie vous conseille que le moins que vous pourrez vous le consentez. Toutesfois de camp de bataille se le connestable y est: à luy apartient d'en auoir la congnoissance, & non à autre.
+  cs: |-
+    Je také třeba, můj pane, abyste měl polního maršálka {mareschal}, který je statečný, moudrý, rozvážný a pilný a který je spravedlivý, aby udržoval právo a spravedlnost ve vašem vojsku {host} a armádě. Za to má pod vámi nést úplnou péči a odpovědnost; milosti a prominutí však náležejí vám, a ne jiným. Řečenému maršálkovi náleží soud ve věcech trestních i občanských, ve sporech a rozepřích, které mohou vzniknout mezi vojáky, ať kvůli zajímání zajatců, dobytka a jiné neživé kořisti,[^1] nebo o všech otázkách a sporech, které mohou denně vzejít z práv a nároků, jež se ve válečných věcech naskytnou. Právě tak mu náleží soud ve všech otázkách, které mohou vzniknout mezi vašimi nepřáteli a vašimi lidmi ohledně daného slova,[^2] jak se ho často mnohým dává, a z čehož mezi lidmi z vaší strany a vašimi nepřáteli dosti často vzniká spor a soudní souboj.[^3] Ten lze z mnoha důvodů dovolit a povolit. Já však nenacházím v právu ani v rozumu, nebo jen málo, aby se soudní souboj mohl povolit mezi dvěma z téže strany, aniž by to byla věc velmi obtížná, má-li se to dít podle Boha. Proto vám radím, abyste jej povoloval co nejméně. Je-li však přítomen konetábl {connestable}, náleží rozhodování o souboji jemu, a ne jinému.
+- typ: odstavec
+  de: |-
+    Et pour vous dire & declarer la charge & droict que doibt auoir vn mareschal de l'host, & pareillement
+  cs: |-
+    A abych vám řekl a vyložil, jaký úkol a jaká práva má mít polní maršálek {mareschal de l'host}, a stejně tak
+poznamky:
+- n: 1
+  text: |-
+    *Mort butin* – „mrtvá“ (neživá) kořist, tj. movitosti, na rozdíl od „živé“ kořisti, jíž byli zajatci a dobytek.
+- n: 2
+  text: |-
+    *La foy donnée* – dané slovo (parole), např. slib zajatce propuštěného na čestné slovo, závazek výkupného nebo ochranný glejt.
+- n: 3
+  text: |-
+    *Camp de bataille* (camp clos) – soudní souboj dvou protivníků v ohrazeném kolbišti, jímž se rozhodoval spor o čest nebo o porušené slovo.

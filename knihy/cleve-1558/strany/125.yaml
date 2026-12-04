@@ -1,0 +1,32 @@
+id: '125'
+list: '125'
+strana: recto
+sken: 132
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: 'La seconde partie du traicté du mestier de la guerre: en laquelle est traicté de l''ordre qu''il fault tenir en la guerre par mer.'
+  cs: Druhá část pojednání o válečném řemesle, v níž se pojednává o řádu, který je třeba zachovávat ve válce na moři
+- typ: odstavec
+  de: |-
+    Mon Tresredoubté Seigneur, apres vous auoir mis par escript toute la guerre de la terre, selon mon petit entendement, & tout ce que i'en ay peu retenir: il fault que pareillement ie vous die l'ordre qu'il vous fault tenir pour la mer, si vous y estiez en personne: & pour commencer,
+  cs: |-
+    Můj nejmilostivější pane, když jsem vám podle svého skromného rozumu[^1] sepsal celou válku na souši a vše, co jsem si o ní dokázal zapamatovat, musím vám stejně tak povědět o řádu, který máte zachovávat na moři, kdybyste tam byl osobně. A abych začal:
+- typ: odstavec
+  de: |-
+    Vostre Amiral doibt auoir la charge & la cure de tout le faict de voz nauires, tant du rauitaillement, que de fretter, de nolizier, ou achapter nauires: aussi de les faire pouruoir d'artillerie, & de toutes choses y seruantes. Et doibt prendre & choysir la meilleure nauire, & la plus puissante pour vous, qui ait double tillasse, s'il est possible: car celles qui sont à double tillasse, sont plus fortes pour le choquer, & portent mieulx la tormente: & aussi sont plus logeables, & portent plus d'artillerie. Et doibt bien regarder, qu'il n'y faille riens au corps dudict nauire, ny à riens qui soit, & que tout soit bon: & qu'elle soit bien pomptée, & les gistes pres
+  cs: |-
+    Váš admirál {Amiral} má mít na starosti a v péči veškeré záležitosti vašich lodí {nauires}: jak jejich zásobování, tak najímání[^2] či nákup lodí; také je má dát opatřit dělostřelectvem {artillerie} a všemi věcmi, které k tomu slouží. Pro vás má vzít a vybrat nejlepší a nejsilnější loď, která má, je-li to možné, dvojitou palubu[^3]: lodě s dvojitou palubou jsou totiž pevnější při srážce[^4] a lépe snášejí bouři; jsou také prostornější a nesou více dělostřelectva. Má také dobře dohlédnout, aby trupu řečené lodi ani čemukoli jinému nic nechybělo a aby vše bylo v dobrém stavu, aby byla dobře zakrytá palubou[^5] a aby trámy ležely blízko
+poznamky:
+- n: 1
+  text: selon mon petit entendement – skromnostní formule; německý překlad u Solmse 9-027r má „podle svého dětinského rozumu“ a celou úvodní pasáž druhé části zkracuje.
+- n: 2
+  text: fretter, nolizier – najímat (frétovat) cizí lodě; „nolis“ je nájemné za loď.
+- n: 3
+  text: tillasse – paluba (tillac); „double tillasse“ = dvě paluby nad sebou.
+- n: 4
+  text: choquer – srážka lodí, najetí přídí na nepřátelskou loď.
+- n: 5
+  text: pomptée – nejspíš „pontée“, opatřená (krytá) palubou; srov. str. 131, kde loď „pomptée“ má „pont“ (palubu či zastřešení), pod nímž nemají být vidět trámy. Méně pravděpodobný výklad „dobře opatřená pumpami“.

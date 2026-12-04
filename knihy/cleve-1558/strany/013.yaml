@@ -1,0 +1,38 @@
+id: '013'
+list: '13'
+strana: recto
+sken: 20
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    le mareschal des logis, & le preuost des mareschaulx: le mareschal de l'host doibt estre la seconde personne, si le connestable n'y est, & doibt estre chef de l'auantgarde: & le debuez acompagner du tiers de vostre armée, ou plus ou moins, selon le païs & chemin que vous auez à faire, & les dangiers que vous pourriez auoir par le deuant de vostre armée, & debuez auoir son conseil, & en faire la pluspart par son aduis.
+  cs: |-
+    kvartýrmistr {mareschal des logis} a profous maršálů {preuost des mareschaulx}: polní maršálek {mareschal de l'host} má být druhou osobou, není-li přítomen konetábl {connestable}, a má být velitelem předvoje {auantgarde}. Máte mu přidělit třetinu svého vojska, více či méně podle země a cesty, kterou máte urazit, a podle nebezpečí, která by vám mohla hrozit v čele vašeho vojska. Máte se s ním radit a většinu věcí činit podle jeho dobrého zdání.
+- typ: odstavec
+  de: |-
+    Item apartient au mareschal de l'host scauoir à toute extreme diligence, tout l'affaire de l'host, & toutes nouuelles qui se disent. Aussi doibt scauoir comment l'host est fourny de viures, faire estapes s'il est besoing en plusieurs lieux pour lesdicts viures, & ordonner telz gens que besoing est pour les aller querre & amener à seureté: & de tout ce le mareschal de l'host en doibt ordonner sur le raport que luy en fera le preuost des mareschaulx, comme ie diray cy apres.
+  cs: |-
+    Dále polnímu maršálkovi přísluší s krajní pílí znát všechny záležitosti vojska a všechny zprávy, které se proslýchají. Má také vědět, jak je vojsko zásobeno potravinami, zřídit, je-li třeba, na více místech zásobovací stanice[^1] pro řečené potraviny a ustanovit takové lidi, jací jsou potřeba, aby je šli obstarat a bezpečně přivezli. O tom všem má polní maršálek rozhodovat podle hlášení, které mu o tom podá profous maršálů, jak řeknu níže.
+- typ: odstavec
+  de: |-
+    Item si aucunes compagnies de l'host alloient dehors par ordonnance, la ou ils demeurent plus de xxiiij. heures, & qu'il soit besoing qu'ils ayent viures auecques eulx, ledict mareschal doibt ordonner vn lieutenant de preuost auecques les viuandiers & viures qu'il leur fault: & y doibt auoir si bonne garde, que nuls viuandiers ne demeurent derriere, & que ledict lieutenant de preuost, les garde & tienne en iustice comme il apartient.
+  cs: |-
+    Dále: vytáhnou-li některé roty {compagnies} vojska z rozkazu ven a zůstanou-li tam déle než 24 hodin, takže je třeba, aby měly potraviny s sebou, má řečený maršálek ustanovit profousova poručíka {lieutenant}[^2] s markytány {viuandiers} a potravinami, které potřebují. Má přitom dbát tak dobře, aby žádní markytáni nezůstali pozadu a aby je řečený profousův poručík chránil a držel v kázni, jak se sluší.
+- typ: odstavec
+  de: |-
+    Item que toutes manieres de guerre & iustice, aussi appel de gaige ou autrement, en quelle maniere que ce
+  cs: |-
+    Dále: všechny druhy válečných a soudních sporů, také vyzvání k souboji vhozením zástavy[^3] či jinak, ať je to jakýmkoli způsobem,
+poznamky:
+- n: 1
+  text: |-
+    *estapes* (étapes) – místa, kde se pro táhnoucí vojsko shromažďují a vydávají potraviny (zásobovací stanice na trase pochodu).
+- n: 2
+  text: |-
+    *lieutenant de preuost* – profousův zástupce vyslaný s oddílem (ne místodržitel panovníka).
+- n: 3
+  text: |-
+    *appel de gaige* – vyzvání k soudnímu souboji (gage de bataille), při němž vyzyvatel hodil na zem zástavu, obvykle rukavici. Spojení *toutes manieres de guerre & iustice* je nezvyklé; snad je míněno *querelles* (pře). Německý překlad u Solmse (9-005r) má „nesvornosti, soudní pře a také spory o kořist“.

@@ -1,0 +1,33 @@
+id: '024'
+list: '24'
+strana: verso
+sken: 31
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    deuiendroit moindre: & ne les scauriez assembler, si vous en auez quelque chose affaire: & aussi par leur desordre, pourroient estre prins prisonniers: parquoy voz ennemis pourroient scauoir vostre conuiue, qui ne seroit pas bonne chose: aussi c'est honte, que lon perd gents & honneur, puis que on les peult bien garder.
+  cs: |-
+    zeslábl a nemohl byste je shromáždit, kdybyste s nimi měl něco podniknout. Pro svůj nepořádek by také mohli být zajati, a tak by se vaši nepřátelé mohli dozvědět o vašich záměrech,[^1] což by nebylo dobré. Je také hanba přicházet o lidi a čest, když je lze dobře uchránit.
+- typ: odstavec
+  de: |-
+    Item doibt ledict mareschal des logis au desloger, esloigner l'host de huict ou dix iects d'arc: affin que le carroy se puisse mettre en ordre entre eulx & l'host: & ne doibt de lá bouger, iusques à ce que le mareschal de l'host y soit venu vers luy: & doibt ce pendant ordonner quelque homme entendu, à tout seize ou vingt cheuaulx pour aller deuant luy, vn petit plus loing: lesquels, si le deslogement se faict de nuict, seruiront de acoustes de son costé: & si c'est de iour, d'auantcoureurs: lesquels toutesfois ne s'esloigneront pas loing, iusques à ce que le mareschal de l'host soit en l'ordre pour marcher auant l'auantgarde: & alors marcheront, selon qu'il leur sera ordonné.
+  cs: |-
+    Dále se má řečený kvartýrmistr {mareschal des logis} při vytahování z ležení vzdálit od vojska na osm nebo deset dostřelů z luku,[^2] aby se vozy {carroy} mohly seřadit mezi nimi a vojskem; a nemá se odtamtud hnout, dokud k němu nepřijde polní maršálek {mareschal de l'host}. Mezitím má ustanovit nějakého zkušeného muže, aby s šestnácti nebo dvaceti koňmi jel kousek dál před ním. Ti budou, vytahuje-li se v noci, sloužit na jeho straně jako naslouchací hlídky {acoustes}, a je-li den, jako předjezdci. Nemají se však vzdalovat daleko, dokud nebude polní maršálek seřazen k pochodu před předvojem {auantgarde}; potom potáhnou, jak jim bude nařízeno.
+- typ: odstavec
+  de: |-
+    Apres, cesdicts gents ainsi enuoyez, sera surbout le maistre de l'artillerie, & le preuost des mareschaulx, pour mettre leur carroys en ordre, & doibuent auec eulx les capitaines des pionniers auec la pluspart de ses sergents: & le residu enuers la moytié du carroy, & derriere pour ayder à releuer quelque carroy, ou faire autre chose qui seroit necessaire: & doibuent marcher tous premiers quatre faulcons pour s'en ayder, si lon en auoit affaire subit, & ce qu'il fault pour eulx:
+  cs: |-
+    Když jsou tito lidé takto vysláni, bude na nohou zbrojmistr {maistre de l'artillerie} a profous maršálů {preuost des mareschaulx}, aby seřadili své vozy. Mají mít s sebou hejtmany {capitaines} šancířů {pionniers} s většinou jeho šikovatelů {sergents},[^3] zbytek pak zhruba v polovině vozů a vzadu, aby pomáhali zvednout některý vůz nebo dělali jinou potřebnou věc. Úplně vpředu mají jet čtyři falkony {faulcons}, aby jich bylo možno použít, kdyby jich bylo náhle třeba, i s tím, co k nim patří;
+poznamky:
+- n: 1
+  text: |-
+    Tisk má *conuiue*, patrně tisková chyba za *conuine* (covine – úmysl, záměr, tajný plán); čtení ve skenu je jednoznačné.
+- n: 2
+  text: |-
+    Německý překlad u Solmse (9-007r) má „dostřelů z kuše“ a chápe místo tak, že kvartýrmistr vyměří ležení této délky; francouzský text říká, že se má s vozy vzdálit od vojska, aby se vozy mohly mezi ním a vojskem seřadit.
+- n: 3
+  text: |-
+    *sergents* – zde podřízení velitelé (dozorci) šancířů. Nesoulad čísla (*les capitaines … ses sergents*) je v tisku. *sera surbout* – bude na nohou, tj. připraven (sur bout, debout).

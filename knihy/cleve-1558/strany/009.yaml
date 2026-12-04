@@ -1,0 +1,29 @@
+id: 009
+list: '9'
+strana: recto
+sken: 16
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    affaire, ie croy qu'ilz ne vous feroient point le chemin si large que le vous fais: mais ie ne suis sage ne bon clerc, parquoy ie ne le vous mets sinon qu'en ma fantasie: & si plus auant en voulez scauoir pour vostre appaisement, en pourrez demander à ceulx qui ont charge de vostre conscience.
+  cs: |-
+    věci disputovat, myslím, že by vám cestu nevyměřili tak širokou, jak ji vyměřuji já. Nejsem však ani moudrý, ani učený, a proto vám to předkládám jen podle svého vlastního úsudku. Chcete-li o tom pro své uklidnění vědět víc, můžete se zeptat těch, kdo mají na starosti vaše svědomí.[^1]
+- typ: odstavec
+  de: |-
+    D'autrepart monseigneur, ne debuez faire guerre par hayne que vous ayez, ne pour plaisir que vous y prenez, ne pour effusion de sang, ne autres maulx que lon y faict: mais seullement pour la bonne querelle que vous auez, la ou iustice ne peult estre obeye ne executée, sans la main forte: & pour ceste cause le debuez faire, & non autrement par auarice, ne pour augmenter vostre seigneurie, si ce n'est que vous y ayez bon droict. Et si vous allez en la guerre, & que Dieu vous face ceste grace que d'auoir victoire sur voz ennemis, attribuez en l'honneur à luy, & non pas à vous: car les hommes combattent, & Dieu donne la victoire, comme i'ay dict dessus, & le debuez croyre ainsi. Et gardez bien que apres que vous serez vainqueur, que vous ne soiez point cruel. car il desplaist à Dieu. Et ayez pitié de voz amis & ennemis: & faictes prier pour les trespassez de ceulx qui seront morts en la iournée la ou vous aurez esté, ou faicte par vostre commandement: & si vous le faictes ainsi, sans point de faulte Dieu vous aydera tousiours.
+  cs: |-
+    Kromě toho, můj pane, nemáte vést válku z nenávisti, kterou byste choval, ani pro potěšení, které byste v ní nalézal, ani pro prolévání krve či jiná zla, která se v ní páchají, nýbrž jen pro spravedlivou při, kterou máte, tam, kde spravedlnosti nelze bez moci zjednat poslušnost a průchod. Z této příčiny ji máte vést, a ne jinak – ne z lakoty ani pro rozmnožení svého panství, leda byste k tomu měl dobré právo. A když půjdete do války a Bůh vám udělí tu milost, že zvítězíte nad svými nepřáteli, přičtěte tu čest jemu, a ne sobě: lidé totiž bojují a Bůh dává vítězství, jak jsem řekl výše, a tak tomu máte věřit. Dbejte dobře, abyste nebyl krutý, až zvítězíte, neboť to se Bohu nelíbí. Mějte soucit se svými přáteli i nepřáteli a dejte se modlit za duše těch, kdo padnou v bitvě, ať jste v ní byl [osobně], nebo byla svedena na váš rozkaz. Budete-li tak činit, Bůh vám bez pochyby vždy pomůže.
+- typ: odstavec
+  de: |-
+    En apres des que vous aurez vostre armée acoustrée, tant d'officiers, de capitaines, gendarmes, d'artillerie, que
+  cs: |-
+    Dále: jakmile budete mít své vojsko vystrojeno, jak úředníky {officiers}, hejtmany {capitaines}, vojáky[^2] a dělostřelectvem {artillerie}, tak
+poznamky:
+- n: 1
+  text: Tj. zpovědníků a dvorních teologů.
+- n: 2
+  text: |-
+    *Gendarmes* tu znamená válečný lid obecně, ne jen kyrysníky (těžkou jízdu); Solms (9-004r) má *Kriegßuolck*.

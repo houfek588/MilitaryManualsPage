@@ -1,0 +1,26 @@
+# Knižní specifika a přepisy glosáře pro cleve-1558 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/fr.yaml.
+# Přepisy poznámek: burgundské úřady a útvary kolem roku 1500 (Filip Klevský) – stejné české termíny jako
+# německý překlad téže knihy u Solmse (Devátá kniha).
+
+hesla:
+- id: polni-marsalek
+  pozn: 'Mareschal de l''host – u Filipa Klevského druhý nejvyšší úředník vojska po konetáblovi: soudí spory a zločiny vojáků, vybírá poplatky z kořisti, stará se o zásobování a s kvartýrmistrem o rozložení ležení.'
+- id: kvartyrmistr
+  pozn: 'Mareschal des logis – jede s předvojem napřed, vybírá místo ležení a rozděluje ubytování (logis) jednotlivým útvarům.'
+- id: profous
+  pozn: 'Preuost des mareschaulx (profous maršálů) – výkonný soudní úředník polního maršálka: zatýká, trestá, dohlíží na trh v ležení a bere poplatky z vína a dobytka.'
+- id: konetabl
+  pozn: 'Connestable – nejvyšší velitel vojska po panovníkovi; Filip Klevský mu přisuzuje vrchní velení a dohled nad všemi úředníky.'
+- id: kyrysnik
+  pozn: 'Gens d''armes, hommes d''armes – těžce obrnění jezdci s kopím, jádro ordonančních rot; obecně (na hradbách, na lodi) gensd''armes také „váleční lidé, vojáci“.'
+- id: lucistnik
+  pozn: 'Archier – v burgundských a francouzských ordonančních rotách jízdní lučištník, který doprovází kyrysníka; archiers de corps = tělesná garda panovníka.'
+- id: vozova-hradba
+  pozn: 'Carroy – vozy vojska a z nich postavená vozová hradba, která chrání ležení i pochodující šik.'
+- id: losament
+  pozn: 'Logis – ubytování, místo pro ležení nebo kvartýr vojska či jednotlivého útvaru.'
+- id: lod
+  pozn: 'Nef, nauire – loď obecně, hlavně velká plachetní loď (na rozdíl od veslových galér).'
+- id: rota
+  pozn: 'Compaignie, bande – rota pod hejtmanem; u kyrysníků ordonanční rota.'

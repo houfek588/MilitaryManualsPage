@@ -1,0 +1,38 @@
+id: '049'
+list: '49'
+strana: recto
+sken: 56
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    & du premier coup, le plus pres que lon peult de la ville, mais qu'on peust estre hors de la baterie.
+  cs: |-
+    a to hned napoprvé co nejblíže k městu, jen aby bylo mimo dostřel [městských děl].
+- typ: odstavec
+  de: |-
+    Aussi i'ay veu faire des aproches de deux ou trois manieres: premierement ce, que i'ay veu prendre des mandes, qui sont faictes sans fonds, & les pieds desdictes mandes aguz dessoubs, de la haulteur plus d'vn homme, longues de six ou huict pieds, & de quatre ou cinq de large: & d'autres rondes, de plus grandes, & de plus petites: & de nuict les asseoir, lá ou lon vouloit commencer à faire les aproches: & en mettre autant que lon vouloit faire le lieu grand, & les mettre autant de doubles que lon pense estre asseuré de l'artillerie de dedans: & emplissoit on les mandes de terre, & faisoit on ainsi les aproches, lá ou lon ne pouuoit fouyr parfond, pour l'eaue ou roche qui y pouuoient estre.
+  cs: |-
+    Viděl jsem také vést aproše {aproches} dvojím nebo trojím způsobem. Zaprvé jsem viděl, že se vzaly šancovní koše {mandes}[^1] bez dna, jejichž nohy byly vespod zašpičatělé, vyšší než muž, šest nebo osm stop dlouhé a čtyři nebo pět široké, a jiné kulaté, větší i menší. Ty se v noci postavily tam, kde se chtělo začít s aprošemi, a to v takovém počtu, jak velké se mělo to místo udělat, a v tolika vrstvách za sebou, kolik bylo třeba, aby se člověk cítil v bezpečí před děly z města. Koše se pak naplnily zeminou, a tak se vedly aproše tam, kde se kvůli vodě nebo skále nedalo kopat do hloubky.
+- typ: odstavec
+  de: |-
+    I'ay veu aussi autres aproches par tranchis, lesquels fault qu'ils soient menez par discretion, & saigement: car il fault regarder aux tours, aux bouleuers, & aux bateries dela la ville: & faire retourner voz tranchis de telle sorte, que nulles des bateries de la ville vous puisse batre dedans: & les plus larges, & les plus parfons & espes que vous pourrez, sont les plus seurs & mieulx aydables.
+  cs: |-
+    Viděl jsem také jiné aproše, vedené zákopy {tranchis}, které je třeba vést s rozvahou a moudře. Je totiž třeba dbát na věže, bašty {bouleuers} a baterie {bateries} města[^2] a vést své zákopy v takových zákrutech, aby vás v nich nemohla ostřelovat žádná z městských baterií. A čím širší, hlubší a mohutnější je uděláte, tím jsou bezpečnější a užitečnější.
+- typ: odstavec
+  de: |-
+    Encores, il y a vne autre façon d'aproche que i'ay veu faire en France, c'est sans plus de l'artillerie: car des qu'ils ont rebouté les gents dedans leurs portes, comme i'ay dict dessus, & les canonniers ont bien regardé
+  cs: |-
+    Je ještě jiný způsob aproší, který jsem viděl ve Francii, a to jen samotným dělostřelectvem {artillerie}:[^3] jakmile zaženou lidi [z města] zpět do jejich bran, jak jsem řekl výše, a puškaři {canonniers} si dobře prohlédli,
+poznamky:
+- n: 1
+  text: |-
+    Solms (9-013v) má „Körb“ na zašpičatělých kůlech a délku „šest nebo sedm stop“.
+- n: 2
+  text: |-
+    Tisk má zdvojené „dela la ville“, správně patrně „de la ville“; „bateries“ zde označuje dělová postavení obránců.
+- n: 3
+  text: |-
+    „sans plus de l'artillerie“ – „pouze pomocí dělostřelectva“ (sans plus = nic víc). Solms (9-013v) chápe naopak „bez velkého množství děl“.

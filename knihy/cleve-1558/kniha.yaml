@@ -1,0 +1,73 @@
+id: cleve-1558
+nazev: Poučení o všech způsobech vedení války na zemi i na moři
+nazev_orig: Instruction de toutes manieres de guerroyer, tant par terre que par mer
+podtitul: '& des choses y seruantes: Redigée par escript, par Messire Philippes duc de Cleues, cõte de la Marche, & seigneur de Rauestain'
+autor: Filip Klevský, pán z Ravensteinu
+autor_razeni: 'Kleve, Philipp von'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 1456–1528
+vydani: Paříž, Guillaume Morel, 1558
+rok: 1558
+katalog: 'Internet Archive bub_gb_qjs8AAAAcAAJ (Google Books, exemplář z Mnichova)'
+rozsah: '[8], 151, [1] stran'
+jazyk: fr
+jazyk_orig: střední francouzština
+popis: >-
+  Rada zkušeného vojevůdce a admirála Filipa Klevského, pána z Ravensteinu (1456–1528), sepsaná kolem roku 1516
+  pro mladého Karla Habsburského (pozdějšího císaře Karla V.) a vydaná tiskem až roku 1558: jak vést válku,
+  povinnosti konetábla, maršálků, profousa a zbrojmistra, ležení, stráže, obléhání, útok i obrana měst; ve druhé
+  části válka na moři – admirál, výběr a vyzbrojení lodí, signály a boj loďstev.
+prekladatel: Přepis ze skenu (OCR jen pomocně) a překlad s pomocí LLM, 2026
+strankovani: strany
+strany_poznamka: >-
+  Úvod (titulní list, privilegium, obsah obou částí) tvoří 8 nečíslovaných stran (sken 0–7); text je stránkován
+  1–151 (strana N = sken N + 7). Druhá část (válka na moři) začíná stranou 125. Strany 148 a 149 jsou v tisku
+  chybně označeny 147 a 148. Na straně 151 jsou opravy tiskových chyb (errata) a tiráž (12. listopadu 1558);
+  poslední prázdná strana (sken 159) se vynechává.
+zdroj_textu: 'Francouzský text je přepsán podle digitalizace Google Books (exemplář augustiniánského konventu v Mnichově) v Internet Archive (bub_gb_qjs8AAAAcAAJ), OCR archivu sloužilo jen pomocně;'
+
+sken:
+  instituce: Google Books / Internet Archive
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Google Books / Internet Archive'
+  signatura: 'exemplář augustiniánského konventu v Mnichově (Conventus Monacensis)'
+  id: bub_gb_qjs8AAAAcAAJ
+  url_dilo: https://archive.org/details/bub_gb_qjs8AAAAcAAJ
+  url_strana: https://archive.org/details/bub_gb_qjs8AAAAcAAJ/page/n{sken}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/bub_gb_qjs8AAAAcAAJ%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Volné dílo (tisk 1558); digitalizace Google Books, zpřístupněno v Internet Archive'
+  poznamka: 'Sken = číslo snímku v archivu (soubor _NNNN.jp2, IIIF …%24NNN, strana prohlížeče n NNN), počítáno od 0 = titulní list. Strana N = sken N + 7.'
+
+predsadka: [titul, privilegium, obsah-1, obsah-2, obsah-3, obsah-4, obsah-5, obsah-6]
+
+poznamky_k_prekladu: |
+  JAZYK: originál je FRANCOUZSKY (Paříž 1558, text sepsán kolem 1516). Pole `de` obsahuje francouzský text.
+  ZDROJ ORIGINÁLU: OCR Internet Archive (zdroje/ocr_ia/NNNN.txt, NNNN = sken) je ŠPATNÉ (kurziva: ſ → f,
+  u/n, slitá slova, zkomolená jména) – text přepisuj ZE SKENU, OCR použij jen k orientaci. Zachovej pravopis tisku
+  (u/v a i/j podle tisku: ueult, iusques, aduertir; faict, ledict, souldars, &), apostrofy a akcenty podle tisku,
+  rozepiš zkratky (q̃ → que, cõ → con, ẽ → en, õ → on, ã → an), dlouhé ſ převáděj na s, ß na ss. Vynech živé
+  záhlaví (TRAICTÉ / DE LA GVERRE), číslo strany, signatury (A ij) a kustody.
+
+  STRUKTURA: titul (sken 0), privilegium (sken 1), obsah první části „La table des matieres principales …“
+  (sken 2–6), obsah druhé části „Ce qui est traicté en la seconde partie …“ (sken 7); strana 1 (sken 8) „Le
+  traicté du mestier de la guerre, tant par terre que par mer“ – oslovení „Mon tresredouté Seigneur“ (Karel
+  Habsburský, budoucí císař Karel V.); strana 125 (sken 132) „La seconde partie du traicté du mestier de la guerre:
+  … par mer“; strana 151 errata a tiráž. Text nemá kapitoly – je to souvislý výklad v odstavcích (často začínají
+  „Item“, „Aussi“, „Monseigneur“). Úroveň 1 = titul, privilegium, obsah, začátek traktátu (str. 1), druhá část
+  (str. 125); úroveň 2 = nadpisy částí obsahu; jiné nadpisy tisk nemá – NEVYMÝŠLEJ je.
+
+  TERMINOLOGIE (výchozí, glosář glosar/jazyky/fr.yaml ji upřesní): Connestable = konetábl, Mareschal de l'host =
+  maršál vojska, Mareschal des logis = maršál ubytování (ubytovatel), Preuost des mareschaulx = profous maršálů,
+  Maistre de l'artillerie = zbrojmistr, Lieutenant (general) = místodržitel (zástupce panovníka ve vojsku),
+  capitaine = hejtman, chief = velitel, gens d'armes / hommes d'armes = kyrysníci, archers = lučištníci (jízdní
+  lučištníci ordonančních rot), pietons / gens de pied = pěší, harquebutiers / hacquebutiers = arkebuzíři,
+  piquiers = pikenýři, coulouurines = kolubriny, artillerie = dělostřelectvo, l'host / l'armée = vojsko, camp =
+  ležení, logis = ubytování, guet = stráž, escoutes (acouttes) = naslouchací hlídky, fourrageurs = píckaři,
+  auantgarde / bataille / arrieregarde = předvoj / hlavní voj / zadní voj, siege = obléhání, approches = přiblížení
+  (zákopy), trenchis / tranchées = zákopy, mines = miny (podkopy), batterie = ostřelování (baterie), assault =
+  útok (šturm), bresche = průlom, boulleuert = bašta (val), rempar = val, fossé = příkop, bastardeau = hráz
+  (přehrada v příkopu), pont-leuis = padací most, solde = žold. MOŘE: Amiral = admirál, Vis-Amiral = viceadmirál,
+  nef / nauire = loď, gallée = galéra, carracque = karaka, hune = koš (na stěžni), mast = stěžeň, chasteau deuant /
+  derriere = přední / zadní nástavba (kastel), maistre de nauire = lodní mistr (kapitán lodi), pilote = kormidelník
+  (lodivod), mariniers = námořníci, compagnons de guerre = vojáci (na lodi), lanterne = lucerna, baniere carrée =
+  čtyřhranný prapor.

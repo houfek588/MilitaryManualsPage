@@ -1,0 +1,30 @@
+id: 089
+list: '89'
+strana: recto
+sken: 96
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    siege passé, s'ils vouloient reuenir, leur rendre ce qu'ils auroient en ladicte ville: mais ne leur lairroye riens emporter pour ceste heure, dont on se pourroit ayder.
+  cs: |-
+    skončení obléhání {siege}, budou-li se chtít vrátit, jim vrátím, co v řečeném městě měli; nyní bych jim však nedovolil odnést nic, čeho by se dalo použít.
+- typ: odstavec
+  de: |-
+    Apres, vous fault visiter quelle artillerie vous auez, quelle munition il y a pour icelle, tant en pouldres, pierres, plombs, & autres choses y seruants, comme traicts d'arbalestes, flesches, picques, halebardes, & autres bastons qu'il fault à la defense d'vn assault: aussi vous fault salpetres, souffres, charbons, pour faire feux, & autres choses necessaires pour brusler basteaulx, ponts, & autres choses necessaires que lon pourroit faire à l'encontre de vous: aussi vous fault charbon de mareschal, fer, acier, & toutes autres choses qui seruent à forger. Si c'est en chasteau, vous fault bien regarder d'auoir charbon, ou bois pour brusler, ou pour apoincter la viande qu'il fauldra: car aucunesfois en chasteaulx, il y en a de grande faulte: mais en bonnes villes, on en recouure tousiours: car au besoing on brusle les maisons: & en chasteaulx aussi, fauldroit gros bois pour fortifier, ce qui ne seroit pas si grand besoing en bonnes villes: car du gros bois des maisons, lon s'en ayderoit.
+  cs: |-
+    Potom musíte prohlédnout, jaká děla {artillerie} máte a jaké je k nim střelivo, ať prach, kamenné či olověné koule, nebo jiné potřebné věci, jako šipky do kuší, šípy, píky {picques}, halapartny {halebardes} a jiné zbraně, jichž je třeba k obraně proti útoku {assault}. Potřebujete také ledek, síru a dřevěné uhlí na výrobu ohňů[^1] a jiné věci potřebné k zapálení člunů, mostů a jiných zařízení, která by se proti vám mohla zřídit. Potřebujete také kovářské uhlí, železo, ocel a všechno ostatní, čeho je třeba ke kování. Je-li to na hradě, musíte dbát, abyste měl uhlí nebo dříví na topení či na přípravu jídla, které bude třeba, neboť na hradech ho někdy bývá velký nedostatek; v dobrých městech se ho však vždycky dostane, protože v nouzi se pálí domy. Na hradech by bylo také třeba silné dřevo na opevňování, kterého by v dobrých městech nebylo tolik zapotřebí, protože by se použilo silné dřevo z domů.
+- typ: odstavec
+  de: |-
+    En apres, quand vous scaurez quels viures, quelle artillerie, & quels gents de guerre vous auez, vous ordonnerez à chacun son quartier, tant aux vngs que aux autres pour defendre, tant aux doues, bouleuers, portes, murailles, moineaulx, & autres gardes que pourrez auoir, les fournirez d'artillerie à vostre pouuoir, selon ce que
+  cs: |-
+    Až pak budete vědět, jaké potraviny, jaká děla a jaké vojáky máte, přidělíte každému – jedněm i druhým – jeho úsek k obraně, ať na náspech,[^2] na baštách {bouleuers}, u bran, na hradbách, v kaponiérách[^3] či na jiných stanovištích, která budete mít, a podle svých možností je zásobíte děly, podle toho, jak
+poznamky:
+- n: 1
+  text: „Feux“ jsou zápalné prostředky (umělé ohně, ohnivé koule, smolné věnce), jimiž se zapalovaly obléhací stroje, čluny a mosty nepřítele.
+- n: 2
+  text: „Doues“ – náspy (svahy) u příkopu, viz pozn. na [[115|str. 115]].
+- n: 3
+  text: „Moineaulx“ (moineaux, doslova „vrabci“) jsou malá nízká předsunutá opevnění, zpravidla v příkopu nebo u paty hradby, z nichž se bočně ostřeloval příkop – předchůdci kaponiér.

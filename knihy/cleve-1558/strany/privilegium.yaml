@@ -1,0 +1,23 @@
+id: privilegium
+list: privilegium
+strana: verso
+sken: 1
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: '[Privilége]'
+  cs: '[Privilegium]'
+- typ: odstavec
+  de: |-
+    Par priuilege du Roy il est defendu a tous imprimeurs & libraires quels qu'ils soyent en ce Royaulme, de n'imprimer, ne faire imprimer aucuns des liures qui auroyent premierement esté imprimez & mis en lumiere par Guillaume Morel imprimeur & libraire dudict seigneur es lettres Grecques: ou par luy notablement corrigez & emendez, en quelque langue que ce soit: ne si ailleurs estoyent imprimez, iceulx vendre ne distribuer, de cinq ans prochainement suyuants apres ladicte impression premiere, ou de deux ans apres l'impression desdicts liures corrigez, sur peine de confiscation desdicts liures & d'amende arbitraire, comme appert par les lettres de ce, données à sainct Germain en Laye, l'vnziesme iour de Iuillet mil cinq cens cinquante cinq, signées par le Roy, Clause. & sellées du grand seel dudict seigneur, verifiées & publiées par le preuost de Paris ou son lieutenant, le vingtneufiesme de Iuillet oudict an.
+  cs: |-
+    Královským privilegiem se zakazuje všem tiskařům a knihkupcům v tomto království, ať jsou kdokoli, tisknout nebo dávat tisknout kterékoli z knih, které jako první vytiskl a vydal Guillaume Morel, tiskař a knihkupec řečeného pána pro řecké písmo, nebo které on podstatně opravil a vylepšil, v jakémkoli jazyce; a byly-li vytištěny jinde, je prodávat nebo rozšiřovat. Zákaz platí pět let bezprostředně po řečeném prvním vydání, u opravených knih dva roky po jejich vytištění, pod trestem zabavení řečených knih a pokuty podle uvážení [soudu]. Tak to stojí v listině o tom vydané v Saint-Germain-en-Laye 11. července 1555, podepsané „Z rozkazu krále, Clausse“[^1] a zpečetěné velkou pečetí řečeného pána, ověřené a vyhlášené pařížským prévôtem[^2] nebo jeho zástupcem 29. července téhož roku.
+poznamky:
+- n: 1
+  text: |-
+    V tisku „signées par le Roy, Clause“ – kontrasignace královského sekretáře; jde patrně o Cosma Clausse (zemř. 1558), státního sekretáře Jindřicha II.
+- n: 2
+  text: |-
+    Pařížský prévôt (preuost de Paris) byl královský soudní a správní úředník města Paříže, který mimo jiné registroval a vyhlašoval královské listiny; nejde o vojenského profousa.

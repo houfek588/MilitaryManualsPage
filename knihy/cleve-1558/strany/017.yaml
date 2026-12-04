@@ -1,0 +1,37 @@
+id: '017'
+list: '17'
+strana: recto
+sken: 24
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    forme d'estat signé de sa main, le nombre des hommes d'armes, & autres gents de guerre qu'ils auront passé, affin que ledict mareschal de l'host voye le clair & vray deu de son estat & droict, pour le recouurer sur le tresorier, ou autres qui feront les payements.
+  cs: |-
+    formě výkazu podepsaného vlastní rukou počet kyrysníků {hommes d'armes} a jiného válečného lidu, který při přehlídce přijali,[^1] aby řečený polní maršálek {mareschal de l'host} jasně a pravdivě viděl, co mu podle výkazu a práva náleží, a mohl to vymáhat u pokladníka {tresorier} nebo jiných, kdo budou provádět výplaty.
+- typ: odstavec
+  de: |-
+    Item aussi ledict mareschal des logis doibt auoir regard sur tous butins qui viendront en l'host, durant le temps que le prince ou son lieutenant tiennent les champs, pour en faire garder le droict dudict mareschal, comme dict est dessus.
+  cs: |-
+    Dále má řečený kvartýrmistr {mareschal des logis} dohlížet na všechnu kořist, která přijde do vojska po dobu, kdy kníže nebo jeho místodržitel stojí v poli, aby zajistil poplatek polního maršálka, jak bylo řečeno výše.
+- typ: odstavec
+  de: |-
+    Item aussi ledict mareschal des logis est tenu de visiter apres les quartiers faicts & deliurez toutes les aduenues dudict camp: & aura auecques luy les chiefs des acoustes, affin d'en prendre tel nombre qu'il sera de necessité: lesquels se payeront par le clerc dudict mareschal de l'host, & par la certification dudict mareschal des logis, & sera passé en comptes dudict clerc.
+  cs: |-
+    Dále je řečený kvartýrmistr povinen, když jsou kvartýry {quartiers} vyměřeny a rozděleny, prohlédnout všechny přístupy k řečenému ležení {camp}. Bude mít s sebou velitele naslouchacích hlídek {acoustes}, aby jich vybral tolik, kolik bude zapotřebí. Ty bude platit písař řečeného polního maršálka na potvrzení řečeného kvartýrmistra a [výdaj] se písaři uzná v účtech.
+- typ: odstavec
+  de: |-
+    Item que ledict mareschal des logis doibt auertir ledict mareschal de l'host, de ce que lesdictes acoustes pourroient raporter: affin que ledict mareschal en auertisse le prince, ou le lieutenant qu'il y aura commis, pour remedier aux choses necessaires & à venir. Et si la chose est hastiue, en doibt auertir le prince, ou son lieutenant, comme i'ay dict dessus, & apres son mareschal de l'host.
+  cs: |-
+    Dále má řečený kvartýrmistr zpravit řečeného polního maršálka o tom, co by mohly hlásit řečené naslouchací hlídky, aby to maršálek oznámil knížeti nebo místodržiteli, kterého tam [kníže] ustanoví, a aby se zjednala náprava v nutných i budoucích věcech. A je-li věc naléhavá, má to oznámit knížeti nebo jeho místodržiteli, jak jsem řekl výše, a teprve potom polnímu maršálkovi.
+- typ: odstavec
+  de: |-
+    Item que ledict mareschal des logis est tenu de visiter
+  cs: |-
+    Dále je řečený kvartýrmistr povinen prohlédnout
+poznamky:
+- n: 1
+  text: |-
+    *passer* (gens de guerre) – uznat při přehlídce za způsobilého a zapsat do soupisu, podle něhož se pak vyplácí žold.

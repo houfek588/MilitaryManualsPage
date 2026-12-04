@@ -1,0 +1,33 @@
+id: '025'
+list: '25'
+strana: recto
+sken: 32
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    & apres les pieces d'artillerie, grosses & menues, & leurs pouldres & pierres apres: & doibuent garder, le maistre de l'artillerie & le preuost eulx deux, que nul autre carroy ne se mette entredeux.
+  cs: |-
+    potom děla {artillerie}, velká i malá, a za nimi jejich prach a kamenné koule.[^1] Zbrojmistr {maistre de l'artillerie} a profous {preuost} mají oba dbát, aby se mezi ně nevmísil žádný jiný vůz.
+- typ: odstavec
+  de: |-
+    Apres l'artillerie, doibt aller le preuost, les viuandiers, & leur carroy, en la meilleure ordre que lon pourra: & apres lesdicts viuandiers, tous bagaiges: & ce pendant que tout cest ordre se met, se doibt premier mettre en train le mareschal de l'host, & apres tous les autres, & sonner à cheual: & lors doibt chacun monter.
+  cs: |-
+    Za dělostřelectvem má jet profous, markytáni {viuandiers} a jejich vozy {carroy} v nejlepším pořádku, jakého lze dosáhnout, a za řečenými markytány všechna zavazadla {bagaiges}. Zatímco se celý tento pořádek sestavuje, má se jako první dát na cestu polní maršálek {mareschal de l'host} a po něm všichni ostatní; a [má se] troubit „na koně“ a tehdy má každý nasednout.[^2]
+- typ: odstavec
+  de: |-
+    Et à la troisiesme fois, sonner l'estandart, & tous gensdarmes se doibuent mettre en ordre, & soubs leur enseigne, puis marcher aux champs: & mettre leur ordre d'auantgarde, de bataille, & d'arriere garde, selon le païs que vous auez: & y doibt estre le chief des premiers, s'il n'a connestable ou mareschal, congnoissant le mestier, en quoy il se fie, pour mettre l'ordre qu'il entendra faire: & doibt le mareschal marcher le premier à tout son auantgarde: & le debuez acompaigner, selon l'affaire que vous verrez qu'il fault, & que voz ennemis vous peuuent mieulx prendre, ou deuant ou derriere: & pour l'ordinaire de ceulx qui iront iournellement auec ledict mareschal par sa compaignie, selon que luy vouldrez ordonner, ie bailleroye auiourdhuy vne compaignie, ou deux, & le lendemain d'autres: affin que les capitaines n'eussent cause eulx plaindre, que l'vn seroit tousiours deuant, & l'autre derriere: & ceulx qui seroient auiourdhuy à l'auantgarde, ie les mettroye
+  cs: |-
+    Napotřetí [se má] troubit „ke korouhvi“ a všechen válečný lid se má seřadit, každý pod svým praporem {enseigne}, a potom vytáhnout do pole a sestavit se do předvoje {auantgarde}, hlavního voje {bataille} a zadního voje {arriere garde} podle země, kterou máte [před sebou]. Nemá-li velitel konetábla {connestable} nebo maršálka znalého řemesla, jemuž by důvěřoval, má tam být sám mezi prvními, aby sestavil pořádek, jaký zamýšlí.[^3] Maršálek má táhnout první se svým předvojem a máte mu dát doprovod podle toho, jak uvidíte, že je třeba, a podle toho, zda vás nepřátelé mohou snáze napadnout zepředu, nebo zezadu. Pokud jde o obvyklý doprovod těch, kdo půjdou denně s řečeným maršálkem jako jeho družina, podle toho, jak mu to budete chtít nařídit, já bych dnes dal jednu nebo dvě roty {compaignie} a nazítří jiné, aby hejtmani {capitaines} neměli důvod si stěžovat, že jeden je stále vpředu a druhý vzadu. A ty, kdo by dnes byli v předvoji, bych postavil
+poznamky:
+- n: 1
+  text: |-
+    Slovo *pierres* (kamenné koule) je ve skenu částečně zakryto skvrnou, čitelné je jen *pi…es*; čtení podporuje německý překlad u Solmse (9-007r) „s prachem a koulemi“.
+- n: 2
+  text: |-
+    Pochodové signály trubačů: text výslovně uvádí jen druhý signál *à cheual* (na koně) a třetí *l'estandart* (ke korouhvi, tj. seřadit se pod korouhve a prapory); první, nejmenovaný, byl patrně signál k sedlání. Německý překlad u Solmse (9-007v) přisuzuje první troubení profousovi.
+- n: 3
+  text: |-
+    *y doibt estre le chief des premiers* – nejasné; překládáno tak, že vrchní velitel (kníže) má být sám v čele, nemá-li zkušeného konetábla či maršálka. Lze chápat i „má tam být velitel prvních [oddílů]“. Solms (9-007v) překládá: „není-li přítomen vrchní velitel ani polní maršálek, má být řečený profous jejich hlavou“.

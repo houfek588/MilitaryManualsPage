@@ -1,0 +1,49 @@
+id: '151'
+list: '151'
+strana: recto
+sken: 158
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    priuileges qu'ils ont en voz païs de deça, comme Flandres, Brabant, Hollande & Zeellande, tels que l'Empereur vostre grand pere les m'a autresfois baillez, quand ie exerçois ceste office en ces quartiers: aussi pareillement ay ie esté Amiral de Naples, & de Gennes, & de tous ces quartiers de la mer de leuant, ou il y a de beaulx & grands droicts: & pour la diuersité que ie trouue plus en vn costé que en l'autre, ie ne vous en mets non plus auant: & remets le tout à ceulx qui en auront les estats & offices, pour les monstrer selon les coustumes des païs.
+  cs: |-
+    výsadách, které [admirálové] mají ve vašich zdejších zemích,[^1] jako ve Flandrech, Brabantsku, Holandsku a Zélandu, a vyložit je tak, jak mi je kdysi svěřil císař, váš děd,[^2] když jsem v těch končinách zastával tento úřad. Rovněž jsem byl admirálem {Amiral} Neapole a Janova a všech těch končin Levantského moře, kde jsou krásná a velká práva.[^3] Pro rozdílnost, kterou nalézám mezi jednou a druhou stranou, vám o tom dál nic nepíšu a vše přenechávám těm, kdo budou tyto hodnosti a úřady zastávat, aby je vyložili podle obyčejů jednotlivých zemí.
+- typ: seznam
+  de:
+  - 'En la page 38, ligne 13, & 19: & en la pag. 40, ligne 16, lisez, cry, pour, coy.'
+  - En la page 53, ligne 27, ont douues au dehors.
+  - En la page 81, ligne 16, appelle orgues.
+  cs:
+  - Na [[038|str. 38]], ř. 13 a 19, a na [[040|str. 40]], ř. 16 čtěte „cry“ (heslo) místo „coy“ (tichý).[^4]
+  - Na [[053|str. 53]], ř. 27 [čtěte] „ont douues au dehors“ (mají vně příkopy).[^5]
+  - Na [[081|str. 81]], ř. 16 [čtěte] „appelle orgues“ (nazývají varhany).[^6]
+- typ: odstavec
+  de: |-
+    IMPRIME A PARIS M. D. LVIII. le xij. de Nouembre, par Guillaume Morel imprimeur du Roy.
+  cs: |-
+    Vytištěno v Paříži roku 1558, 12. listopadu, u Guillauma Morela, královského tiskaře.[^7]
+poznamky:
+- n: 1
+  text: |-
+    „Voz païs de deça“ (pays de par-deçà) – dobové označení burgundského Nizozemí, „zemí na této straně“, na rozdíl od vlastního Burgundska („pays de par-delà“).
+- n: 2
+  text: |-
+    Císař Maxmilián I., děd Karla V.; Filip Klevský zastával z jeho pověření úřad admirála Nizozemí. Německý překlad u Solmse (9-030v) má „váš děd mi svěřil úřad admirála“.
+- n: 3
+  text: |-
+    Ve službách francouzského krále Ludvíka XII. byl Filip Klevský guvernérem Janova a roku 1501 velel francouzsko-janovskému loďstvu při tažení do Neapolska a proti Turkům na Mytilénu (Lesbos). Solms (9-030v) uvádí jen Neapol.
+- n: 4
+  text: |-
+    Na str. 38 a 40 je v textu „coy“ místo „cry“ (heslo, pokřik); srov. „le cry de la nuict“ na [[145|str. 145]]. Čísla řádků errat odpovídají tisku (ověřeno ve skenu).
+- n: 5
+  text: |-
+    Oprava místa „ont donné au dehors de leurs fossez“ na str. 53: má stát „ont douues au dehors de leurs fossez“ – obránci mají vně svých příkopů ještě další příkopy či náspy (douues = douves, příkop i jeho násep).
+- n: 6
+  text: |-
+    Na str. 81 je v tisku jednotné číslo „appelle orgue“.
+- n: 7
+  text: |-
+    Guillaume Morel (1505–1564), pařížský tiskař a helénista, od roku 1555 královský tiskař pro řečtinu. Po tiráži následuje v exempláři jen prázdná strana (sken 159), která se vynechává.

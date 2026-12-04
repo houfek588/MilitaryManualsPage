@@ -1,0 +1,52 @@
+id: obsah-1
+list: obsah
+strana: recto
+sken: 2
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: LA TABLE DES MATIERES principales contenues en ce liure.
+  cs: Rejstřík hlavních věcí obsažených v této knize.[^1]
+- typ: seznam
+  de:
+  - Qui a esmeu l'aucteur à escripre ce traicté, page 1. 2. 3.
+  - Les causes qu'il fault considerer auant qu'entreprendre guerre, & des preparatifs à ce, page 3. 4. 5. 6. 7.
+  - De l'ayde en guerre qu'on doibt à ses alliez, page 7. 8.
+  - Qu'on ne doibt faire guerre que pour bonne querelle, & ou iustice n'a lieu, page 9.
+  - Des edicts, deffences & commandements, pour tenir en ordre vn host, & de quelle rigueur on doibt vser, pag. 10.
+  - La charge & office d'vn Connestable, pag. 11.
+  - La charge d'vn Mareschal de l'host, pag. 12. 13. 14. 15. 16.
+  - L'office d'vn Mareschal des logis, pag. 16. 17. 18.
+  - Ce que doibt & est tenu faire vn Preuost des mareschaulx, & du droict qu'il a, pag. 18. 19. 20.
+  - Ce qu'il conuient faire, apres toute l'armée assemblée, 20
+  - Le moyen d'asseoir vn camp, & des logis & places y requises, pag. 21. 22.
+  - L'ordre qu'il fault tenir à desloger vn camp pour aller par les champs, pag. 23. 24. 25. 26.
+  - L'ordre pour marcher par les champs en païs estroict ou large, plain ou bossu, pag. 26. 27. 30. 31. 32.
+  - La façon de passer à seureté ponts sur riuieres, passaiges & destroicts, pag. 27. 28. 29. 30.
+  - Ce que doibuent faire les officiers, quand l'host aproche le lieu ou il doibt loger, pag. 32. 33.
+  - Comme se doibuent faire les logis, & du guet de iour, pag. 34. 35. 36.
+  - Ce que doibuent faire les officiers, ce pendant que l'host
+  cs:
+  - Co pohnulo autora k sepsání tohoto pojednání, [[001|str. 1, 2, 3]].
+  - Příčiny, které je třeba uvážit dříve, než se započne válka, a přípravy k ní, [[003|str. 3, 4, 5, 6, 7]].
+  - O pomoci ve válce, kterou je člověk povinen svým spojencům, [[007|str. 7, 8]].
+  - Že se válka má vést jen pro spravedlivou při, a to tam, kde spravedlnost nemůže dojít průchodu [jinak], [[009|str. 9]].
+  - O ediktech, zákazech a rozkazech k udržení pořádku ve vojsku {host} a o tom, s jakou přísností se má postupovat, [[010|str. 10]].
+  - Úkol a úřad konetábla {Connestable}, [[011|str. 11]].
+  - Úkol polního maršálka {Mareschal de l'host}, [[012|str. 12, 13, 14, 15, 16]].
+  - Úřad kvartýrmistra {Mareschal des logis}, [[016|str. 16, 17, 18]].
+  - Co má a je povinen činit profous maršálů {Preuost des mareschaulx} a o jeho právech, [[018|str. 18, 19, 20]].
+  - Co je třeba učinit, když je shromážděno celé vojsko, [[020|20]].
+  - Způsob, jak rozložit ležení {camp}, a o ubytování {logis} a místech, která jsou k tomu potřebná, [[021|str. 21, 22]].
+  - Pořádek, který je třeba zachovat při zvedání ležení, když se táhne do pole, [[023|str. 23, 24, 25, 26]].
+  - Pořádek pochodu polem v kraji úzkém i širokém, rovinatém i kopcovitém, [[026|str. 26, 27, 30, 31, 32]].
+  - Jak bezpečně přecházet mosty přes řeky, průchody a soutěsky, [[027|str. 27, 28, 29, 30]].
+  - Co mají činit úředníci {officiers}, když se vojsko blíží k místu, kde se má ubytovat, [[032|str. 32, 33]].
+  - Jak se má rozvrhnout ubytování a o denní stráži {guet}, [[034|str. 34, 35, 36]].
+  - Co mají činit úředníci, zatímco se vojsko
+poznamky:
+- n: 1
+  text: |-
+    Rejstřík není řazen přesně podle pořadí stran a čísla stran jsou jen přibližná (některé položky se překrývají, např. str. 26–32). Odkaz vede vždy na první uvedenou stranu. Položka rozdělená mezi dvě strany rejstříku pokračuje na další straně.
