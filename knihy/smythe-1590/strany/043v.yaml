@@ -1,0 +1,50 @@
+id: 043v
+list: '43'
+strana: verso
+sken: 121
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    athwart the one the other, as is before declared) did oftentimes forsake their horses, and reducing themselues into esquadron, came vpon our Archers with their launces and swords, the beuers of their helmets downe, and armed cap a pie, as it doth appeare by diuers great encounters mentioned in Froissart, and other histories.
+  cs: |-
+    křížem krážem jeden přes druhého, jak bylo vyloženo výše) často opouštěli své koně, sešikovali se do šiku {esquadron} a útočili na naše lučištníky {Archers} s kopími a meči, se spuštěnými hledími přileb, ozbrojeni od hlavy až k patě,[^1] jak je patrné z mnoha velkých střetnutí, o nichž se zmiňuje Froissart a jiné dějepisy.[^2]
+- typ: odstavec
+  de: |-
+    But because the wonderfull effects and mischiefe of arrowes, may further appeare to be farre different from the dreames and reports of our such phantasticall men of warre, I will now of many Emperours, Kings, and great Captaines that haue been wounded and killed forraine Archers and arrowes, inferiour vnto ours, alledge a fewe examples to auoide prolixitie, beginning first with some testimonie out of the Bible.
+  cs: |-
+    Aby však bylo dále zřejmé, že podivuhodné účinky a zhoubnost šípů jsou něco zcela jiného než sny a řeči našich takových pošetilých válečníků, uvedu nyní, abych se vyhnul rozvláčnosti, několik příkladů z mnoha císařů, králů a velkých vojevůdců, kteří byli zraněni a zabiti cizími lučištníky a šípy, horšími než naše;[^3] a začnu nejprve několika svědectvími z Bible.
+- typ: odstavec
+  de: |-
+    Was not Saul (the first King of the Iewes, and a valiant Prince) in his last battaile fought with the Amalakites, afraide of the volees of their arrowes, and himselfe wounded with an arrowe? And was not Ioram King of Israel slaine by Iehu his successor with the shot of an arrowe, that strake him into the bodie and through the hart? And was not Achab also king of Israel, in a battaile against the Sirians, ouerthrowne and wounded with an arrowe, that strake him into the bodie betweene the ioynts of his armour, of the which wound he that night died?
+  cs: |-
+    Nebál se snad Saul (první král Židů a statečný panovník) ve své poslední bitvě, kterou svedl s Amalekovci, jejich salv {volees} šípů a nebyl sám zraněn šípem?[^4] A nebyl izraelský král Joram zabit svým nástupcem Jehúem ranou šípu, který ho zasáhl do těla a prošel srdcem?[^5] A nebyl také izraelský král Achab v bitvě proti Syřanům poražen a zraněn šípem, který ho zasáhl do těla mezi spoji jeho zbroje, a na tu ránu téže noci zemřel?[^6]
+- typ: odstavec
+  de: |-
+    Besides that, it is further manifest by many other notable histories, that Alexander the great, that most mightie Conquerour, besieging the Citie of Gaza in Siria, was himselfe sore wounded through the habergin into the shoulder with an arrowe, in such sort,
+  cs: |-
+    Kromě toho je z mnoha jiných znamenitých dějepisů dále zřejmé, že Alexandr Veliký, onen nejmocnější dobyvatel, byl při obléhání města Gazy v Sýrii sám těžce zraněn šípem do ramene skrze kroužkovou zbroj {habergin}, a to tak,[^7]
+poznamky:
+- n: 1
+  text: |-
+    „Beuers“ – hledí, správně spodní ochrana obličeje (bevor), zde ve smyslu spuštěného hledí přilby; „cap a pie“ (fr. de cap à pied) – od hlavy k patě, v plné zbroji; „launces“ – zde kopí (zbraň), ne kopiníci.
+- n: 2
+  text: |-
+    Jean Froissart (asi 1337 – asi 1405), autor Kronik o stoleté válce; jeho anglický překlad pořídil lord Berners (1523–1525). Francouzští rytíři sesedali z koní např. u Poitiers (1356).
+- n: 3
+  text: |-
+    Rukopisná přípiska čtenáře: nad řádkem vsunuto *with* („killed with forraine Archers“), čímž čtenář opravuje vynechané slovo tisku; tutéž opravu uvádějí errata („Fol. 43. pag. 2. lin. 14. killed forraine Archers, for, killed with forraine Archers“); v přepisu ponecháno znění tisku, překlad je podle opravy.
+- n: 4
+  text: |-
+    Marginálie: *Examples out of the scripture of diuers kings that haue bin wounded and slaine with arrowes.* – Příklady z Písma o několika králích, kteří byli zraněni a zabiti šípy. Podle 1 Sam 31,3 byl Saul v poslední bitvě na hoře Gilboa těžce zraněn lučištníky; bojoval však s Pelištejci, nikoli s Amalekovci – Smythova chyba.
+- n: 5
+  text: |-
+    2 Kr 9,24: Jehú zasáhl Jorama šípem mezi lopatky, šíp mu prošel srdcem.
+- n: 6
+  text: |-
+    1 Kr 22,34–37: Achab byl v bitvě u Rámotu v Gileádu zasažen náhodným šípem „mezi pásy pancíře“ a večer zemřel. Rukopisná přípiska čtenáře (pod textem, odkazovaná značkou za otazníkem): *And was not Iosias also king of Ierusalem in a batle that hee fought against Nichao king of Egipte wounded with an arrowe whereof hee also died* – „A nebyl také Joziáš, král jeruzalémský, v bitvě proti egyptskému králi Néchovi zraněn šípem, na nějž také zemřel?“ (srv. 2 Pa 35,23).
+- n: 7
+  text: |-
+    Marginálie: *Examples out of notable histories of manie Emperors, Kings, and great Captains wounded and slaine with arrowes.* – Příklady ze znamenitých dějepisů o mnoha císařích, králích a velkých vojevůdcích zraněných a zabitých šípy. Alexandr byl při obléhání Gazy (332 př. n. l.) zraněn do ramene střelou z katapultu (Arriános II,27). Věta pokračuje na 044r.

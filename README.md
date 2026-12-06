@@ -111,7 +111,11 @@ bub_gb_qjs8AAAAcAAJ; přepis ze skenu, OCR archivu jen pomocně; německý přek
 a `barret-1598` (Robert Barret, The Theorike and Practike of Moderne Warres, Londýn 1598 – **anglický originál**,
 `jazyk: en`, stránkováno; dialog šlechtice s kapitánem v šesti knihách; mikrofilm Early English Books v Internet
 Archive; strana N = sken N + 7, od str. 159 sken N + 9 (dvě skládané tabule ležení); marginálie jako poznámky,
-obrazce a početní tabulky jako výřezy skenu s popisem; Barretův výklad cizích slov na konci knihy).
+obrazce a početní tabulky jako výřezy skenu s popisem; Barretův výklad cizích slov na konci knihy)
+a `smythe-1590` (Sir John Smythe, Certain Discourses … Concerning the formes and effects of diuers sorts of weapons,
+Londýn 1590 – **anglický originál**, `jazyk: en`, foliováno; obhajoba dlouhého luku a kritika „nizozemských“
+válečníků; mikrofilm Early English Books v Internet Archive; nefoliovaná předmluva (Proeme) `u001r`–`u017v`
+= sken 2N, fol. N r = sken 2N + 34; marginálie a čitelné rukopisné přípisky čtenáře jako poznámky).
 
 ## Web
 - čtení po **kapitolách** (`#/kap/<id>`) i po **stranách tisku** (`#/strana/018r`), šipky ← → listují,

@@ -2170,7 +2170,7 @@ hesla:
   cs: nabiják
   kategorie: zbrane
   hledat: ['\bnabijá[kc]', \bnabiják\w*]
-  pozn: Dřevěná tyč s hlavicí k zasouvání a utlačování prachu a ucpávky v hlavni děla.
+  pozn: Dřevěná tyč s hlavicí k zasouvání a utlačování prachu a ucpávky v hlavni děla; u ručnic tenká tyč (scouring sticke) k nabíjení a čištění hlavně, nošená pod hlavní.
 - id: nabijeci-lopatka
   cs: nabíjecí lopatka
   kategorie: delostrelectvo
@@ -2953,7 +2953,7 @@ hesla:
   cs: prachová patrona
   kategorie: delostrelectvo
   hledat: [prachov\w* patron]
-  pozn: Plátěný váček (kartuš) s předem odměřenou výmetnou dávkou střelného prachu pro rychlé nabíjení moždíře.
+  pozn: Plátěný váček (kartuš) s předem odměřenou výmetnou dávkou střelného prachu pro rychlé nabíjení moždíře; u ručnic papírový náboj (cartage) s odměřeným prachem, případně i s kulí.
 - id: prachova-stopa
   cs: prachová stopa
   kategorie: delostrelectvo
@@ -2962,7 +2962,7 @@ hesla:
 - id: prachovnicka
   cs: prachovnička
   kategorie: zbrane
-  hledat: [prachovnič]
+  hledat: [prachovnič, '\bprachovnic']
   pozn: Malá prachovnice zavěšená na bandalíru – na jemný zápalný prach (Zündfläschlein) k podsypání pánvičky nebo na prach pro hlavní nálož (Ladfleschlein).
 - id: prak
   cs: prak
@@ -5250,3 +5250,78 @@ hesla:
   kategorie: opevneni
   hledat: ['\btenaz\w*']
   pozn: 'Tenaza (tenaille) – nízké vnější dílo ve tvaru kleští, které kryje kurtinu mezi dvěma baštami.'
+- id: rejtar
+  cs: rejtar
+  kategorie: jednotky
+  hledat: ['\brejtar\w*']
+  pozn: 'Reister, Rutter (něm. Reiter) – německý jezdec s pistolemi, od poloviny 16. století hlavní typ jízdy ve francouzských a nizozemských válkách.'
+- id: rapir
+  cs: rapír
+  kategorie: zbrane
+  hledat: ['\brapír\w*']
+  pozn: 'Rapier – dlouhý úzký bodný meč civilního šermu; Smythe ho pro boj v šiku odmítá jako příliš dlouhý.'
+- id: sosy
+  cs: šosy
+  kategorie: zbrane
+  hledat: ['\bšos\w*']
+  pozn: 'Tasses – pláty zavěšené pod kyrysem, kryjí boky a horní část stehen.'
+- id: valecna-sekera
+  cs: válečná sekera
+  kategorie: zbrane
+  hledat: ['\bválečn\w* seke\w*']
+  pozn: 'Battleaxe – sekera na krátkém ratišti, zbraň pěšáků i jezdců.'
+- id: generalporucik
+  cs: generálporučík
+  kategorie: velitele
+  hledat: ['\bgenerálporučík\w*']
+  pozn: 'Lieutenant generall – zástupce panovníka ve velení vojska (např. hrabě z Leicesteru v Nizozemí a v Tilbury 1588).'
+- id: mrtve-platy
+  cs: mrtvé platy
+  kategorie: zold
+  hledat: ['\bmrtv\w* plat\w*']
+  pozn: 'Dead payes – žold vyplácený za padlé, zběhlé nebo vymyšlené muže, který si nechávali kapitáni; Smythe v něm vidí hlavní zlořád nizozemských válek.'
+- id: kalivrnik
+  cs: kalivrník
+  kategorie: jednotky
+  hledat: ['\bkalivrní\w*']
+  pozn: 'Caliuerer – střelec s kalivrem (lehčí arkebuzou jednotné ráže).'
+- id: janicar
+  cs: janičár
+  kategorie: jednotky
+  hledat: ['\bjaničár\w*']
+  pozn: 'Ianissarie – příslušník elitní turecké pěchoty sultánovy gardy.'
+- id: brigantina
+  cs: brigantina
+  kategorie: zbrane
+  hledat: ['\bbrigantin\w*']
+  pozn: 'Brigandine – zbroj z malých železných plátků nanýtovaných zevnitř na látku nebo kůži.'
+- id: petrinal
+  cs: petrinál
+  kategorie: zbrane
+  hledat: ['\bpetrinál\w*']
+  pozn: 'Petronell – jízdní ručnice velké ráže, při výstřelu opíraná o hruď.'
+- id: svazek-sipu
+  cs: svazek šípů
+  kategorie: zbrane
+  hledat: ['\bsvaz\w* šíp\w*']
+  pozn: 'Sheafe of arrowes – svazek 24 šípů, základní zásoba anglického lučištníka.'
+- id: karabinik
+  cs: karabiník
+  kategorie: jednotky
+  hledat: ['\bkarabiní\w*']
+  pozn: 'Carabin – lehký jezdec se zkrácenou ručnicí (karabinou).'
+- id: sipka
+  cs: šipka (do kuše)
+  kategorie: zbrane
+  hledat: ['\bšipk\w*']
+  pozn: 'Quarrell – krátká střela do kuše se čtyřhranným hrotem.'
+- id: koza-noha
+  cs: kozí noha
+  kategorie: zbrane
+  hledat: ['\bkoz\w* noh\w*']
+  pozn: 'Gafle – páka k napínání kuše.'
+- id: tetiva
+  cs: tětiva
+  kategorie: zbrane
+  hledat: ['\btětiv\w*']
+  pozn: 'Bowstring – tětiva luku nebo kuše.'

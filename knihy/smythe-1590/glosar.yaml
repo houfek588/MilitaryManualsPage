@@ -1,0 +1,8 @@
+# Výjimky glosáře pro Smytha (1590) – jako u Barreta: company / band = setnina.
+hesla:
+- id: kompanie
+  vynechat: true
+- id: setnina
+  tvary: [company, companie, band, bande, bands, foote band, bandes and companies, bands and companies]
+- id: plukovnik
+  tvary: [Maestro de Campo, Maestros de Campo]

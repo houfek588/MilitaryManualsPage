@@ -1,0 +1,38 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 0
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: CERTAIN Discourses, written by Sir John Smythe, Knight
+  cs: Některé rozpravy, sepsané sirem Johnem Smythem, rytířem[^1]
+- typ: odstavec
+  de: |-
+    Concerning the formes and effects of diuers sorts of weapons, and other verie important matters Militarie, greatlie mistaken by diuers of our men of warre in these daies; and chiefly, of the Mosquet, the Caliuer and the Long-bow; As also, of the great sufficiencie, excellencie, and wonderful effects of Archers: With many notable examples and other particularities, by him presented to the Nobilitie of this Realme, & published for the benefite of this his natiue Countrie of England.
+  cs: |-
+    O podobě a účincích rozličných druhů zbraní a o jiných velmi důležitých vojenských věcech, které mnozí z našich válečníků v dnešní době velice chybně chápou; a zvláště o mušketě {Mosquet}, kalivru {Caliuer}[^2] a dlouhém luku {Long-bow}; jakož i o velké způsobilosti, výtečnosti a podivuhodných účincích lučištníků {Archers}. S mnoha pozoruhodnými příklady a jinými podrobnostmi, jím předložené šlechtě tohoto království a vydané ku prospěchu této jeho rodné země anglické.[^3]
+- typ: obrazek
+  soubor: znak-0.jpg
+  popis: |-
+    Tiskařský znak: oválný medailon v kartušovém rámu se svitky, volutami a rostlinnými úponky. Uprostřed Merkurova hůl (caduceus) se dvěma propletenými hady, po stranách dva rohy hojnosti s ovocem a listím, jejichž konce se pod holí kříží; dole se z oblaků podávají dvě ruce (stisk rukou jako znamení míru a svornosti), pod nimi iniciály „T O“. Po obvodu nápis BY WISDOME PEACE. BY PEACE PLENTY. – „Moudrostí mír, mírem hojnost.“ V horních rozích rámu dva svinuté svitky zakončené květy. Merkurova hůl tu znamená moudrost, stisk rukou mír a rohy hojnosti blahobyt. Iniciály „T O“ patří pravděpodobně londýnskému tiskaři Thomasi Orwinovi, který tento znak užíval; knihu tedy zřejmě vytiskl Orwin pro Richarda Johnese, kterého titul uvádí.
+- typ: odstavec
+  de: |-
+    AT LONDON, Printed by Richard Johnes, at the signe of the Rose and Crowne neere Holburne Bridge. 1. Maij. 1590.
+  cs: |-
+    V Londýně, vytiskl Richard Johnes ve znamení Růže a koruny nedaleko Holbornského mostu. 1. května 1590.[^4]
+poznamky:
+- n: 1
+  text: |-
+    „Certain“ je sazeno verzálkami, „Discourses, written“ velkým písmem, jméno autora kurzívou. Sir John Smythe (asi 1534–1607), anglický voják a diplomat, bratranec krále Eduarda VI. (jeho matka Dorothy Seymourová byla sestrou královny Jany Seymourové), sloužil ve Francii, v Nizozemí a v Uhrách proti Turkům a byl vyslancem Alžběty I. u Filipa II. Rukopisné přípisky na listu se nepřepisují: vpravo nahoře jméno „Richard hall“ a pod ním přeškrtnutý řádek, vlevo nahoře číslo; pod titulem je inkoustem připsáno „newly corrected and amended wth certen quotations and additions by ye author“ – „nově opraveno a rozmnoženo o některé citáty a dodatky od autora“.
+- n: 2
+  text: |-
+    Kalivr (angl. caliver, z fr. „calibre“, ráže) – lehčí arkebuza jednotné ráže (aby se v setnině mohly používat tytéž koule), střílená z ramene bez opěrné vidlice; těžší mušketa se ve Smythově době ještě opírala o vidlici. Smythe odmítá obě palné zbraně jako náhradu za dlouhý luk.
+- n: 3
+  text: |-
+    Kniha vznikla jako polemika proti „novým“ vojákům, kteří se vrátili z nizozemských válek (zejména z výpravy hraběte z Leicesteru 1585–1587), a proti jejich tvrzení, že luk je zastaralý. Byla vydána bez souhlasu úřadů a krátce po vydání ji dal lord nejvyšší pokladník Burghley zabavit; Smythe podle errat při tisku „nebyl přítomen“.
+- n: 4
+  text: |-
+    Richard Jones (Johnes, činný 1564–1613), londýnský tiskař a knihkupec, vydavatel populárních tisků a balad; téhož roku 1590 vydal i Marlowova Tamerlána. „At the signe of the Rose and Crowne“ – obchod byl označen domovním znamením Růže a koruny. Holborn Bridge byl most přes říčku Fleet na západním okraji londýnské City. „1. Maij“ je latinsky (1. května).

@@ -1,0 +1,78 @@
+id: u017v
+list: '[17] v'
+strana: verso
+sken: 35
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Faults escaped in the Printing (the Author being absent) are thus to be amended.
+  cs: Chyby, které unikly při tisku (v nepřítomnosti autora), budiž opraveny takto[^1]
+- typ: nadpis
+  uroven: 2
+  de: In the Proëme.
+  cs: V předmluvě
+- typ: seznam
+  de:
+  - Fol. 3. pag. 1. lin. 35. retained, for, attained.
+  - Fol. 6. pag. 2. lin. 3. Commendator major, for, Comendador mayor.
+  - Fol. 6. pag. 2. lin. 14. blame of writing, for, blame to writing.
+  - Fol. 6. pag. 2. lin. 16. therefore will proceed, for, therefore I will proceed.
+  - Fol. 10. pag. 1. lin. 17. the counterscarfe cutt, and opened the flankers, for, the counterscarfe cut and opened, the flankers.
+  - Fol. 10. pag. 2. lin. 34. scaritie, for, scarcitie.
+  cs:
+  - 'Fol. 3, str. 1, ř. 35: má být *attained* místo *retained*'
+  - 'Fol. 6, str. 2, ř. 3: má být *Comendador mayor* místo *Commendator major*'
+  - 'Fol. 6, str. 2, ř. 14: má být *blame to writing* místo *blame of writing*'
+  - 'Fol. 6, str. 2, ř. 16: má být *therefore I will proceed* místo *therefore will proceed*'
+  - 'Fol. 10, str. 1, ř. 17: má být *the counterscarfe cut and opened, the flankers* místo *the counterscarfe cutt, and opened the flankers*'
+  - 'Fol. 10, str. 2, ř. 34: má být *scarcitie* místo *scaritie*[^2]'
+- typ: nadpis
+  uroven: 2
+  de: In the Discourse.
+  cs: V rozpravě
+- typ: seznam
+  de:
+  - Fol. 2. pag. 1. lin. 18. Armies and Campes, formed either of, for, Armies and Campes formed, either of.
+  - Fol. 4. pag. 1. lin. 5. Besies, for, beesides.
+  - Fol. 4. pag. 1. lin. 7. preace, for, presse.
+  - Fol. 10. pag. 2. lin. 13. Sardenna, for, Sardeña.
+  - Fol. 14. pag. 1. lin. 1. Marinnan, for, Mariñan.
+  - Fol. 17. pag. 2. lin. 5. kneeling vpon their knees, for, kneeling vpon their right knees.
+  - Fol. 20. pag. 2. lin. 10. as, for, is.
+  - Fol. 24. pag. 1. lin. 12. being imployed, for, are to be imployed.
+  - Fol. 25. pag. 2. lin. 28. & 31. Achs, for, aches.
+  - Fol. 34. pag. 1. lin. 8. Sir William Olde, for, Sir William Odle.
+  - Fol. 34. pag. 2. lin. 3. forcing, for, farcing.
+  - Fol. 38. pag. 1. in margine. Harquebuziers, for, Harquebuzes.
+  - Fol. 41. pag. 1. lin. 24. Gabo Saballa, for, Gabo Sabada.
+  - Fol. 43. pag. 2. lin. 14. killed forraine Archers, for, killed with forraine Archers.
+  cs:
+  - 'Fol. 2, str. 1, ř. 18: má být *Armies and Campes formed, either of* místo *Armies and Campes, formed either of*'
+  - 'Fol. 4, str. 1, ř. 5: má být *beesides* místo *Besies*'
+  - 'Fol. 4, str. 1, ř. 7: má být *presse* místo *preace*'
+  - 'Fol. 10, str. 2, ř. 13: má být *Sardeña* místo *Sardenna*'
+  - 'Fol. 14, str. 1, ř. 1: má být *Mariñan* místo *Marinnan*'
+  - 'Fol. 17, str. 2, ř. 5: má být *kneeling vpon their right knees* (klečíce na pravém koleni) místo *kneeling vpon their knees*'
+  - 'Fol. 20, str. 2, ř. 10: má být *is* místo *as*'
+  - 'Fol. 24, str. 1, ř. 12: má být *are to be imployed* místo *being imployed*'
+  - 'Fol. 25, str. 2, ř. 28 a 31: má být *aches* místo *Achs*'
+  - 'Fol. 34, str. 1, ř. 8: má být *Sir William Odle* místo *Sir William Olde*'
+  - 'Fol. 34, str. 2, ř. 3: má být *farcing* místo *forcing*'
+  - 'Fol. 38, str. 1, na okraji: má být *Harquebuzes* (arkebuzy) místo *Harquebuziers* (arkebuzíři)'
+  - 'Fol. 41, str. 1, ř. 24: má být *Gabo Sabada* místo *Gabo Saballa*'
+  - 'Fol. 43, str. 2, ř. 14: má být *killed with forraine Archers* (zabit cizími lučištníky) místo *killed forraine Archers*'
+- typ: odstavec
+  de: |-
+    Whereas the leaues of the Proëme are not numbred with folios; pleaseth it the reader to count the leaues from the beginning thereof, to the place agreeable to the number of the Errata.
+  cs: |-
+    Protože listy předmluvy nejsou opatřeny čísly listů, račiž čtenář listy počítat od jejího začátku až k místu, které odpovídá číslu v erratech[^3].
+poznamky:
+- n: 1
+  text: |-
+    Položky errat mají tvar „X, for, Y“: X je znění, jež se dostalo do tisku, Y je správné znění (srov. Sardenna → Sardeña, Marinnan → Mariñan, Besies → beesides; na fol. 34 r stojí v tisku „Olde“, na fol. 34 v „forcing“). V překladu proto „má být Y místo X“. Opravy nejsou v přepisu stran provedeny, jsou jen zmíněny v poznámkách na příslušných stranách.
+- n: 2
+  text: 'V tomto exempláři stojí na [[u010v|listu 10 v předmluvy]], ř. 34, už správně „scarcity“ (exemplář má zřejmě arch opravený během tisku). Oprava fol. 10, str. 1, ř. 17 se týká [[u010r|listu 10 r]]; tam v exempláři stojí „cut, and opened the flankers“ a čárky upravil čtenář inkoustem.'
+- n: 3
+  text: 'Edice počítá listy předmluvy přesně takto: list [1] r je první strana předmluvy (sken 2), fol. 10 předmluvy je tedy list [10] r–v (sken 20–21).'

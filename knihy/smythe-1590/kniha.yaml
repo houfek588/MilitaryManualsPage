@@ -1,0 +1,79 @@
+id: smythe-1590
+nazev: Rozpravy o podobě a účincích rozličných zbraní
+nazev_orig: Certain Discourses … Concerning the formes and effects of diuers sorts of weapons
+podtitul: 'Certain Discourses, written by Sir John Smythe, Knight: Concerning the formes and effects of diuers sorts of weapons, and other verie important matters Militarie, greatlie mistaken by diuers of our men of warre in these daies; and chiefly, of the Mosquet, the Caliuer and the Long-bow; As also, of the great sufficiencie, excellencie, and wonderful effects of Archers: With many notable examples and other particularities, by him presented to the Nobilitie of this Realme, & published for the benefite of this his natiue Countrie of England.'
+autor: Sir John Smythe
+autor_razeni: 'Smythe, John'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 'asi 1534–1607, anglický voják a diplomat, sloužil ve Francii, Nizozemí a v Uhrách proti Turkům, vyslanec u Filipa II.'
+vydani: 'Londýn, Richard Johnes, 1. května 1590'
+rok: 1590
+katalog: 'STC (2nd ed.) 22883; Early English Books (mikrofilm)'
+rozsah: '[2], [34] stran (proeme, seznam autorů, errata), 50 listů, 4°'
+jazyk: en          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ANGLICKÝ text a tvary
+jazyk_orig: raně novověká angličtina
+popis: >-
+  Polemický spis zkušeného vojáka určený anglické šlechtě: Smythe útočí na „nové“ vojáky z nizozemských válek, kteří
+  pohrdají starou válečnou kázní, na špatné zbrojení jezdců i pěšáků, na zneužívání žoldu a proviantu, na nevhodné
+  zbraně (mušketa, kalivr) a nepochopení šikování, a hájí dlouhý luk a anglické lučištníky proti palným zbraním
+  s mnoha příklady z dějin a vlastní zkušenosti.
+prekladatel: Přepis ze skenu (OCR jen pomocně) a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Titulní list (sken 0; jeho rub, sken 1, je prázdný a vynechává se). Následuje nefoliovaná předmluva (Proeme)
+  „To the Right Honorable and most noble Lordes“ na 16 listech, které podle errat počítáme od jejího začátku:
+  list [N] r = sken 2N (sken 2–33), dále seznam použitých autorů (list [17] r, sken 34) a errata (list [17] v, sken
+  35). Vlastní rozpravy jsou foliovány 1–50: list N r = sken 2N + 34 (fol. 1 r = sken 36, fol. 50 v = sken 135);
+  poslední snímek (sken 136) je prázdný.
+zdroj_textu: 'Anglický text je přepsán podle mikrofilmu Early English Books v Internet Archive (bim_early-english-books-1641-1700_certain-discourses-c_smythe-sir-john_1590), OCR archivu sloužilo jen pomocně;'
+
+sken:
+  instituce: Early English Books / Internet Archive
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Early English Books (mikrofilm) / Internet Archive'
+  signatura: 'STC 22883 (mikrofilm Early English Books)'
+  id: bim_early-english-books-1641-1700_certain-discourses-c_smythe-sir-john_1590
+  url_dilo: https://archive.org/details/bim_early-english-books-1641-1700_certain-discourses-c_smythe-sir-john_1590
+  url_strana: https://archive.org/details/bim_early-english-books-1641-1700_certain-discourses-c_smythe-sir-john_1590/page/n{sken}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/bim_early-english-books-1641-1700_certain-discourses-c_smythe-sir-john_1590%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Volné dílo (tisk 1590); digitalizace mikrofilmu Early English Books, zpřístupněno v Internet Archive'
+  poznamka: 'Sken = číslo snímku v archivu (IIIF …%24NNN, strana prohlížeče n NNN), počítáno od 0 = titulní list. Proeme list [N] r = sken 2N, foliovaný list N r = sken 2N + 34.'
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK: originál je ANGLICKY (Londýn 1590). Pole `de` obsahuje anglický text. Sazba je antikva s kurzívou (jména,
+  cizí slova, marginálie). OCR archivu (zdroje/ocr_ia/NNNN.txt, NNNN = sken) je slabé (mikrofilm), míchá do textu
+  marginálie a komolí slova – text přepisuj ZE SKENU, OCR použij jen k orientaci. Zachovej pravopis tisku (u/v
+  a i/j podle tisku: vse, haue, iudgement; koncová -e; Mosquet, Caliuer, Harquebuz), VV/vv pro w přepiš jako w,
+  dlouhé ſ převáděj na s, zkratky rozepiš (tilda nad samohláskou → n/m: cõmaund → commaund; þe → the; & ponech).
+  Vynech živé záhlaví („Sir Iohn Smythe, Knight, / to the Nobilitie of England.“, „Certen Discourses, written / by
+  Sir Iohn Smythe, Knight.“), čísla listů, signatury (B 3) a kustody. Rukopisné přípisky čtenáře (inkoust na okraji,
+  podtržení, škrty v seznamu autorů) do `de` nepatří.
+
+  STRUKTURA: titul (sken 0), Proeme „To the Right Honorable and most noble Lordes“ (u001r–u016v, sken 2–33),
+  „Authorum nomina …“ (u017r, sken 34), errata „Faults escaped in the Printing“ (u017v, sken 35), na fol. 1 r
+  (sken 36) titul rozprav „Certen Discourses concerning the formes and effects …“ a souvislý text až do fol. 50 v
+  (sken 135) s modlitbou „Honor & gloria in excelsis …“. Rozpravy nejsou členěné na kapitoly; úroveň 1 = titul,
+  Proeme, seznam autorů, errata, titul rozprav na fol. 1 r; úroveň 2 = případné vytištěné mezititulky uvnitř textu
+  (např. „A briefe comparison betwixt …“). Jiné nadpisy NEVYMÝŠLEJ.
+
+  MARGINÁLIE (tištěné kurzivní glosy na okraji): do `de` je NEPIŠ do souvislého textu; připoj je jako poznámku
+  k místu, k němuž patří: v `cs` značka `[^n]`, v `poznamky` text „Marginálie: *anglické znění* – český překlad“.
+
+  TERMINOLOGIE (výchozí, glosář glosar/jazyky/en.yaml ji upřesní; drž se Barreta 1598, knihy/barret-1598):
+  Captaine = kapitán, Lieutenant = poručík, Ensigne / Ancient (důstojník) = praporečník, Ensigne (korouhev) = prapor,
+  Sergeant = šikovatel, Sergeant maior = nejvyšší šikovatel, Corporall = kaprál, Coronell = plukovník, Campe-maister
+  = polní maršálek (u Smytha nejvyšší úředník ležení), Generall / Lord Generall = generál, Lieutenant generall =
+  generálporučík, Prouost Marshall = profous, Muster-maister = přehlídkový komisař, Treasurer = pokladník;
+  souldier = voják, men of warre = válečníci, Pike / Pique, Piquer = píka / pikenýr, Corslet = půlzbroj, shot =
+  střelci, Harquebuz = arkebuza, Harquebuzier = arkebuzír, Caliuer = kalivr, Mosquet / Mosquettier = mušketa /
+  mušketýr, Halbard = halapartna, Bill = sudlice, Long-bow = dlouhý luk, Archer = lučištník, Launce / Launcier
+  (jezdec) = kopiník, Stradiots = stradioti, Argolettiers = argoletýři, Carabins = karabiníci, men at armes =
+  kyrysníci, light horse = lehká jízda; band / company = setnina (jako u Barreta), Regiment = pluk, troupe = oddíl,
+  squadron = šik (čtverec), battell / battaile = šik, jako část vojska hlavní voj; vaward / vantgard = předvoj,
+  rereward = zadní voj, wing = křídlo, forlorne hope = ztracený houf, file / rank = zástup / řada; Campe = ležení,
+  Sconce = šance, Trench = zákop, Rampire = val, Bulwarke = bašta; Muster = přehlídka, pay = žold, dead payes =
+  mrtvé platy (žold za neexistující muže), Prouand = proviant (naturální dávky místo žoldu); zbroj: burgonet / morion
+  = přilba, collar = nákrčník, cuirasse = kyrys, backe and breast = kyrys (prsa a záda), pouldrons = náramenice,
+  vambraces = předloketnice, gauntlets = plátové rukavice, tasses = šosy (tasety), cuisses = stehenice, greues = holenice.

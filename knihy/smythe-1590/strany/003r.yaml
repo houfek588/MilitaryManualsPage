@@ -1,0 +1,34 @@
+id: 003r
+list: '3'
+strana: recto
+sken: 40
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    their burgonets, their collars, their cuirasses, and their backs, without either pouldrons, vambraces, gauntlets, or tasses.
+  cs: |-
+    své přilby {burgonets}, nákrčníky {collars}, kyrysy {cuirasses} a zádové pláty[^1], bez náramenic {pouldrons}, předloketnic {vambraces}, plátových rukavic {gauntlets} či šosů {tasses}.
+- typ: odstavec
+  de: |-
+    Their Horsemen also, and themselues seruing on horsebacke with Launces, or any other weapon, they thinke verie well armed with some kind of headpeece, a collar, a deformed high & long bellied breast, and a backe at the proofe; but as for pouldrons, vambraces, gauntlets, tasses, cuisses, and greues, they hold all for superfluous. The imitating of which their vnsoldierlike and fond arming, cost that noble & worthie Gentleman Sir Philip Sidney his life, by not wearing his cuisses, who in the opinion of diuers Gentlemen that sawe him hurt with a Mosquet shot, if he had that day worne his cuisses, the bullet had not broken his thigh bone, by reason that the chiefe force of the bullet (before the blowe) was in a manner past. Besides that, it is a great encouragement to al forraine Nations their Enemies that are better armed, to encounter with them and their soldiers that they see so ill armed. And as their ill arming is an encouraging to the Enemie, so it is vnto them a discouragement, and a great disaduantage. For in case anie horseman or footman piquer so ill armed, should bee wounded on the thigh, or chieflie on the arme or hand, either with Launce, Pique, Sword, or any other weapon, his fighting for that day were marred; besides that, by such wounds receiued, he is put in hazard either to bee slaine or taken. And to the same effect it hath been a maxime in all ages amongst all great Capraines, and skilfull soldiers, that the well arming of horsmen and footmen is a great encouragement vnto them to fight
+  cs: |-
+    Také svou jízdu {Horsemen} i sebe samé, když slouží na koni s kopím nebo s jakoukoli jinou zbraní, pokládají za velmi dobře vyzbrojené s nějakou přilbou, nákrčníkem, znetvořeným vysokým a dlouze vybouleným náprsním plátem a zádovým plátem zkoušeným proti střele[^2]; avšak náramenice, předloketnice, plátové rukavice, šosy, stehenice {cuisses} a holenice {greues} mají vesměs za zbytečné.[^3] Napodobování tohoto jejich nevojáckého a pošetilého zbrojení stálo život onoho urozeného a ctihodného šlechtice Sira Philipa Sidneyho, protože neměl na sobě stehenice: podle mínění několika šlechticů, kteří viděli, jak byl zasažen ranou z muškety {Mosquet}, by mu kulka nebyla přerazila stehenní kost, kdyby byl toho dne stehenice měl, neboť hlavní síla kulky byla (před nárazem) už takřka vyčerpána.[^4] Kromě toho to velice povzbuzuje všechny cizí národy, jejich lépe vyzbrojené nepřátele, aby se střetli s nimi a s jejich vojáky, když je vidí tak špatně vyzbrojené. A jako jejich špatná zbroj dodává odvahu nepříteli, tak jim samým odvahu bere a je pro ně velkou nevýhodou. Neboť kdyby byl některý takto špatně vyzbrojený jezdec nebo pěší pikenýr {piquer} raněn do stehna, nebo zvláště do paže či ruky, ať kopím, píkou, mečem nebo jakoukoli jinou zbraní, byl by jeho boj pro ten den zmařen; a kromě toho mu kvůli takovým ranám hrozí, že bude zabit nebo zajat. A v témž smyslu bylo ve všech dobách zásadou (*maxime*) všech velkých vojevůdců[^5] a zkušených vojáků, že dobré vyzbrojení jezdců a pěšáků je pro ně velkým povzbuzením, aby bojovali
+poznamky:
+- n: 1
+  text: |-
+    „Cuirasses … and their backs“ – „cuirasse“ tu znamená jen náprsní plát (breast), k němuž patří zvlášť jmenovaný zádový plát (back); obojí dohromady tvoří kyrys. Smythe vypočítává lehkou zbroj pikenýra (půlzbroj): přilba, nákrčník, prsa a záda; chybějí náramenice, předloketnice, rukavice a šosy (tasses – pláty kryjící boky a horní část stehen, zavěšené pod prsním plátem).
+- n: 2
+  text: |-
+    „Long bellied breast“ – módní prodloužený náprsní plát s hrotitým vyklenutím dole (tzv. husí břicho, peascod), který Smythe pokládá za nepohodlný a nevhodný. „At the proofe“ – zbroj vyzkoušená (a označená) výstřelem z pistole či arkebuzy, tedy neprůstřelná.
+- n: 3
+  text: |-
+    Rukopisná přípiska čtenáře na pravém okraji: *Long wasted and high bellied Cuirasses or breastes are very uneasy and for many reasons and experiences very unfit both for horsemen and footmen to weare in the field* – Kyrysy čili náprsní pláty s dlouhým pasem a vysokým břichem jsou velmi nepohodlné a z mnoha důvodů a podle zkušeností velmi nevhodné, aby je jezdci i pěšáci nosili v poli.
+- n: 4
+  text: |-
+    Sir Philip Sidney (1554–1586), básník a dvořan, synovec hraběte z Leicesteru a guvernér Vlissingenu, byl v potyčce u Zutphenu 22. září 1586 (st. st.) zasažen kulkou z muškety do stehna nad kolenem a 17. října na následky rány zemřel v Arnhemu. Podle Fulka Grevilla si před bojem odložil stehenice, protože je neměl polní maršálek vojska Sir William Pelham.
+- n: 5
+  text: |-
+    „Capraines“ – tisková chyba místo „Captaines“ (errata ji neuvádějí); „great Captaines“ jsou zde velcí vojevůdci. „Maxime“ (maxim) je v tisku vysázeno kurzívou jako cizí slovo.
