@@ -1,0 +1,56 @@
+id: 087v
+list: 87 v
+strana: verso
+sken: 188
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Die ordenung vnnd der eyde der eydegenossenn vnnd der gemeinenn schweytzer, so sie zu veldt ziehenn oder jr haubtleut jnn ein veldt schickenn
+  cs: |-
+    Řád a přísaha {eyde} spříseženců {eydegenossenn} a všech Švýcarů,[^1] když táhnou do pole nebo vysílají své hejtmany {haubtleut} do pole[^2]
+- typ: odstavec
+  de: |-
+    Jtem ein haubtman muß schwernn zum erstenn, des gemeinen volcks vnnder jme nutz vnnd ere zu furternn vnnd schadenn zu wennden vnnd das volck nirgend zu verfurn, noch kein zug fur sich selbst furzunemen, onn der reth jme zu gebenn sein wissenn vnd wilenn, vnnd darinnen das best zu dhun, alles getreulich vnnd ongeuerlich.
+  cs: |-
+    Předně musí hejtman přísahat, že bude podporovat užitek a čest obecného lidu, který mu podléhá, a odvracet od něho škodu; že lid nikam nezavede a nepodnikne žádné tažení sám od sebe bez vědomí a vůle rádců, kteří jsou mu dáni,[^3] a že v tom učiní, co nejlépe dovede, vše věrně a bez lsti.[^4]
+- typ: nadpis
+  uroven: 2
+  de: Ein fenderich muß schwernn
+  cs: Praporečník {fenderich} musí přísahat
+- typ: odstavec
+  de: |-
+    Jtem das er wel mit der banner als mit dem venlenn mit trawen vnnd warheidt vmbgenn, vnnd on eins haubtmans wissenn vnnd wilnn nirgennd hinzuziehenn vnnd bey der banner als bey dem venlein zu sterbenn vnnd zu genessenn, vnnd darinne thun das best vnnd das wegst, so ver sein leib vnnd lebenn langenn mag, getreulich vnnd ongeuerlich.
+  cs: |-
+    Že bude jak s korouhví {banner}, tak s praporcem {venlenn}[^5] zacházet věrně a poctivě, že bez vědomí a vůle hejtmana nikam netáhne,[^6] že u korouhve i u praporce zemře, nebo se zachrání, a že v tom učiní, co nejlépe a nejprospěšněji dovede, pokud jen jeho tělo a život stačí, věrně a bez lsti.
+- typ: nadpis
+  uroven: 2
+  de: Also muß auch ein vnderfenerich schwern
+  cs: Stejně musí přísahat i podpraporečník {vnderfenerich}[^7]
+- typ: odstavec
+  de: |-
+    Jtem mit der banner vnnd dem venlen mit trewenn vnnd warheidt vmbzugenn, so ver sein leib vnnd lebenn langen mag, vnnd an des haubtmans vnd venderichs wissenn mit der banner vnd mit dem venlen nirgendt zu ziehenn vnd darinnen das best vnd wegst zu thun, getreulich vnnd ongeuerlich.
+  cs: |-
+    Že bude s korouhví i s praporcem zacházet věrně a poctivě, pokud jen jeho tělo a život stačí, že bez vědomí hejtmana a praporečníka s korouhví ani s praporcem nikam netáhne a že v tom učiní, co nejlépe a nejprospěšněji dovede, věrně a bez lsti.
+poznamky:
+- n: 1
+  text: |-
+    Spříseženci (Eidgenossen) – členové švýcarského spříseženectva; „gemeine Eidgenossen / Schweizer“ označuje Švýcary jako celek. Seldeneck přejímá jejich polní přísahu; Neubauer ji srovnává s basilejským originálem (Staatsarchiv Basel-Stadt, Politisches G 1,3, fol. 110–112, dále „B.“), z něhož se rukopis místy odchyluje. Podstatné rozdíly jsou uvedeny v poznámkách k 87v–91r.
+- n: 2
+  text: |-
+    V B. zní nadpis jinak a stručněji: „Dis jst der eid jn das veld“ (Toto je přísaha do pole) (Neubauer).
+- n: 3
+  text: |-
+    B. má místo toho „bez vědomí a vůle rad a ‚sta‘“ (an räten vnd hundertn) (Neubauer); „sto“ jsou patrně muži postavení u korouhve, srov. 88v.
+- n: 4
+  text: |-
+    „Getreulich vnnd ongeuerlich“ – ustálená přísežná formule „věrně a bez zlé lsti (bez úskoku)“; v celé přísaze překládáno jednotně „věrně a bez lsti“.
+- n: 5
+  text: |-
+    „Als mit dem venlenn“ je v rukopisu vepsáno nad škrtnutým „oder“; v B. praporec chybí (Neubauer). Švýcarská přísaha zná jen korouhev, rukopis ji rozšiřuje i na praporec.
+- n: 6
+  text: B. má na tomto místě navíc slib „a korouhev držet vztyčenou“ (Neubauer).
+- n: 7
+  text: Přísaha podpraporečníka v B. chybí (Neubauer).

@@ -316,7 +316,7 @@ V.obsah = () => {
     <div class="postup">${postup}</div><div class="legenda">${leg}</div>
     <p class="m"><span class="ov">✓</span> Ověřeno člověkem: <b>${E.overeno || 0}</b> z ${celk} stran (ostatní prošly jen strojovou kontrolou).</p>
     <p><a class="chip" href="#/kap/${ODD[0].id}">Začít číst</a><a class="chip" href="#/strany">Listovat po stranách</a><a class="chip" href="#/rejstrik">Věcný rejstřík</a><a class="chip" href="#/tisk">Stáhnout PDF</a></p>
-  </div><figure><a href="${skenUrl(tit)}" target="_blank" rel="noopener"><img src="${skenObr(tit, 520)}" alt="Titulní list tisku z roku ${esc(M.rok)}" loading="lazy" onerror="${zalohaOnErr}"></a><figcaption>Titulní list (${esc(M.sken.kratce || M.sken.instituce)})</figcaption></figure></div>
+  </div><figure><a href="${skenUrl(tit)}" target="_blank" rel="noopener"><img src="${skenObr(tit, 520)}" alt="${esc(M.titul_popisek || `Titulní list tisku z roku ${M.rok}`)}" loading="lazy" onerror="${zalohaOnErr}"></a><figcaption>${esc(M.titul_popisek || 'Titulní list')} (${esc(M.sken.kratce || M.sken.instituce)})</figcaption></figure></div>
   <div class="sekce-radek"><h2 class="sekce">Obsah</h2>${maVetve ? '<button type="button" class="tl" id="toc-vse" aria-pressed="false">Rozbalit vše</button>' : ''}</div>
   <div id="toc-hlavni">${vykresliStromObsahu(null)}</div>`;
 };

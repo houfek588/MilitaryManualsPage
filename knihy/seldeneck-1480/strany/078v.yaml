@@ -1,0 +1,64 @@
+id: 078v
+list: 78 v
+strana: verso
+sken: 170
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Jtem es sol auch ein jeglicher wagen habenn ein gut eimerich veßlein, das wol gepunden sey vnnd wasser halten moͤge.
+  cs: |-
+    Dále má mít každý vůz také dobrý soudek o obsahu vědra[^1], dobře stažený obručemi, aby udržel vodu.
+- typ: odstavec
+  de: |-
+    Jtem ein jegliche wagenburgk sol sechzehenn grosser venlen, die zwue farb haben, roͤt vnnd weyß, vmb der sichbarlichkeidt willenn.
+  cs: |-
+    Dále má každá vozová hradba {wagenburgk} [mít] šestnáct velkých praporců {venlen} o dvou barvách, červené a bílé, aby byly dobře vidět.[^2]
+- typ: odstavec
+  de: |-
+    Jtem darzu vier grosser venlein bedarff der wagenburgkmeister, die vier farb haben: an das einn gemalt sey haubtbuchssen, an das ander armprust, an das drit helmpartten vnnd ann das vierdt spies, damit man dem volck vnderrichtung geben moge.
+  cs: |-
+    Dále k tomu potřebuje mistr vozové hradby {wagenburgkmeister} čtyři velké praporce o čtyřech barvách: na prvním ať je namalováno hlavní dělo {haubtbuchssen}, na druhém kuše {armprust}, na třetím halapartna {helmpartten} a na čtvrtém píka {spies}, aby se tím lidu daly pokyny.[^3]
+- typ: odstavec
+  de: |-
+    Jtem mer gehordt darzu, das der wagenburgkmeister hab ein redlichen haubtman bey jme, mit dem er vber die wagenburgk vnnd der notdurfft schaffenn moge.
+  cs: |-
+    Dále k tomu patří, aby měl mistr vozové hradby u sebe řádného hejtmana {haubtman}, s nímž by mohl spravovat vozovou hradbu a obstarávat, čeho je třeba.
+- typ: odstavec
+  de: |-
+    Jtem mer muße ein wagenburgkmeister haben einen gezimertten galgen vnd denn hencker darzu; das sol man alles furn auff eim wagen mit der wagenburgk.
+  cs: |-
+    Dále musí mít mistr vozové hradby tesařsky zhotovenou šibenici a k ní kata {hencker}; to vše se má vézt na jednom voze s vozovou hradbou.
+- typ: odstavec
+  de: |-
+    Jtem es sol auch an dem galgenn hangenn ein schwerdt, ein kolb, ein strick, ein peyell vnnd einn pessem.
+  cs: |-
+    Dále má na šibenici viset meč, palcát {kolb}, provaz, sekera a metla.[^4]
+- typ: nadpis
+  uroven: 2
+  de: Nun merck die außweyssung der genanten stuck am galgenn
+  cs: Nyní pamatuj, co znamenají jmenované předměty na šibenici
+- typ: odstavec
+  de: |-
+    Jtem zum ersten, wer raubt, den sol man mit dem schwerdt richtenn.
+  cs: |-
+    Za prvé: kdo loupí, toho mají popravit mečem.
+- typ: odstavec
+  de: |-
+    Jtem wer do stildt jn dem heͤr, sol man an den galgen henckenn.
+  cs: |-
+    Dále, kdo ve vojsku krade, toho mají pověsit na šibenici.
+poznamky:
+- n: 1
+  text: |-
+    *Eimerich veßlein* – soudek o obsahu jednoho vědra (*Eimer*, dutá míra různé velikosti podle kraje).
+- n: 2
+  text: |-
+    Ve větě chybí sloveso; Neubauer doplňuje *haben*. Část *-burgk* je v rukopisu připsána dodatečně, původně stálo „každý vůz“ (Neubauer). Podle 86v–87r nesly korouhve různých barev jednotlivé řady vozů, aby se podle nich řídily.
+- n: 3
+  text: |-
+    Čtyři znakové praporce zřejmě označovaly shromaždiště čtyř druhů bojovníků (střelci z děl, kušiníci, halapartníci a pikenýři), k nimž se měl lid podle obrazu na praporci řadit. Slovo *darzu* je v rukopisu připsáno na okraji.
+- n: 4
+  text: |-
+    Následující odstavce (78v–79r) vykládají, co který předmět znamená: meč za loupež, provaz za krádež, sekera za vzpouru, metla a palcát za šíření lživých zpráv.

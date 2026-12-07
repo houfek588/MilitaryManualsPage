@@ -1,0 +1,45 @@
+id: 088r
+list: 88 r
+strana: recto
+sken: 189
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Die zu der banner vnnd venlein gebenn sein, mussen alle schwern
+  cs: |-
+    Ti, kdo jsou přiděleni ke korouhvi {banner} a praporci {venlein}, musí všichni přísahat[^1]
+- typ: odstavec
+  de: |-
+    Jtem das sie beyde, banner vnnd venlen, geleitten vnnd auch des achte habenn woln, ob ein venderich kranck wurd oder sunst nicht dhun mocht oder schadenn neme, das sie dann zu der banner oder venlein greiffenn vnnd das auffrecht hebenn woln, auch je einer dem andern das bietten, vnnd dabey sterben vnnd genessenn, alles getreulich vnnd vngeuerlich.
+  cs: |-
+    Že budou obojí, korouhev i praporec, doprovázet a dávat na ně pozor; kdyby praporečník {venderich} onemocněl nebo jinak nemohl [službu] konat nebo utrpěl újmu,[^2] že se pak chopí korouhve nebo praporce a budou je držet vztyčené, že si je také budou jeden druhému podávat a že u nich zemřou, nebo se zachrání, vše věrně a bez lsti.
+- typ: nadpis
+  uroven: 2
+  de: Der schutzenn haubtmann muß also schwernn
+  cs: Hejtman {haubtmann} střelců {schutzenn} musí přísahat takto[^3]
+- typ: odstavec
+  de: |-
+    Jtem das er des gemeinen volcks nutz vnnd ere furternn vnnd jrn schadenn warnnen vnd wendenn wol, vnnd darin das best zu thun vnnd die schutzenn vnnder jme nit zu verfurnn vnnd mit jn kein sunderlichen zugk furzunemen, noch zu dhun, on eins haubtmans wissenn vnnd wilnn, alles getreulich vnnd ongeuerlich.
+  cs: |-
+    Že bude podporovat užitek a čest obecného lidu, před jeho škodou varovat a odvracet ji a činit v tom, co nejlépe dovede; že střelce, kteří mu podléhají, nezavede a bez vědomí a vůle hejtmana s nimi nepodnikne ani neučiní žádné zvláštní tažení, vše věrně a bez lsti.
+- typ: nadpis
+  uroven: 2
+  de: Desgleichenn mussen alle andere, die beuel habenn, auch schwernn
+  cs: Stejně tak musí přísahat i všichni ostatní, kdo mají nějaké velení
+- typ: odstavec
+  de: |-
+    Jtem der schutzenn venderich schwerdt gleich als der recht venderich vnnd sovil mer, das er dem schutzennhawbtmann
+  cs: |-
+    Praporečník střelců přísahá stejně jako vlastní praporečník, a navíc to, že bude hejtmanovi střelců
+poznamky:
+- n: 1
+  text: |-
+    B. mluví určitěji o „čtyřech, kteří jsou dáni ke korouhvi“ a kteří přísahají, že u ní zůstanou a budou na ni dbát (Neubauer).
+- n: 2
+  text: |-
+    B. místo „nemohl konat nebo utrpěl újmu“ uvádí, že praporečník „nic nezmohl nebo zahynul“ (Neubauer).
+- n: 3
+  text: |-
+    Přísaha hejtmana střelců, „ostatních s velením“ a praporečníka střelců (až po 88v nahoře) v B. chybí; je to tedy rozšíření švýcarské předlohy (Neubauer).

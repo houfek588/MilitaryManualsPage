@@ -1,0 +1,59 @@
+id: 078r
+list: 78 r
+strana: recto
+sken: 169
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Philips von Seldenneck etc. verzaychenus der ordenung
+  cs: Philipp ze Seldenecku atd. – sepsání řádu[^1]
+- typ: odstavec
+  de: |-
+    Jtem zu mercken notdurfft, ordenung vnnd geschick der wagenburck jn ein feldt zu denn veinden vnnd vonn denn veindenn.
+  cs: |-
+    Je třeba poznamenat, čeho je zapotřebí a jaký je řád a uspořádání vozové hradby {wagenburck} v poli, když se táhne k nepřátelům i od nepřátel.
+- typ: nadpis
+  uroven: 2
+  de: Zum erstenn
+  cs: Za prvé
+- typ: odstavec
+  de: |-
+    Jtem einen gutten wagenburckmeister, dem man getrawenn muge vnnd der wiß, jme anfangk vnnd alle zugehorung zu gebenn vnd das zu sagen vnnd wyß auch anthwort vmb die frage der wagenburgk, was die wagenburgk jnnenhalt, entscheidt zu geben.
+  cs: |-
+    [Je třeba mít] dobrého mistra vozové hradby {wagenburckmeister}, jemuž lze důvěřovat a který ví, jak hradbu založit a opatřit vším, co k ní patří, a umí to vyložit; a který také umí odpovídat na otázky o vozové hradbě a rozhodnout, co všechno vozová hradba obnáší.
+- typ: nadpis
+  uroven: 2
+  de: Wie die reißwegen geschickt solnn sein
+  cs: Jak mají být vypraveny válečné vozy {reißwegen}[^2]
+- typ: odstavec
+  de: |-
+    Jtem ein jeglicher reißwagen zu der wagenburgk geschickt mit ketten.
+  cs: |-
+    Každý válečný vůz [má být] k vozové hradbě vypraven s řetězy.[^3]
+- typ: odstavec
+  de: |-
+    Jtem zu jeglichem reißwagenn gehorn drey redlich knecht, - zuvorderst, das der ein kun wol farenn, vnnd die zwenn soln wol gerust sein mit jrnn wern vnnd mit jrn darschenn vff denn seitten -, die alwegenn vff denn wagenn warten vnnd helffenn futternn.
+  cs: |-
+    Dále ke každému válečnému vozu patří tři řádní pacholci {knecht} – především jeden, který umí vůz dobře řídit, a dva dobře vystrojení svými zbraněmi a tarčemi[^4] po stranách –, kteří mají být stále u vozu a pomáhat krmit [koně].
+- typ: odstavec
+  de: |-
+    Jtem ein jeglicher wagenn sol habenn zwue schauffeln vnnd zwue hawenn vnnd zwen hacken oder pickelnn vnnd zwey multerlein vnnd etlich vberich seyle, auch ein oder zwenn vberig settel, die zugericht sein mit gurtten vnnd stegeroff.
+  cs: |-
+    Dále má mít každý vůz dvě lopaty, dvě motyky, dva krumpáče neboli špičáky, dvoje malé necky[^5] a několik provazů navíc, také jedno nebo dvě náhradní sedla vystrojená podbřišníky a třmeny.
+poznamky:
+- n: 1
+  text: |-
+    Nadpis (v rukopisu dva řádky: *Philips von Seldenneck etc.* / *verzaychenus der ordenung*) dopsal jiný písař (Neubauer). *Verzaychenus* = sepsání, soupis – zde soupis řádu vozové hradby, kterým válečná kniha začíná. Philipp von Seldeneck (v rukopisu *Seldenneck*), franský šlechtic, je doložen 1460–1532.
+- n: 2
+  text: |-
+    *Reißwagen* – vůz pro válečnou výpravu (*Reise*); u Seldenecka běžný vůz, z nichž se skládá vozová hradba.
+- n: 3
+  text: Řetězy se vozy ve vozové hradbě spojovaly navzájem, aby nepřítel nemohl hradbu roztrhnout.
+- n: 4
+  text: |-
+    *Darschen* (Tartschen) – tarče, štíty, jimiž se na vozech kryli obránci.
+- n: 5
+  text: |-
+    *Multerlein* – malá dřevěná korýtka či necky (Mulde, Multer); k čemu sloužila, text neuvádí.

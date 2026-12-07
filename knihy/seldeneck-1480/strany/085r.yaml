@@ -1,0 +1,46 @@
+id: 085r
+list: 85 r
+strana: recto
+sken: 183
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sicher darin habenn. Es sol auch die wagenburgk mit dreyenn pletzenn stenn vnnd gen gegenn denn veinden.
+  cs: |-
+    bezpečnější. Vozová hradba {wagenburgk} má také stát a postupovat proti nepřátelům se třemi prostranstvími.[^1]
+- typ: odstavec
+  de: |-
+    Jtem auch sol der wagenburgkmeister schickenn, das die eussernn zeil mit denn puchssenwegen vnnd -karnn alweg vnderfarn werden, zwuschn funff wegen ein, so mon anders die gehabenn mag.
+  cs: |-
+    Dále má mistr vozové hradby {wagenburgkmeister} zařídit, aby byly vnější řady {zeil} vždy proloženy dělovými vozy a kárami, mezi každými pěti vozy jeden, pokud je ovšem lze mít.
+- typ: nadpis
+  uroven: 2
+  de: Nun merck, wie man ein wagenburgk schickenn sol, eilns vnnd balt zu schlagenn
+  cs: Nyní pamatuj, jak uspořádat vozovou hradbu, aby se dala spěšně a rychle postavit
+- typ: odstavec
+  de: |-
+    Jtem so sie vber lanndt get, so nem der wagenburgkmeister vonn denn jndern zeiln allein ein theil wegenn vnnd theil sie an die eussern zeil zu denn vier orten hindenn vnnd vornn. Vnnd so die wagenburgk genn wurdt, so schleus mit dennselbenn orternn die wagenburgk zu; so mag man darinnen das volck schickenn.
+  cs: |-
+    Když táhne krajem, ať mistr vozové hradby vezme z vnitřních řad jen část vozů a rozdělí je k vnějším řadám ke čtyřem rohům vzadu a vpředu. A když vozová hradba pojede, uzavři ji těmito rohovými vozy[^2]; pak lze uvnitř šikovat lid.
+- typ: nadpis
+  uroven: 2
+  de: Wie man die wagenburgk legenn sol, so man darin sturms wartten wil
+  cs: Jak rozložit vozovou hradbu, chce-li se v ní očekávat útok {sturms}
+- typ: odstavec
+  de: |-
+    Jtem der wagenburgkmeister sol die wagenburgk schickenn vnnd legenn mit acht oder zehenn zeilnn, oder so viel mann notdurfftig jst zu dem zeug, vnnd sol die wagenburgk legenn jn die vierrung, das sie gleich lieg nach der leng vnnd nach der preidt. Der wagenburgkmeister sol auch die eussernn zwue zeil
+  cs: |-
+    Mistr vozové hradby má vozovou hradbu uspořádat a rozložit v osmi nebo deseti řadách, nebo v tolika, kolik je jich pro vojsko[^3] zapotřebí, a má ji rozložit do čtverce, aby ležela stejně na délku i na šířku. Mistr vozové hradby má také dvě vnější řady
+poznamky:
+- n: 1
+  text: |-
+    *Mit dreyenn pletzenn* – smysl nejistý; snad tři volná prostranství mezi řadami vozů, v nichž se může šikovat lid (srov. *platz* v 82r a 83r).
+- n: 2
+  text: |-
+    *Orter* – rohové vozy, tj. vozy rozdělené ke čtyřem rohům.
+- n: 3
+  text: |-
+    *Zeug* – zde zřejmě celé vojsko i s vozy a výstrojí (srov. *reissiger zeug* = jízda).

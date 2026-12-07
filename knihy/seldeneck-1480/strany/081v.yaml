@@ -1,0 +1,54 @@
+id: 081v
+list: 81 v
+strana: verso
+sken: 176
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Der wagenburgkmeister sol erkennenn, was zu der wagenburck vnnd dem leger gehore
+  cs: Mistr vozové hradby {wagenburgkmeister} má rozpoznat, co patří k vozové hradbě {wagenburck} a k ležení {leger}
+- typ: odstavec
+  de: |-
+    Jtem holtz, wasser vnnd futterung zu finden stet der wagenburgk vnnd dem volck darinne zu; darnach sol der wagenburgkmeister die wagenburgk legenn, vnnd ob es sein not jst, alle nacht darumb furschlagen.
+  cs: |-
+    K vozové hradbě a lidu v ní patří, aby se našlo dříví, voda a píce {futterung}; podle toho má mistr vozové hradby vozovou hradbu rozložit, a je-li toho třeba, každou noc ji kolem dokola zahradit.[^1]
+- typ: odstavec
+  de: |-
+    Jtem der wagenburgkmeister sol selber alle leger, darzu die weg, auch berg vnnd dhalle, bey tag vnnd nacht suchenn vnnd niemant anders dann jme selbst darumb getrawenn.
+  cs: |-
+    Dále má mistr vozové hradby sám ve dne i v noci vyhledávat všechna ležení, k tomu cesty, také hory i údolí, a v tom nevěřit nikomu jinému než sám sobě.
+- typ: nadpis
+  uroven: 2
+  de: So mann ein wagenburgk zu machn anhebenn vnnd orden wil
+  cs: Když se má vozová hradba začít stavět a uspořádat
+- typ: odstavec
+  de: |-
+    Jtem so sol der wagenburgkmeister das volck vberschlahenn zu roß vnnd zu fuß vnnd darauff, wie viel er wagenn haben sol; darzu sein sum machen vnnd anschlahen, wes man dessenn notdurfftig jst vnnd am veldt darzu habenn muß.
+  cs: |-
+    Tu má mistr vozové hradby odhadnout lid na koni i pěší a podle toho, kolik má mít vozů; k tomu má udělat svůj součet a rozpočet, čeho je k tomu zapotřebí a co se musí mít v poli.
+- typ: odstavec
+  de: |-
+    Jtem so der wagenburgkmeister die wegenn zelt vnnd ein theillung damit macht nach vielle des volcks zu roß vnnd zu fuß, wie es darzu notturfftig jst,
+  cs: |-
+    Dále, když mistr vozové hradby vozy počítá a rozděluje je podle množství lidu na koni a pěšky, jak je k tomu třeba,
+- typ: odstavec
+  de: |-
+    jtem so mussenn zwolfftausendt fußknecht angeuerlich sechsthalbhundert wegen habenn.
+  cs: |-
+    pak musí 12 000 pěších pacholků {fußknecht}[^2] mít přibližně 550 vozů.
+- typ: odstavec
+  de: |-
+    Jtem zu dreytausendt pferdenn muß man haben drewhundert wagen.
+  cs: |-
+    Dále na 3000 koní {pferdenn}[^3] je třeba mít 300 vozů.
+poznamky:
+- n: 1
+  text: |-
+    *Furschlagen* – význam nejistý; snad „zahradit, zatarasit“ (srov. *Vorschlag* = závora, přehrada), nebo „kolem obejít a prověřit“.
+- n: 2
+  text: |-
+    Rukopis má *zwolffhundert* (1200); Neubauer opravuje na 12 000. S 1200 muži by na vůz připadli jen dva, ačkoli 80v počítá s 10–20 muži na vůz; 12 000 pěších a 3000 jezdců na 850 vozů (82r) dává asi 17–18 mužů na vůz, jak bývá i v jiných řádech vozových hradeb (Neubauer).
+- n: 3
+  text: Koňmi se rozumějí jezdci (Neubauer); 550 + 300 = 850 vozů, jak uvádí 82r.

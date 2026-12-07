@@ -1,0 +1,37 @@
+id: 111v
+list: 111 v
+strana: verso
+sken: 236
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: '[Ordnung für große Heere und Schlachten]'
+  cs: |-
+    [Řád pro velká vojska a bitvy][^1]
+- typ: odstavec
+  de: |-
+    Nun will jch dich aber eins berichten: mancherley veltbestellung vnd schicklichheytt, so jn meynen zeytten zu Behem, zu Bolann vnd Breussenn vnd zuletst jn Osterreych gebraucht jst worden; aber jn diser landartt jst es nie gebraucht worden, auch jn funffzig joren jn den landen, so jch dir obenn genant habe, nit gebraucht oder geupt jst worden.
+  cs: |-
+    Nyní tě však poučím ještě o jedné věci: o rozličných polních zřízeních a postupech, jichž se za mých časů užívalo v Čechách, v Polsku a v Prusích a naposledy v Rakousích;[^2] v této krajině se jich však nikdy neužívalo a ani v zemích, které jsem ti výše jmenoval, se jich už padesát let neužívalo ani necvičilo.
+- typ: odstavec
+  de: |-
+    Vnd hab auch dofur, das jcz wenig oder gar keiner leb, der bey solchenn ordenungen gewest sey vnd die gesehenn hab. Jch bin auch nit dobeygewest vnd habs auch nit gesehenn, aber von den alten bey mein zeytten gar vill dovonn hornn reden. Dorumb will jch dir jglichs nennen, wie sein nam jst, vnd vrsach sagen, vorumb es also heyst; ob es jmer dorzu keme, das du solch bestellung also mochst thonn oder lossenn, oder doraus zu nemen, was dich gut dunckt. Aber jch han von den alten gehort, das gar vill schlagenn durch dise ordenung vnd geschick sein gewonnen worden vnd dunckt mich auch alles vnd jglichs gutt sein, alß du vernemen wurst. Vnd ob man die stuck nit alle braucht, so jst jglichs fur sich selbst gut. Aber es mussen allemal vill leut sein, domit man es handel vnd bestell, vnd zu eim versprochenn grossenn streytt wer es außerwelt; vnd ob du solchs nimermeher brauchst, so jst es dir doch dorzu gutt: wo man von solchen dingen rett, so weystu auch von disem gebrauch vnnd handelung etwas zu reden, das nit vill leutt wissenn oder dovonn gehort habenn. So went man, du seyst weyser vnd geupter dan du bist.
+  cs: |-
+    A myslím také, že dnes žije málokdo, nebo dokonce nikdo, kdo by byl při takových šicích {ordenungen} a viděl je. Ani já jsem při tom nebyl a neviděl jsem to, ale za svých časů jsem o tom od starých slyšel mnoho vyprávět. Proto ti každou věc pojmenuji, jak se jmenuje, a řeknu ti důvod, proč se tak jmenuje – kdyby snad někdy došlo k tomu, že bys takové zřízení mohl takto provést nebo nechat být, anebo si z něho vzít, co se ti zdá dobré. Slyšel jsem však od starých, že díky těmto šikům a sestavám bylo vyhráno velmi mnoho bitev, a také mi připadá všechno i každá jednotlivost dobrá, jak uslyšíš. A i když se neužívají všechny ty kusy, je každý sám o sobě dobrý. Vždycky však musí být mnoho lidí, aby se to dalo provést a zřídit, a pro velkou smluvenou bitvu[^3] by to bylo výborné. A i kdybys to nikdy nepoužil, přece ti to k něčemu bude: kde se o takových věcech mluví, budeš i ty umět o tomto obyčeji a postupu něco říci, co málokdo ví nebo o tom slyšel. Tak tě budou mít za moudřejšího a zběhlejšího, než jsi.
+- typ: odstavec
+  de: |-
+    Jtem zum ersten so jst, wo vill leut vnd groß hauffen seindt, das best zum ernst vnd zum schlagenn, das man vill hauffenn vnd vill treffens gegen den feinden mach; doch mit solcher ordenung, do es
+  cs: |-
+    Za prvé: kde je mnoho lidí a velké houfy {hauffen}, je pro vážný boj a bitvu nejlepší vytvořit mnoho houfů a vést proti nepřátelům mnoho střetnutí {treffens}, avšak s takovým uspořádáním, aby to
+poznamky:
+- n: 1
+  text: |-
+    Nadpis doplněn podle členění K. Neubauera; rukopis nadpis nemá. Sedmá, poslední část válečné knihy začíná bez nadpisu a navazuje na předchozí text.
+- n: 2
+  text: |-
+    „Zu Behem, zu Bolann vnd Breussenn vnd zuletst jn Osterreych“ – Čechy, Polsko, Prusy (země Řádu německých rytířů) a Rakousy. Autor odkazuje na středoevropskou válečnou praxi 15. století, v níž hrála hlavní roli husitská tradice vozových hradeb a pevně řízených šiků; sám ji podle svých slov znal jen z vyprávění starých. Sestavy, které dále popisuje, jsou ovšem sestavy jízdních houfů, vozová hradba se v této části nezmiňuje.
+- n: 3
+  text: |-
+    „Versprochenn grossenn streytt“ – bitva, jejíž místo a čas byly předem smluveny.

@@ -135,6 +135,12 @@ dialog Londoña a Vargase o úřadu nejvyššího šikovatele; tištěné margin
 list N r = sken N + 2, N v = sken N + 3) a `londono-1589` (Sancho de Londoño, Discurso sobre la forma de reduzir la
 disciplina militar, psáno 1568 – **španělský originál**, `jazyk: es`; přívazek téhož svazku s vlastní foliací, list
 N r = sken N + 44, N v = sken N + 45). Obě knihy sdílejí sken BNE R/8454 (CC BY 4.0) a mají náhledy z PDF v `obrazky/`.
+Kniha `seldeneck-1480` (Philipp von Seldeneck, Kriegsbuch – **německý rukopis** konce 15. stol., BLB Karlsruhe,
+Cod. Durlach 18, fol. 78r–116r, foliováno; řády vozové hradby, přísahy, řád pěchoty, polní zřízení jízdy) se
+nepřepisuje z rukopisu, ale z **kritické edice K. Neubauera** (Diss. Heidelberg 1963, digitalizace UB Bielefeld;
+snímky stran v `raw/seldeneck-neubauer/`, mimo git) a ověřuje se proti rukopisu; sken BLB přes IIIF (Public Domain),
+ID snímku = 2055175 + sken, prázdné listy 96v–100v se vynechávají; kresby šiků jako výřezy `obrazec-<sken>.jpg`.
+Volitelné pole `titul_popisek` v `kniha.yaml` nahrazuje popisek „Titulní list“ u úvodního obrázku (rukopis bez titulu).
 
 ## Web
 - čtení po **kapitolách** (`#/kap/<id>`) i po **stranách tisku** (`#/strana/018r`), šipky ← → listují,

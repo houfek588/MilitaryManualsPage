@@ -1,0 +1,51 @@
+id: 091v
+list: 91 v
+strana: verso
+sken: 196
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Dis hernoch geschribenn jst der gemaynn ayd, so die fursten, herrenn oder stett von jrn knechten, die sie bestellenn vnd schicken, lossenn schwern.
+  cs: |-
+    Toto níže psané je obecná přísaha {ayd}, kterou knížata, páni nebo města dávají skládat svým pacholkům {knechten}, které najímají a vysílají.[^1]
+- typ: nadpis
+  uroven: 2
+  de: Zum ersten, die rottmeynster vnd fenderich sollenn also schwern
+  cs: |-
+    Nejprve mají rotmistři {rottmeynster} a praporečníci {fenderich} přísahat takto
+- typ: odstavec
+  de: |-
+    Ob sich vnder den knechten enig vfflauff oder anderß begebe, das einem hauptman zu stroffen geburn wurd, das dan die rottmeinster alle mit jren leyben vnd vermogenn zu jrm hauptman mit namen N seczenn, so lang bis solch sachenn wider gestilt vnd gestrofft werden, wie sich geburt, oder wie das der genant hauptman begert.
+  cs: |-
+    Kdyby mezi pacholky došlo k nějakému srocení nebo k něčemu jinému, co by příslušelo trestat hejtmanovi {hauptman}, že se pak všichni rotmistři svými životy i jměním postaví za svého hejtmana jménem N.,[^2] dokud takové věci nebudou opět utišeny a potrestány, jak se sluší, nebo jak si to řečený hejtman bude přát.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Desgleychenn sollen dieselbenn rottmeyster auch gelobenn vnd schwern also
+  cs: Rovněž mají titíž rotmistři také slíbit a přísahat takto
+- typ: odstavec
+  de: |-
+    Dem benamtenn jrm hauptman anstat vnd vonwegen meins gnedigen herrenn etc. getrew, holt vnd gehorsam zu sein vnd zu thun alles das, so sich im feld vnd sunst von desselben meins gnedigen herrenn wegen begebenn wurd, vnd wie sie von jrem hauptman vorgenant zu jder zeytt beschayden werden.
+  cs: |-
+    Že budou svému jmenovanému hejtmanovi na místě a jménem mého milostivého pána atd.[^3] věrní, oddaní a poslušní a že učiní vše, co se v poli i jinak naskytne z rozkazu téhož mého milostivého pána, a jak jim jejich řečený hejtman kdykoli nařídí.
+- typ: nadpis
+  uroven: 2
+  de: So sollenn die knecht gemeynlich gelobenn vnd schwernn
+  cs: Pacholci pak mají všichni společně slíbit a přísahat
+- typ: odstavec
+  de: |-
+    Dem vorgenantenn jrem obersten hauptman zum fordersten, vnd dornoch auch jren rottmeynsternn, getrew, gehorsam vnd willig zu sein, zu thun alles, das sich von meyns gnedigen herrenn wegen im feld vnd sunst zu thun begeben vnd geburn wurd, vnd wie vnd was sie von jrm
+  cs: |-
+    Že budou předně svému řečenému nejvyššímu hejtmanovi a potom i svým rotmistrům věrní, poslušní a ochotní a učiní vše, co se z rozkazu mého milostivého pána v poli i jinak naskytne a bude příslušet učinit, a jak a co jim jejich
+poznamky:
+- n: 1
+  text: |-
+    Začátek nové části – přísahy najatých válečných pacholků. Na rozdíl od švýcarské přísahy jde o formulář (místo jména hejtmana „N.“), který skládali pacholci najímaní knížaty, pány nebo městy. Slovo „von“ v nadpisu v rukopisu chybí, doplnil je Neubauer.
+- n: 2
+  text: „N.“ – místo pro jméno hejtmana, které se do formuláře doplňovalo.
+- n: 3
+  text: |-
+    „Můj milostivý pán“ – pán, v jehož jménu se pacholci najímají; formulář mluví z pohledu jeho úředníka. Podle zmínky o katovi z Badenu a o „zemi mého milostivého pána“ (93r) jde patrně o markraběte bádenského.

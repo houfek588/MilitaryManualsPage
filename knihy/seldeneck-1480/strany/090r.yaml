@@ -1,0 +1,48 @@
+id: 090r
+list: 90 r
+strana: recto
+sken: 193
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sonnder verhutten vnnd so lang beitten, bis das volck furauß oder hindurch gezogen jst, damit die nachhut vnnd die speis nit gehindert werdt.
+  cs: |-
+    nýbrž tomu bránit[^1] a čekat tak dlouho, dokud lid neprotáhne napřed nebo skrz, aby nebyl zdržen zadní voj {nachhut} a zásobování.[^2]
+- typ: odstavec
+  de: |-
+    Jtem es sol auch niemants spilnn keinerley spil, wie das genendt oder geheissenn jst, gantz keins außgenomen, noch hindangesetzt, on eins haubtmans wiln vnnd erlaubenn.
+  cs: |-
+    Dále nesmí nikdo hrát žádnou hru, ať se jmenuje či nazývá jakkoli, žádnou nevyjímaje ani nevynechávaje, bez vůle a svolení hejtmana {haubtmans}.
+- typ: odstavec
+  de: |-
+    Jtem sie redenn auch ein solche redt darzu also: dann vonn spil vil vnfreuntschafft vnnd auffrur entstenn mag.
+  cs: |-
+    Dále k tomu také říkají toto: ze hry totiž může vzejít mnoho nepřátelství a nepokojů.
+- typ: odstavec
+  de: Jtem es sol auch niemant kein bossenn schwur dhun.
+  cs: Dále nesmí nikdo pronést žádnou zlou kletbu.
+- typ: odstavec
+  de: |-
+    Jtem es sol auch meniglich jn der veindt lannd jm veldt sein harnisch anhaben vnnd sein were bey jme tragen, tags vnnd nachts, er gen zu kirchenn oder zu stroß.
+  cs: |-
+    Dále má každý v nepřátelské zemi v poli mít na sobě svou zbroj {harnisch} a nosit u sebe svou zbraň, ve dne i v noci, ať jde do kostela, nebo na cestu.[^3]
+- typ: odstavec
+  de: |-
+    Jtem es sol auch niemant aus dem veldt oder sunst vonn der banner oder von dem venlenn ziehenn on eines haubtmans wissenn vnnd erlaubenn, weder hinaus oder erheim, welcher aber das thet, der hat sein solte, so er denn zug verdint hat, verlornn.
+  cs: |-
+    Dále nesmí nikdo odtáhnout z pole ani jinak od korouhve {banner} nebo od praporce {venlenn} bez vědomí a svolení hejtmana, ani ven, ani domů;[^4] kdo by to však učinil, ten ztratil svůj žold {solte}, který si za tažení zasloužil.
+poznamky:
+- n: 1
+  text: |-
+    „Verhutten“ = zabránit, předejít. B. má na tomto místě „in den vorhüten“: zakládat oheň se nemá v předvoji, nýbrž se má počkat, až lid protáhne (Neubauer). Rukopis tedy patrně předlohu přečetl jinak.
+- n: 2
+  text: |-
+    B. má „an der spis“ – aby zadní voj nebyl zdržen v zásobování (Neubauer).
+- n: 3
+  text: 'B. navíc: ať jde do kostela, „do rady“ nebo na cestu (Neubauer).'
+- n: 4
+  text: |-
+    „Weder“ je Neubauerova oprava, rukopis má „welcher“; srov. B. „weder vsher oder heim“. Zmínka o praporci v B. chybí (Neubauer).

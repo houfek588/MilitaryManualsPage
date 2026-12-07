@@ -1,0 +1,64 @@
+id: 087r
+list: 87 r
+strana: recto
+sken: 187
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    rechtenn hanndt ein farbe. Desgleichenn mach vff der linckenn seitten jm abbruch auch ein farb vnnd auff der lincken seitten zwuschenn denn zeilnn auch vier banner, die weyß sein, vnnd fornen jm abbruch vier banner auch mit einer farb.
+  cs: |-
+    pravé ruce jednu barvu. Stejně tak udělej na levé straně v místě rozdělení[^1] také jednu barvu a na levé straně mezi řadami {zeilnn} také čtyři korouhve {banner}, které jsou bílé, a vpředu v místě rozdělení čtyři korouhve rovněž jedné barvy.
+- typ: odstavec
+  de: |-
+    Also hastu die ordenung eigentlich, wie vnd was auß notdurfft zu einer wagenburgk gehordt.
+  cs: |-
+    Tak máš přesně [popsán] řád, jak a co nezbytně patří k vozové hradbě {wagenburgk}.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Jtem wie du mit wenig wegen ein wagenburck machen solt, dich mit grosserm dornoch habst zu richten
+  cs: |-
+    Dále, jak máš z malého počtu vozů udělat vozovou hradbu, aby ses podle toho mohl řídit [i] u větší[^2]
+- typ: odstavec
+  de: |-
+    Jtem wen einer iij hundertt wagen hott, vnd wil die zu einer wagenburck machen, so sol er machen:
+  cs: |-
+    Dále má-li někdo 300 vozů a chce z nich udělat vozovou hradbu, má udělat:[^3]
+- typ: odstavec
+  de: |-
+    jtem xlv wagen zu der ersten zeil, jtem xxv wagen zu der ander zeil, jtem xv wagen zu der dritten zeil, jtem xv wagen zu der vierden zeil, jtem xxv wagen zu der funfften zeil, jtem xlv wagen aber zu der ewssern zeil.
+  cs: |-
+    45 vozů do první řady, 25 vozů do druhé řady, 15 vozů do třetí řady, 15 vozů do čtvrté řady, 25 vozů do páté řady a opět 45 vozů do krajní řady.
+- typ: odstavec
+  de: |-
+    Jtem dornoch sol er machen zwen schliesflugel, der jeglicher flugel einer sol haben jtem xv oder xiiij wagen.
+  cs: |-
+    Potom má udělat dvě uzavírací křídla {schliesflugel}, z nichž každé křídlo má mít 15 nebo 14 vozů.
+- typ: odstavec
+  de: |-
+    Er sol auch zwen lang rennflugel, der jeglicher einer sol haben, wie hernoch volgt, jtem xxxxx oder ein wenig minder wagen.
+  cs: |-
+    Má také [udělat][^4] dvě dlouhá předvojová křídla {rennflugel}, z nichž každé má mít, jak dále následuje, 50 nebo o něco méně vozů.
+- typ: odstavec
+  de: |-
+    Jtem dieselben sollen, vff jeglicher seitten einer, am allerawssersten sein, vnd wo das nod thutt, so sollen die furschlagen vnd zustattenkumen.
+  cs: |-
+    Ta mají stát po jednom na každé straně, úplně na samém kraji, a bude-li toho třeba, mají se vysunout vpřed a přispět na pomoc.
+- typ: odstavec
+  de: Das alles kan ein verstendiger, geubter hawptman wol bessern.
+  cs: To všechno může rozumný a zkušený hejtman {hawptman} ještě zlepšit.
+poznamky:
+- n: 1
+  text: |-
+    „Jm abbruch“ – v místě, kde se řady vozů dělí. Neubauer místo vykládá takto: z 8 řad se udělá 16 tím, že se každá řada rozpůlí (viz 86v). Přední vozy dostanou po čtyřech korouhvích (vpravo červené, vlevo bílé) a stejně tak první vozy v místě rozdělení (vpravo žluté, vlevo jiné barvy); vnější krajní vozy vpravo i vlevo označí v témže místě „barva“. Po rozdělení stojí všech 16 korouhví vpředu v jedné linii mezi oběma „barvami“.
+- n: 2
+  text: |-
+    V rukopisu je to běžný odstavec začínající „Jtem“; Neubauer ho sází jako nadpis a začíná jím druhý, kratší řád vozové hradby (pro 300 vozů). Předchozí věta uzavírá první řád.
+- n: 3
+  text: |-
+    Římské číslice rukopisu (iij hundertt, xlv, xxv …) jsou převedeny na arabské. Součet sedí: 6 řad (45 + 25 + 15 + 15 + 25 + 45) = 170 vozů, 2 uzavírací křídla po 15 = 30 vozů, 2 předvojová křídla po 50 = 100 vozů, celkem 300 vozů.
+- n: 4
+  text: Sloveso v rukopisu chybí, doplněno podle Neubauera („machen“).

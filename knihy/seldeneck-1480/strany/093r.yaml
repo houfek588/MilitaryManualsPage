@@ -1,0 +1,43 @@
+id: 093r
+list: 93 r
+strana: recto
+sken: 199
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Vnd welcher, es sey rottmeinster oder knecht, freuelichenn got lestert oder bos schwur dut, den soll der hauptman mit seinen zugeordenten hertiglichen stroffen, wie jne noch dem misbrauch bedunckt gemes sein.
+  cs: |-
+    A kdo by se, ať rotmistr {rottmeinster}, nebo pacholek {knecht}, svévolně rouhal Bohu nebo zle klel, toho má hejtman {hauptman} se svými přidělenými [rádci] tvrdě potrestat, jak se mu bude podle [povahy] provinění zdát přiměřené.
+- typ: odstavec
+  de: |-
+    Die knecht sollenn auch, bey jrn ayden, den nochrichter von Badenn, alß der vmb stroff willen der vbelltetigen mitzuzihenn geordent jst, nit laydigen, weder mit wortenn noch werken; vnd wo von jmant, auß jnen oder andernn, gegenn jme einig geweltig oder vngeburlich handel furgenomen werden wolt, getrewlich zu jm seczenn vnd jne noch jrem vermogen schirmen vnd hanthabenn, gleycherweyß, alß ob er were ein gemayner burger auß meins gnedigen herren land.
+  cs: |-
+    Pacholci také nesmějí při svých přísahách {ayden} urážet kata {nochrichter} z Badenu,[^1] který je určen, aby s nimi táhl kvůli trestání zločinců, ani slovy, ani skutky; a kdyby se kdokoli, z nich nebo z jiných, chtěl proti němu dopustit nějakého násilí nebo nepatřičného jednání, mají se k němu věrně postavit a podle svých sil ho chránit a hájit, stejně jako by byl obyčejným měšťanem ze země mého milostivého pána.
+- typ: nadpis
+  uroven: 2
+  de: Eins jglichenn besolldung
+  cs: Žold {besolldung} každého jednotlivce
+- typ: odstavec
+  de: |-
+    N, dem hauptman, soll man zu solld gebenn vff seine personn zwollff gulden ein monat, das jst driuacher solt, vnd seinem knecht iiij gulden jden monet, xxx tag fur ein monat gerechet.
+  cs: |-
+    N., hejtmanovi, se má dávat jako žold na jeho osobu 12 zlatých {gulden} měsíčně, to je trojnásobný žold,[^2] a jeho pacholkovi 4 zlaté každý měsíc, počítaje 30 dní za měsíc.
+- typ: odstavec
+  de: |-
+    Einem jdenn rottmeister vnd fennerich vj gulden den monat jst anderthalber solt.
+  cs: |-
+    Každému rotmistrovi a praporečníkovi {fennerich} 6 zlatých měsíčně, to je půldruhého žoldu.
+- typ: odstavec
+  de: |-
+    Einem jden waybell, pfeyffer vnd trumenschlager v gulden des monats, vnd eim jden gemaynen knecht iiij gulden denn monat.
+  cs: |-
+    Každému šikovateli {waybell}, pištci {pfeyffer} a bubeníkovi {trumenschlager} 5 zlatých měsíčně a každému obecnému pacholkovi 4 zlaté měsíčně.
+poznamky:
+- n: 1
+  text: |-
+    Baden – patrně město Baden (dnes Baden-Baden), sídlo bádenských markrabat. Kat táhl s vojskem jako vykonavatel trestů; protože jeho řemeslo bylo pokládáno za bezectné, přísaha ho výslovně bere pod ochranu.
+- n: 2
+  text: |-
+    Římské číslice rukopisu (iiij, xxx, vj, v) převedeny na arabské. Základem je jednoduchý měsíční žold obecného pacholka 4 zlaté: hejtman dostává trojnásobek (12), rotmistr a praporečník půldruhého žoldu (6), šikovatel, pištec a bubeník 5 zlatých.

@@ -1,0 +1,48 @@
+id: 083v
+list: 83 v
+strana: verso
+sken: 180
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Jtem der marckt vor der wagenburgk thor, darauff man wein vnd prot veilhaben sol, die solnn zu denn zweyenn seytten hinden an der wagenburgk liegenn.
+  cs: |-
+    Dále trhy[^1] před branou vozové hradby {wagenburgk}, na nichž se má prodávat víno a chléb, mají ležet po obou stranách vzadu u vozové hradby.
+- typ: odstavec
+  de: |-
+    Jtem man sol auch habenn einen heͤrschreier, der do verkhundt geleidt vnnd der wagenburgk freyung vnnd anders, das dem heͤr not jst.
+  cs: |-
+    Dále je třeba mít také vojskového herolda {heͤrschreier}, který vyhlašuje glejt {geleidt}, mír vozové hradby[^2] a jiné věci, jichž je vojsku zapotřebí.
+- typ: odstavec
+  de: |-
+    Jtem die puchssenn vff denn wegen vnnd karnn, auch das puluer, pley vnd ander gezeugk, so zu der wagenburgk gehordt, darzu sol man einen besundern haubtman geben. Derselbig haubtman sol des tags vor der wagenn liegen, beschlossenn jn einem sundern haws.
+  cs: |-
+    Dále k dělům {puchssenn} na vozech a kárách, také k prachu {puluer}, olovu a jiné výstroji, jež patří k vozové hradbě, se má ustanovit zvláštní hejtman {haubtman}. Tento hejtman má ve dne ležet před vozy[^3], uzavřen ve zvláštním přístřeší.
+- typ: nadpis
+  uroven: 2
+  de: So man aus dem leger wil farnn
+  cs: Když se má vyjíždět z ležení {leger}
+- typ: odstavec
+  de: |-
+    Jtem wieviel zeill liegenn, also fur man sie hinauß: die vordersten wegen vnnd die jn der krumb liegen, dieselben sollenn sich streckenn funderhin, das jst vff rechtenn seitten, vnnd vff der linckenn seytten zwuterhinauß, so ver die zeil gestreckt werden mag. Alsdann so sol er haltenn biß so lang, das die ander zeil mit dem banner herfurkomenn vnnd fornenn gleichstenn. Also hat man die ordenung vber landt.
+  cs: |-
+    V kolika řadách {zeill} [vozy v ležení] leží, v tolika se také vyvážejí ven: přední vozy a ty, které leží v ohybu, se mají roztáhnout jedním směrem, totiž na pravou stranu, a na levé straně druhým směrem ven[^4], jak daleko se řada dá roztáhnout. Pak má [vůdce] stát tak dlouho, dokud ostatní řady s korouhví {banner} nevyjedou dopředu a nestanou vpředu v jedné linii. Tak máš sestavu pro tažení krajem.
+- typ: nadpis
+  uroven: 2
+  de: Vnnd das jederman wiß, wie er sich halten sol nach der rechten ordenung, so hoͤr vnnd hab acht
+  cs: A aby každý věděl, jak se má podle správného řádu chovat, slyš a dávej pozor
+poznamky:
+- n: 1
+  text: |-
+    V *de* jednotné číslo *der marckt*; správně má být množné *die merckt*, jak ukazuje navazující *die solnn … liegenn* (Neubauer). Srov. trhy u bran v 83r.
+- n: 2
+  text: |-
+    *Freyung* – zvláštní mír a ochrana, které platí ve vozové hradbě a na jejím trhu.
+- n: 3
+  text: |-
+    *Vor der wagenn* – z textu není jasné, kde má zvláštní hejtman (tj. správce děl a munice) ležet; snad *vor den wagenn*, před vozy s municí a zbraněmi (Neubauer).
+- n: 4
+  text: |-
+    *Funderhin … zwuterhinauß* – výrazy nejisté (Toman chybně *fürderhin*, Neubauer). Podle Neubauera se řady vozů, v ležení uzavřené do zaobleného obdélníku či čtverce, při odjezdu znovu vytvoří tak, že se přední čelo uprostřed rozdělí a rozvine doprava a doleva. *So ver* = „pokud, jak daleko“; *die zeil* je v rukopisu napsáno dvakrát za sebou.

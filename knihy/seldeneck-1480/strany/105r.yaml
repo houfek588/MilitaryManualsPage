@@ -1,0 +1,49 @@
+id: 105r
+list: 105 r
+strana: recto
+sken: 223
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    hauptman los also schickenn vnd vor dem zeuck hinzihenn; vnd dornoch den zeuck heyß in sant Jorgenn namen auch anzihenn, das jst hofflich geredtt.
+  cs: |-
+    hejtmana {hauptman} nech takto postavit a táhnout před vojem; a potom poruč voji, aby se ve jménu svatého Jiří také dal na pochod – to je zdvořile řečeno.
+- typ: odstavec
+  de: |-
+    Dise bestellung hab jch dir zum kurczstenn anzeygung gethonn, wie es in diser landtartt der brauch jst.
+  cs: |-
+    Toto zřízení jsem ti ukázal co nejstručněji, jak je obyčejem v této zemi.
+- typ: odstavec
+  de: |-
+    Nun dustu jn deyner schrifft ein frag, wem pferdt, harnasch vnd schwert bescheyden, vnd wie man ein gemeyne beutt zu geben bestellenn soll, vnd was zu jglichem rede gehore.
+  cs: |-
+    Nyní se ve svém psaní ptáš, komu se přisuzuje kůň, zbroj {harnasch} a meč a jak se má ustanovit společná kořist {beutt}, a jaká řeč ke každé věci patří.
+- typ: odstavec
+  de: |-
+    Nun hastu vor zu der bestellung vnd ordenung mein bescheydt, wie man in diser lanndtart pflecht zu thonn. Aber jn etlicher artt gibtt man dem liebenn ritter sant Jorgenn - vnd verspricht jm - das schwert vnd nit den harnasch. Aber wo man nit vill schwertt oder pferd gewindt vnd doch obleytt, so gibtt man geweniglich dannocht vnser liebenn frawenn vnd dem liebenn ritter sant Jorgenn jglichem ein beutt, so es anderß zu beutten kumpt etc.
+  cs: |-
+    O zřízení a šiku {ordenung} už máš výše mé poučení, jak se to v této zemi obvykle dělá. V některých krajích však milému rytíři svatému Jiří dávají – a slibují mu – meč, a ne zbroj. A kde se nezíská mnoho mečů ani koní, a přece se zvítězí, dává se obvykle přesto Naší milé Paní i milému rytíři svatému Jiří každému jeden díl kořisti, dojde-li vůbec na dělení kořisti atd.
+- typ: odstavec
+  de: |-
+    Nun will jch dir ferrer ein bericht gebenn, warumb man jn diser landartt den hauptleutten jr alte recht - so man ein velt bestelt vnd ein beutt bestimpt - den hauptleutten jr alt recht bedinckt vnd nennt, worumb das beschee, vnd was man domit gemein.
+  cs: |-
+    Nyní ti chci dále vyložit, proč se v této zemi hejtmanům – když se zřizuje pole a stanoví kořist – vymiňuje a jmenuje jejich staré právo, proč se to děje a co se tím míní.[^1]
+- typ: odstavec
+  de: |-
+    Jtem so man den hauptman jn der beutt nennt, so jst domit gemeint der, deß der rutt vnd die sach jst vnd der den zeuck vff desmolß geliffertt hott. Desselbenn sein alle gefangen, die man vff dasmoll erobert, dorzu kwe, kelber, ochsenn, schoff vnd schwein. Doch von eyner jedenn hertt kwe oder schwein ein ganczen vnuerschnitten ochsenn vnd ein vnuerschnitten eber, das jst der schuczenn; vnd ob mer gancz vnuerschnittens fichs jn eyner hertt wern, so jst doch nit meher dan einß aus
+  cs: |-
+    Dále když se při [vyhlášení] kořisti jmenuje hejtman, míní se tím ten, komu náleží velení[^2] i věc a kdo tentokrát voj vydržoval.[^3] Jemu patří všichni zajatci, které tentokrát zajmou, k tomu krávy, telata, voli, ovce a vepři. Avšak z každého stáda krav nebo vepřů patří jeden celý nevykastrovaný vůl[^4] a jeden nevykastrovaný kanec střelcům {schuczenn}; a i kdyby ve stádě bylo více celého nevykastrovaného dobytka, nepatří střelcům přece víc než jeden kus z
+poznamky:
+- n: 1
+  text: Věta v originálu opakuje „den hauptleutten jr alt(e) recht“ dvakrát (před vsuvkou i za ní); v překladu je opakování vynecháno. Slovo „man“ v rukopisu chybí a doplnil je Neubauer.
+- n: 2
+  text: |-
+    deß der rutt vnd die sach jst – doslova „čí je prut a věc“; prut (Rute) je snad míněn jako odznak velitelské moci. Smysl: ten, kdo tažení velí a v jehož při se vede.
+- n: 3
+  text: |-
+    der den zeuck … geliffertt hott – kdo voji poskytuje „Lieferung“, tj. stravu, píci a výživu po dobu tažení; srov. 106r „so man kein lifferung geitt“.
+- n: 4
+  text: Tj. býk; srov. hned následující nevykastrovaný kanec.

@@ -1,0 +1,9 @@
+# Knižní specifika a přepisy glosáře pro seldeneck-1480 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/de.yaml.
+
+hesla:
+- id: knecht
+  cs: pacholek
+  pozn: Knecht – u Seldenecka (konec 15. stol.) válečný pacholek, tj. pěší voják (Fußknecht) nebo ozbrojený čeledín u vozů a koní; ještě ne vyhraněný lancknecht 16. století.
+- id: bojovy-vuz
+  tvary: [reißwagen, reißwagenn, reißwegen]   # Reise = válečná výprava; vozy, z nichž se skládá vozová hradba (ne cestovní vozy velitelů)

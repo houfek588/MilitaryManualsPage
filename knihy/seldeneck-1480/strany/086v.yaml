@@ -1,0 +1,45 @@
+id: 086v
+list: 86 v
+strana: verso
+sken: 186
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    die wagenburgk vff das genest zusomenn jn vier zeil vnnd so viel fußknecht darzu mit happenn oder hackenn, als du gehabenn magst, das sie denn zeiln der wegen raume machenn nebenn dem weg. Vnnd so mann dann vber waldt kompt, so schick vnnd richt die wagenburgk wieder, vber land zu genn mit so viel zeiln, als man der veindt halben notdurfftig jst.
+  cs: |-
+    vozovou hradbu {wagenburgk} co nejtěsněji k sobě do čtyř řad {zeil} a [přidej] k tomu tolik pěších pacholků {fußknecht} s kosíři nebo sekerami[^1], kolik jich můžeš mít, aby řadám vozů udělali místo vedle cesty. A když se pak les přejde, uspořádej a připrav vozovou hradbu znovu k tažení krajem v tolika řadách, kolik je jich kvůli nepřátelům zapotřebí.
+- typ: nadpis
+  uroven: 2
+  de: So du wilt vffbrechenn mit denn heͤr vnnd wilt vonn denn veinden oder sunst an ein ander stat ziehenn
+  cs: Když chceš s vojskem vytáhnout a táhnout od nepřátel nebo jinak na jiné místo
+- typ: odstavec
+  de: |-
+    Jtem so sol zuvorderst ehe mann auffbricht der veldthaubtmann oder der furst, so er selber jme veldt jst, durch denn herschreier lassenn gebietten bey leib vnnd gut, das jederman sein hertstat vnnd fewer ablesch, damit kein feuer außkame, das dem heͤr nit entrutdung vnnd schadenn brecht.
+  cs: |-
+    Tu má především, dříve než se vytáhne, polní hejtman {veldthaubtmann} nebo kníže, je-li sám v poli, dát skrze vojskového herolda {herschreier} přikázat pod ztrátou hrdla a statku, aby každý uhasil své ohniště a oheň, aby nevypukl požár, který by vojsku způsobil zmatek[^2] a škodu.
+- typ: odstavec
+  de: |-
+    Jtem jst dann das veldt enge, so dheil das volck zu roß vnnd zu fuß, wie das veldt leitten mag, so sie nit jn der wagenburgk konnen ziehenn.
+  cs: |-
+    Dále, je-li pole úzké, rozděl lid na koni i pěší, jak to pole dovolí, když nemohou táhnout ve vozové hradbě.
+- typ: odstavec
+  de: |-
+    Jtem so du abbrichst, vnnd die wagenburgk geth vber lanndt mit acht zeilnn, vnnd wiltu dann machenn funffzehen zeil, so schaff: vff der rechtenn seitten die vier zeil mach mit vier rotten bannern, vnnd jm abbruch mach vier gelber banner vnnd auff der
+  cs: |-
+    Dále, když vytáhneš a vozová hradba jde krajem v osmi řadách a chceš pak udělat patnáct[^3] řad, zařiď to takto: na pravé straně opatři čtyři řady čtyřmi červenými korouhvemi {bannern}, v místě rozdělení[^4] dej čtyři žluté korouhve a na
+poznamky:
+- n: 1
+  text: |-
+    *Happenn* (Hippen) – srpovité nože, kosíře; *hackenn* – sekery. Toman tu chybně čte *hauen* (Neubauer).
+- n: 2
+  text: |-
+    *Entrutdung* – rozvrat, zmatek (Toman čte *entzundung* „vznícení“, Neubauer).
+- n: 3
+  text: |-
+    *Funffzehen* (15) je podle Neubauera chyba; správně má být 16 řad – každá z osmi řad se uprostřed rozdělí na dvě. Popis barev korouhví pokračuje na 87r.
+- n: 4
+  text: |-
+    *Jm abbruch* – v místě, kde se řady dělí (Neubauer); srov. *brich … ab* v 82r a výklad na 87r.

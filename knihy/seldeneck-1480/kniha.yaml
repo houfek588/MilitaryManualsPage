@@ -1,0 +1,66 @@
+id: seldeneck-1480
+nazev: Válečná kniha Philippa von Seldeneck
+nazev_orig: Kriegsbuch
+podtitul: 'Wagenburgordnungen, Kriegseid der Eidgenossen, Eid der Kriegsknechte, Kriegsordnung der Fußtruppen, Feldbestellung der Reiterei, Ordnung für große Heere und Schlachten (Karlsruhe, Badische Landesbibliothek, Cod. Durlach 18, fol. 78r–116r)'
+autor: Philipp von Seldeneck
+autor_razeni: 'Seldeneck, Philipp von'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 'doložen 1460–1532, † 1534; franský šlechtic z rodu pánů ze Seldenecku (u Mergentheimu), od roku 1465 říšský dědičný kuchmistr'
+vydani: 'rukopis, jihozápadní Německo, konec 15. století (podle K. Neubauera poslední části před rokem 1494)'
+rok: 1480
+katalog: 'BLB Karlsruhe, Cod. Durlach 18; kritická edice: K. Neubauer, Diss. Heidelberg 1963'
+rozsah: 'Válečná kniha na fol. 78r–116r sborníku (papír, 2°), s kresbami vozových hradeb a šiků; fol. 96v–100v prázdné'
+jazyk: de
+jazyk_orig: raná nová horní němčina (východofranská), rukopis
+popis: >-
+  Jedna z nejstarších německých válečných knih: dva řády vozové hradby, přísaha švýcarských spříseženců
+  a přísaha válečných pacholků, válečný řád pěších vojsk, polní zřízení jízdy a řád pro velká vojska a bitvy.
+  Sestavil ji ve druhé polovině 15. století franský šlechtic Philipp von Seldeneck; dochovala se jen
+  v karlsruhském rukopisném sborníku Cod. Durlach 18.
+prekladatel: Přepis podle kritické edice K. Neubauera ověřený proti rukopisu a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Strany odpovídají listům rukopisu (foliace sborníku Cod. Durlach 18). Válečná kniha zaujímá fol. 78r–116r;
+  listy 96v–100v jsou prázdné a vynechávají se. Členění na listy přebírá Neubauerova edice (marginální značky
+  foliace) a je ověřeno proti skenu rukopisu.
+zdroj_textu: 'Německý text je převzat z kritické edice Kurta Neubauera (Das Kriegsbuch des Philipp von Seldeneck vom Ausgang des 15. Jahrhunderts, Diss. Heidelberg 1963; digitalizace UB Bielefeld, urn:nbn:de:0070-disa-7889463) a ověřen proti rukopisu BLB;'
+titul_popisek: 'Fol. 78r – začátek válečné knihy'
+
+sken:
+  instituce: Badische Landesbibliothek Karlsruhe
+  kratce: BLB Karlsruhe
+  portal: digital.blb-karlsruhe.de
+  signatura: Cod. Durlach 18
+  id: '1609781'
+  zaklad_id: 2055175
+  urn: urn:nbn:de:bsz:31-41873
+  url_dilo: https://digital.blb-karlsruhe.de/blbhs/content/titleinfo/1609781
+  url_strana: https://digital.blb-karlsruhe.de/blbhs/content/pageview/{erara_id}
+  url_obrazek: https://digital.blb-karlsruhe.de/i3f/v20/{erara_id}/full/{sirka},/0/default.jpg
+  licence: 'Volné dílo (Public Domain Mark 1.0); digitalizace: Badische Landesbibliothek Karlsruhe'
+  paticka: 'Sken: Badische Landesbibliothek Karlsruhe, Cod. Durlach 18 (Public Domain)'
+  poznamka: >-
+    Sken = pořadí snímku v digitalizaci BLB (IIIF manifest 1609781); ID snímku = 2055175 + sken
+    (fol. 78r = sken 169, 96r = 205, 101r = 215, 116r = 245). Neubauerova edice (UB Bielefeld) se na webu
+    neodkazuje snímky, jen odkazem v úvodu.
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je NĚMECKÝ RUKOPIS (bastarda, poslední čtvrtina 15. stol.), pro strojové čtení příliš
+  obtížný. Pole `de` se přepisuje z kritické edice K. Neubauera (Heidelberg 1963, strojopis; snímky v
+  raw/seldeneck-neubauer/nNNN.jpg, viz zdroje/ZADANI_AGENTUM.md) a ověřuje proti skenu rukopisu (BLB IIIF).
+  Neubauerův text, pravopis a interpunkci zachovej (Jtem, vnnd, vff, dz, wagenburg malými písmeny apod.);
+  jeho kritický aparát a komentář nepřebírej doslova – důležité varianty a opravy jen stručně do poznámek s
+  odkazem „(Neubauer)“. Glosář a úvod Neubauerovy práce slouží jen k porozumění.
+
+  STRUKTURA (podle Neubauera): 1) první řád vozové hradby (fol. 78r–87r), 2) druhý řád vozové hradby (87r),
+  3) přísaha Švýcarů – „Kriegseid der Eidgenossen“ (87v–91r), 4) přísaha válečných pacholků (91v–93v),
+  5) válečný řád pěších vojsk (94r–96r, s kresbami šiků), 6) polní zřízení jízdy (101r–111r), 7) řád pro velká
+  vojska a bitvy (111v–116r). Úroveň 1 = tyto hlavní části (jen kde rukopis/edice začíná nový oddíl nadpisem nebo
+  zřetelným začátkem); úroveň 2 = nadpisy uvnitř částí, pokud je rukopis má. Jiné nadpisy NEVYMÝŠLEJ.
+
+  TERMINOLOGIE (glosář glosar/jazyky/de.yaml; drž se Solmse 1559, Fronspergera 1564 a Otta 1530): Wagenburg =
+  vozová hradba, Wagenmeister = vozmistr, Hauptmann = hejtman, Feldhauptmann = polní hejtman, Marschalk = maršálek,
+  Rennfahne = předvojová korouhev, Panier = korouhev, Fähnlein = praporec, Reisige = jízda / jízdní pacholci,
+  Fußvolk / Fußknechte = pěchota / pěší pacholci, Knecht = pacholek, Haufe = houf, Spitz = špice, Ordnung = šik /
+  řád podle smyslu, Rotte = rota, Büchsen = děla / ručnice podle smyslu, Hakenbüchse = hákovnice, Schlange =
+  hadovnice, Trabant = drabant, Profos = profous, Vorhut / Nachhut = předvoj / zadní voj, Wacht = stráž, Eid =
+  přísaha, Eidgenossen = Švýcaři (spříseženci).

@@ -407,6 +407,11 @@ hesla:
   kategorie: miry
   hledat: [\bcent]
   pozn: Centner – 100 liber, tj. přibližně 50 kg.
+- id: cep
+  cs: cep
+  kategorie: zbrane
+  hledat: [\bcep, \bcepy, \bcepů]
+  pozn: Válečný cep – zemědělský cep s okovaným biječem, typická zbraň obránců husitské vozové hradby; Seldeneck jím vybavuje vozy (flegel, trischel).
 - id: cest
   cs: čest
   kategorie: pravo
@@ -1530,6 +1535,11 @@ hesla:
   cs: korek
   kategorie: zbrane
   hledat: [\bkor(ek|ku|kem|kový)\w*]
+- id: korist
+  cs: kořist
+  kategorie: zold
+  hledat: [\bkořist]
+  pozn: Válečná kořist (Beute); její dělení upravovaly válečné řády a přísahy.
 - id: koristnik
   cs: kořistník
   kategorie: sluzba
@@ -3013,6 +3023,11 @@ hesla:
   hledat: [předvojov\w* korouh]
   nepouzivat: [úderný prapor, jezdecká korouhev]
   pozn: Korouhev lehké jízdy, která jede v čele vojska jako předvoj a průzkum; s ní táhne napřed i šancmistr se zvědy.
+- id: predvojove-kridlo
+  cs: předvojové křídlo
+  kategorie: opevneni
+  hledat: [\bpředvojov\w* křídl]
+  pozn: Rennflügel – u Seldenecka přední (útočné) křídlo vozové hradby, které při rozvinutí hradby jde vpředu; protějšek uzavíracího křídla.
 - id: prehlidka
   cs: přehlídka
   kategorie: zold
@@ -3244,6 +3259,11 @@ hesla:
   kategorie: jednotky
   hledat: ['\břad(a|y|ě|u|ou|ách|ám|ami)?\b']
   pozn: Glied – řada mužů vedle sebe v šiku (protějšek zástupu); čtvercový šik má tolik řad, kolik mužů stojí v jedné řadě. Lavater (s. 90) upozorňuje, že u něj Glider a Reyen proti obecnému úzu zaměňují.
+- id: rada-vozu
+  cs: řada vozů
+  kategorie: opevneni
+  hledat: [\břad\w* vozů]
+  pozn: Zeile – u Seldenecka jedna z podélných řad vozů, v nichž vozová hradba táhne a z nichž se při ležení uzavírá; každá řada má svého vůdce (zeilfurer).
 - id: radce
   cs: rádce
   kategorie: pravo
@@ -3722,6 +3742,11 @@ hesla:
   kategorie: mista
   hledat: [spříseženstv]
   pozn: Švýcarské spříseženstvo (konfederace kantonů).
+- id: spriseznci
+  cs: spříseženci
+  kategorie: mista
+  hledat: [\bspřísežen]
+  pozn: Eidgenossen – členové švýcarského spříseženectva (Švýcarsko); Seldeneck přejímá jejich válečnou přísahu z basilejské předlohy.
 - id: srub
   cs: srub
   kategorie: opevneni
@@ -4237,6 +4262,11 @@ hesla:
   hledat: [\bútok]
   nepouzivat: [šturm]
   pozn: Sturm – útok (zteč) na opevněné místo nebo průlom.
+- id: uzaviraci-kridlo
+  cs: uzavírací křídlo
+  kategorie: opevneni
+  hledat: [\buzavírac\w* křídl]
+  pozn: Schließflügel – u Seldenecka zadní křídlo vozové hradby, kterým se hradba po rozvinutí uzavírá.
 - id: vachmistr
   cs: vachmistr
   kategorie: sluzba
@@ -4469,6 +4499,11 @@ hesla:
   hledat: [\bvůdc, \bvůdce]
   nepouzivat: [fýrer]
   pozn: Poddůstojník praporce volený z obce; jde před šikem a vede knechty na pochodu, jinak pomáhá šikovatelům. U jízdy jezdec, který s kvartýrmistrem rozděluje ubytování. Bral dvojitý žold.
+- id: vudce-rady
+  cs: vůdce řady
+  kategorie: velitele
+  hledat: [\bvůdc\w* řad]
+  pozn: Zeilführer – velitel jedné řady vozů ve vozové hradbě; řídí vozky své řady při pochodu a uzavírání hradby.
 - id: vybusna-naloz
   cs: výbušná nálož
   kategorie: delostrelectvo
