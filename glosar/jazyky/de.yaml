@@ -38,10 +38,11 @@ tvary:
   antigonos: [Antigonus]
   antiochos-i: [Antiochus]
   apostol-pavel: [Paulo]
-  aprose: [Approche, Approchen, Laufgraben, Lauffgraben, Approches, approchieren, Approchieren]
+  aprose: [Approche, Approchen, Laufgraben, Lauffgraben, Approches, approchieren, Approchieren, approchiert]
   aquileia: [Aglar]
   architekt: [Architectus, Architecto, Architecti, Architectum, Architecten]
   arduser: [Ardüser]
+  arkebuzir: [Arquibusier]
   arminius: [Arminius, Arminio]
   artikulni-list:
   - Artikelbrief
@@ -54,6 +55,7 @@ tvary:
   - Artickels
   - Artickels Brieffen
   - Artickelßbrieff
+  - Artickelßbriff
   athena: [Athenas, Athener]
   attila: [Attila]
   auditor: [Auditores, Auditorn]
@@ -65,6 +67,7 @@ tvary:
   bandalir: [Pandelier, Pandeliers]
   banket: [Banck, Banquet, Bancket, statio, scamnum, scabellum, gradus ad loricam]
   barbarossa: [Henricus Barbarossa, Barbarossa]
+  barda: [Barsen, Barssen]
   basta:
   - Bollwerck
   - Bollwerk
@@ -87,43 +90,46 @@ tvary:
   - Pasteien
   - Paßtheien
   - Pastei
+  - Poluerck
   batterie: [Batterie, Batterey, Battereyen, Batteries, agger tormentarius, Batterieren]
-  bazilisek: [Basilisk, Basilisck, Basiliscus, Rana, Basilisceen, Basiliscen]
+  bazilisek: [Basilisk, Basilisck, Basiliscus, Rana, Basilisceen, Basiliscen, Basilisca, Basilisco]
   berma: [Berm, Berme, lisiere, margovalli, zehen, füß am Wal]
   bezci: [Leuffer, Leuffern, verlorne Leuffer]
   bezici-houf: [lauffende hauffen, lauffenden hauffen, lauffende Hauffen]
   bezpecny-pruvod: [Sicherung, Troestung, Tröstung]
-  biric: [Weiblen]
+  biric: [Weiblen, Büttel]
   blida: [Bliden, pleiden]
-  bocni-obrana: [Streichwehr, Streichwehren, Streychwehren, Streichwehrn, streichwern, streichen]
+  bocni-obrana: [Streichwehr, Streichwehren, Streychwehren, Streichwehrn, streichwern, streichen, streich]
   bod-hrdla: [Kälpunct, Kälpuncten, angle polygone, angulus polygoni]
   bodmer: [Bodmern]
   bojovy-vuz: [Streitwagen, streitwagen]
   bolleta: [Bolleten, Polleten, Bollet, Poleten, Paßzedel]
-  borice-hradeb: [Mauerbrecher, Mawrbrecherin, Mawerbrecher, Maurbrecher, Mawerbrecherin]
+  borice-hradeb: [Mauerbrecher, Mawrbrecherin, Mawerbrecher, Maurbrecher, Mawerbrecherin, Mawrbrecher, Mawrbrächern, Mauren precherin, maurenbrecher, Maurenbrecherin, maurenprecher]
   brana: [Porte, Porten]
   brandli: [Brändlj]
   braniborska-marka: [Marck]
   brantmeister: [Brantmeister, Brandtmeyster]
   brenfanen: [Brenfanen, Brennfanen]
+  buben: [Trommenschlaher, Trummelschlagern, Trummelschleger, Heer baucken]
   budicek: [Reveille, Trauaille, Travaille]
   budin: [Ofen]
   buric: [Meutmacher]
   byzantion: [Byzantiner]
   caesar: [Julius, Julio]
   camillus: [Camillo]
+  celo: [Fronte]
   celo-basty: [Gesichtlinie, Gesichtlinien, Face, Facen, Stirn, Stirnen, Gesichter, facies, frons, il fronte]
-  cely-houf: [heller Hauff, hellen hauffen]
+  cely-houf: [heller Hauff, hellen hauffen, gantz helle hauffen]
   cent: [Centner, Zentner, Cent, Cen.]
-  cestny-dar: [verehrung]
-  cestovni-vuz: [Reyßwagen, Reyßwägen]
-  chomout: [Kometh, Komet]
+  cestny-dar: [verehrung, vereerung, vererung]
+  cestovni-vuz: [Reyßwagen, Reyßwägen, Rayßwag]
+  chomout: [Kometh, Komet, Kummatern]
   clona: [Blendung, Blendungen, Blinden, Chandeliers, Velamen]
-  ctvrt: [viertel]
-  ctvrtecni-kulverina: [Quartierschlange, Viertel Schlangen, viertheil Schlangen, viertel Schlangen, vierteil Schlangen]
-  ctvrtka: [Vierling, Quertlin]
-  ctvrtmistr: [Viertheylmeyster]
-  cviceni: [Exercitium, Exercitij, Kriegsvbung, Kriegs Exercitij]
+  ctvrt: [viertel, viertheil]
+  ctvrtecni-kulverina: [Quartierschlange, Viertel Schlangen, viertheil Schlangen, viertel Schlangen, vierteil Schlangen, quartirschlangen]
+  ctvrtka: [Vierling, Quertlin, Vierdung]
+  ctvrtmistr: [Viertheylmeyster, Viertelmaister]
+  cviceni: [Exercitium, Exercitij, Kriegsvbung, Kriegs Exercitij, Exereitien, Trüllen]
   dareios: [Darius, Dario]
   david: [Dauid]
   decius: [Decio]
@@ -146,7 +152,9 @@ tvary:
   - Wagenbürg geschütz
   - Handtgeschütz
   - vier Büchsen
-  delmistr: [Geschützmeister]
+  - grossen Büchsen
+  - Büchsse
+  delmistr: [Geschützmeister, Stückmeister]
   delostrelectvo:
   - Arckelley
   - Arckeley
@@ -168,7 +176,8 @@ tvary:
   - Artelaria
   - Artelarei
   - Artalerey
-  delova-podlaha: [Brittschen, Brüttschen, Britschen, Brüginen, Stuckbrüginen]
+  - arttelorey
+  delova-podlaha: [Brittschen, Brüttschen, Britschen, Brüginen, Stuckbrüginen, Brugken, Brucken oder Brittschen]
   delovy-kladkostroj: [Büchsenzog, doppelzog, zog, Zög]
   desatka: [Corporalschafft, Corporalschafften]
   desatnik: [Corporal, Corporale, Corporalen, Corporaln]
@@ -176,9 +185,9 @@ tvary:
   dnovy-sroub: [Schwanschrauben, Schwantzschrauben, grossen schrauben]
   dobrovolnik: [Voluntaire]
   dobry-druh: [guter Gesell, guten Gesellen, gut Gesell]
-  doutnak: [Lunden, Lunte, Lunten, Zündstrick, Londen, Lont, Lonten, Lond, Lonte, Zündtstrick, Zundtstrick, zündtstricken]
+  doutnak: [Lunden, Lunte, Lunten, Zündstrick, Londen, Lont, Lonten, Lond, Lonte, Zündtstrick, Zundtstrick, zündtstricken, strick, stricken]
   dozorce: [Regierer]
-  drabant: [Trabant, Trabanten, Trabanti, Traband, Trabanden, Drabanten, Drabant]
+  drabant: [Trabant, Trabanten, Trabanti, Traband, Trabanden, Drabanten, Drabant, Trabenten, Trabannten]
   drak: [Trachen, Trach, Drachen]
   drevene-uhli: [Kolen, Koln, Kole, Kols, Linden Kolen]
   dukat: [Ducaten]
@@ -220,6 +229,7 @@ tvary:
   - DopelSöldnern
   - DopelSöldner
   - Dopelsöldner
+  - Dopffelsolner
   eberhard: [Eberhard]
   eskarpa: [scarpa]
   esslingen: [Eßlinger]
@@ -239,6 +249,8 @@ tvary:
   - Falckon
   - Valckana
   - Valckanen
+  - Falckenen
+  - Falcken
   falkonet:
   - Falckanet
   - Falkonet
@@ -257,6 +269,8 @@ tvary:
   - Falckenetlin
   - Valckonet
   - Valckoneth
+  - Falckeneth
+  - halb Falconeten
   fasina: [fantaseyen, Saussysen]
   faussebraie: [Faussebraye, Faussebrayen, Faussebraie, Fausse braye, fossebraye, Succinctus, vnderwal, Vnderwälen, vnderstand, vnderlauff]
   fenik: [pfenning, pfening]
@@ -264,7 +278,7 @@ tvary:
   finta: [Finantz, finantzen, finanz, finansen, Finank]
   fiskal: [Fiscal]
   flanka: [Flancke, Flanck, Flancken, Streychwehrinen, Flanc, espaule, Espaulen, humerus propugnaculi]
-  fojt: [Landvogt, Landvögten, Vogt, Vögte, Undervogt, Undervögten, Landtvögten, Vögten, Vndervögten]
+  fojt: [Landvogt, Landvögten, Vogt, Vögte, Undervogt, Undervögten, Landtvögten, Vögten, Vndervögten, Felduogt, Obervogt, Vndervögt]
   frankfurt: [Franckfurt am Mayn, Franckfurt am Meyn]
   freuelklage: [Freuelklage, Frevelklage]
   freytag: [Freytag, Freytag der Jngenieur]
@@ -272,17 +286,18 @@ tvary:
   fudr: [Fuder]
   furketa: [Fourcket, Fourquet, Furket, Fourquette, Forcket]
   furttenbach: [Furtenbachs]
-  furyr: [Furier, Furierer, Fourier, Forirer, Forierer, Forierern, Forier, forieren, Furirer, Fuhrirer, Fuhrirern, Vorehrer]
+  furyr: [Furier, Furierer, Fourier, Forirer, Forierer, Forierern, Forier, forieren, Furirer, Fuhrirer, Fuhrirern, Vorehrer, Furrier]
   futerhauptman: [Futerhauptman, Futterhauptmann]
   gabie: [Gabier]
   galera: [Galleen, Galee, Galeen]
   galerie: [Gallerey, Gallerie, Galerie, Schirmdach, Schirmtach, vinea]
   gartovani: [gard, garten, Gartknecht]
   gedeon: [Gedeon]
+  general: [General]
   generalmajor: [General Major]
   glacis: [Glacis, Esplanade]
-  glejt: [Geleidt, Geleydt, Geleyt, Compaßbriff, Glayt, Glait]
-  gloriat: [Gloriet, Gloriat, gloriat, Glaret]
+  glejt: [Geleidt, Geleydt, Geleyt, Compaßbriff, Glayt, Glait, Glaytt]
+  gloriat: [Gloriet, Gloriat, gloriat, Glaret, Glorien]
   granat: [Granaten, Granaden, Handgranaten, Sprengkuglen]
   guverner: [Gubernator, Gubernatorn, Gouverneur, Gubernators]
   hadovnice:
@@ -298,6 +313,8 @@ tvary:
   - Veldschlange
   - Schlanngen
   - Schlanng
+  - Büchsen Schlangen
+  - lang Schlangen
   hakovnice:
   - Hakenbüchse
   - Hackenbuchsen
@@ -318,7 +335,15 @@ tvary:
   - doppeln halben Hacken
   - dopel hacken
   - Hacken Büchssen
-  halapartna: [Hellebarde, Hellenparten, Helleparten, Hellenbarten]
+  - Haackenbüchssen
+  - Handhacken
+  - Toppel vnd einfache hacken
+  - doppelnhacken
+  - Hagken
+  - HagkenBüchsen
+  - Hagkenschützen
+  halapartna: [Hellebarde, Hellenparten, Helleparten, Hellenbarten, Hellenparth, Helmparten]
+  halapartnik: [Hellenbarter, Hellepartier]
   harcovnik: [Scharmützer]
   harst: [Harst]
   hartsir: [Hetschier, Hetschiere, Hartschier]
@@ -342,19 +367,30 @@ tvary:
   - Hauptmanschafften
   - Heuptleute
   - Heuptman
+  - Fůßknechts Hauptmanns
+  - Hauptleuhten
+  - Statthauptmann
+  - Reysigen Hauptleuthen
+  - Reysigen Hauptleuth oder Rittmeyster
+  - Kriegeshauptmans
+  - Fůßhauptlewten
+  - Haptleüwt
+  - Pawren Hauptman
+  - Schantzbawren Hauptman
+  - Schantzpawren Hauptman
   herodes: [Herodes]
-  herold: [Herold, Heroldt, Herolt, Ernhold]
-  heslo: [Losung, Wort, Wachtzeychen, wortzeychen, Lofung]
+  herold: [Herold, Heroldt, Herolt, Ernhold, Ehrnhold, Heerolt]
+  heslo: [Losung, Wort, Wachtzeychen, wortzeychen, Lofung, heimlichs warzeichen, haimlich loß, Loß]
   hlasovani: [mär, freye mär, Mehr, vmbfrag, vmbfrage]
   hlaven: [Rohr, Rhor, Lauff, Rorn, Rors, Ror]
-  hlavni-delo: [Hauptbüchse, Hauptbüchsen]
+  hlavni-delo: [Hauptbüchse, Hauptbüchsen, Hauptstücken, hauptstück]
   hlavni-delostrelectvo: [Hauptgeschütz]
-  hlavni-houf: [gewaltigen hauffen zu Fus, gewaltiger hauffen, gewaltige hauffen, gewaltiger hauffe]
+  hlavni-houf: [gewaltigen hauffen zu Fus, gewaltiger hauffen, gewaltige hauffen, gewaltiger hauffe, gewaltige hauff, Gewalltigen Hauffen, Gewaltshauffen]
   hlavni-linie: [Hauptlinie, Hauptlinien, ligne capitale, linea principalis]
   hlavni-obchuzka: [Hauptronde, Hauptrond]
   hlavni-straz: [Hauptwacht, Hauptwachten]
   hlavni-zbran: [Oberwehr, Obergewehr, Vbergewehr, Vberwehr, Vberwehren]
-  hlidka: [Schildwacht, Schiltwacht, Schiltwachten, Saintinell, Saintinellen, Sentinell, Schildtwacht, Schildwachten]
+  hlidka: [Schildwacht, Schiltwacht, Schiltwachten, Saintinell, Saintinellen, Sentinell, Schildtwacht, Schildwachten, taghůt, Schilltwach]
   hnani: [Trib, tribs, Triebs, tryb, natürlichen trib, natürlich trib, natürliche trib, gewaltigen trib, gewaltigen tribs, genötigten tribs, geraden tryb, krummer trib]
   hofmistr: [Hoffemeister, Hofmeister]
   holandsko: [Holand]
@@ -363,16 +399,16 @@ tvary:
   homole-soli: [Scheyben Saltz, Saltzscheiben]
   horatius: [Horatio]
   hornicky-rejstrik: [Knappen Register]
-  hornik: [Bergknappen, Knappen]
+  hornik: [Bergknappen, Knappen, Ertz- oder Bergknappen]
   hornwerk: [Hornwerck, Hornwerk, Hornwercken, Horn, opera Cornuta, ouurages â Corne]
   hospodar: [Wirt, Wirte, Wirten]
   hostinske-pravo: [Gastrecht, Gastrechter, gastrechter]
   houfnice: [Haufnitz, Hauffnitz]
   hradba: [Vehste, Vheste, Vehsten]
-  hradni-mir: [Burckfrieden, Burgfrieden]
-  hrdelni: [peinlich, peinliche, peinlichen]
+  hradni-mir: [Burckfrieden, Burgfrieden, Burckfridens]
+  hrdelni: [peinlich, peinliche, peinlichen, penlich, strenger fraag]
   hrdelni-pravo: [Malefitz Recht, Malefitzrecht, Malefitz vnd lange Spies Recht, Malefitz vnd langen Spies Recht]
-  hrdelni-vec: [Malefiz, Malefis, Malefis sach, Malefitz, Malefitz sach, Malefitz sachen, Malefik, peinliche sach]
+  hrdelni-vec: [Malefiz, Malefis, Malefis sach, Malefitz, Malefitz sach, Malefitz sachen, Malefik, peinliche sach, Malefitz henndel]
   hrdlo-basty: [Käl, Kehle, Gorge, schlund]
   hridel: [Welbaum, Welbawmen, Zogbaum, wel]
   hudba:
@@ -387,6 +423,9 @@ tvary:
   - Tromenschläger
   - Trommenſchlager
   - Trummenschlager
+  - Freyspil
+  - Spillewtten
+  - Trummenschlaher
   hurenweibel: [Hurnweybel, Hürnweybel, Hurenweibel, Hürnweybels, Hurnweibel, Hurnweibell, Hurnweibeln, Hůrnweibeln]
   huter: [Simon Hüter]
   imi: [Jme, Imi]
@@ -429,8 +468,15 @@ tvary:
   - reisig Zeug
   - Reytter
   - Reyttern
-  jizdni-pacholek: [Reisiger Knecht, Reysiger Knecht, Reissigen Knecht, reissiger knecht]
-  jizdni-strelec: [Reysige Schützen]
+  - Reysiger
+  - gewaltigen reisigen zeug
+  - reisige Zeug
+  - Reisig Zeucht
+  - Reutterei
+  - Raisig
+  - Raysigen kriegsvolck
+  jizdni-pacholek: [Reisiger Knecht, Reysiger Knecht, Reissigen Knecht, reissiger knecht, Reysige knecht, Raysigen knechten, Raysigknecht]
+  jizdni-strelec: [Reysige Schützen, Schützen Reutter, schützen Reuttern, schützen zu pferde, Schützen zu roß]
   joab: [Joab]
   josafat: [Josaphat]
   josephus-flavius: [Josephus]
@@ -439,14 +485,16 @@ tvary:
   judit: [Judith]
   jugurtha: [Jugurtham]
   junkr: [Juncker, Junckern, Junckherr, Junckherrn]
-  justice: [Justitien, Justicien, Justitia, Justitica, Jstitien, Justitie]
+  justice: [Justitien, Justicien, Justitia, Justitica, Jstitien, Justitie, Justitiam]
+  kabatec: [Goller]
   kalafuna: [Colofonia, Colofamia, Colofonie, Collofetam, Colifamia, Calofonie, Ollam Collofemiam]
-  kalibrova-merka: [Visierstab]
+  kalibrova-merka: [Visierstab, lärer, leheren, Ler, lären mödel]
   kamenna-koule: [Büchsenstein, Büchsen stein, stein, steins]
   kamenne-delo: [Steinbüchsen, steinen Büchsen, stein Büchsen, steinbüchßlein]
-  kapitan-justice: [Capitan der Justitien, Capitän der Justitien, Capettan der Justitie]
+  kapitan: [Capitan]
+  kapitan-justice: [Capitan der Justitien, Capitän der Justitien, Capettan der Justitie, Capitan der Justitie]
   kapitulace: [Accord, accordieren]
-  kaplan: [Caplan, Capplon]
+  kaplan: [Caplan, Capplon, Caplon, Capellan, Cappellan, Kappellan, Capplan]
   karabina: [Pandalierrohr]
   karel-v: [Carolus, Carl, Keyser Carl, Carolum den fünfften, Karln, Keyserliche Maiestat]
   karetni-hra: [Kartenspiel, Kartenspiels]
@@ -467,26 +515,29 @@ tvary:
   - doppel Cartaun
   - Quartana
   - Quartanen
+  - Karthonen
+  - Quarton
   kartuse: [Carthusch, Carthausch, Cartusen, Patronen]
   kastel: [Castell]
   kastelan: [Tschachtlan, Tschachtlanen]
-  kat: [Nachrichter, Freymann, freyen Mann, Hencker, Scharpffrichter, Scharpffrichrer, Henckern, Nachrichters, Nachtrichter]
+  kat: [Nachrichter, Freymann, freyen Mann, Hencker, Scharpffrichter, Scharpffrichrer, Henckern, Nachrichters, Nachtrichter, Henckershanndt]
   kavalir: [Cavallier, Cavalier, Katz, Cavalieurs, Cavalieur]
   kazansti-tatari: [Kozausca]
   kladkostroj: [hohen zügen, Hebzeug, Hebezeug, Hepzeug]
   kladnice: [kloben]
   kladovy-vuz: [Plochwagen, Blochwagen, plechwagen]
   klepr: [Klepper, Kleppern, Klepperlin]
-  kleste: [Zang, Zangen, tenaille, forcipula, tenaglia]
-  knecht: [Knecht, Knechte, Kriegsknecht, Kriegßknecht, Knechten, Kriegsknechten, Kencht]
+  kleste: [Zang, Zangen, tenaille, forcipula, tenaglia, schießzang]
+  knecht: [Knecht, Knechte, Kriegsknecht, Kriegßknecht, Knechten, Kriegsknechten, Kencht, Fändlin Knecht]
   kocka: [Katzen, Katze]
   kodros: [Codro]
-  kohout: [Han, Hanen, Hahnen, Hahn]
+  kohout: [Han, Hanen, Hahnen, Hahn, haanen]
   koleckar: [Truchenlauffer]
   kolmice: [Perpendicular, Perpendicular lini, Bleyrechte lini, Pley rechte lini, pleyrichtig]
   komandant: [Commandant, Commandanten]
   komis: [Commis, Commiß, Commis Ordnung, Commiß Ordnung]
-  komisar: [Commissari, Commissarien, Commissarius, Comissarius]
+  komisar: [Commissari, Commissarien, Commissarius, Comissarius, kriegs Commissarius, Commissario]
+  komora-miny: [Kammeren]
   komorove-delo: [Kamerbüchse, Kamerbüchsen]
   kompanie: [Compagnie, Compagnien, Companie]
   kompas: [Combaß, Compaß]
@@ -505,27 +556,30 @@ tvary:
   - Contrascarpen
   - Contrascarps
   konvoj: [Convoy, Convoi, convojieren, Convoyen, Convojen]
-  kopinik: [Spiesser]
+  kopi: [Reyßspieß, Glenen, Reitspies, Lantzen]
+  kopinik: [Spiesser, spisser]
   kord: [Dägen, Rappier, Rappiers, Degen]
   korec: [Scheffel, Schäffel, Schaff]
   koristnik: [Beuthgänger]
   kornelius: [Cornelius]
   korner: [Körner]
   kornet: [Cornet]
-  korouhev: [Fahne, Standarte, Fanen, Hauptfanen, Fahnen, Fane]
+  korouhev: [Fahne, Standarte, Fanen, Hauptfanen, Fahnen, Fane, Panier, Rennfenlein]
   korouhevni-junkr: [Fahnen-Juncker]
   koruna: [Kronen, Krone, Cronen]
   korunni-dilo: [Kronwerck, Kronwerk, Cronwerck, opera Coronata, Couronnes]
   kotlar: [Heerbaucker, Heerpaucker]
   kotouc: [Scheibe, Scheiben, scheib]
-  koule: [Kugel, Kuglen, Kugeln, schlahende kuglen, Kogel, Kogeln, schlagende Kugeln, schlagenden Kugeln, blei Kugel]
+  koule: [Kugel, Kuglen, Kugeln, schlahende kuglen, Kogel, Kogeln, schlagende Kugeln, schlagenden Kugeln, blei Kugel, seinen Kuglen]
   kozena-trubice: [ledern Rörn]
   kozlikova-puska: [Bockbüchse, Bockbüchsen, Bockbüchßlin]
   kralovska-pevnost: [Real, Realvestung, Royal, Hauptschantz, Hauptwerck]
   krateros: [Craterus, Crateri]
-  krejcar: [Kreützer, Kreutzer, Kreuzer]
+  kratka-zbran: [kurtzen Wehre]
+  krejcar: [Kreützer, Kreutzer, Kreuzer, Creutzern, creutzer]
   kridlo: [Flügel, flüglen]
-  krizovy-jezek: [creutz Hespel, Creutzhespel]
+  krizovy-jezek: [creutz Hespel, Creutzhespel, Creutzhaspel]
+  krizovy-sik: [Creutzordnung]
   krok: [schrit, Schritt]
   kropac: [Morgenstern, Morgensternen]
   kruh: [Ring, ringe, Rinck]
@@ -533,6 +587,7 @@ tvary:
   kryta-cesta: [bedeckter Weg, bedeckte Weg, Corridor, chemin couvert, bedeckten weg, via cooperta, strada coperta, vallado]
   kun: [Pferdt, Pferd, Pferden, Roß, Rosse, Rossen, Wagen Pferdt, Wagenpferdt]
   kurtina: [Courtine, Cortine, Curtine, Cortin, Cortina, Chorda]
+  kuse: [Armbrosten]
   kvadrant: [Quadrant, Quadraten]
   kvartyr: [Quartier, Quartiern, quartiren, Quarttier, Quartir, Quartirs]
   kvartyrmistr:
@@ -545,11 +600,14 @@ tvary:
   - Quartiermeistern
   - Quartier meister
   - Quartirmeister
+  - Quatiermeyster
+  - Quartier vnd Wachtmeyster
   kvintlik: [Quintat, quintlin, Quentlein]
   kyneta: [Wassergräblin]
   kyros: [Cyro]
-  kyrysnik: [Kürisser, Kürissern, Currassier, Kurisser]
-  lafeta: [Gefäß, Gefeß, gefeß, gefessen, Lavyten, Laffuyten, Stuck-Wägen, Laden, Schafft, Schäfften, Lade, fessen]
+  kyrys: [Küriß, Körres, Cürras]
+  kyrysnik: [Kürisser, Kürissern, Currassier, Kurisser, Körisser]
+  lafeta: [Gefäß, Gefeß, gefeß, gefessen, Lavyten, Laffuyten, Stuck-Wägen, Laden, Schafft, Schäfften, Lade, fessen, Gefes, halber gefäß]
   lancknecht:
   - Landsknecht
   - Landsknechte
@@ -566,27 +624,30 @@ tvary:
   - Landtßknechten
   - Landesknechten
   - Landesknecht
+  - Landßknecht
+  - Landtskecht
   langobardi: [Lamparter]
   lavater: [Lavater, Lavatern, Hans Conrad Lavater]
   lechler: [Johann Lechler, Johan Lechlern]
-  ledek: [Salpeter, Salpeter sieder, Salbeter, Salpetter, Salpeters, Saluter, Salutter]
+  ledek: [Salpeter, Salpeter sieder, Salbeter, Salpetter, Salpeters, Saluter, Salutter, Salyter]
   lehengeld: [Lehengeldt, Lehengelt, Lehengeld]
-  lehka-jizda: [ringe Pferd, ringe Pferdt, ringen pferden, ringen zeug, ring Roß, ringe Pferde]
+  lehka-jizda: [ringe Pferd, ringe Pferdt, ringen pferden, ringen zeug, ring Roß, ringe Pferde, geringe Pferdt, geringen pferd, geringen pferde, geringer pferde, leicht pferden]
   leno-dulni: [Lehen, lehen]
   letze: [Letze, Letzen, Letz, Letzinen, Letzin]
-  lezeni: [Läger, Lager, Låger, Feldläger, Feldtläger, Feldleger, Leger, Legern, legers, Hauptleger, Veldleger, Veldtleger]
+  lezeni: [Läger, Lager, Låger, Feldläger, Feldtläger, Feldleger, Leger, Legern, legers, Hauptleger, Veldleger, Veldtleger, Heerlägers, Nachtleger, Winterlager, Legerlein]
   libra: [Pfund, Pfundt]
   lici-forma: [Mödel, Model]
   limmat: [Limmat, Limmat-Fluß]
   linie-hrdla: [Källinie, Källinien, linea faucium]
   liny-houf: [faulen hauffen, fauler hauffen, faule hauffen]
-  lisa: [hurden, reyßgeflochtene hurden]
+  lisa: [hurden, reyßgeflochtene hurden, Hürt]
   litec-del: [Büchsengiesser]
   livonsko: [Ifflandt]
-  lodni-mistr: [Meisterman, Patron]
+  lodni-mistr: [Meisterman, Patron, Schiffmeister]
   lodni-rad: [Schiffs Ordnung, SchiffsOrdnung, Schiffordnung, Schieffordnung]
-  loket: [Elen, elen]
-  losament: [Losament, Losement, Losamenter, Losamenten, Losamentern, losiern, losiert, lastierung, vorlosieren]
+  lodstvo: [Armada]
+  loket: [Elen, elen, Ellen, dumellen]
+  losament: [Losament, Losement, Losamenter, Losamenten, Losamentern, losiern, losiert, lastierung, vorlosieren, Losierung, losiment]
   lot: [Lot, Loth]
   lukas: [Lucas]
   marcel: [Marcell, Marzel]
@@ -597,8 +658,8 @@ tvary:
   matrace: [Materitz, maderitz]
   matros: [Matrosen]
   maxmilian-i: [Keyser Maximilian, Maximilian, Maximilianus Primus]
-  maz: [Maß, massen]
-  medirytina: [Kupfferblat, Kupfferblatt]
+  maz: [Maß, massen, Maaß]
+  medirytina: [Kupfferblat, Kupfferblatt, Kupffer-rissen]
   meersburg: [Merßpurg]
   memnon: [Memnon]
   merice: [Metzen]
@@ -612,7 +673,7 @@ tvary:
   minos: [Minos Gnosius]
   mir: [Frid, Friden, frid nemen, frid gebieten, Friede, frieden]
   mirka: [Simri, Simern]
-  mistodrzici: [Statthalter, Statthalteren]
+  mistodrzici: [Statthalter, Statthalteren, Statthallter]
   mistr-dila: [Werckmeister, Werckmeisters, Werckmeystern]
   mistr-lodniho-mostu: [Schiffbrückenmeister]
   mistr-vozove-hradby: [Wagenburgmeister, Wagenburgmeisters, Wagenburg meister, Wagenburgkmeister]
@@ -620,23 +681,27 @@ tvary:
   mojzis: [Moses]
   montbeliard: [Mimpelgart, Mömpelgart]
   moskvane: [Musca, Muscabiter, Muscam, Mosca]
-  most: [Brücken]
-  mozdir: [Mörser, Morser, Böller, Merthier, Böler, Bölern, Mörsser, Mörsers, Möser, halb Mörser, Mortier, Mortiers, Mortiern]
-  munice: [Munition, Municion, Monition, Mundicey, Mundiceyen]
+  most: [Brücken, Bruckwägen, Brücken Wagen, Brück, Pruggen, Brugkwägen, Prugkwagen]
+  mozdir: [Mörser, Morser, Böller, Merthier, Böler, Bölern, Mörsser, Mörsers, Möser, halb Mörser, Mortier, Mortiers, Mortiern, Mörsel, halb Morthier, halben Morthier]
+  munice: [Munition, Municion, Monition, Mundicey, Mundiceyen, Kriegs Munition, gemeine Munition, Mundicey wägen]
   munster: [Münster]
   musketa: [Musquete, Musqueten, Muskete, Musquet, Mußqueten, Lunden Rohr, Musquetten]
   musketyr: [Musquetierer, Musquetier, Musquetirer, Musquetierern]
-  nabijak: [Ladstecken, Ladstock, Ansetzkolben, ansetz kolben]
+  nabijak: [Ladstecken, Ladstock, Ansetzkolben, ansetz kolben, Ladstangen, Ladstanngen]
   nabijeci-lopatka: [Ladschauffel, Ladschaufflen, Ladschauflen]
   najemne-za-stanoviste: [Bestandt gelt]
+  najezd: [streiff]
   nakrcnik: [Ringkragen, Rinckkragen]
   nakupci: [Spenitor, Spenditor]
   nalez: [ausweisung, ausweisunge]
   nalezce-prava: [Rechtsprecher, Rechtsprechern, Rechtsprechen]
+  naramenice: [Achsseln]
   narovnani: [mittel]
+  nasep: [Schütten]
   naslapny-jezek: [Fußangel, Fußänglen, Fußeisen, Lämeysen, Murices, tribuli]
   navijak: [Haspel, Hespel]
   nejvyssi-hejtman:
+  - Obersten Hauptmanns
   - Obersten Hauptman
   - öbersten Hauptman
   - Öberst Hauptman
@@ -647,6 +712,8 @@ tvary:
   - Oberst Hauptmann
   - OberstHauptman
   - Obersten Hauptmans
+  - oberste Hauptleut
+  - öbristen Hauptlewt
   nejvyssi-hejtmanstvi: [Obersten Hauptmanschafft]
   nejvyssi-polni-hejtman:
   - Kriegesobersten
@@ -693,7 +760,9 @@ tvary:
   - Kriegs Oberster
   - Kriegs Obersten
   - KriegsObersten
-  nejvyssi-porucik: [obersten Leutenant, Obersten Leutenants]
+  - Obersten General Hauptmann
+  - Oberster Feldauptman
+  nejvyssi-porucik: [obersten Leutenant, Obersten Leutenants, obristen Leutenapmt]
   nejvyssi-vachmistr:
   - Oberste Wachtmeister
   - Obersten Wachtmeister
@@ -714,7 +783,7 @@ tvary:
   nizsi-sikovatele: [Vnter Befelchsleut, Vnterbefelchsleut, Weibels Weibeln]
   norove: [Norweden]
   numa: [Numa Pompilius]
-  obchuzka: [Scharwachten, Scharwacht, Rond, Ronde, Runde, Ronden, Rondewacht]
+  obchuzka: [Scharwachten, Scharwacht, Rond, Ronde, Runde, Ronden, Rondewacht, Scharwach, die Ronde thun]
   obchuzkova-cesta: [Ronde-weg, Chemin de Ronde, chemin des rondes, runde weg]
   obec:
   - Gemein
@@ -731,9 +800,11 @@ tvary:
   - gemain man
   - Gemain man
   - Gemeine
+  - gemainem Mann
+  - Gemainer Knecht
   obecni-sikovatel: [Gemeinweibel, Gemeynweybel, gemeyn weybel, gemeyn Weybel, gemeynen Weybel]
   obloukovy-vystrel: [bogenschoß, Bogen schůß]
-  obourucni-mec: [Schlachtschwert, Schlachtschwerter, Bidenhänder, Zweihänder]
+  obourucni-mec: [Schlachtschwert, Schlachtschwerter, Bidenhänder, Zweihänder, Schlachtschwerd]
   obranna-linie:
   - Streychlinie
   - Streychlinien
@@ -757,12 +828,12 @@ tvary:
   - Angulus defensionis major
   obvodni-hejtman: [Quartierhauptmann, Quartier-Hauptleuth, Quartierhauptleuhten]
   obvodova-hradba: [Rinckmawr, Ringmauer]
-  obzalovany: [Verantworter]
+  obzalovany: [Verantworter, Vorklagten]
   obzor: [Horizont, Horizonten]
-  ochoz-valu: [Walgang, vallum ambulacri, terreplein]
+  ochoz-valu: [Walgang, vallum ambulacri, terreplein, Gang]
   ochranna-brana: [Schutzporte, Schutzporten]
   ochranny-list: [Saluaguarden, Salvaguardia]
-  odchodne: [abzug]
+  odchodne: [abzug, abzog]
   oddil: [Trouppen, Trouppe, Trüpplein, Truppen]
   odmerka-naloze: [Ladmaß, Ladung, Ladungs masse, Ladungen]
   odpurce: [Widerpart, Widerparts]
@@ -770,7 +841,7 @@ tvary:
   odstup: [Distantz, Distanz]
   ohniva-kocka: [feur Katzen, Feurkatzen]
   ohniva-koule: [Fewrkugel, fewrkuglen, Feuerkugel, Feur Kugel, Feurkugeln]
-  ohnivy-mozdir: [Feuerbüchse, Fewrbüchse, Fewrbüchsen, Fewrbüchßen, Fewrmörsel]
+  ohnivy-mozdir: [Feuerbüchse, Fewrbüchse, Fewrbüchsen, Fewrbüchßen, Fewrmörsel, Fewrböllern]
   ohnostroj:
   - Fewrwerck
   - fewrwerck
@@ -784,24 +855,27 @@ tvary:
   - Feurwerffen
   - Fewer
   - Feurzeugs
-  ohnostrujce: [Fewrspeutzer, Fewerspeutzern, Fewrwercker]
+  - Fewerwergk
+  ohnostrujce: [Fewrspeutzer, Fewerspeutzern, Fewrwercker, FewrwerckMaister]
   ohrloffel: [Böhmischen Ohrlöfflen]
   okovy: [Eysen]
   olovene-delo: [Bleyen Büchsen]
+  olovnice: [Bleywaagen]
   oranzsky: [Printzen]
   ort: [ort, Ort, Orth, Ortsgülden]
   osobni-lekar: [Leibartzet, Leibartzt, Leibartz]
   otocny-kotouc: [zwerch wendtscheiblin, zwerch wentscheiblin, schweiben, wendscheiblein, wendscheib]
-  pacholek: [Jung, Junge, Jungen, buben, Bůben]
-  padaci-mriz: [Schutzgatter, Schußgetter]
-  palec: [Daumen, zoll]
+  pacholek: [Jung, Junge, Jungen, buben, Bůben, Bub, bube, Knaben]
+  padaci-mriz: [Schutzgatter, Schußgetter, schützgeter]
+  palec: [Daumen, zoll, Zöl, daumen oder zoll]
   palisada: [Palisade, Palissade, Palissaden, Pallisaden, Palissades, sudes præpilatæ]
-  pancerove-rukavy: [Pantzerermeln, Pantzer Ermeln]
-  panvicka: [Pfanne, Pfann, Pfan, Pfannen]
+  pancerove-rukavy: [Pantzerermeln, Pantzer Ermeln, pantzer Ermel]
+  pancir: [Bantzer]
+  panvicka: [Pfanne, Pfann, Pfan, Pfannen, Zündpfannen]
   papirius: [Papirio Cursore]
   parade: [Parade, Paraden]
   parkan: [Zwinger, Zwingeren]
-  partyzana: [Partisan, Partisanen]
+  partyzana: [Partisan, Partisanen, Barthesanen]
   patrola: [Patrollie, Patrollien]
   paveza: [Tartsche, Tartschen]
   pazba: [Laden, Schafft, Schaffts, Anschlag]
@@ -851,13 +925,17 @@ tvary:
   - Picken oder Spieß
   - Spiesses
   - Spieses
+  - Landsknecht spiessen
+  - zwerchspiessen
+  - Fůßknecht Spieß
   pikenyr: [Pickenierer, Pickenirer, Pikenier, Spießknecht, Spießknechten, Picquenier, Pickquenierer, Picquenierer]
   pionyr: [Bineurs, Bioneurs]
-  pisar: [Schreiber, Musterschreiber, Schreibers]
-  platce-zoldu: [Zahlherr, Zahlherren]
+  pisar: [Schreiber, Musterschreiber, Schreibers, Obristen Feldschreiber]
+  platce-zoldu: [Zahlherr, Zahlherren, Zal oder Pfennigmeystern]
   plechova-nadoba: [Plechenbüchsen, Plechbüchsen, Plechebüchsen, Plechnebüchsen, Plechnerbüchsen, Blechen Büchsen, Blechenbüchen, Blechbüchen]
   plocha-basta: [Blatte Bollwerck, plat Boulevart]
-  pluk: [Regiment, Regimenten, Regiments]
+  plosina: [Platteformen, plattenformen]
+  pluk: [Regiment, Regimenten, Regiments, Reysigen Regiment, Oberländischen Regiment]
   plukovni-delko: [Regimentsstücklein, Regimentstücklein, Regimentsstücklinen]
   plukovnik:
   - Oberst
@@ -872,9 +950,17 @@ tvary:
   - Regiments-Oberst
   - Oberster der Knecht
   - Regiments Obersten
+  - Fůßknecht Oberster
+  - Oberst der Fůßknecht
+  - Obersten aller Füßknecht
+  - Obersten der Fußknecht
+  - Obersten einer Besatzung
+  - gemeinen Obristen
+  - aller Fůßknecht öberster
   pobocnik: [General Adjutant, Adjutant, Adjutor]
   pobuda: [Meutzkopff]
-  pochodovy-sik: [Zugordnung, zug ordnungen]
+  pochoden: [Windlichte]
+  pochodovy-sik: [Zugordnung, zug ordnungen, ziehe ordnung, Zug Ordenung]
   podhejtman:
   - Vnterhauptmann
   - Vnterhauptleuth
@@ -886,18 +972,21 @@ tvary:
   - VnderHauptleüt
   - Vnderhauptman
   - Vnderheuptleute
+  - vndern Hauptleüten
+  - VnnderHauptlewt
+  - VnnderHauptman
   podkopavani: [vndergraben, Vndergraben]
-  podkopova-chodba: [Grafft]
+  podkopova-chodba: [Grafft, graff, Krafft]
   podkovar: [Huffschmidt, Huffschmit, Hufschmidt]
   podmajor: [Vnder-Major, Vnder-Majorn, Vnder-Wachtmeister]
   podmarsalek: [Vntermarschalck, Untermarschalk, vnder Marschalck, vnder Veldmarschalck]
   podplukovnik: [Oberst Leutenampt]
   podprapornik: [Vorfendrich]
   podzbrojmistr: [Vnterzeugmeister, Vnterzeugmeyster, Vnderzeugmeister]
-  pokladnik: [Pfennigmeister, Pfennigmeyster, Pfenningmeyster, Pfenningmeister, Pfennigmeysters]
+  pokladnik: [Pfennigmeister, Pfennigmeyster, Pfenningmeyster, Pfenningmeister, Pfennigmeysters, Tresonier]
   pokuta: [Peen]
-  polni-dela: [Feldgeschütz, Feltgeschos, Feldtgeschütz]
-  polni-hejtman: [Feldhaubtman, Feldhauptmann, Feldhauptman, Feldhauptmans, Feldthauptman, Feldhauptmanschafft, VeldHauptleütten, Feldoberster, Feldobersten, Feldoberst, Feldöbersten, Veltoberster, Veldt Oberster, Veldtoberster]
+  polni-dela: [Feldgeschütz, Feltgeschos, Feldtgeschütz, Feldgschütz, Veld Zewg]
+  polni-hejtman: [Feldhaubtman, Feldhauptmann, Feldhauptman, Feldhauptmans, Feldthauptman, Feldhauptmanschafft, VeldHauptleütten, Feldoberster, Feldobersten, Feldoberst, Feldöbersten, Veltoberster, Veldt Oberster, Veldtoberster, veldhaptman, Veldoberser]
   polni-kuchar: [Sudler, Garkoch]
   polni-lekar: [Feldartzet, Feldtartzet, Feld arzt, feldt Artzt]
   polni-marsalek:
@@ -921,11 +1010,11 @@ tvary:
   polni-znameni: [Kreide, Kreiden, Kreyde, Kreidenschuß, Kreidenschoß]
   polobasta: [halbe Bollwerck, halben Bollwercken]
   polovicni-kartouna: [Halb Cartaun, halb Cartaun, Halb Cartaunen, Halbe Cartaunen]
-  polovicni-kulverina: [halbe Schlange, halb Schlangen, Halbschlangen, Halbschlang]
+  polovicni-kulverina: [halbe Schlange, halb Schlangen, Halbschlangen, Halbschlang, HalbSchlanngen]
   pomer: [theilung, teilung]
   pompeius: [Pompeio]
-  pontonovy-most: [Schiffbrücke, Schiff brucken, Schiffbrucken, Schiffbrücken, Schiffbürcken, Schiffbrück]
-  poplach: [Lermen, Lärmen, Lerman]
+  pontonovy-most: [Schiffbrücke, Schiff brucken, Schiffbrucken, Schiffbrücken, Schiffbürcken, Schiffbrück, Schieffbrücken]
+  poplach: [Lermen, Lärmen, Lerman, Lermens-zeit]
   poplachove-shromazdiste: [Lermenplatz, Lermenplätzen, Lermenplatzes]
   poplachovy-zvon: [sturm glock]
   porucik:
@@ -942,12 +1031,16 @@ tvary:
   - Lutinant
   - Lutinanten
   - Leytinger
+  - Feldtmarschalcks Leutenants
+  - Leuthenannten
+  - Zewg Lutinanten
+  - Zeüg Lutinant
   posadka: [Besatzung, Besakung, Besatzungen, Zusatz, Garnison, Guarnison, Besaßung, besetzung]
   postoj: [Postur, Stand, Standt]
   postojovy-sik: [Stellordnung]
   postovni-jezdec: [Postbereitter, Postbereittern]
   postranni-zbran: [Seitenwehr, Vnderwehren]
-  poterna: [Postpörtlein, Außlaßpörtlein, Poterne, Ausfall-pforten]
+  poterna: [Postpörtlein, Außlaßpörtlein, Poterne, Ausfall-pforten, Soratori]
   povel: [Commandement, Befelch, Befehls wörter, Befelchs wörter]
   pozarni-mistr: [Brandtmeister, Brandmeister]
   prach:
@@ -970,10 +1063,15 @@ tvary:
   - Büchsenpuluer
   - Büchenpuluer
   - schießpuluer
+  - handtbüchsen puluer
+  - Puluerwägen
+  - Pulverwägen
   prachova-patrona: [Kardetsche, Kardetschen]
-  prachovnicka: [Zündfläschlein, Zündtfläschlein, Zündtfleschlin, Ladfleschlein, Ladfleschlin]
-  prak: [Schlencker]
-  praporec: [Fähnlein, Fändlin, Fåndlin, Fendlin, Fähnlin, Fändlins, Fändlein, Fendlein, Fendlinen, Fendlem, Fenlein, Fenleins, Fenlin]
+  prachova-stopa: [Laufffewr, laufffewrlein]
+  prachovnicka: [Zündfläschlein, Zündtfläschlein, Zündtfleschlin, Ladfleschlein, Ladfleschlin, zündtfleschen, Zündhorn]
+  prak: [Schlencker, Schlengern, Schlingken]
+  prapor: [Paner]
+  praporec: [Fähnlein, Fändlin, Fåndlin, Fendlin, Fähnlin, Fändlins, Fändlein, Fendlein, Fendlinen, Fendlem, Fenlein, Fenleins, Fenlin, Schützen Fändlin, Fänlin, Fehnlein]
   prapornik:
   - Fähnrich
   - Fänderich
@@ -987,10 +1085,10 @@ tvary:
   - Fenndrich
   - Fenndrichen
   - Fenrich
-  pravo-dlouhych-kopi: [Recht der langen Spieße, durch die Spieß jagen, Spießrecht, gassen, lange Spies Recht, Langespies Recht]
+  pravo-dlouhych-kopi: [Recht der langen Spieße, durch die Spieß jagen, Spießrecht, gassen, lange Spies Recht, Langespies Recht, langen Spiesse]
   predkup: [Fürkauff, für zukauffen]
-  predprsen: [Brustwehr, Brustwehren, Parapet, Parapetta, parapeta, Brustwehrinen, Brustwehre, thorax, lorica]
-  predvoj: [Vorzug, Vortrab, Vorhut, Avantguarde, für zug, fürzug, vor vnd nach zugs, vorhůt, Vorwarth]
+  predprsen: [Brustwehr, Brustwehren, Parapet, Parapetta, parapeta, Brustwehrinen, Brustwehre, thorax, lorica, Parapetta oder Brustwehre]
+  predvoj: [Vorzug, Vortrab, Vorhut, Avantguarde, für zug, fürzug, vor vnd nach zugs, vorhůt, Vorwarth, Renhauffen, Vorziehen]
   predvojova-korouhev: [Rennfanen, Rennfänlin, Rennfändlin, Rennfahne, Renfanen, Renfan, Xenfanen, Renffan, Rennfendlin]
   prehlidka:
   - Musterung
@@ -1008,13 +1106,19 @@ tvary:
   - vngemustert
   - Musterzettel
   - Muster Zettel
+  - blinde musterung
+  - mustert
+  - abmusterung
+  - Musterzetel
+  - Musterzetels
   prehlidkovy-komisar: [Musterherr, Musterherren, Musterherrn, Musterherm, General-Musterherr, Muster Herr]
   prehlidkovy-mistr: [Mustermeister, Mustermeyster]
-  prijezdne: [anreyt gelt, Anrittgeld, reitgelt, anrit, anrit geld, anrit gelts, anrit gelt, Anritgelt, Anrit gelt, anritgelt]
-  prikop: [Graben, Gräben, Fossé, fosse, fossa]
+  prijezdne: [anreyt gelt, Anrittgeld, reitgelt, anrit, anrit geld, anrit gelts, anrit gelt, Anritgelt, Anrit gelt, anritgelt, Anreitens, anrits gelt]
+  prikop: [Graben, Gräben, Fossé, fosse, fossa, greben, blinde Gräben]
   prikryty-pokrm: [verdeckt Essen, verdeckten stücke]
+  prilba: [Beckelhauben, Hauptharneschen, Hauptharnischen, Helmlin]
   pripijeni: [zůtrincken, zůtrinckens, Zutrinken]
-  prisaha: [Eyd, Eydt, Eid, Endt, eyds, eydts, schweren]
+  prisaha: [Eyd, Eydt, Eid, Endt, eyds, eydts, schweren, Meineyds, Eydts pflicht, Eyds pflichte, leiblichen Eyd]
   prisedici:
   - Gerichtsleuth
   - Gerichtßleuth
@@ -1030,6 +1134,7 @@ tvary:
   - Schepffen
   - GerichtLewten
   - Gerichtlewt
+  - Schöpffen
   profous:
   - Profos
   - Profoß
@@ -1048,13 +1153,23 @@ tvary:
   - Prouofen
   - Prouosen
   - Prouos
+  - Oberst Profoß
+  - Oberster Profoß
+  - Obersten Profoß
+  - Oberst Feldtprofoß
+  - Obersten Feld Profosen
+  - Oberst Veldt Prouoß
+  - Prouosen der Artelarey
+  - Prouoß der Ritterschafft
+  - Ritterschafft Prouoß
+  - des Obersten Profosen
   profousuv-pacholek: [Steckenknecht, Steckenknechte, Steckenknechten, Stecken Knecht]
   protiaprose: [Gegenlauffgräben, Gegenapprochen, contre approches]
   protimina: [Contramine, Contraminen, Contremine, cuniculi reciproci]
   protipisar: [Gegenschreiber, Controlleurs]
   protivnik: [Gegentheil, gegentheil, gegentheils]
   provazove-ovazani: [schnürgebendt, schnürgebent]
-  proviant: [Profandt, Profand, Prouandt, Proviant, Prouand, Commiß, Commis, Vivres, Viures, Prouiant, Prouant, Proutant, Prouiandt, Poruiant]
+  proviant: [Profandt, Profand, Prouandt, Proviant, Prouand, Commiß, Commis, Vivres, Viures, Prouiant, Prouant, Proutant, Prouiandt, Poruiant, Profiandwagen, Profiantwägen, Brouand, Brouandt]
   proviantmistr:
   - Profandtmeister
   - Profandtmeyster
@@ -1069,6 +1184,7 @@ tvary:
   - Prouiantmeister
   - Prouiantmeistern
   - Proutantmeister
+  - Oberster Feldtprofandtmeyster
   proviantni-pan:
   - Proviantherr
   - Proviant-Herr
@@ -1084,15 +1200,19 @@ tvary:
   - Oberster Prouiantherr
   - Oberst Prouiantherr
   - Prouiant herrn
+  - Prouiantherrn ampt
   proviantni-trziste: [Prouiantplatz, Prouiantpletzen]
-  prulom: [Bresche, Breschen, Breche, Ruina valli, bruch des Wals]
+  prst: [finger]
+  prulom: [Bresche, Breschen, Breche, Ruina valli, bruch des Wals, löcken, lucken]
   prulomova-dela: [Prechgeschütz, Brechgeschütz, Prech]
-  prusmyk: [Paß, peß, Pessen]
+  prusmyk: [Paß, peß, Pessen, Päß vnd Clausen]
   prut: [Ruthe, Ruhte, Ruhten, Ruthen, Růden, růdt]
-  pruvodni-list: [Paßport, Paßbort, Paßporten, Paßborten, Paßworten, Pasport, Passeport, Pasporten, Paßpfort, Passporten, Basporten, Pastport]
+  pruvodce: [Gitz, Wegweiser]
+  pruvodni-list: [Paßport, Paßbort, Paßporten, Paßborten, Paßworten, Pasport, Passeport, Pasporten, Paßpfort, Passporten, Basporten, Pastport, Bassbrůffen, Baßporten]
   pruzkum: [recognoscieren, Recognoscierer]
   prvni-list: [erste Blat, ersten Blat, ersten Blats, erst Blat]
   pulmesic: [halber Mond, halben Mönen, Halbmön, halbe Mön, halbe Mönd, Halber Mon, demies lunes, luna dimidiata]
+  pulpika: [halben Spiessen, halbe Spieß, halben Spieß]
   puskar:
   - Büchsenmeister
   - Büchsenmeyster
@@ -1106,31 +1226,32 @@ tvary:
   - Büchsemeister
   puskarstvi: [Büchsenmeisterey, Büxenmeisterey, Büxenmeysterey, Büchsenmeistery, Geometrische Büxenmeisterey]
   puskovy-strelec: [Büchsenschütz, Büchsenschützen]
-  pytel-s-vlnou: [Wollsack, Wollsäcken]
+  pytel-s-vlnou: [Wollsack, Wollsäcken, Wolnsack]
   rada: [Glied, glid, glider, glidern, Glideren, Glid, Glider, gliede, glieder, gliedsweiß]
   radce: [Rähte, Rehte, Rethe]
   raketa: [Racket]
-  ranhojic: [Feldscherer, Feldtscherer, Feldschärer, Feldtschärer, Wundartzt, Wundartzet, Wundartzets, wundt artzten]
+  ranhojic: [Feldscherer, Feldtscherer, Feldschärer, Feldtschärer, Wundartzt, Wundartzet, Wundartzets, wundt artzten, Wundartz, Wundtartz, gemainen Wundartzt, Veldt wundartzt, Wundt Artzet, Balbier, Balbierer]
+  rapir: [Rapieren]
   ravelin: [Ravelin, Ravelein, Ravellein, Castellum defixum, moles]
   recnik: [Fürsprech, Fürsprecher, Fürsprechen, Vorsprecher, Redener]
   reduta: [Reduct, Reducten, Redoute, halbe Reducten, receptus]
   regulus: [Regulo]
-  rejstrik: [Register]
+  rejstrik: [Register, kriegß Registern, Registerbücher, zal Register, Muster-rodel, Rödel]
   remeslny-kus: [werckstück, werck stück]
   retransement: [Retrenchement, Retrenche, Abschnitt, Retranchieren, verschantzungen]
-  revers: [Reuers, Reuerß, Revers]
+  revers: [Reuers, Reuerß, Revers, Reuers brieff]
   reznik: [Metzler]
   rimska-rise: [Römischen Reich, Römischen Reichs, Heiligen Römischen Reichs, Römisch Reich]
   rise: [Reych]
   rondel: [Rondelle, Rondellen, Rondache, Ründel, Ründtel]
-  rota: [Rotte, Rott, Rotten, Rot, Roten, rotten weise, rotten weiß, Rottenweiß]
+  rota: [Rotte, Rott, Rotten, Rot, Roten, rotten weise, rotten weiß, Rottenweiß, Rotweiß]
   rotmistr: [Rottmeister, Rottmeyster, Rottmeystern, Rotmeister, Rotmeisters, Rotmeistern]
   rotni-druh: [Rottgesell, Rottgesellen, Gesell, Gesellen, Rotgesellen]
   rovnaci-pravitko: [Richtscheidt, Richtscheid]
   rovnomerne-tezke-teleso: [gleichlich schwer Corpus, gleich gewichtig Corpus, gleichlich schwere Cörper, gleichlich schweren Corpus, gleichlich schweren Cörpers, gleichlich schwerer Cörper, gleichliche schwere Cörper, gleichlichen schweren Corpus, gleichlichen schweren Cörperen, gleichlichen schweren Cörpers]
   rozkaz: [Ordre, Ordres]
   rozsudek: [Vrtheil, Vrteil, Vrtheils]
-  rubac: [Hawer]
+  rubac: [Hawer, Hewer]
   rucnice:
   - Handrohr
   - Handtrohr
@@ -1144,7 +1265,9 @@ tvary:
   - Handrorn
   - Handtror
   - Handtbüchsen
-  rumormistr: [Rhumormeister, Rumormeister]
+  - Handgeschütz
+  - Hanndt Ror
+  rumormistr: [Rhumormeister, Rumormeister, Romormeister]
   rychtar:
   - Schultheiß
   - Schultheyß
@@ -1160,12 +1283,14 @@ tvary:
   - Schultheis
   - Schultheisen
   - Schultherß
+  - Oberster Schultheyß
   ryn: [Rhein]
-  rytmistr: [Rittmeister, Rittmeyster, Ritmeister, Ritmeistern]
+  rytir: [Ritter]
+  rytmistr: [Rittmeister, Rittmeyster, Ritmeister, Ritmeistern, Ritmeiser]
   sackman: [Sackmann]
   sah: [Klaffter, Klafftern]
   saint-dizier: [Sanctesier]
-  sance: [Schanze, Schantz, Schanzen, Schantzen, Schansen, verschantzen, beschantzen, zwerg Schantz]
+  sance: [Schanze, Schantz, Schanzen, Schantzen, Schansen, verschantzen, beschantzen, zwerg Schantz, schäntzlein, Sternen-Schantzen]
   sancir:
   - Schanzbauer
   - Schantzbawr
@@ -1181,7 +1306,9 @@ tvary:
   - Quasitorn
   - Schantzern
   - Quastores
-  sancmistr: [Schanzmeister, Schantzmeyster, Schankmeysters, Schantzmeysters, Schantzmeister, Schantzmeisters]
+  - Schanntz Pawren
+  - Schantz Pawren
+  sancmistr: [Schanzmeister, Schantzmeyster, Schankmeysters, Schantzmeysters, Schantzmeister, Schantzmeisters, Schanntzmaisters]
   sancovni-kos: [Schanzkorb, Schantzkorb, Schantzkörben, Gabbionaten, gabions, gabionatten, Körb, Schantzkörbe]
   sarfmece:
   - Scharpffmetze
@@ -1193,16 +1320,20 @@ tvary:
   - Scharpffemetzen
   - Scharpffenmetzen
   - Scharpffmetz
+  - ScharpffeMetz
+  - Scharpffemätz
   sarvatka: [Scharmützel]
   sasko: [Sachsen]
   sazba: [Tax, Tay]
   scipio: [Scipio, Scipione]
-  sekane-zelezo: [schifferling]
+  sekane-zelezo: [schifferling, Eysine schret]
+  sekera: [Agsten, Beyel]
   sergius-pavel: [Sergius]
   serpentina: [Scharpffentin, Serpentin, Serpentina, Scharpffentinlin]
   sertorius: [Sertorius, Sercorius]
   serzant: [Sergeant, Sergeanten]
   sextus-tarquinius: [Tarquinius]
+  shromazdiste: [Randevous]
   sik:
   - Ordnung
   - Schlachtordnung
@@ -1226,6 +1357,7 @@ tvary:
   - ordenungen
   - gewaltig hauff
   - geuierdte Ordenung
+  - Battaille oder Schlachtordnung
   sikovatel:
   - Feldweibel
   - Feldtweybel
@@ -1241,10 +1373,13 @@ tvary:
   - Feldwebeln
   - Feldwebel
   - Feltwebel
-  sira: [Schwefel, Schwefels, Schwebel]
+  - Weyblin
+  - Söld Waybel
+  sira: [Schwefel, Schwefels, Schwebel, lebendigen Schwebel, Schwäbel]
   siroky-sik: [breite Ordnung]
   slavik: [Nachtigall, Nachtgall, Nachtigaln]
   slechtic-od-del: [Edelmann vom Geschütz, Edelleuth von dem Geschütz, Edel man der Artolorei, Edelman der Artolorei]
+  slevac: [Stückgiesser]
   slunecni-koruna: [Sonnenkronen]
   sluzebni-list:
   - Bestallung
@@ -1260,12 +1395,14 @@ tvary:
   - bestallunge
   - bestelbreiff
   - Kriegsbestallung
+  - öbersten Zeügmaisters Bestallung
   smena: [Schicht, schichten, schiechten]
   smoleni: [däff, däffe, gedäfft]
   smolna-panev: [Hartzpfannen]
   smolny-venec: [Bächring, Bächringen, Bechring]
   smula: [Bech]
-  soucet-strany: [Summa lat., Summa lat]
+  sosy: [Schürtze]
+  soucet-strany: [Summa lat., Summa lat, Summa latris]
   soud:
   - Gericht
   - Gerichtsordnung
@@ -1279,44 +1416,51 @@ tvary:
   - Regiments Gericht
   - Reutter Recht
   - Reuter recht
-  soudek: [Donnen, Don, Tonne]
-  soudni-hul: [Stab, Stabs, Gerichtsstab]
+  - Gerichts bůch
+  - Rechtstag
+  - Kriegs-Recht
+  soudek: [Donnen, Don, Tonne, Ton]
+  soudni-hul: [Stab, Stabs, Gerichtsstab, Stabhalter]
   soudni-misto: [Malstatt, malstat]
-  soudni-ohrada: [Gerichts Schrancken, Schrancken, Banck]
-  soudni-pisar: [Gerichtschreiber, Gerichtsschreiber, Gerichtschreibers]
+  soudni-ohrada: [Gerichts Schrancken, Schrancken, Banck, spanne die Banck, die Banck spannen]
+  soudni-pisar: [Gerichtschreiber, Gerichtsschreiber, Gerichtschreibers, Grefier]
   soudni-sikovatel: [Gerichtsweybel, Gerichts Weybel, Gerichtßweybel, Gerichtsweibel, Gerichtswetbel, Gerichtswebel]
   spanele: [Spanische, Spanier]
   spice-basty: [Punct des Bollwercks, Bollwerckspitz, Bollwerckspunet, angle flanqué, Angulus propugnaculi]
   spice-siku: [Spitzen, spitz]
+  spor: [irrung, spenn]
   spoust: [Trucker]
   spravce-koristi: [Beuthmeister]
-  spravce-sypky: [Kastenpfleger]
+  spravce-sypky: [Kastenpfleger, Castenvogt]
   spravce-zbrani: [Capitain des armes, Rüstmeister, Rüstmeisteren, Gewehrmeister]
   spravce-zbroje: [Zeugwart, Zeugtvart, Zeugwarten, Zeugwartten, Zewgwart, Zewgwarten]
   sprisezenstvi: [Eydgnoschafft, Eydgnossen]
-  srub: [Blochhauß, Blochhaus, Blochheuser, Blockheuser, Blockhäuser, Blochauß, Blochäuser, Blochäusern, Blochausz, Blochaus]
+  srub: [Blochhauß, Blochhaus, Blochheuser, Blockheuser, Blockhäuser, Blochauß, Blochäuser, Blochäusern, Blochausz, Blochaus, Plocheuser, Polchhauß]
   staketa: [Stagket, Stagketen, Stacket, Staketen, Stacketen]
-  stanoviste: [Posten, Post]
+  stan: [Gezelten, Zellt, Zeldt]
+  stanoviste: [Posten, Post, Wachtposten]
   stav: [Stath, Staat, stadt, standt, stant, stat, Stadt]
   stavebnik: [Bawherr, Bawherren]
   stavitel: [Bawmeister, Bawmeyster, Bawmeistern, Bawmeisteren]
+  stehenice: [Dielingen, Dielüngen]
   stit: [Schilt, Schilten, Targe]
   stitovy-vuz: [Schirmwagen, wagen mit schirmen]
   stocket: [Stocket]
-  stola: [Stol, Stollen, stollen]
+  stola: [Stol, Stollen, stollen, stolle]
   stolice: [stůl, stůllen]
   stolnik: [Trückfäß, Oberster Trückfäß]
-  stopa: [Schuh, Schuhe, Schuch, Fuß, werckschuh, schuhen, schůch, schůh, Schůhen, schůhß]
-  stopina: [wag Puluer]
+  stopa: [Schuh, Schuhe, Schuch, Fuß, werckschuh, schuhen, schůch, schůh, Schůhen, schůhß, werckschůch]
+  stopina: [wag Puluer, anleüff]
   strana-sporu: [Part]
-  straz: [Wacht, Wachten, wachen, wächter, Wach]
-  strazce-prachu: [Puluerhüter, Puluer Hüter, Puluerhüters, Pulver Hütter, Puluer Hütter]
-  strazni-listek: [Wachtzedel, Nachtzedel]
+  straz: [Wacht, Wachten, wachen, wächter, Wach, Tagwacht, vorwacht, Schildwache, Tagewache, Tagwach, nachwach, vorwach, Beywacht, Beywachten, gedopplierte Schiltwachten, Ordinari- Wachten, Particulierwachten]
+  strazce-prachu: [Puluerhüter, Puluer Hüter, Puluerhüters, Pulver Hütter, Puluer Hütter, Pulferhüter, Pulferhütern]
+  strazni-listek: [Wachtzedel, Nachtzedel, wachzedel]
   straznice: [Corps de garde, Corps de guarde, Haupt-Corps de garde, Wachthauß, Wachthäuser]
   strelec: [Schütz, Schütze, Schützen, Handtschützen]
-  strelec-z-rucnice: [Rorschützen]
+  strelec-z-rucnice: [Rorschützen, Büchssen Schützen, Handtschütz]
   strelecky-kosik: [Schützenkörblein, Schützenkörbleinen, Corbeilles, corbulæ]
   strettnuti: [treffen]
+  strilna: [schußloch]
   sturmhaspel:
   - Sturmhäspel
   - Sturmhaspel
@@ -1329,7 +1473,7 @@ tvary:
   - Echini
   sturmhauba: [Sturmhauben, Sturmhaube]
   stuttgart: [Stutgarter, Stutgarters]
-  stuver: [Stiber]
+  stuver: [Stiber, stüber, Stübern]
   sulla: [Sulla, Sylla]
   summa-summarum: [Summa summarum]
   svadrona: [Geschwader, Squadron, Squadronen, Squadronenweis, Schwader]
@@ -1342,36 +1486,39 @@ tvary:
   tarasnice: [Tarrasbüchse, Tarras Büchsen]
   tazeni: [Zug, Feldzug, Heerzug, Feldtzug, Zügen, Turckenzug, Zuge, Zugs, züg, Züge, Türckenzug, Kriegßzug, Veldzug, Veldzugs, Heerzugs]
   tazne-naradi: [Fürschlege, Fürschlegen]
-  tazny-kun: [Zugpferdt, Zupferdt, Ziehroß, Ziehpferden]
+  tazny-kun: [Zugpferdt, Zupferdt, Ziehroß, Ziehpferden, Wagen Ross, wagen Rossen]
   teck: [Teck, Tegkh]
-  telesny-trest: [Leibsstraaff]
+  telesny-trest: [Leibsstraaff, leibstraff]
   tempo: [Termin]
   tercovnice: [Zilbüchse, Zilbüchsen, Zilror, zil Büchsen, Zil ror]
-  tezka-dela: [gewaltige Geschütz, gewaltigen Geschütz]
+  tesak: [Plauten]
+  tezka-dela: [gewaltige Geschütz, gewaltigen Geschütz, gewaltig Geschütz, schwere geschütz, grobes Geschütz, grosse Geschütz]
   tezka-kulverina: [Notschlange, Nothschlange, Notschlang, Notschlangen, Nothschlangen]
   theodosius: [Theodosius]
-  titus-livius: [Titus Liuius, Liuius]
-  tlumocnik: [Tollmätsch, Tollmätschen, Tholmetsch, Tholmetschen, Tolmetschen, Dolmetzscher]
+  titus-livius: [Titus Liuius, Liuius, Tito Liuio]
+  tlumocnik: [Tollmätsch, Tollmätschen, Tholmetsch, Tholmetschen, Tolmetschen, Dolmetzscher, Dollmätsch, Dolmetschen, Tolmätschen]
   tlusty-penize: [dicker pfenning, dicken pfenning, Dicken, Dickenpfenning, Dickenpfennings]
   traianus: [Traianus]
   traskavy-ohen: [Schlagfewr, Schlagfeur, schlahenden feuren]
   traverza: [Travers, Trauers, Zwerchwal, Loricæ transversæ]
-  tren: [Troß, Tross, Trosser, Tro, Trosß, Troff, Trosfern, Trosser buben, Trossern, Droß, droß]
-  trenni-kun: [Troßpferd, Troßpferdt, Troßpferden, Drosser]
+  tren: [Troß, Tross, Trosser, Tro, Trosß, Troff, Trosfern, Trosser buben, Trossern, Droß, droß, Dros, Troßbůben]
+  trenni-kun: [Troßpferd, Troßpferdt, Troßpferden, Drosser, Droßpferd, Droßpferde]
   trhaci-prach: [spring Puluer]
   triplikana: [Triplicana, Triplicanen]
-  trojclenka: [Regel De Tri]
-  trubac: [Trommeter, Trometer, Trompeter, Trompeteren, Trummetter, Trometter, Trummeter, Drometer, drometer]
+  trojclenka: [Regel De Tri, Regulam De Tri]
+  trubac: [Trommeter, Trometer, Trompeter, Trompeteren, Trummetter, Trometter, Trummeter, Drometer, drometer, Feldtrometer, Feldtrommeter, trumettern]
+  trubka: [Trommeten]
   turci: [Türck, Türcken]
   uhel-ramene: [Winckel der Schulteren]
   uhel-stredu: [eck Centri, Angulus ad Centrum, 'anglc, ou Centre']
   uhry: [Vngern, Hungerischen]
   uklady: [Practicken, practicken, Practick, Practica, Practic]
   ukolnik: [Verdinger, Verdingeren]
-  ukolove-dilo: [Geding, geding]
+  ukolove-dilo: [Geding, geding, gedingt, verdingt]
   unce: [vntz, Vntz]
-  urad-vojensky: [Ampt, Empter]
-  uradnici: [Amptleuth, Amptleute, Amptleuten]
+  urad-vojensky: [Ampt, Empter, Vnterämpter, Vnterämptern]
+  uradnici: [Amptleuth, Amptleute, Amptleuten, Amptleuhten, Amptmann, Amptman, Amptleüten der Artelarey]
+  urazka: [SchmachRed]
   utocna-palice: [Sturmkolben, Sturmschlägel]
   utocna-prilba: [Sturmhut]
   utocne-naradi: [Stormzeug, Sturmzeug]
@@ -1381,12 +1528,13 @@ tvary:
   utocny-spalek: [Stormbloch, schlagen bloch, spring blöcher]
   utocny-vuz: [Sturmwagen]
   utocny-zold: [Sturmsold, Sturmsöld, sturm sold]
-  utok: [Sturm, Sturms, stürm, stürme, stürmen, Surm, storm]
-  vachmistr: [Wachtmeister, Wachtmeyster, Wachtmeysters, Wachtmeystern, Wachtmeistern, Wachmeister]
-  vahadlo: [Zilscheytter, Zilscheyter, zilscheyttern, Ortscheit, Zielscheit, Wogen]
-  val: [Wal, Wall, Wälen, Wäl, vallum, riparo, terra plena, terraces, Wals, Wäll]
+  utok: [Sturm, Sturms, stürm, stürme, stürmen, Surm, storm, störmens, stürmpt]
+  vachmistr: [Wachtmeister, Wachtmeyster, Wachtmeysters, Wachtmeystern, Wachtmeistern, Wachmeister, Wacht vnnd Quartiermeyster]
+  vahadlo: [Zilscheytter, Zilscheyter, zilscheyttern, Ortscheit, Zielscheit, Wogen, SylScheittern, Sylscheiter]
+  val: [Wal, Wall, Wälen, Wäl, vallum, riparo, terra plena, terraces, Wals, Wäll, wöll]
+  valecna-sekera: [Mordaxen, Streit vnnd Mordt ärte]
   valecna-sprava: [Kriegßregirung, Kriegßregierung, Kriegsregierung, Kriegßregierungen, Kriegsregirung]
-  valecne-urady: [Kriegßampter, Kriegsampter]
+  valecne-urady: [Kriegßampter, Kriegsampter, ämpter des Kriegs, KriegsEmpter]
   valecny-knize: [Kriegsfürst, Kriegßfürst, Kriegßfürsten, Kriegsfürsten]
   valecny-lid:
   - Kriegßvolck
@@ -1420,6 +1568,10 @@ tvary:
   - Kriegesuolck
   - Kriegesuolcks
   - Kriegesman
+  - kriegßuolckts
+  - Gemain KriegßVolck
+  - Kriegßlewtt
+  - Kriegßlewtte
   valecny-pan:
   - Kriegsherr
   - Kriegßherr
@@ -1446,7 +1598,10 @@ tvary:
   - obersten Feldherrn
   - Herr des Kriegs
   - oberster Feldherr
-  valecny-rad: [Kriegsordnung, Kriegßordnung, Kriegs ordnung, Kriegs Regiment, Kriegsordenung]
+  - Oberste Feldtherr
+  - Oberst Kriegßherr
+  - Oberster Kriegßherr
+  valecny-rad: [Kriegsordnung, Kriegßordnung, Kriegs ordnung, Kriegs Regiment, Kriegsordenung, Kriegßornung]
   valecny-rada:
   - Kriegsrath
   - Kriegßrath
@@ -1464,6 +1619,8 @@ tvary:
   - Kriegßreth
   - Kriegßrethen
   - Rath
+  - Krießrathe
+  - Kriegs Ratt
   valecny-slib: [Kriegßpflicht, gemeyne Kriegßpflicht]
   valecny-vuz: [Heerwagen]
   varhanove-delo: [Orgel Geschütz, Orgelgeschütz, geschrey Geschütz]
@@ -1494,32 +1651,36 @@ tvary:
   - Befehlshaber
   - Befehlshabern
   - Befehlichshaber
+  - Befelchshaber
+  - Befelchshabern
+  - Befelchsmann
+  - Befehlichsleuten
   ventidius: [Ventidius]
   verejny-rad: [Gemein Regiment, Pollicei, Policei, Polliceien]
-  vetrna-svice: [Windliecht, Windliechter]
+  vetrna-svice: [Windliecht, Windliechter, windlichtern, Windtliechter]
   vetrny-mech: [Blaßbalg, windfecht, Focher]
   vicko-panvicky: [Pfanndeckel, Pfann deckel]
   vidlice: [Gabel, Gablen, Gabeln]
   vlasi: [Welsche, Welschen, Welschs]
-  vnejsi-dilo: [Aussenwerck, Ausserwerck, Außenwerck, Butenwerck, ausseren Werck, aussere Werck, ausseren Wercken, Ausserwercken]
+  vnejsi-dilo: [Aussenwerck, Ausserwerck, Außenwerck, Butenwerck, ausseren Werck, aussere Werck, ausseren Wercken, Ausserwercken, Ausser- oder Vorwerck]
   vnejsi-polygon: [Polygonal-linien, vill-egk, polygone exterieur, Latus polygoni exterioris]
   vodni-mech: [Wasserplaßbalch]
   vodni-prikop: [Wassergraben]
-  vojsko: [Heer]
-  vozka: [Fürmann, Fürleuth, Fuhrleuth, Wagenleuth, Fuhrmann, Führleuhten, Fürleuthen, Furleuten, Fürleut, Wagen leut, Wagenleuten, Wagenman]
-  vozmistr: [Geschirrmeister, Geschirrmeyster, Wagenmeister, Wagenmeyster, Geschirrmeysters, General-Wagenmeister, wagenmeisters]
-  vozova-hradba: [Wagenburg, Wagenburgk]
-  vrchnost: [Oberkait, Oberkaiten, Oberkeit, Obrigkeit]
+  vojsko: [Heer, Heerzeug, Armat, Hör, Armaden, Soldatesca]
+  vozka: [Fürmann, Fürleuth, Fuhrleuth, Wagenleuth, Fuhrmann, Führleuhten, Fürleuthen, Furleuten, Fürleut, Wagen leut, Wagenleuten, Wagenman, Fürleütten, Fůrman]
+  vozmistr: [Geschirrmeister, Geschirrmeyster, Wagenmeister, Wagenmeyster, Geschirrmeysters, General-Wagenmeister, wagenmeisters, general Obersten Wagenmeister]
+  vozova-hradba: [Wagenburg, Wagenburgk, Wagenpurg]
+  vrchnost: [Oberkait, Oberkaiten, Oberkeit, Obrigkeit, Herrschafft]
   vrhaci-stroj: [Werffzeug]
   vrubovka: [Holtzkerben]
   vtokovy-nalitek: [butzen]
   vudce: [Fürer, Furer, Führer, Fürers, Fürern]
   vybusna-naloz: [Schleg, schlegen, Schläg]
-  vykupne: [Rantzion]
+  vykupne: [Rantzion, schetzen]
   vymerovaci-nacini: [streimaß]
   vymetani-truhel: [Kistenfeger, Kistenfäger, Kistenfegen, Kistenfegens, Kisten fegen]
   vypad: [Sorties, außfäll, außfallen]
-  vypalne: [brandtschatzen, brandschatzen, Brandschatzung, Brantschatzen, Brantschatzung, Prandt, gebrantschatzt, Brantschetzen]
+  vypalne: [brandtschatzen, brandschatzen, Brandschatzung, Brantschatzen, Brantschatzung, Prandt, gebrantschatzt, Brantschetzen, geprantschatzt]
   vypoved: [vrgicht, vrgichten, Urgicht]
   vyprava: [Parthey, Partheyen]
   vyprosteni: [Entsatz, Entsatzes, Succurs, Secours]
@@ -1528,35 +1689,35 @@ tvary:
   vysunuty-zlom: [Schnepfen, Schnepffen, kropffung, außkröpffung]
   vyterak: [Wüscher, Wischer, wüsch]
   vyzbrojni-vuz: [Rüstwagen]
-  vzpoura: [Meuterey, Meutereyen, Meuterei, Meutterei, meutereien, auffrür, auffrůr, auffruhr, Meyterey]
+  vzpoura: [Meuterey, Meutereyen, Meuterei, Meutterei, meutereien, auffrür, auffrůr, auffruhr, Meyterey, Meytterey, Meyttereyen, meutination]
   werder: [Werder]
   werdmuller: [Werdmüller, Werdmüllers]
   werkstrevice: [werckschůhe]
   wurttembersko: [Christoffen Hertzogen zu Würtemberg, Christoph von Württemberg]
   wurttembersko-zeme: [Würtemberg, Wirtemberg]
-  zadni-obrana: [Affterstreych, Hinderstreych, secund-flanck, Secundflanc, second flanc, ala secundaria, Streychplatz]
+  zadni-obrana: [Affterstreych, Hinderstreych, secund-flanck, Secundflanc, second flanc, ala secundaria, Streychplatz, Affter oder Hinderstreych]
   zadni-sance: [Affterschantz, Affterschantzen]
-  zadni-voj: [Nachzug, Nachtrab, Nachhut, Retroguarde, Deriereguarde, Hinderhut, hinderhůt, nach hůt, nachhůt]
-  zahajeni-soudu: [verbannung deß Rechten, recht zuverbannen, verbannen, verbannunge]
+  zadni-voj: [Nachzug, Nachtrab, Nachhut, Retroguarde, Deriereguarde, Hinderhut, hinderhůt, nach hůt, nachhůt, Nachziehen]
+  zahajeni-soudu: [verbannung deß Rechten, recht zuverbannen, verbannen, verbannunge, verban das Recht, verbanne das Recht, das Recht zuuerbannen]
   zakladni-sik: [Fundamentordnung, Fundamentsordnung, fundamentals Ordnung]
-  zakolnik: [Lönnegel]
+  zakolnik: [Lönnegel, Lunegeln, Lonen]
   zakop: [Tranche, Tranchee, Tranchen, Trenche, Tränschey, eynschantzungen]
   zakopnik: [Schantzgraber, Schantzgräber]
   zalarnik: [Stockmeister, Stockmeyster, Stockmeistern]
-  zalmistr: [Zalmeyster, Zalmeister, Zalschreiber, Zalschreibers, Zeug Zalschreiber, Zahlmeister, Zallmeister]
+  zalmistr: [Zalmeyster, Zalmeister, Zalschreiber, Zalschreibers, Zeug Zalschreiber, Zahlmeister, Zallmeister, ZallZeügschreybers]
   zalobce: [Bekleger, Beklager]
-  zaloha: [halt, halten, heymliche halten, versteckte halten, haltsteten]
-  zapalny-prach: [Zündpulver, Zündtpuluer, zindt Puluer, anzindt Puluer]
+  zaloha: [halt, halten, heymliche halten, versteckte halten, haltsteten, hinderhalt]
+  zapalny-prach: [Zündpulver, Zündtpuluer, zindt Puluer, anzindt Puluer, Zündpuluer]
   zapalny-sip: [Feurpfeil, Feur pfeil, Feurpfeiln, haußpfeil, fewer pfeil, Feuerpfeil]
-  zapalovaci-hul: [Zündrute, zündtrüten, Zündrůt]
+  zapalovaci-hul: [Zündrute, zündtrüten, Zündrůt, ZündtRütten, zündtrůt, Lindstangen]
   zastup: [Reyen, Reye, Reyenweis]
   zatka: [Klotz, Klötz, klotzen, Büchsen klötz, vorschlag, spunt]
   zatoceni: [schwencken, schwenckt, schwingen, schwingt, schwäncken]
   zatravka: [Zündtloch, Zintloch, zündloch, zindtloch, zintlöchlin]
-  zavazek: [Pflicht, Pflichten]
+  zavazek: [Pflicht, Pflichten, verpflichtung]
   zavora: [Schlagbaum, Schlagbäum, Schlagbäumen]
   zbran: [Gewehr, gewehr, Wehr]
-  zbroj: [Harnisch, Harnasch, Rüstung, Balgharnisch, Harnast, Kriegsrüstung, Kriegßrüstung, Kriegßrüstungen, zurüstung, Röstung]
+  zbroj: [Harnisch, Harnasch, Rüstung, Balgharnisch, Harnast, Kriegsrüstung, Kriegßrüstung, Kriegßrüstungen, zurüstung, Röstung, Harnesch, fůßknecht harnisch, Füßrüstung, Reytter Harnisch, KürissHarnisch, Küriß Harnasch]
   zbrojmistr:
   - Zeugmeister
   - Zeugmeyster
@@ -1574,13 +1735,21 @@ tvary:
   - Artoloreimeister
   - General Artolorei
   - General Zeugmeister
+  - Oberster Feldtzeugmeyster
+  - Obersten Feldzeugmeyster
+  - Schneller Zeugmeyster
+  - oberster Artoloreimeister
+  - zeug oder Artolorei meister
+  - Oberst VeldZewgmaister
+  - Obersten Veldt Zewgmaister
+  - Obersten Veldt Zewgmaisters
   zbrojmistr-zbrojnice: [Haußzeugmeyster, Hauszeugmeister]
   zbrojni-pan: [Zeugherr, Zeugherren]
   zbrojni-pisar: [Zeugschreiber]
   zbrojni-sluzebnik: [Zeugdiener, Zeug Diener, Zeugdienern, Zeüg Diener, Zewg Diener]
-  zbrojni-sorc: [schurtzer]
-  zbrojni-vuz: [Zeugwagen, Zeugwägen]
-  zbrojnice: [Zeughaus, Zeughauß, Zeughäuser]
+  zbrojni-sorc: [schurtzer, schortz, Schurtz]
+  zbrojni-vuz: [Zeugwagen, Zeugwägen, Zeügwag]
+  zbrojnice: [Zeughaus, Zeughauß, Zeughäuser, Büchsenhauß]
   zbrojny-kun:
   - gerüst Pferd
   - gerüst Pferdt
@@ -1593,15 +1762,20 @@ tvary:
   - gerüster pferde
   - gerüster pferd
   - gerüstet Pferd
+  - Gerster pferd
+  - geröster Pferde
+  - gerüsteer pferd
+  zdvihaci-most: [Fallbrucken]
   zdvojovani: [dopplieren, doppliert, gedopplet, gedoppliert, Dopplierung]
+  zebrik: [Sturmleytern, Leidern, Sturm Laittern]
   zelezo-piky: [Eysen, Eisen]
   zemske-stavy: [Landtschafft, Landschafft]
   zemsky-biric: [Freyweibel, Freyweiblen]
   zemsky-lid: [Landtuolck, Landuolck, Lantßuolck, Landvolk]
-  zemsky-usedlik: [Landtsesse, Landtsessen]
+  zemsky-usedlik: [Landtsesse, Landtsessen, Landtsäss]
   zeug: [Zeug, Zeugs]
   zimni-lezeni: [Wintterleger]
-  zlaty: [Gulden, Gülden, fl., gulden, flo., florin, Florin]
+  zlaty: [Gulden, Gülden, fl., gulden, flo., florin, Florin, güldins, Hacken gülden, gulden Reinisch, gulten, flor., guldin, Reinischer Florin]
   zlaty-golden: [Goldgülden, Goldgulden]
   znalec-valecnictvi:
   - Kriegßuerstendige
@@ -1612,7 +1786,12 @@ tvary:
   - Kriegsuerstendige
   - Kriegs verstendigen
   - Kriegsstendigen
-  zold: [Sold, Föld, Besoldung, Monatssold, Monatsold, Söld, solde, solden, Solt, Monat Soldt, Monatsoldt]
+  - verstendigen des Kriegs
+  - kriegßuerstenndigen
+  - kriegßverstendigen
+  - kriegßverstenndigen
+  - Kriegßverstendigsten
+  zold: [Sold, Föld, Besoldung, Monatssold, Monatsold, Söld, solde, solden, Solt, Monat Soldt, Monatsoldt, Leibes Besoldung, Ainfachen Sold, Halben Monatsoldt, Hauptmans sold]
   zopyros: [Zopirus]
   zpevacka: [Singerin, Singerinn]
   zpravodajska-vystraha: [warung]
@@ -1626,7 +1805,8 @@ tvary:
   - verloren Hauffen
   - verlorn Hauffen
   - Verlorn hauff
+  - Verlornen
   zurich: [Zürich]
-  zved: [Kundtschaffter, Kundschaffter, Kundschafter, Kundtschafftern, kundschafft]
+  zved: [Kundtschaffter, Kundschaffter, Kundschafter, Kundtschafftern, kundschafft, Kundtschaffer]
   zvedac: [Schneller, Die Schneller]
-  zvedaci-koza: [Bock, pock]
+  zvedaci-koza: [Bock, pock, Esel]
