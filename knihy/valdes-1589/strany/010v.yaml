@@ -1,0 +1,52 @@
+id: 010v
+list: 10 v
+strana: verso
+sken: 13
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    mucho Tudescos y Esquizaros, teniendo entrellos por fuerte el esquadron, que tiene gran fondo, pero comunmente si la necessidad y occasion, o sitio no me forçasse a hazer otra cosa, yo vsuria del quadro de terreno, como mas proportionado con ygual fortaleza en uanguardia y retaguardia, y que occupa menos lugar.
+  cs: |-
+    hodně Němci a Švýcaři, kteří mají za silný ten šik {esquadron}, který má velkou hloubku. Ale obvykle, kdyby mě potřeba a příležitost nebo místo nenutily udělat něco jiného, užil bych[^1] šiku čtvercového co do plochy {quadro de terreno},[^2] jakožto nejúměrnějšího, stejně silného vpředu {uanguardia} i vzadu {retaguardia}, a [jakožto toho,] který zabírá méně místa.
+- typ: odstavec
+  de: |-
+    V. Dezid me os ruego, que modo se podria tener, para el formar destos esquadrones con facilidad y presteza?
+  cs: |-
+    Vargas: Povězte mi, prosím vás, jakého způsobu by se dalo užít, aby se tyto šiky sestavovaly snadno a rychle?
+- typ: odstavec
+  de: |-
+    L. Para el quadro de gente basta sacar la rayz quadra del numero que se quiere formar el esquadron, y de tantos soldados seran todas quatro frentes, quanto fuere el numero de la rayz quadra. Como por exemplo. Si quereys hazer esquadron de mil y seiscientas picas, la rayz quadra deste numero, es quarenta: y de tantos seran las frentes. Y si de dos mil y quinientas picas lo hazeiz, la rayz quadra, es cinquenta, que multiplicada por si misma haze dicho numero, y essas seran sus frentes.
+  cs: |-
+    Londoño: Pro šik čtvercový co do mužstva {quadro de gente} stačí vytáhnout druhou odmocninu z počtu, z něhož se má šik sestavit, a všechna čtyři čela {frentes} budou mít tolik vojáků {soldados}, kolik bude činit odmocnina.[^3] Například: chcete-li udělat šik z 1600 pík {picas}, druhá odmocnina tohoto počtu je 40, a tolik [mužů] budou mít čela.[^4] A uděláte-li jej z 2500 pík, odmocnina je 50, která násobena sama sebou dává řečený počet, a to budou jeho čela.
+- typ: odstavec
+  de: |-
+    Llamaremos rayz quadra segun los Arithmeticos, El numero mayor que por si mismo multiplicado cabe en la cantidad, o numero de que quereis formar el esquadron: como en los dos exemplos dichos conocereis, que en los mil y seiscientos no cabe mayor numero, que par si mismo se multiplique, que es quarenta: ny en dos mil y quinientos mayor que cinquenta, como la multiplication os enseñara, multiplicando a cada numero destos dos por si mesmo.
+  cs: |-
+    Druhou odmocninou budeme podle aritmetiků nazývat největší číslo, které násobeno samo sebou se vejde do množství či počtu, z něhož chcete šik sestavit. Jak poznáte na obou řečených příkladech, do 1600 se nevejde větší číslo násobené samo sebou než 40, ani do 2500 větší než 50, jak vás naučí násobení, když každé z těchto dvou čísel vynásobíte sebou samým.[^5]
+- typ: odstavec
+  de: |-
+    Y pues prosupose primero, que el Sargento mayor conuiene ser diestro en la quenta no ya para que de tenerme aqui
+  cs: |-
+    A protože jsem hned zpočátku předpokládal, že nejvyšší šikovatel {Sargento mayor} má být zběhlý v počtech, není třeba, abych se zde zdržoval[^6]
+poznamky:
+- n: 1
+  text: |-
+    Ponecháno podle tisku: „vsuria“ (= vsaria), „en uanguardia“ (v tisku „enuanguardia“), „hazeiz“, „par si mismo“, „quarenta: ny“.
+- n: 2
+  text: |-
+    Marginálie: *Esquadron quadro de terreno mas proporcionado y comodo.* – Šik čtvercový co do plochy je nejúměrnější a nejvhodnější. – V tisku začíná u prvního řádku strany.
+- n: 3
+  text: |-
+    Marginálie: *Como se forma el esquadron quadro de gente.* – Jak se sestavuje šik čtvercový co do mužstva. – Takový šik má v každé řadě tolik mužů, kolik má řad; „všechna čtyři čela“ jsou tedy čtyři strany šiku.
+- n: 4
+  text: |-
+    Marginálie: *1600 · 40 · 2500 · 50.* – Čísla pod sebou: počet mužů a jeho druhá odmocnina (40 × 40 = 1600, 50 × 50 = 2500).
+- n: 5
+  text: |-
+    Marginálie: *1600 · 40 · 2500 · 50.* – Táž čísla podruhé.
+- n: 6
+  text: |-
+    Tisk „no ya para que de tenerme aqui“ – správně „no ay para que detenerme aqui“ (není třeba, abych se zdržoval); čtenář exempláře BNE pod „ya“ rukou připsal „ay“.

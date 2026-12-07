@@ -1,0 +1,46 @@
+id: 040v
+list: 40 v
+strana: verso
+sken: 85
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: verse
+  pokracovani: true
+  de:
+  - Con sus alas hendiendo el liquido ayre,
+  - Hinchendo cielo y tierra de clamores
+  - Mas los callados Griegos en sus animos
+  - Conciuiendo iras muy apercebidos
+  - A correr en fauor del vno el otro.
+  cs:
+  - křídly štěpíce průzračný vzduch
+  - a plníce nebe i zemi křikem;
+  - ale mlčící Řekové ve svých duších
+  - chovali hněv, velmi připraveni
+  - spěchat jeden druhému na pomoc.
+- typ: odstavec
+  de: |-
+    Assi los que pretenden quedar vencedores en qualquiera escarmuça, recuentro o batalla, deuen concebir iras en sus animos, considerando que los enemigos sin causa, ni razon hazen guerra a su Rey, destruyen su Patria, matan sus deudos y amigos, fuerçan sus mugeres, roban sus haziendas, introduzen sectas contra la ley diuina, y en suma que tras hazer quantas maldades se pueden imaginar, no solo pretenden con mano armada sustentar que todo es bien hecho, mas aun porque quieren defender que no procedan, vienen a matar los que con tanta razon se opponen por su ley, por su Rey, por su Patria, Por sus deudos amigos, haziendo y por sus honrras y vidas, y porque es cierto que la ira cresce el animo, y que el corazon ayrado se desencona gritando han los soldados de callar y aperceuirse a executar sus justas iras con obras, donde y como los superiores les ordenaren, acudiendo los vnos con gran presteza, y diligentia en fauor de los otros.
+  cs: |-
+    Tak i ti, kdo chtějí zůstat vítězi v jakékoli šarvátce {escarmuça}, srážce nebo bitvě, mají ve svých duších chovat hněv a uvažovat, že nepřátelé bez příčiny a bez práva vedou válku proti jejich králi, ničí jejich vlast, zabíjejí jejich příbuzné a přátele, znásilňují jejich ženy, loupí jejich majetek, zavádějí sekty proti božímu zákonu;[^1] zkrátka že poté, co spáchali všechny zlé činy, jaké si lze představit, chtějí nejen se zbraní v ruce hájit, že je všechno dobře uděláno, ale navíc – protože jim [naši] chtějí bránit, aby v tom pokračovali[^3] – přicházejí zabíjet ty, kdo se jim s tak dobrým právem stavějí na odpor za svůj zákon, za svého krále, za svou vlast, za své příbuzné a přátele, za svůj majetek[^2] a za svou čest a život. A protože je jisté, že hněv zvětšuje odvahu a že rozhněvané srdce si křikem ulevuje, musejí vojáci {soldados} mlčet a chystat se vykonat svůj spravedlivý hněv skutky, kde a jak jim představení nařídí, a jedni mají s velkou rychlostí a pílí spěchat na pomoc druhým.
+- typ: odstavec
+  de: |-
+    Otrosi porque parandose los soldados a despojar los caydos suelen dexar de seguir la victoria y reboluiendo los enemigos hauerla, se deue mandar, que ningun soldado ni otra persona pare a despoyar los caydos ny desualijar el bagaye mas sigua hasta el fin la victoria, so pena de la vida.
+  cs: |-
+    Dále: protože když se vojáci zastaví, aby obírali padlé, obvykle přestanou vítězství využívat [pronásledováním] a nepřátelé se obrátí a získají je, má se nařídit, aby se žádný voják ani jiná osoba nezastavovali, aby obírali padlé nebo vykrádali zavazadla {bagaye}, nýbrž aby vítězství využívali až do konce, pod trestem smrti.
+- typ: odstavec
+  de: |-
+    Que todo lo que se ganare de los enemigos se reduzga
+  cs: |-
+    Všechno, co se získá na nepřátelích, ať se snese
+poznamky:
+- n: 1
+  text: |-
+    Narážka na nizozemské povstání a šíření kalvinismu (obrazoborectví 1566), proti nimž vévoda z Alby roku 1567 přitáhl do Nizozemí.
+- n: 2
+  text: |-
+    V tisku „deudos amigos, haziendo y por sus honrras“; čtenář exempláře opravil „haziendo“ na „haziendas“ (majetek), což dává smysl. Rovněž „la ira cresce el animo“ (čtenář připsal „en“) ponecháno podle tisku.
+- n: 3
+  text: |-
+    „Porque quieren defender que no procedan“ – „defender“ ve starém významu „zakázat, zabránit“; podmětem jsou zřejmě obránci (Španělé), výklad místa není zcela jistý.

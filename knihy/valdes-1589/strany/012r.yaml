@@ -1,0 +1,35 @@
+id: 012r
+list: 12 r
+strana: recto
+sken: 14
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    platica destos dos dichos primero, y ansi solo dire, que en qualquiera dellos estan entrambos: si hazeis frente de costado del esquadron prolongado, ya sera esquadron de gran frente, y ni mas ni menos, por el contrario, si del esquadron de gran frente hazeys costado su frente, que dara hecho esquadron prolongado (exemplo) Si de mil y dozientas picas formais esquadron de gran frente, sera de sesenta picas el numero de cada hilera, y de veynte hileras el fondo, pero si deste fondo de veynte picas hazeis frente, el costado sera de sesenta picas, y quedara perfeto esquadron prolongado, guardando la deuida proporcion, que sera, que nunca sea mayor la frente del vno, que el tres tanto del fondo del otro, como por el exemplo, y a puesto se entiende, que siendo la frente de sesenta, el fondo es de veynte, estas y las de mas formas desquadrones arriba nombradas, hara con gran facilidad siempre el Sargento mayor, si como dixe, fuere diestro, y habil en la quenta, por que de otra manera, todo le sera difficil de hazer.
+  cs: |-
+    praxi v obou výše řečených [druzích]. Proto řeknu jen tolik, že v kterémkoli z nich jsou obsaženy oba: uděláte-li z boku protáhlého šiku {esquadron} čelo {frente}, bude to už šik o velkém čele; a právě tak naopak, uděláte-li z čela šiku o velkém čele bok, vznikne protáhlý šik. (Příklad:) Sestavíte-li z 1200 pík {picas}[^1] šik o velkém čele, bude v každé řadě {hilera} 60 pík a hloubku bude tvořit 20 řad. Uděláte-li však z této hloubky 20 pík čelo[^2], bude bok 60 pík a vznikne dokonalý protáhlý šik, pokud se zachová náležitý poměr, totiž aby čelo jednoho nikdy nebylo větší než trojnásobek hloubky druhého, jak je vidět na příkladu[^3]; z toho, co jsme uvedli, se rozumí, že je-li čelo 60, je hloubka 20. Tyto i ostatní výše jmenované podoby šiků udělá nejvyšší šikovatel {Sargento mayor} vždy velmi snadno, bude-li, jak jsem řekl, zběhlý a zručný v počtech; jinak mu bude všechno těžké.
+- typ: odstavec
+  de: |-
+    V. Notado he que en los exemplos que aueys puesto de ordenes, y esquadrones son las mas de numero par, y parece me auer muchas vezes oydo dezir, y aun visto porfiar, que siempre las ordenes y esquadrones han de ser de numero impar, y que ansi lo vsaron los antiquos, mayormente las naciones do mas florescio la milicia. Sacadme os ruego deste dubio, antes que passemos adelante.
+  cs: |-
+    Vargas: Povšiml jsem si, že v příkladech sestav a šiků, které jste uvedl, mají většinou sudý počet. A zdá se mi, že jsem mnohokrát slyšel říkat, ba i viděl tvrdošíjně hájit, že sestavy a šiky musí mít vždy lichý počet a že tak to činili staří, zvláště národy, u nichž vojenství nejvíce kvetlo. Prosím vás, zbavte mě této pochybnosti[^4], než půjdeme dál.
+- typ: odstavec
+  de: |-
+    L. Opiniones ay muchas de que las ordines y esquadrones de la gente de guerra se an de hazer siempre impares, y yo
+  cs: |-
+    Londoño: Je mnoho mínění, že sestavy a šiky válečného lidu se mají dělat vždy liché, a já
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *1200. 60. 20 30* – 1200 [pík], 60 [v řadě], 20 [řad]. Výpočet je v tisku sázen pod sebou: 1200 ÷ 60 = 20. Poslední číslo je na skenu zřetelně „30“, k výpočtu se však nehodí – snad chyba sazby za „00“ (zbytek dělení).
+- n: 2
+  text: |-
+    Marginálie: *La proporcion que ha de auer en estos esquadrones prolongados y de gran frente.* – Jaký poměr má být u těchto protáhlých šiků a šiků o velkém čele. – Šik o velkém čele (60 vedle sebe × 20 do hloubky) a protáhlý šik (20 × 60) jsou tentýž obdélník otočený o 90°; „el tres tanto del fondo del otro“ znamená, že delší strana nemá přesáhnout trojnásobek kratší (poměr nejvýše 3 : 1).
+- n: 3
+  text: 'Marginálie: *60. 20.* – 60, 20 (čelo 60 = trojnásobek hloubky 20).'
+- n: 4
+  text: |-
+    Marginálie: *Si las ordenes y esquadrones han de ser impares o pares.* – Zda mají sestavy a šiky být liché, či sudé. – „Orden“ (zde sestava) znamená v celé pasáži počet mužů vedle sebe v sestavě, zvlášť na pochodu (srov. 14 r, 15 r a 20 v), „esquadron“ šik sestavený k boji.

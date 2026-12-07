@@ -1,0 +1,36 @@
+id: 028v
+list: 28 v
+strana: verso
+sken: 31
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    seria si tomando la los enemigos y appremiendola, supiessen ellos nuestro nombre, pero deue llenar differente contraseño, para que quando tornare, sea por el conocida, y entre libremente en el campo, y las centinelas que se ponen senzillas delante de las dobles, yo no se con qual razon las llaman los officiales pero platicos perdidas, pues estando a no mas de treinta passos de las primeras, offreciendose las causas porque lo deuan hazer, comodamente se pueden retirar con las dobles, y las vnas y las otras (si la necessidad los constriñe) se pueden recojer al cuerpo de guardia.
+  cs: |-
+    by nastala, kdyby ji nepřátelé zajali a přinutili [mluvit] a dozvěděli se tak naše heslo {nombre}; má však nést jiné znamení,[^1] aby byla podle něho poznána, až se bude vracet, a mohla volně vejít do vojska. A proč jednoduchým hlídkám, které se stavějí před dvojité, říkají méně zkušení důstojníci ztracené,[^2] to nevím: vždyť stojí jen 30 kroků od prvních, a naskytnou-li se důvody, proč by to měly udělat, mohou se pohodlně stáhnout k dvojitým; a jedny i druhé (přiměje-li je k tomu nutnost) se mohou uchýlit k hlavní stráži {cuerpo de guardia}.
+- typ: odstavec
+  de: |-
+    V. Que os parece deuen hazer las centinelas quando se toca arma en el campo, han se todas de retirar a sus cuerpos de guardia?
+  cs: |-
+    Vargas: Co podle vás mají dělat hlídky {centinelas}, když se ve vojsku vyhlásí poplach – mají se všechny stáhnout ke svým hlavním strážím?
+- typ: odstavec
+  de: |-
+    L. No iamas, si su official no fuere a las retirar, pues nunca han de desamparar sus postas sin licencia de sus officiales, saluo las centineles que tocan el arma, y veen venir sobre si la furia de los enemigos, a los quales no puede resistir estas se deuen retirar a los cuerpos de guardia, pero las demas todas siempre han de estar firmes. Y pues he dicho lo que me mandastes, y me parece deuen hazer las centinelas: dire tambien lo que se me ofrece dezir de las banderas que fueren de guardia, que (como aueis visto) muchas vezes se ponen de vn tercio tres o quatro compañias en vna noche de guardia. Estas tales en caso que se toque arma, no cumple que cada vna de por si haga esquadron, sino que todas se junten al cuerpo de guardia, que mas comodo esta en la plaça de armas, y que ya les deue ser señalado por el sargento mayor, y alli hagan su
+  cs: |-
+    Londoño: Nikdy, pokud je jejich důstojník nepřijde stáhnout; neboť nikdy nemají opustit svá stanoviště {postas} bez dovolení svých důstojníků,[^3] kromě hlídek, které vyhlašují poplach a vidí, jak se na ně valí nápor nepřátel, jemuž nemohou odolat; ty se mají stáhnout k hlavním strážím, ale všechny ostatní mají vždy stát pevně. A když jsem řekl, co jste mi poručil, totiž co podle mne mají dělat hlídky, povím také, co mě napadá o praporech {banderas}, které mají stráž; neboť (jak jste viděl) často se z jednoho tercia {tercio} staví na jednu noc na stráž tři nebo čtyři setniny {compañias}. Pro ty se v případě, že se vyhlásí poplach,[^4] nehodí, aby každá zvlášť tvořila šik {esquadron}, nýbrž aby se všechny shromáždily u té hlavní stráže, která je nejvýhodněji položena na poplachovém shromaždišti {plaça de armas} a kterou jim už musí mít určenou nejvyšší šikovatel {sargento mayor}, a tam ať utvoří svůj
+poznamky:
+- n: 1
+  text: |-
+    „Contraseño“ – zvláštní znamení (heslo) odlišné od hesla celého vojska (nombre), aby ztracená hlídka v zajetí heslo neprozradila. Tisk má „deue llenar differente contraseño“, zřejmě za „lleuar“ (obrácené u); v `de` ponecháno podle tisku.
+- n: 2
+  text: |-
+    Tisk „los officiales pero platicos“ – snad za „poco platicos“ (málo zkušení); přeloženo podle tohoto čtení. V `de` ponecháno podle tisku.
+- n: 3
+  text: |-
+    Marginálie: *Las centinelas nunca se han de apartar de sus postas sin licencia de sus officiales.* – Hlídky nemají nikdy opouštět svá stanoviště bez dovolení svých důstojníků. (V tisku stojí o řádek výš, vedle Vargasovy otázky.)
+- n: 4
+  text: |-
+    Marginálie: *Que han de hazer las compañias que son de guardia en caso que se toque arma.* – Co mají dělat setniny, které mají stráž, vyhlásí-li se poplach. (V tisku začíná o dva řádky výš.)

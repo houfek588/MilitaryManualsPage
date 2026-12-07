@@ -1,0 +1,47 @@
+id: 009r
+list: 9 r
+strana: recto
+sken: 11
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    el exercito que mejor ordenado y disciplinado estuuiere, aunque menor en numero, sera siempre (segun razon) señor de la victoria.
+  cs: |-
+    vojsko {exercito}, které bude lépe uspořádané a ukázněné, i když bude menší počtem, bude vždy (podle rozumu) pánem vítězství.
+- typ: odstavec
+  de: |-
+    V. Sacastesme de la dubda en que yo estaua, y aguardo de vos, lo que poco ha os pregunte del officio de Sargento mayor.
+  cs: |-
+    Vargas: Zbavil jste mě pochybnosti, v níž jsem byl, a čekám od vás, oč jsem se vás před chvílí tázal, totiž o úřadu nejvyššího šikovatele {Sargento mayor}.
+- typ: odstavec
+  de: |-
+    L. De la definicion que arribá dixe, se collige que el officio del Sargento mayor consiste en tres cosas es a saber en la segura orden de caminar, en el buen modo de alojar, y en las ordenes para pelear. Todo lo demas en que entiende el Sargento mayor, de necessidad se ha de reduzir a estas tres cosas tan solamente. Porque la milicia (como dizen los que desta materia escriuieron) tiene tres partes: la vna es el aparato de guerra, en que entra el leuantar gente, armarla, pagarla y auituallarla, para todo lo qual ay en la milicia officiales aparte en que no entreuiene al Sargento mayor. La segunda parte de la milicia, es de la hueste. la qual contiene el marchar del campo, y el alojarle: Y assy desta segunda parte de la milicia salen dos partes de las tres, en que consiste el officio del Sargento mayor.
+  cs: |-
+    Londoño: Z vymezení, které jsem uvedl výše,[^1] plyne, že úřad nejvyššího šikovatele spočívá ve třech věcech,[^2] totiž v bezpečném pořádku při pochodu, v dobrém způsobu ubytování a v sestavách k boji. Všechno ostatní, čím se nejvyšší šikovatel zabývá, se nutně musí převést jedině na tyto tři věci. Neboť vojenství (jak říkají ti, kdo o této látce psali) má tři části:[^3] první je válečná příprava, k níž patří odvod lidu, jeho vyzbrojení, placení a zásobování;[^4] pro to vše jsou ve vojenství zvláštní úředníci a nejvyšší šikovatel do toho nezasahuje. Druhou částí vojenství je to, co se týká vojska na tažení,[^5] a to zahrnuje pochod vojska a jeho ubytování. A tak z této druhé části vojenství vycházejí dvě ze tří částí, v nichž spočívá úřad nejvyššího šikovatele.
+- typ: odstavec
+  de: |-
+    La tercera parte de la milicia es del combatir con el enemigo, ora sea por mar, ora por tierra, ora en campaña rasa, ora defendiendo vn çerco, ora combatiendole: de la qual parte de la milicia sale la tercera parte del officio del Sargento mayor, la qual consiste principalmente en hazer buenas, firmes y conuenientes ordenes formando sus esquadrones. de los quales esquadrones como de parte mas principal començare a mostrar os el modo como el Sargento mayor
+  cs: |-
+    Třetí částí vojenství[^6] je boj s nepřítelem, ať na moři, nebo na souši, ať v otevřeném poli, ať při obraně obleženého místa, nebo při útoku na ně. Z této části vojenství vychází třetí část úřadu nejvyššího šikovatele, která spočívá hlavně v tom, aby dělal dobré, pevné a vhodné sestavy a šikoval své šiky {esquadrones}. Šiky jakožto nejpřednější částí začnu a ukážu vám, jakým způsobem nejvyšší šikovatel
+poznamky:
+- n: 1
+  text: |-
+    Vymezení úřadu viz [[005v|5 v]] („Sargento mayor es vn official … en el marchar, alojar y pelear“). „arribá“ má v tisku čárku nad a.
+- n: 2
+  text: |-
+    Marginálie: *Las tres partes en que consiste el officio del Sargento mayor.* – Tři části, v nichž spočívá úřad nejvyššího šikovatele.
+- n: 3
+  text: |-
+    Marginálie: *Tres partes tiene la milicia.* – Vojenství má tři části.
+- n: 4
+  text: |-
+    Marginálie: *Primera parte de la milicia.* – První část vojenství.
+- n: 5
+  text: |-
+    Marginálie: *Segunda parte de la milicia.* – Druhá část vojenství. – „Hueste“ – vojsko v poli, na tažení.
+- n: 6
+  text: |-
+    Marginálie: *Tercera parte de la milicia.* – Třetí část vojenství.

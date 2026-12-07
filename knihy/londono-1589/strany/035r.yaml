@@ -1,0 +1,50 @@
+id: 035r
+list: 35 r
+strana: recto
+sken: 79
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    perdiere, sea applicado al hospital, que en su tercio o compañia huuiere.
+  cs: |-
+    prohrál, ať připadne špitálu, který bude v jeho terciu {tercio} nebo setnině {compañia}.
+- typ: odstavec
+  de: |-
+    Que ningun Soldado dexe de presentarse a las muestras con todas las armas, que por orden del Capitan estuuiere obligado a seruir, proprias, enteras, y bien adereçadas, so pena que le sea entretenido el sueldo, o ventaja que tuuiere particular, o por razon de coselete o arcabuz, y no le sea buelta hasta que tenga las dichas armas, y sirua con ellas.
+  cs: |-
+    Žádný voják {Soldado} ať neopomene přijít k přehlídkám {muestras} se všemi zbraněmi, s nimiž je podle rozkazu kapitána {Capitan} povinen sloužit – vlastními, úplnými a v dobrém stavu –, pod trestem, že se mu zadrží žold {sueldo} nebo příplatek, který má, ať osobní, nebo za půlzbroj {coselete} či arkebuzu {arcabuz};[^1] a nebude mu vrácen, dokud nebude mít zmíněné zbraně a nebude s nimi sloužit.
+- typ: odstavec
+  de: |-
+    Que los Capitanes señalen las ventajas de arcabuzeros a hombres diestros y platicos, y assentados en los libros del sueldo no se las puedan quitar proprio motu, y sin causa bastante, de lo qual conste al maestre de campo, para que con su decreto se quite.
+  cs: |-
+    Kapitáni ať přidělují příplatky arkebuzírů {arcabuzeros} mužům obratným a zkušeným; a když jsou už zapsány v žoldovních knihách, nesmějí jim je odejmout z vlastní vůle a bez dostatečného důvodu. Ten musí být prokázán mistrovi ležení {maestre de campo}, aby se příplatek odejmul jeho výnosem.
+- typ: odstavec
+  de: |-
+    Que todos los soldados al passar las muestras, tengan a los Officiales del sueldo el respecto deuido, so pena a los que en palabras o obras se descomidieren, de castigo arbitrario, segun el caso lo requiere.
+  cs: |-
+    Všichni vojáci ať při přehlídce prokazují úředníkům žoldu náležitou úctu, pod trestem podle uvážení, jak to případ vyžaduje, pro ty, kdo by se k nim slovy nebo skutky nezpůsobně zachovali.
+- typ: odstavec
+  de: |-
+    Que ningun soldado passe plaça en nombre ageno, so pena de galera por tiempo, o a voluntad al que passare, y al official, que le hiziere o permittiere passar, priuation del officio, y otro castigo arbitrario segun el caso lo requiriere.
+  cs: |-
+    Žádný voják ať nepředstupuje [u přehlídky] na cizí místo a jméno,[^2] pod trestem galejí na určitou dobu nebo podle uvážení pro toho, kdo takto předstoupí; důstojník, který by ho tak nechal předstoupit nebo to dovolil, ať ztratí úřad a je potrestán i jinak podle uvážení, jak by to případ vyžadoval.
+- typ: odstavec
+  de: |-
+    Que si algun soldado sobre la orden y seruicio de su Magestad hiriere a algun official, especialmente su Superior, muera por ello.
+  cs: |-
+    Jestliže některý voják ve věcech rozkazů a služby Jeho Veličenstva zraní některého důstojníka, zvláště svého představeného, ať za to zemře.
+- typ: odstavec
+  de: |-
+    Que si algun Soldado quiriendole los officiales castigar por faltas o desordenes pudiendose desuiar pusiere mano a la espada, y esperare, sea castigado arbitrariamente, conforme al lugar y a la qualidad del delicto.
+  cs: |-
+    Jestliže některý voják, když ho důstojníci chtějí potrestat za poklesky nebo výtržnosti, sáhne po meči, ač se mohl vyhnout, a postaví se [jim], ať je potrestán podle uvážení, přiměřeně k místu a k povaze provinění.
+poznamky:
+- n: 1
+  text: |-
+    Pikenýr v půlzbroji (coselete) a arkebuzír dostávali k základnímu žoldu příplatek za zbraň, kterou si sami opatřovali a udržovali. „Entretenido“ zde znamená „zadržený“, ne „vydržovaný“.
+- n: 2
+  text: |-
+    „Passar plaça en nombre ageno“ – projít přehlídkou jako držitel místa (plaça) zapsaného na jiného, tj. vydávat se za jiného vojáka; obvyklý podvod, jímž kapitáni vykazovali víc mužů a brali za ně žold.

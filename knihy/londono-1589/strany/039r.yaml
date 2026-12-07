@@ -1,0 +1,53 @@
+id: 039r
+list: 39 r
+strana: recto
+sken: 83
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    so pena de ser sacado de la hilera vergonçosamente, y si fuere incorrigible, priuado del sueldo, y desterrado como infame, por violador de la modestia, y respecto que como en conuentos donde se professa honra y virtud se deue tener, y por turbador de las ordenes que muchas vezes es necessario dar a boca de mano en mano, que dandolas de otro manera, o no se entendiendo ny obedesciendo correria risgo la victoria. Homero alavando el silentio con que iuan a pelear los esquadrones Griegos contra los Troyanos, dixo:
+  cs: |-
+    pod trestem, že bude potupně vyveden z řady {hilera}; a bude-li nenapravitelný, ať je zbaven žoldu {sueldo} a vypovězen jako bezectný – jako ten, kdo porušuje mravnost a úctu, jež se [v šiku] mají zachovávat jako v klášterech, kde se vyznává čest a ctnost, a jako ten, kdo ruší rozkazy, které je často nutné předávat ústně z ruky do ruky; neboť kdyby se předávaly jinak nebo kdyby jim nebylo rozuměno ani se jich neuposlechlo, octlo by se vítězství v nebezpečí. Homér, když chválil mlčení, s nímž šly řecké šiky {esquadrones} do boje proti Trójanům, řekl:[^1]
+- typ: verse
+  de:
+  - Sic Argiua phalanx in prelia densa moueri
+  - Assidue, pariterque suos Dux quisque regebat,
+  - 'Imperitans: alij mox festinare silentes.'
+  - Dixeris haud tantas gentes sub pectore vocem
+  - Condere, conspecti metuentes principis ora.
+  cs:
+  - Tak se argejská falanga hnala do hustých bojů
+  - bez ustání a každý vůdce zároveň řídil své muže
+  - a velel; ostatní hned mlčky spěchali [vpřed].
+  - Neřekl bys, že tolik lidu chová v hrudi
+  - hlas – tak se báli tváře vůdce, na niž hleděli.
+- typ: odstavec
+  de: |-
+    En estos cinco versos puso la manera de mandar y obedecer con el respecto a los superiores, y la de combatir con orden y silentio principalissimas partes de la buena disciplina militar y necessarissimas a la victoria. Es en nuestra lengua lo contenido en los diez versos que se siguen, y aunque no este la sententia por peso, ny las palabras por medida, se entendera lo que Homero quiso dezir.
+  cs: |-
+    V těchto pěti verších vyjádřil způsob, jak velet a poslouchat s úctou k představeným, a jak bojovat v pořádku a v mlčení, což jsou nejpřednější součásti dobré vojenské kázně a pro vítězství nejnutnější. V naší řeči je jejich obsah v deseti verších, které následují;[^2] a i když smysl není [přenesen] přesně na váhu ani slova na míru, přece se porozumí tomu, co chtěl Homér říci.
+- typ: verse
+  de:
+  - Assi el Griego esquadron a la batalla
+  - Continuamente, en orden se mobia
+  - Y cada Capitan regia los suyos
+  - En vn igual conformidad mandando
+  - A los que con presteza obedescian
+  - Y con tan gran silentio, que dixeras
+  cs:
+  - Tak se řecký šik {esquadron} k bitvě
+  - ustavičně v sestavě pohyboval
+  - a každý kapitán {Capitan} řídil své muže,
+  - ve stejné svornosti velel
+  - těm, kdo pohotově poslouchali,
+  - 'a v tak velikém mlčení, že bys řekl:'
+poznamky:
+- n: 1
+  text: |-
+    Homér, Ilias IV, 427–431 (Achájci táhnou do boje mlčky, ze strachu před svými veliteli), citováno v latinském veršovaném překladu. „Argiua phalanx“ – argejský (řecký) šik, Achájci.
+- n: 2
+  text: |-
+    Tisk ohlašuje deset veršů, španělský převod jich má však jen devět (6 na této a 3 na následující straně).

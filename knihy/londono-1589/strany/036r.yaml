@@ -1,0 +1,43 @@
+id: 036r
+list: 36 r
+strana: recto
+sken: 80
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    enemigo alguno, especialmente en secreto, so pena de la vida.
+  cs: |-
+    žádným nepřítelem, zvláště tajně, pod trestem smrti.
+- typ: odstavec
+  de: |-
+    Que si algun soldado entendiere que otro sirue de espia, o trata con los enemigos, y no lo descubriere a su Superior, incuria en la misma pena del principal.
+  cs: |-
+    Jestliže se některý voják {soldado} dozví, že jiný slouží jako vyzvědač nebo jedná s nepřáteli, a neoznámí to svému představenému, ať propadne témuž trestu jako hlavní pachatel.[^1]
+- typ: odstavec
+  de: |-
+    Otro si por escusar los motines, y los medios que se vsan para mouellos y quajallos, se deue mandar, que todos los Capitanes quando recibieren los soldados, entiendan si saben escreuir, y hagan, que los que los supieren escriban sus nombres, y los de sus padres, madres, y tierras, en vn libro que cada furrier tenga para tal efecto con lo qual en gran parte se escusara el poner de los carteles, pues pocos saben dissimular tambien su letra que en algo no conforme, y se pueda conoscer, teniendo como poder cotejarla, que pocos en tales casos se osan fiar de otros.
+  cs: |-
+    Dále: aby se předešlo vzpourám {motines} a prostředkům, jichž se užívá k jejich rozdmýchání a upevnění,[^2] má se nařídit, aby všichni kapitáni {Capitanes} při přijímání vojáků zjistili, zda umějí psát, a postarali se, aby ti, kdo to umějí, zapsali svá jména, jména svých otců a matek a své rodné kraje do knihy, kterou k tomu účelu bude mít každý furýr {furrier}. Tím se z velké části předejde vyvěšování plakátů;[^3] málokdo totiž umí své písmo zastřít tak dobře, aby v něčem nesouhlasilo a nedalo se poznat, když je s čím je porovnat – a málokdo se v takových případech odváží svěřit [psaní] druhým.
+- typ: odstavec
+  de: |-
+    Que no aya juntas secretas ni corrillos publicos, porque en los tales se fabrican los motines, y se tratta por conjecturas, de quanto passa en los consejos secretos, de que procede auisar a los enemigos, para que se aperciuan, y muchas vezes desaniman a los que tienen cargos de defender fortalezas, porque los tales corrillos suelen proceder de flaqueza de los que los hazen.
+  cs: |-
+    Ať se nekonají tajné schůzky ani veřejné hloučky, protože v nich se strojí vzpoury a podle dohadů se v nich rozebírá všechno, co se děje v tajných radách. Z toho pak plyne, že se tím dává zpráva nepřátelům, aby se připravili, a často to zbavuje odvahy ty, kdo mají za úkol hájit pevnosti; takové hloučky totiž obvykle pocházejí ze zbabělosti těch, kdo je tvoří.
+- typ: odstavec
+  de: |-
+    Que qualquiera persona que hiziere o fixare carteles, o dixiere palabras escandalosas, de las quales puede causarse tumultuo, o motin, muera por ello sin ser oydo. Que qualquiera persona que supiere quien aya escrito, o fixado carteles, o dicho palabras seditiosas, y no lo manifestare luego al superior incurra en la culpa del principal, y aya la mesma pena. Otro si porque el exercito no se podria sustentar, sin que las vituallas y los conductores dellas fuessen y viniessen a la segura, y sin que los
+  cs: |-
+    Kdokoli by sepsal nebo vyvěsil plakáty nebo pronesl pohoršlivá slova, z nichž by mohla vzniknout bouře nebo vzpoura {motin}, ať za to zemře bez slyšení. Kdokoli by věděl, kdo plakáty sepsal nebo vyvěsil nebo pronesl buřičská slova, a neoznámil by to hned představenému, ať upadne do viny hlavního pachatele a stihne ho týž trest. Dále: protože by se vojsko {exercito} nemohlo udržet, kdyby potraviny a ti, kdo je dovážejí, nemohli bezpečně přicházet a odcházet, a kdyby
+poznamky:
+- n: 1
+  text: |-
+    V tisku „incuria“ – patrně tisková chyba za „incurra“ (ať propadne).
+- n: 2
+  text: |-
+    „Mouellos y quajallos“ – doslova „rozhýbat je a nechat je ztuhnout (srazit se)“, tj. vyvolat vzpouru a dovést ji do pevné podoby.
+- n: 3
+  text: |-
+    „Carteles“ – anonymní plakáty a výzvy vyvěšované v ležení; vzbouřenci jimi svolávali vojáky ke vzpouře (motín), obvykle pro nevyplacený žold. Vzorky písma zapsané při náboru měly umožnit pisatele odhalit.

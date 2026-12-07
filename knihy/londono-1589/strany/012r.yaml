@@ -1,0 +1,47 @@
+id: 012r
+list: 12 r
+strana: recto
+sken: 56
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    que de ordinario arrojan los de dentro. El lugar de los tales piqueros en los esquadrones es el centro, de manera que vayan guarnecidos con los coseletes sin mezelarse vnos con otros.
+  cs: |-
+    které obránci obvykle shazují. Místo takových pikenýrů {piqueros} v šicích {esquadrones} je uprostřed, tak aby je chránili muži v půlzbroji {coseletes} a aby se jedni s druhými nemísili.
+- typ: odstavec
+  de: |-
+    La tercera parte de qualquiera bien regulada compañia deue ser de arcabuzeros, porque occurriendo la necessidad de arriba dicha de hazer esquadron en que la vandera y soldados se reparen, aunque el tal esquadron sea como deue ser vassio en el medio donde se metan los bagajes y impedimentos, y por esso se crezcan los quatro frentes poniendo en cada vna tres hileras de a dies y ocho piqueros, teniendo en medio el bagage que occupe lugar de cien soldados, vastan dos mangas de à cinquenta arcabuzeros por los dos costados, que quando fuere forçado hechos quatro esquadras de à veinte y cinco se recojen solas picas de las dichas quatro frentes à esquadra por frente.
+  cs: |-
+    Třetinu každé dobře uspořádané setniny {compañia} mají tvořit arkebuzíři {arcabuzeros}. Nastane-li totiž výše zmíněná potřeba vytvořit šik, v němž by se prapor {vandera} i vojáci kryli, stačí dva rukávy {mangas} po 50 arkebuzírech po obou bocích – i když má být takový šik, jak se sluší, uprostřed dutý, aby se do něj vložila zavazadla {bagajes} a ostatní náklad, a všechna čtyři čela {frentes} se proto prodlouží, takže na každém stojí tři řady {hileras} po 18 pikenýrech a uprostřed zůstanou zavazadla, která zaberou místo 100 vojáků. Když bude třeba, rozdělí se [arkebuzíři] do čtyř desátek {esquadras} po 25 mužích a stáhnou se pod píky {picas}[^1] zmíněných čtyř čel, po jedné desátce na každé čelo.[^2]
+- typ: odstavec
+  de: |-
+    Han de traer los tales arcabuzeros morriones por lo que dixe de las baterias, y porque a do quiera parecen bien, aseguran, y espantan.
+  cs: |-
+    Tito arkebuzíři mají nosit moriony {morriones}[^3] kvůli tomu, co jsem řekl o průlomech, a také proto, že všude dobře vypadají, chrání a nahánějí strach.
+- typ: odstavec
+  de: |-
+    Todos los arcabuzes debrian ser de vna monition o pelota porque à necessidad puedan los vnos seruirse de las pelotas de los otros, y por lo menos deue pessar cada pelota tres partes de vna vnça, y ser el canon 4. palmos y medio de vara Española, alixerado de delante, y reforcado de camara. Porque consistiendo la impulsion y violentia de la pelota, en aquel augmentarse sin tiempo la poluara, de vno en mil no es necessario sel en canon, mas luengo de quanto para quemarse toda la poluara dentro del vasta la espessura y denseza de la camara es vn estribo, que ayuda a la impulsion, allende de ser mas segura y tardar mas encallentarse.
+  cs: |-
+    Všechny arkebuzy {arcabuzes} by měly mít jednu ráži neboli kouli,[^4] aby v nouzi mohli jedni užívat koulí druhých. Každá koule má vážit nejméně tři čtvrtě unce a hlaveň má měřit 4½ píďe španělské vary,[^5] vpředu odlehčená a u komory zesílená. Síla a prudkost koule totiž spočívá v tom, že se prach v okamžiku rozepne z jednoho dílu na tisíc; proto není třeba, aby hlaveň[^6] byla delší, než stačí k tomu, aby v ní shořel všechen prach. Tloušťka a pevnost komory je oporou, která výstřelu napomáhá, a navíc je [zbraň] bezpečnější a pomaleji se zahřívá.
+poznamky:
+- n: 1
+  text: |-
+    „Se recojen solas picas“ – čti „so las picas“ (staré so = pod): arkebuzíři se v nebezpečí stáhnou pod píky pikenýrů; stejně na [[018r|18 r]].
+- n: 2
+  text: |-
+    Dutý čtverec se čtyřmi čely po 3 řadách o 18 mužích má (se společnými rohy) 18 × 18 − 12 × 12 = 180 pikenýrů, bez společných rohů 216 – zhruba pikenýři setniny o 300 mužích, jejíž třetinu (100) tvoří arkebuzíři: dva rukávy po 50, při stažení čtyři desátky po 25.
+- n: 3
+  text: |-
+    Kvůli kamenům, které obránci shazují na útočníky v průlomu (viz [[011v|11 v]]).
+- n: 4
+  text: |-
+    „De vna monition o pelota“ – stejné ráže, tj. na stejnou kouli (munición).
+- n: 5
+  text: |-
+    Palmo (píď) = čtvrtina kastilské vary (asi 83,6 cm), tedy asi 21 cm; hlaveň 4½ píďe měří asi 94 cm. Koule tří čtvrtin unce (asi 21 g) odpovídá těžší arkebuze.
+- n: 6
+  text: |-
+    Tisková chyba: „no es necessario sel en canon“ (tisk „ſel ẽ canõ“) má znít „ser el cañon“ (čtenář exempláře to připsal na okraj); překládáno podle smyslu.

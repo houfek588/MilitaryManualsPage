@@ -146,7 +146,7 @@ hesla:
 - id: auditor
   cs: auditor
   kategorie: pravo
-  pozn: Právnicky vzdělaný soudní rada či odvolací soudce (doktor práv); Solms v První knize odmítá jejich nadřazování tradičním plukovním a jezdeckým soudům.
+  pozn: 'Právnicky vzdělaný soudní rada či odvolací soudce (doktor práv); Solms v První knize odmítá jejich nadřazování tradičním plukovním a jezdeckým soudům. Ve španělském vojsku (auditor general, auditor tercia) vojenský soudce – právník při generálovi a mistru ležení.'
 - id: augustus
   cs: Augustus
   kategorie: osoby
@@ -5059,7 +5059,7 @@ hesla:
   cs: hlavní bubeník
   kategorie: velitele
   hledat: ['hlavn\w* bubení']
-  pozn: 'Tambour-major – vrchní bubeník, který vydává signály bubnů pro celý útvar.'
+  pozn: 'Tambour-major, španělsky atambor mayor / atambor general – vrchní bubeník, který vydává signály bubnů pro celý útvar (ve španělském terciu u mistra ležení; vyhlašuje vyhlášky a učí ostatní bubeníky).'
 - id: pistec
   cs: pištec
   kategorie: velitele
@@ -5350,3 +5350,68 @@ hesla:
   kategorie: jednotky
   hledat: ['\bdomobran\w*']
   pozn: 'Ordenança (Machiavelliho ordinanza) – vojsko z vlastních poddaných, odvedené podle zákona a cvičené v době míru, na rozdíl od najatých žoldnéřů.'
+- id: morion
+  cs: morion
+  kategorie: zbrane
+  hledat: ['\bmorion\w*']
+  pozn: 'Otevřená přilba s okrajem (krempou) a hřebenem, v 16. století typická zejména pro arkebuzíry a pikenýry španělské pěchoty.'
+- id: sanec
+  cs: šanec
+  kategorie: opevneni
+  hledat: ['\bšan(ec|c)\w*']
+  pozn: 'Polní opevnění z příkopu a náspu (španělsky trinchea / trinchera), budované při obléhání nebo k ochraně ležení.'
+- id: kamaradstvo
+  cs: kamarádstvo
+  kategorie: jednotky
+  hledat: ['\bkamarádstv\w*']
+  pozn: 'Camarada – skupinka vojáků španělské setniny, kteří spolu sdílejí kvartýr, stravu a společnou pokladnu; základ soudržnosti tercia.'
+- id: barbir
+  cs: barbíř
+  kategorie: velitele
+  hledat: ['\bbarbíř\w*']
+  pozn: 'Barbero – člen štábu (primera plana) španělské setniny; stříhá a holí, pouští žilou a ošetřuje lehká zranění.'
+- id: nosic-praporu
+  cs: nosič praporu
+  kategorie: velitele
+  hledat: ['\bnosi(č|č\w*) prapor\w*']
+  pozn: 'Vanderado – voják, který ve španělské setnině nese prapor na pochodu místo praporečníka.'
+- id: veedor
+  cs: veedor
+  kategorie: zold
+  hledat: ['\bveedor\w*']
+  pozn: 'Vrchní dozorce – královský úředník žoldu ve španělském vojsku: vede soupisy vojáků, koná přehlídky (muestras) a dohlíží na výplatu; spolu s účetním (contador) a plátcem (pagador) tvoří „úředníky žoldu“.'
+- id: barachel
+  cs: barachel
+  kategorie: pravo
+  hledat: ['\bbarr?achel\w*']
+  pozn: 'Barrachel (z it. bargello), též capitán de campaña – velitel vojenské policie španělského vojska nebo tercia, obdoba profousa: zatýká provinilce, dohlíží na zavazadla, opozdilce a trh v ležení.'
+- id: jineta
+  cs: jineta
+  kategorie: zbrane
+  hledat: ['\b[jg]inet(a|y|u|ou|ě)\b']
+  pozn: 'Gineta / jineta – krátké kopí se střapcem pod hrotem; ve španělské pěchotě odznak hodnosti (u Londoña kapitána a šikovatele).'
+- id: tribun
+  cs: tribun
+  kategorie: velitele
+  hledat: ['\btribun\w*']
+  pozn: 'Vojenský tribun – v římské legii vyšší důstojník (šest tribunů na legii); renesanční autoři jím srovnávají plukovníky a mistry ležení.'
+- id: kontrolni-obchuzka
+  cs: kontrolní obchůzka
+  kategorie: sluzba
+  hledat: ['\bkontroln\w* obchůz\w*']
+  pozn: 'Sobreronda – obchůzka (obvykle vedená důstojníkem), která kontroluje hlídky i řádné obchůzky.'
+- id: espunton
+  cs: espuntón
+  kategorie: zbrane
+  hledat: ['\bespunt[oó]n\w*']
+  pozn: 'Espontón – krátké kopí (polopíka) důstojníků pěchoty, zejména šikovatelů; zároveň odznak hodnosti.'
+- id: strazni-budka
+  cs: strážní budka
+  kategorie: opevneni
+  hledat: ['\bstrážn\w* budk\w*']
+  pozn: 'Garita – krytá budka pro hlídku na hradbě nebo na nároží opevnění.'
+- id: ctvrt-lezeni
+  cs: čtvrť (ležení)
+  kategorie: sluzba
+  hledat: ['\bčtvr(ť|ti|tí|tích|tím|těmi)\b']
+  pozn: 'Quartel – úsek ležení přidělený terciu nebo setnině; při obraně města či pevnosti úsek hradeb, který oddíl střeží.'

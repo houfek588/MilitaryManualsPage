@@ -1,0 +1,39 @@
+id: 027r
+list: 27 r
+strana: recto
+sken: 29
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ordenes, y a introduzir se vna muy corrupta disciplina.
+  cs: |-
+    rozkazy přestanou ctít a zavede se velmi zkažená kázeň.[^1]
+- typ: odstavec
+  de: |-
+    V. Mas de lo que os pregunte me aueis dicho, y huelgome que lo que mi ignorancia no sabe demandar, vuestra discretion no se oluida de me enseñar. Desseo me digais agora, quanto distantes os parece que se han de poner las guardias de los quarteles, y alojamientos, y quan apartadas las centinelas de los cuerpos de guardias, y que distancia de vna a otra, y si han destar dobles o senzillas, que en todo esto he oydo varios pareceres, y aun he visto vsarse muchas differencias.
+  cs: |-
+    Vargas: Řekl jste mi víc, než oč jsem se ptal, a těší mě, že čeho se moje nevědomost neumí zeptat, tomu mě vaše moudrost nezapomíná naučit. Teď bych si přál, abyste mi řekl, jak daleko se podle vás mají stavět stráže {guardias} od čtvrtí {quarteles} a ležení {alojamientos}, jak daleko hlídky {centinelas} od hlavních stráží {cuerpos de guardias} a jakou vzdálenost mají mít od sebe navzájem, a zda mají stát dvojité, nebo jednoduché; o tom všem jsem totiž slyšel různé názory a viděl jsem užívat i mnoho rozdílných způsobů.
+- typ: odstavec
+  de: |-
+    L. En el acamparse los exercitos suelen muchas vezes haser se trincheras en torno de los quarteles para major seguridad y fortaleza de los alojamientos: y en tal caso, siempre las compañias que fueren de guardia, han de salir a guardar la trinchera, que es el muro del alojamiento, pero en caso que no aya trinchera, ya os dixe arriba, que yo no querria que el cuerpo de guardia se alargase de setenta, o ochenta passos lo mas largo de la frente de los alojamientos en su plaça de armas, aunque algunas vezes se hallan ribaços o fossos y vallados tan fuertes, que es bien salgan las guardias hasta alli, aunque esten distantes por algo mas trecho de lo dicho, porque siruen de lo propio que trincera semejantes reparos. pero no auiendo esto, yo los pondria como he dicho. Pues que assi para la seguridad de los quarteles, como si necessario fuere, socorrerlas, estan mejor cerca las compañias, que no apartadas, Las centinelas primeras no deuen apartarse de los cuerpos de guardia mas de treinta passos, y de vna a otra no a de
+  cs: |-
+    Londoño: Když se vojska {exercitos} kladou do ležení, dělají se často kolem čtvrtí šance {trincheras}[^2] pro větší bezpečnost a pevnost ležení; a v takovém případě musí setniny {compañias}, které mají stráž, vždy vyjít střežit šanec, který je hradbou ležení.[^3] Pokud však šanec není, už jsem vám výše řekl, že bych nechtěl, aby se hlavní stráž vysunula dál než nanejvýš 70 nebo 80 kroků od čela {frente} ležení na jeho poplachovém shromaždišti {plaça de armas};[^4] i když se někdy najdou tak pevné náspy, příkopy {fossos} a ohrady, že je dobře, aby stráže vyšly až k nim, třebaže jsou o něco dál, než bylo řečeno, neboť takové ochranné překážky slouží stejně jako šanec. Když však nic takového není, stavěl bych je, jak jsem řekl. Vždyť jak pro bezpečnost čtvrtí, tak pro případ, že by bylo nutné stráži přispět na pomoc, jsou setniny lépe blízko než daleko. První hlídky se nemají od hlavních stráží vzdalovat více než 30 kroků[^5] a jedna od druhé nemá
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *Facilmente se menosprecian las ordenes de los Sargentos mayores, que son remissos en el castigar y reprehender.* – Rozkazy nejvyšších šikovatelů, kteří jsou liknaví v trestání a kárání, se snadno přestanou ctít.
+- n: 2
+  text: |-
+    Marginálie: *Ordinario es el atrinchear se los campos para su seguridad.* – Je obvyklé, že se vojska pro svou bezpečnost opevňují šanci.
+- n: 3
+  text: |-
+    Marginálie: *El muro del campo es la trinchera.* – Hradbou ležení je šanec.
+- n: 4
+  text: |-
+    Marginálie: *Los cuerpos de guardia quan distantes del alojamiento se han de poner.* – Jak daleko od ležení se mají stavět hlavní stráže.
+- n: 5
+  text: |-
+    Marginálie: *Quan distancia se han de poner las centinelas del cuerpo de guardia* – Jak daleko od hlavní stráže se mají stavět hlídky. („Quan distancia“ podle tisku; konec slova „guardia“ zakrývá skvrna.)

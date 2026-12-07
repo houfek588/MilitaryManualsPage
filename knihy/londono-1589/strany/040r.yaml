@@ -1,0 +1,51 @@
+id: 040r
+list: 40 r
+strana: recto
+sken: 84
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    tiempos muy cerca estan de huyr, y esta claro que oyendolo los amigos y enemigos creeron que falta lo que se pide, y los vnos perdieran, y los otros cobraran animo, Assi que a tales lugares ninguno deue yr desproueydo de todo lo necessario, y el que lo fuere calle por no poner en auentura la victoria, que puede consistir en cosas de mucho menos momento, y es menor inconueniente no pelear los desproueydos, que no podran ser muchos, si los superiores son los que deuen pues a ellos toca la prouision y la orden, y no se abran descuydado de dar ante mano, y de lleuar lo necessario para tales efectos, assi que los soldados callen, y esten atentos a las ordenes de los cabeças, y aparejados para acudir a donde menester fuere, el mesmo Homero vituperando en otra parte el rumor, y alabando el silentio y obediencia dize,
+  cs: |-
+    chvílích žádají takové věci, mají velmi blízko k útěku. A je jasné, že kdyby to slyšeli přátelé i nepřátelé, uvěřili by,[^1] že to, oč se žádá, chybí; jedni by ztratili odvahu a druzí by jí nabyli. Proto nikdo nemá chodit na taková místa bez všeho potřebného; a kdo by tak přišel, ať mlčí, aby neuvedl v nebezpečí vítězství, které může záviset na věcech mnohem menšího významu. Menší nepříležitost je, když ti, kdo nejsou zaopatřeni, nebojují – a těch nemůže být mnoho, jsou-li představení takoví, jací mají být; jim totiž přísluší zásobování i rozkazy a nezanedbají, aby to, co je k takovým účelům potřeba, předem rozdali a vzali s sebou. Proto ať vojáci mlčí, dávají pozor na rozkazy velitelů a jsou připraveni vyrazit, kam bude třeba. Tentýž Homér, když na jiném místě hanil hluk a chválil mlčení a poslušnost, praví:[^2]
+- typ: verse
+  de:
+  - Tum Phriges ingenti strepitu & clamore feruntur,
+  - 'More gruum passis liquido super aere pennis:'
+  - Que postquam gelidas hiemes, imbremque niualem
+  - 'Fugere oceani: repetunt clangoribus vndas,'
+  - Ast iram tacito spirabant corde pelasgi,
+  - Alter in auxilium alterius properare parati.
+  cs:
+  - Tu se Frygové ženou s ohromným hřmotem a křikem
+  - jako jeřábi s křídly rozepjatými nad průzračným vzduchem,
+  - kteří, když ledovým zimám a sněhovým lijákům
+  - unikli, s křikem vyhledávají vlny Ókeanu;
+  - Pelasgové však v mlčícím srdci dýchali hněvem,
+  - připraveni jeden druhému spěchat na pomoc.
+- typ: odstavec
+  de: |-
+    Cuya sententia en nuestra lengua es la contenida en los nueue versos que se siguen.
+  cs: |-
+    Jejich smysl v naší řeči je obsažen v devíti verších, které následují.
+- typ: verse
+  de:
+  - Con gran rumor y estrepito los Phrigios
+  - Yuan a combatir como las gruas,
+  - Quando seguras del invierno frio
+  - Bueluen del oceano a uer las ondas
+  cs:
+  - S velikým hlukem a hřmotem Frygové
+  - šli do boje jako jeřábi,
+  - když, bezpečni před studenou zimou,
+  - se vracejí spatřit vlny oceánu,
+poznamky:
+- n: 1
+  text: |-
+    V tisku „creeron“ – za „creerian“ (uvěřili by); následující „perdieran … cobraran“ má rovněž smysl podmiňovacího způsobu.
+- n: 2
+  text: |-
+    Homér, Ilias III, 2–9 (začátek 3. zpěvu: Trójané táhnou s křikem jako jeřábi, Achájci mlčky), v latinském veršovaném překladu. „Phriges“ – Frygové, tj. Trójané; „Pelasgi“ – Pelasgové, tj. Řekové.

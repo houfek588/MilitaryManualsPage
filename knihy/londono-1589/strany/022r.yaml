@@ -1,0 +1,44 @@
+id: 022r
+list: 22 r
+strana: recto
+sken: 66
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    hombres à los que se dieron a ella, como Xenophonte Philosopho y Capitan singular dize en vn tratado que hizo de venatione. Y Phylon Iudio excelente Philosopho escriuiendo la vida de Moysen, dize ser la caça preludio, o ensayo para hazerse diestros hombres de guerra y Capitanes, como el ser pastor de ouejas lo es para ser buenos Reyes. Assi que no se deue vedar à los soldados el caçar fuera de parques cerrados o çotos particulares reseruados para el passatiempo de Reyes y Principes.
+  cs: |-
+    [obyčejné] muže, jak praví Xenofón, filozof a znamenitý vojevůdce, ve spisu, který napsal o lovu.[^1] A Filón Žid, vynikající filozof, píše v životě Mojžíšově, že lov je předehrou neboli průpravou k tomu, aby se [lidé] stali zručnými válečníky a vojevůdci, tak jako být pastýřem ovcí je průpravou k tomu, stát se dobrými králi.[^2] Proto se vojákům {soldados} nemá zakazovat lovit mimo uzavřené obory nebo zvláštní honitby vyhrazené pro zábavu králů a knížat.
+- typ: odstavec
+  de: |-
+    A los hombres que salen de sus tierras y casas a trauajar derramar sangre y morir por su patria, por su ley, y por su Rey, no solamente se deuen guardar los priuilegios, y exemptiones, que los antiguos les concedieron y guardaron: Pero aun darles mas por animarlos a entrar en tan peligros y trabajosa profession, a la qual si no tirasse la esperança de honrra y prouecho, solos acudirian los que no pudiessen hazer otra cosa, en quienes se deue hazer poco fundamento.
+  cs: |-
+    Mužům, kteří opouštějí své kraje a domovy, aby se lopotili, prolévali krev a umírali za svou vlast, za svou víru a za svého krále, se mají nejen zachovávat výsady a osvobození, které jim staří udělili a zachovávali, ale ještě se jim má dávat víc, aby je to povzbudilo vstoupit do tak nebezpečného a namáhavého povolání.[^3] Kdyby je k němu netáhla naděje na čest a zisk, přicházeli by k němu jen ti, kdo by nemohli dělat nic jiného, a na takové se nelze mnoho spoléhat.
+- typ: odstavec
+  de: |-
+    Deuen ser los soldados exemptos de pechos, derechos, impositiones, gabelas, datios &c. porque del sueldo que se les da para sustentar sus personas, cauallos y armas, no deuen pagar semejantes cosas en profession donde se gano, y deue ganar libertad y nobleza, seria cosa muy agrauiada no guardasela, espeçialmente a los que nascieron hidalgos y nobles.
+  cs: |-
+    Vojáci mají být osvobozeni od poplatků, dávek, daní, akcízů, cel atd.,[^4] protože ze žoldu {sueldo}, který dostávají na vydržování své osoby, koní a zbraní, nemají platit takové věci, a to ve stavu, v němž se získávala a má získávat svoboda a šlechtictví. Bylo by velkou křivdou jim to nezachovávat, zvláště těm, kdo se narodili jako hidalgové a šlechtici.
+- typ: odstavec
+  de: |-
+    Ningun genero de armas de las que se vsan, y son necessarias en la guerra, se ha de prohibir à los soldados de assiento ni de transito en qualquier estado que sea sujetto a su Rey y señor.
+  cs: |-
+    Žádný druh zbraní z těch, které se užívají a jsou ve válce potřebné, se nemá zakazovat vojákům v posádce ani na průchodu v žádné zemi, která je poddána jejich králi a pánu.
+- typ: odstavec
+  de: Ningun vestido que de su sueldo hizieren se les deue prohibir
+  cs: Žádný oděv, který si ze svého žoldu pořídí, se jim nemá zakazovat
+poznamky:
+- n: 1
+  text: |-
+    Xenofón (asi 430 – 354 př. Kr.), athénský historik a vojevůdce, vedl ústup „deseti tisíc“; spis „De venatione“ je jeho Kynégetikos (O lovu), kde lov doporučuje jako průpravu k válce.
+- n: 2
+  text: |-
+    Filón Alexandrijský (asi 20 př. Kr. – 50 po Kr.), židovský filozof; ve spisu O životě Mojžíšově (I, 60) píše, že lov je cvičením pro vojevůdce a pasení stád pro krále.
+- n: 3
+  text: |-
+    „En tan peligros y trabajosa profession“ – podle tisku (za „peligrosa“); čtenář exempláře připsal „tantos“ a „tan“.
+- n: 4
+  text: |-
+    „Pechos, derechos, impositiones, gabelas, datios“ – pecho byla přímá daň nešlechticů (pecheros), od níž byli hidalgové osvobozeni; derechos poplatky, imposiciones a gabelas spotřební daně, datios (it. dazi) cla a mýta.

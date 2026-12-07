@@ -1,0 +1,29 @@
+id: 011v
+list: 11 v
+strana: verso
+sken: 14
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    perfecto, por razon de la mucha gente que sobra, y es, que partiendo la cantidad de soldados, de que se quiere formar el esquadron por viente y vno, y del produto sacando la rayz quadra, y lo que sobrare ponerlo aparte, y multiplicada esta rayz quadra por siete, sera el numero de los soldados de cada hilera y multiplicada dicha rayz quadra por tres, sera el numero de las hileras, que resultare de la tal multiplication. Y hecho esto multiplicando tos que sobraren por veynte y vno el produto haze el numero de los soldados que quedan. En el mesmo exemplo de los mil y seiscientos se peude ver, que partidos por veynte y vno, el produto es setenta y seys, y sobraron quatro, y la rayz quadra deste numero es ocho, la qual multiplicada por siete, haze cinquenta y seys, y de tantos soldados sera cada hilera. Y si dicha rayz quadra, que es ocho, se multiplica por tres, haze veynte y quatro, y tantas seran las hileras, multiplicando despues loz doze, que sobraron por veynte y vno, hazen docientos y cinquante y dos, que son los que quedaron, y quatro, que de la particion sobraron, que seran todas las sobras docientos y cinquenta y seys, de los quales (añadiendo el Sargento mayor, tres hileras,) quedara el esquadron de viente y siete hileras, de cincquenta y nueue soldados por hilera, y sobranle solos siete, tengo por mejor (como yo dixe) la primera, aunque bien es saber la vna, y la otra. Los esquadrones de gran frente, y prolongados, con gran facilidad se forman, y mas teniendo la
+  cs: |-
+    dokonalý, kvůli velkému množství lidí, které zbývá. Spočívá v tom,[^1] že se množství vojáků {soldados}, z nichž se chce šik {esquadron} sestavit, vydělí 21,[^2] z podílu se vytáhne druhá odmocnina a co zbude, odloží se stranou; tato odmocnina násobená 7 bude počet vojáků v každé řadě {hilera} a řečená odmocnina násobená 3 bude počet řad, který z takového násobení vyjde. Když se to udělá, zbytek [po vytažení odmocniny][^3] se vynásobí 21 a součin dá počet vojáků, kteří zůstávají [mimo šik]. Na témž příkladu 1600 lze vidět,[^4] že po dělení 21 je podíl 76 a zbyly 4; druhá odmocnina tohoto čísla je 8, která násobená 7 dává 56, a tolik vojáků bude mít každá řada. A když se řečená odmocnina, totiž 8, násobí 3, dá 24, a tolik bude řad. Když se pak 12, které zbyly, vynásobí 21, dá to 252, a to jsou ti, kteří zůstali, a k tomu 4, které zbyly z dělení, takže všech zbylých bude 256. Z nich (přidá-li nejvyšší šikovatel {Sargento mayor} 3 řady) bude šik o 27 řadách po 59 vojácích v řadě a zbude mu jen 7. Za lepší (jak jsem řekl) pokládám první [způsob], ačkoli je dobré znát jeden i druhý. Šiky o velkém čele a protáhlé[^5] se sestavují velmi snadno, zvláště když má [člověk]
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *Otro modo de formar el esquadron de terreno.* – Jiný způsob, jak sestavit šik [čtvercový] co do plochy. – Je to Tartagliovo pravidlo pro čtverec co do plochy (Quesiti, kniha 2): voják zabírá podle Tartaglii (odvolává se na Vegetia) 7 stop do hloubky a 3 stopy do šířky, proto má řada 7 dílů a hloubka 3 díly (7 × 3 = 21); 7 mužů v řadě a 3 řady zabírají čtverec 21 × 21 stop.
+- n: 2
+  text: |-
+    Marginálie: *21.* – Dělitel 21; v tisku u prvního řádku strany.
+- n: 3
+  text: |-
+    Ponecháno podle tisku: „viente“ (= veynte), „tos que sobraren“ (= los), „peude“ (= puede), „loz doze“, „cinquante“, „cincquenta“, „produto“.
+- n: 4
+  text: |-
+    Marginálie: *21 · 1600 · 21 · 76. · 4 · 8 · 7 · 56 · 8 · 3 · 24 · 12 · 2[1?] · 252 · 256 · 27* – Výpočet pod sebou (13. číslo je v tisku nezřetelné, podle výpočtu 21). Souhlasí: 1600 ÷ 21 = 76, zbytek 4; druhá odmocnina 76 je 8 (zbývá 76 − 64 = 12); 8 × 7 = 56 mužů v řadě, 8 × 3 = 24 řad (24 × 56 = 1344 mužů); 12 × 21 = 252, + 4 = 256 zbylých (1344 + 256 = 1600). Po doplnění 3 řad a zároveň 3 mužů do každé řady vznikne 27 řad po 59 mužích = 1593, zbývá 7 – text zmiňuje jen přidání řad, rozšíření řad z 56 na 59 vyplývá z výsledku.
+- n: 5
+  text: |-
+    Marginálie: *Modo como se forman les esquadrones de gran frente prolongados.* – Jak se sestavují šiky o velkém čele [a] protáhlé. – Výklad pokračuje na [[012r|12 r]].

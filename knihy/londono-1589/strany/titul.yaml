@@ -1,0 +1,33 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 45
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    El Discurso sobre la forma de reduzir la disciplina militar, a meyor y antiguo estado, por Don Sancho de Londoño Maestre del Campo.
+  cs: |-
+    Rozprava o tom, jak navrátit vojenskou kázeň do lepšího a dávného stavu, od dona Sancha de Londoño, mistra ležení {Maestre del Campo}.[^1]
+- typ: odstavec
+  de: |-
+    Dirigido al Illustrissimo y Excellentissimo Principe y Señor Don Fernando Alvarez de Toledo Duque de Alva etc. Lugarteniente, y Capitan General de su Magestad y su Gouernador en los Estados de Flandes.
+  cs: |-
+    Věnováno nejjasnějšímu a nejvznešenějšímu knížeti a pánu donu Fernandu Álvarezovi de Toledo, vévodovi z Alby atd., místodržícímu a generálnímu kapitánovi {Capitan General} Jeho Veličenstva a jeho guvernérovi v zemích flanderských.[^2]
+- typ: odstavec
+  de: |-
+    En Brussellas, en casa de Roger Velpius, en l'Aguila dorada, çerca del Palatio. 1589.
+  cs: |-
+    V Bruselu, u Rogera Velpia, ve Zlaté orlici, blízko paláce. 1589.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Sancho de Londoño (asi 1515–1569), mistr ležení tercia Lombardie, sepsal rozpravu roku 1568 v Nizozemí na rozkaz vévody z Alby (dopis je datován v Lieru 8. dubna 1568); vyšla posmrtně až roku 1589. „Meyor“ v titulu = mejor (lepší).
+- n: 2
+  text: |-
+    Fernando Álvarez de Toledo, 3. vévoda z Alby (1507–1582), v letech 1567–1573 místodržící, generální kapitán a guvernér Filipa II. v Nizozemí. „Estados de Flandes“ = španělské Nizozemí (sedmnáct provincií), dobově souhrnně „Flandry“.
+- n: 3
+  text: |-
+    Roger Velpius, tiskař v Lovani a od 80. let 16. století v Bruselu; dílna „U zlaté orlice“ (en l'Aguila dorada) stála blízko vévodského paláce. Rozprava vyšla jako přívazek k dialogu Francisca de Valdés Espejo y deceplina militar.

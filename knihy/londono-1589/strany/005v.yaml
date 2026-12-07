@@ -1,0 +1,78 @@
+id: 005v
+list: 5 v
+strana: verso
+sken: 50
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ellos se hallassen, no haria paz sin que los entregassen, y que irremissiblemente se les daria la pena que los Romanos dauan à sus fugitiuos, que por lo menos era hecharlos en yslas despopladas, donde muriessen de hambre.
+  cs: |-
+    by se nacházeli, neuzavře mír, dokud mu je nevydají, a že je neodvolatelně stihne trest, jaký Římané ukládali svým zběhům; ten spočíval přinejmenším v tom, že je vysadili na pusté ostrovy, kde zemřeli hladem.
+- typ: odstavec
+  de: |-
+    Pero porque la principal occasion de desordenes es obdicia de robar, se les debria quitar, con reduzir a monton todo lo que de los enemigos justamente se ganare, y hazer como en los Versos siguientes se contiene.
+  cs: |-
+    Protože však hlavní příčinou nepořádků je chtivost loupit,[^1] měla by se jim [tato příležitost] odejmout tím, že se všechno, co se na nepřátelích po právu získá, složí na jednu hromadu, a že se bude postupovat tak, jak praví následující verše.[^2]
+- typ: verse
+  de:
+  - A l'ausança de Francia y de Castilla
+  - El Reyno, la prouincia y Señorio
+  - El Rey captiuo la ciudad o villa.
+  cs:
+  - "Podle obyčeje Francie a Kastilie"
+  - "království, provincie a panství,"
+  - "zajatý král, město nebo obec"
+- typ: verse
+  de:
+  - Es del Rey que ha excedido em poderio
+  - Del general que gana es el que pierde
+  - El puede rescatarle à su aluedrio.
+  cs:
+  - "patří králi, jenž zvítězil mocí;"
+  - "generálovi {general}, který vítězí, patří [generál], jenž prohrává,"
+  - "a ten jej smí podle své vůle propustit za výkupné."
+- typ: verse
+  de:
+  - Es qualquier otro preso de qualquier de
+  - Los nuestros, que le gane en la batalla,
+  - Y haze el dueno que con el se àcuerde.
+  cs:
+  - "Každý jiný zajatec patří tomu z"
+  - "našich, kdo jej v bitvě zajme,"
+  - "a pán s ním učiní, nač se dohodnou."
+- typ: verse
+  de:
+  - La requeza de dentro de muralla
+  - Ganada por assalto y bateria
+  - Puede qualquier soldado saquealla.
+  cs:
+  - "Bohatství uvnitř hradeb {muralla},"
+  - "dobytých útokem a ostřelováním,"
+  - "smí kterýkoli voják {soldado} vyplenit,"
+- typ: verse
+  de:
+  - Dando pero al supremo ques la guia
+  - Todas las municiones y banderas
+  - Con la puzante y gruessa artilleria.
+  cs:
+  - "odevzdá však nejvyššímu, jenž je vůdcem,"
+  - "všechny válečné zásoby a prapory {banderas}"
+  - "spolu s mocným a těžkým dělostřelectvem {artilleria}."
+- typ: verse
+  de:
+  - Las piças que ni son medias ni enteras
+  cs:
+  - "Děla, jež nejsou ani poloviční, ani celá,[^3]"
+poznamky:
+- n: 1
+  text: |-
+    „Obdicia“ je tisková chyba za „codicia“ (chtivost, lakota).
+- n: 2
+  text: |-
+    Následuje 18 tercín (5 v – 6 v), rozhovor vypravěče s „rebelem“ o dělení kořisti; jejich autora se nepodařilo určit. Pravidla odpovídají kastilskému právu Siete Partidas Alfonse X. Moudrého (Partida II, tit. 26 o dělení toho, co se ve válce získá), na něž se verše na [[006r|6 r]] výslovně odvolávají. Verše jsou přeloženy věrně po řádcích, bez rýmu. „A l'ausança“ = a la usança (podle obyčeje).
+- n: 3
+  text: |-
+    „Medias“ a „enteras“ – poloviční a celá děla (půlkartouny a celé kartouny, nejtěžší obléhací děla); míní se tedy menší kusy. „Piças“ = pieças.

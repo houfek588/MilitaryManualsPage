@@ -1,0 +1,43 @@
+id: 033r
+list: 33 r
+strana: recto
+sken: 77
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: se reduziria la disciplina militar a buen estado.
+  cs: uvedla vojenská kázeň do dobrého stavu.
+- typ: odstavec
+  de: |-
+    Quantos estatutos y ordenanças se pueden hazer para hauer siempre victoria; Vernan a parar en que ny Dios se offenda ni el proximo se agrauie, para estas dos cosas se requieren otras tres, es a saber obedescer, no turbar orden, ni desamparar lugar a estas tres son anexas tantas que difficilmente se pueden reduzir à numero preciso, ni a clara breuedad. Pero las principales y que mas aseguran la victoria se comprehenderan en pocos capitulos, de los quales pues que à Ioue principium musæ el primero sea.
+  cs: |-
+    Ať se vydá kolik chce statut a nařízení k tomu, aby se vždy dosáhlo vítězství, všechna se sbíhají v tom, aby nebyl urážen Bůh ani poškozován bližní. K těmto dvěma věcem jsou zapotřebí tři další, totiž poslouchat, nerušit pořádek a neopouštět [své] místo. S těmito třemi souvisí tolik [dalších], že je lze jen stěží shrnout do určitého počtu a do jasné stručnosti. Ty hlavní, které nejvíce zajišťují vítězství, však budou obsaženy v několika málo článcích, z nichž – protože à Ioue principium musæ[^1] – první budiž [tento]:
+- typ: odstavec
+  de: |-
+    Que todos los soldados despues de ser elegidos por sus Capitanes con las circunstancias que en tal election se requiere al tiempo de ser admitidos por los officiales del sueldo con juramento solemne se obliguen à seruir bien y fielmente a su Magestad y a sus Capitanes generales, a obedeçer a todos sus superiores, a no partirse del exercito ni de sus compañias sin licencia, en escrito de quien se la pudiere dar.
+  cs: |-
+    Všichni vojáci {soldados}, když je jejich kapitáni {Capitanes} vyberou s náležitostmi, jaké takový výběr vyžaduje, ať se v době, kdy je úředníci žoldu {sueldo} přijímají, slavnostní přísahou zavážou dobře a věrně sloužit Jeho Veličenstvu a jeho generálním kapitánům {Capitanes generales}, poslouchat všechny své představené a neodcházet od vojska {exercito} ani od svých setnin {compañias} bez písemného povolení toho, kdo jim je může dát.
+- typ: odstavec
+  de: |-
+    Otro si porque el blasfemar de Dios, y jurar su tanto nombre en vano es grandissimo peccado, ningun Soldado reniegue ni blasfeme, so pena por la primera vez, de treinta pias de drision por la segunda vez secenta, de mas de ser trahido a la verguença con vna mordaza a la lengua, y por la terçera, puesto en galera perpetua, ó a voluntad.
+  cs: |-
+    Dále: protože rouhat se Bohu a brát nadarmo jeho svaté jméno[^2] je převeliký hřích, ať žádný voják neklne ani se nerouhá, pod trestem napoprvé 30 dní vězení,[^3] napodruhé 60 a kromě toho vystavení k veřejné hanbě s roubíkem na jazyku, a napotřetí poslání na galeje doživotně nebo podle uvážení [představených].
+- typ: odstavec
+  de: |-
+    Que ningun soldado juegue a juegos illicitos, que prouocan à reniegos, blasfemias y juramentos, so las penas en el precedente capitulo contenidas.
+  cs: |-
+    Žádný voják ať nehraje nedovolené hry, které svádějí ke klení, rouhání a přísahám, pod tresty obsaženými v předchozím článku.
+- typ: odstavec
+  de: Otro si que ningun soldado tenga en casa muger sospechosa
+  cs: 'Dále: žádný voják ať nemá doma podezřelou ženu'
+poznamky:
+- n: 1
+  text: |-
+    „Od Jova počátek, Múzy“ – Vergilius, Eclogae 3,60 („Ab Iove principium, Musae“); tj. začněme Bohem. Čtenář vpisuje do tisku „Ab“.
+- n: 2
+  text: „su tanto nombre“ – patrně za „su santo nombre“ (jeho svaté jméno).
+- n: 3
+  text: |-
+    „treinta pias de drision“ – tisková chyba za „treinta dias de prision“ (30 dní vězení); čtenář opravuje na okraji. „Secenta“ = sesenta (60). „Galera perpetua“ = doživotní služba veslaře na galejích; „ó a voluntad“ = nebo na dobu, kterou určí soudce (vrchnost).

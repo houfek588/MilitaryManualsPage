@@ -1,0 +1,31 @@
+id: 031r
+list: 31 r
+strana: recto
+sken: 75
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    De los prouehedores y comisarios generales basta saber que les toca la prouision de las vituallas y mantenimientos, sin los quales no se puede obseruar orden ni guerrear.
+  cs: |-
+    O proviantmistrech {prouehedores} a generálních komisařích[^1] stačí vědět, že jim přísluší zásobování potravinami a proviantem {mantenimientos}, bez nichž nelze zachovat pořádek ani válčit.
+- typ: odstavec
+  de: |-
+    Los officiales del sueldo de mas de sus personas en quien es concurian, fidelidad, inteligentia y diligentia, para que la hazienda Real sea bien distribuida, han de tener platica y conoscimiento de la qualidad de la gente que tirare sueldo, assi entretenida como auxiliar, y de las armas con que cada soldado por dispusicion de su Capitan esta obligado à seruir, porque, como dicho es, los Capitanes han de recibir sus soldados, y señalarles las armas, y los officiales principales del sueldo los han de admitir y assentar, si les parecieren suficientes, pero no se deue permitir, que ellos los reciban, pues es ordenança en las guardas de España, que ningun soldado, hombre de armas, o cauallo ligero que ellos recibieren pueda tirar sueldo, tan poco los deuen despedir proprio motu, ni tratar mal de palabra al tomar de las muestras, mas solamente amonestarles en mienden las faltas, y si fueren tales que merescan ser despedidos, apuntarlos, y dar dellos noticia à sus Iuezes, o al Capitan general, si necessario fuere, y no solamente deuen los Vehedores generales dar noticia de los tales faltas, para que los que las hizieren, sean castigados, mas tambien de los seruicios particulares y señalados, para que sean gratificados haziendo assentar en los libros del sueldo, las gratias y mercedes que se hizieren, y las causas porque se hazen, dexando los priuilegios o mandatos en poder de los gratificados, para que quando necessario fuere los puedan mostrar.
+  cs: |-
+    Úředníci žoldu {sueldo} musí – kromě toho, že se v jejich osobách má snoubit věrnost, rozum a pečlivost, aby byl královský majetek dobře rozdělován – mít praxi a znát jakost lidí, kteří pobírají žold, vydržovaných i pomocných, a zbraně, s nimiž je každý voják {soldado} podle určení svého kapitána {Capitan} povinen sloužit. Neboť, jak bylo řečeno, kapitáni mají své vojáky přijímat a určovat jim zbraně a hlavní úředníci žoldu je mají připustit a zapsat, shledají-li je způsobilými; nemá se však dovolit, aby je přijímali sami, vždyť v gardách Španělska[^2] platí nařízení, že žádný voják, kyrysník {hombre de armas} ani lehký jezdec {cauallo ligero}, kterého by přijali oni, nesmí pobírat žold. Rovněž je nemají propouštět z vlastní vůle (proprio motu) ani jim při konání přehlídek {muestras} nadávat, nýbrž je jen napomenout, aby své nedostatky napravili; a jsou-li [nedostatky] takové, že si zaslouží propuštění, poznamenat si je a oznámit je jejich soudcům nebo, bude-li třeba, generálnímu kapitánovi {Capitan general}. A generální veedoři {Vehedores}[^3] nemají oznamovat jen takové nedostatky, aby ti, kdo se jich dopustili, byli potrestáni, ale také zvláštní a vynikající služby, aby [jejich původci] byli odměněni; přitom mají dát zapsat do knih žoldu milosti a odměny, které se udělují, i důvody, proč se udělují, a privilegia nebo příkazy nechat v rukou obdarovaných, aby je mohli v případě potřeby předložit.
+- typ: odstavec
+  de: De los Auditores y Barracheles generales con lo dicho de los
+  cs: |-
+    O generálních auditorech {Auditores} a barachelech {Barracheles} [platí, že] z toho, co bylo řečeno o
+poznamky:
+- n: 1
+  text: |-
+    Comisarios generales – generální komisaři, kteří spolu s proviantmistry (prouehedores) obstarávali zásobování vojska.
+- n: 2
+  text: |-
+    Guardas de España (Guardas de Castilla) – stálé královské jezdecké setniny kyrysníků a lehkých jezdců ve Španělsku, nejstarší stálý útvar kastilské koruny.
+- n: 3
+  text: |-
+    Officiales del sueldo – úředníci žoldu (veedor, contador, pagador); veedor general vedl soupisy vojáků a konal přehlídky. V tisku „en quien es concurian“ (= en quien concurran), „en mienden“ (= enmienden), „tan poco“ (= tampoco).

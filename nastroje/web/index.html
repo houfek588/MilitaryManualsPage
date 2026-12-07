@@ -64,9 +64,9 @@ const pocetKnih = n => `${n} ${n === 1 ? 'kniha' : n >= 2 && n <= 4 ? 'knihy' : 
 function vykresliFiltry() {   // filtry generované z dat: jazyky originálu a století knih (přibudou samy s novou knihou)
   const jazyky = [...new Map(KNIHY.map(k => [k.jazyk, k.jazyk_nazev || k.jazyk])).entries()];
   const stol = [...new Set(KNIHY.map(k => stoleti(k.rok)).filter(Boolean))].sort((a, b) => a - b);
-  const tl = (klic, hodnota, popis) => `<button class="tl" type="button" data-${klic}="${esc(hodnota)}" aria-pressed="${String(stav[klic]) === String(hodnota)}">${esc(popis)}</button>`;
+  const tl = (klic, hodnota, popis, titulek) => `<button class="tl" type="button" data-${klic}="${esc(hodnota)}" aria-pressed="${String(stav[klic]) === String(hodnota)}"${titulek ? ` title="${esc(titulek)}" aria-label="${esc(titulek)}"` : ''}>${esc(popis)}</button>`;
   document.getElementById('filtry-knih').innerHTML =
-    (jazyky.length > 1 ? `<span class="m">Jazyk:</span>${tl('jazyk', 'vse', 'Vše')}${jazyky.map(([j, n]) => tl('jazyk', j, n)).join('')}` : '') +
+    (jazyky.length > 1 ? `<span class="m">Jazyk:</span>${tl('jazyk', 'vse', 'Vše')}${jazyky.map(([j, n]) => tl('jazyk', j, j.toUpperCase(), n)).join('')}` : '') +
     (stol.length > 1 ? `<span class="m oddelit">Století:</span>${tl('stoleti', 'vse', 'Vše')}${stol.map(s => tl('stoleti', String(s), `${s}. stol.`)).join('')}` : '');
 }
 
@@ -80,7 +80,7 @@ function vykresli() {
       : `${hotovo} z ${k.stran} stran přeloženo (${rozpis})`;
     return `<a class="dl kniha" href="${esc(k.id)}/index.html"><span class="rok">${esc(k.rok)}</span><b>${esc(k.nazev)}</b>
     <i class="de">${esc(k.nazev_orig)}</i><span>${esc(k.autor)}</span><p>${esc(k.popis)}</p>
-    <span class="m">${esc(stavText)} · ${esc(k.jazyk_nazev || k.jazyk)} · ověřeno člověkem ${Number(k.overeno || 0)}</span></a>`;
+    <span class="m">${esc(stavText)} · <abbr title="${esc(k.jazyk_nazev || k.jazyk)}">${esc(k.jazyk.toUpperCase())}</abbr> · ověřeno člověkem ${Number(k.overeno || 0)}</span></a>`;
   }).join('') || '<p class="prazdne">Výběru neodpovídá žádná kniha.</p>';
   document.querySelectorAll('.razeni [data-raz]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.raz === stav.raz)));
   vykresliFiltry();

@@ -1,0 +1,40 @@
+id: 012v
+list: 12 v
+strana: verso
+sken: 57
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    La caxa o curuena deue ser derecha, como la trahen los Italianos, o Alemanos, no tan coruado como la vsan los Españoles. Porque siendo derecha assienta mejor en el pecho, hallase mas presto el punto sin baxar la cabeça, ni torcer el ojo buscandole, cosa de mucha importancia à la buena punteria.
+  cs: |-
+    Pažba[^1] má být rovná, jakou nosí Italové nebo Němci, ne tak zahnutá, jakou užívají Španělé. Je-li totiž rovná, lépe dosedne na prsa a rychleji se najde mířidlo, aniž je třeba sklánět hlavu nebo stáčet oko, aby je člověk hledal, což je pro dobré míření velmi důležité.
+- typ: odstavec
+  de: |-
+    Las serpentinas de golpe prenden mas vezes, y desponen menos al disparar que las otras, y aunque algunas vezes se apagan las mechas, paresçe menos inconueniente traher en las escaramuchas dos cabos encendidos, que faltar como suele la otra serpentina, o porque no alcança la cuerda al poluorin, o porque no se despauila sobre el como haze dando de golpe.
+  cs: |-
+    Úderové kohouty[^2] zapalují častěji a při výstřelu méně strhávají [zbraň z cíle] než ostatní. A přestože někdy doutnáky zhasínají, zdá se menší nevýhodou nosit v šarvátkách {escaramuchas} doutnák hořící na obou koncích, než aby selhával, jak to bývá, kohout druhého druhu – buď proto, že doutnák nedosáhne na prach na pánvičce, nebo proto, že se [popel z doutnáku] nad ní neotluče, jako se to stane, když kohout udeří.
+- typ: odstavec
+  de: |-
+    Las espadas de todos en la guerra no deuen ser mas luenguas, de quanto con facilidad se puedan desenvaynar trayendolas ceindas, sobre lo alto del muslo, con vna cinta por debaxo del, que no las dexe yr atras ni adelante al andar, al correr, ni al echar mano, que la longueza dellas, y el traerlas baxas y sueltas es de gran impedimento al coselete, y al arcabuzero de a pie, y mas à la gente de à cauallo. Antiguamente ninguna passaua de quatro palmos y medio de vara Española, como se vee por las que aquel tiempo se hallan.
+  cs: |-
+    Meče všech [vojáků] nemají být ve válce delší, než aby se daly snadno tasit, nosí-li se připásané vysoko na stehně s řemínkem pod stehnem, který jim nedovolí klouzat dozadu ani dopředu při chůzi, při běhu ani při tasení. Délka mečů a nošení nízko a volně je totiž velkou překážkou muži v půlzbroji {coselete}, pěšímu arkebuzírovi {arcabuzero} a ještě více jezdcům. Za starých časů žádný [meč] nepřesahoval 4½ píďe španělské vary, jak je vidět na těch, které se z oné doby nacházejí.[^3]
+- typ: odstavec
+  de: |-
+    A imitation de las legiones Romanas, son los que nosotros llamamos Terçios, aunque difieren mucho en el numero, en la orden y en todo lo demas. Vna Legion tenia seis mil y cien hombres de a pie. Setecientos y treynta de a cauallo, diuidiasse en diez cohortes, la primera de mil y ciento y cinco peones, ciento y treynta y dos cauallos, todas las otras nueue de a quinientos y cinquenta y cinco peones, y secenta y sey cauallos.
+  cs: |-
+    Po vzoru římských legií {legiones} vzniklo to, čemu my říkáme tercia {Terçios}, ačkoli se od nich velmi liší počtem, uspořádáním i ve všem ostatním. Jedna legie měla 6 100 pěších a 730 jízdních a dělila se na deset kohort {cohortes}: první měla 1 105 pěších a 132 jezdců, všech ostatních devět po 555 pěších a 66 jezdcích.[^4]
+poznamky:
+- n: 1
+  text: |-
+    „Caxa o curuena“ – pažba (caja) neboli lůžko hlavně (cureña), tj. dřevo arkebuzy.
+- n: 2
+  text: |-
+    „Serpentinas de golpe“ – zámek, jehož kohout (serpentina) s doutnákem po stisku spouště prudce udeří na pánvičku (na pero, „sklapovací“ zámek), na rozdíl od staršího „pomalého“ zámku, kde kohout klesá zvolna podle tlaku na páku. „Desponen menos“ chápu jako „méně odvádějí z míření“ (rychlý výstřel bez prodlevy). Glosářové heslo serpentina (dělo) sem nepatří.
+- n: 3
+  text: |-
+    „Por las que aquel tiempo se hallan“ – v tisku chybí „de“ (čtenář exempláře ho doplnil); míněno „které se z oné doby dochovaly“.
+- n: 4
+  text: |-
+    Údaje podle Vegetia (Epitoma rei militaris II, 6): 1 105 + 9 × 555 = 6 100 pěších; jezdců je podle Vegetia 132 + 9 × 66 = 726, Londoño zaokrouhluje na 730. „Sey cauallos“ je tisková chyba za „seys“.

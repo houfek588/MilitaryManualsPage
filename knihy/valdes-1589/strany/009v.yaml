@@ -1,0 +1,49 @@
+id: 009v
+list: 9 v
+strana: verso
+sken: 12
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    pone por obra y exercita su officio, y despues passare por su orden successiuamente a monstrar lo mismo en las otras dos partes del mismo officio.
+  cs: |-
+    uvádí ve skutek a vykonává svůj úřad, a potom přejdu popořadě k tomu, abych totéž ukázal ve dvou ostatních částech téhož úřadu.
+- typ: odstavec
+  de: |-
+    V. Muy poco ha que me dixistes y declarastes, que cosa sea esquadron: por tanto podeys començar a hazerlos, que esto es lo que se pretende agora:
+  cs: |-
+    Vargas: Před velmi krátkou chvílí jste mi řekl a vyložil, co je šik {esquadron}; můžete tedy začít je sestavovat, neboť o to nyní jde.
+- typ: odstavec
+  de: |-
+    L. Los esquadrones se forman de mucho numero de soldados, majores o menores, segun la grandeza del exercito, sera muy necessario que el que este officio hiziere, que sepa la gente que tiene cada bandera de su gouierno, quantas picas, quantos arcabuzeros, y que antes que se le offrezca la necessidad, tenga en su memoria hecho vn continuo habito formando varios esquadrones de lo que al presente mas se vsan, como son quadros de terreno, quadros de gente, prolongados de gran frente: y estos no solo del numero de gente que tienen sus banderas, pero de todos numeros pues muchas vezes se le ordena de capitanes generales, hagan esquadron de 3. o 4, tercios iuntos, y de no auerse exercitado, vienen a hallarse al tiempo del effecto muy embaraçados, y caer en muchas faltas y verguenças en presentia de sus Principes, y en general juyzio de todo el exercito, y por esto dezia muy bien vn nuestro amigo, que no podia hazer el Sargento mayor pequeña necedad en su officio, siendo tantos los juezes de sus yerros.
+  cs: |-
+    Londoño: Šiky {esquadrones} se sestavují z velkého počtu vojáků {soldados}, většího nebo menšího podle velikosti vojska {exercito}. [Proto] bude velmi potřebné, aby ten, kdo bude tento úřad vykonávat, znal lid, který má každý prapor {bandera} pod jeho správou,[^1] kolik pík {picas} a kolik arkebuzírů {arcabuzeros}, a aby si ještě dříve, než nastane potřeba, vytvořil ustavičným cvikem v paměti návyk sestavovat rozličné šiky z těch, které se nyní nejvíce užívají, jako jsou šiky čtvercové co do plochy {quadros de terreno}, čtvercové co do mužstva {quadros de gente}, protáhlé [a] o velkém čele;[^2] a to nejen z takového počtu lidí, jaký mají jeho prapory, ale z jakýchkoli počtů. Neboť mnohokrát se mu od generálních kapitánů {capitanes generales} nařizuje, aby udělal šik ze 3 nebo 4 tercií {tercios} dohromady; a [ti, kdo] se v tom necvičili, ocitají se v rozhodné chvíli ve velkých rozpacích a upadají do mnoha chyb a ostud před očima svých knížat a před soudem celého vojska. A proto jeden náš přítel velmi dobře říkával, že nejvyšší šikovatel {Sargento mayor} se ve svém úřadu nemůže dopustit malé hlouposti, když je tolik soudců jeho chyb.[^3]
+- typ: odstavec
+  de: |-
+    V. Antes que passeis adelante con vuestra platica, es desseo preguntar, si ay mas generos desquadrones que los 4. que ya nombrastes.
+  cs: |-
+    Vargas: Než budete ve své řeči pokračovat, chci se zeptat, zda je ještě víc druhů šiků[^4] než ty 4, které jste už jmenoval.
+- typ: odstavec
+  de: |-
+    L. Si ay muchos otros, de[nečitelné] algunos dellos vsa la nacion Italiana, y Esguisara
+  cs: |-
+    Londoño: Ano, je mnoho jiných, z nich[^5] některé užívá italský a švýcarský národ,
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *Siempre ha de saber el Sargento mayor la gente que ay en sus banderas.* – Nejvyšší šikovatel má vždy znát, kolik lidu je v jeho praporech.
+- n: 2
+  text: |-
+    Čtyři základní tvary šiku: šik čtvercový co do mužstva (quadro de gente – stejný počet mužů v řadě jako řad, viz [[010v|10 v]]), šik čtvercový co do plochy (quadro de terreno – šik zabírá čtvercovou plochu; protože voják potřebuje do hloubky víc místa než do šířky, má víc mužů v řadě než řad, viz [[011r|11 r]] – [[011v|11 v]]), protáhlý šik (prolongado – úzké čelo a velká hloubka) a šik o velkém čele (de gran frente, čelo asi třikrát širší než hloubka), viz [[012r|12 r]]. Tisk zde mezi „prolongados“ a „de gran frente“ vynechává čárku. Stejné pojmy a pravidla zná Tartaglia (Quesiti et inventioni diverse, kniha 2; v této edici Tartaglia 1554, odkud je převzat i překlad „šik čtvercový co do mužstva / co do plochy“).
+- n: 3
+  text: |-
+    Marginálie: *Siempre es grande y notable el yerro que haze el Sargento mayor.* – Chyba, které se nejvyšší šikovatel dopustí, je vždy velká a nápadná.
+- n: 4
+  text: |-
+    Marginálie: *Differentias desquadrones.* – Rozdíly šiků.
+- n: 5
+  text: |-
+    V exempláři BNE zakrývá inkoustová skvrna a rukopisná značka čtenáře jedno až dvě písmena za „de“ („de[nečitelné] algunos“; OCR čte „ddft“, snad „destos“, nebo jen „de“). Smysl („z nich některé“) to nemění. Ponecháno podle tisku: „monstrar“, „majores“, „es desseo preguntar“, „Esguisara“ (= Esguizara, švýcarský).

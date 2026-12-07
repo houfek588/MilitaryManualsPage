@@ -1,0 +1,86 @@
+id: 031v
+list: 31 v
+strana: verso
+sken: 34
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    V. A muchas cosas que tenia en mi animo que os preguntar, me aueis satisfecho à bueltas de las demas que os demande agora os quiero preguntar de quien esta el Sargento mayor obligado de tomar el nombre.
+  cs: |-
+    Vargas: Na mnoho věcí, na které jsem se vás v duchu chtěl zeptat, jste mi odpověděl spolu s ostatními, na něž jsem se ptal. Teď se vás chci zeptat, od koho je nejvyšší šikovatel {Sargento mayor} povinen přijímat heslo {nombre}.[^1]
+- typ: odstavec
+  de: |-
+    L. De solo el Capitan general, Coronel, o Maestre de campo.
+  cs: |-
+    Londoño: Jedině od generálního kapitána {Capitan general}, plukovníka {Coronel} nebo mistra ležení {Maestre de campo}.
+- typ: odstavec
+  de: |-
+    V. Y en caso que algun capitan quedasse al gouierno de las banderas de su tercio, como suele cada dia acontecer, deuelo tomar del?
+  cs: |-
+    Vargas: A v případě, že by nějaký kapitán {capitan} zůstal ve správě praporů {banderas} svého tercia {tercio}, jak se denně stává, má je přijímat od něho?[^2]
+- typ: odstavec
+  de: |-
+    L. Parece me que no.
+  cs: |-
+    Londoño: Myslím, že ne.
+- typ: odstavec
+  de: |-
+    V. Pues ha le de dar el proprio sargento major?
+  cs: |-
+    Vargas: Má mu je tedy dávat sám nejvyšší šikovatel?
+- typ: odstavec
+  de: |-
+    L. No, porque toca al gouernador dalle.
+  cs: |-
+    Londoño: Ne, protože dávat je přísluší správci tercia.
+- typ: odstavec
+  de: |-
+    V. Y a quien luego toca el pedirle?
+  cs: |-
+    Vargas: A komu tedy přísluší si o ně říci?
+- typ: odstavec
+  de: |-
+    L. El ayudante deue yr a tomarle del gouernador y traerle luego al sargento major.
+  cs: |-
+    Londoño: Pobočník {ayudante} je má jít převzít od správce a hned je přinést nejvyššímu šikovateli.
+- typ: odstavec
+  de: |-
+    V. Y en caso que no tenga ayudante, como las mas vezes estan sin ellos, quien le tomara?
+  cs: |-
+    Vargas: A v případě, že nemá pobočníka – jak bývají většinou bez nich –, kdo je převezme?
+- typ: odstavec
+  de: |-
+    L. Toca al sargento de la compañia, que fuere de guardia, el yr lo a tomar, y traer solo al Sargento mayor, pues auiendose de guardar el decoro y preeminencia, que se deue a officio tan preeminente como es el del sargento mayor, de quien como en este discurso aueis entendido: reciben los capitanes las ordenes, no es decente, ni conuiene, vaya à tomar el nombre sino de superior.
+  cs: |-
+    Londoño: Přísluší šikovateli {sargento} setniny {compañia}, která má stráž, jít je převzít a přinést je jen nejvyššímu šikovateli. Neboť má-li se zachovat důstojnost a přednost, která náleží úřadu tak vznešenému, jako je úřad nejvyššího šikovatele[^3] – od něhož, jak jste z tohoto rozhovoru pochopil, přijímají kapitáni rozkazy –, není slušné ani vhodné, aby šel pro heslo jinam než k nadřízenému.
+- typ: odstavec
+  de: |-
+    V. Pues dezidme, no se tiene en mas ser capitan, que no sargento major, pues para premiarle, le suelen dar vna compañia?
+  cs: |-
+    Vargas: Povězte mi tedy, neváží se víc být kapitánem než nejvyšším šikovatelem, když mu za odměnu obvykle dávají setninu?
+- typ: odstavec
+  de: |-
+    L. Desso se admiro, y no sin mucha razon el Emperador Carlos Quinto, de felicissima memoria, en la jornada de Dura, llegandole à pedir Villandrando, que era sargento mayor, vna compañia que auia vacado, de que, estimasse mas ser capitan que el officio que tenia, diziendole ser de mucha mas preeminencia el officio de sargento major, que no el del capitan,
+  cs: |-
+    Londoño: Tomu se podivil, a ne bez velkého důvodu, císař Karel V. blahé paměti[^4] při tažení na Düren,[^5] když ho Villandrando, který byl nejvyšším šikovatelem, přišel požádat o jednu uprázdněnou setninu:[^6] [divil se,] že si víc cení být kapitánem než úřadu, který zastává, a řekl mu, že úřad nejvyššího šikovatele je mnohem vznešenější než úřad kapitána,
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *De quien esta obligado el Sargento mayor a tomar el nombre.* – Od koho je nejvyšší šikovatel povinen přijímat heslo.
+- n: 2
+  text: |-
+    Marginálie: *Algunas pareceres necessarios de saberse.* – Některé názory, které je třeba znát. (Vztahuje se k následujícím krátkým otázkám a odpovědím.)
+- n: 3
+  text: |-
+    Marginálie: *Muy preeminente es el officio del Sargento Mayor.* – Úřad nejvyššího šikovatele je velmi vznešený.
+- n: 4
+  text: |-
+    Marginálie: *El parecer del Emperador Carlos quinto sobre la preeminentia del Sargento major.* – Názor císaře Karla V. na přednost nejvyššího šikovatele.
+- n: 5
+  text: |-
+    „Jornada de Dura“ – tažení proti městu Düren v Jülichsku, které Karel V. dobyl útokem koncem srpna 1543 ve válce s vévodou Vilémem Klevským; španělská pěchota se útoku účastnila.
+- n: 6
+  text: |-
+    Villandrando – nejvyšší šikovatel španělské pěchoty za tažení 1543; blíže neurčen. Jeho odpověď císaři pokračuje na 032r.

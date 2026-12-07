@@ -1,0 +1,78 @@
+id: londono-1589
+nazev: Rozprava o tom, jak navrátit vojenskou kázeň do lepšího a dávného stavu
+nazev_orig: Discurso sobre la forma de reduzir la disciplina militar a meyor y antiguo estado
+podtitul: 'El Discurso sobre la forma de reduzir la disciplina militar, a meyor y antiguo estado, por Don Sancho de Londoño, Maestre del Campo. Dirigido al Illustrissimo y Excellentissimo Principe y Señor Don Fernando Alvarez de Toledo, Duque de Alva etc., Lugarteniente y Capitan General de su Magestad y su Gouernador en los Estados de Flandes.'
+autor: Sancho de Londoño
+autor_razeni: 'Londoño, Sancho de'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 'asi 1515 – 1569, španělský voják z La Rioja, mistr ležení (maestre de campo) tercia Lombardie; s vévodou z Alby přišel roku 1567 do Nizozemí, kde rozpravu na jeho rozkaz sepsal (dopis datován v Lieru 8. dubna 1568)'
+vydani: 'Brusel, Roger Velpius, 1589 (přívazek k Valdésovu Espejo y deceplina militar)'
+rok: 1589
+katalog: 'BNE R/8454 (druhé dílo svazku); Palau; Adams'
+rozsah: '44 listů (a–l⁴), 4°, vlastní titul, foliace a signatury; kurzíva, dřevořezové iniciály, tiskařská značka na konci'
+jazyk: es          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ŠPANĚLSKÝ text a tvary
+jazyk_orig: raně novověká španělština (kastilština)
+popis: >-
+  Návrh vojenského řádu, který mistr ležení Sancho de Londoño sepsal roku 1568 na rozkaz vévody z Alby: výběr
+  a placení vojáků, povinnosti velitelů španělského tercia (kapitán, praporečník, šikovatel, desátník, mistr
+  ležení), kázeň, provinění a tresty, ležení, stráže a pochod. Vyšlo posmrtně roku 1589 v Bruselu spolu
+  s dialogem Francisca de Valdés o úřadu nejvyššího šikovatele.
+prekladatel: Přepis ze skenu (OCR BNE jen pomocně) a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Rozprava má ve svazku vlastní titul, foliaci a signatury (a–l⁴). Listy jsou počítány od jejího titulního listu
+  (titul = fol. 1 r); tištěná foliace s tímto počítáním souhlasí od fol. 4 r (na 2 r je chybně „3“, na 3 r „5“).
+  Fol. 1 v je prázdná a vynechává se. Věnování vévodovi z Alby je na 2 r – 3 r, text rozpravy od 3 v do 44 r,
+  na 44 v je tiskařská značka. Sken = strana PDF / prohlížeče BNE se dvoustranou: list N r = sken N + 44
+  (pravá strana), list N v = sken N + 45 (levá strana).
+zdroj_textu: 'Španělský text je přepsán podle digitalizace Biblioteca Nacional de España (R/8454, BNE Digital), OCR BNE sloužilo jen pomocně;'
+
+sken:
+  instituce: Biblioteca Nacional de España
+  kratce: BNE
+  portal: bnedigital.bne.es
+  paticka: 'Sken: Biblioteca Nacional de España (CC BY 4.0)'
+  signatura: R/8454
+  id: 8f59af0f-c354-441b-9e9c-3417acb854bf
+  url_dilo: https://bnedigital.bne.es/bd/es/card?id=8f59af0f-c354-441b-9e9c-3417acb854bf
+  url_strana: https://bnedigital.bne.es/bd/es/viewer?id=8f59af0f-c354-441b-9e9c-3417acb854bf&page={sken}
+  url_obrazek: obrazky/sken-{sken4}.jpg
+  licence: 'Volné dílo; digitalizace Biblioteca Nacional de España, CC BY 4.0 (atribuce BNE)'
+  poznamka: 'Sken = strana PDF / prohlížeče BNE (dvoustrana); svazek začíná Valdésovým Espejo (skeny 1–45). List N r rozpravy = sken N + 44 (vpravo), N v = sken N + 45 (vlevo). Náhledy skenů na webu jsou kopie z PDF BNE uložené u edice (obrazky/sken-NNNN.jpg), protože BNE neposkytuje IIIF a blokuje přímé odkazy na obrázky.'
+
+predsadka: [titul, 002r, 002v, 003r]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je ŠPANĚLSKY (Brusel 1589, text psán 1568). Pole `de` obsahuje španělský text. Sazba je
+  převážně kurzíva, kvart, asi 25 řádků na stránku; odstavce často začínají slovem sázeným verzálkami („ASSI
+  mismo“, „DEVESE“, „LOS Soldados“). OCR BNE (zdroje/ocr_bne.txt) je souvislý text bez hranic stran a slabý (dvě
+  strany slité do jednoho řádku, ſ/f, tildy) – text přepisuj ZE SKENU, OCR použij jen k rychlejšímu čtení.
+  Zachovej pravopis tisku (u/v a i/j podle tisku: vna, auer, yr; ç, ss, x: dixo, exercito; & ponech; velká
+  písmena podle tisku, verzálky na začátku odstavce převeď na běžný zápis: „ASSI mismo“ → „Assi mismo“), dlouhé ſ
+  převáděj na s, zkratky rozepiš (tilda nad samohláskou → n/m: cõ → con; q̃ → que; Magd. → Magestad; V. Exª Illmª →
+  V. Excellentia Illustrissima, jak to tisk sám píše na 43 v a 44 r), akcenty nedoplňuj (kde jsou, ponech). Vynech živé
+  záhlaví („DISCIPLINA / MILITAR.“), foliaci, signatury (a 2, b) a kustody. Rukopisné přípisky a podtržení
+  čtenáře v exempláři BNE nepřepisuj.
+
+  STRUKTURA: titul (fol. 1 r), věnování vévodovi z Alby (2 r – 3 r, nadpis „Al Illustrissimo y Excellentissimo
+  Principe y Señor Don Fernando Aluarez de Toledo …“), nadpis rozpravy a text (3 v – 44 r; rozprava nemá kapitoly,
+  je to souvislý text v odstavcích), závěr ve formě dopisu (datum „En Liera a ocho de Auril, 1568. años.“ a podpis
+  na 44 r), tiskařská značka Rogera Velpia (44 v, dvouhlavý orel – Velpius tiskl „en l'Aguila dorada“).
+  Úroveň 1 = titul, věnování, nadpis rozpravy (3 v). Jiné nadpisy NEVYMÝŠLEJ.
+
+  TERMINOLOGIE (výchozí; glosář glosar/jazyky/es.yaml; drž se Salazara 1536 a Vegy 1569 – knihy/salazar-1536,
+  knihy/vega-1569, viz jejich zdroje/ZADANI_REVIZE.md): disciplina militar = vojenská kázeň (podle smyslu
+  i „vojenský řád“), capitan = kapitán, alferez = praporečník, sargento = šikovatel, sargento mayor = nejvyšší
+  šikovatel, maestre de campo = mistr ležení, cabo de esquadra = desátník, esquadra = desátka, coronel =
+  plukovník, capitan general = generální kapitán, general = generál, compañia = setnina, tercio = tercio
+  (střední rod), esquadron = šik, vanguardia / batalla / retaguardia = předvoj / hlavní voj / zadní voj,
+  hilera = řada (muži vedle sebe), frente = čelo, piquero = pikenýr, pica = píka, picas secas = holé píky,
+  coselete = půlzbroj (i pikenýr v půlzbroji), arcabuz / arcabuzero = arkebuza / arkebuzír, mosquete /
+  mosquetero = mušketa / mušketýr, alabarda = halapartna, vandera = prapor, atambor = buben / bubeník, pifaro =
+  pištec, bagaje = zavazadla / soumaři a povozy podle smyslu, alojamiento = ubytování / ležení, posada =
+  kvartýr, boleta = ubytovací lístek, aposentador / furriel = furýr, guarda / cuerpo de guardia = stráž / hlavní
+  stráž, centinela = hlídka, ronda = obchůzka, nombre = heslo, escaramuza = šarvátka, bastimentos = proviant,
+  sueldo = žold, paga = výplata, muestra = přehlídka, ventaja = příplatek, entretenido = voják na zvláštním
+  služném (entretenimiento), soldado = voják, auditor = auditor (vojenský soudce), preboste / barrachel =
+  profous / barrachel, veedor = vrchní dozorce (veedor), contador = účetní, pagador = plátce, camarada =
+  kamarádstvo, vando = vyhláška, labrador = sedlák, pueblo = obec, Su Magestad = Jeho Veličenstvo, V. Excellentia
+  Illustrissima = Vaše Jasná Excelence (vévoda z Alby).

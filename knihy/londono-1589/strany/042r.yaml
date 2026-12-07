@@ -1,0 +1,35 @@
+id: 042r
+list: 42 r
+strana: recto
+sken: 86
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Porque los Reges y grandes Señores, no pueden ver como sirue cada vno, y lo que llega a su noticia suena, como place a los que se lo refieren, de aqui nasce que vnos cogen el fruto, de lo que otros trauajaron, y que algunos por ser muy virtuosos dexan de ser conoscidos. Nam semper est formidolosà virtus.
+  cs: |-
+    Protože králové[^1] a velcí páni nemohou vidět, jak kdo slouží, a co se k nim donese, zní tak, jak se to líbí těm, kdo jim to vyprávějí, odtud pochází, že jedni sklízejí plody toho, na čem se nadřeli druzí, a že někteří zůstávají nepoznáni právě proto, že jsou velmi zdatní. Zdatnost totiž vždy budí obavy.[^2]
+- typ: odstavec
+  de: |-
+    Y la inuidia procede assi, que deshaze lo bueno, y haze meyor lo no tal con loores que no se eche de ver su engaño.
+  cs: |-
+    A závist postupuje tak, že dobré podkopává a to, co dobré není, vyvyšuje chválou, takže její klam není znát.
+- typ: odstavec
+  de: |-
+    Por lo qual vienen las perdidas de vnos a ser mas extimadas, que las ganancias de otros, y assi poco a poco se ha ido perdiendo la esperanca, y no solo lo acuden a la profession militar nueuos soldados, mas aun desean dexarla, quantos en su buen tiempo vinieron a ella. Entonces faltando el maestre de campo, era subrogado en su lugar el Capitan del tercio mas benemerito: Y faltando el Capitan no se quitaua al Alpheres la compañia. Especialmente si el Capitan moria peleando, que en tal caso gratitud y razon quieren que se de al Alpherez la compañia, mas aun de qualquier manera que faltasse, no hauiendo demeritos en el Alpherez se le daua, y todas las de mas cosas se proueyan en los que las merescian siruiendo. Con tornarse a hazer assi tornaria la esperança, y tras ella la buena disciplina militar, que no esta tan lexos ni tan oluidada, como otras vezes ha estado, a lo menos entre los que han de ser mandados, pues tienen lo principal que es Chrestiandad, de manera que ninguno o pocos dexan de confessarse, quando la Iglesia lo ordena, oyen muchos la palabra de Dios, quando se les predica, no ay quadrillas, ay pocos amancebados, tienen confradias del nombre de dios, con las quales en gran parte se ha desterrado el jurar su sancto
+  cs: |-
+    Proto se ztráty jedněch cení víc než zisky druhých, a tak se pomalu ztrácí naděje; a nejenže k vojenskému povolání nepřicházejí[^3] noví vojáci {soldados}, ale dokonce je chtějí opustit všichni, kdo k němu přišli v jeho dobrých časech. Tehdy, když chyběl mistr ležení {maestre de campo}, dosazoval se na jeho místo kapitán {Capitan} tercia {tercio}, který měl největší zásluhy; a když chyběl kapitán, neodnímala se setnina {compañia} praporečníkovi {Alpheres}. Zvláště padl-li kapitán v boji, neboť v takovém případě vděčnost i rozum žádají, aby se setnina dala praporečníkovi; ale i když [kapitán] chyběl z jakékoli jiné příčiny, dávala se mu, neměl-li praporečník provinění; a všechny ostatní [úřady] se obsazovaly těmi, kdo si je zasloužili službou. Kdyby se opět začalo tak jednat, vrátila by se naděje a s ní i dobrá vojenská kázeň, která není tak vzdálená ani tak zapomenutá, jako bývala jindy – aspoň mezi těmi, kdo mají poslouchat. Mají totiž to hlavní, a to křesťanskou zbožnost: nikdo nebo jen málokdo se nezpovídá, když to církev nařizuje; mnozí poslouchají slovo Boží, když se jim káže; nejsou žádné tlupy; málokdo žije v konkubinátu; mají bratrstva Jména Božího,[^4] jimiž se z velké části vymýtilo braní Jeho svatého
+poznamky:
+- n: 1
+  text: |-
+    V tisku „Reges“ (čtenář exempláře připsal „y“) – za „Reyes“.
+- n: 2
+  text: |-
+    V tisku latinsky „Nam semper est formidolosà virtus“ – volně podle Sallustia, Spiknutí Catilinovo 7, 2: „semperque iis aliena virtus formidulosa est“ (králům je cizí zdatnost vždy podezřelá).
+- n: 3
+  text: |-
+    V tisku „no solo lo acuden“ – „lo“ je patrně tisková chyba za „no“ (nepřicházejí). Rovněž „esperanca“ bez cedilly podle tisku.
+- n: 4
+  text: |-
+    Bratrstva Nejsvětějšího Jména Božího (cofradías del Santísimo Nombre de Dios), šířená dominikány; členové se zavazovali nebrat jméno Boží nadarmo, nepřísahat a nerouhat se. Ve španělských terciích byla velmi rozšířená.

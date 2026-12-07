@@ -1,0 +1,43 @@
+id: 034r
+list: 34 r
+strana: recto
+sken: 78
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Que ningun soldado proprio motu entre alojar en Iglesia, monesterio, ni hospital, ni en casas o granjas a ellos pertenecientes, so pena de ser puesto em prision, por tempo preciso o a voluntad.
+  cs: |-
+    Žádný voják {soldado} ať se z vlastní vůle neubytuje v kostele, klášteře ani špitále, ani v domech či dvorech, které jim náležejí, pod trestem vězení na určitou dobu nebo podle uvážení.[^1]
+- typ: odstavec
+  de: |-
+    Que ningun soldado toque ni tome cosa sagrada ni pertenesciente a yglesias, monesterios, hospitales, so pena de pagar lo que tomare, o robare con las setenas, y ser castigado corporalmente segun la calidad del delicto lo requiere.
+  cs: |-
+    Žádný voják ať se nedotkne ani nevezme žádnou posvátnou věc ani nic, co náleží kostelům, klášterům a špitálům, pod trestem, že co vezme nebo ukradne, zaplatí sedminásobně,[^2] a bude potrestán na těle podle toho, jak to povaha provinění vyžaduje.
+- typ: odstavec
+  de: |-
+    Otro si porque la gente de guerra se entretiene para no permitir agrauios, y para amparar los flacos y afligidos, que ningun soldado haga fuerça a muger, so pena de la vida, especialmente en pueblos rendidos o tomados por asalto, que en tales partes la fuerça es major, pues se deue creer que por el miedo de muchos condescienden a la voluntad de los que las requieren, y assi hasta que el tal miedo sea passado, siempre se ha de tener por fuerça aunque parezca que espontaneamente vengan en lo que se les ruega.
+  cs: |-
+    Dále: protože válečný lid se vydržuje proto, aby nepřipouštěl křivdy a chránil slabé a utištěné, žádný voják ať nepáchá násilí na ženě, pod trestem smrti; zvláště v obcích, které se vzdaly nebo byly dobyty útokem, neboť na takových místech je násilí tím větší. Je totiž třeba věřit, že [ženy] se ze strachu před mnohými podvolují vůli těch, kdo na nich [svolení] žádají. A proto dokud takový strach nepomine, má se to vždy pokládat za násilí, i kdyby se zdálo, že k tomu, oč jsou žádány, svolují dobrovolně.
+- typ: odstavec
+  de: |-
+    Que ningun soldado mate muger nino viejo, ni persona inhabil aunque sea en la furia del vencer, so pena de la vida, ni ponga la mano en tales personas, so pena de ser castigados conforme a la qualidad del delicto. Que todos los soldados se confiessen a lo menos vna vez al año el tiempo que lo tiene ordenado la S. madre jglesia, so pena de castigo arbitrario conforme a la causa y al tiempo que huuiere sido inobediente. Que todos los capitanes y officiales tengan especial cuidado de entender, si algunos soldados de sus compañias dexan de confessarse, y porque y si por su amonestacion no se quisieren confessar, auisen a sus maestres de campo, para que por bando publico los destierren de las compañias y den auiso a los officiales del sueldo para que no los assienten en otras.
+  cs: |-
+    Žádný voják ať nezabije ženu, dítě,[^3] starce ani jinou bezbrannou osobu, byť i v zápalu vítězství, pod trestem smrti; a ať na takové osoby ani nevztáhne ruku, pod trestem podle povahy provinění. Všichni vojáci ať se zpovídají aspoň jednou do roka v době, kterou nařizuje svatá matka církev,[^4] pod trestem podle uvážení, přiměřeným k příčině a k době, po kterou byli neposlušní. Všichni kapitáni {capitanes} a důstojníci ať zvlášť pečlivě zjišťují, zda se někteří vojáci jejich setnin {compañias} zanedbávají zpověď a proč; a jestliže se ani na jejich napomenutí nebudou chtít zpovídat, ať to oznámí svým mistrům ležení {maestres de campo}, aby je veřejnou vyhláškou vypověděli ze setnin a dali vědět úředníkům žoldu {sueldo},[^5] aby je nezapisovali do jiných.
+poznamky:
+- n: 1
+  text: |-
+    „Por tiempo preciso o a voluntad“ – na pevně stanovenou dobu, nebo na dobu, kterou určí představený podle uvážení; obdobně „castigo arbitrario“ níže = trest, jehož druh a výši určí soudce či velitel. V tisku „tẽpo“ – tisková chyba za „tiempo“; „em prision“ = en prisión.
+- n: 2
+  text: |-
+    „Pagar con las setenas“ – zaplatit sedminásobek hodnoty; starý kastilský trest za krádež, zvláště posvátných věcí.
+- n: 3
+  text: |-
+    V tisku „nino“ bez vlnovky, tj. niño (dítě).
+- n: 4
+  text: |-
+    Povinná velikonoční zpověď (předepsaná 4. lateránským koncilem 1215). „S. madre jglesia“ = Santa madre Iglesia.
+- n: 5
+  text: |-
+    „Officiales del sueldo“ – úředníci, kteří vedou žoldovní knihy (soupisy) a vyplácejí žold: vrchní dozorce (veedor), účetní (contador) a plátce (pagador). Vojáka „zapsat“ (assentar) do knih znamenalo přijmout ho do služby a na žold.

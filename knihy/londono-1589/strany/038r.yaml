@@ -1,0 +1,40 @@
+id: 038r
+list: 38 r
+strana: recto
+sken: 82
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Que ningun soldado ni otra persona de arma falsa sin orden del que se la pudiere dar, so pena de la vida.
+  cs: |-
+    Žádný voják {soldado} ani jiná osoba ať nevyhlašuje planý poplach bez rozkazu toho, kdo ho smí vydat, pod trestem smrti.
+- typ: odstavec
+  de: |-
+    Que todos los Soldados acudan a sus vanderas con gran diligentia encomençando a recoger los atambores, so pena a los que dexaren, de acudir o llegar en tarde de el castigo que pudieren darle los officiales infraganti.
+  cs: |-
+    Všichni vojáci ať se s velkou pílí dostaví ke svým praporům {vanderas}, jakmile bubny {atambores} začnou tlouct ke shromáždění,[^1] pod trestem, který jim mohou udělit na místě důstojníci, pro ty, kdo by se nedostavili nebo přišli pozdě.
+- typ: odstavec
+  de: |-
+    Otro si que ningun soldado caminando o estando en esquadron, salga de la orden, ni dexe la hilera donde los officiales le huuieren puesto, sin necessidad inescusable, so pena de ser castigados arbitrariamente, y porque algunos suelen salir para yr a robar y hazer desordenes, los tales no solo merescen castigo por hauer salido de la orden, y dexado el lugar donde le pusieron, mas por la desorden puedese estender la pena a la vida.
+  cs: |-
+    Dále: žádný voják ať na pochodu ani stoje v šiku {esquadron} nevystupuje ze sestavy[^2] a neopouští řadu {hilera}, kam ho postavili důstojníci, bez nevyhnutelné potřeby, pod trestem podle uvážení. A protože někteří obvykle vystupují, aby šli loupit a páchat výtržnosti, zaslouží si takoví trest nejen za to, že vystoupili ze sestavy a opustili místo, kam je postavili, ale pro výtržnost se trest může rozšířit až na hrdlo.
+- typ: odstavec
+  de: |-
+    Que ningun soldado sin legitimo impedimento dexe de lleuar en la orden todas las armas con que estuuiere obligado a seruir, so pena de ser sacado de la hilera vergunçosamente. Que ningun soldado vaya con las mugeres ni con el bagaye sin licencia en scrito, de quien se la pudiere dar, so pena de ser desualizado por los barracheles de campaña. Que todos los soldados caminando, y en los esquadrones obedezcan a qualesquier officiales quanto a guardar orden y lugar aunque no sean sus capitanes, alpherezes ni sargentos, so pena del castigo, que sus mesmos officiales pueden darles infraganti el qual les puede dar qualquier otro official hallandoles fuera de la orden o desobediciendo en ella. Que qualquiera persona que lleuare alguna orden, aunque no sea official de los que suelen darlos dexen passar libremente, so pena al que hiziere resistencia de castigo arbitrario que se pueda estender a la vida, si el caso lo requisiere.
+  cs: |-
+    Žádný voják ať bez oprávněné překážky nechodí v sestavě bez všech zbraní, s nimiž je povinen sloužit, pod trestem, že bude potupně vyveden z řady. Žádný voják ať [na pochodu] nejde se ženami ani se zavazadly {bagaye}[^3] bez písemného povolení toho, kdo ho smí vydat, pod trestem, že ho polní barachelové {barracheles}[^4] oberou o zavazadlo. Všichni vojáci ať na pochodu i v šicích poslouchají kterékoli důstojníky, pokud jde o zachování pořádku a místa, i když to nejsou jejich kapitáni {capitanes}, praporečníci {alpherezes} ani šikovatelé {sargentos}, pod trestem, který jim mohou na místě udělit jejich vlastní důstojníci; ten jim smí udělit i kterýkoli jiný důstojník, najde-li je mimo sestavu nebo neposlušné v ní. Kohokoli, kdo nese nějaký rozkaz, i když není z důstojníků, kteří je obvykle vydávají, ať nechají volně projít; kdo by se mu postavil na odpor, propadne trestu podle uvážení, který se může rozšířit až na hrdlo, bude-li to případ vyžadovat.
+poznamky:
+- n: 1
+  text: |-
+    „Recoger“ – bubnový signál ke shromáždění u praporů.
+- n: 2
+  text: |-
+    „Orden“ zde znamená sestavu, šik v pochodu i v boji („salir de la orden“ – vystoupit z řad).
+- n: 3
+  text: |-
+    „Bagaye“ – zavazadla, vozy a soumaři vojska; za nimi šly ženy a čeleď. Vojáci se k nim přidávali, aby unikli námaze pochodu v sestavě nebo aby mohli loupit.
+- n: 4
+  text: |-
+    Barachelové a jejich pacholci hlídali na pochodu zavazadla a chytali opozdilce. „Desualizar“ (desvalijar) – obrat o zavazadlo (valija), oloupit.

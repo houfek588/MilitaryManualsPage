@@ -1,0 +1,54 @@
+id: 038v
+list: 38 v
+strana: verso
+sken: 83
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Que ningun Soldado vaya a reconoscer campo o fortaleza ni otra cosa sin orden del que se la pudiere dar, so pena de la vida.
+  cs: |-
+    Žádný voják {Soldado} ať nechodí obhlížet [nepřátelské] ležení, pevnost ani nic jiného bez rozkazu toho, kdo ho smí vydat, pod trestem smrti.
+- typ: odstavec
+  de: |-
+    Que ningun soldado prouoque a enemigo, ni prouocado salga a singular combate, sin licencia de quien se la pudiere dar so pena de la vida.
+  cs: |-
+    Žádný voják ať nevyzývá nepřítele ani, je-li vyzván, nevychází k souboji bez povolení toho, kdo ho smí dát, pod trestem smrti.
+- typ: odstavec
+  de: |-
+    Que ningun official ni soldado traue escaramuza, sin orden del que se la pudiere dar, so pena de la vida.
+  cs: |-
+    Žádný důstojník ani voják ať nezačíná šarvátku {escaramuza} bez rozkazu toho, kdo ho smí vydat, pod trestem smrti.
+- typ: odstavec
+  de: |-
+    Otro si porque en rindiendose a pacto, o concierto qualquiera plaça, ciudad, villa, castillo, o fuerte, esta so la protecion de la Magestad Real, y de su Capitan general, ningun Soldado entre a saquear, ni a tomar cosa alguna sin orden, so pena de la vida, ny se llegue a sus fosos o muros, porque no sea causa de desorden, so pena de castigo arbitrario: que si el caso lo requiriere, se estienda a la vida.
+  cs: |-
+    Dále: protože když se kterékoli pevné místo, město, městečko, hrad nebo pevnůstka vzdá na smlouvu nebo dohodu, je pod ochranou královského Veličenstva a jeho generálního kapitána {Capitan general}, žádný voják ať do něho nevchází plenit ani brát cokoli bez rozkazu, pod trestem smrti; a ať se ani nepřibližuje k jeho příkopům {fosos} nebo hradbám {muros}, aby nezavdal příčinu k výtržnosti, pod trestem podle uvážení, který se rozšíří až na hrdlo, bude-li to případ vyžadovat.
+- typ: odstavec
+  de: |-
+    Que ningun soldado ni otra persona vaya a correr sin orden y licencia de quien se la puede dar, so pena de perder todo lo que ganare, y de otro castigo arbitrario, que se estienda a la vida, si la calidad del caso lo requiriere.
+  cs: |-
+    Žádný voják ani jiná osoba ať nevyráží na loupežný výpad[^1] bez rozkazu a povolení toho, kdo je smí dát, pod trestem ztráty všeho, co získá, a jiného trestu podle uvážení, který se rozšíří až na hrdlo, bude-li to povaha případu vyžadovat.
+- typ: odstavec
+  de: |-
+    Que todo lo que por orden se traxere de correrias, se represente a los Superiores, que huuieren dado la licencia para las tales correrias, so pena a los que lo encubrieren o defraudaren de perder la parte que dello les auia de cauer, y de otro castigo arbitrario.
+  cs: |-
+    Všechno, co se s rozkazem přinese z výpadů, ať se předloží představeným, kteří k takovým výpadům dali povolení, pod trestem pro ty, kdo by něco zatajili nebo zpronevěřili, že ztratí podíl, který by jim z toho připadl, a [propadnou] jinému trestu podle uvážení.
+- typ: odstavec
+  de: |-
+    Que ninguna persona vaya a saco mano sin orden, so pena de castigo arbitrario.
+  cs: |-
+    Nikdo ať nejde drancovat[^2] bez rozkazu, pod trestem podle uvážení.
+- typ: odstavec
+  de: |-
+    Otrosi que ningun soldado gritte ni hable en la orden, y esquadron mas de lo inescusable, y que en tales lugares es licito,
+  cs: |-
+    Dále: žádný voják ať v sestavě a v šiku {esquadron} nekřičí ani nemluví víc, než je nevyhnutelné a na takových místech dovoleno,
+poznamky:
+- n: 1
+  text: |-
+    „Correr“, „correrias“ – výpady do nepřátelské krajiny za kořistí (dobytek, potraviny, zajatci), podnikané menšími oddíly.
+- n: 2
+  text: |-
+    „Saco mano“ (saco a mano) – volné plenění, při němž si každý nechá, co uchvátí; povolovalo se jen výslovně, např. po dobytí města útokem.

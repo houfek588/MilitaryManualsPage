@@ -129,7 +129,12 @@ a `vega-1569` (Luis Gutiérrez de la Vega, Nuevo tractado y compendio de re mili
 originál**, `jazyk: es`, foliováno od titulu; příručka kapitána španělské pěchoty o pochodu, ubytování, strážích
 a šikování tercií; BNE R/35791 (CC BY 4.0) – BNE nemá IIIF a blokuje automatický přístup, proto jsou náhledy skenů
 dvoustrany z PDF uložené v `obrazky/sken-NNNN.jpg` (`url_obrazek: obrazky/sken-{sken4}.jpg`); list N r = sken N + 2,
-N v = sken N + 3; přepis ze skenu nejdřív samostatně (agent `prepisovac`), OCR BNE jen pomocně).
+N v = sken N + 3; přepis ze skenu nejdřív samostatně (agent `prepisovac`), OCR BNE jen pomocně),
+`valdes-1589` (Francisco de Valdés, Espeio y deceplina militar, Brusel 1589 – **španělský originál**, `jazyk: es`;
+dialog Londoña a Vargase o úřadu nejvyššího šikovatele; tištěné marginálie jsou poznámky „Marginálie: *…* – …“;
+list N r = sken N + 2, N v = sken N + 3) a `londono-1589` (Sancho de Londoño, Discurso sobre la forma de reduzir la
+disciplina militar, psáno 1568 – **španělský originál**, `jazyk: es`; přívazek téhož svazku s vlastní foliací, list
+N r = sken N + 44, N v = sken N + 45). Obě knihy sdílejí sken BNE R/8454 (CC BY 4.0) a mají náhledy z PDF v `obrazky/`.
 
 ## Web
 - čtení po **kapitolách** (`#/kap/<id>`) i po **stranách tisku** (`#/strana/018r`), šipky ← → listují,

@@ -1,0 +1,73 @@
+id: 039v
+list: 39 v
+strana: verso
+sken: 84
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: verse
+  pokracovani: true
+  de:
+  - Es possible que tânto pecho pueda
+  - Tener en si la voz por el respecto
+  - Del principe temiendo su presencia.
+  cs:
+  - Je možné, aby tolik hrudí dokázalo
+  - zadržet v sobě hlas z úcty
+  - k vůdci, ze strachu před jeho přítomností?
+- typ: odstavec
+  de: |-
+    El mesmo Homero vituperando el rumor con que los Troyanos peleauan, dixo,
+  cs: |-
+    Tentýž Homér, když hanil hluk, s nímž bojovali Trójané, řekl:[^1]
+- typ: verse
+  de:
+  - Ac veluti innumerę domini locupletis in aula
+  - 'Ad mulctram coguntur oues: balatibus illæ'
+  - 'Percussę caræ sobolis, voce omnia replent:'
+  - Sic Troum audiri per campos vndique clamor.
+  cs:
+  - A jako se nesčetné ve dvoře bohatého pána
+  - ovce ženou k dojení a ony, bečením
+  - 'svých drahých jehňat zasaženy, všechno plní hlasem:'
+  - tak se po pláních všude ozýval křik Trójanů.
+- typ: odstavec
+  de: |-
+    Cuyo sentido se contiene en los seis versos que se siguen,
+  cs: |-
+    Jeho smysl je obsažen v šesti verších, které následují:
+- typ: verse
+  de:
+  - Qual en cas de vn pastor rico de ouejas,
+  - El hato innumerable constreñido
+  - A dexar el sustento de sus hijos
+  - Suele hinchir el ayre de validos
+  - Tal por el campo todo el alarido
+  - Se sentia retumbar de los Troyanos.
+  cs:
+  - Jako v domě pastýře bohatého na ovce
+  - nesčetné stádo, donucené
+  - odevzdat potravu svých mláďat,
+  - plní vzduch bečením,
+  - tak se po celém poli válečný křik
+  - Trójanů rozléhal.
+- typ: odstavec
+  de: |-
+    Con razon comparo los que gritauan a ouejas, porque el gritar las mas vezes procede de flaqueza de animo, y muchas se ha visto perder la victoria por vn solo grito, el qual puede desanimar los amigos, y animar los enemigos, assi que ningun soldado en escaramuça, recuentro, batalla o alcance gritte ny hable palabra, especialmente pidiendo como suelen, poluora, picas, plomo, &c. so pena de muerte, que por darlela qualquier official, o soldado, no solo no incurra en pena alguna, mas antes merezca ser auentajado y honrrado.
+  cs: |-
+    Právem přirovnal ty, kdo křičeli, k ovcím, neboť křik většinou pochází ze slabosti ducha. A mnohokrát se už stalo, že se pro jediný výkřik ztratilo vítězství, protože může přátele zbavit odvahy a nepřátelům ji dodat. Proto žádný voják {soldado} ať v šarvátce {escaramuça}, srážce, bitvě ani při pronásledování nekřičí ani nepromluví slovo, zvláště když, jak to bývá zvykem, volá o prach {poluora}, píky {picas}, olovo atd., pod trestem smrti; a kterýkoli důstojník nebo voják, který by ho za to usmrtil,[^2] nejenže nepropadne žádnému trestu, ale naopak si zaslouží, aby dostal příplatek a byl poctěn.
+- typ: odstavec
+  de: |-
+    Pues como Carlo quinto Emperador de felicissima memoria Señor nuestro, dezia, los que tales cosas piden en tales
+  cs: |-
+    Jak totiž říkával císař Karel V.,[^3] náš pán blahé paměti, ti, kdo v takových
+poznamky:
+- n: 1
+  text: |-
+    Homér, Ilias IV, 433–436 (Trójané křičí jako ovce bohatého pána, které při dojení bečí po jehňatech), v latinském veršovaném překladu. Španělský převod verše volně zkracuje.
+- n: 2
+  text: |-
+    V tisku „por darlela“ – patrně tisková chyba za „por dársela“ (za to, že mu ji, tj. smrt, způsobí). „Validos“ ve španělských verších = balidos (bečení).
+- n: 3
+  text: |-
+    Karel V. (1500–1558), římský císař a jako Karel I. španělský král, otec Filipa II.; Londoño pod ním sloužil.

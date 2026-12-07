@@ -1,0 +1,45 @@
+id: 024v
+list: 24 v
+strana: verso
+sken: 27
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    despojo. Exemplo nos dexo (entre otros capitanes valerosos) Iulio Cesar, quando (como dixo Suetonio) le fue fuerça retirarse del impetu y furor ciuil de los Alexandrinos, que echandose a nado en el rio Nilo la buelta de su armada, lleuaua en la vna mano alta el libro de sus comentarios, porque no se mojasse, y con la otra mano nadaua, y con la boca lleuaua assida la vestidura, porque el enemigo no se gloriasse de algun despojo suyo. Pero en caso que sin manifiesto peligro de ser la gente rota, esto no se pudiesse hazer, deuese abandonar, y dechar por conseruar lo mas principal, lo qual no solo han hecho muchos insignes capitanes, pero algunos apostadamente han offrecido y dexado en poder de los enemigos su carruaje, dando les occasion a que robandolo se desordenen, para con mas facilidad debacho deste engaño poder conseguir dellos lo victoria.
+  cs: |-
+    kořist.[^1] Příklad nám (mezi jinými statečnými vojevůdci) zanechal Julius Caesar: když byl (jak praví Suetonius) nucen ustoupit před náporem a zuřivostí alexandrijských obyvatel, vrhl se do řeky Nilu a plaval zpět ke svému loďstvu; v jedné ruce držel vysoko knihu svých Zápisků, aby se nenamočila, druhou rukou plaval a v ústech držel svůj plášť,[^2] aby se nepřítel nechlubil nějakou kořistí z něho.[^3] Kdyby to však nebylo možné bez zjevného nebezpečí, že lid bude poražen, mají se zavazadla opustit a nechat, aby se zachovalo to nejpřednější.[^4] To učinilo nejen mnoho vynikajících vojevůdců, ale někteří dokonce úmyslně nabídli a ponechali nepříteli své povozy, aby mu dali příležitost dát se do loupení a rozvrátit se, a pod rouškou této lsti nad ním tím snáze dosáhli vítězství.[^5]
+- typ: odstavec
+  de: |-
+    V. Oluidadose me auia de preguntaros, donde os parece que deuan yr los cauallos de los soldados infantes, assi piqueros, como arcabuzeros: y assi mismo adonde los moços, que quando caualgan sus amos, les suelen lleuar picas, porque differentemente he visto hazer esto.
+  cs: |-
+    Vargas: Zapomněl jsem se vás zeptat, kudy podle vás mají jít koně pěších vojáků, jak pikenýrů {piqueros}, tak arkebuzírů {arcabuzeros}, a rovněž kudy pacholci, kteří jejich pánům nosívají píky {picas}, když páni jedou na koni; viděl jsem totiž, že se to dělá různě.
+- typ: odstavec
+  de: |-
+    L. Ya sabeis que en toda buena disciplina es prohibido que ningun infante salga del aloyamento, ni menos entre a cauallo, sino que siempre al salir acompañe su bandera, por lo menos vna o media milla, y lo proprio al llegar al alojamiento se apeen en otro tanto espacio, pues los cauallos de los tales iran bien al lado del esquadron, si el camino lo permitiere: y si no a
+  cs: |-
+    Londoño: Víte už, že v každé dobré kázni je zakázáno,[^6] aby kterýkoli pěšák {infante} vyjížděl z ležení {aloyamento}[^7] nebo do něho vjížděl na koni; má naopak při odchodu vždy doprovázet svůj prapor {bandera} aspoň jednu nebo půl míle, a stejně tak mají [vojáci] při příchodu do ležení sesednout v téže vzdálenosti. Koně takových [vojáků] tedy půjdou dobře po boku šiku {esquadron}, dovolí-li to cesta; a pokud ne, na
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *Mucho sea de trabajar porque el enemigo no se glorie que nos tomo algun despojo.* – Velmi se má usilovat o to, aby se nepřítel nechlubil, že nám vzal nějakou kořist. („Sea de“ podle tisku za „se ha de“.)
+- n: 2
+  text: |-
+    Marginálie: *Suetonius in vita Cesaris, mordicus vestem tenens, ne spolio potiretur hostis.* – Suetonius v Životě Caesarově: drže oděv v zubech, aby se nepřítel nezmocnil kořisti.
+- n: 3
+  text: |-
+    Suetonius, Divus Iulius 64: při boji o most v Alexandrii (47 př. n. l.) skočil Caesar do moře a doplaval asi 200 kroků k nejbližší lodi, levou ruku zdviženou, aby se nenamočily spisy, které držel, a plášť (paludamentum) táhl v zubech. Valdés má místo moře (přístavu) řeku Nil a místo spisů (libelli) knihu Caesarových Zápisků (Commentarii).
+- n: 4
+  text: |-
+    Marginálie: *Quando el peligro es manifiesto deue se dexar el bagaye por saluar la gente.* – Je-li nebezpečí zjevné, mají se zavazadla opustit, aby se zachránil lid.
+- n: 5
+  text: |-
+    Marginálie: *Astucia de que han vsado algunos capitanes generales para consequir la victoria* – Lest, které užili někteří generální kapitáni, aby dosáhli vítězství. (V tisku stojí o něco níž, vedle Vargasovy otázky.)
+- n: 6
+  text: |-
+    Marginálie: *Obligado esta el infante o soldado a salir a pie del quartel con su bandera y tan bien al entrar.* – Pěšák neboli voják je povinen vycházet ze čtvrti pěšky se svým praporem, a stejně tak při příchodu.
+- n: 7
+  text: |-
+    Tisk „aloyamento“ (vedle obvyklého „alojamiento“); na straně dále „dechar“ (za „dexar“), „debacho“ (za „debaxo“) a „lo victoria“ (za „la victoria“) – v `de` ponecháno podle tisku.

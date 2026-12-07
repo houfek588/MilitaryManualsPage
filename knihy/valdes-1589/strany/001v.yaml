@@ -1,0 +1,53 @@
+id: 001v
+list: 1 v
+strana: verso
+sken: 4
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Priuilegio.
+  cs: |-
+    Privilegium.[^1]
+- typ: odstavec
+  de: |-
+    El Rey nuestro Señor concede al Roger Velpio, que el solo pueda imprimir, o quien su poder vuiere este Espejo, y Deceplina militar del Maestro del Campo Francisco de Valdes, en lengua Española, y Francesa, Visitado y aprouado pour Don Alonso de Vargas, y veda a todos los Impressores, y Libreros que no puedan imprimir, ni vender el dicho Espejo, en todos sus Reynos en 6. años, so las penas contenidas en el Priuilegio. Dado en Brussellas a 15. de Mayo. Año 1586.
+  cs: |-
+    Král, náš pán, uděluje Rogeru Velpiovi, aby jedině on, nebo kdo by od něho měl k tomu plnou moc, směl tisknout toto Zrcadlo a kázeň vojenskou mistra ležení {Maestro del Campo} Francisca de Valdés ve španělském a francouzském jazyce, prohlédnuté a schválené donem Alonsem de Vargas,[^2] a zakazuje všem tiskařům a knihkupcům, aby řečené Zrcadlo ve všech jeho královstvích po 6 let tiskli nebo prodávali, pod tresty obsaženými v privilegiu. Dáno v Bruselu 15. května roku 1586.
+- typ: odstavec
+  de: |-
+    Y firmado
+  cs: |-
+    A podepsáno
+- typ: odstavec
+  de: |-
+    S. de Grimaldi.
+  cs: |-
+    S. de Grimaldi.
+- typ: odstavec
+  de: |-
+    Lo mesmo esta concedid en el Consejo de Brabante so las dichas penas, otorgado en el mesmo mes.
+  cs: |-
+    Totéž bylo uděleno v Brabantské radě pod řečenými tresty, povoleno téhož měsíce.[^3]
+- typ: odstavec
+  de: |-
+    Y firmado
+  cs: |-
+    A podepsáno
+- typ: odstavec
+  de: |-
+    I. de Witte.
+  cs: |-
+    I. de Witte.
+poznamky:
+- n: 1
+  text: |-
+    Královské privilegium je sázeno kurzívou, brabantské antikvou. Podpisy jsou kontrasignace sekretářů, kteří listiny vyhotovili (S. de Grimaldi u královského privilegia, I. de Witte u privilegia Brabantské rady).
+- n: 2
+  text: |-
+    Alonso de Vargas (asi 1525–1595), za vévody z Alby velitel jízdy v Nizozemí, roku 1591 vrchní velitel královského vojska proti povstání v Aragonii; v dialogu je Londoñovým partnerem a na konci knihy (41 v) je jeho aprobace. Tisk má „pour Don Alonso“ (francouzské „pour“ místo „por“).
+- n: 3
+  text: |-
+    Brabantská rada (Raad van Brabant) – nejvyšší soudní a správní dvůr vévodství Brabantského se sídlem v Bruselu; brabantské privilegium bylo nutné pro tisk v Bruselu. Tisk „esta concedid“ je tisková chyba za „concedido“.

@@ -1,0 +1,41 @@
+id: 023v
+list: 23 v
+strana: verso
+sken: 68
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    necessidad para la conseruacion del presidio, o seria agrauio manifiesto a los soldados que an vn mesmo delicto conociessen dos Iuezes en diferentes tribunales, y pues esto no se permite entre los vezinos y moradores de los presidios, antes tienen sus Iueses ordinarios para las causas que meramente ciuiles y criminales no conciernen à la conseruacion del presidio, menos se deue permittir entre soldados, que por las causas arriba dichas deuen ser mas preuilegiados.
+  cs: |-
+    k zachování posádky {presidio} nepotřebuje. Anebo by bylo zjevnou křivdou vůči vojákům {soldados}, kdyby o jednom a témž provinění[^1] rozhodovali dva soudci u různých soudů. A když se to nedovoluje ani mezi sousedy a obyvateli posádkových míst – ti naopak mají své řádné soudce pro ty občanské a trestní věci, které se netýkají jen zachování posádky –, tím méně se to má dovolit mezi vojáky, kteří mají být z výše uvedených důvodů privilegovanější.
+- typ: odstavec
+  de: |-
+    Mas occasiones de delinquir tienen los hombres de guerra, que ninguno otro genero de gente, y por esso conuiene que los delictos que por si mesmo no son capitales, no vengan a serlo por no aduertir en que penas se ponen al echar de los vandos. Pues como Scipion Affricano dezia, mas importa conseruar la villa de vn amigo, que quitarla à cien enemigos.
+  cs: |-
+    Váleční muži mají více příležitostí k provinění než kterýkoli jiný druh lidí, a proto je třeba, aby se provinění, která sama o sobě nejsou hrdelní, nestávala hrdelními jen proto, že se při vydávání vyhlášek nedbá, jaké tresty se v nich stanoví. Neboť, jak říkával Scipio Africanus, více záleží na tom zachovat život[^2] jednoho přítele než jej vzít stu nepřátelům.
+- typ: odstavec
+  de: |-
+    Todas las cosas que pueden impedir la victoria en vna jornada de guerra, y las que importaren mas que la vida de vn hombre, de los que pueden delinquir en ellas, deuen prohibirse con bandos que contengan penas capitales, y con executarlas irremissiblemente. Porque como dizen por vn clauo vn cauallo se puede perder vn exercito. y el Rey y el Reyno assi de no executar con rigor las penas de los vandos, cresce la inobedientia y de la desorden de solo vn soldado se puede seguir todo lo dicho.
+  cs: |-
+    Všechno, co může zmařit vítězství ve válečném tažení, a to, na čem záleží víc než na životě jednoho z těch, kdo se v tom mohou provinit, se má zakazovat vyhláškami s hrdelními tresty a tyto tresty se mají neúprosně vykonávat. Neboť jak se říká, pro jeden hřebík [se ztratí] kůň[^3] – a [tak] se může ztratit vojsko {exercito}, a s ním král i království. Když se tedy tresty z vyhlášek nevykonávají přísně, roste neposlušnost a z nepořádku jediného vojáka může vzejít všechno, co bylo řečeno.
+- typ: odstavec
+  de: |-
+    Los bandos que à todos han de comprehender. Por el cabeça de todos se han de hechar, los otros particulares por los que fueren cabeças de aquellos a quienes han de comprehender especialmente en ausencia del supremissimo, porque si vn tercio caminasse, o estuuiesse reparado del exercito, y por alguna
+  cs: |-
+    Vyhlášky, které se mají vztahovat na všechny, má vydávat hlava všech; ostatní, zvláštní [vyhlášky] ti, kdo jsou hlavami těch, na něž se mají zvlášť vztahovat, zejména v nepřítomnosti nejvyššího [velitele]. Kdyby totiž tercio {tercio} táhlo nebo stálo odděleně[^4] od vojska a z nějaké
+poznamky:
+- n: 1
+  text: |-
+    „a los soldados que an vn mesmo delicto“ – tisk „quean“; patrně za „que a vn mesmo delicto“ / „que en vn mesmo delicto“. Přeloženo podle smyslu.
+- n: 2
+  text: |-
+    „villa“ je tisková chyba za „vida“ (život). Výrok připisuje Scipionovi Africanovi Historia Augusta (Antoninus Pius 9): raději zachránit jednoho občana, než zabít tisíc nepřátel.
+- n: 3
+  text: |-
+    Přísloví „por un clavo se pierde una herradura, por una herradura un caballo…“ – pro hřebík se ztratí podkova, pro podkovu kůň (a nakonec i bitva); Londoño ho zkracuje.
+- n: 4
+  text: |-
+    „reparado“ – patrně tisková chyba za „separado“ (oddělený); čtenář připisuje na okraj „se-“.

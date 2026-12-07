@@ -1,0 +1,43 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 3
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Espeio, y deceplina militar, por el Maestre del Campo Francisco de Valdes.
+  cs: |-
+    Zrcadlo a kázeň vojenská od mistra ležení {Maestre del Campo} Francisca de Valdés,[^1]
+- typ: odstavec
+  de: |-
+    En el qual se trata del officio del Sargento Mayor.
+  cs: |-
+    v níž se pojednává o úřadu nejvyššího šikovatele {Sargento Mayor}.
+- typ: odstavec
+  de: |-
+    Con el Discurso sobre la forma de reduzir la disceplena Militar, à meyor y antiguo estado: por Don Sancho de Londonno Maestre del Campo.
+  cs: |-
+    S rozpravou o tom, jak navrátit vojenskou kázeň do lepšího a dávného stavu, od dona Sancha de Londoño, mistra ležení.[^2]
+- typ: odstavec
+  de: |-
+    En Brussellas, en casa de Roger Velpius, en l'Aguila dorada, çerca del Palatio. 1589.
+  cs: |-
+    V Bruselu, v domě Rogera Velpia, U Zlatého orla, nedaleko Paláce. 1589.[^3]
+- typ: odstavec
+  de: |-
+    Con Priuilegio.
+  cs: |-
+    S privilegiem.
+poznamky:
+- n: 1
+  text: |-
+    Titul je v ozdobné dřevořezové orle, pod textem drobná ozdoba a razítko „BIBLIOTECA NACIONAL“. Pod orlou rukopisný vlastnický přípis „Sum Bonauenturæ Vulcanij …“ (druhý řádek nejistě čitelný; nepřepisuje se) – Bonaventura Vulcanius (1538–1614), humanista z Brugg, profesor řečtiny v Leidenu. Francisco de Valdés byl španělský mistr ležení v Nizozemí za vévody z Alby a jeho nástupců; věnování spisu je datováno v Deventeru 1571 (viz [[003r|3 r]]).
+- n: 2
+  text: |-
+    Sancho de Londoño (asi 1515–1569), mistr ležení starého tercia Lombardie, sloužil v Itálii a od roku 1567 v Nizozemí pod vévodou z Alby, z jehož podnětu sepsal roku 1568 rozpravu o obnovení vojenské kázně; ta vyšla v tomto svazku za Valdésovým dialogem (v edici samostatně jako londono-1589). Tisk píše jméno „Londonno“ a má tvary „disceplena“, „meyor“ (= disciplina, mejor).
+- n: 3
+  text: |-
+    Roger Velpius (asi 1541–1625), tiskař z Lovaně, od roku 1585 v Bruselu jako tiskař krále a dvora; jeho dílna nesla znamení Zlatého orla (francouzsky „à l'Aigle d'Or“) a stála poblíž knížecího paláce na Coudenbergu. Jeho tiskařská značka je na konci knihy (42 v).

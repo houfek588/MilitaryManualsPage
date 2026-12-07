@@ -1,0 +1,26 @@
+id: 011r
+list: 11 r
+strana: recto
+sken: 13
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    enseñando a contar, basta auer dicho la manera como se hara: para el quadro de terreno. El Tartalla excellente mathematico pone regla como perfectamente formarlo, y es que tomando este numero de quarenta y nueue, multiplicado por si mesmo, haze dos mil y quatrocientos y vno: y este numero se a de multiplicar por el numero de soldados, de que se quiere hazer el esquadron, y lo que resultare desta multiplicacion, partirlo por mil, y del produto se ha de sacar la rayz quadra, y aquella sera el numero de soldados que entran por hilera: y partiendo dicha cantidad, de que se a de hazer el esquadron por esta rayz quadra, lo que resultare, sera el numero de las hileras. Exemplo: Si queremos hazer esquadron del mismo numero de soldados, que agora dixe, de mil y seiscientos, y multiplicada por los dos mil y quatrocientos y vno, que resultaron de la multiplication del numero de quarenta y nueue, haran tres quentos y ocho cientos, y quarenta y vn, mil y seys cientos, los quales partidos por mil, quedan tres mil y ochocientos y quarenta y vno, y la rays quadra deste numero, es sesenta y vno, y de tantos soldados sera cada hilera. Y si la dicha cantidad, de que se ha de hazer el esquadron, que es mil y seys cientos, se parte por esta rayz quadra, de sesenta y vno resultan veynte y seys, y tantas hileras seran las del esquadron, y quatorze son los que sobran, que se podran acomodar al arbitrio del Sargento major. Otra manera ay mas breue, aunque a mi parecer, no sale el esquadron tan
+  cs: |-
+    vyučováním počtů; stačí, že jsem řekl, jak se to udělá. Pro šik čtvercový co do plochy {quadro de terreno}[^1] uvádí znamenitý matematik Tartaglia[^2] pravidlo, jak jej dokonale sestavit, a to: vezme se číslo 49, které násobeno samo sebou dává 2401;[^3] tímto číslem se má násobit počet vojáků {soldados}, z nichž se chce šik {esquadron} udělat, a to, co z tohoto násobení vyjde, dělit 1000; z podílu se má vytáhnout druhá odmocnina, a ta bude počtem vojáků, kteří přijdou do jedné řady {hilera}. A když se řečené množství, z něhož se má šik udělat, vydělí touto odmocninou, to, co vyjde, bude počet řad. Příklad: chceme-li udělat šik z téhož počtu vojáků, o němž jsem nyní mluvil, totiž z 1600, a ten se vynásobí oněmi 2401, které vyšly z násobení čísla 49, vyjde 3 841 600;[^4] to děleno 1000 dá 3841, a druhá odmocnina tohoto čísla je 61, a tolik vojáků bude mít každá řada. A když se řečené množství, z něhož se má šik udělat, totiž 1600, dělí touto odmocninou 61, vyjde 26, a tolik řad bude mít šik; a 14 jich zbývá, které lze umístit podle uvážení nejvyššího šikovatele {Sargento major}. Je i jiný, kratší způsob, ačkoli podle mého mínění z něho nevychází šik tak
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *Modo de formar el esquadron quadro de terreno.* – Způsob, jak sestavit šik čtvercový co do plochy.
+- n: 2
+  text: |-
+    Niccolò Tartaglia (1499/1500–1557), benátský matematik; tisk „Tartalla“. Pravidla pro šiky jsou v jeho Quesiti et inventioni diverse (1546, kniha 2; v této edici Tartaglia 1554, fol. 46 r–v). Pravidlo s 49² = 2401 a dělením 1000 však Tartaglia uvádí pro šik podobný vzorovému šiku z 1000 mužů se 49 muži v čele (poměr čela k hloubce asi 2,4 : 1), kdežto pro šik čtvercový co do plochy dává pravidlo „×49, ÷21, odmocnina“, matematicky totožné s tím, které zde Valdés uvádí jako „druhý způsob“ (viz [[011v|11 v]]). Oba postupy vedou k podobnému tvaru: řada má asi 2,3–2,4krát víc mužů, než je řad, protože voják zabírá do hloubky víc místa než do šířky.
+- n: 3
+  text: |-
+    Marginálie: *49 · 2401. · 1000.* – Čísla stojí v tisku jednotlivě u řádků s „quarenta y nueue“, „se a de multiplicar“ a „partirlo por mil“.
+- n: 4
+  text: |-
+    Marginálie: *1600 · 2401 · 49 · 3841600 · 1000. · 3841 · 61. · 1600 · 61 · 26 · 14* – Výpočet pod sebou. Souhlasí: 49 × 49 = 2401; 1600 × 2401 = 3 841 600; ÷ 1000 = 3841 (zlomek se zanedbá); druhá odmocnina 3841 je asi 61,98, tisk bere celou část 61 (61 × 61 = 3721); 1600 ÷ 61 = 26, zbytek 14 (26 × 61 = 1586). Šik tedy má 61 mužů v řadě a 26 řad. – Tisk vyjadřuje číslo slovy „tres quentos y ocho cientos, y quarenta y vn, mil y seys cientos“ („cuento“ = milion). Tisk má „Sargento major“, „produto“, „rays quadra“ vedle „rayz“; „sea de“ přepsáno „se a de“ (= se ha de).

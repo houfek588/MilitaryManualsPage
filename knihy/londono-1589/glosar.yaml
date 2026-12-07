@@ -1,0 +1,12 @@
+# Knižní specifika a přepisy glosáře pro londono-1589 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/es.yaml.
+
+hesla:
+- id: rada
+  tvary: [hilera, hileras]   # hilera = řada mužů vedle sebe („cinco por hilera“); jinde může jít o zástup
+- id: desatka
+  tvary: [esquadra, esquadras]   # oddíl desátníka (cabo de esquadra) ve španělské setnině; u Salazara esquadras = oddíly obecně
+- id: heslo
+  tvary: [nombre]   # noční heslo stráží a obchůzek
+- id: kastelan
+  tvary: [castellano, castellanos]   # u Londoña (5 r) velitelé hradů a pevností; jinde může castellano znamenat Kastilce

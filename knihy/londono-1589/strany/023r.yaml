@@ -1,0 +1,31 @@
+id: 023r
+list: 23 r
+strana: recto
+sken: 67
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    siempre, assi porque entendiendo que en ninguna parte han destar seguros los delinquentes, se escusaran muchos delictos.
+  cs: |-
+    vždy; neboť když [lidé] pochopí, že pachatelé nebudou nikde v bezpečí, předejde se mnoha zločinům.
+- typ: odstavec
+  de: |-
+    Los Gouernadores de Presidios que tienen autoridad de Capitanes, de guerra, deuen prender los soldados delinquentes de las compañias, que en los tales presidios residieren, y si los delictos fueren meramente contra el presidio, como seria tratar de entregarle à los enemigos, auisar les de lo que dentro passa, dexar la centinela, pueden proceder contra ellos, y castigarlos segun la qualidad del delicto. Pero si estuuiessen presos por hauer herido, maltratado, o muerto algun vezino, o otra persona que no fuesse de las compañias, no deue proceder ny castigar sino el Iuez ordinario de los tales delinquentes cumulatiue con el Iuez de los offendidos, mas si estuuieren pressos por hauer herido, o mal tratado o muerto algun soldado, o otra persona de las compañias. solo su juez ordinario deue castigarlos, pues como esta dicho iurisdiction no se termina con termino y la del gouernador, o Capitan de guerra si y no seria compatible que el tal gouernador condenasse al soldado de a pie o de a caballo, perturbando la jurisdiction de su jues ordinario, dando al que condenasse en destierro por virtud de la tal condenacion seguridad para poderse yr a otra compania de las sujettas al jues ordinario, o boluerse a la mesma quando saliesse del presidio donde fuesse deterrado, como podria si la tal condenacion fuesse legitima, mas no solamente se perturbaria la jurisdiction de los Iuesses ordinarios que tanto importa no terminarse con territorio para la buena disciplina y conseruacion de la milicia. Pero aun totalmente se le quitaria podarla a quien no la tiene
+  cs: |-
+    Guvernéři posádkových míst {Presidios}, kteří mají pravomoc válečných kapitánů,[^1] mají zatýkat provinilé vojáky {soldados} ze setnin {compañias}, které v takových posádkách sídlí. A jsou-li provinění namířena čistě proti posádce – jako by bylo jednat o jejím vydání nepříteli, zpravovat ho o tom, co se uvnitř děje, nebo opustit hlídku {centinela} –, mohou proti nim zakročit a potrestat je podle povahy provinění. Jsou-li však zatčeni proto, že zranili, ztýrali nebo zabili některého obyvatele nebo jinou osobu, která k setninám nepatří, nemá je soudit a trestat nikdo jiný než řádný soudce těchto pachatelů souběžně (cumulatiue) se soudcem poškozených.[^2] Jsou-li však zatčeni proto, že zranili, ztýrali nebo zabili některého vojáka nebo jinou osobu ze setnin, má je trestat jedině jejich řádný soudce. Neboť, jak bylo řečeno, jeho pravomoc není omezena územím, kdežto pravomoc guvernéra neboli válečného kapitána ano;[^3] a nebylo by slučitelné, aby takový guvernér odsoudil pěšího nebo jízdního vojáka a narušil tím pravomoc jeho řádného soudce. Tomu, koho by odsoudil k vyhnanství, by totiž na základě takového rozsudku dal jistotu, že může přejít k jiné setnině podřízené témuž řádnému soudci, anebo se vrátit k téže, jakmile opustí posádku, z níž byl vypovězen – jak by to mohl učinit, kdyby byl takový rozsudek právoplatný. A nejenže by se tak narušovala pravomoc řádných soudců, jejíž neomezenost územím je pro dobrou kázeň a zachování vojenství tak důležitá; ale navíc by se jim zcela odňala, aby se dala[^4] tomu, kdo ji
+poznamky:
+- n: 1
+  text: |-
+    Presidio = posádkové místo (pevnost nebo město se stálou španělskou posádkou). Capitan de guerra (v tisku čárka „Capitanes, de guerra“) byl ve Španělsku a v Itálii královský úředník s vojenskou pravomocí nad městem a jeho okolím; guvernér posádky s takovou pravomocí smí soudit vojáky jen za provinění proti posádce.
+- n: 2
+  text: |-
+    Cumulatiue (lat.) = souběžně, společně: o věci rozhoduje soudce pachatele spolu se soudcem poškozeného (místním).
+- n: 3
+  text: |-
+    „y la del gouernador, o Capitan de guerra si y no seria compatible“ – čteno jako „pravomoc guvernéra … [ano, územím omezena je]; a nebylo by slučitelné…“. Lomítko mezi „si“ a „y“ je rukopisný přípisek čtenáře, který místo čte stejně.
+- n: 4
+  text: |-
+    „podarla“ – zřejmě tisková chyba za „por darla“ (čtenář vpisuje „r“); přeloženo podle smyslu. Věta pokračuje na další straně („…a quien no la tiene necessidad para la conseruacion del presidio“ = tomu, kdo ji k zachování posádky nepotřebuje).

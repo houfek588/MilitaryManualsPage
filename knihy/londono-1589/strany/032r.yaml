@@ -1,0 +1,68 @@
+id: 032r
+list: 32 r
+strana: recto
+sken: 76
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: Manrrique a la Reyna dona Isabel de clarissima memoria.
+  cs: 'Manrique[^1] královně doně Isabele přeslavné paměti:'
+- typ: verse
+  de:
+  - Por tanto deueis honrrar
+  - Los sacerdotes y templos
+  - Y darnos buenos exemplos,
+  - Y los malos euitar.
+  - Que los Reges son patrones
+  - De los quales trasladamos,
+  - Los trajes las condiciones,
+  - Las virtudes, las passiones,
+  - Si son errados erramos,
+  cs:
+  - Proto máte ctít
+  - kněze a chrámy
+  - a dávat nám dobré příklady
+  - a špatných se vystříhat.
+  - Neboť králové jsou vzory,
+  - z nichž opisujeme
+  - šaty i mravy,
+  - ctnosti i vášně;
+  - chybují-li oni, chybujeme [i my].
+- typ: verse
+  de:
+  - Y bien como los dechados
+  - Errados en las lauores
+  - Son sin duda causadores
+  - De los corruptos traslados.
+  - Assi bien sereis Señora
+  - Siguiendo vicios sençillos
+  - De doblados causadora
+  - Que en casa de la pastora
+  - Todos tocan caxamillos.
+  cs:
+  - A tak jako vzorníky,
+  - chybné ve vyšívání,
+  - jsou bezpochyby příčinou
+  - porušených kopií,
+  - tak i vy, Paní,
+  - když budete hovět prostým neřestem,
+  - budete příčinou [neřestí] zdvojených;
+  - neboť v domě pastýřky
+  - všichni hrají na píšťalky.[^2]
+- typ: odstavec
+  de: |-
+    Quiso dezir que todos hazen lo que veen hazer a sus mayores, mucho pueden los exemplos visibles y por esso Annibal Cartaginense en baxando de los Alpes a lo llano del Piamonte hizo combatir los Mantaneses que trahia presos en presencia de todos sus soldados. Si el superior es renegador, blasphemo, y por cada cosita jura cien vezes el nombre de dios en vano, el inferior lo hara assi, y no podra reprehenderle ni dezirle, que es la cosa de que mas dios se offende. Si esta dias y noches en los juegos publicos con los dados en la mano, no podra dezir a sus soldados que de tales juegos nascen los reniegos y blasphemias, los juramentos falsos y vanos, los odios las rixas, las questiones, las quadrillas y seditiones, las calumnias las injurias, las muertes las rapinas, y todos quantos vitios y maldades se pueden imaginar ni podra dezir los que el juego engendra vileza en el animo haziendole codicioso y avaro con el desseo de ganar la hazienda de su companero y amigo como le han de ser todos los de vna compañia y de vn exercito, ni podra alegar aquella ley hecha en
+  cs: |-
+    Chtěl říci, že všichni dělají, co vidí dělat své představené. Viditelné příklady mají velkou moc, a proto Hannibal Kartaginský, když sestoupil z Alp do roviny Piemontu, dal před očima všech svých vojáků {soldados} spolu zápasit horalům, které vedl zajaté.[^3] Kleje-li představený, rouhá-li se a přísahá-li pro každou maličkost stokrát nadarmo při Božím jménu, bude podřízený činit totéž a [představený] ho nebude moci kárat ani mu říci, že je to věc, která Boha uráží nejvíce. Sedí-li dny i noci u veřejných her s kostkami v ruce, nebude moci svým vojákům říci, že z takových her se rodí klení a rouhání, křivé a marné přísahy, nenávist, rvačky, hádky, spolčování a vzpoury, pomluvy, urážky, vraždy, loupeže a všechny neřesti a zlořády, jaké si lze představit; ani nebude moci říci, že hra plodí v duši nízkost, protože činí člověka chamtivým a lakotným, toužícím vyhrát majetek svého druha a přítele – jakými mu mají být všichni z jedné setniny {compañia} a jednoho vojska {exercito}; ani se nebude moci dovolávat onoho zákona vydaného v
+poznamky:
+- n: 1
+  text: |-
+    Gómez Manrique (asi 1412–1490), kastilský básník a politik; verše pocházejí patrně z jeho skladby Regimiento de príncipes (asi 1480), věnované Katolickým králům, ze strof adresovaných královně Isabele Kastilské (1451–1504). V tisku na dvou sloupcích; překlad nerýmovaný, po verších.
+- n: 2
+  text: |-
+    „Caxamillos“ – patrně tisková chyba za „caramillos“ (pastýřské píšťalky). Přísloví „en casa de la pastora todos tocan caramillos“ – jaký pán, takový krám: co dělá hospodář, dělá celý dům. „Dechados“ = vzorníky (výšivkové předlohy), „traslados“ = jejich kopie; „vicios sençillos / de doblados causadora“ = vaše prosté neřesti se u poddaných zdvojnásobí.
+- n: 3
+  text: |-
+    Livius XXI,42: Hannibal po sestupu z Alp dal zajatým horalům zápasit mezi sebou o svobodu a zbraně, aby svým vojákům ukázal, že jim nezbývá než zvítězit, nebo zemřít. „Mantaneses“ v tisku za „montañeses“ (horalé).

@@ -1,0 +1,41 @@
+id: 020v
+list: 20 v
+strana: verso
+sken: 65
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    exercito siguiendo o retirandose nade. y no lo sabiendo hazer correria peligro no solamente de los enemigos mas aun de las mesmas aguas, hazian que todos sus Soldados no solamente los peones, mas los de a caballo, y los mesmos caballos, y los criados de Oerano se exercitassen en nadar despues de hauerse exercitado en las armas, porque quando la necessidad occurriesse le supiessen hazer todos.
+  cs: |-
+    ať už pronásleduje, nebo ustupuje, plavat, a kdyby to neumělo, hrozilo by mu nebezpečí nejen od nepřátel, ale i od samotných vod, dávali všem svým vojákům {Soldados}, nejen pěším, ale i jezdcům, a dokonce i koním a čeledínům, v létě[^1] cvičit se v plavání poté, co se vycvičili ve zbrani, aby to v případě potřeby uměli všichni.
+- typ: odstavec
+  de: |-
+    Aunque las armas de que los Romanos vsauan, eran bien differentes de las que en este tiempo se vsan, y la manera del exercitarse en ellas, parescera a algunos ridiculosa. porque ellos la tenian por importantissima, y no dexaria de serlo agora. paresce cosa necessaria dezir de las suertes de sus armas y exercitios lo que se sigue.
+  cs: |-
+    Zbraně, jichž Římané užívali, byly sice velmi odlišné od těch, které se užívají v této době, a způsob, jak se v nich cvičili, se některým bude zdát směšný; protože jej však oni pokládali za nanejvýš důležitý a ani dnes by takovým být nepřestal, zdá se potřebné říci o druzích jejich zbraní a cvičení následující.
+- typ: odstavec
+  de: |-
+    Los Soldados de à pie, que ellos llamauan grauis armaturæ trayan coraças celadas, y escudos de hierro o azero, y en las piernas derechas, quixotes y greuas, espadas cortas ceindas, y en las manos derechas lanças tan luenguas, que teniendolas en las manos, pudiessen resistir el impetu de los enemigos. Al esquadron de tales armados llamauan muro, porque las armas deffensiuas no solo defendian à los que las trajan de los tiros enemigos, mas tanbien debaxo de las offensiuas se rreparauan los de mas Soldados, que llamauan Leuis armaturę, eran arqueros, honderos, y todo genero de tiradores, los quales tambien trajan morriones y mangas de malla en los braços izquierdos.
+  cs: |-
+    Pěší vojáci, kterým říkali *gravis armaturae* (těžkooděnci), nosili pancíře {coraças}, přilby {celadas} a štíty {escudos} ze železa nebo oceli, na pravých nohách stehenice a holenice {greuas},[^2] krátké meče u pasu a v pravých rukou kopí {lanças} tak dlouhá, aby jimi mohli odolat náporu nepřátel. Šiku {esquadron} takto ozbrojených říkali zeď,[^3] neboť obranné zbraně chránily před nepřátelskými střelami nejen ty, kdo je nosili, ale pod jejich útočnými [zbraněmi] se kryli i ostatní vojáci, jimž říkali *levis armaturae* (lehkooděnci). Byli to lučištníci, prakovníci a všechny druhy střelců, kteří také nosili moriony {morriones} a na levých pažích kroužkové rukávy.
+- typ: odstavec
+  de: |-
+    Para exercitar los de la graue armadura, hazian de mimbre texido vnos escudos redondos, que pessasen doblado que los escudos comunes, y assi mesmo vnas mangas de palo, que
+  cs: |-
+    K výcviku těžkooděnců dělali z proutí pletené kulaté štíty, které vážily dvakrát tolik co obyčejné štíty, a také dřevěné kyje,[^4] které
+poznamky:
+- n: 1
+  text: |-
+    „Los criados de Oerano“ – tisková chyba za „de Verano“ (v létě), jak připsal i čtenář exempláře; srov. Vegetius I, 10: plavat se mají učit všichni v letních měsících, pěší i jezdci, koně i čeledíni (lixae, galearii).
+- n: 2
+  text: |-
+    „Quixotes y greuas“ – stehenice a holenice. U Vegetia (II, 15) mají těžkooděnci železnou holenici na pravé noze.
+- n: 3
+  text: |-
+    „Muro“ – lat. murus; šik těžkooděnců stál jako zeď, za níž se kryli lehkooděnci (střelci), srov. Vegetius II, 17. „Debaxo de las offensiuas“ – doslova „pod útočnými [zbraněmi]“; snad tisková chyba za „defensiuas“, ponecháno podle tisku.
+- n: 4
+  text: |-
+    „Mangas de palo“ – Vegetiovy „clavae ligneae“ (I, 11), dřevěné kyje dvojnásobné váhy, jimiž nováčci místo mečem cvičili proti kůlu.

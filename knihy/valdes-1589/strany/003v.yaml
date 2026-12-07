@@ -1,0 +1,41 @@
+id: 003v
+list: 3 v
+strana: verso
+sken: 6
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Dialogo militar de Francisco de Valdes, Maestre de Campo.
+  cs: |-
+    Vojenský dialog Francisca de Valdés, mistra ležení {Maestre de Campo}.
+- typ: odstavec
+  de: |-
+    Interlocutores. Londoño. Vergas.
+  cs: |-
+    Rozmlouvají: Londoño, Vargas.[^1]
+- typ: odstavec
+  de: |-
+    Vergas. Meior que yo lo pudiera dessear me ha sucedido (Señor Londoño) pues esta vez no os podeys iustamente excusar, de lo que tantas vezes os he suplicado me digays,) aun (si bien me acuerdo) por vuestra parte me ha sido prometido, pero los muchos negocios (segun creo) han hasta agora impedido, que yo no consiga mi intento, y que de vuestra parte no se me aya hecho la merced. Mas agora que mi buena suerte ha querido, que Riberas deste hermoso Rin, tan solos y apartados de toda otra conuersacion nos ayamos topado, mucho os ruego, no os sea graue dezirme lo que tanto desseo saber, pues no solo la ley de amistad a ello, os obliga, pero la charidad Christiana mando, que no se sepulte el talento que del cielo se recibe, si no que se multiplique, enseñando a los que tuuieren necessidad de ser alumbrados de su ignorancia.
+  cs: |-
+    Vargas: Lépe, než bych si mohl přát, se mi to podařilo (pane Londoño), neboť tentokrát se nemůžete právem vymlouvat z toho, oč jsem vás tolikrát prosil, abyste mi pověděl, a co jste mi (pokud se dobře pamatuji) z vaší strany i slíbil.[^2] Mnohé [vaše] záležitosti (jak se domnívám) mi však až dosud bránily dosáhnout mého úmyslu a [způsobily], že se mi od vás nedostalo té laskavosti. Ale nyní, když mé dobré štěstí chtělo, abychom se setkali na březích tohoto krásného Rýna[^3] tak sami a vzdáleni od jakékoli jiné společnosti, velice vás prosím, nezdráhejte se mi povědět, co tolik toužím vědět. Vždyť vás k tomu zavazuje nejen zákon přátelství, ale i křesťanská láska přikazuje, aby se nezakopávala hřivna, kterou člověk přijal od nebe, nýbrž aby se rozmnožovala vyučováním těch, kdo potřebují být osvíceni ve své nevědomosti.[^4]
+- typ: odstavec
+  de: |-
+    Lond. Por cierto, Señor Vergas, no menos me ha sido a mi muy grato, de hallaros en lugar
+  cs: |-
+    Londoño: Věru, pane Vargasi, i mně bylo neméně milé, že jsem vás našel na místě
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „Vergas“ (tak v celém úvodu, dále zkratky „Varg.“, „V.“); aprobace na 41 v je podepsána Alonso de Vargas a čtenář exempláře BNE připsal rukou „Debe ser Vargas“ („Má být Vargas“). Oba mluvčí jsou skuteční španělští velitelé z Albova vojska v Nizozemí: mistr ležení Sancho de Londoño (zemřel 1569) a velitel jízdy Alonso de Vargas (viz [[001v|1 v]]). Nad nadpisem ozdobná lišta, Vargasova promluva začíná ozdobnou iniciálou M.
+- n: 2
+  text: |-
+    Tisk „me digays,) aun (si bien me acuerdo)“ – nadbytečná závorka, snad poškozené „y“; překládáno „a co jste mi … i slíbil“.
+- n: 3
+  text: |-
+    Rozhovor se odehrává na březích Rýna – rámec je literární; Londoño a Vargas se mohli setkat při tažení vévody z Alby v Nizozemí v letech 1567–1569 (Londoño zemřel roku 1569).
+- n: 4
+  text: |-
+    Narážka na podobenství o hřivnách (Mt 25,14–30; španělsky „talento“). Tisk „la charidad Christiana mando“ – čekalo by se „manda“ (přikazuje).

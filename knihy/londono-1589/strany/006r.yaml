@@ -1,0 +1,103 @@
+id: 006r
+list: 6 r
+strana: recto
+sken: 50
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: verse
+  pokracovani: true
+  de:
+  - Y sin ruedas estan encabalgadas,
+  - Son del Capitan dellas las maneras.
+  cs:
+  - "a jsou uložena na lafetách bez kol,"
+  - "takové druhy patří jejich kapitánovi {Capitan}.[^1]"
+- typ: verse
+  de:
+  - Y las por los de fuera quebrantadas
+  - Lleuan los artilleros juntamente
+  - Con todas las por ellos enbocadas.
+  cs:
+  - "A ta, která rozbili ti zvenčí,"
+  - "berou dělostřelci spolu"
+  - "se všemi, která oni [svou střelbou] zasáhli do ústí.[^2]"
+- typ: verse
+  de:
+  - Dixo el rebeldo, el vso es excelente
+  - A los menos à mi mucho me agrada
+  - Bien puede andar contenta vestra gente.
+  cs:
+  - "Řekl rebel: „Ten obyčej je výborný,"
+  - "aspoň mně se velmi líbí;"
+  - "váš lid může být dobře spokojen.“[^3]"
+- typ: verse
+  de:
+  - Esto es lo dixe, en general jornada
+  - Aunque dize Dauid no ser derecho,
+  - Mas de lo que se gana en algarada.
+  cs:
+  - "„To platí,“ řekl jsem, „pro velkou bitvu,"
+  - "ačkoli David praví, že to není spravedlivé;[^4]"
+  - "ale z toho, co se získá při nájezdu"
+- typ: verse
+  de:
+  - O correria vn monton deue ser hecho,
+  - Y de alli si algun preso ay rescatallo
+  - Dar para que se cure el ques maltrecho.
+  cs:
+  - "nebo výpadu, se má udělat hromada,"
+  - "a z ní, je-li [z našich] nějaký zajatec, ho vykoupit,"
+  - "dát na léčení toho, kdo je zraněn,"
+- typ: verse
+  de:
+  - Pagar al dueño que perdio cauallo
+  - Lo que costo si dentro el año fuere
+  - Sino, lo que valia y a de jurallo.
+  cs:
+  - "zaplatit majiteli, který přišel o koně,"
+  - "kolik stál, stalo-li se to do roka [od koupě],"
+  - "jinak kolik měl cenu, a musí to odpřisáhnout."
+- typ: verse
+  de:
+  - I despues que lo dicho se hiziere
+  - Deue ser lo que queda repartido
+  - Segun el cargo cada qual tuuiere.
+  cs:
+  - "A když se vykoná, co bylo řečeno,"
+  - "má se to, co zbude, rozdělit"
+  - "podle toho, jaký úřad kdo zastává."
+- typ: verse
+  de:
+  - Assi lo tiene Alfonso instituydo,
+  - No solo de lo preso en correrias
+  - Mas aun de lo en batalla adquerido.
+  cs:
+  - "Tak to ustanovil Alfons,[^5]"
+  - "nejen o tom, co se ukořistí při výpadech,"
+  - "ale i o tom, co se získá v bitvě."
+- typ: verse
+  de:
+  - Esta ya no se guarda en nuestros dias
+  - Mas cierto el general que lo guardare
+  - Podra hazer mayores nombradias.
+  cs:
+  - "To se už v naší době nezachovává,"
+  - "ale jistě generál {general}, který to bude zachovávat,"
+  - "dosáhne větší slávy."
+poznamky:
+- n: 1
+  text: |-
+    Nejasný verš: „Son del Capitan dellas las maneras“ – patrně „takové [kusy] patří jejich kapitánovi“, tj. kapitánovi dělostřelectva; „maneras“ snad ve smyslu „druhy, kusy toho druhu“. Lafety bez kol nesly menší kusy na hradbách a lodích.
+- n: 2
+  text: |-
+    „Los de fuera“ – obléhající; „enbocadas“ (embocadas) – zasažená do ústí hlavně. Děla obránců, která dělostřelci útočníků rozbili nebo umlčeli, připadala podle obyčeje dělostřelcům.
+- n: 3
+  text: |-
+    „Rebeldo“ (6 v „rebelde“) – rebel, vzbouřenec, druhý mluvčí veršovaného rozhovoru; „vestra“ = vuestra.
+- n: 4
+  text: |-
+    Narážka na Davida, který po vítězství nad Amalekovci nařídil dělit kořist rovným dílem i mezi ty, kdo zůstali u zavazadel (1 Sam 30,21–25).
+- n: 5
+  text: |-
+    Alfons X. Moudrý, král Kastilie (1252–1284), v zákoníku Siete Partidas (Partida II, tit. 26) upravil dělení válečné kořisti, výkupné za zajatce i náhradu za ztracené koně.

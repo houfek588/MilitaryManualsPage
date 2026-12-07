@@ -1,0 +1,39 @@
+id: 008v
+list: 8 v
+strana: verso
+sken: 53
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Por esso conuiene que los Atambores sepan tocar todo lo necessario como recoger, caminar, dar arma, batteria, llamar, responder, adelantar, boluer las caras, parar, hechar bandos &c. Y aun conuernia que tubiessen entendimiento, y estimatiua, para reconoçer la fortaleza de vn presidio, el assiento de vn campo, y otras cosas, a que no se pueden embiar otras personas.
+  cs: |-
+    Proto je třeba, aby bubeníci {Atambores} uměli bubnovat všechno potřebné, jako shromáždění, pochod, poplach, útok, svolání, odpověď, postup vpřed, obrat, zastavení, vyhlašování vyhlášek atd.[^1] A bylo by dokonce vhodné, aby měli rozum a úsudek, aby dovedli posoudit sílu nějaké posádky {presidio}, polohu ležení a jiné věci, k nimž nelze posílat jiné osoby.[^2]
+- typ: odstavec
+  de: |-
+    Los Cappellanes son necessarissimos para oyr de penitentia, y administrar los Sacramentos à los soldados: pero se les debria dar sueldo bastante, à sustentarse honrradamente, porque acudiessen à serlo hombres de buena vida, y que supiessen hazer sus officios: y habria de hauer en cada tercio, vn letrado, que predicasse la Doctrina Euangelica à los soldados, y tuuiesse authoridad de darla à los de mas Capellanes del terçio, para confessar y administrar los Sacramentos conforme al Decreto del Concilio Tridentino. Y assi mesmo. tuuiesse vezes de Obispo para dispensar en lo del comer huebos, y lacticinios en quaresma y dias de vigilia, y para castigar los otros Capellanes, si en alguna cosa delinquiessen: y hauiendo el tal Cappellan mayor, no podria dexar de hauer los de mas, y de ser sufficientes, y escusarse, y à vn gran cargo de conciencia, que es permitir que celebren oygan de penitentia, y administren los Sacramentos, idiotas, y irregulares, como es de creer que lo son los mas de los que acuden à seruir por tres escudos.
+  cs: |-
+    Kaplani jsou nanejvýš nezbytní, aby vojáky zpovídali a udělovali jim svátosti; měl by se jim však dávat dostatečný žold {sueldo}, aby se mohli čestně vydržovat, a tak se [kaplany] stávali lidé dobrého života, kteří umějí vykonávat svůj úřad. V každém terciu {tercio} by měl být jeden vzdělaný kněz,[^3] který by vojákům kázal evangelijní nauku a měl pravomoc udělovat ostatním kaplanům tercia [oprávnění] zpovídat a udělovat svátosti podle dekretu tridentského koncilu.[^4] Rovněž by zastupoval biskupa při udělování dispenzí od zákazu jíst vejce a mléčné pokrmy v postě a o vigiliích a trestal by ostatní kaplany, kdyby se v něčem provinili. Bude-li takový vrchní kaplan, budou i ostatní nutně způsobilí a odstraní se velké zatížení svědomí, jímž je dovolovat, aby mši sloužili, zpovídali a svátosti udělovali nevzdělanci a kněží kanonicky nezpůsobilí,[^5] jakými – jak se dá věřit – je většina těch, kdo přicházejí sloužit za 3 escudy.
+- typ: odstavec
+  de: |-
+    Los Vanderados son necessarios, para lleuar las vanderas, porque entre la nacion Espagñola los Alpherezes no las tomen sino es para pelear con ellas, o quando van sus Capitanes delante con las compañias à las guardias, o a passar delante del Rey,
+  cs: |-
+    Nosiči praporů {Vanderados} jsou potřební k nošení praporů {vanderas}, neboť u španělského národa je praporečníci {Alpherezes} neberou do rukou jinak než k boji, nebo když jejich kapitáni {Capitanes} jdou se setninami {compañias} v čele na stráž {guardias}, nebo když defilují před králem
+poznamky:
+- n: 1
+  text: |-
+    Signály bubnu: „recoger“ – shromáždění, „caminar“ – pochod, „dar arma“ – poplach, „batteria“ – útok (bitevní signál), „llamar“ – svolání (i vyzvání nepřítele k jednání), „responder“ – odpověď na signál, „adelantar“ – postup vpřed, „boluer las caras“ – obrat (doslova „obrátit tváře“), „parar“ – zastavení, „hechar bandos“ – vyhlašování vyhlášek.
+- n: 2
+  text: |-
+    Bubeníci se posílali k nepříteli jako poslové (např. s výzvou ke kapitulaci) a přitom měli vyzvědět stav pevnosti a ležení.
+- n: 3
+  text: |-
+    „Letrado“ – vzdělanec, zde kněz s teologickým vzděláním; dále v textu „Cappellan mayor“, vrchní kaplan tercia.
+- n: 4
+  text: |-
+    Tridentský koncil (1545–1563) podmínil oprávnění zpovídat schválením biskupa; ve vojsku je měl udělovat vrchní kaplan jako zástupce biskupa („tuuiesse vezes de Obispo“).
+- n: 5
+  text: |-
+    „Idiotas, y irregulares“ – nevzdělaní kněží a kněží, kteří podle kanonického práva nesměli vykonávat svěcení (irregularita). Tisk: „Y assi mesmo. tuuiesse“ s tečkou uprostřed věty.

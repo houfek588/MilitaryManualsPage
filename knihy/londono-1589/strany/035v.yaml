@@ -1,0 +1,44 @@
+id: 035v
+list: 35 v
+strana: verso
+sken: 80
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Que si algun soldado por cosas no tocantes a la orden, ny al seruicio de su Magestad y especialmente por juego pusiere mano, y hiriere algun official, sea castigado arbitrariamente, conforme a la qualidad del delicto, sin que el ser official lo agraue porque los que lo fueren, no han de dar occasiones en confiança, de que por serlo se les aya de tener respecto como si tratasen de orden, o de seruicio de su Magestad.
+  cs: |-
+    Jestliže některý voják {soldado} ve věcech, které se netýkají rozkazů ani služby Jeho Veličenstva, a zvláště pro hru, sáhne po zbrani a zraní některého důstojníka, ať je potrestán podle uvážení, přiměřeně k povaze provinění, aniž by mu to, že jde o důstojníka, přitěžovalo. Neboť důstojníci nemají zavdávat podnět [ke sporům] a spoléhat na to, že se jim jako důstojníkům musí prokazovat úcta, jako by šlo o rozkazy nebo o službu Jeho Veličenstva.
+- typ: odstavec
+  de: |-
+    Que qualquier official inferior obedesca y respecte al Superior en todas las cosas tocantes a la orden y seruicio de su Magestad, aunque no sean sus proprios maestres de campo, capitanes, alpherezes o sargentos, so pena de castigo arbitrario, segun la inobediencia y el poco respecto lo requiriere.
+  cs: |-
+    Každý nižší důstojník ať poslouchá vyššího a prokazuje mu úctu ve všech věcech, které se týkají rozkazů a služby Jeho Veličenstva, i když to nejsou jeho vlastní mistři ležení {maestres de campo}, kapitáni {capitanes}, praporečníci {alpherezes} nebo šikovatelé {sargentos}, pod trestem podle uvážení, jak by to neposlušnost a nedostatek úcty vyžadovaly.
+- typ: odstavec
+  de: |-
+    Que ningun Soldado impida a los ministros de justicia el exercitar sus officios so pena de la vida.
+  cs: |-
+    Žádný voják ať nebrání služebníkům spravedlnosti[^1] ve výkonu jejich úřadu, pod trestem smrti.
+- typ: odstavec
+  de: |-
+    Otro si por excusar vagabundos, y muchas desordenes y inconuenientes, que de andar en los exercitos hombres sin sueldo se siguen, y porque las espias no anden con seguridad se deue mandar que ninguna persona ande en el exercito, sin tener sueldo asentado en los libros del, so pena que no pueda ganar cosa alguna, ni ser a la parte con los soldados que ganaren, demas que los tales sean castigados como vagabundos, sino constare que siruen a otros estipendiados del mismo exercito.
+  cs: |-
+    Dále: aby se předešlo tulákům a mnoha výtržnostem a nepříležitostem, které plynou z toho, že se ve vojscích {exercitos} potulují lidé bez žoldu {sueldo}, a aby se vyzvědači nemohli pohybovat bezpečně, má se nařídit, aby se ve vojsku nikdo nezdržoval, aniž by měl žold zapsaný v jeho knihách. Pod trestem, že nebude smět nic získat ani mít podíl s vojáky na tom, co získají; a kromě toho ať jsou takoví lidé trestáni jako tuláci, pokud se neprokáže, že slouží jiným osobám, které ve stejném vojsku pobírají žold.
+- typ: odstavec
+  de: |-
+    Que ningun soldado, ni otra persona hauiendo enemigos en campaña, ande en el exercito sin cruz o banda roxa cosida, so pena de castigo arbitrario, porque no traxendo las cruzes, o bandas cosidas pueden andar espias seguramente.
+  cs: |-
+    Pokud je nepřítel v poli, žádný voják ani jiná osoba ať nechodí po vojsku bez přišitého kříže nebo červené pásky,[^2] pod trestem podle uvážení; neboť kdyby se kříže nebo pásky nenosily přišité, mohli by se tam bezpečně pohybovat vyzvědači.
+- typ: odstavec
+  de: |-
+    Que ningun soldado, ni otra persona trate ni platique con
+  cs: |-
+    Žádný voják ani jiná osoba ať nejedná ani nemluví s
+poznamky:
+- n: 1
+  text: |-
+    „Ministros de justicia“ – úředníci vojenského soudnictví a policie: auditor (vojenský soudce), profous a barrachelové se svými pacholky (alguaciles).
+- n: 2
+  text: |-
+    Polní znamení španělského vojska: červený kříž sv. Ondřeje (burgundský kříž) nebo červená páska (šerpa) přes rameno. Přišité proto, aby je nebylo možné snadno sejmout a půjčit nebo předat vyzvědači.

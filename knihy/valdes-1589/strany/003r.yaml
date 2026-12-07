@@ -1,0 +1,41 @@
+id: 003r
+list: 3 r
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Al Illustrissimo Senor Don Fadrique Aluarez de Toleda, Commendador mayor de Calatraua, Gentil-hombre de la Camara de su Magestad, y general de la Infanteria Española en los Estados de Flandes.
+  cs: |-
+    Nejjasnějšímu pánu donu Fadriquovi Álvarezovi de Toledo, velkokomturovi řádu Calatravy, komorníkovi Jeho Veličenstva a generálovi {general} španělské pěchoty {Infanteria} ve Flanderských zemích.[^1]
+- typ: odstavec
+  de: |-
+    A importunacion de algunos amigos he tomado trabayo de hazer este discurso, y colloquio militar sobre lo que se requiere para el officio de Sargento mayor. No dudo vaya falto de algunos auisos y considerationes, que para, cargo de tanta vigilancia, solicitud, y sufficientia se requiere, pero yo dexandome persuadir del bueno y virtuoso zelo de los que me lo rogaron, mas que no siguiendo en esto mi voluntad, he hecho que la probeza de mi ingenio me ha concedido, para lo qual podre dezir con verdad, que he tenido poca mas lumbre, de la que por la experiencia he alcançado, por no auer visto hasta agora, que alguno aya escrito particularmente sobresta materia. Lo qual (aunque parezca atreuimiento) tanto mas me incito a no rehusar esta fatiga, conociendo la mucha necessidad que auia, de que no ignoren muchos que a este officio son eligidos, lo que tanto es necessario entiendan para bien exercitar cargo de tanta importancia. Suplico a vuestra Senoria sea seruido de leerlo, y iuzgandolo digno de su protection, de licencia que salga y passe, por la general censura de todos, que quando no hagan otro fructo estos mis borrones sino despertar algun buen ingenio, bue mouido de ver la cortedad de mi pluma, escriua sobre materia tan necessaria algo que approueche dare por bien empleado mi trabayo y suffrire con paciencia, los agudos dientes de los detractores. Guarde nuestro Senor la Illustrissima persona de vuestra Senoria, con augmento de mayores estados en su seruico, de Deuenter a veynte de Octobre 1571.
+  cs: |-
+    Na naléhání některých přátel[^2] jsem se podjal práce sepsat tuto rozpravu a vojenský rozhovor o tom, co se vyžaduje k úřadu nejvyššího šikovatele {Sargento mayor}. Nepochybuji, že v něm chybějí některá poučení a úvahy, jichž je k úřadu tak velké bdělosti, péče a způsobilosti zapotřebí. Dal jsem se však přemluvit dobrou a ctnostnou horlivostí těch, kdo mě o to prosili, spíše než abych se v tom řídil vlastní vůlí, a učinil jsem, co mi chudoba mého ducha dovolila.[^3] K tomu mohu po pravdě říci, že jsem neměl o mnoho víc světla, než kolik jsem nabyl zkušeností, neboť jsem dosud neviděl, že by o této látce někdo zvlášť psal. To mě (ač se to může zdát troufalostí) tím spíše pohnulo, abych se této námaze nevyhýbal, neboť jsem poznal, jak velice je třeba, aby mnozí, kdo bývají do tohoto úřadu voleni, nebyli neznalí toho, čemu je tak nutné rozumět, mají-li dobře vykonávat úřad tak velké důležitosti. Prosím Vaši Jasnost, aby ráčila [spis] přečíst, a uzná-li ho hodným své ochrany, aby svolila, aby vyšel a prošel obecným posudkem všech. Neboť i kdyby tyto mé čmáranice nepřinesly jiného užitku, než že probudí nějakého dobrého ducha, aby, pohnut nedostatečností mého pera, napsal o tak potřebné látce něco užitečného, budu svou práci pokládat za dobře vynaloženou a trpělivě snesu ostré zuby utrhačů. Náš Pán ochraňuj nejjasnější osobu Vaší Jasnosti a rozmnož [jí] v Jeho službě ještě větší statky a hodnosti. Z Deventeru[^4] 20. října 1571.
+- typ: odstavec
+  de: |-
+    De vuestra Senoria Illustrissima Verdadero seruidor.
+  cs: |-
+    Vaší Jasnosti věrný služebník
+- typ: odstavec
+  de: |-
+    el Maestre de campo Francisco de Valdes.
+  cs: |-
+    mistr ležení {Maestre de campo} Francisco de Valdés.
+poznamky:
+- n: 1
+  text: |-
+    Fadrique Álvarez de Toledo (1537–1585), nejstarší syn vévody z Alby, velkokomtur rytířského řádu Calatravy, za otcovy vlády v Nizozemí velitel španělské pěchoty (dobytí Mechelenu, Zutphenu a Naardenu 1572, obléhání Haarlemu 1572–1573); od roku 1582 4. vévoda z Alby. „Flanderské země“ (Estados de Flandes) = celé Nizozemí. Tisk má „Toleda“ (= Toledo) a ve věnování „Senor, Senoria“ bez vlnovky. Nad nadpisem ozdobná lišta.
+- n: 2
+  text: |-
+    Text začíná ozdobnou dřevořezovou iniciálou A (samostatná předložka „A“, dále verzálkami „IMPORTVNACION“). Věnování je datováno 1571, povolení tisku 1578, privilegium 1586 a tisk 1589 – spis tedy dlouho čekal na vydání.
+- n: 3
+  text: |-
+    Tisk „he hecho que la probeza de mi ingenio me ha concedido“ – čekalo by se „he hecho lo que“; „probeza“ = pobreza. Dále ponecháno podle tisku: „que para, cargo“, „bue mouido“ (asi „bien/buen mouido“), „seruico“ (= seruicio), „trabayo“ (= trabajo).
+- n: 4
+  text: |-
+    Deventer – hanzovní město na řece IJssel v Overijsselu (Nizozemí).

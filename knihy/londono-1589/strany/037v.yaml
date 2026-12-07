@@ -1,0 +1,51 @@
+id: 037v
+list: 37 v
+strana: verso
+sken: 82
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    en manos de los hombres echaren dos mano a las espadas, los presentes los despartan y metan en paz sin fauorescer ni ayudar a ninguno dellos, so pena de castigo arbitrario, que se pueda estender a la vida, si el caso lo requiriere.
+  cs: |-
+    v moci lidí, sáhnou dva po mečích, ať je přítomní rozdělí a usmíří, aniž by kterémukoli z nich nadržovali nebo pomáhali, pod trestem podle uvážení, který se může rozšířit až na hrdlo, bude-li to případ vyžadovat.
+- typ: odstavec
+  de: |-
+    Otro si que adonde quiera que se huuieren de lleuar vanderas a las guardias, vayan los Capitanes, Officiales y soldados con todas sus armas en orden, pena de castigo arbitrario.
+  cs: |-
+    Dále: kamkoli se mají vést prapory {vanderas} na stráž {guardias}, ať jdou kapitáni {Capitanes}, důstojníci a vojáci {soldados} se všemi svými zbraněmi v pořádku, pod trestem podle uvážení.
+- typ: odstavec
+  de: |-
+    Que durante el tiempo de la guardia, y estando en ella la vandera, esten los capitanes y officiales, y no permitan que los soldados la dexen sin su licencia y para cosas incusables, so pena a los officiales que lo permitieren de castigo arbitrario, y a los soldados, del que les pueden dar los officiales infraganti.
+  cs: |-
+    Po dobu stráže, a dokud je na ní prapor, ať jsou u něho kapitáni a důstojníci a nedovolí vojákům, aby ji opouštěli bez jejich svolení a jinak než pro věci nevyhnutelné,[^1] pod trestem podle uvážení pro důstojníky, kteří by to dovolili, a pro vojáky pod trestem, který jim důstojníci mohou udělit na místě.[^2]
+- typ: odstavec
+  de: |-
+    Que ningun soldado dexo la centinela, so pena de la vida, ni se aparte del lugar donde le huuieren sus officiales puesto a hazerla, ni se siente, so pena del castigo que le pueden dar los officiales infraganti, que hallandole durmiendo se puede estender a la vida.
+  cs: |-
+    Žádný voják ať neopouští hlídku {centinela},[^3] pod trestem smrti, ani se nevzdaluje z místa, kam ho k ní důstojníci postavili, ani si nesedá, pod trestem, který mu důstojníci mohou udělit na místě; a najdou-li ho spát, může se trest rozšířit až na hrdlo.
+- typ: odstavec
+  de: |-
+    Que todas las vezes que se tocare arma, salgan las vanderas, Capitanes, officiales, y soldados con grandissima diligentia a las plaças para ello señaladas, so pena al que dexare de salir, si fuere official, de ser priuado del officio, y al soldado del castigo que los officiales le pueden dar infraganti.
+  cs: |-
+    Kdykoli se vyhlásí poplach,[^4] ať prapory, kapitáni, důstojníci a vojáci s největší rychlostí vyjdou na místa k tomu určená; pod trestem pro toho, kdo by nevyšel: je-li důstojníkem, ztráty úřadu, a je-li vojákem, trestu, který mu důstojníci mohou udělit na místě.
+- typ: odstavec
+  de: |-
+    Que si con grandissima presteza no se pudieren poner las armas defensiuas, ni los pudieren lleuar a ponerse las en el esquadron, salgan con las offensiuas, porque podria ser inuasion repentina que requiriere presto resistencia, lo qual se ha de hazer con las offensiuas, so pena al que llegare tarde aunque vaya muy armado, y la arma sea falso del castigo que los officiales pueden dar infraganti.
+  cs: |-
+    Nemohou-li si s největším spěchem obléci zbroj, ani ji vzít s sebou a obléci si ji v šiku {esquadron}, ať vyjdou s útočnými zbraněmi; mohlo by totiž jít o náhlý vpád, který žádá rychlý odpor, a ten se musí klást útočnými zbraněmi. Kdo přijde pozdě, propadne trestu, který mohou důstojníci udělit na místě, i kdyby přišel dobře ozbrojen a poplach byl planý.
+poznamky:
+- n: 1
+  text: |-
+    V tisku „incusables“ (čtenář exempláře připsal „es“) – za „inescusables“ (nevyhnutelné).
+- n: 2
+  text: |-
+    „Infraganti“ (in flagranti) – přistižením při činu, tj. trest, který důstojník smí udělit hned na místě, bez soudu (obvykle rána holí či plochou meče).
+- n: 3
+  text: |-
+    V tisku „dexo“ (čtenář opravoval rukou) – patrně tisková chyba za „dexe“.
+- n: 4
+  text: |-
+    „Tocar arma“ – vyhlásit poplach (bubnem, trubkou); „arma falsa“ – planý (falešný) poplach. V tisku „la arma sea falso“ – nesoulad rodu podle tisku.

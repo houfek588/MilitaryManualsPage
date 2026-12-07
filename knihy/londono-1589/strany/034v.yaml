@@ -1,0 +1,45 @@
+id: 034v
+list: 34 v
+strana: verso
+sken: 79
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Otro si que ningun soldado despues de recibido por el Capitan aprouado y assentado por los officiales del sueldo, mu de compañia sin licencia en escrito de su Capitan vista y confirmada por el maestre de campo, especialmente para ir a otros tercios, so pena de ser desterrado por infame del exercito, y no poder ganar jamas sueldo de su Magestad. Y el Capitan que sin tal licentia le recibiere, priuado de la compañia, que de no hauerse hecho assi ha nascido desobediencia entre los soldados, y entre Capitanes diferencias, rebueltas y muertes.
+  cs: |-
+    Dále: žádný voják {soldado}, když už ho kapitán {Capitan} přijal a úředníci žoldu {sueldo} schválili a zapsali, ať nepřestupuje do jiné setniny {compañia}[^1] bez písemného povolení svého kapitána, které musí vidět a potvrdit mistr ležení {maestre de campo}, a zvláště ne do jiných tercií {tercios}, pod trestem, že bude jako bezectný vypovězen z vojska {exercito} a nikdy už nebude smět brát žold Jeho Veličenstva. A kapitán, který by ho bez takového povolení přijal, ať je zbaven setniny; neboť z toho, že se tak nedělalo, vznikla mezi vojáky neposlušnost a mezi kapitány spory, rozbroje a zabíjení.
+- typ: odstavec
+  de: |-
+    Que ningun Soldado salga à hazer noche fuera del exercito, o lugar donde estuuiere su vandera, sin lleuar en scrito licentia de su Capitan, en la qual se diga donde va, y los dias que ha destar ausente, so pena si fuere auentajado, de perder la ventaja, y si de paga senzilla, el sueldo de vn mes o mas, y en las mesmas penas incurran los que no boluieron dentro del tiempo en las licencias señalado, sino traxeren bastantes testimonios de justos impedimentos, porque es cierto que algunos piden licencia viciosamente por escusar trabajo, y andarse, como dizen, passando mes, a costa de otros, y otros inconuenientes, demas que por falta de quien sirua, trauajan los que quedan siruiendo.
+  cs: |-
+    Žádný voják ať nechodí nocovat mimo vojsko nebo mimo místo, kde je jeho prapor {vandera}, aniž by měl písemné povolení svého kapitána, v němž bude uvedeno, kam jde a kolik dní má být nepřítomen. Pod trestem: má-li příplatek, ztratí ho, a má-li prostý žold,[^2] přijde o žold za jeden měsíc nebo více. Týmž trestům ať propadnou ti, kdo se nevrátí v době stanovené v povolení, nepřinesou-li dostatečné svědectví o oprávněných překážkách. Je totiž jisté, že někteří žádají o povolení nepoctivě, aby se vyhnuli práci a mohli se, jak se říká, „protloukat do výplaty“[^3] na cizí útraty, a že z toho vznikají i jiné nepříležitosti; mimo to pro nedostatek těch, kdo by sloužili, musejí se namáhat ti, kdo zůstali ve službě.
+- typ: odstavec
+  de: |-
+    Que ningun Soldado juegue las armas, ni sobre ellas, so pena por la primera vez de perder el sueldo de vn mes, y por la segunda ser desterrado por infame.
+  cs: |-
+    Žádný voják ať neprohrává ve hře své zbraně ani o ně nehraje, pod trestem napoprvé ztráty měsíčního žoldu a napodruhé vypovězení jako bezectného.[^4]
+- typ: odstavec
+  de: |-
+    Otrosi que ningun Soldado juegue sobre la ropa de vestir, ni sobre la palabra, so pena de no ser pagado el que ganare, y de ser el que perdiere, puesto en prision precisa o voluntaria.
+  cs: |-
+    Dále: žádný voják ať nehraje o šaty ani na čestné slovo, pod trestem, že ten, kdo vyhraje, nedostane zaplaceno, a ten, kdo prohraje, bude dán do vězení na určitou dobu nebo podle uvážení.
+- typ: odstavec
+  de: |-
+    De mas que la ropa sobre que jugare, y lo que sobre la palabra
+  cs: |-
+    Kromě toho šaty, o které hrál, a co na slovo
+poznamky:
+- n: 1
+  text: |-
+    V tisku „mu de compañia“ – patrně tisková chyba za „mude de compañia“ (změní setninu).
+- n: 2
+  text: |-
+    „Auentajado“ – voják, který k základnímu žoldu pobírá příplatek (ventaja); „paga senzilla“ (sueldo senzillo) – prostý, základní žold bez příplatku.
+- n: 3
+  text: |-
+    „Andarse … passando mes“ – doslova „chodit a nechávat uběhnout měsíc“: zahálet a žít z cizího až do příští výplaty.
+- n: 4
+  text: |-
+    „Desterrado por infame“ – vypovězen z vojska jako bezectný, tj. propuštěn s hanbou a bez možnosti znovu sloužit.
