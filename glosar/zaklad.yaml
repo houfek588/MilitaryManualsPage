@@ -5325,3 +5325,18 @@ hesla:
   kategorie: zbrane
   hledat: ['\btětiv\w*']
   pozn: 'Bowstring – tětiva luku nebo kuše.'
+- id: sikovatel-bitvy
+  cs: šikovatel bitvy
+  kategorie: velitele
+  hledat: ['\bšikovatel\w* bitv\w*']
+  pozn: 'Sergent de bataille – důstojník, který podle rozkazu velitele šikuje šiky (bataillony) celého vojska; u Chantereaua mu jsou podřízeni šikovatelé rot.'
+- id: snek
+  cs: šnek (šik)
+  kategorie: jednotky
+  hledat: ['\bšne[kč]\w*']
+  pozn: 'Limasson – šik stočený do spirály (u Chantereaua 1200 mužů v 240 řadách po pěti), kreslený jako ukázka obratnosti v šikování.'
+- id: kontrolor
+  cs: kontrolor
+  kategorie: zold
+  hledat: ['\bkontrolor\w*']
+  pozn: 'Contrerolleur – úředník, který při přehlídce kontroluje stavy rot a výplatu žoldu.'

@@ -1,0 +1,45 @@
+id: 011r
+list: '11'
+strana: recto
+sken: 27
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    besoing soit faire Alarme, faictes sonner le tabourin, prenez vostre enseigne gectez vous en campaigne. S'il y a artillerie tirez vous au pres, ou es autres lieux qui vous auront esté ordonnez.
+  cs: |-
+    bude třeba vyhlásit poplach, dejte bubeníkovi {tabourin} bubnovat, vezměte svůj prapor {enseigne} a vyrazte do pole. Je-li tam dělostřelectvo {artillerie}, postavte se k němu, nebo na jiná místa, která vám budou určena.
+- typ: odstavec
+  de: |-
+    SI estes ordonnez pour vng assault, regardez si pourrez entrer en la bresche sans eschelle, tant myeulx pour vous, si non ne debuez reculler ou estriuer, mais monterez amont, et serez suiuy des Souldards qui auront vouloir de bien faire. Et considerez que le plus fort est de monter amont la muraille, et monstrer vostre enseigne. Car par ce osterez le coeur aux ennemys, et le donnerez aux vostres.
+  cs: |-
+    Jste-li určeni k útoku {assault}, hleďte, zda budete moci vniknout do průlomu {bresche} bez žebříku; tím lépe pro vás. Pokud ne, nemáte ustupovat ani se zdráhat, ale vystoupíte nahoru a budou vás následovat vojáci, kteří budou mít vůli dobře si počínat. A uvažte, že nejtěžší je vystoupit nahoru na hradbu a ukázat svůj prapor. Tím totiž vezmete nepřátelům odvahu a dodáte ji svým.
+- typ: odstavec
+  de: |-
+    S'IL vient le iour d'une bataille, marcherez en l'ordre que par le Sergent de bataille aurez esté ordonné. Et n'obliez a porter vostre enseigne hault afin qu'elle soit veue par voz ennemys, car si la tenez courbe et abatue semblera que soyez demy combatu.
+  cs: |-
+    Přijde-li den bitvy, potáhnete v pořadí, které vám určí šikovatel bitvy {Sergent de bataille}. A nezapomeňte nést svůj prapor vysoko, aby jej nepřátelé viděli; budete-li jej totiž držet skloněný a svěšený, bude se zdát, že jste napůl poraženi.
+- typ: odstavec
+  de: |-
+    SI estes ordonné pour la garde de nuyct ou de iour, tenez les compaignons prez de vostre enseigne, afin que si la necessite venoit vous et eulx la deffendez car si elle estoit perdue vostre Capitaine et vous en auriez blasme et deshonneur.
+  cs: |-
+    Jste-li určeni k noční nebo denní stráži, držte druhy u svého praporu, abyste jej v případě nouze vy i oni ubránili. Kdyby byl totiž ztracen, měli byste z toho váš hejtman {Capitaine} i vy hanu a potupu.
+- typ: odstavec
+  de: |-
+    IL fault que seruiez de voyle aux Souldards, et que souuent auec vous les menez boyre, car comme ilz dient, Suyure tousiours l'enseigne c'est la guyse, parquoy fault que le portenseigne tienne maison aux Souldards et porte ouuerte. S'il y a quelque discord les deuez appoincter: car bons Souldardz se retirent a leurs enseignes.
+  cs: |-
+    Musíte být vojákům plachtou[^1] a často je brát s sebou na pití, neboť jak říkají: „Vždycky za praporem – tak se to dělá.“[^2] Proto musí praporečník {portenseigne} držet pro vojáky dům otevřený. Vznikne-li nějaký svár, máte je usmířit, neboť dobří vojáci se utíkají ke svým praporům.
+- typ: odstavec
+  de: |-
+    NE gectez vostre enseigne aux champs sans le commandement du coronnal, ou de vostre Capitaine. Et si auez commandement
+  cs: |-
+    Nevynášejte svůj prapor do pole bez rozkazu plukovníka nebo svého hejtmana. A máte-li rozkaz
+poznamky:
+- n: 1
+  text: |-
+    „Seruiez de voyle aux Souldards“ – doslova „sloužili vojákům za plachtu (voile)“, tj. byli tím, co je pohání a vede; méně pravděpodobně „za závoj“ (ochranu). Obrazný výraz je nejistý.
+- n: 2
+  text: |-
+    „Suyure tousiours l'enseigne c'est la guyse“ – zřejmě vojenské přísloví („guyse“ = způsob, obyčej). Autor je obrací i na hospodu: kam jde praporečník, tam jdou i vojáci.

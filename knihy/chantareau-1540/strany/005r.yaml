@@ -1,0 +1,36 @@
+id: 005r
+list: '5'
+strana: recto
+sken: 15
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    picquiers et les fendre, et au mylieu y gecter vostre enseigne auec les halebardiers, puis y renger voz picquiers et harquebusiers comme auez faict au deuant. Prez de vostre enseigne debuez auoir deux tabourins et vng phifre; des tabourins l'ung battra tousiours se soulageant l'ung l'aultre, aussi apres les troys premiers rengs de fronc y doibt auoir deux tabourins qui sonneront aussi du long du chemin, et s'il y a deux phifres en la compagnye la en doibt estre l'ung. Quant la bande arriuera pres du logis fault que tous les tabourins et phifres sonnent ensemble.
+  cs: |-
+    pikenýry {picquiers} a rozpůlit je, doprostřed mezi ně umístit svůj prapor {enseigne} s halapartníky {halebardiers} a potom za nimi seřadit své pikenýry a arkebuzíry {harquebusiers} tak, jak jste to udělal vpředu.[^1] U svého praporu musíte mít dva bubeníky {tabourins} a jednoho pištce {phifre}; z bubeníků bude vždy jeden bubnovat a budou se navzájem střídat. Také za třemi prvními řadami {rengs} čela {fronc} mají být dva bubeníci, kteří budou rovněž bubnovat po celé cestě; a jsou-li v rotě {compagnye} dva pištci, má tam být jeden z nich. Když se rota {bande} přiblíží k ubytování, je třeba, aby všichni bubeníci a pištci hráli společně.
+- typ: odstavec
+  de: |-
+    VOVS Capitaine debuez cognoistre voz officiers, et voz appoinctez comme gentilz hommes qui pour mourir ne vouldroyent recepuoir vne honte, tenez les pres de vous afin qu'ilz se gectent les premiers en bataille. Et gardez vous bien de donner appoinctement a homme qui ne le merite, lequel si ne cognoissez aultrement au moins le pourrez iuger estre tel par ces raisons.
+  cs: |-
+    Vy, hejtmane {Capitaine}, musíte znát své úředníky {officiers} a své dvojžoldnéře[^2] jako šlechtice, kteří by raději zemřeli, než by utrpěli hanbu; držte je u sebe, aby se v bitvě vrhli do boje první. A dobře se varujte dávat přídavek k žoldu člověku, který si ho nezaslouží. Neznáte-li ho jinak, můžete aspoň podle těchto znaků posoudit, zda takový je.
+- typ: odstavec
+  de: |-
+    PRemierement les vertuz et honneurs que verrez en luy. S'il ayme son honneur se mettra en esquipage tel que bons Souldards ont acoustumé, c'est d'acoustremens pour la guerre, chausses, pourpoinct, collet, et bonnet honnestes, bon corselet, l'espee, la dague, la picque, harquebuse, ou halebarde, acompagné d'ung cabasset ou mourrion. Ne les trauaillez tant comme feriez pouures Souldards, mais supportez les, et recepurez d'eulx grand seruice. A eulx pourrez permettre qu'ilz ayent seruiteurs ou paiges menantz leurs cheuaulx deuant le bataillon, afin que quant ilz auront faict a pied vng mille ou deux pour seruir aux aultres d'exemple, pour les soulager montent sur leurs cheuaulx, et lors bailleront leur picque et cabasset a leurs pages lesquelz feront marcher deuant le bataillon. Et apres que iceulx appoinctez seront a cheual doyuent aller quelque foys le long des rangs de bout en bout pour veoir si aucungs se getteront point
+  cs: |-
+    Za prvé podle ctností a cti, které na něm uvidíte. Jestliže mu záleží na jeho cti, opatří se takovou výstrojí, jakou mívají dobří vojáci, totiž válečným oděvem: slušnými nohavicemi, kabátcem, koletem a čepicí,[^3] dobrou půlzbrojí {corselet}, mečem, dýkou {dague}, píkou {picque}, arkebuzou {harquebuse} nebo halapartnou {halebarde}, k tomu kabasetem {cabasset} nebo morionem.[^4] Nezatěžujte je tolik jako prosté chudé vojáky, ale buďte k nim shovívavý, a dostane se vám od nich velké služby. Můžete jim dovolit, aby měli sluhy nebo pážata, kteří povedou jejich koně před šikem {bataillon}; až pak ujdou pěšky míli nebo dvě, aby byli ostatním příkladem, mohou si ulevit a nasednout na koně, píku a kabaset odevzdají svým pážatům a ta nechají jít před šikem. A když budou tito dvojžoldnéři na koních, mají občas projet podél řad {rangs} od jednoho konce ke druhému, aby viděli, zda někteří nevybočují
+poznamky:
+- n: 1
+  text: |-
+    Pochodový sled roty: vpředu tři řady pikenýrů, za nimi polovina arkebuzírů, pak zbytek pikenýrů rozdělený na dvě poloviny, mezi nimiž jde prapor s halapartníky, a za ním opět pikenýři a arkebuzíři „jako vpředu“ – tj. zrcadlově souměrný sled s praporem uprostřed.
+- n: 2
+  text: |-
+    „Appoinctez“ (appointés) – vojáci s vyšším žoldem (appoinctement = přídavek k obyčejnému žoldu), často šlechtici a zkušení veteráni s lepší výzbrojí; překládáno „dvojžoldnéři“ (srov. německé Doppelsöldner). Podle textu směli mít na pochodu koně a pážata.
+- n: 3
+  text: |-
+    „Chausses, pourpoinct, collet, et bonnet“ – nohavice (spojené punčochové kalhoty), kabátec (pourpoint, prošívaný kabátec pod zbroj), kolet (collet, krátká, obvykle kožená kazajka bez rukávů nošená přes kabátec) a čepice (baret).
+- n: 4
+  text: |-
+    Kabaset (cabasset) – lehká otevřená přilba s nízkou kuželovitou kalotou a úzkou střechou; morion (mourrion) – otevřená přilba s hřebenem a okřídlenou střechou. Oba typy nosila pěchota.

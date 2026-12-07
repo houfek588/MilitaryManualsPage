@@ -1,0 +1,39 @@
+id: 012r
+list: '12'
+strana: recto
+sken: 29
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    et en ce cas deuez prendre exemple au sergent de bataille, tenez vous pres de luy, et luy aydez et soulagez.
+  cs: |-
+    A v tom máte brát příklad ze šikovatele bitvy {sergent de bataille}: držte se u něho, pomáhejte mu a ulehčujte mu.
+- typ: odstavec
+  de: |-
+    SI estes a asseoir vng guet ne differez a prendre la peyne de le visiter souuent: changer les centenelles et les garder de l'endormye, et cognoissez ceulx qui pourront myeulx vacquer a cest affaire, non pas comme ceulx qui pour se vanger d'ung pouure compaignon le menent aux escoutes au lieu le plus dangereux de toutes celles qui auront este assises ce iour la, dont en auriez fascherie sachant qu'il n'est assez expert pour donner aduertissement des ennemys.
+  cs: |-
+    Máte-li rozestavit stráž {guet}, neváhejte se namáhat a často ji obcházet: střídat hlídky {centenelles} a chránit je před usnutím. A znejte ty, kdo se budou této službě moci nejlépe věnovat – nečiňte jako ti, kdo se chtějí pomstít nějakému chudákovi, a proto ho zavedou na naslouchací hlídku {escoutes} na nejnebezpečnější místo ze všech, které byly toho dne rozestaveny. Z toho byste měli nesnáze, protože víte, že není dost zkušený, aby dal zprávu o nepřátelích.
+- typ: odstavec
+  de: |-
+    SI estes en camp, ou estably en ville par garnison faictes venir viures a vostre enseigne, sachez le priz Et si les viures sont courtz soit en ville ou campaigne, retirez vous aux generaulx commissaires a ce deputez et vous en faictes bailler de sorte que vostre Capitaine, ou lieutenant, ou enseigne, ou vous, n'ayez reproche. Et faictes mener les viures en leurs logis, afin qu'ilz les departent egallement par chambrées. Et pour myeulx ayez en vng rolle tous les chefz de chambre: et les Souldards de la chambrée, et ne distribuez lesdictz viures par escadre, parce que auiourd'huy plusieurs sont mys en tel estat qui ne scauent que c'est, et communement font trop petite part aux Souldards dont en viennent plusieurs clameurs aux Capitaines. Parce en ce cas suyuez la vielle coustume, et ne inuentez rien de nouueau.
+  cs: |-
+    Jste-li v ležení {camp} nebo usazeni ve městě jako posádka {garnison}, dávejte svému praporu {enseigne} přivážet potraviny a znejte jejich cenu. A je-li potravin nedostatek, ať ve městě, nebo v poli, obraťte se na generální komisaře {commissaires}, kteří jsou k tomu ustanoveni, a dejte si je vydat tak, aby váš hejtman {Capitaine}, poručík {lieutenant}, praporečník ani vy nemuseli snášet výčitky. A dávejte potraviny dovážet do jejich ubytování {logis}, aby si je rozdělili rovným dílem po světnicích {chambrées}. A aby to šlo lépe, mějte v soupisu všechny velitele světnic i vojáky každé světnice. Nerozdělujte však zmíněné potraviny po družstvech,[^1] protože se dnes do tohoto postavení dostává mnoho lidí, kteří nevědí, co to je, a obvykle dávají vojákům příliš malý díl, z čehož k hejtmanům přichází mnoho stížností. Proto se v tom držte starého obyčeje a nevymýšlejte nic nového.
+- typ: nadpis
+  uroven: 2
+  de: AVX CAPS D'ESQVADRES.
+  cs: Velitelům družstev
+- typ: odstavec
+  de: |-
+    LE bon Capitaine doibt regarder a donner dignitez de sa bende et apoinctemens a ceulx qui le meritent Et parce que l'on trouue plusieurs qui meritent honneur, l'on ha trouué plusieurs sortes de dignitez
+  cs: |-
+    Dobrý hejtman má dbát na to, aby hodnosti ve své rotě {bende} a přídavky k žoldu[^2] dával těm, kdo si to zaslouží. A protože se najde mnoho takových, kdo si zaslouží poctu, vymyslelo se více druhů hodností
+poznamky:
+- n: 1
+  text: |-
+    „Par escadre“ – tj. ne prostřednictvím velitelů družstev (caps d'esquadre), kteří by příděly zkracovali, ale přímo velitelům světnic (chefz de chambre) podle soupisu.
+- n: 2
+  text: |-
+    „Apoinctemens“ – přídavky k žoldu pro zasloužilé vojáky (dvojžoldnéře), viz [[009r|fol. 9 r]].

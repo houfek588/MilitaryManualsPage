@@ -1,0 +1,23 @@
+id: 013v
+list: '13'
+strana: verso
+sken: 32
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Declaration de la premiere figure.
+  cs: Výklad prvního obrazce
+- typ: odstavec
+  de: |-
+    C'EST La forme d'ung limasson, auquel douze cens hommes sont compris marchans en nombre de cinq en poincte, marchent troys rengs de picquiers armez, suyuiz de soixante rengs d'arquebusiers, suyuiz de cinq rengs de picquiers armez, apres lesquelz marchent cinquante six rengs de picquiers, suyuiz de neuf rengs d'allebardiers. Puis marchent troys enseignes en apres neuf rengs d'allebardiers, apres cinquante cinq rengs de picquiers, cinq rengs armez, trente cinq rengs d'arquebusiers, troys rengs de picquiers armez.
+  cs: |-
+    To je podoba šneka {limasson},[^1] v němž je obsaženo 1200 mužů, kteří táhnou po pěti v čele. [Napřed] táhnou 3 řady {rengs} obrněných pikenýrů {picquiers}, za nimi 60 řad arkebuzírů {arquebusiers}, za nimi 5 řad obrněných pikenýrů; po nich táhne 56 řad pikenýrů a za nimi 9 řad halapartníků {allebardiers}. Potom táhnou 3 prapory {enseignes}, poté 9 řad halapartníků, dále 55 řad pikenýrů, 5 řad obrněných, 35 řad arkebuzírů a 3 řady obrněných pikenýrů.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Text stojí ve velké ozdobné kartuši (perokresba s rozvilinami a akantovými listy, nahoře rám s nadpisem). Obrazec, k němuž patří, je na protější straně [[014r|fol. 14 r]] („Limasson de douze cent hommes“).
+- n: 2
+  text: |-
+    Kontrola počtu: 3 + 60 + 5 + 56 + 9 + 9 + 55 + 5 + 35 + 3 = 240 řad po 5 mužích = 1200, jak uvádí text (3 prapory navíc). Podle zbraní: obrnění pikenýři 11 řad (55 mužů), obrnění 5 řad (25), arkebuzíři 95 řad (475), pikenýři 111 řad (555), halapartníci 18 řad (90).

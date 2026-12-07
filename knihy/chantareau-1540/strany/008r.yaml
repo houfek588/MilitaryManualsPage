@@ -1,0 +1,52 @@
+id: 008r
+list: '8'
+strana: recto
+sken: 21
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ont de gens en ordonnance, demeurent long temps a dresser leur bataillon, dont en sourdent grandz criz et murmures.
+  cs: |-
+    mají lidí v sestavě,[^1] stavějí svůj šik {bataillon} dlouho, z čehož vzniká velký křik a reptání.
+- typ: odstavec
+  de: |-
+    MAINTENANT pour leur donner entendre l'ordre qu'ilz y doyuent tenir ie vous monstreray par figure et pourtraict les bataillons commencant de cent hommes, et finissant a dix mille. Et vous supplie messieurs que si y trouuez quelque faulte supportez mon ignorance. Ce que i'ay faict m'a esté pour passe temps et pour allegeance de mon mal, duquel i'estoys iour et nuyct tourmenté.
+  cs: |-
+    Nyní, abych jim dal porozumět řádu, který při tom mají zachovávat, ukážu vám obrazem a kresbou šiky počínaje 100 muži a konče 10 000. A prosím vás, pánové,[^2] najdete-li v tom nějakou chybu, promiňte mou nevědomost. Co jsem udělal, sloužilo mi k ukrácení času a k úlevě v mé nemoci, jíž jsem byl dnem i nocí trýzněn.[^3]
+- typ: odstavec
+  de: |-
+    SI estes aduerty de quelque entreprise de voz ennemys ou y puissiez auoir honneur auec nombre de voz gens, pensez tousiours que voz ennemys soyent les plus fortz, et vous le plus foible. Lors si voyez que le sort de la guerre vous puisse ayder, leur dresserez vne embuscade en lieu oportun pour descouurir voz ennemys. Et si voyez que soyez assez fort pour les soubstenir faictes vostre charge en bonne ordonnance, et ne vous descouurez iusques a ce que leur puissiez nuyre, et si estes contrainctz abandonner la place soyez aduerty de vostre retraicte, et pource fauldra faire vng fort dessus l'aesle de vostre retraicte pour vous soubstenir au besoing, et vous retirez a petit pas sans se rompre, et raporter honte de voz ennemys.
+  cs: |-
+    Dozvíte-li se o nějakém podniku svých nepřátel, při němž byste mohli s částí svých lidí získat čest, myslete vždy, že vaši nepřátelé jsou silnější a vy slabší. Uvidíte-li pak, že vám válečné štěstí může pomoci, nastražíte jim na vhodném místě zálohu, abyste nepřátele odhalili. A uvidíte-li, že jste dost silní, abyste jim odolali, veďte svůj útok v dobrém pořádku a neodkrývejte se, dokud jim nemůžete uškodit. Budete-li nuceni opustit místo, pamatujte na svůj ústup: proto bude třeba zřídit na křídle {aesle} vašeho ústupu silný bod,[^4] který vás v nouzi podrží, a ustupovat pomalým krokem, aniž byste se rozvrátili a odnesli si od nepřátel hanbu.[^5]
+- typ: odstavec
+  de: |-
+    S'IL vous fault aprocher de villes ou chasteaulx dressez voz escarmouches et les conduysez de sorte qu'il soit memoire de vous perpetuelle.
+  cs: |-
+    Musíte-li se přiblížit k městům nebo hradům, veďte své šarvátky {escarmouches} a řiďte je tak, aby po vás zůstala věčná památka.
+- typ: odstavec
+  de: |-
+    SI l'assault se doibt donner a Villes ou Chasteaulx faictes marcher diligemment vostre enseigne, et si possible est pour vostre honneur et le sien entrez les premiers dedans afin qu'on voye vostre enseigne, pource regardez a donner voz enseignes a ceulx qui les meritent, et
+  cs: |-
+    Má-li se podniknout útok {assault} na města nebo hrady, nechte rychle postupovat svůj prapor {enseigne}, a je-li to možné, vstupte pro svou i jeho čest dovnitř jako první, aby byl váš prapor vidět. Proto hleďte dávat své prapory těm, kdo si je zaslouží,[^6] a
+poznamky:
+- n: 1
+  text: |-
+    „Gens en ordonnance“ – lidé seřazení, připravení k šikování; nejde o ordonanční (stálé) roty. Věta navazuje na předchozí stranu: šikovatelé bitvy, kteří nevědí, kolik mužů mají, nedovedou rychle spočítat čelo a bok šiku.
+- n: 2
+  text: |-
+    „Messieurs“ – autor se tu neobrací ke králi (jinde „Sire“), ale ke čtenářům z řad hejtmanů a velitelů, jimž jsou určena naučení v této části rukopisu.
+- n: 3
+  text: |-
+    Narážka na autorovo zranění ve službě v Piemontu (Turín), o němž mluví věnování; rukopis vznikl jako práce v rekonvalescenci.
+- n: 4
+  text: |-
+    „Vng fort“ – doslova „silné [místo / oddíl]“: může jít o opěrný bod (zatarasené stanoviště) i o silný oddíl, který kryje ústup.
+- n: 5
+  text: |-
+    „Sans se rompre, et raporter honte de voz ennemys“ – zápor „sans“ se zřejmě vztahuje i na druhou část; doslova „a odnést hanbu od nepřátel“.
+- n: 6
+  text: |-
+    Tj. jmenovat praporečníky jen ze statečných mužů; „enseigne“ zde znamená prapor i toho, kdo ho nese.

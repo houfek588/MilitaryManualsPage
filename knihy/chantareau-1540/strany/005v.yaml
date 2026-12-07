@@ -1,0 +1,51 @@
+id: 005v
+list: '5'
+strana: verso
+sken: 16
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    hors de l'estour et rompront leurs ordonnances.
+  cs: |-
+    z houfu[^1] a neporušují pořádek.
+- typ: odstavec
+  de: |-
+    VOVS Capitaine debuez marcher au premier front et vostre Lieutenant a la queue pour garder si affaire vient tant d'une part que d'autre il puisse estre soubstenu. Les appoinctez a l'aller et au venir donneront tousiours aduertissementz aux chefz. Les sergens de bande se tiendront tousiours sur les aesles auec halebardes en leurs mains, et s'ilz trouuent quelques mangeurs de raisins hors de leur rang a coups de hante les rameneront.
+  cs: |-
+    Vy, hejtmane {Capitaine}, máte pochodovat v prvním čele {front} a váš poručík {Lieutenant} na konci, aby [sled] mohl být podepřen, kdyby došlo ke střetu z té či oné strany. Dvojžoldnéři budou jezdit sem a tam a stále podávat zprávy velitelům. Šikovatelé rot {sergens de bande} se budou stále držet na křídlech {aesles} s halapartnami {halebardes} v rukou, a najdou-li mimo řadu {rang} nějaké jedlíky hroznů,[^2] zaženou je zpět ranami ratištěm.
+- typ: odstavec
+  de: |-
+    AV desloger debuez donner ordre au bagaige, et mettre quelque homme raisonnable pour le conduyre, et sur tout que a la fille ilz ne se ingerent a passer deuant, mais si craignez les ennemys debuez mettre grosse puissance et forte derriere icelluy bagaige pour leur seruir d'escorse.
+  cs: |-
+    Při odchodu musíte učinit opatření pro zavazadla {bagaige} a ustanovit nějakého rozumného muže, aby je vedl; a především [dbát], aby se v zástupu {fille} nedrali dopředu. Obáváte-li se však nepřátel, musíte za tato zavazadla postavit početný a silný oddíl, aby jim sloužil za doprovod.
+- typ: odstavec
+  de: |-
+    QVANT serez arriuez debuez auoir voz mareschaulx des logis et fourriers en vng lieu par vous ordonné auec leurs etiquetes prestes pour distribuer. Et si c'est en lieu par ou l'on passe en bataille, faictes bailler l'etiquete a chascun chef de chambre sans les mettre hors d'ordonnance, leur faisant entendre qu'ilz ne souffrent faire violence a leurs hostes ou hostesses par ceulx de sa chambrée et qu'ilz en respondront.
+  cs: |-
+    Až dorazíte, musíte mít své kvartýrmistry a furýry {fourriers} na místě, které jste určil, s jejich ubytovacími lístky[^3] připravenými k rozdělení. A je-li to místo, kterým se prochází v bitevním pořádku, dejte lístek každému veliteli světnice {chef de chambre}, aniž byste je vyvedl ze šiku; a dejte jim na srozuměnou, aby nedopustili, aby lidé z jejich světnice činili násilí jejich hostitelům nebo hostitelkám, a že za to budou odpovídat.
+- typ: odstavec
+  de: |-
+    PVIS donnez ordre es viures de sorte que puissiez contanter voz Souldards: et les commissaires ordonnez par le roy ne se plaignent de voz Soldars, i'entendz quant au pris des viures.
+  cs: |-
+    Potom opatřete proviant tak, abyste mohl své vojáky uspokojit a aby si komisaři {commissaires} ustanovení králem na vaše vojáky nestěžovali – míním co do cen potravin.[^4]
+- typ: odstavec
+  de: |-
+    SI vous seiournez vng ou deux iours debuez gecter voz gens en campaigne pour les acoustumer aux armes et faict de la guerre: comme faisant tirer les harquebusiers, et marcher les picquiers en ordonnance: leur faisant faire bataillons et limassons, leur monstrant les ruses et practiques
+  cs: |-
+    Zdržíte-li se den nebo dva, musíte vyvést svůj lid do pole, abyste ho přivykl zbraním a válečnému řemeslu: například dát arkebuzírům {harquebusiers} střílet a pikenýrům {picquiers} pochodovat v pořádku, nechat je tvořit šiky {bataillons} a šneky {limassons} a ukazovat jim lsti a postupy
+poznamky:
+- n: 1
+  text: |-
+    „Estour“ – staré francouzské slovo pro bitvu, boj, šarvátku; zde zřejmě pro sevřený útvar, z něhož by vojáci neměli vybíhat.
+- n: 2
+  text: |-
+    „Mangeurs de raisins“ – „jedlíci hroznů“, tj. opozdilci, kteří na pochodu odbíhají z řad do vinic a sadů. Šikovatelé je zaháněli zpět ratištěm (hante) halapartny.
+- n: 3
+  text: |-
+    „Etiquete“ – lístek (billet), na který kvartýrmistr a furýři zapsali, v kterém domě má být světnice (chambrée) ubytována; rozdával se velitelům světnic.
+- n: 4
+  text: |-
+    Slovo „Soldars“ je v rukopise dopsáno nad řádek se znaménkem vložení. Sloveso „ne se plaignent“ v rukopise závisí ještě na „de sorte que“ (aby si nestěžovali).

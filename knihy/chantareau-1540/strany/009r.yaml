@@ -1,0 +1,53 @@
+id: 009r
+list: '9'
+strana: recto
+sken: 23
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    officiers et ceulx qui ont les apoinctemens. Conseillez vous auec vostre Capitaine, donnez ordre a ce que aurez a faire, de sorte que vostre honneur n'y soit surpris. Cy dessus vous ay escript au prochain tiltre ce que auez a faire, afin que vostre Capitaine se puisse reposer sur vous.
+  cs: |-
+    úředníky {officiers} a ty, kdo mají přídavek k žoldu.[^1] Raďte se se svým hejtmanem {Capitaine} a zařiďte, co budete mít na práci, tak, aby vaše čest neutrpěla úhonu. Výše, v nejbližším oddílu,[^2] jsem vám napsal, co máte dělat, aby se na vás váš hejtman mohl spolehnout.
+- typ: nadpis
+  uroven: 2
+  de: AVX SERGENS DE BATAILLE.
+  cs: Šikovatelům bitvy
+- typ: odstavec
+  de: |-
+    VOVS qu'on appelle par honneur Sergens maiours ou aultrement Sergens de bataille, combien que soyez en grande dignite d'honneur, et que puissiez non seulement commander aux Souldards, mais aussi a tous lieutenantz du Roy et les faire renger en bataille et suyuantz voz ordonnances, touteffoys ne leur deuez commander, mais leur portant honneur et obeissance suyuant vostre estat les aduertir de ce qu'ilz auront a faire sans les irriter.
+  cs: |-
+    Vy, jimž se ke cti říká nejvyšší šikovatelé {Sergens maiours} neboli šikovatelé bitvy {Sergens de bataille},[^3] ačkoli jste ve vysoké a čestné hodnosti a můžete velet nejen vojákům, ale i všem královským místodržitelům[^4] a dávat je řadit k bitvě a řídit se vašimi nařízeními, přece jim nemáte rozkazovat. Máte jim spíše prokazovat čest a poslušnost, jak to přísluší vašemu postavení, a upozorňovat je na to, co budou mít dělat, aniž byste je popudili.
+- typ: odstavec
+  de: |-
+    IE vous escripz cy apres ce qui est necessaire faire en vostre estat, non pas pour vous instruire ou enseigner mais afin que amandez les faultes si aulcunes y a, et adioustez ce que verrez y deffaillir.
+  cs: |-
+    Píšu vám níže, co je nutné konat ve vašem úřadě, ne abych vás poučoval nebo učil, ale abyste opravili chyby, jsou-li tu nějaké, a doplnili, co v tom uvidíte chybět.
+- typ: odstavec
+  de: |-
+    PREMIEREMENT deuez cognoistre pour qui, et soubz qui estes creez. Si auez vng Coronnal quantes enseignes ha soubz sa charge, quel nombre de gens y a soubz enseigne, combien de Capitaines, combien d'enseignes chascun Capitaine, quel nombre de gens il ha, combien de Lieutenantz ordonnez.
+  cs: |-
+    Předně máte vědět, pro koho a pod kým jste ustanoveni. Máte-li plukovníka, [máte vědět,] kolik praporů {enseignes} má pod svým velením, kolik lidí je pod [každým] praporem, kolik je hejtmanů, kolik praporů má každý hejtman, kolik lidí má [každý z nich] a kolik je ustanoveno poručíků.
+- typ: odstavec
+  de: |-
+    APRES de tout ce ferez vng rolle, mais auant que le faire seroit bon veoir toutes voz enseignes et Souldards estenduz en campaigne pour scauoir a la verite le nombre tant de picquiers, hallebardiers, que harquebusiers, et en aduertir le Lieutenant du Roy ou vostre Coronnal a celle fin que par leur aduys vous dressiez voz gens par bataillon ou
+  cs: |-
+    Poté si o tom všem uděláte soupis.[^5] Než jej však uděláte, bylo by dobré prohlédnout si všechny své prapory a vojáky rozvinuté v poli, abyste doopravdy znali počet pikenýrů {picquiers}, halapartníků {hallebardiers} i arkebuzírů {harquebusiers}, a oznámit jej královskému generálnímu místodržiteli {Lieutenant du Roy} nebo svému plukovníkovi, abyste podle jejich rady sestavili své lidi do šiku {bataillon} nebo
+poznamky:
+- n: 1
+  text: |-
+    „Ceulx qui ont les apoinctemens“ – vojáci s vyšším žoldem (appointés, „appoinctez“), tj. zkušení a lépe placení muži, z nichž se brali poddůstojníci; v překladu „dvojžoldnéři“ (viz [[011v|fol. 11 v]]).
+- n: 2
+  text: |-
+    „Au prochain tiltre“ – v nejbližším (předchozím) oddílu, tj. v naučení hejtmanům; poručík má znát, co bylo napsáno jim.
+- n: 3
+  text: |-
+    Autor ztotožňuje šikovatele bitvy (sergent de bataille) s nejvyšším šikovatelem (sergent maiour).
+- n: 4
+  text: |-
+    „Lieutenantz du Roy“ – královští místodržitelé, tj. velitelé vojska zastupující krále (srov. generální místodržitel); šikovatel bitvy jim smí dávat pokyny, ale jen se zachováním úcty.
+- n: 5
+  text: |-
+    „Rolle“ – jmenný či početní soupis vojska, podle něhož šikovatel počítá čelo a bok šiku.

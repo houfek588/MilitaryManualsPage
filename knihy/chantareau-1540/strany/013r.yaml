@@ -1,0 +1,46 @@
+id: 013r
+list: '13'
+strana: recto
+sken: 31
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    au lieu que vous sera commandé, ainsi pourrez monter en honneur et plus hault degre de bataille.
+  cs: |-
+    na místo, které vám bude rozkázáno. Tak budete moci stoupat ve cti a k vyššímu stupni [hodností] bitvy.[^1]
+- typ: odstavec
+  de: |-
+    OR MAINTENANT pour vous declarer les figures qui s'ensuyuent, au commancement trouuerez vng limasson, qui est le vray commancement des bataillons qui s'ensuyuent. Et entendez que aussi bien peult on faire figures par lettres que par hommes pourtraictz comme voyez en mes figures, esquelles tel signe ◇◇◇ signifie gens armez, les ppp signifient picquiers les aaa hallebardiers et les ooo harquebusiers, et les AAA enseignes.
+  cs: |-
+    Nyní tedy, abych vám vyložil obrazce, které následují: na začátku najdete šneka {limasson},[^2] který je pravým začátkem šiků {bataillons}, jež následují. A vězte, že obrazce lze dělat stejně dobře písmeny jako nakreslenými muži, jak vidíte v mých obrazcích. V nich takové znaménko ◇◇◇ značí obrněné muže,[^3] ppp značí pikenýry {picquiers}, aaa halapartníky {hallebardiers}, ooo arkebuzíry {harquebusiers} a AAA prapory {enseignes}.
+- typ: odstavec
+  de: |-
+    DAVANTAIGE fault noter que si auez gens armez en habondance, vous en deuez armer le deuant et la queue, et les flans aussi s'il est possible comme verrez en ces pourtraictz.
+  cs: |-
+    Dále je třeba si povšimnout, že máte-li obrněných mužů dostatek, máte jimi obložit předek a konec, a je-li to možné, i boky {flans}, jak uvidíte na těchto kresbách.
+- typ: odstavec
+  de: |-
+    ET afin que mieulx entendez lesdictes figures sachez que les halebardiers ne sont compris au nombre des picquiers, et ie veulx seulement icy reduyre le nombre de picquiers que l'on doibt redure pour bataillons commencant de cent picquiers, et poursuyuant iusques au nombre de dix mille.
+  cs: |-
+    A abyste uvedeným obrazcům lépe rozuměli, vězte, že halapartníci nejsou započteni do počtu pikenýrů. Chci zde totiž převést [do obrazců] jen počet pikenýrů, který se má sestavit do šiků, počínaje 100 pikenýry a konče počtem 10 000.[^4]
+- typ: odstavec
+  de: |-
+    I'AY aussi adiouste aulcunes formes des harquebusiers par bataillons, ou esquadres: et l'ordre qu'ilz doiuent marcher, et comme l'on doibt armer bataillons, auec certaines formes d'embuscades, esquelles l'on pourra prendre exemple.
+  cs: |-
+    Připojil jsem také několik sestav arkebuzírů po šicích neboli družstvech {esquadres}, pořádek, v jakém mají táhnout, a jak se mají šiky obkládat [střelci], spolu s několika podobami záloh, z nichž si lze vzít příklad.
+poznamky:
+- n: 1
+  text: |-
+    Tj. k vyšším hodnostem v šiku až po šikovatele bitvy (sergent de bataille), srov. [[011v|fol. 11 v]].
+- n: 2
+  text: |-
+    Obrazec šneka je na [[014r|fol. 14 r]], výklad k němu na předchozí straně (fol. 13 v).
+- n: 3
+  text: |-
+    „Gens armez“ – obrnění, tj. pikenýři v půlzbroji (corselet), kteří stojí v čele, na konci a na bocích šiku. Znaménko je v rukopisu kosočtvereček ◇, odlišný od kroužku (o) pro arkebuzíry. Legenda platí pro všechny obrazce rukopisu: ◇ = obrnění, p = pikenýři, a = halapartníci, o = arkebuzíři, A = prapor.
+- n: 4
+  text: |-
+    „Reduyre … redure“ – písař zapsal totéž sloveso jednou „reduyre“, podruhé „redure“; v `de` ponecháno.

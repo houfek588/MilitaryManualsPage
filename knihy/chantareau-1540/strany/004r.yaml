@@ -1,0 +1,47 @@
+id: 004r
+list: '4'
+strana: recto
+sken: 13
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    son Lieutenant general ne vous auront en gueres bonne extime: et serez contrainct bailler congé par escript a telz coquins qui soubz l'ombre de vostre congé font des maulx infiniz. Parquoy ne retirez en voz bendes gens qui ne soyent pour demener la guerre et se monstrer telz qu'il fault a Souldards et vrays hommes de guerre.
+  cs: |-
+    jeho generální místodržitel {Lieutenant general} si vás nebudou příliš vážit. A budete nucen dávat písemné propustky[^1] takovým darebákům, kteří pak pod záštitou vaší propustky páchají nesčetná zla. Proto nepřijímejte do svých rot {bendes} lidi, kteří nejsou způsobilí válčit a ukázat se takovými, jací mají být vojáci a opravdoví válečníci.
+- typ: odstavec
+  de: |-
+    OVLTRE ce fault que cognoissiez les Officiers de voz bandes et examinez s'ilz sont telz que fault, s'ilz meritent telz honneurs, tel tiltre, s'ilz pourront en vostre absence conduyre et gouuerner les gens dont auez la charge, afin que par eulx ne receuez aucun deshonneur ou blasme.
+  cs: |-
+    Kromě toho je třeba, abyste znal úředníky {Officiers} svých rot a zkoumal, zda jsou takoví, jací mají být, zda si zaslouží takové pocty a takový titul a zda budou moci ve vaší nepřítomnosti vést a spravovat lid, který máte na starosti, abyste skrze ně neutrpěl žádnou hanbu ani pohanu.
+- typ: odstavec
+  de: |-
+    VOZ gens leuez debuez conduyre diligemment au lieu ou la monstre est establye, pourchasser monstre et argent, et n'en recepuoir qui ne soient dignes d'estre admys: et au vouloir et prieres d'aultruy ne cassez les bons pour y mettre des ignorantz. Et n'obliez a porter honneur aux Commissaires, Contreroleurs, et Tresoriers, et ne permettez que tort ou nuysance leur soit faicte par voz Souldards, commbin qu'ilz leur en puissent faire beaucop.
+  cs: |-
+    Naverbovaný lid musíte pilně dovést na místo, kde je stanovena přehlídka {monstre}, zasadit se o přehlídku a o peníze[^2] a nepřijímat nikoho, kdo není hoden být přijat. Na přání a prosby jiných nepropouštějte dobré, abyste na jejich místo dosadil nevědomé. A nezapomínejte prokazovat čest komisařům {Commissaires}, kontrolorům {Contreroleurs}[^3] a pokladníkům {Tresoriers} a nedovolte, aby jim vaši vojáci činili křivdu nebo škodu, i když by jim mohli velmi uškodit.[^4]
+- typ: odstavec
+  de: |-
+    VOSTRE payement faict sachez le chemin que debuez tenir. Si viuez par estappes, sachez les lieux et places ou elles sont assises: Enuoyez deuant vostre Mareschal des logis auecques les Fourriers, Preuost des ammonitions, ou preuost des Bandes, pour preparer et marquer voz logis, donner ordre es ammonitions de sorte que n'en ayez reproche et que voz Souldards soyent contentz, et mettez peyne de garder bien l'ordonnance faicte sur le pris des viures.
+  cs: |-
+    Po výplatě se dozvězte, kudy máte táhnout. Živíte-li se po etapách,[^5] zjistěte místa a stanoviště, kde jsou zřízeny. Pošlete napřed svého kvartýrmistra {Mareschal des logis} s furýry {Fourriers} a s profousem {Preuost} pro proviant nebo profousem rot,[^6] aby připravili a označili vaše ubytování {logis} a obstarali proviant tak, aby vám nebylo co vyčítat a vaši vojáci byli spokojeni; a vynasnažte se dobře dodržovat nařízení vydané o cenách potravin.
+poznamky:
+- n: 1
+  text: |-
+    „Congé par escript“ – písemné propuštění (pas) propuštěného vojáka. Propuštění a odbyteční žoldnéři, kteří se s ním vraceli krajem, bývali postrachem venkova.
+- n: 2
+  text: |-
+    „Pourchasser monstre et argent“ – domáhat se (u komisařů), aby se konala přehlídka a vyplatily peníze: při přehlídce (monstre) komisař a kontrolor zapsali přítomné muže do rejstříku a podle něho se vyplácel žold. Odstavce na této straně začínají střídavě modrými a zlacenými iniciálami (O, V, V), první slovo kapitálou.
+- n: 3
+  text: |-
+    „Contreroleur“ (contrôleur des guerres) – královský kontrolor, který spolu s komisařem dohlížel na přehlídky a ověřoval počty mužů a výplatu žoldu; pokladník (tresorier) peníze vyplácel.
+- n: 4
+  text: |-
+    V rukopisu chybně „commbin“ místo „combien“ (ačkoli); v přepisu ponecháno.
+- n: 5
+  text: |-
+    „Viure par estappes“ – zásobovat se na pochodu z „etap“, tj. ze skladů potravin a píce zřízených předem na stanovených místech trasy, kde se vojákům vydával proviant za úředně stanovené ceny.
+- n: 6
+  text: |-
+    „Preuost des ammonitions“ – profous dohlížející na proviant (ammonitions, munitions de vivres) a jeho ceny; „preuost des Bandes“ – profous rot, který držel kázeň a soudil provinilce. Dole na stránce archová signatura „b“.

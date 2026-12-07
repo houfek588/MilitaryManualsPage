@@ -1,0 +1,19 @@
+id: 030v
+list: '30'
+strana: verso
+sken: 66
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    CE bataillon est de troys mille picquiers, accompaignez de six rengs de hallebardiers, qui marchent par troys ordres d'enseignes, faisans front de octente et quatre picquiers, faisans rengez trente et six. Reste vingt et quatre, lesquelz trouuerez sus les rengs des hallebardiers, qui font cinq cens quatorze hallebardiers, qui font en nombre compenant le tout du bataillon troys mille cinq cens quatorze.
+  cs: |-
+    Tento šik {bataillon}[^1] je ze 3000 pikenýrů {picquiers}, které doprovází šest řad {rengs} halapartníků {hallebardiers}; ti pochodují ve třech řadách praporů {enseignes}. Pikenýři mají čelo {front} o 84 mužích a tvoří 36 řad. Zbývá jich 24; ty naleznete na [krajích] řad halapartníků.[^2] Halapartníků je 514, takže celý šik čítá 3514 [mužů].[^3]
+poznamky:
+- n: 1
+  text: Výklad patří ke skládané tabuli na [[031r|fol. 31 r]] („Bataillon de troys mille picquiers“).
+- n: 2
+  text: 36 řad po 84 dává 3024, tedy o 24 více, než je 3000 – „zbývající“ 24 pikenýři tedy počet nedoplňují, ale převyšují. Počty v kresbě viz popis tabule na fol. 31 r.
+- n: 3
+  text: „Compenant“ – písař vynechal r (správně „comprenant“, včetně); v `de` ponecháno. Součet 3000 + 514 = 3514 platí.

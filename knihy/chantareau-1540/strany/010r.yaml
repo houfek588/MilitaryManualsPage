@@ -1,0 +1,32 @@
+id: 010r
+list: '10'
+strana: recto
+sken: 25
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    DRessez vostre bataillon san question ou noise. La noise vient quelque fois par vostre faulte quant voulez porter honneur tant aux petiz que aux grandz, Parquoy debuez preferer les princes et gros seigneurs. Et si en vng bataillon deuez separer les enseignes, deuez mener deuant la coronnalle, et si luy voulez donner compaignie, choisissez vng ou deux des plus gros seigneurs qui ayent enseigne a conduyre, aultrement leur donneriez mauluais contententement. Pourtant notez bien ce poinct, car i'en ay veu dresser maintes querelles, qui ont esté mal aysées a estaindre. Et s'il y a plusieurs gros seigneurs en la trouppe, vng iour mettrez vne enseigne, et l'autre iour l'autre, que chascun soit participant de l'honneur, ainsi d'eulx mesme prendront contentement.
+  cs: |-
+    Šikujte svůj šik {bataillon} bez sporů a hádek. Hádka někdy vzniká vaší vinou, když chcete prokazovat čest stejně malým jako velkým; proto máte dávat přednost knížatům a velkým pánům. A máte-li v jednom šiku rozdělit prapory {enseignes}, máte vpředu vést plukovnický [prapor],[^1] a chcete-li mu dát společnost, vyberte jednoho nebo dva z největších pánů, kteří mají ve velení prapor; jinak byste je urazili.[^2] Proto si tento bod dobře zapamatujte, neboť jsem viděl, jak z toho vzniklo mnoho sporů, které se těžko hasily. A je-li v oddíle více velkých pánů, postavíte [vpřed] jeden den jeden prapor a druhý den druhý, aby měl každý podíl na cti; tak budou sami spokojeni.
+- typ: odstavec
+  de: |-
+    SACHEZ du maistre du camp les auenues des ennemys, et les passages, pour scauoir ou deuez asseoir vostre guet et voz centenelles, regardez vostre rolle, et faictes a scauoir d'heure au Capitaines qui seront ordonnez a faire la garde ce iour la. Sachez si auez ennemys en barbe, si deuez renforcir vostre guet, il vous le fault asseoir d'heure, et prendre le mot du guet du Lieutenant du Roy ou Coronnal, et ne le declarer a homme viuant d'autant que aymerez vostre vie, si ce n'est aux Capitaines qui sont par vous ordonnez a faire ceste garde. A la mynuict renouuellez vostre garde, monstrez leur les auenues comme aurez faict aux premiers pour asseoir les centenelles: et auant que changer ceste garde, allez au Lieutenant ou coronnal prendre mot nouueau lequel declararez aux Capitaines.
+  cs: |-
+    Zjistěte od mistra ležení {maistre du camp} přístupy nepřátel a průchody, abyste věděli, kam máte rozestavit svou stráž {guet} a své hlídky {centenelles}. Podívejte se do svého soupisu a včas oznamte hejtmanům {Capitaines}, kteří budou toho dne určeni ke stráži. Zjistěte, máte-li nepřítele přímo před sebou[^3] a zda máte posílit stráž; tu musíte rozestavit včas, převzít heslo {mot du guet} od královského generálního místodržitele {Lieutenant du Roy} nebo plukovníka a neprozradit je živé duši, je-li vám život milý, leda hejtmanům, které jste k té stráži určili. O půlnoci obnovte stráž a ukažte [novým] přístupy, jako jste to udělali prvním, aby rozestavili hlídky. A dříve než stráž vyměníte, dojděte si k místodržiteli nebo plukovníkovi pro nové heslo a oznamte je hejtmanům.
+- typ: odstavec
+  de: |-
+    AV matin deuez estre informez si l'armee ou le camp doibt partir, si auez petites ou grandes esplanades pour scauoir en quelle ordonnance de bataille rengerez voz souldards. Et afin que plus soubdainement puissiez dresser vostre bataillon ie vous ay voulu reduyre par figures
+  cs: |-
+    Ráno se máte informovat, zda má vojsko neboli ležení {camp} vytáhnout a zda budete mít [k dispozici] malá, nebo velká otevřená prostranství, abyste věděli, v jakém bojovém pořádku seřadíte své vojáky. A abyste mohli svůj šik postavit rychleji, chtěl jsem vám převést do obrazců
+poznamky:
+- n: 1
+  text: |-
+    „La coronnalle“ – [enseigne] coronnelle, plukovnický prapor (prapor plukovníkovy vlastní roty), který měl při pochodu i v šiku čestné místo vpředu.
+- n: 2
+  text: |-
+    V originále „mauluais contententement“ – písař slovo zdvojil (contentement); doslova „dali byste jim špatné uspokojení“, tj. urazili byste je.
+- n: 3
+  text: |-
+    „Ennemys en barbe“ – doslova „nepřítele u brady“, tj. v bezprostřední blízkosti, tváří v tvář.

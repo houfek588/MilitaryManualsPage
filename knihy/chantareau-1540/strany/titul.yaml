@@ -1,0 +1,26 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 7
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Le miroir des Armes militaires, et instruction de gens de pied.
+  cs: Zrcadlo vojenských zbraní a poučení o pěchotě {gens de pied}.[^1]
+- typ: odstavec
+  de: |-
+    Faict et compose par Iaques Chantareau Officier Domesticque de tres excellent et Magnanyme Prince Monseigneur le Daulphin, et de tres excellentes Dames mes Dames la Daulphine et Marguerite fille du Roy
+  cs: |-
+    Vytvořil a sepsal Jacques Chantereau, dvorský služebník[^2] přeznamenitého a velkomyslného knížete, pana dauphina, a přeznamenitých dam, paní dauphiny a Markéty, dcery královy.[^3]
+poznamky:
+- n: 1
+  text: |-
+    „Zrcadlo“ (miroir, lat. speculum) je běžný středověký a renesanční titul příručky, která čtenáři předvádí vzorový obraz věci. „Armes militaires“ zde znamená vojenství, válečné řemeslo vůbec, nejen samotné zbraně. Titul je psán zlatohnědým inkoustem jako obrazec zužující se dolů (tzv. „cul-de-lampe“). Vpravo nahoře pozdější foliace „1“ a starší knihovní signatury „Colbert 2687“ a „Regius 7112.3.3“ (rukopis přešel ze sbírky Jean-Baptista Colberta do Královské knihovny, dnes BnF, Français 650); nepřepisují se.
+- n: 2
+  text: |-
+    „Officier domesticque“ – člen dvorského personálu (domácnosti, maison) dauphina, tj. ten, kdo zastával nějaký dvorský úřad nebo službu; přesná funkce autora není uvedena. Jméno je na titulu psáno „Iaques Chantareau“, ve věnování na fol. 2 r „Iacques Chantereau“; v překladu ustálená podoba Jacques Chantereau.
+- n: 3
+  text: |-
+    Pan dauphin je Jindřich (1519–1559), druhorozený syn Františka I., dauphinem po smrti staršího bratra Františka v srpnu 1536, od roku 1547 král Jindřich II. Paní dauphina je jeho choť Kateřina Medicejská (1519–1589). Markéta Francouzská (1523–1574), nejmladší dcera Františka I., od roku 1550 vévodkyně z Berry, od roku 1559 manželka savojského vévody Emanuela Filiberta. Titulatura tedy rukopis klade mezi srpen 1536 a březen 1547 (smrt Františka I.).

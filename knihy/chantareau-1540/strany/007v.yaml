@@ -1,0 +1,41 @@
+id: 007v
+list: '7'
+strana: verso
+sken: 20
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    leurs rangs: car plusieurs s'en trouue qui craignent gaster leurs houseaux, dont grant mal peult ensuyuir.
+  cs: |-
+    své řady {rangs}; najdou se totiž mnozí, kteří se bojí, že si zničí holínky,[^1] a z toho může vzejít velké zlo.
+- typ: odstavec
+  de: |-
+    ET debuez faire marcher voz viures en telle ordonnance que si estiez assailly par les ennemys aulcun bagaige ne vous puisse nuyre et puissiez sans faillir venir en droicte ordonnance au combat, parquoy sera bon faire marcher diligemment voz viures et les mettre en meilleure seurete que pourrez et que ceulx qui vous y auront enuoye soyent contentz.
+  cs: |-
+    A svůj proviant musíte nechat táhnout v takovém pořádku, aby vám, kdybyste byl napaden nepřáteli, nemohla překážet žádná zavazadla {bagaige} a abyste mohl bezpečně přijít do boje řádně seřazen. Proto bude dobré dopravovat proviant rychle, uložit ho co nejbezpečněji a [dbát], aby ti, kdo vás pro něj poslali, byli spokojeni.
+- typ: odstavec
+  de: |-
+    VOVS ne debuez souffrir aller courir quelqueung des vostres sans conge car il en peult venir plusieurs grandz dangiers, comme s'il venoit vng affaire vous penseriez auoir des gens et n'en auriez point pres de vous. Aussi par plusieurs qui se ingerent a faire courses non licites les viures sont aulcuneffoys cours tant au camp que es garnisons, a cause que les marchantz et viuandiers sont souuenteffoys par eulx destroussez. Et si aulcun en y a qui vous demande congé d'y aller, le debuez examiner s'il est homme pour conduyre ceulx qu'il veult mener auec luy, et s'il est homme pour bien les ramener, car beaucoup de gens se cuydent aulcuneffoys ingerer a mener les gens a la guerre qui n'y scauent et entendent rien, parquoy en aduient plusieurs inconuenientz. Et si aulcuns veullent faire au contraire vous les debuez faire punir, et si vne foys en faictes iustice l'on ne trouuera pas tant de coureurs de vaches comme l'on faict.
+  cs: |-
+    Nesmíte dovolit, aby se někdo z vašich lidí vydal bez dovolení na výpad,[^2] neboť z toho může vzejít mnoho velkých nebezpečí: kdyby například došlo k nějaké srážce, myslel byste, že máte lidi, a neměl byste u sebe nikoho. Také kvůli mnohým, kteří se pouštějí do nedovolených výpadů, bývá někdy proviantu nedostatek jak v ležení {camp}, tak v posádkách {garnisons}, protože od nich bývají kupci a markytáni {viuandiers} často oloupeni. A je-li někdo, kdo vás žádá o dovolení vyrazit, musíte zkoumat, zda je to muž, který dokáže vést ty, které chce vzít s sebou, a zda je dokáže také dobře přivést zpět. Mnoho lidí si totiž někdy troufá vodit lidi do války, ačkoli tomu nic nerozumějí a nevyznají se v tom, a z toho vzniká mnoho nehod. Budou-li někteří jednat proti tomu, musíte je dát potrestat; a vykonáte-li jednou spravedlnost, nenajde se tolik honců krav jako dosud.[^3]
+- typ: odstavec
+  de: |-
+    IL fault que cognoissez le nombre de gens de guerre qu'auez a la verite tant picquiers hallebardiers, que harquebusiers, afin qui puissiez dire quel nombre fault eslire de front et de flanc, pour faire en vng instant vostre bataillon, qui est grand honneur a vng Capitaine, et peu de gens au iourdhuy le scauent mettre en effect. Plusieurs sergens de bataille qui ont la charge de ce faire, par faulte de scauoir combien ilz
+  cs: |-
+    Je třeba, abyste znal skutečný počet válečníků, které máte, jak pikenýrů {picquiers} a halapartníků {hallebardiers}, tak arkebuzírů {harquebusiers}, abyste mohl říci, kolik mužů je třeba vybrat do čela {front} a kolik do boku {flanc},[^4] abyste v okamžiku postavil svůj šik {bataillon}. To je pro hejtmana {Capitaine} velká čest a málokdo to dnes dovede uskutečnit. Mnozí šikovatelé bitvy {sergens de bataille}, kteří to mají na starosti, protože nevědí, kolik
+poznamky:
+- n: 1
+  text: |-
+    „Houseaux“ – vysoké holínky či kamaše z kůže; vojáci se při brodění vyhýbali vodě a vybočovali z řad.
+- n: 2
+  text: |-
+    „Aller courir“, „faire courses“ – vyrazit na loupežný výpad, „kořistnou jízdu“ po okolí. Odstavce této strany začínají střídavě zlacenými a modrými iniciálami.
+- n: 3
+  text: |-
+    „Coureurs de vaches“ – „honci krav“, posměšně o vojácích, kteří na vlastní pěst odhánějí venkovanům dobytek.
+- n: 4
+  text: |-
+    Tj. kolik mužů postavit do řady (šířka čela) a kolik řad za sebou (hloubka, „bok“ šiku). „Afin qui puissiez“ – v rukopise místo „afin que puissiez“.

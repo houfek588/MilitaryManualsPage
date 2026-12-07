@@ -1,0 +1,73 @@
+id: chantareau-1540
+nazev: Zrcadlo vojenských zbraní a poučení o pěchotě
+nazev_orig: Le miroir des armes militaires et instruction des gens de pied
+podtitul: 'Le miroir des Armes militaires, et instruction de gens de pied. Faict et composé par Iaques Chantareau Officier Domestique de tres excellent et Magnanyme Prince Monseigneur le Daulphin, et de tres excellentes Dames mes Dames la Daulphine et Marguerite fille du Roy.'
+autor: Jacques Chantereau
+autor_razeni: 'Chantereau, Jacques'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 'činný kolem 1540, francouzský voják, „officier domestique“ dauphina Jindřicha; sloužil v Piemontu (Turín)'
+vydani: 'rukopis, kolem 1540 (věnovací exemplář pro Františka I.)'
+rok: 1540
+katalog: 'Paříž, Bibliothèque nationale de France, Département des Manuscrits, Français 650 (dříve Colbert 2687, Regius 7112.3.3)'
+rozsah: '41 listů papíru, 2°, se skládanými tabulemi šiků (fol. 31–40); perokresby, ozdobné rámy a iniciály'
+jazyk: fr          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje FRANCOUZSKÝ text a tvary
+jazyk_orig: střední francouzština (rukopis, humanistická kurzíva)
+popis: >-
+  Věnovací rukopis pro krále Františka I. Autor, zraněný ve službě v Turíně, předkládá „zrcadlo“ pěšího vojska:
+  úvahy o kázni a zbraních pěšáků a hlavně řadu kreslených bataillonů (šiků) pikenýrů, halapartníků
+  a arkebuzírů různé velikosti a tvaru – čtvercové, podlouhlé, trojúhelné, „hadí“ – s výpočtem mužů v řadách,
+  každý s krátkým výkladem v ozdobném rámu.
+prekladatel: Přepis z digitalizace (paleograficky, bez OCR) a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Rukopis má pozdější foliaci 1–41 v pravém horním rohu rect. Gallica zobrazuje i desky a předsádky (f1–f7).
+  Titulní list je fol. 1 r (f7), dedikační kresba fol. 1 v (f8); list N r = f 2N + 5 (fol. 2 r – 30 v). Listy
+  31–40 jsou skládané tabule; Gallica každý snímá čtyřikrát (složený a rozložený líc, složený a rozložený rub).
+  V edici je líc podle rozloženého snímku (fol. 31 r = f68, … fol. 40 r = f104; list N r = f 4N − 56) a rub podle
+  složeného snímku (list N v = f 4N − 55); ostatní dva snímky se vynechávají. Fol. 41 r (had z vojáků) = f107;
+  41 v a zadní předsádky jsou prázdné.
+zdroj_textu: 'Francouzský text je přepsán podle digitalizace Gallica (BnF, Français 650, ark:/12148/btv1b10509400n); OCR rukopisu neexistuje;'
+
+sken:
+  instituce: Bibliothèque nationale de France (Gallica)
+  kratce: Gallica
+  portal: gallica.bnf.fr
+  paticka: 'Sken: Source gallica.bnf.fr / Bibliothèque nationale de France'
+  signatura: 'BnF, Français 650'
+  id: btv1b10509400n
+  url_dilo: https://gallica.bnf.fr/ark:/12148/btv1b10509400n
+  url_strana: https://gallica.bnf.fr/ark:/12148/btv1b10509400n/f{sken}.item
+  url_obrazek: https://gallica.bnf.fr/iiif/ark:/12148/btv1b10509400n/f{sken}/full/{sirka},/0/default.jpg
+  licence: 'Rukopis 1540 (volné dílo); digitalizace © BnF – nekomerční užití volné s uvedením „Source gallica.bnf.fr / BnF“'
+  poznamka: 'Sken = číslo zobrazení v Gallice (f1 = přední deska). List N r = f 2N + 5 (fol. 1–30), skládané listy 31–40: N r = f 4N − 56 (rozloženo), N v = f 4N − 55; fol. 41 r = f107.'
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je FRANCOUZSKY (rukopis kolem 1540). Pole `de` obsahuje francouzský text. OCR neexistuje –
+  text přepisuj paleograficky ze snímku. Písmo je čitelná humanistická kurzíva, nadpisy kapitálou. Zachovej pravopis
+  rukopisu (u/v a i/j podle rukopisu: ieunesse, vtile, auoir; faict, souldars, &; velká písmena podle rukopisu),
+  akcenty nedoplňuj (jen apostrof podle smyslu: m'a, qu'il, d'oysiuete), zkratky rozepiš (vlnovka nad samohláskou
+  → n/m: itentiō → intention, grādes → grandes; vře / vre se zkratkou → vostre, nře → nostre; q̃ → que; p̃ → par/pre
+  podle smyslu), tečky rukopisu ve větě převeď na interpunkci podle smyslu jen tam, kde rozdělují věty; jinak
+  čárky. Pozdější foliaci, knihovní signatury a razítko „Bibliotheca regia“ nepřepisuj (zmiň v poznámce titulu).
+
+  STRUKTURA: titul fol. 1 r, dedikační kresba fol. 1 v (autor klečí před králem pod stanem, salamandr, erb),
+  věnování „Au tresillustre et treschrestien Roy des Francoys premier de ce nom …“ od fol. 2 r, souvislý text
+  o pěším vojsku a kázni (asi do fol. 13), pak strany s ozdobnými rámy (kartuše) s krátkými výklady a kresbami
+  bataillonů (šiků), skládané tabule velkých šiků fol. 31–40 a „had“ z vojáků fol. 41 r. Úroveň 1 = titul,
+  věnování, případné hlavní oddíly; úroveň 2 = nadpisy v kartuších nad obrazci („Bataillon de troys cent
+  picquiers …“). Jiné nadpisy NEVYMÝŠLEJ.
+
+  OBRAZCE: kresby šiků (písmena p = picquiers, a = arquebusiers, h = hallebardiers, o = …, podle legendy textu;
+  slova FRONC, HELLE, FLANC u stran) jako blok `obrazek` s výřezem ze snímku (`obrazky/obrazec-<sken>.jpg`,
+  šířka nejvýš 1600 px) a s českým popisem: tvar, počty řad a mužů v řadě, rozmístění zbraní, nápisy s překladem.
+  Písmena v obrazcích nepřepisuj do textu. Nápis v kartuši nad obrazcem = `nadpis` úrovně 2, výklad v rámu =
+  `odstavec`. Ozdobné rámy samotné jen zmiň v popisu, nevyřezávej zvlášť. Dedikační kresbu (fol. 1 v) vyřízni
+  celou (`obrazky/kresba-8.jpg`).
+
+  TERMINOLOGIE (výchozí; glosář glosar/jazyky/fr.yaml, jako u Du Bellaye 1553): capitaine = hejtman, colonnel =
+  plukovník, lieutenant = poručík, enseigne = prapor / praporečník, sergent = šikovatel, capporal = kaprál,
+  bande = rota, bataillon = šik (bataillon), bataille = bitva / hlavní voj, picquiers = pikenýři, arquebusiers =
+  arkebuzíři, hallebardiers = halapartníci, corselet = půlzbroj, rang = řada, fronc / front = čelo, helle / aile =
+  křídlo, flanc = bok, camp = ležení, gens de pied = pěchota (pěší), gens de cheual = jízda, legion = legie,
+  souldars = vojáci, solde = žold, Monseigneur le Daulphin = pan dauphin (Jindřich), Roy = král (František I.).

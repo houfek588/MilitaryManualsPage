@@ -1,0 +1,35 @@
+id: 006r
+list: '6'
+strana: recto
+sken: 17
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de la guerre, affin qu'ilz puissent faire leur debuoir en Bataille, Embuscade, et escarmouche par temps cler ou brun, et que l'honneur vous en demeure.
+  cs: |-
+    války, aby mohli konat svou povinnost v bitvě, v záloze i v šarvátce {escarmouche}, za jasna i za šera, a aby vám z toho zůstala čest.
+- typ: odstavec
+  de: |-
+    S'IL y a Lieutenant du roy au lieu ou serez logé, luy ferez la court, et receurez de luy les commandementz pour les mettre a execution, et l'aduertirez de tout ce que scaurez de gouuernement des ennemys, ou autre chose de ce qui concerne a la guerre, afin qu'il cognoisse vostre affection.
+  cs: |-
+    Je-li v místě, kde budete ubytován, generální místodržitel {Lieutenant du roy},[^1] budete mu prokazovat úctu, přijímat od něho rozkazy, abyste je uvedl ve skutek, a podávat mu zprávy o všem, co se dozvíte o počínání nepřátel nebo o čemkoli jiném, co se týká války, aby poznal vaši oddanost.
+- typ: odstavec
+  de: |-
+    EN l'absence du Lieutenant du Roy vng Coronnel de gens de pied y pourra estre, auquel honneur et obeissance debuez porter. Et comme maintenez pres de vous les gens de vostre bende qu'auez apoinctez, ainsi vous tiendra il pres de luy. Et apres que aurez donne ordre a voz logis, et aux viures, allez soubdainement vers luy pour scauoir et entendre s'il y a nouuelle des ennemys, et a quel fin ilz tendent: et si besoing est qu'on face guet. S'il n'y a sergent de bataille ordonné, vous fault informer du coronnal si besoing est faire la garde. Laquelle si besoing est de faire, visiterez le lieu et la place pour asseoir vostre corps du guet et choisirez la plus propice pour les auenues, et au chemin qui plus tire vers voz ennemys. Regardez d'asseoir voz centenelles en lieu seur qu'ilz puissent tost aduertir vostre guet s'ilz voyent ou descouurent voz ennemys, ou quelques gens estans a heure indeue en campaigne: lesquelz par les auenues pourroyent surprendre le guet sans eulx, dont s'ensuyuroit desordre qui seroit tourné a vostre deshonneur.
+  cs: |-
+    V nepřítomnosti generálního místodržitele tam může být plukovník {Coronnel} pěchoty {gens de pied}, jemuž musíte prokazovat čest a poslušnost. A tak jako vy držíte u sebe lidi své roty {bende}, jimž jste přiznal vyšší žold, tak bude on držet u sebe vás. A když zařídíte své ubytování a proviant, jděte hned k němu, abyste zvěděl a vyrozuměl, zda jsou zprávy o nepřátelích a k čemu směřují a zda je třeba držet stráž {guet}. Není-li ustanoven šikovatel bitvy {sergent de bataille}, musíte se u plukovníka informovat, je-li třeba držet stráž. Je-li ji třeba držet, prohlédněte místo a prostranství, kde postavíte svou hlavní stráž {corps du guet},[^2] a vyberte to nejvhodnější vzhledem k přístupům a k cestě, která nejvíc vede k nepřátelům. Hleďte postavit své hlídky {centenelles} na bezpečné místo, odkud mohou vaši stráž rychle varovat, uvidí-li nebo objeví-li nepřátele či nějaké lidi, kteří jsou v nepatřičnou hodinu v poli; ti by jinak mohli přístupy přepadnout stráž, kdyby hlídek nebylo, a z toho by vznikl zmatek, který by se obrátil k vaší hanbě.
+- typ: odstavec
+  de: |-
+    VOVS receurez le mot du guet du Coronnel, et le direz a vostre Lieutenant, et aux sergens de bande tant seullement, et non a autre: a cause qu'il vous fault souuent changer voz centenelles: et si par cautelle ou fortune elles estoyent prises, sachant le mot du guet, par crainte ou peur de la vie le pourroyent declarer aux ennemys, et sur ce mot facillement entreroyent en vostre garde.
+  cs: |-
+    Heslo {mot du guet} dostanete od plukovníka a sdělíte ho svému poručíkovi {Lieutenant} a šikovatelům rot {sergens de bande}, a jen jim, nikomu jinému, protože své hlídky musíte často střídat. Kdyby totiž byly lstí nebo nešťastnou náhodou zajaty, mohly by heslo, které znají, ze strachu nebo z obavy o život prozradit nepřátelům, a ti by na to heslo snadno vnikli do vaší stráže.
+poznamky:
+- n: 1
+  text: |-
+    „Lieutenant du roy“ – králův místodržitel, velitel zastupující krále v provincii nebo ve vojsku (např. v Piemontu); doslova „budete mu dělat dvůr“ (luy ferez la court), tj. dvořit se mu, prokazovat mu úctu. Odstavce této strany začínají střídavě zlacenými a modrými iniciálami.
+- n: 2
+  text: |-
+    „Corps du guet“ (corps de garde) – hlavní stráž, tj. strážní oddíl na hlavním stanovišti, od něhož se vysílají hlídky (centenelles, tj. sentinelles) na předsunutá místa.

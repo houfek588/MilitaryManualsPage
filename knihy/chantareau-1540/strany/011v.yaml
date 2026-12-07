@@ -1,0 +1,50 @@
+id: 011v
+list: '11'
+strana: verso
+sken: 28
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    du Coronnal en deuez aduertir vostre Capitaine. Mais si auez Alarme n'attendez commandement mais gectez vous en campaigne, et l'on cognoistra qu'estes digne de tel honneur.
+  cs: |-
+    od plukovníka, máte o tom zpravit svého hejtmana {Capitaine}. Nastane-li však poplach, nečekejte na rozkaz, ale vyrazte do pole a pozná se, že jste takové cti hodni.
+- typ: odstavec
+  de: |-
+    SI estes ordonné a garder vne ville, et qu'elle soit par fortune assiegée des ennemys, et qu'il y ayt bresche faicte, et que soyez ordonné pour defendre la bresche faictes veoir vostre enseigne le plus que pourrez a voz ennemys, et mettez vostre entendement a retirer les Souldards prez de vous pour deffendre la bresche, par ce soubstiendrez plus facillement l'assault et estonnerez voz ennemys.
+  cs: |-
+    Jste-li určeni k obraně města, je-li náhodou obleženo nepřáteli a udělán průlom {bresche} a jste-li určeni k obraně průlomu, ukazujte svůj prapor {enseigne} nepřátelům, co nejvíc budete moci, a hleďte shromáždit vojáky kolem sebe k obraně průlomu. Tím snáze odoláte útoku {assault} a nepřátele zastrašíte.
+- typ: nadpis
+  uroven: 2
+  de: AVX SERGENS DE BENDE.
+  cs: Šikovatelům rot
+- typ: odstavec
+  de: |-
+    VOVS sergens des bendes qui estes au lieu pour paruenir es grandes dignitez de batailles, entendez ce qui s'ensuyt, car ie scay que peu de gens sont mys en tel estat qui entendent ce qui leur conuient faire.
+  cs: |-
+    Vy šikovatelé rot, kteří jste na místě, odkud lze dospět k vysokým hodnostem [šikovatelů] bitvy,[^1] slyšte, co následuje. Vím totiž, že do takového postavení se dostává málo lidí, kteří by rozuměli tomu, co jim přísluší konat.
+- typ: odstavec
+  de: |-
+    PRemierement sachez ou est logé vostre Capitaine, vostre Lieutenant, et l'enseigne. Sachez le nombre de voz Caps d'esquadres qu'auez en vostre bende, cognoissez aussi les appoinctez afin que si auez quelque commandement du Capitaine, soit pour dresser escarmouche renger gens en bataille asseoir guet, les puissiez tost aduertir sachant leur demeure, car vous scauez qu'on faict souuent des entreprises ou il ne fault phifres ne tabourins.
+  cs: |-
+    Předně vězte, kde je ubytován váš hejtman, váš poručík {Lieutenant} a praporečník.[^2] Znejte počet svých velitelů družstev {Caps d'esquadres}, které máte ve své rotě {bende}, a znejte také dvojžoldnéře,[^3] abyste je, dostanete-li od hejtmana nějaký rozkaz – ať k zahájení šarvátky {escarmouche}, k sešikování lidí k bitvě, nebo k rozestavení stráže {guet} –, mohli rychle zpravit, protože víte, kde bydlí. Víte přece, že se často podnikají akce, při nichž nejsou zapotřebí pištci {phifres} ani bubeníci {tabourins}.[^4]
+- typ: odstavec
+  de: |-
+    SAchez au plus vray le nombre des Souldards qui doyuent marcher soubz vostre enseigne, afin que s'il aduient les puissiez renger en rengs et bataillons licites, et sachez si alarme vient en quel lieu les deuez renger tost et droict a la venue de voz ennemys. Et a celle fin vous ay reduict en figures des bataillons, afin que par eulx vous puissez plus facillement gouuerner.
+  cs: |-
+    Znejte co nejpřesněji počet vojáků, kteří mají táhnout pod vaším praporem, abyste je, bude-li třeba, mohli seřadit do řad {rengs} a do správných šiků {bataillons}. A vězte, kde je máte, nastane-li poplach, rychle a řádně seřadit při příchodu nepřátel. K tomu účelu jsem vám [to] převedl do obrazců šiků, abyste se jimi mohli snáze řídit.
+poznamky:
+- n: 1
+  text: |-
+    „Grandes dignitez de batailles“ – narážka na úřad šikovatele bitvy (sergent de bataille, viz [[009r|fol. 9 r]]): šikovatel roty byl jeho přirozeným předstupněm.
+- n: 2
+  text: |-
+    „L'enseigne“ zde znamená praporečníka (osobu), případně prapor uložený v jeho ubytování.
+- n: 3
+  text: |-
+    „Appoinctez“ (appointés) – vojáci s vyšším žoldem, srov. „apoinctemens“ na [[009r|fol. 9 r]]; šikovatel je potřebuje jako spolehlivé muže k vyřizování rozkazů.
+- n: 4
+  text: |-
+    Tj. noční přepady a jiné tajné akce, při nichž se lidé nesvolávají hudbou, ale potichu po ubytováních.

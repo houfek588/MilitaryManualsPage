@@ -1,0 +1,47 @@
+id: 008v
+list: '8'
+strana: verso
+sken: 22
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    non pas a ceulx qui ont la fiebure ou le mal du ventre quant l'affaire vient.
+  cs: |-
+    ne těm, kdo dostanou zimnici nebo bolení břicha, když přijde na věc.
+- typ: odstavec
+  de: |-
+    SI venez a la bataille vous debuez renger au premier reng, et combatre hardiment, et ne penser es choses de ce monde, et enhorter voz gens a faire leur deuoir, et finablement requerir dieu qu'il vous preserue ce iour de honte et deshonneur, et si vous mourez ce iour il luy plaise colloquer vostre ame au royaulme de paradis. Ainsi aurez loz eternel, et par cronicques ou escriptures serez mys au nombre des vaillantz cheualiers qui ont finy leur vie au lict d'honneur.
+  cs: |-
+    Dojde-li k bitvě, máte se postavit do první řady {reng} a bojovat statečně, nemyslet na věci tohoto světa, povzbuzovat své lidi, aby konali svou povinnost, a konečně prosit Boha, aby vás onoho dne uchránil hanby a potupy, a zemřete-li toho dne, aby se mu zalíbilo přijmout vaši duši do království nebeského. Tak dosáhnete věčné slávy a v kronikách či spisech budete zařazeni mezi udatné rytíře, kteří dokonali svůj život na loži cti.[^1]
+- typ: nadpis
+  uroven: 2
+  de: AVX LIEVTENANS.
+  cs: Poručíkům
+- typ: odstavec
+  de: |-
+    VOVS Lieutenans qui recepuez les honneurs et profitz au iourd'huy, le temps est que debuez plus scauoir et entendre au faict de la guerre que ceulx soubz qui estes mys, Car nous voyons donner les charges a grandz seigneurs yssuz de gens nobles et belliqueux lesquelz combien que ayent le coeur et vouloir plus que capable d'auoir telle charge, neantmoins pour leur ieunesse n'ont peu suyuir les armes, ne practiquer le temps pour en auoir plaine cognoissance. Parquoy debuez plus entendre et scauoir par experience pour myeulx les regir, conseiller, et conduyre es armes militaires.
+  cs: |-
+    Vy poručíci {Lieutenans}, kterým se dnes dostává poct a výnosů: doba žádá, abyste válečnému řemeslu rozuměli a znali je lépe než ti, pod něž jste postaveni. Vidíme totiž, že se velitelské úřady dávají velkým pánům z urozených a bojovných rodů. Ti sice mají srdce a vůle víc než dost, aby takový úřad zastávali, avšak pro své mládí nemohli sloužit ve zbrani ani se tomu věnovat dost dlouho, aby v tom měli plné poznání.[^2] Proto máte vy více rozumět a vědět ze zkušenosti, abyste je mohli lépe řídit, radit jim a vést je ve vojenském řemesle.[^3]
+- typ: odstavec
+  de: |-
+    PREMIEREMENT deuez entendre le vouloir et intention de vostre Capitaine, si le voyez courroussé amoderez sa colere car il fault que vous et luy soyez gratieux aux Souldards, touteffoys mettez poyne qu'ilz ne soyent iureurs ou blasphemateurs, principalement en vostre presence, de quoy leur debuez remonstrer, et s'ilz ne s'en chastient vsez sur eulx de puissance.
+  cs: |-
+    Předně máte poznat vůli a úmysl svého hejtmana {Capitaine}. Vidíte-li ho rozhněvaného, mírněte jeho hněv, neboť je třeba, abyste vy i on byli k vojákům vlídní. Přesto se snažte, aby neklnuli a nerouhali se, zvláště ve vaší přítomnosti; za to je máte kárat, a nenapraví-li se, užijte proti nim své moci.
+- typ: odstavec
+  de: |-
+    SACHEZ les noms de voz Souldards, et tenez pres de vous les
+  cs: |-
+    Znejte jména svých vojáků a držte při sobě
+poznamky:
+- n: 1
+  text: |-
+    „Au lict d'honneur“ – doslova „na loži cti“, tj. padli v boji.
+- n: 2
+  text: |-
+    „Ne practiquer le temps“ – doslova „ani provozovat [vojenství] po [dostatečnou] dobu“. Autor naráží na to, že roty a legie dostávají mladí šlechtici, zatímco skutečné velení leží na zkušených poručících.
+- n: 3
+  text: |-
+    „Es armes militaires“ – doslova „ve vojenských zbraních“, tj. ve vojenství; srov. název rukopisu Le miroir des armes militaires.

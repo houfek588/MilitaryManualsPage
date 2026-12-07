@@ -1,0 +1,41 @@
+id: 007r
+list: '7'
+strana: recto
+sken: 19
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    que s'il suruenoit vng affaire ilz ne pourroyent combatre ne fuyr. Parquoy ie diz que le petit pas est plus necessaire, que n'est se haster ou courir.
+  cs: |-
+    kdyby došlo k nějaké srážce, nemohli by ani bojovat, ani utéci. Proto říkám, že pomalý krok je potřebnější než spěch nebo běh.
+- typ: odstavec
+  de: |-
+    QVANT aurez rengez voz gens en ordonnance de bataille, comme verrez es figures, leur debuez faire tenir silence, en telle sorte que l'on puisse entre eulx ouyr vne soris marcher, car si les ennemys se veulent approcher en aurez meilleur aduertissement: Et au contraire, pourrez par eulx estre surpris, dont perdrez loz et recepurez blasme. Et quant marcherez a la file en campaigne donnez vous garde qu'ung tas de beueurs qui seront en voz rengs, ne se delectent, comme plusieursfoys auez veu, a brayre sornettes et chancons, dont i'ay veu fascheries aduenir aux capitaines.
+  cs: |-
+    Když seřadíte svůj lid do bitevního pořádku, jak uvidíte v obrazcích,[^1] musíte mu přikázat zachovávat ticho, a to tak, aby bylo mezi nimi slyšet i běžící myš; neboť budou-li se chtít nepřátelé přiblížit, dozvíte se to lépe. V opačném případě by vás mohli překvapit, čímž byste ztratil chválu a utržil pohanu. A když budete v poli pochodovat v zástupu {file}, střezte se, aby si tlupa pijanů, kteří budou ve vašich řadách {rengs}, neliboval – jak jste už mnohokrát viděl – v hulákání nesmyslů a písniček; viděl jsem, že z toho hejtmanům {capitaines} vzešly nepříjemnosti.
+- typ: odstavec
+  de: |-
+    ET pour plus augmenter les honneurs de la nation Francoyse, et voz tiltres, gardez les en bonne iustice, de sorte que l'on cognoisse que tenez les droictes voyes de vertuz. Et si par accident ilz commettent quelque crime, faictes assembler voz officiers et apoinctez, et tenez conseil sur le faict, afin que faciez iugement du delict: Et pour ce faire gectez aux champs vostre enseigne, et assemblez tous les compaignons de vostre bande, leur declairant l'affaire en general, et donnant a entendre que si d'eulx mesme iustice ne font, seront tous deshonnorez. Et que pour vng mutin pourroyent tous patir et estre cassez. Par ainsi ne differeront a faire iustice. Et sur ce debuez garder l'honneur de vostre bande, et que preuost des mareschaulx n'entreprenne sus voz gens, si ce n'est par commandement du Roy ou son Lieutenant, mais pour les contenter faictes passer les delinquans par les picques ou harquebuses. Ainsi le prince se contentera de vous, et vostre honneur sera grandement augmenté.
+  cs: |-
+    A abyste ještě více rozmnožil čest francouzského národa i své tituly, udržujte je [své lidi] v dobré spravedlnosti, aby se vědělo, že se držíte přímých cest ctnosti. Dopustí-li se náhodou nějakého zločinu, svolejte své úředníky {officiers} a dvojžoldnéře a konejte o věci radu, abyste o přečinu vynesl rozsudek. Za tím účelem dejte vynést do pole svůj prapor {enseigne}, shromážděte všechny druhy své roty {bande}, vyložte jim věc obecně a dejte jim na srozuměnou, že nevykonají-li spravedlnost sami, budou všichni zneuctěni a že pro jednoho buřiče by mohli všichni trpět a být propuštěni. Tak nebudou s výkonem spravedlnosti otálet. Přitom musíte střežit čest své roty a [dbát], aby si profous maršálků {preuost des mareschaulx}[^2] na vaše lidi nic nedovoloval, leda na rozkaz krále nebo jeho místodržitele; abyste je však uspokojil, dejte provinilce projít píkami nebo arkebuzami.[^3] Tak bude panovník s vámi spokojen a vaše čest se velice rozmnoží.
+- typ: odstavec
+  de: |-
+    S'IL vous fault passer ruysseaux ou riuieres, apres que aurez faict essayer le gué, vous entrerez dedans le premier pour donner exemple a voz gens. Et faictes tenir des gens sur les aestres afin qu'ilz ne rompent
+  cs: |-
+    Musíte-li přecházet potoky nebo řeky, dejte nejprve vyzkoušet brod a pak do něho vstupte jako první, abyste byl svému lidu příkladem. A dejte postavit lidi po stranách [brodu],[^4] aby neroztrhli
+poznamky:
+- n: 1
+  text: |-
+    Odkaz na kresby šiků (figures) v další části rukopisu. Odstavce této strany začínají střídavě modrými a zlacenými iniciálami.
+- n: 2
+  text: |-
+    „Preuost des mareschaulx“ (prévôt des maréchaux) – královský polní profous, soudce maršálů Francie, který stíhal provinilce ve vojsku a na venkově. Autor radí, aby hejtman zachoval soudní pravomoc roty a nedopustil, aby jeho lidi soudil cizí profous.
+- n: 3
+  text: |-
+    „Passer par les picques ou harquebuses“ – popravit vlastními zbraněmi roty: provinilec byl buď hnán uličkou pikenýrů a ubodán (srov. lancknechtské právo dlouhých pík), nebo zastřelen arkebuzíry. Šlo o rozsudek, který vynesla a vykonala sama rota.
+- n: 4
+  text: |-
+    „Sur les aestres“ – čtení je jisté, význam nejistý. Patrně ze starofrancouzského „estre / aistre“ (místo, okolí, okraj); smyslem jsou zřejmě muži postavení po stranách brodu nebo zástupu, kteří mají zabránit vojákům vybočovat z řad (viz pokračování na fol. 7 v). Možná jde o písařskou chybu za „aesles“ (křídla), jak autor jinde píše.

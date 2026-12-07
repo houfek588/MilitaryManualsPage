@@ -1,0 +1,49 @@
+id: 009v
+list: '9'
+strana: verso
+sken: 24
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    bataillons raisonnables selon les lieux et contrées ordonnées par eulx.
+  cs: |-
+    do přiměřených šiků {bataillons} podle míst a krajin, které určí.
+- typ: odstavec
+  de: |-
+    AV partir du logis aduertissez voz Capitaines s'ilz sont ordonnez a l'auantgarde, ou a la bataille ou a l'arriere garde. Si besoing est qu'il les faille departir, regardez bien a mypartir les bandes, non par faueur, mais selon la droicte et vraye ordonnance et vsance de la guerre.
+  cs: |-
+    Při odchodu z ubytování {logis} oznamte svým hejtmanům {Capitaines}, zda jsou určeni do předvoje {auantgarde}, do hlavního voje {bataille}, nebo do zadního voje {arriere garde}. Bude-li je třeba rozdělit, dbejte, abyste roty {bandes} rozdělili správně, ne podle přízně, ale podle řádného a pravého pořádku a obyčeje války.
+- typ: odstavec
+  de: |-
+    L'Ordonnance faicte a voz Capitaines aduertissez les du lieu ou leurs enseignes se doyuent arenger pour ordonner voz gens. Et surtout sachez au vray le nombre afin que voyez combien vous en fault gecter de fronc, par quel reng les debuez departir pour les gecter soubdain en bataille sans les desrenger; Et d'auantaige fault que cognoissez les plus apparentz et en garnir le deuant et la queue; afin que si estiez contrainct tourner visaige que la queue ne fut moins forte que la poincte, et que puissiez soubstenir voz ennemys.
+  cs: |-
+    Když jste dali rozkaz svým hejtmanům, oznamte jim místo, kde se mají jejich prapory {enseignes} seřadit, abyste mohli své lidi sešikovat. A především znejte přesně počet, abyste viděli, kolik jich musíte postavit do čela {fronc} a po kolika řadách {reng} je máte rozdělit, abyste je rychle uvedli do bojového šiku, aniž byste je rozřadili. Dále musíte znát nejpřednější muže[^1] a obsadit jimi předek i konec, aby v případě, že byste byli nuceni obrátit se čelem vzad, nebyl konec slabší než hrot,[^2] a abyste mohli nepřátelům odolat.
+- typ: odstavec
+  de: |-
+    DRessez voz harquebusiers en egale portion, selon les places et lieux qu'auez oportuns. Faictes les conduyre par hommes a ce cogneux et qui saichent faire faire leur charge en temps, et besoing est qu'ilz soyent soubstenuz par vostre bataillon afin que a la necessite ilz puissent recharger.
+  cs: |-
+    Rozestavte své arkebuzíry {harquebusiers} rovným dílem podle míst a stanovišť, která máte příhodná. Ať je vedou muži, kteří se v tom vyznají a dovedou je přimět, aby vypálili včas.[^3] A je třeba, aby je podporoval váš šik, aby v nouzi mohli znovu nabít.
+- typ: odstavec
+  de: |-
+    QVANT serez arriué au camp informez vous ou sera assize l'artillerie; si voz bandes sont ordonnées pour la garder. Et par ce que i'ay cogneu que auiourd'huy ne vous est baillé le gouuernement de l'artillerie comme la gelee: et que les estranges nations sont preferees a la nostre quant en ce point, ie ne m'y veulx arrester: mais vous veulx aduertir de choisir le lieu plus propice, si Alarme vient dans vostre camp, ou vous puissiez soubdainement renger, et mettre voz gens en ordonnance pour soubstenir les ennemys, et que leur puissiez dresser de vostre bataillon front et teste, et les receuoir a vostre honneur.
+  cs: |-
+    Až přijdete do ležení {camp}, zjistěte si, kde bude postaveno dělostřelectvo {artillerie} a zda jsou vaše roty určeny k jeho ochraně. Protože však vím, že se vám dnes dělostřelectvo nesvěřuje do správy „comme la gelee“[^4] a že se v tomto bodě dává přednost cizím národům před naším,[^5] nechci se u toho zdržovat. Chci vás však upozornit, abyste si vybrali nejvhodnější místo, kde byste se mohli, kdyby v ležení nastal poplach, rychle seřadit a postavit své lidi do pořádku, abyste odolali nepřátelům, mohli proti nim obrátit čelo a hlavu svého šiku a přivítat je se ctí.
+poznamky:
+- n: 1
+  text: |-
+    „Les plus apparentz“ – nejpřednější, nejváženější (nejlépe ozbrojení a nejzkušenější) muže; ti se stavěli do prvních a posledních řad šiku.
+- n: 2
+  text: |-
+    „Poincte“ zde znamená přední konec (hrot) pochodového šiku v protikladu k „queue“ (konec, ocas), nikoli roh šiku.
+- n: 3
+  text: |-
+    „Faire leur charge“ – vypálit (doslova „vykonat svůj útok“); v další větě „recharger“ = znovu nabít.
+- n: 4
+  text: |-
+    „Comme la gelee“ – čtení je ve snímku zřetelné, smysl nejasný; v překladu ponecháno v originále. Snad chyba písaře při opisu (zkomolené „comme il fault“, „comme l'auiez …“ ap.), nebo obrat, jehož smysl se nepodařilo určit.
+- n: 5
+  text: |-
+    Ochrana dělostřelectva v ležení se zřejmě svěřovala raději cizím pěším (Švýcarům, lancknechtům) než francouzským rotám; autor si na to stěžuje.

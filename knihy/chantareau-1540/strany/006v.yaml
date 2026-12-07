@@ -1,0 +1,42 @@
+id: 006v
+list: '6'
+strana: verso
+sken: 18
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    VOSTRE Lieutenant se doibt trouuer au chef de la plus grande auenue, et vous debuez estre a vostre enseigne attendant la venue des aduertissementz que vostredict Lieutenant ou voz centenelles vous pourront donner.
+  cs: |-
+    Váš poručík {Lieutenant} se má nacházet na začátku největšího přístupu a vy máte být u svého praporu {enseigne} a čekat na zprávy, které vám řečený poručík nebo vaše hlídky {centenelles} budou moci podat.
+- typ: odstavec
+  de: |-
+    VOZ sergens de bande se doyuent souuent promener changeant voz escoutes et vous aduertissantz de tout ce qu'ilz voyent ou entendent.
+  cs: |-
+    Vaši šikovatelé rot {sergens de bande} mají často obcházet, střídat vaše naslouchací hlídky {escoutes} a podávat vám zprávy o všem, co vidí nebo slyší.
+- typ: odstavec
+  de: |-
+    SI estes ordonne pour faire escorse a quelques viures, sachez la sorte que vous debuez gouuerner, si trouuerez voz ennemys prez ou loing, s'il y a lieu ou l'on vous puisse dresser embuscades, et sur tout, si possible est, ne deslogez d'ung logis que n'ayez bonne guyde cognoissant le pays, campaignes et passaiges. Et faictes tant par vostre practique que ayez espion bon et fidelle, qui vous donne aduertissement de voz ennemys: et a luy n'espargnez or ny argent: car c'est luy qui plus peult augmenter vostre honneur.
+  cs: |-
+    Jste-li určen k tomu, abyste doprovázel nějaký proviant, vězte, jak si máte počínat: [zjistěte,] zda najdete nepřátele blízko nebo daleko a zda je tam místo, kde by vám mohli nastražit zálohy. A především, je-li to možné, neodtahujte z žádného ubytování, dokud nemáte dobrého průvodce, který zná zemi, pole i průchody. A přičiňte se svou zkušeností, abyste měl dobrého a věrného zvěda {espion}, který by vám podával zprávy o nepřátelích; a nešetřete na něm zlatem ani stříbrem, neboť právě on může nejvíce rozmnožit vaši čest.
+- typ: odstavec
+  de: |-
+    QVANT partirez du logis sachez si les voyes et venues sont estroictes, s'il y a large campaigne, ou ruelles estroictes, pour veoir en quel nombre marcherez, et si debuez gecter sur les aesles voz harquebusiers, ou bien les faire marcher en poincte. Regardez si pourrez armer les deux flans et la queue et le deuant. Et sur tout debuez craindre vne surprise dans vne estroicte voye, mais pour y mettre remedde enuoyez voz apoinctez descouurir vng mille ou deux deuant pour vous en aduertir d'heure.
+  cs: |-
+    Když budete odtahovat z ubytování, zjistěte, zda jsou cesty a přístupy úzké, zda je tam široké pole, nebo úzké uličky, abyste viděl, po kolika [v řadě] budete pochodovat a zda máte postavit své arkebuzíry {harquebusiers} na křídla {aesles}, nebo je nechat pochodovat na hrotu.[^1] Hleďte, zda budete moci krýt [střelci] oba boky {flans}, konec i předek. A především se musíte obávat přepadení na úzké cestě; abyste mu však předešel, pošlete své dvojžoldnéře na míli nebo dvě napřed na výzvědy, aby vás včas varovali.
+- typ: odstavec
+  de: |-
+    MENEZ vous gens au plus petit pas que pourrez pour leur manitenir et garder l'alayne. Si marchez tost les rangs se rompront, la queue ne suyura la poincte et vous fauldra souuent faire hault le boys, malgré que en ayez, pour attendre que les derniers se ioignent aux premiers. D'auantaige souuenteffoys par courir sont hors d'alayne, de sorte
+  cs: |-
+    Veďte svůj lid co nejpomalejším krokem,[^2] abyste mu udržel a zachoval dech. Pochodujete-li rychle, řady {rangs} se roztrhnou, konec nebude stačit hrotu a budete chtě nechtě muset často velet „stůj, píky vzhůru“,[^3] abyste počkal, až se zadní připojí k předním. Kromě toho [vojáci] během často ztrácejí dech, takže
+poznamky:
+- n: 1
+  text: |-
+    „En poincte“ – na hrotu, tj. v čele pochodového sledu (srov. níže „la queue ne suyura la poincte“, konec nebude stačit hrotu). Odstavce této strany začínají střídavě zlacenými a modrými iniciálami.
+- n: 2
+  text: |-
+    „Vous gens“ – v rukopise místo „voz gens“, „manitenir“ místo „maintenir“; písařské chyby, v přepisu ponechány.
+- n: 3
+  text: |-
+    „Faire hault le boys“ – doslova „udělat dřevo vzhůru“: zastavit pochod a zvednout píky (dřevce, bois) do svislé polohy; dobový povel k zastavení pikenýrů.

@@ -1,0 +1,41 @@
+id: 010v
+list: '10'
+strana: verso
+sken: 26
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    des bataillons par nombres et proportion: Vous priant m'excuser si i'ay ouse entreprendre vous descrire chose que scauez trop myeulx que moy, i'ay faict seullement ce present traictie en lieu de meilleure occupation: laquelle ie n'eusse peu auoir pour la maladie qui m'a empesché, et croyez que ce m'a este grand consolation et allegeance de mon mal, mettre par escript ce que i'ay veu practiquer tout le temps de ma ieunesse.
+  cs: |-
+    šiky {bataillons} podle počtů a poměrů. Prosím vás, promiňte mi, že jsem se odvážil popsat vám věc, kterou znáte mnohem lépe než já. Toto pojednání jsem sepsal jen místo lepšího zaměstnání, jemuž bych se nemohl věnovat pro nemoc, která mi v tom bránila. A věřte, že mi bylo velkou útěchou a úlevou v mém trápení zapsat, co jsem viděl provozovat po celou dobu svého mládí.
+- typ: nadpis
+  uroven: 2
+  de: AVX PORTENSEIGNES.
+  cs: Praporečníkům
+- typ: odstavec
+  de: |-
+    VOVS portenseignes deuez considerer que par vostre enseigne serez aduancez ou reculez de tout, Parquoy puis que par le Capitaine auez este esleu a la porter, luy debuez porter honneur, presenter vostre seruice et recognoistre auoir heu tel benefice de luy.
+  cs: |-
+    Vy praporečníci {portenseignes} máte uvážit, že skrze svůj prapor {enseigne} budete ve všem povzneseni, nebo poníženi. Když vás tedy hejtman {Capitaine} vybral, abyste jej nesli, máte mu prokazovat čest, nabízet mu své služby a uznávat, že jste od něho dostali takové dobrodiní.
+- typ: odstavec
+  de: |-
+    NE abandonnez de loing vostre enseigne, encores que pour plaisir vous veuillez transporter hors vostre logis ayez vng homme suffisant en vostre logis qui puisse prendre l'enseigne et la desployer en campaigne si quelque fortune arriuoit ou Alarme pendant que serez absent. Et pour y mettre ordre vous aurez tousiours vng tabourin prest qui sonnera si tel affaire suruient, pour aduertir les Souldards de venir a l'enseigne. Et vous portenseigne courez soubdain et la prenez, puis cherchez vostre Capitaine suyuez le, et obeissez a ses commandemens.
+  cs: |-
+    Nevzdalujte se od svého praporu daleko. I když se chcete pro potěšení vzdálit ze svého ubytování {logis}, mějte v něm schopného muže, který by mohl prapor vzít a rozvinout v poli, kdyby se něco přihodilo nebo nastal poplach, zatímco budete nepřítomni. A abyste to zajistili, budete mít vždy připraveného bubeníka {tabourin},[^1] který bude bubnovat, nastane-li taková věc, aby vyzval vojáky, ať se dostaví k praporu. A vy, praporečníku, hned přiběhněte a vezměte jej, pak vyhledejte svého hejtmana, následujte ho a poslouchejte jeho rozkazy.
+- typ: odstavec
+  de: |-
+    QVANT entrerez au logis, ou en partirez, ne souffrez que aultre porte vostre enseigne, touteffoys pour vous soulager en la campaigne la pouuez bailler a qui vous plaira pourueu touteffoys que nul affaire suruienne.
+  cs: |-
+    Když vstupujete do ubytování nebo z něho odcházíte, nedovolte, aby váš prapor nesl někdo jiný. Na pochodu v poli jej však pro úlevu můžete dát, komu se vám zlíbí, ovšem jen pokud nenastane žádná událost.
+- typ: odstavec
+  de: |-
+    LA nuyct si estes logez en tente y debuez coucher, vostre enseigne prez de vous et le tabourin. Et si quelque affaire suruient, et que
+  cs: |-
+    V noci, jste-li ubytováni ve stanu, máte v něm spát a mít u sebe svůj prapor i bubeníka. A nastane-li nějaká událost a
+poznamky:
+- n: 1
+  text: |-
+    „Tabourin“ znamená buben i bubeníka; zde bubeník, který má bubnováním svolat vojáky k praporu.

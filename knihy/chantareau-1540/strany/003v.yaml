@@ -1,0 +1,35 @@
+id: 003v
+list: '3'
+strana: verso
+sken: 12
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    disposition que ne furent de cinq cens ans pour les esperitz esueillez et trauaulx de ieunes gens, aussi fault il que l'art militaire (que i'estime estre des principalles sciences, et plus necessaires) soit quelque foiz par gens scauantz et experimentez mise en lumiere afin que les vielz Cappitaines y puissent adiouster, et les ieunes y aprennent ce qu'ilz n'entendirent iamais, encores que les voyons quelquefoiz par importunité mys es lieux de gens nourriz et experimentez es guerres. Et affin que Capitaines, Sergens de Batailles, Sergens de Bendes, Capz d'escouadre, et aultres qui ont charge et conduicte de Souldards cognoissent et entendent plus facilement quel est leur office, i'ay mys par ordre ce qu'ilz doyuent gouerner ainsi que s'ensuyt.
+  cs: |-
+    podobě, než byla před pěti sty lety, díky bdělým duchům a pracím mladých lidí, tak je třeba, aby i vojenské umění (které pokládám za jednu z předních a nejpotřebnějších věd) bylo čas od času uvedeno na světlo lidmi učenými a zkušenými, aby k němu staří hejtmani {Cappitaines} mohli něco přidat a mladí se z něho naučili, čemu nikdy nerozuměli – i když je někdy vidíme, jak bývají z neodbytných přímluv[^1] dosazováni na místa lidí ve válkách vychovaných a zkušených. A aby hejtmani, šikovatelé bitvy {Sergens de Batailles}, šikovatelé rot, velitelé družstev a ostatní, kdo mají na starosti vedení vojáků, snáze poznali a pochopili, jaký je jejich úřad, uspořádal jsem, co mají spravovat, takto.
+- typ: nadpis
+  uroven: 2
+  de: AV CAPPITAINE.
+  cs: Hejtmanovi.
+- typ: odstavec
+  de: |-
+    VOVS Cappitaine a qui le Prince faict plus d'honneur: plus grande diligence debuez mettre a executer sa commission et selon la charge qu'auez de luy, deliberez vous de leuer gens et vng Lieutenant le plus scauant et cognoissant l'art que pourrez trouuer, non inique, ne iureur, ne blasphemateur du nom de Dieu, qui ne soit point pillard, et ne face pour troys lieues quatre, c'est a dire s'il peult a deux lieues pres de luy trouuer gens de guerre qu'il ha a leuer soub vous, qu'il ne voyse a vingt ou trente faire sa leuee comme on voit plusieurs faire, car par telz moyens iacques bon homme est gallé et secoué dieu sait comment. Qu'il se garde bien que en leuant cent hommes il n'en ayt cinq cens qui se pourmenent sur le bon homme robbant, pillant et faisant tors inextimables, en quoy vostre faulte y peult estre grande parce qu'estes loing d'eulx et ne les voulez veoir pour la fiance qu'auez en vostre Lieutenant; pensant que vostre honneur luy soit recommandé. Si vostre Lieutenant lieue plus de gens que vostre commission ne porte, l'inconuenient s'ensuyt que a la reueue l'on cassera tant de canaille que le Prince ou
+  cs: |-
+    Vy, hejtmane, jemuž panovník prokazuje větší čest, musíte vynaložit tím větší péči na vykonání jeho pověření.[^2] Podle úkolu, který od něho máte, rozhodněte se najmout lid a poručíka {Lieutenant}, co nejučenějšího a nejzběhlejšího v [tomto] umění, jakého jen najdete: ne nespravedlivého ani takového, kdo kleje a rouhá se jménu Božímu, který by nebyl lupičem a nedělal ze tří mil čtyři.[^3] To jest: může-li válečníky, které má pod vámi najmout, najít dvě míle od sebe, ať nechodí verbovat na dvacet nebo třicet [mil], jak to mnozí dělají; neboť takovými způsoby je Jakub Dobrák[^4] zbit a vyždímán bůhví jak. Ať se dobře střeží, aby při náboru sta mužů neměl pět set, kteří se toulají po sedlácích, loupí, plení a páchají nesmírné křivdy. V tom může být vaše vina velká, protože jste od nich daleko a pro důvěru, kterou máte ve svého poručíka, je nechcete vidět, majíce za to, že je mu vaše čest svěřena. Najme-li váš poručík víc lidí, než zní vaše pověření, vyplyne z toho ta nepříjemnost, že se při přehlídce {reueue} propustí tolik chátry, že panovník nebo
+poznamky:
+- n: 1
+  text: |-
+    „Par importunité“ – neodbytným naléháním (u panovníka), tj. na přímluvu a protekci, ne pro zásluhy.
+- n: 2
+  text: |-
+    „Commission“ – královské pověření (patent) hejtmanovi k naverbování roty o stanoveném počtu mužů. Odstavec začíná modrou iniciálou V s červeným ornamentem, první slovo kapitálou.
+- n: 3
+  text: |-
+    „Ne face pour troys lieues quatre“ – doslova „nedělal za tři míle čtyři“, tj. nechodil při verbování dál, než je nutné; autor to hned vysvětluje. Francouzská míle (lieue) měřila asi 4 km.
+- n: 4
+  text: |-
+    „Iacques bon homme“ (Jacques Bonhomme) – posměšná přezdívka francouzského sedláka, prostého venkovana; dále „le bon homme“ = sedlák. Verbíři a naverbovaní vojáci se na cestě k rotě živili na účet venkova.
