@@ -1,0 +1,34 @@
+id: 012r
+list: 12 r
+strana: recto
+sken: 14
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    de salir a buena hora, para hazer su jornada.
+  cs: |-
+    vyrazit včas a ujít denní pochod.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAP. 2. De como se han de preuenir para ver los bagajes.
+  cs: |-
+    Kapitola 2. Jak se mají předem postarat o soumary {bagajes}.[^1]
+- typ: odstavec
+  de: |-
+    LA noche antes que ouiere de partir, ha de auisar el sargento por orden de su capitan, o alferez, a las justicias, o regidores del pueblo, le aparejen los bagajes que para su compañia han menester: sabiendo de los caporales lo que cada vno de sus esquadras por cuenta les dieren, aliende de los que el capitan y alferez ouieren menester para si.
+  cs: |-
+    Večer před odchodem má šikovatel {sargento} z rozkazu svého kapitána {capitan} nebo praporečníka {alferez} vyrozumět soudní úředníky nebo konšely obce,[^2] aby mu připravili soumary, kterých je pro jeho setninu {compañia} zapotřebí. Předtím se má od desátníků {caporales} dozvědět, kolik [soumarů] jim podle počtu nahlásí každý muž z jejich desátek {esquadras},[^3] a k tomu [připočte] ty, které kapitán a praporečník potřebují pro sebe.
+poznamky:
+- n: 1
+  text: |-
+    „Bagajes“ jsou tažná a soumarská zvířata (mezci, osli, koně, případně povozy), která musely obce na rozkaz dodávat táhnoucímu vojsku k převozu zavazadel a nemocných či unavených vojáků; výraz zároveň znamená zavazadla samotná (trén). V kap. 2–3, kde se zvířata vyžadují a rozdělují, překládám „soumaři“, od [[014r|kap. 5]], kde jde o zavazadla na pochodu, „zavazadla“; odkaz vede v obou případech na heslo zavazadla.
+- n: 2
+  text: |-
+    „Justicias“ = místní soudní úředníci (alcaldes), „regidores“ = konšelé (členové obecní rady).
+- n: 3
+  text: |-
+    „Caporal“ = desátník (jinde „cabo de esquadra“); „esquadra“ = desátka, oddíl setniny pod velením desátníka (ve španělské pěchotě zpravidla kolem 25 mužů) – nezaměňovat se šikem (esquadron).

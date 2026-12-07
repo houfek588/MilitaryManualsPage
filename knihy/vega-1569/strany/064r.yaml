@@ -1,0 +1,25 @@
+id: 064r
+list: 64 r
+strana: recto
+sken: 66
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    [ar. 5 – 495] Y si fueren quatrocientos & nouenta & cinco, yran a cinco por hilera.
+  cs: '[ark. po 5 – 495] A bude-li jich 495, půjdou po pěti v řadě {hilera}.'
+- typ: odstavec
+  de: |-
+    [pi. 35] SI el esquadron fuere de mil & docientos e veynte & cinco, toca por hilera a treynta & cinco.
+  cs: |-
+    [pik. 35] Bude-li šik {esquadron} o 1225 [pikenýrech], připadá na řadu 35 [mužů].
+- typ: odstavec
+  de: |-
+    [ar. 3 – 325] Y si los arcabuzeros fueren trecientos & veynte & cinco yran de tres en tres
+  cs: |-
+    [ark. po 3 – 325] A bude-li arkebuzírů {arcabuzeros} 325, půjdou po třech.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Početní chyba tisku (v textu i na okraji 325): pro šik o 35 řadách je třeba 9 × 35 = 315 arkebuzírů po třech.

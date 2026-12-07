@@ -1,0 +1,31 @@
+id: 032r
+list: 32 r
+strana: recto
+sken: 34
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    enemigos tan cerca que no se pueda guardar la orden que esta dicha.
+  cs: |-
+    nepřátelé tak blízko, že by se uvedený pořádek nemohl zachovat.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAPI. 26. De la manera que ordenauan los tudescos en quadra.
+  cs: |-
+    Kapitola 26. O způsobu, jakým šikovali Němci do čtverce.
+- typ: odstavec
+  de: |-
+    ORDENAuan los tudescos, de la manera que dire, y es que como se yuan recogendo a las vanderas conforme al numero de que auian de ser ordenados, entendiendo
+  cs: |-
+    Němci[^1] šikovali způsobem, který popíšu. Jak se scházeli[^2] k praporům {vanderas} podle počtu, v jakém měli být sešikováni, a věděli,
+poznamky:
+- n: 1
+  text: |-
+    Tudescos – Němci, tj. němečtí lancknechti, kteří sloužili i ve vojscích Karla V. a Filipa II.
+- n: 2
+  text: |-
+    Tisk „recogendo“ – za „recogiendo“.

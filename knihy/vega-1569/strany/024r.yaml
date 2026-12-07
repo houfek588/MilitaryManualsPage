@@ -1,0 +1,23 @@
+id: 024r
+list: 24 r
+strana: recto
+sken: 26
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    del pueblo, donde se ouiere de hazer: y pida el libro de la pecheria, para que se haga conforme a la possibilidad que cada labrador tiene: lo qual se vera por el padron, porque no descarguen los ricos, y echen mas de lo que pueden suffrir a los pobres.
+  cs: |-
+    obce, kde se má [ubytování] provést, a ať si vyžádá knihu poplatníků[^1], aby se to dělalo podle možností, jaké má každý sedlák; to se pozná z berního soupisu, aby se neulevovalo boháčům a na chudé se nenakládalo víc, než mohou snést.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAP. 19. Como se ha de guardar la fruta, las viñas y huertas por do ouieren de passar los soldados.
+  cs: |-
+    Kapitola 19. Jak se mají chránit ovoce, vinice a zahrady tam, kudy mají táhnout vojáci {soldados}.
+poznamky:
+- n: 1
+  text: |-
+    Libro de la pecheria – soupis „pecheros“, tj. obyvatel povinných platit přímou daň (pecho), na rozdíl od šlechticů (hidalgos), kteří byli osvobozeni; padron – obecní soupis obyvatel a jejich majetku. Ubytování se tak mělo rozvrhnout podle majetnosti.

@@ -1,0 +1,24 @@
+id: 014v
+list: 14 v
+strana: verso
+sken: 17
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    MANDAR se ha que los bagajes vayan en vanguardia, delante la vandera.
+  cs: |-
+    Nařídí se, aby zavazadla {bagajes}[^1] šla v předvoji {vanguardia}, před praporem {vandera}.
+- typ: odstavec
+  de: |-
+    Esto se entiende, donde no ouiere enemigos, y donde los ouiere yran donde les fuere ordenado de vanguardia, o retaguardia. Si fueren de vanguardia, yran como vn tiro de ballesta delante la compañia. De manera que sea a vista della, y en guardia del bagaje yra vna esquadra de arcabuzeros, o de
+  cs: |-
+    To platí tam, kde nejsou nepřátelé; kde jsou, půjdou tam, kam jim bude nařízeno, v předvoji, nebo v zadním voji {retaguardia}. Půjdou-li v předvoji, půjdou asi dostřel kuše {ballesta}[^2] před setninou {compañia}, tak aby byla na dohled od ní, a k ochraně zavazadel půjde desátka {esquadra} arkebuzírů {arcabuzeros} nebo
+poznamky:
+- n: 1
+  text: |-
+    Zde „bagajes“ = zavazadla setniny i se zvířaty, která je nesou (srov. [[012r|kap. 2]]).
+- n: 2
+  text: |-
+    Dostřel kuše (tiro de ballesta) – dobová přibližná míra vzdálenosti, řádově několik set kroků.

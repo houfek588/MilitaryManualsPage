@@ -1,0 +1,27 @@
+id: 062r
+list: 62 r
+strana: recto
+sken: 64
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    setecientos y treynta y nueue piqueros toca a veynte y siete por hilera.
+  cs: 739 pikenýrech {piqueros}, připadá na řadu {hilera} 27 [mužů].[^1]
+- typ: odstavec
+  de: |-
+    [ar. 3 – 243] Y si los arcabuzeros que han de entrar en el fueren docientos & quarenta & tres, yran de tres en tres.
+  cs: |-
+    [ark. po 3 – 243] A bude-li arkebuzírů {arcabuzeros}, kteří do něho mají vstoupit, 243, půjdou po třech.
+- typ: odstavec
+  de: |-
+    [ar. 5 – 425] Y si fueren quatrocientos & veynte & cinco, yran a cinco por hilera.
+  cs: '[ark. po 5 – 425] A bude-li jich 425, půjdou po pěti v řadě.[^2]'
+poznamky:
+- n: 1
+  text: |-
+    Početní chyba tisku („setecientos y treynta y nueue“ = 739): čtverec 27 × 27 dává 729 pikenýrů.
+- n: 2
+  text: 'Početní chyba tisku (v textu i na okraji 425): správně 15 × 27 = 405.'

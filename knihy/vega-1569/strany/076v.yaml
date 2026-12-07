@@ -1,0 +1,40 @@
+id: 076v
+list: '[76] v'
+strana: verso
+sken: 79
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - si se ha de romper si estan los los soldados contentos, o no. 55.
+  - |-
+    Capitu. 45. De la manera que han de salir los arcahuzeros del esquadron a la escaramuza 56.
+  - |-
+    Capit. 46 De la orden como se ha de deshazer el esquadron que se ouiere de aloxar. 57
+  - |-
+    Capitu. 47. De como es necessario aya cuenta en piqueros y arcabuzeros, para hazer el esquadron. 59.
+  - Capi 50. De como se han de repartir los bastimentos. 72.
+  cs:
+  - 'má-li se udeřit, zda jsou vojáci {soldados} spokojeni, či nikoli.[^1] – [[055r|fol. 55]]'
+  - 'Kapitola 45. Jakým způsobem mají arkebuzíři vyjít ze šiku {esquadron} k šarvátce {escaramuza}.[^2] – [[056r|fol. 56]]'
+  - 'Kapitola 46. Jakým pořádkem se má rozpustit šik, který se má ubytovat. – [[057v|fol. 57]]'
+  - 'Kapitola 47. Že je k vytvoření šiku nutné vést počty pikenýrů {piqueros} a arkebuzírů {arcabuzeros}. – [[059r|fol. 59]]'
+  - 'Kapitola 50. Jak se má rozdělovat proviant {bastimentos}. – [[070v|fol. 72]][^3]'
+- typ: odstavec
+  de: |-
+    Fue impresso en la muy noble villa de Medina del Campo por Francisco del Canto año de. 1569.
+  cs: |-
+    Vytištěno ve velmi vznešeném městě Medina del Campo u Francisca del Canto léta 1569.[^4]
+poznamky:
+- n: 1
+  text: Tisk má zdvojené „los“ („los los soldados“).
+- n: 2
+  text: Tisk má „arcahuzeros“ (= arcabuzeros).
+- n: 3
+  text: |-
+    Údaj obsahu „72“ je chybný: kapitola 50 začíná na listu 70 v. Kapitoly 48 a 49 v tisku nejsou (viz pozn. u nadpisu kap. 50).
+- n: 4
+  text: |-
+    Francisco del Canto – tiskař v Medině del Campo, činný ve 2. polovině 16. století. Na skenu je pod tiráží razítko BNE („Biblioteca Nacional – Raros“), které k tisku nepatří.

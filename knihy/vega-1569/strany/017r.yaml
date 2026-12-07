@@ -1,0 +1,28 @@
+id: 017r
+list: 17 r
+strana: recto
+sken: 19
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    coseletes y arcabuzeros: los quales coseletes yran con alabardas.
+  cs: |-
+    muži v půlzbroji {coseletes} a arkebuzíry {arcabuzeros}; tito muži v půlzbroji půjdou s halapartnami {alabardas}.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAP. 8. Si la compañia fuere de piqueros, ha de entrar en esta orden.
+  cs: |-
+    Kapitola 8. Je-li setnina {compañia} pikenýrská {piqueros}, má vstoupit v tomto pořádku.
+- typ: odstavec
+  de: |-
+    EN LA compañia de piqueros yran los arcabuzeros en vanguardia con su atambor, a las hileras que fuere ordenado, de tres, o de cinco: y luego la vandera, atambor y pifaro delante de los
+  cs: |-
+    V setnině pikenýrů půjdou vpředu arkebuzíři se svým bubeníkem {atambor} v řadách {hileras}, jak bude nařízeno, po třech nebo po pěti;[^1] potom prapor {vandera}, bubeník a pištec {pifaro} před
+poznamky:
+- n: 1
+  text: |-
+    Tisk „a las hileras que fuere ordenado, de tres, o de cinco“ – řady po třech nebo po pěti mužích vedle sebe; bubeník jde patrně jako na [[016v|16 v]] za třetí, resp. pátou řadou.

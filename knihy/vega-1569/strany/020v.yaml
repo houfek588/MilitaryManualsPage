@@ -1,0 +1,22 @@
+id: 020v
+list: 20 v
+strana: verso
+sken: 23
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAP. 13. Como se han de boluer los bagajes.
+  cs: |-
+    Kapitola 13. Jak se mají vracet soumaři a povozy {bagajes}.
+- typ: odstavec
+  de: |-
+    NO passaran los bagajes de vn alojamiento a otro, sino fuere a gran necessidad: porque no sean mas agrauiados Vnos pueblos que otros. Y quando se boluieren a la persona de la parte que le fueren dados, señalada para ellos, se les de por cuenta como fueren recebidos: porque algunos soldados no se queden de vn dia para otro con
+  cs: |-
+    Soumaři a povozy[^1] nemají přecházet z jednoho ležení {alojamiento} do dalšího, leda z velké nouze, aby jedny obce nebyly zatěžovány víc než jiné. A když se vracejí, ať se odevzdají osobě, kterou k jejich převzetí určila strana, jež je dala, a to podle počtu, jak byly přijaty, aby si někteří vojáci {soldados} nenechávali ze dne na den některé
+poznamky:
+- n: 1
+  text: |-
+    Bagajes – zde ne zavazadla sama, ale soumaři a povozy s potahem a vozkou, které obce na pochodové trase povinně dodávaly setnině k převozu zavazadel do příštího ležení; pak se měly vrátit.

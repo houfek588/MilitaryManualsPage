@@ -1,0 +1,26 @@
+id: 064v
+list: 64 v
+strana: verso
+sken: 67
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    [ar. 5 – 525] Y si fueren quinientos y veynte y cinco yran de cinco en cinco, y yra bien ordenado.
+  cs: |-
+    [ark. po 5 – 525] A bude-li jich 525, půjdou po pěti a [šik] bude dobře sešikován.
+- typ: odstavec
+  de: |-
+    [pi. 37] SI el esquadron fuere de mil y trecientos y sesenta y nueue, tocan a treynta y siete por hilera.
+  cs: |-
+    [pik. 37] Bude-li šik {esquadron} o 1369 [pikenýrech], připadá na řadu {hilera} 37 [mužů].
+- typ: odstavec
+  de: |-
+    [ar. 3 – 333] Y si los arcabuzeros fueren trecientos yran de tres en tres.
+  cs: |-
+    [ark. po 3 – 333] A bude-li arkebuzírů {arcabuzeros} 300, půjdou po třech.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Text tisku je neúplný („trecientos“ = 300); marginálie 333 je správná (9 × 37 = 333).

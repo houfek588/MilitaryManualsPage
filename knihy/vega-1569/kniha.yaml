@@ -1,0 +1,80 @@
+id: vega-1569
+nazev: Nové pojednání a kompendium o vojenství
+nazev_orig: Nuevo tractado y compendio de re militari
+podtitul: 'Nuevo tractado y compendio de Remilitari, por el capitan Luys Gutierrez de la Vega, vezino de Medina del Campo. Dirigido al Illustrissimo y Reuerendissimo Señor Cardinal de Siguença, y Presidente de los Consejos supremos de su M.'
+autor: Luis Gutiérrez de la Vega
+autor_razeni: 'Gutiérrez de la Vega, Luis'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 'asi 1509 – po 1569, španělský kapitán z Medina del Campo, podle královského privilegia sloužil „mnoho let v Africe, Itálii a jinde“; knihu psal v šedesáti letech'
+vydani: 'Medina del Campo, Francisco del Canto, 1569'
+rok: 1569
+katalog: 'BNE R/35791; Pérez Pastor, La imprenta en Medina del Campo; anglický překlad N. Lichefield, Londýn 1582 (STC 12538)'
+rozsah: '74, [2] listů (A–I⁸, K⁴), 8°, antikva, dřevořezové iniciály'
+jazyk: es          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ŠPANĚLSKÝ text a tvary
+jazyk_orig: raně novověká španělština (kastilština)
+popis: >-
+  Stručná praktická příručka zkušeného kapitána španělské pěchoty pro kapitány a vojáky: pochod setniny, zavazadla
+  (bagaje), ubytování v obcích a zacházení se sedláky, stráže a hlídky, šikování setnin pikenýrů a arkebuzírů do
+  tercií a šiku (esquadron), povinnosti nejvyššího šikovatele (sargento mayor) a mistrů ležení, výpočty šiků
+  a rozdělování proviantu. Věnována kardinálu Diegu de Espinosa, biskupovi ze Sigüenzy a předsedovi Kastilské rady.
+prekladatel: Přepis ze skenu (OCR BNE jen pomocně) a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Listy jsou počítány od titulního listu: list N = N-tý list svazku (titul = fol. 1 r); tištěná foliace začíná až na fol. 33 r a s tímto počítáním souhlasí. Kapitola 1 začíná na fol. 11 v.
+  Úvodní listy 1–10 (privilegium, aprobace, královské povolení tisku, věnování, předmluva ke čtenářům, končící na 11 r) a dva poslední
+  nefoliované listy K3–K4 (konec obsahu, tiráž) tvoří předsádku a doplňky. Sken = strana PDF / prohlížeče BNE se
+  dvoustranou: list N r = sken N + 2 (pravá strana), list N v = sken N + 3 (levá strana).
+zdroj_textu: 'Španělský text je přepsán podle digitalizace Biblioteca Nacional de España (R/35791, BNE Digital), OCR BNE sloužilo jen pomocně;'
+
+sken:
+  instituce: Biblioteca Nacional de España
+  kratce: BNE
+  portal: bnedigital.bne.es
+  paticka: 'Sken: Biblioteca Nacional de España (CC BY 4.0)'
+  signatura: R/35791
+  id: d448f909-4c11-4a73-8d11-f1a0bafdfbdc
+  url_dilo: https://bnedigital.bne.es/bd/es/card?id=d448f909-4c11-4a73-8d11-f1a0bafdfbdc
+  url_strana: https://bnedigital.bne.es/bd/es/viewer?id=d448f909-4c11-4a73-8d11-f1a0bafdfbdc&page={sken}
+  url_obrazek: obrazky/sken-{sken4}.jpg
+  licence: 'Volné dílo; digitalizace Biblioteca Nacional de España, CC BY 4.0 (atribuce BNE)'
+  poznamka: 'Sken = strana PDF / prohlížeče BNE (dvoustrana). List N r = sken N + 2 (vpravo), N v = sken N + 3 (vlevo). Náhledy skenů na webu jsou kopie z PDF BNE uložené u edice (obrazky/sken-NNNN.jpg), protože BNE neposkytuje IIIF a blokuje přímé odkazy na obrázky.'
+
+predsadka: [titul, 001v, 002r, 002v, 003r, 003v, 004r, 004v, 005r, 005v, 006r, 006v, 007r, 007v, 008r, 008v, 009r, 009v, 010r, 010v]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je ŠPANĚLSKY (Medina del Campo 1569). Pole `de` obsahuje španělský text. Sazba je
+  antikva (kurzíva jen výjimečně), oktáv, asi 17 řádků na stránku. OCR BNE (zdroje/ocr_bne.txt) je souvislý text
+  bez hranic stran a velmi slabý (dvoustrany slité do jednoho řádku, ſ/f, ç, zkratky) – text přepisuj ZE SKENU,
+  OCR použij jen k rychlejšímu čtení. Zachovej pravopis tisku (u/v a i/j podle tisku: vna, auer, yr; ç, ss, x:
+  dixo, exercito; & ponech; velká písmena podle tisku), dlouhé ſ převáděj na s, zkratky rozepiš (tilda nad
+  samohláskou → n/m: cõ → con, cópañia → compañia; q̃ → que, đ → de, nr̃o → nuestro), akcenty nedoplňuj. Vynech
+  živé záhlaví („Prouision / Real.“, „Epistola.“, „A los lectores.“ a záhlaví kapitol), signatury (A iij, B ij)
+  a kustody.
+
+  STRUKTURA: titul (fol. 1 r), privilegium a taxa (1 v), aprobace Juana Zapaty de Cárdenas (2 r), královské povolení
+  tisku Filipa II. (Prouision Real, 2 v – 4 v), věnování kardinálovi (Epistola, 5 r – 6 r), předmluva „Del Auctor a los
+  lectores“ (6 v – 11 r), nadpis „PARTE Primera.“ (11 r), kapitoly 1–50 od fol. 11 v (Parte segunda od kap. 23
+  na 28 r, Parte tercera kolem kap. 46) (nadpisy „Capitulo primero de la orden que se ha de tener para
+  caminar vna compañia.“), obsah „Tabla de los capitulos“ (74 v – [76] r) a tiráž (fol. [76] v). Úroveň 1 = titul,
+  aprobace, Prouision Real, věnování, předmluva, části (PARTE Primera …), Tabla; úroveň 2 = nadpisy kapitol. Jiné nadpisy NEVYMÝŠLEJ.
+
+  TERMINOLOGIE (výchozí; glosář glosar/jazyky/es.yaml; drž se Salazara 1536 – knihy/salazar-1536): capitan =
+  kapitán, alferez = praporečník, sargento = šikovatel, sargento mayor = nejvyšší šikovatel, maestre de campo =
+  mistr ležení, cabo de esquadra = desátník, coronel = plukovník, general / capitan general = generál / generální
+  kapitán, compañia = setnina, tercio = tercio, esquadron = šik, vanguardia / batalla / retaguardia = předvoj /
+  hlavní voj / zadní voj, hilera = řada (muži vedle sebe: „cinco por hilera“ = pět vedle sebe; rozhodnuto po překladu), fila = řada, frente = čelo, costado / lado = bok,
+  piquero = pikenýr, pica = píka, picas secas = holé píky (pikenýři bez zbroje), coselete = půlzbroj (i pikenýr
+  v půlzbroji), arcabuz / arcabuzero = arkebuza / arkebuzír, mosquete = mušketa, alabarda = halapartna, rodela =
+  okrouhlý štít, vandera = prapor, atambor = buben / bubeník, pifaro = pištec, bagaje = zavazadla / soumaři a povozy na zavazadla (dodávané obcemi) podle smyslu, carruaje =
+  vozy, alojamiento = ubytování / ležení, posada = kvartýr (ubytování v domě), boleta = ubytovací lístek, aposentador
+  = furýr, guarda / cuerpo de guardia = stráž / hlavní stráž, centinela = hlídka, ronda = obchůzka, nombre = heslo,
+  escaramuza = šarvátka, bastimentos = proviant, soldado = voják, labrador = sedlák, pueblo = obec, Su Magestad =
+  Jeho Veličenstvo, vuestra señoria = Vaše Milost, Illustrissima y Reuerendissima Señoria = Vaše Jasnost
+  a Důstojnost.
+
+  ČÁSTI: živé záhlaví levé strany uvádí část knihy („Parte Tercera“ aj.), pravé „De re militari. 61.“ (foliace).
+  Tištěné nadpisy částí (pokud jsou) = úroveň 1.
+
+  MARGINÁLIE A ČÍSLA: v kapitole 47 (fol. 59 n.) jsou u odstavců na okraji značky a čísla – vlevo zkratka druhu
+  („pi.“ = piqueros, „ar. 3“ = arcabuzeros po třech), vpravo výsledné číslo („23“, „207“, „345“). Přepiš je na
+  začátek odstavce v hranatých závorkách: `de` „[pi. 23]“, „[ar. 3 – 207]“; `cs` „[pik. 23]“, „[ark. po 3 – 207]“
+  (první výskyt vysvětli poznámkou). Jiné marginálie (pokud jsou) jako poznámka „Marginálie: … – …“.

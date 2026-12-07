@@ -1,0 +1,23 @@
+id: 016r
+list: 16 r
+strana: recto
+sken: 18
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ninguno tome posada, sin lleuar poliça: porque seria tener poco respecto a los officiales y a los preceptores de la guerra. Y el que mas principal soldado fuere, lo ha de guardar mejor, porque del se tome exemplo: de manera que en nada aya desorden.
+  cs: |-
+    si kdokoli vzal kvartýr {posada} bez ubytovacího lístku,[^1] neboť to by znamenalo málo úcty k důstojníkům a k těm, kdo ve válce udávají předpisy. A čím přednější je kdo voják {soldado}, tím lépe to má dodržovat, aby si z něho [ostatní] brali příklad, tak aby v ničem nebyl nepořádek.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAP. 7. Como han de entrar en orden en el pueblo la compañia, siendo de arcabuzeros.
+  cs: |-
+    Kapitola 7. Jak má setnina {compañia} vstoupit v pořádku do obce, je-li to setnina arkebuzírů {arcabuzeros}.
+poznamky:
+- n: 1
+  text: |-
+    „Posada“ = kvartýr, ubytování v domě (obvykle u sedláka); „poliça“ (jinde boleta) = ubytovací lístek, který vydával furýr nebo šikovatel a který vojáka opravňoval k ubytování v určeném domě.

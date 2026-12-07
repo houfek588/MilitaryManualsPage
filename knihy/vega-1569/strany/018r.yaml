@@ -1,0 +1,22 @@
+id: 018r
+list: 18 r
+strana: recto
+sken: 20
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    ANTES que parta la compañia del alojamiento, yra el furriel delante, tres o quatro horas, o vn dia antes, y tendra alojado: para quando la compañia llegue y de el recaudo al sargento, conforme al numero que tuuiere en su lista, para repartir las posadas.
+  cs: |-
+    Než setnina {compañia} vyrazí z ubytování {alojamiento}, vydá se furýr {furriel}[^1] napřed, tři nebo čtyři hodiny nebo den předem, a ubytování připraví, aby až setnina dorazí, předal šikovateli {sargento} rozpis podle počtu, který má na svém seznamu, k rozdělení kvartýrů {posadas}.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAP. 10. Como ha de ser alojada la compañia.
+  cs: |-
+    Kapitola 10. Jak má být setnina ubytována.
+poznamky:
+- n: 1
+  text: |-
+    Furýr setniny předem obstarával ubytování a vydával ubytovací lístky (srov. [[016r|kap. 6]]). „Recaudo“ = to, co obstaral (rozpis kvartýrů).

@@ -1,0 +1,22 @@
+id: 013r
+list: 13 r
+strana: recto
+sken: 15
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAPIT. 3. Como se han de recoger los soldados, y a que parte.
+  cs: |-
+    Kapitola 3. Jak se mají vojáci {soldados} shromáždit a na kterém místě.
+- typ: odstavec
+  de: |-
+    POR la mañana, auiendo repartido sus bagajes, entretanto que los soldados se aparejan para partir, recogeran los atambores a la vandera, a la posada del alferez, donde han de ser recogidos. Y començando a recoger dara vna buelta el
+  cs: |-
+    Ráno, když už jsou soumaři {bagajes} rozděleni, zatímco se vojáci chystají k odchodu, budou bubeníci {atambores} bubnovat shromáždění k praporu {vandera},[^1] ke kvartýru {posada} praporečníka {alferez}, kde se mají shromáždit. A jakmile se začne shromažďovat, obejde
+poznamky:
+- n: 1
+  text: |-
+    „Recoger a la vandera“ = svolávat (bubnem) k praporu. Prapor setniny byl uložen v kvartýru (posada) praporečníka, který ho nosil.

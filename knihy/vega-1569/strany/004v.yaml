@@ -1,0 +1,36 @@
+id: 004v
+list: 4 v
+strana: verso
+sken: 7
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    impression esta conforme al dicho original y se tasse en lo que cada libro se ouiere de vender, Sopena de caer & incurrir en las penas contenidas en las dichas leyes y pregmaticas de nuestros reynos que sobrello disponen, y mas de la nuestra merced, y de otros diez mil marauedis para la nuestra camara, Dada en madrid a. xxiij. dias del mes de Iunio, Año. M. D. lxjx.
+  cs: |-
+    tisk souhlasí s uvedeným originálem, a aby se stanovila cena, za kterou se má každá kniha prodávat. A to pod trestem, že [kdo to poruší], upadne a propadne trestům obsaženým v uvedených zákonech a pragmatikách našich království, které o tom stanoví, a navíc [ztratí] naši milost a [zaplatí] dalších 10 000 maravedí pro naši komoru. Dáno v Madridu 23. června léta 1569.[^1]
+- typ: odstavec
+  de: |-
+    D. Cardinalis Sigun.; El licenc. Morillas; El licen Fuen Mayor; El licen. Iuan Thomas; El D. Gaspar de Quiroga; El li. Don Anto. de Padilla
+  cs: |-
+    D[iego], kardinál sigüenzský;[^2] licenciát Morillas; licenciát Fuenmayor; licenciát Juan Tomás; doktor Gaspar de Quiroga;[^3] licenciát don Antonio de Padilla
+- typ: odstavec
+  de: |-
+    Yo Fran. de Vallejo, secretatio de su cathoca Magestad la fize escreuir por su mandado, con acuerdo de los del su consejo.
+  cs: |-
+    Já, Francisco de Vallejo, sekretář Jeho katolického Veličenstva,[^4] jsem ji dal sepsat z jeho rozkazu se souhlasem pánů z jeho rady.
+poznamky:
+- n: 1
+  text: |-
+    Datum v tisku „Dada en madrid a. xxiij. dias del mes de Iunio, Año. M. D. lxjx.“ (interpunkce podle tisku) = 23. 6. 1569.
+- n: 2
+  text: |-
+    Podpisy členů Kastilské rady. „D. Cardinalis Sigun.“ = Didacus (Diego) cardinalis Seguntinus, tj. kardinál Diego de Espinosa, předseda rady a adresát věnování (viz [[titul|titulní list]]). „El licen.“ = licenciado (licenciát práv), „El D.“ = doctor. Podoby jmen v tisku: „Morillas“, „Fuen Mayor“, „Iuan Thomas“, „Gaspar de Quiroga“, „Don Anto. de Padilla“.
+- n: 3
+  text: |-
+    Gaspar de Quiroga (1512–1594), člen Kastilské rady, později biskup v Cuence, generální inkvizitor (1573), arcibiskup toledský (1577) a kardinál (1578). Antonio de Padilla y Meneses († 1580) byl patrně týž, který se později stal předsedou Rady řádů a Rady pro Indie.
+- n: 4
+  text: |-
+    Tisk „secretatio“ (= secretario) a „cathoca“ (= catholica; slabika vypadla při dělení slova na konci řádku). „La fize escreuir“ = dal jsem ji (listinu) sepsat.

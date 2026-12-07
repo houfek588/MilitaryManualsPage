@@ -1,0 +1,28 @@
+id: 042r
+list: 42 r
+strana: recto
+sken: 44
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: formado, y ternia por venturoso al que ansi fuere acometido.
+  cs: sešikován. Toho, kdo by byl takto napaden, bych pokládal za šťastného.
+- typ: nadpis
+  uroven: 2
+  de: CAP. 34. De la manera y orden, y en que lugar han de yr las vanderas.
+  cs: |-
+    Kapitola 34. Jakým způsobem, v jakém pořádku a na kterém místě mají jít prapory {vanderas}.
+- typ: odstavec
+  de: |-
+    PVES tornando al proposito, para acabar de ordenar nuestro esquadron, por el mejor estilo, han se de meter las vanderas en el primer tercio de la piqueria desta manera, si fueren por hilera quarenta y cinco, yran las
+  cs: |-
+    Abych se tedy vrátil k věci a dokončil šikování našeho šiku {esquadron} co nejlepším způsobem: prapory se mají zařadit do první třetiny pikenýrů,[^1] a to takto: je-li v řadě {hilera}[^2] 45 [mužů], půjdou
+poznamky:
+- n: 1
+  text: |-
+    En el primer tercio de la piqueria – „v první třetině pikenýrů“ (od čela); tercio tu znamená prostě třetinu hloubky, jak ukazuje příklad: při 45 mužích v řadě jdou prapory v patnácté řadě.
+- n: 2
+  text: |-
+    Hilera – u Vegy řada mužů stojících vedle sebe: „quarenta y cinco por hilera“ = 45 mužů v řadě (šířka čela), „las primeras cinco o seys hileras“ (kap. 43) = prvních pět nebo šest řad šiku.

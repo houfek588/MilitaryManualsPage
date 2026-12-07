@@ -1,0 +1,26 @@
+id: 066v
+list: 66 v
+strana: verso
+sken: 69
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: y ochenta y siete, yran de tres en tres.
+  cs: 387, půjdou po třech.
+- typ: odstavec
+  de: |-
+    [ar. 5 – 645] Y si fueren setecientos y quarenra & cinco, yran a cinco por hilera.
+  cs: '[ark. po 5 – 645] A bude-li jich 745, půjdou po pěti v řadě {hilera}.[^1]'
+- typ: odstavec
+  de: |-
+    [pi. 45] SI fueren de dos mil & veynte & cinco piqueros tocan a quarenta y cinco por hilera
+  cs: '[pik. 45] Bude-li pikenýrů {piqueros} 2025, připadá na řadu 45 [mužů].'
+- typ: odstavec
+  de: '[ar. 3 – 405] Y si los arcabuzeros fueren'
+  cs: '[ark. po 3 – 405] A bude-li arkebuzírů {arcabuzeros}'
+poznamky:
+- n: 1
+  text: |-
+    Text tisku má „setecientos y quarenra & cinco“ (= 745, navíc s tiskovou chybou „quarenra“ místo „quarenta“); marginálie 645 je správná (15 × 43 = 645).

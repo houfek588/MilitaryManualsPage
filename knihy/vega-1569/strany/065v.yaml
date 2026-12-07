@@ -1,0 +1,27 @@
+id: 065v
+list: 65 v
+strana: verso
+sken: 68
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: por hilera.
+  cs: v řadě {hilera}.[^1]
+- typ: odstavec
+  de: |-
+    [ar. 5 – 585] Y si fueren quinientos & ochenta & cinco, yran cinco en la orden.
+  cs: '[ark. po 5 – 585] A bude-li jich 585, půjdou v sestavě po pěti.'
+- typ: odstavec
+  de: |-
+    [pi. 41] SI fuere el esquadron de los piqueros mil & seyscientos & ochenta & vno, tocan a quarenta & vno por hilera.
+  cs: |-
+    [pik. 41] Bude-li šik {esquadron} pikenýrů {piqueros} o 1681 [mužích], připadá na řadu 41 [mužů].
+- typ: odstavec
+  de: '[ar. 3 – 369] Y si los arcabuzeros fueren'
+  cs: '[ark. po 3 – 369] A bude-li arkebuzírů {arcabuzeros}'
+poznamky:
+- n: 1
+  text: |-
+    Tisk opakuje přes hranici stran „por“ („yran tres por | por hilera“); nejde o kustodu, ale o zdvojené slovo.

@@ -1,0 +1,38 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 3
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    NVEVO Tractado y compendio de Remilitari, por el capitan Luys Gutierrez de la Vega, vezino de Medina del Campo.
+  cs: |-
+    Nové pojednání a kompendium o vojenství od kapitána {capitan} Luise Gutiérreze de la Vega, měšťana z Mediny del Campo.[^1]
+- typ: odstavec
+  de: |-
+    Dirigido al Illustrissimo y Reuerendissimo Señor Cardinal de Siguença, y Presidente de los Consejos supremos de su M.
+  cs: |-
+    Připsáno nejjasnějšímu a nejdůstojnějšímu pánu kardinálovi sigüenzskému, předsedovi nejvyšších rad Jeho Veličenstva.[^2]
+- typ: odstavec
+  de: |-
+    Impresso en Medina del campo, por Francisco del Canto, Año de M. D. lxix.
+  cs: |-
+    Vytištěno v Medině del Campo u Francisca del Canto[^3] léta 1569.
+- typ: odstavec
+  de: |-
+    Con licencia del Real consejo.
+  cs: |-
+    S povolením Královské rady.
+poznamky:
+- n: 1
+  text: |-
+    „Remilitari“ tisku je latinské „de re militari“ (o vojenství), obvyklý název vojenských spisů od Vegetia. Jméno autora zní v tisku „Luys Gutierrez de la Vega“; „vezino“ (vecino) = usedlý obyvatel s městským právem. Medina del Campo je kastilské trhové město jižně od Valladolidu, proslulé veletrhy a tiskárnami. Na titulu je tiskařský křížek, lístek a razítko „BIBLIOTECA NACIONAL / RAROS“.
+- n: 2
+  text: |-
+    Diego de Espinosa (1513–1572), přední ministr Filipa II., od 1565 předseda Kastilské rady (Consejo Real), od 1566 generální inkvizitor a tím i předseda Rady nejvyšší inkvizice (odtud množné „Consejos supremos“), od 1568 kardinál a biskup sigüenzský. „Su M.“ = su Magestad.
+- n: 3
+  text: |-
+    Francisco del Canto, tiskař činný v Medině del Campo ve 2. polovině 16. století.

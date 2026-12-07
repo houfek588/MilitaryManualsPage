@@ -1,0 +1,28 @@
+id: 045v
+list: 45 v
+strana: verso
+sken: 48
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    oficiales en retaguardia, y ordenaran las hileras postrimeras de aquel tercio, haziendo quedar a cada vna donde le pertenesce.
+  cs: |-
+    důstojníci v týlu a šikovat poslední řady {hileras} toho tercia {tercio} tak, aby každá zůstala, kde jí náleží.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAPIT. 36. De la orden que se ha de tener si sobraren algunos soldados al juntar de las hileras,
+  cs: |-
+    Kapitola 36. Jaký pořádek se má zachovat, přebývá-li při spojování řad několik vojáků.
+- typ: odstavec
+  de: |-
+    SI AL juntar los cohortes, sobraren algunos soldados de los tercios que no vayan yguales, pues
+  cs: |-
+    Přebývá-li při spojování kohort {cohortes}[^1] několik vojáků {soldados} z tercií, takže [řady] nejsou stejné – což
+poznamky:
+- n: 1
+  text: |-
+    Cohortes – Vega tak nazývá oddíly (tercia), které se při šikování spojují v jeden šik nebo se k němu přidávají (kap. 41); s římskou kohortou mají společné jen jméno. Nadpis kapitoly končí v tisku čárkou.

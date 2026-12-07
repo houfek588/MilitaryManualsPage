@@ -1,0 +1,31 @@
+id: 015v
+list: 15 v
+strana: verso
+sken: 18
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    orden en la parte que ha de entrar, siguiendo con ellos la vandera.
+  cs: |-
+    vydal rozkaz, kudy se má vstoupit, a prapor {vandera} pak šel dál s nimi.[^1]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAP. 6. De como han de entrar con la compañia en el alogamiento.
+  cs: |-
+    Kapitola 6. Jak mají se setninou {compañia} vstoupit do ubytování.[^2]
+- typ: odstavec
+  de: |-
+    COMO llegue la compañia a los bagajes, apear se han todos los soldados que fueren a cauallo, y entraran con la vandera en el pueblo con orden. Y no se consienta, que
+  cs: |-
+    Jakmile setnina dojde k zavazadlům {bagajes}, sesednou všichni vojáci {soldados}, kteří jedou na koni, a vstoupí s praporem v pořádku do obce. A nemá se dovolit, aby
+poznamky:
+- n: 1
+  text: |-
+    „Siguiendo con ellos la vandera“ – podmětem je prapor (la vandera), „con ellos“ = se zavazadly (los bagajes): setnina s praporem dojde k zavazadlům, která čekají před obcí, a vstoupí s nimi (viz kap. 6 níže).
+- n: 2
+  text: |-
+    Tisk „alogamiento“ (jinde „alojamiento“) – tisková chyba. Alojamiento je ubytování setniny v obci (vojáci po domech, v kvartýrech – posadas), případně obec, kde se setnina ubytuje.

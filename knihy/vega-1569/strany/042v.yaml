@@ -1,0 +1,20 @@
+id: 042v
+list: 42 v
+strana: verso
+sken: 45
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vanderas a las quinze hileras: y por la mesma orden se ordenara en mucho numero y en poco: antes que se junten los tercios meteran las vanderas cada sargento, las que particularmente huuiere de ordenar al quento que todas vengan en vna hilera, despues de ordenado el esquadron.
+  cs: |-
+    prapory {vanderas} v patnácté řadě {hileras}. Týmž pořádkem se šikuje při velkém i malém počtu [mužů]. Ještě než se tercia {tercios} spojí, zařadí každý šikovatel {sargento} prapory, které má sám šikovat, podle počtu[^1] tak, aby po sešikování šiku {esquadron} byly všechny v jedné řadě.
+- typ: nadpis
+  uroven: 2
+  de: CAPI. 35. De la manera que ha de ser ordenado, cada tercio por si.
+  cs: Kapitola 35. Jakým způsobem se má šikovat každé tercio zvlášť.
+poznamky:
+- n: 1
+  text: Al quento – = al cuento, „podle počtu“.

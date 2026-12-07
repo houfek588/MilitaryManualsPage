@@ -1,0 +1,29 @@
+id: 001v
+list: 1 v
+strana: verso
+sken: 4
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    COncede su Magestad priuilegio por diez años al capitan Luys Gutierrez de la Vega, para que ninguna persona destos sus reynos y señorios no imprima el presente tratado sin su poder so graues penas como consta por la cedula de su Magestad, que en su poder tiene: que fue dada en diez dias del mes de Octubre de mil y quinientos y sesenta y nueue años.
+  cs: |-
+    Jeho Veličenstvo uděluje kapitánu {capitan} Luisi Gutiérrezovi de la Vega privilegium na 10 let,[^1] aby nikdo v těchto jeho královstvích a panstvích netiskl tento traktát bez jeho zmocnění, a to pod těžkými tresty, jak je patrno z výnosu (cédula) Jeho Veličenstva, který [kapitán] má u sebe a který byl vydán 10. října 1569.
+- typ: odstavec
+  de: |-
+    YO Iuan Fernandez de Herrera secretario del consejo de su Magestad doy fee que auiendo se visto por los señores del consejo de su Magestad vn libro intitulado compendio de Remilitari que con licencia de los señores hizo imprimir el capitan Luys Gutierrez de la Vega, vezino de la villa de Medina del campo le dieron licencia para que pueda vender el dicho libro cada volumen del en papel a veynte y cinco marauedis, y porque ansi conste di la presente fee que es fecha en Madrid a veynte y vn dias del mes de Octubre de mil y quinientos y sesenta y nueue años.
+  cs: |-
+    Já, Juan Fernández de Herrera, sekretář rady Jeho Veličenstva, osvědčuji, že když páni z rady Jeho Veličenstva prohlédli knihu nazvanou Compendio de re militari, kterou s povolením těchto pánů dal vytisknout kapitán Luis Gutiérrez de la Vega, měšťan města Medina del Campo, povolili mu, aby uvedenou knihu mohl prodávat za 25 maravedí za každý nesvázaný svazek.[^2] A aby to bylo zjevné, vydal jsem toto osvědčení, dané v Madridu 21. října 1569.
+- typ: odstavec
+  de: |-
+    Iuan Fernandez de Herrera.
+  cs: |-
+    Juan Fernández de Herrera.
+poznamky:
+- n: 1
+  text: |-
+    Autor žádal o privilegium na 20 let (viz [[003v|královskou listinu]]), dostal ho na 10 let. Výnos (cédula) o privilegiu je datován 10. 10. 1569, tedy až po povolení tisku z 23. 6. 1569 ([[004v|4 v]]); taxa (stanovení ceny) následovala 21. 10. 1569.
+- n: 2
+  text: |-
+    „En papel“ = ve volných arších, nesvázaný. Prodejní cenu (tasa) stanovovala Kastilská rada podle pragmatiky z roku 1558 až po porovnání tisku s rukopisem. Maravedí – kastilská početní mince (34 maravedí = 1 real).

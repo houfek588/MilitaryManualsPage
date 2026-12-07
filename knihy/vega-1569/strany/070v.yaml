@@ -1,0 +1,26 @@
+id: 070v
+list: 70 v
+strana: verso
+sken: 73
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    y para que por ella se entienda lo mejor y se pueda aprouechar el sargento mayor, juntando el numero a lo mas cercano.
+  cs: |-
+    a [výpočet je tu uveden] proto, aby se podle něho věc lépe pochopila a aby ho mohl nejvyšší šikovatel {sargento mayor} využít tak, že počet zaokrouhlí k nejbližšímu [uvedenému stavu].
+- typ: nadpis
+  uroven: 2
+  de: CAPIT. 50. De como se han de repartir los bastimentos.
+  cs: Kapitola 50. Jak se má rozdělovat proviant {bastimentos}.[^1]
+- typ: odstavec
+  de: |-
+    EN EL exercito que huuiere, aunque sea de diferentes naciones, estando en campaña, auiendo de ser proueydo de
+  cs: |-
+    Má-li vojsko {exercito}, ať je jakékoli, a třebas i složené z různých národů, dostávat v poli
+poznamky:
+- n: 1
+  text: |-
+    Kapitoly 48 a 49 v tisku nejsou: po kap. 47 následuje hned kap. 50. Text i signatury archů plynule navazují, nejde tedy o chybějící listy, ale o přeskočené číslování; stejně čísluje i obsah na konci knihy.

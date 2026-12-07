@@ -1,0 +1,24 @@
+id: 021v
+list: 21 v
+strana: verso
+sken: 24
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    demasiadas: y esto compete al officio de alferez y sargento. Y el capitan es razon tenga cuydado de auisar los y saber lo que se haze.
+  cs: |-
+    nepřiměřené. To přísluší k úřadu praporečníka {alferez} a šikovatele {sargento}. A je správné, aby kapitán {capitan} dbal na to, aby je napomínal a věděl, co se děje.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAP. 15 Como se ha de echar la guardia, y mudar la centinela.
+  cs: |-
+    Kapitola 15. Jak se má stavět stráž {guardia} a střídat hlídka {centinela}.
+- typ: odstavec
+  de: |-
+    HA se de hazer guarda cada noche por do caminare la compañia: porque quando llegaren do ouiere enemigos, no se les haga de
+  cs: |-
+    Kudy setnina {compañia} táhne, má se každou noc držet stráž, aby jim to, až přijdou tam, kde je nepřítel, nebylo zatěžko

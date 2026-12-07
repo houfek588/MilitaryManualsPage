@@ -1,0 +1,27 @@
+id: 061v
+list: 61 v
+strana: verso
+sken: 64
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: y cinco piqueros, tocan a veynte y cinco por hilera.
+  cs: 625 pikenýrech {piqueros}, připadá na řadu {hilera} 25 [mužů].
+- typ: odstavec
+  de: |-
+    [ar. 3 – 225] Y si los arcabuzeros fueren docientos y veynte y cinco, yra la orden de tres en tres.
+  cs: |-
+    [ark. po 3 – 225] A bude-li arkebuzírů {arcabuzeros} 225, půjde sestava po třech.
+- typ: odstavec
+  de: |-
+    [ar. 5 – 325] Y si fueren trecientos y veynte y cinco yra la orden de cinco en cinco.
+  cs: '[ark. po 5 – 325] A bude-li jich 325, půjde sestava po pěti.[^1]'
+- typ: odstavec
+  de: '[pi. 27] SI el esquadron fuere de'
+  cs: '[pik. 27] Bude-li šik {esquadron} o'
+poznamky:
+- n: 1
+  text: |-
+    Početní chyba tisku (v textu i na okraji 325): pro šik o 25 řadách je třeba 15 × 25 = 375 arkebuzírů po pěti.

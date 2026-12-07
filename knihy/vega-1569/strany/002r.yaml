@@ -1,0 +1,33 @@
+id: 002r
+list: 2 r
+strana: recto
+sken: 4
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Muy P. Señor.
+  cs: |-
+    Velemocný pane.[^1]
+- typ: odstavec
+  de: |-
+    YO HE VIsto este libro, como vuestra Alteza lo manda, y a lo que puedo del entender y me parece, es de mucha vtilidad y prouecho, no solo para los Capitanes que van fuera de España, mas para los que en ella se hizieren y residieren.
+  cs: |-
+    Prohlédl[^2] jsem tuto knihu, jak Vaše Výsost nařizuje, a pokud jí mohu rozumět a jak se mi zdá, je velmi užitečná a prospěšná nejen kapitánům {Capitanes}, kteří odcházejí ze Španělska, ale i těm, kteří v něm budou ustanoveni a budou v něm sídlit.
+- typ: odstavec
+  de: |-
+    Iuan Zapata de Cardenas.
+  cs: |-
+    Juan Zapata de Cárdenas.[^3]
+poznamky:
+- n: 1
+  text: |-
+    „Muy P. Señor“ = „Muy Poderoso Señor“, obvyklé oslovení v podáních ke Kastilské radě, která jednala jménem krále a oslovovala se „Vuestra Alteza“ (Vaše Výsost), jak je tomu i v textu aprobace.
+- n: 2
+  text: |-
+    Text začíná první dřevořezovou ozdobnou iniciálou knihy (Y s rostlinným dekorem v rámečku); další ozdobné iniciály se již nezmiňují.
+- n: 3
+  text: |-
+    Juan Zapata de Cárdenas (v tisku „Iuan Zapata de Cardenas“) – posuzovatel (cenzor), jemuž rada knihu svěřila k posudku; blíže neurčen.

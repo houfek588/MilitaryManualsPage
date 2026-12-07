@@ -1,0 +1,22 @@
+id: 011v
+list: 11 v
+strana: verso
+sken: 14
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Capitulo Primero De la orden que se ha de tener para caminar vna compañia.
+  cs: |-
+    Kapitola 1. O pořádku, který se má zachovávat při pochodu setniny {compañia}.
+- typ: odstavec
+  de: |-
+    DEL aposento que ouiere de partir la compañia estando alojada, ha se de echar vando, por orden del capitan, que todos los soldados de la compañia del Capitan fulano, se aperciban para partir por la mañana, a la hora que fuere ordenado: pero siempre se suele apercebir para en amaneciendo: porque aya lugar
+  cs: |-
+    Když je setnina ubytována a má z ubytování vyrazit, má se z rozkazu kapitána {capitan} vydat vyhláška,[^1] aby se všichni vojáci {soldados} setniny kapitána N. připravili k odchodu ráno v hodinu, která bude nařízena. Obvykle se však vždy nařizuje připravit se na rozbřesk, aby byl čas
+poznamky:
+- n: 1
+  text: |-
+    „Echar vando“ (bando) = veřejně vyhlásit rozkaz, obvykle za zvuku bubnu. „Capitan fulano“ = kapitán ten a ten (místo jména).

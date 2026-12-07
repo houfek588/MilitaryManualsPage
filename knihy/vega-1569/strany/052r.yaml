@@ -1,0 +1,19 @@
+id: 052r
+list: 52 r
+strana: recto
+sken: 54
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ordenados, y haziendolo ansi quedara en la mesma perficion y a la cuenta que primero estaua. Y si vinieren de socorrro la mitad de los que estauan ordenados, meteran por hilera la quinta parte de las que en el esquadron huuiere y vernan bien ordenados, y en la razon que primero estauan, y metidos los cohortes con los piqueros, como esta dicho, recoger se han los arcabuzeros que vinieron de socorro con los que primero estauan metidos
+  cs: |-
+    sešikováno. Učiní-li se tak, zůstane [šik] v téže dokonalosti a v témž počtu jako předtím. A přijde-li na posilu[^1] polovina toho, co bylo sešikováno, dají do řady {hilera} [tolik mužů, kolik činí] pětina řad v šiku {esquadron},[^2] a budou dobře sešikováni a v témž poměru jako předtím. Když jsou kohorty {cohortes} zařazeny k pikenýrům {piqueros}, jak bylo řečeno, shromáždí se arkebuzíři {arcabuzeros}, kteří přišli na posilu, s těmi, kteří už předtím byli zařazeni
+poznamky:
+- n: 1
+  text: Socorrro – tisková chyba za socorro.
+- n: 2
+  text: |-
+    Pravidlo je jen přibližné. Má-li čtverhranný šik o N řadách po N mužích zůstat čtverhranný, musí se jeho strana při zdvojnásobení zvětšit asi o 41 % (√2), při zvětšení o polovinu asi o 22 % (√1,5); Vega přidává třetinu (33 %), resp. pětinu (20 %). Kohorta u boku (N řad po N/3) a kohorta napříč týlem (N/3 řad po 4N/3) pojmou jen 7/9 N² mužů místo N², u pětiny (N × N/5 a N/5 × 6N/5) 11/25 N² místo N²/2. Příklad pro šik 45 × 45 = 2025 mužů: kohorty po 15 pojmou 675 + 900 = 1575 z 2025 příchozích (450 zbude), kohorty po 9 pojmou 405 + 486 = 891 z asi 1012 (zbude asi 121). Vega výpočet neuvádí.

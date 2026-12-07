@@ -124,7 +124,12 @@ a `salazar-1536` (Diego de Salazar, Tratado de re militari, Alcalá de Henares 1
 foliováno; dialog Gonzala Fernándeze de Córdoba („Gran Capitán“) s vévodou z Nájery v sedmi knihách, volné
 přepracování Machiavelliho „Dell'arte della guerra“; sken BSB bsb10196118 (NoC-NC), přepis ze skenu, OCR BSB jen
 pomocně; fol. N r = sken 2N + 5; obrazce šiků a ležení s legendou značek na fol. 18 v; španělské tvary glosáře
-normalizuje build jako francouzské).
+normalizuje build jako francouzské)
+a `vega-1569` (Luis Gutiérrez de la Vega, Nuevo tractado y compendio de re militari, Medina del Campo 1569 – **španělský
+originál**, `jazyk: es`, foliováno od titulu; příručka kapitána španělské pěchoty o pochodu, ubytování, strážích
+a šikování tercií; BNE R/35791 (CC BY 4.0) – BNE nemá IIIF a blokuje automatický přístup, proto jsou náhledy skenů
+dvoustrany z PDF uložené v `obrazky/sken-NNNN.jpg` (`url_obrazek: obrazky/sken-{sken4}.jpg`); list N r = sken N + 2,
+N v = sken N + 3; přepis ze skenu nejdřív samostatně (agent `prepisovac`), OCR BNE jen pomocně).
 
 ## Web
 - čtení po **kapitolách** (`#/kap/<id>`) i po **stranách tisku** (`#/strana/018r`), šipky ← → listují,

@@ -1,0 +1,26 @@
+id: 069r
+list: 69 r
+strana: recto
+sken: 71
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: quatrocientos y setenta y siete, yran de de tres en tres.
+  cs: 477, půjdou po třech.[^1]
+- typ: odstavec
+  de: |-
+    [ar. 5 – 795] Y si fueren setecientos & nouenta & cinco, a cinco por hilera.
+  cs: '[ark. po 5 – 795] A bude-li jich 795, po pěti v řadě {hilera}.'
+- typ: odstavec
+  de: |-
+    [pi. 55] SI los piqueros fuere tres mil y veynte & cinco, vienen por hilera a cinquenta & cinco
+  cs: '[pik. 55] Bude-li pikenýrů {piqueros} 3025, připadá na řadu 55 [mužů].'
+- typ: odstavec
+  de: Y si los
+  cs: A bude-li
+poznamky:
+- n: 1
+  text: |-
+    Tisk má zdvojené „de“ („yran de de tres en tres“). List je v tisku mylně foliován „71“; na listu 71 naopak stojí „69“ – čísla jsou prohozená.

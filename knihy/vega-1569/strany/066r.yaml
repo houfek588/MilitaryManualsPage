@@ -1,0 +1,26 @@
+id: 066r
+list: 66 r
+strana: recto
+sken: 68
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: trecientos & sesenta & nueue, yran de tres en tres.
+  cs: 369, půjdou po třech.
+- typ: odstavec
+  de: |-
+    [ar. 5 – 615] Y si fueren de seyscientos y quinze yra la orden a cinco por hilera.
+  cs: '[ark. po 5 – 615] A bude-li jich 615, půjde sestava po pěti v řadě {hilera}.'
+- typ: odstavec
+  de: |-
+    [pi. 43] SI los piqueros fueren mil & ochocientos y quarenta y nueue, tocan por hilera a quarenta y tres
+  cs: '[pik. 43] Bude-li pikenýrů {piqueros} 1849, připadá na řadu 43 [mužů].'
+- typ: odstavec
+  de: '[ar. 3 – 38[7?]] Y si los arcabuzeros fueren trecientos'
+  cs: '[ark. po 3 – 38[7?]][^1] A bude-li arkebuzírů {arcabuzeros}'
+poznamky:
+- n: 1
+  text: |-
+    Poslední číslice marginálie je ve skenu téměř setřená; 387 vychází z textu na následující straně („y ochenta y siete“) i z výpočtu 9 × 43 = 387.

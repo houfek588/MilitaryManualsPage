@@ -1,0 +1,31 @@
+id: 023v
+list: 23 v
+strana: verso
+sken: 26
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    cabo de esquadra que aquella noche le cupiere. Y si fuere la esquadra del capitan, ha de recoger se a la del sargento. Algunas vezes se acostumbra meter la el alferez & yr con ella, no es ordinario, por ser el officio del sargento.
+  cs: |-
+    desátníka {cabo de esquadra}, na něhož ta noc připadne. A je-li to kapitánova desátka {esquadra}[^1], má se shromažďovat u [dveří] šikovatele {sargento}. Někdy bývá zvykem, že ji praporečník {alferez} sám uvede na stráž a jde s ní; obvyklé to však není, protože je to úřad šikovatele.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAP. 18. Como se ha de pedir el alojamiento.
+  cs: |-
+    Kapitola 18. Jak se má žádat o ubytování {alojamiento}.
+- typ: odstavec
+  de: |-
+    EL Furriel para hazer alojamiento ha se de juntar con la justicia, o regidores
+  cs: |-
+    Furýr {Furriel} se má k rozdělení ubytování sejít s rychtou[^2] nebo s konšely
+poznamky:
+- n: 1
+  text: |-
+    Stráž držely desátky na střídačku a každá se scházela u kvartýru svého desátníka, kapitánova desátka však u kvartýru šikovatele.
+- n: 2
+  text: |-
+    La justicia – místní soudní a správní úřad obce (alkalde); regidores – konšelé, členové obecní rady.

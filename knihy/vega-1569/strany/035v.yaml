@@ -1,0 +1,20 @@
+id: 035v
+list: 35 v
+strana: verso
+sken: 38
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    si los doblan sola vna vez por hilera queda mal ordenado porque sera de poca frente y muy largo por costados, y y assi redoblados: ha de ser mayor de frente que largo en cantidad, y quedara mal ordenado, y si los soldados fuessen seyscientos seria lo mesmo, y para ordenar desta manera, ha de ser el numero ygual para que venga en esta razon, y no lo siendo seria ordenar por mal estilo, aliende de los espacios, & interualos que se harian como esta dicho.
+  cs: |-
+    zdvojí-li se řady {hilera} jen jednou, bude šik špatně sešikován, protože bude mít úzké čelo {frente} a velmi dlouhé boky; a zdvojí-li se znovu[^1], musí být víc do čela než do délky, a bude zase špatně sešikován. A kdyby bylo vojáků {soldados} šest set, bylo by to stejné. Aby se mohlo šikovat tímto způsobem, musí být počet takový, aby vyšel v tomto poměru; jinak by se šikovalo špatným způsobem, nehledě na mezery a rozestupy, které by vznikaly, jak bylo řečeno.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Tisk „y y assi redoblados“ – zdvojené „y“ na přechodu řádků.
+- n: 2
+  text: |-
+    Výpočet sedí: 300 mužů po 5 = 60 řad; po prvním zdvojení 30 řad po 10 (čelo 10, hloubka 30), po druhém 15 řad po 20 (čelo 20, hloubka 15). U 600 mužů vyjde 60 řad po 10 a 30 řad po 20, opět ne čtverec. Při začátku po pěti vyjde čtverec jen u počtů 25 × 4ⁿ (100, 400, 1600 … mužů).

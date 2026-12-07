@@ -1,0 +1,26 @@
+id: 063r
+list: 63 r
+strana: recto
+sken: 65
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: cinco en cinco.
+  cs: pěti.
+- typ: odstavec
+  de: |-
+    SI el esquadron fuere de nouecientos y sesenta y vno, tocan por hilera a treynta y vno.
+  cs: Bude-li šik {esquadron} o 961 [pikenýrech], připadá na řadu {hilera} 31 [mužů].[^1]
+- typ: odstavec
+  de: |-
+    [ar. 3 – 279] Y si los arcazuzeros fueren docientos y setenta y nueue, yran en la orden de tres en tres.
+  cs: |-
+    [ark. po 3 – 279] A bude-li arkebuzírů 279, půjdou v sestavě po třech.[^2]
+poznamky:
+- n: 1
+  text: |-
+    U tohoto odstavce v tisku chybí marginálie „pi. 31“ (u všech ostatních šiků je) a v textu i slovo „piqueros“. Počet je správný: 31 × 31 = 961.
+- n: 2
+  text: Tisk má chybně „arcazuzeros“ (= arcabuzeros).

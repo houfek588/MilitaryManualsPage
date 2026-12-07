@@ -1,0 +1,28 @@
+id: 023r
+list: 23 r
+strana: recto
+sken: 25
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    soldados de que mejor se puede fiar en tiempo de necessidad. Sacar se ha el cuerpo de guardia quando amaneciere con atambor, por la orden que se acostumbra, sino ouiere causa para hazer se otra cosa.
+  cs: |-
+    vojáky {soldados}, jimž může v čas nouze nejlépe důvěřovat. Hlavní stráž {cuerpo de guardia}[^1] se má odvádět za rozbřesku s bubnem {atambor}, v obvyklém pořádku, není-li příčina udělat něco jiného.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAP. 17. Como se ha de hazer la guardia, y donde se ha de recoger.
+  cs: |-
+    Kapitola 17. Jak se má držet stráž {guardia} a kde se má shromažďovat.
+- typ: odstavec
+  de: |-
+    HA se de hazer la guardia a la vandera, y recoger se a la puerta del
+  cs: |-
+    Stráž se má držet u praporu {vandera} a shromažďovat se u dveří
+poznamky:
+- n: 1
+  text: |-
+    Cuerpo de guardia – zde stráž setniny na jednu noc jako celek (na rozdíl od jednotlivých hlídek); ráno se za bubnu odvádí a rozpouští.
