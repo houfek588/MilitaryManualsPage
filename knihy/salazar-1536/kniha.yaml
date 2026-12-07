@@ -1,0 +1,76 @@
+id: salazar-1536
+nazev: Pojednání o vojenství
+nazev_orig: Tratado de re militari
+podtitul: 'Tratado de re militari. Tratado de Caualleria hecho a manera de dialogo que passo entre los illustrissimos señores Don Gonçalo Fernandez de Cordoua llamado Gran capitan Duque de Sessa &c. y Don Pedro Manrrique de Lara duque de Najara: en el qual se contienen muchos exemplos de grandes principes y señores: y excellentes auisos y figuras de guerra muy prouechoso para caualleros, capitanes y soldados.'
+autor: Diego de Salazar
+autor_razeni: 'Salazar, Diego de'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 'asi 1460–1535?, španělský voják ve službách Gonzala Fernándeze de Córdoba (Gran Capitán) v Itálii; autorství je tradiční, tisk jméno autora neuvádí'
+vydani: 'Alcalá de Henares, Miguel de Eguía, 12. května 1536'
+rok: 1536
+katalog: 'BSB Res/2 App.mil. 35; BV001489751 (katalog BSB vede dílo pod jménem mluvčího „Fernandez, Gonçales“)'
+rozsah: '[2], 66 listů, 2°, gotická sazba, dřevořezové obrazce šiků a ležení'
+jazyk: es          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ŠPANĚLSKÝ text a tvary
+jazyk_orig: raně novověká španělština (kastilština)
+popis: >-
+  Dialog o válečném umění mezi Gonzalem Fernándezem de Córdoba, „Velkým kapitánem“, a Pedrem Manrique de Lara,
+  vévodou z Nájery, v sedmi knihách. Volně přepracovává Machiavelliho „Dell'arte della guerra“ (1521) pro španělské
+  prostředí: výběr a výcvik vojáků, zbraně a šikování pěchoty a jízdy podle římského vzoru, bitva, pochod, ležení,
+  obléhání a obrana měst, s příklady ze španělských tažení v Itálii a obrazci šiků a ležení.
+prekladatel: Přepis ze skenu (OCR jen pomocně) a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Titulní list (sken 3) a jeho rub s druhým titulem a věnováním Diegu de Vargas de Carvajal (sken 4) tvoří s nefoliovaným
+  prologem (list [2], sken 5–6) předsádku. Text je foliován 1–66: list N r = sken 2N + 5, list N v = sken 2N + 6
+  (fol. 1 r = sken 7, fol. 66 r s tiráží = sken 137). Desky a prázdné předsádky (skeny 1–2, 138–144) se vynechávají.
+zdroj_textu: 'Španělský text je přepsán podle digitalizace Bayerische Staatsbibliothek München (Res/2 App.mil. 35, bsb10196118), OCR BSB sloužilo jen pomocně;'
+
+sken:
+  instituce: Bayerische Staatsbibliothek München
+  kratce: BSB
+  portal: digitale-sammlungen.de
+  paticka: 'Sken: Bayerische Staatsbibliothek München (No Copyright – Non-Commercial Use Only)'
+  signatura: Res/2 App.mil. 35
+  id: bsb10196118
+  urn: urn:nbn:de:bvb:12-bsb10196118-0
+  url_dilo: https://www.digitale-sammlungen.de/de/view/bsb10196118
+  url_strana: https://www.digitale-sammlungen.de/de/view/bsb10196118?page={sken}
+  url_obrazek: https://api.digitale-sammlungen.de/iiif/image/v2/bsb10196118_{sken5}/full/{sirka},/0/default.jpg
+  licence: 'No Copyright – Non-Commercial Use Only (NoC-NC 1.0); digitalizace: Bayerische Staatsbibliothek München'
+  poznamka: 'Sken = číslo snímku v MDZ (page=N). List N r = sken 2N + 5, N v = sken 2N + 6; titul sken 3, rub titulu sken 4, prolog sken 5–6.'
+
+predsadka: [titul, u001v, u002r, u002v]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je ŠPANĚLSKY (Alcalá 1536). Pole `de` obsahuje španělský text. Sazba je gotická (rotunda)
+  s hustými zkratkami. OCR BSB (zdroje/ocr_bsb/NNNN.txt, NNNN = sken, čtyřmístně) je jen orientační – plete b/h
+  („bombre“ = hombre), f/ſ, ç, zkratky a slova na koncích řádků. Text přepisuj ZE SKENU, OCR použij k rychlému čtení.
+  Zachovej pravopis tisku (u/v a i/j podle tisku: auer, vna, yo; ç, ss, x: dixo, exercito; & ponech; velká písmena
+  podle tisku), dlouhé ſ převáděj na s, zkratky rozepiš (tilda nad samohláskou → n/m: cõ → con, tpo → tiempo,
+  q̃ → que, ꝑ / p̃ → per / pre / par podle smyslu, đ → de, ⁊ → y), akcenty nedoplňuj. Lomítko „/“ tisku je čárka –
+  převeď na čárku. Vynech živé záhlaví („Libro primero. Fol. j.“), foliaci, signatury (a ij) a kustody.
+
+  STRUKTURA: titul (sken 3), rub titulu s druhým titulem a věnováním „Dirigido al muy Magnifico Señor Diego de
+  Vargas de Caruajal“ (sken 4), prolog (sken 5–6, „Prologo“, oslovuje „muy magnifico señor“), sedm knih „Libro
+  primero … septimo del arte de la guerra“ (začátky: fol. 1 r, 10 r, 25 v, 36 r, 44 v, 49 v, 58 v; podle záhlaví
+  „Libro N“), tiráž na fol. 66 r. Dialog: mluvčí jsou označeni jmény / zkratkami (Gran Capitán, Duque / Duq.) –
+  každá promluva = nový odstavec, jméno mluvčího ponech na začátku odstavce, jak je v tisku. Úroveň 1 = titul,
+  věnování, prolog, začátky sedmi knih („Libro segundo del arte de la guerra“); úroveň 2 = případné tištěné
+  mezititulky. Jiné nadpisy NEVYMÝŠLEJ.
+
+  OBRAZCE (sken 43, 46–50, 63–65, 84–85, 109 aj.): dřevořezové / sazečské obrazce šiků a ležení s písmeny (C =
+  capitan?, P, S, A … podle legendy v textu) jako blok `obrazek` s výřezem (`obrazky/obrazec-<sken>.jpg`, šířka
+  nejvýš 1600 px) a českým popisem: tvar, počty, význam písmen podle textu, nápisy s překladem. Písmena obrazců
+  do `de` nepřepisuj. Celostránkový obrazec = celá stránka bez okrajů skeneru. Ozdobné iniciály nevyřezávej.
+
+  TERMINOLOGIE (výchozí; glosář glosar/jazyky/es.yaml; drž se italských knih – della Valle 1528, Cataneo 1574 – a
+  Machiavelliho pojmů): capitan = kapitán, Gran Capitan = Velký kapitán (Gonzalo Fernández de Córdoba), coronel =
+  plukovník, condestable = konetábl, alferez = praporečník, vandera / bandera = prapor, sargento = šikovatel, cabo
+  de esquadra = desátník, centurion = setník, decurion = desátník (u Římanů dekurio), batallon = bataillon, esquadron
+  = šik, batalla = šik / hlavní voj / bitva podle smyslu, vanguardia = předvoj, retaguardia = zadní voj, cuerno /
+  ala = křídlo, frente = čelo, fila / hilera = řada / zástup, compañia = setnina, legion = legie, cohorte = kohorta,
+  manipulo = manipul, hastados / principes / triarios / velites = hastáti / principové / triáriové / velité, piquero
+  = pikenýr, pica = píka, alabarda = halapartna, rodela / escudo = štít (rodelero = štítonoš), escopeta = ručnice,
+  escopetero = střelec z ručnice, arcabuz = arkebuza, ballesta = kuše, ballestero = kušiník, hombre de armas =
+  kyrysník, cauallo ligero = lehký jezdec, ginete = jinet (lehký jezdec), artilleria = dělostřelectvo, real / campo
+  = ležení (campo i vojsko podle smyslu), exercito = vojsko, soldado = voják, sueldo = žold, Señor = pán, vuestra
+  señoria = Vaše Milost.

@@ -119,7 +119,12 @@ válečníků; mikrofilm Early English Books v Internet Archive; nefoliovaná p�
 a `chantareau-1540` (Jacques Chantereau, Le miroir des armes militaires et instruction des gens de pied – **francouzský
 rukopis** kolem 1540, BnF Français 650, `jazyk: fr`, foliováno; věnovací exemplář pro Františka I. s kresbami šiků
 v ozdobných rámech a skládanými tabulemi fol. 31–40; sken Gallica (f = zobrazení), přepis paleograficky z PDF,
-protože Gallica blokuje automatický přístup; list N r = f 2N + 5, skládané listy N r = f 4N − 56, N v = f 4N − 55).
+protože Gallica blokuje automatický přístup; list N r = f 2N + 5, skládané listy N r = f 4N − 56, N v = f 4N − 55)
+a `salazar-1536` (Diego de Salazar, Tratado de re militari, Alcalá de Henares 1536 – **španělský originál**, `jazyk: es`,
+foliováno; dialog Gonzala Fernándeze de Córdoba („Gran Capitán“) s vévodou z Nájery v sedmi knihách, volné
+přepracování Machiavelliho „Dell'arte della guerra“; sken BSB bsb10196118 (NoC-NC), přepis ze skenu, OCR BSB jen
+pomocně; fol. N r = sken 2N + 5; obrazce šiků a ležení s legendou značek na fol. 18 v; španělské tvary glosáře
+normalizuje build jako francouzské).
 
 ## Web
 - čtení po **kapitolách** (`#/kap/<id>`) i po **stranách tisku** (`#/strana/018r`), šipky ← → listují,

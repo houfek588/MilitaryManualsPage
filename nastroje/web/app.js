@@ -11,7 +11,7 @@ const normObecna = s => String(s || '').toLowerCase().replace(/ſ/g,'s').replace
 // raně novověká angličtina (jazyk: en): vv/w, u/v, i/j/y, ck/k, z/s, zdvojená písmena, koncové e – jako norm_en v build.py
 const normEn = s => { const x = String(s || '').toLowerCase().replace(/ſ/g,'s').replace(/vv/g,'w').replace(/[^a-z]/g,'').replace(/v/g,'u').replace(/j/g,'i').replace(/y/g,'i').replace(/ck/g,'k').replace(/z/g,'s').replace(/(.)\1+/g,'$1'); return x.length > 3 && x.endsWith('e') ? x.slice(0, -1) : x; };
 const normFr = s => String(s || '').toLowerCase().replace(/ſ/g,'s').replace(/ß/g,'ss').replace(/œ/g,'oe').replace(/æ/g,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]/g,'').replace(/v/g,'u').replace(/[jy]/g,'i').replace(/(.)\1+/g,'$1');
-const vyberNorm = jaz => jaz === 'de' ? normNem : jaz === 'it' ? normIt : jaz === 'en' ? normEn : jaz === 'fr' ? normFr : normObecna;
+const vyberNorm = jaz => jaz === 'de' ? normNem : jaz === 'it' ? normIt : jaz === 'en' ? normEn : jaz === 'fr' || jaz === 'es' ? normFr : normObecna;
 // bezDiakritiky, plain a najdiPozici jsou ve společném jádru (jadro.js) – sdílí je čtečka, Knihovna i Hledání
 const {bezDiakritiky, plain, najdiPozici} = typeof window !== 'undefined' && window.JADRO ? window.JADRO : require('./jadro.js');
 

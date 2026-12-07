@@ -241,6 +241,7 @@ def norm_fr(s):
 
 
 KONCOVKY_FR = ('s', 'x')   # množné číslo (soldats, cheuaux → vypsat zvlášť)
+KONCOVKY_ES = ('s', 'es')   # španělské množné číslo (capitanes, soldados)
 
 
 def norm_obecna(s):
@@ -257,7 +258,7 @@ JAZYKY = {
     'it': dict(nazev='Italština', orig='Italský originál', titul='Frontespizio', norm=norm_it, koncovky=()),
     'fr': dict(nazev='Francouzština', orig='Francouzský originál', titul='Page de titre', norm=norm_fr, koncovky=KONCOVKY_FR),
     'la': dict(nazev='Latina', orig='Latinský originál', titul='Titulus', norm=norm_obecna, koncovky=()),
-    'es': dict(nazev='Španělština', orig='Španělský originál', titul='Portada', norm=norm_obecna, koncovky=()),
+    'es': dict(nazev='Španělština', orig='Španělský originál', titul='Portada', norm=norm_fr, koncovky=KONCOVKY_ES),   # španělština 16. stol.: stejná normalizace jako FR (u/v, i/j/y, bez diakritiky, zdvojená písmena)
     'nl': dict(nazev='Nizozemština', orig='Nizozemský originál', titul='Titelblad', norm=norm_obecna, koncovky=()),
     'en': dict(nazev='Angličtina', orig='Anglický originál', titul='Title page', norm=norm_en, koncovky=KONCOVKY_EN),
     'pl': dict(nazev='Polština', orig='Polský originál', titul='Karta tytułowa', norm=norm_obecna, koncovky=()),

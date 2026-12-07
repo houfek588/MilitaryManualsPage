@@ -5340,3 +5340,13 @@ hesla:
   kategorie: zold
   hledat: ['\bkontrolor\w*']
   pozn: 'Contrerolleur – úředník, který při přehlídce kontroluje stavy rot a výplatu žoldu.'
+- id: pesak
+  cs: pěšák
+  kategorie: jednotky
+  hledat: ['\bpěšá(k|c)\w*']
+  pozn: 'Pěší voják (španělsky infante); souhrnně pěchota.'
+- id: domobrana
+  cs: domobrana
+  kategorie: jednotky
+  hledat: ['\bdomobran\w*']
+  pozn: 'Ordenança (Machiavelliho ordinanza) – vojsko z vlastních poddaných, odvedené podle zákona a cvičené v době míru, na rozdíl od najatých žoldnéřů.'

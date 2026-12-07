@@ -1,0 +1,48 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 3
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    INITIVM SAPIENTIE TIMO[R] DOMINI
+  cs: |-
+    Počátek moudrosti je bázeň Hospodinova.[^1]
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Tratado de Re Militar[i].
+  cs: |-
+    Pojednání o vojenství.[^2]
+- typ: obrazek
+  soubor: titul-erb.jpg
+  popis: |-
+    Dřevořezový erb uprostřed titulní strany: turnajový štít (tarč) s vykrajovanými, na koncích stočenými okraji, bez přilby, klenotu a barev. Štít je polcený: v pravé polovině (heraldicky; pro diváka vlevo) popelčina (šp. veros) – řady zvonovitých tvarů střídavě postavených a převrácených, šrafovaných vodorovně; v levé polovině pokosné břevno (šikmý šrafovaný pruh od horního rohu u středu štítu k dolnímu okraji). Podle předmluvy (list [2] v) je to erb a deviza adresáta věnování Diega de Vargas de Carvajal, které autor dal otisknout „na začátku tohoto pojednání“. Pokosné břevno odpovídá erbu rodu Carvajalů, popelčina je snad znamení Vargasů (neověřeno). Celou stranu obklopuje dřevořezový architektonický rám (pilastry s rozvilinami ve vázách, kladí s andělskými hlavičkami a nápisem INITIVM SAPIENTIE TIMOR DOMINI, dole rohy hojnosti s putti); rám ani natržený a posunutý pravý horní roh listu (prosvítá jím zrcadlově text rubu) výřez nezachycuje.
+- typ: odstavec
+  de: |-
+    Tratado de Caualleria hecho a manera de dialogo que passo entre los illustrissimos señores Don Gonçalo Fernandez de Cordoua llamado Gran capitan Duque de Sessa. &c. y Don Pedro Manrique de Lara duque de Najara: en el qual se contienen muchos exemplos de grandes principes, y señores: y excellentes auisos y figuras de guerra muy prouechoso para caualleros, capitanes, y soldados, nueuamente impresso con licencia, y priuilegio Real por tiempo de diez años.
+  cs: |-
+    Pojednání o rytířství[^3] sepsané formou rozhovoru, který se odehrál mezi nejjasnějšími pány donem Gonzalem Fernándezem de Córdoba, zvaným Velký kapitán, vévodou ze Sessy atd., a donem Pedrem Manrique de Lara, vévodou z Nájery.[^4] Obsahuje mnoho příkladů velkých knížat a pánů a výtečná ponaučení a válečné obrazce, velmi prospěšné pro rytíře, kapitány {capitanes} a vojáky {soldados}. Nově vytištěno s královským povolením a výsadou na dobu deseti let.
+- typ: odstavec
+  de: |-
+    Esta tassado a quatro reales.
+  cs: |-
+    Úřední cena stanovena na 4 realy.[^5]
+poznamky:
+- n: 1
+  text: |-
+    Nápis na kladí dřevořezového rámu (Ž 111,10; Př 1,7: „Initium sapientiae timor Domini“). Konec slova TIMOR zakrývá okraj natrženého a posunutého pravého horního rohu listu (viz pozn. na rubu titulu); doplněno v [ ].
+- n: 2
+  text: |-
+    Latinský název „De re militari“ (o vojenství) zná čtenář z Vegetia; tisk ho uvádí červeně v horní části rámu. Poslední písmeno zakrývá týž natržený roh listu, doplněno podle smyslu.
+- n: 3
+  text: |-
+    Caualleria – zde rytířství, tj. válečné povolání šlechtice a jezdce a jeho umění, nikoli jen jízda. Dílo samo pojednává o celém vojenství (výběr, výzbroj a šikování pěchoty i jízdy, ležení, obléhání).
+- n: 4
+  text: |-
+    Gonzalo Fernández de Córdoba (1453–1515), zvaný Gran Capitán, vítěz od Cerignoly a Garigliana (1503), místokrál neapolský, vévoda z Terranovy a ze Sessy. Pedro Manrique de Lara (1443–1515), 1. vévoda z Nájery a hrabě z Treviña. Rozhovor je literární fikce podle vzoru Machiavelliho dialogu „Dell'arte della guerra“ (1521).
+- n: 5
+  text: |-
+    Tasa – úřední prodejní cena knihy, kterou v Kastilii stanovovala královská rada a tisk ji musel uvádět; real – stříbrná kastilská mince. Pod textem vpravo je rukou připsáno „51 m“ (snad stará signatura nebo cenová poznámka).

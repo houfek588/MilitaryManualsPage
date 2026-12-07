@@ -1,0 +1,58 @@
+id: 010r
+list: 10 r
+strana: recto
+sken: 25
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    antiguos de los mas ricos: teniendo respecto a las edades, y calidades de los hombres. Elegian trezientos cauallos para cada legion, en tal manera que los caualleros Romanos en vn exercito consular no pasauan el numero de seyscientos, avnque yo los elegiria doblados, pero quanto a los antiguos no eran mas.
+  cs: |-
+    u starých [Římanů] z nejbohatších, s ohledem na věk a postavení mužů. Pro každou legii {legion} vybírali tři sta jezdců, takže římských jezdců nebylo v konzulském vojsku {exercito} víc než šest set. Já bych jich sice vybral dvakrát tolik, ale u starých jich víc nebylo.
+- typ: odstavec
+  de: |-
+    (El duque.) Hariades vos ordenança de caualleros para exercitar los en casa, y seruiros dellos al tiempo necessario.
+  cs: |-
+    Vévoda: Zřídil byste jezdeckou domobranu {ordenança},[^1] abyste jezdce cvičil doma a v čas potřeby se jimi posloužil?
+- typ: odstavec
+  de: |-
+    (Gran capitan.) Antes es necessario, y no se puede hazer de otra manera si quereys que tengan armas que sean suyas, y para no tener necessidad de tomar los que vsan la guerra por officio, y en la elecion haria como los Romanos, tomaria de los mas ricos, y daria les capitanes en la manera que agora se da a los otros, y armar los ya, y haria los exercitar justando, y corriendo lanças, y haziendo ansi mismo en los dias de fiesta que se exercitasen en las cosas que a tales hombres conuiene.
+  cs: |-
+    Velký kapitán: Ba je to nezbytné a jinak to udělat nelze, chcete-li, aby měli vlastní zbraně a abyste nemusel brát ty, kdo vedou válku jako řemeslo. Při výběru bych postupoval jako Římané: bral bych z nejbohatších, dal bych jim kapitány {capitanes} tak, jak se nyní dávají ostatním, ozbrojil bych je a dal bych je cvičit v klání a běhání s kopím; a také bych jim ve sváteční dny nechal cvičit to, co se na takové muže sluší.
+- typ: odstavec
+  de: |-
+    (El duque.) A essos tales seria por ventura bien dar les algun acostamiento.
+  cs: |-
+    Vévoda: Takovým by snad bylo dobré dávat nějaké služné.[^2]
+- typ: odstavec
+  de: |-
+    (Gran capitan.) Bien seria mas tanto solamente, quanto fuesse necessario para mantener el cauallo, por que haziendo hazer costa a los vasallos quexarse yan: no embargante que en el Andaluzia se vsa por las quantias tener armas, y cauallo sin dar les ningun sueldo, pero para tener buena gente de armas con pagar les el cauallo, o el arnes, y despues pagalle la costa del cauallo bastaria, y seria mucha menos costa, que tener la gente de armas al sueldo, y quanto al numero, y a la manera del armar, yo lo dire en su lugar, que sera quando os aure dicho como se han de armar los infantes, y como se han de ordenar para dar la batalla.
+  cs: |-
+    Velký kapitán: Bylo by to dobré, ale jen tolik, kolik je třeba na vydržování koně; kdyby totiž poddaným vznikaly náklady, stěžovali by si. Sice je v Andalusii obyčejem, že se podle majetkového odhadu[^3] drží zbroj a kůň, aniž by se za to dával nějaký žold {sueldo}; ale chcete-li mít dobré kyrysníky {gente de armas}, stačilo by zaplatit jim koně nebo zbroj {arnes} a potom jim hradit náklady na koně. To by vyšlo mnohem levněji než držet kyrysníky na žoldu. Co se týče počtu a způsobu výzbroje, o tom promluvím na svém místě, totiž až vám povím, jak se mají ozbrojit pěšáci {infantes} a jak se mají šikovat k bitvě.
+- typ: odstavec
+  de: |-
+    fin del primero.
+  cs: |-
+    Konec první [knihy].
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Libro segundo del arte de la guerra sacado de muchas escripturas, y vsos antiguos, y modernos por el capitan Diego de Salazar.
+  cs: |-
+    Druhá kniha o válečném umění, vybraná z mnoha spisů a ze starých i nových obyčejů kapitánem Diegem de Salazar.[^4]
+- typ: odstavec
+  de: |-
+    YO creo y avn digo que es necessario que hallados los hombres los deuen armar, y queriendo hazer esto es cosa necessaria examinar que armas vsauan los antiguos, y de aquellas elegir las mejores, y de las de nuestro tiempo ayuntar las mas necessarias. Los Romanos diuidian su infanteria en pesada, y ligeramente armados, y a todos aquellos de armas ligeras nombrauan por vn mismo nombre Velites: debaxo deste nombre se entienden todos aquellos que tirauan con la honda, y con la vallesta, y con dardos. La mayor parte dellos trayan para su defensa vna celada, y vna rodela en el braço, y estos peleauan fuera de la orden que tenian apartados de las armas
+  cs: |-
+    Domnívám se, ba přímo tvrdím, že když už jsou muži vybráni, je třeba je ozbrojit. Chceme-li to učinit, je nutné prozkoumat, jaké zbraně užívali staří, vybrat z nich ty nejlepší a připojit k nim nejpotřebnější ze zbraní naší doby. Římané dělili svou pěchotu {infanteria} na těžce a lehce ozbrojené a všechny lehkooděnce nazývali jedním jménem velité {Velites}. Pod tímto jménem se rozumějí všichni, kdo stříleli z praku, z kuše {vallesta} a házeli oštěpy {dardos}. Většina z nich nosila k obraně přilbu {celada} a na paži okrouhlý štít {rodela}; ti bojovali mimo sestavu, odděleni od
+poznamky:
+- n: 1
+  text: Ordenança – zde ve smyslu Machiavelliho „ordinanza“, tj. domobrana z vlastních poddaných, odvedená, cvičená v míru a povolávaná v čas války (na rozdíl od najatých žoldnéřů). Na jiných místech znamená totéž slovo šik, sestavu.
+- n: 2
+  text: Acostamiento – kastilský roční plat, jímž koruna nebo velmož vázal šlechtice a jezdce, aby byli s koněm a zbraní kdykoli připraveni k službě.
+- n: 3
+  text: Por las quantias – narážka na andaluské „caballeros de cuantía“ (de premia), měšťany povinné podle odhadu jmění držet na vlastní náklad koně a zbroj.
+- n: 4
+  text: Druhá kniha začíná dřevořezovou ozdobnou iniciálou s postavou učence v čepici, s páskou a sloupem (nevyřezáno); text odpovídá začátku 2. knihy Machiavelliho „Dell'arte della guerra“. V nadpisu je jako původce uveden kapitán Diego de Salazar, jinak tisk autora na titulu nejmenuje.

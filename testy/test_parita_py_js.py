@@ -68,6 +68,7 @@ class TestParitaPyJs(unittest.TestCase):
             "en: inp.en.map(api.vyberNorm('en')),"
             "fr: inp.fr.map(api.vyberNorm('fr')),"
             "frV: api.vyberNorm('fr')('Veldtleger'),"
+            "esV: api.vyberNorm('es')('Cauallería'),"
             "laV: api.vyberNorm('la')('Præsidium'),"
             "lig: api.najdiPozici('Le cœur du régiment', 'coeur'),"
             "ss: api.najdiPozici('Die Kriegßleut ziehen', 'kriegssleut'),"
@@ -86,6 +87,9 @@ class TestParitaPyJs(unittest.TestCase):
         self.assertEqual(build.norm_fr('liures'), 'liures')
         # FR nesmí použít německé v→f / dt→t (jen u/v)!
         self.assertEqual(out['frV'], 'ueldtleger')
+        # ES: stejná normalizace jako FR (u/v, bez diakritiky, zdvojená písmena)
+        self.assertEqual(out['esV'], build.jazyk_info('es')['norm']('Cauallería'))
+        self.assertEqual(out['esV'], 'caualeria')
         self.assertEqual(out['laV'], 'praesidium')
         self.assertEqual(out['lig'], {'od': 3, 'do': 7})
         self.assertEqual(out['ss'], {'od': 4, 'do': 14})
