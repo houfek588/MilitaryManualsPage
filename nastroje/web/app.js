@@ -150,7 +150,7 @@ const eraraId = p => {
 };
 // strana s polem sken_jinde (chybí v hlavním skenu) ukazuje sken jiného exempláře nebo vydání
 const skenPopis = p => p.sj ? esc(p.sj.popis) : `sken č. ${p.sken}`;
-const skenUrl = p => p.sj ? p.sj.strana : M.sken.url_strana.replace('{sken}', p.sken).replace('{erara_id}', eraraId(p));
+const skenUrl = p => p.sj ? p.sj.strana : M.sken.url_strana.replace('{sken}', p.sken).replace('{sken5}', String(p.sken).padStart(5, '0')).replace('{sken4}', String(p.sken).padStart(4, '0')).replace('{erara_id}', eraraId(p));
 const skenObr = (p, w) => p.sj ? p.sj.obrazek.replace('{sirka}', w) : M.sken.url_obrazek.replace('{sken}', p.sken).replace('{sken5}', String(p.sken).padStart(5, '0')).replace('{sken4}', String(p.sken).padStart(4, '0')).replace('{erara_id}', eraraId(p)).replace('{sirka}', w);
 const hlavniOddil = s => { while (s && s.rodic) s = oddil[s.rodic]; return s; };
 const cestaOddilu = s => { const c = []; while (s) { c.unshift(s); s = s.rodic ? oddil[s.rodic] : null; } return c; };

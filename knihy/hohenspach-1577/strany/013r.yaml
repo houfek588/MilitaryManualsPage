@@ -1,0 +1,37 @@
+id: 013r
+list: '13'
+strana: recto
+sken: 45
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - – Walther Wendel von G. j
+  - – Hans Han von Bruck. j
+  - – Stoffel von Nürnberg. ʒ
+  - – Samson Seyler von G. j
+  - – Dauid Linck von Stamach. j
+  - – Hans vom Hag. j
+  - – Daniel Weißmann. j
+  - – Sixt Leble von Dantzig. ʒ
+  - – Dauid Vollkrott von Wien. j
+  - – Stoffel Werlin von Vlm. j
+  cs:
+  - – Walther Wendel z G. j
+  - – Hans Han z Bruck. j
+  - – Stoffel z Norimberka. ½
+  - – Samson Seyler z G. j
+  - – Dauid Linck ze Stamach. j
+  - – Hans vom Hag. j
+  - – Daniel Weißmann. j
+  - – Sixt Leble z Gdaňska. ½
+  - – Dauid Vollkrott z Vídně. j
+  - – Stoffel Werlin z Ulmu. j
+- typ: odstavec
+  de: Person 10. Vbersöld 9.
+  cs: Osob 10. Přeplatků {Vbersöld} 9.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Přepočet: osm položek po j (1 žold = 4 zl.) a dvě po ½ (půl žoldu = 2 zl.) = 9 žoldů (36 zl.). Součet souhlasí. Výklad značek viz [[010v|list 10 v]].

@@ -1,0 +1,35 @@
+id: 033r
+list: '33'
+strana: recto
+sken: 85
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: jhme/ macht jhm einer dardurch guten gunst bey dem Hauptmann.
+  cs: mu k ruce, získá si tím u hejtmana {Hauptmann} dobrou přízeň.
+- typ: odstavec
+  de: |-
+    Vnd wann man vrlaubet/ oder sonsten ein Knecht vom hauffen ziehen wolt/ sol er demselben/ doch auff des Hauptmanns verwilligen/ die Paßbort schreiben/ gebüret jhme von einer Paßborten gewönlich zu lohn/ ein dicker Pfenning oder 20. kr.
+  cs: |-
+    A když se [vojsko] propouští nebo když by chtěl některý knecht {Knecht} jinak od houfu odejít, má mu [písař], ovšem se svolením hejtmana, napsat průvodní list {Paßbort}. Za jeden průvodní list mu obvykle náleží odměna jeden tlustý peníz {dicker Pfenning} neboli 20 krejcarů.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Hernach volget ein Copia einer gemeinen Paßborten/ Doch wie es einer am besten kan/ mag ers stellen/ wil jhme hierdurch nicht ordnung geben haben.
+  cs: |-
+    Následuje opis obyčejného průvodního listu {Paßborten}. Každý jej však může sestavit, jak nejlépe umí; nechci mu tím dávat žádný předpis.
+- typ: nadpis
+  uroven: 2
+  de: Copia der Paßborten.
+  cs: Opis průvodního listu
+- typ: odstavec
+  de: |-
+    JCH Hans von Barck/ vnder des Edlen vnd gestrengen Herren Lazari von Schwenden/ Röm. Kay. Mayest. Rathe vnd Oberster/ meines gnedigen Herrn Regiment/ Hauptmann/ vber ein Fendlein Landßknecht/
+  cs: |-
+    Já, Hans von Barck, hejtman {Hauptmann} nad praporcem {Fendlein} lancknechtů {Landßknecht} v pluku {Regiment} urozeného a statečného pána Lazara von Schwendi[^1], rady a plukovníka {Oberster} Jeho římského císařského Veličenstva, svého milostivého pána,
+poznamky:
+- n: 1
+  text: |-
+    Lazari von Schwenden – Lazarus von Schwendi (1522–1583), císařský rada a vojevůdce, v letech 1565–1568 velitel císařských vojsk v Uhrách; vzorový průvodní list je datován v Bratislavě v prosinci 1566 (list 34 r). Hejtman Hans von Barck je jinak neznámý.

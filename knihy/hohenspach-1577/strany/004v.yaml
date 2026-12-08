@@ -1,0 +1,33 @@
+id: 004v
+list: '4'
+strana: verso
+sken: 28
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Wils der Commissari nicht haben / er wird sie wol außthun / Ob aber sach were / daß doch selten geschicht / daß man vnder dem Fenlin ein Steckenknecht haben muß / sol derselbig im Muster Register der letzte Mann geschrieben sein / damit er vnder den ehrlichen Knechten nicht durch darff gehen / es würd sonst schnarchens geben.
+  cs: |-
+    Nebude-li je komisař {Commissari} chtít, už je škrtne. Kdyby však nastal případ – což se ovšem stává zřídka –, že by se u praporce {Fenlin} musel mít profousův pacholek {Steckenknecht}[^1], má být v přehlídkovém rejstříku {Muster Register} zapsán jako poslední muž, aby nemusel procházet mezi počestnými knechty {Knechten}; jinak by z toho bylo reptání.
+- typ: odstavec
+  de: |-
+    Vnnd so man mustern wil / sol des Hauptmanns Schrelber / wie gemeldt / mit zwey gleichlautenden MusterRegistern verfaßt sein / das eine gibet er dem Commissari Musterherren / oder jhrem Schreiber / der dann mustern wil / Das ander behelt er jme.
+  cs: |-
+    A když se má konat přehlídka {mustern}, má být hejtmanův {Hauptmanns} písař, jak řečeno, opatřen dvěma shodnými přehlídkovými rejstříky. Jeden dá komisaři – přehlídkovému komisaři {Musterherren}[^2] – nebo jejich písaři {Schreiber}, který bude přehlídku konat; druhý si ponechá.
+- typ: odstavec
+  de: |-
+    Als dann setzen sich die Musterherren / mit jrem Schreiber nider / deßgleichen der Hauptmann auch mit seinem Schreiber / vnnd vbersehen das forder blat / ob es dem Staat gemeß sey. Dieweil machen die befelchsleut ein Gassen / darnach hebt des Hauptmanns Schreiber an durch zulesen / doch sol er laut ruffen / vnd allwegen drey oder vier Namen zuhauff lesen / vnd
+  cs: |-
+    Potom se přehlídkoví komisaři posadí se svým písařem, stejně tak i hejtman se svým písařem, a prohlédnou přední list, zda odpovídá stavu {Staat}. Mezitím udělají velitelé {befelchsleut} uličku[^3]; potom začne hejtmanův písař předčítat; má však volat nahlas a vždy přečíst tři nebo čtyři jména najednou, a
+poznamky:
+- n: 1
+  text: |-
+    *Steckenknecht* – pomocník profousa (biřic). Jeho služba byla pokládána za nečestnou, proto knechti nechtěli, aby přehlídkou procházel mezi nimi; *schnarchen* = bručet, reptat.
+- n: 2
+  text: |-
+    *Commissari Musterherren* – tisk spojuje obě označení pro tutéž osobu (komisaře, který přehlídku koná); dále mluví o přehlídkových komisařích v množném čísle. V tisku je *Schrelber* (tisková chyba za *Schreiber*).
+- n: 3
+  text: |-
+    *Gassen* – ulička, kterou knechti při přehlídce jeden po druhém procházejí před komisaři; ti je přitom počítají a prohlížejí jejich výzbroj.

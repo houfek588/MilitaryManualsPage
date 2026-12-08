@@ -1,0 +1,94 @@
+id: 026r
+list: '26'
+strana: recto
+sken: 71
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  pokracovani: true
+  de:
+  - - So gib ich euch 39. Cronen zu 93. kr. Thut
+    - fl. 60. kr. 27.
+  - - Vnd klein gelt darauff
+    - fl. kr. 35.
+  - - Summa
+    - fl. 61. kr. 2.
+  cs:
+  - - Dávám vám tedy 39 korun {Cronen} po 93 kr., to činí
+    - 60 zl. 27 kr.
+  - - A k tomu drobných
+    - 35 kr.
+  - - Součet
+    - 61 zl. 2 kr.[^1]
+- typ: odstavec
+  de: Also seid jr zalt.
+  cs: Tím jste vyplaceni.
+- typ: nadpis
+  uroven: 2
+  de: Schützen Rott.
+  cs: Rota {Rott} střelců {Schützen}
+- typ: tabulka
+  de:
+  - - H. St.
+    - Stentzel M. von Vlm
+    - 30. kr. 12. kr.
+  - - H.
+    - Sixt Saur von Sarbrugk
+    - 1. fl. 20. kr.
+  - - St.
+    - Thoma Miller von Werth
+    - 1. T. 15. kr.
+  - - H. St.
+    - Dauid Meyer von Sultzberg
+    - 20. kr. 14. kr. 15. kr.
+  - - ''
+    - Steffan Schot von Krembs
+    - 1. fl. 1. Thaler.
+  - - H. St.
+    - Michel Lutz von Lan.
+    - 30. kr. 12. kr.
+  - - H.
+    - Wolff Alsing von Preslaw.
+    - ''
+  - - ''
+    - Martin Meyer von P.
+    - ''
+  cs:
+  - - H. St.[^2]
+    - Stentzel M. z Ulmu
+    - 30 kr., 12 kr.[^3]
+  - - H.
+    - Sixt Saur z Sarbrugk
+    - 1 zl. 20 kr.
+  - - St.
+    - Thoma Miller z Werth
+    - 1 tolar[^4], 15 kr.
+  - - H. St.
+    - David Meyer ze Sultzberg
+    - 20 kr., 14 kr., 15 kr.
+  - - ''
+    - Steffan Schot z Krembs
+    - 1 zl., 1 tolar {Thaler}
+  - - H. St.
+    - Michel Lutz z Lan.
+    - 30 kr., 12 kr.
+  - - H.
+    - Wolff Alsing z Vratislavi
+    - ''
+  - - ''
+    - Martin Meyer z P.
+    - ''
+poznamky:
+- n: 1
+  text: |-
+    Konec výplaty rotě dvojžoldnéřů z předchozí strany. Výpočet souhlasí: 39 × 93 kr. = 3627 kr. = 60 zl. 27 kr., s 35 kr. drobných 61 zl. 2 kr. = 112 zl. − 50 zl. 58 kr. Tištěné „fl. 61. kr. 27.“ na předchozí straně je tedy tisková chyba.
+- n: 2
+  text: |-
+    Značky před jmény podle výkladu na [[025r|listu 25 r]]: H. = hákovnice (Hacken), St. = útočná přilba (Sturmhut), které knecht dostal od pána; srazí se mu ze žoldu polovina jejich ceny (hákovnice 4 zl., útočná přilba 2 zl.).
+- n: 3
+  text: |-
+    Částky za jménem jsou peníze, které si knecht během měsíce vypůjčil (entlehnet) a které se mu při výplatě srážejí.
+- n: 4
+  text: |-
+    T. – zkratka pro Thaler, tolar. Jeho hodnotu tisk neuvádí; z celkové srážky rotě (38 zl. 44 kr., na další straně) vychází patrně 68 krejcarů.

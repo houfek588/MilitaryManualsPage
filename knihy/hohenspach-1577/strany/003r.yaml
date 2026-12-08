@@ -1,0 +1,61 @@
+id: 003r
+list: '3'
+strana: recto
+sken: 25
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Also fein ordentlich / so kan man darumb gute Rechnung geben.
+  cs: Tak pěkně po pořádku; pak lze z toho dobře vyúčtovat.
+- typ: odstavec
+  de: |-
+    Vnnd wann man solche empfangene Harnasch vnd Wehren / wider vnder die Knecht außtheylen wil / sol der Schreiber dasselbig / auff ein langen Zedel aufschreiben / jeden Knecht mit seinem Tauff vnd Zunamen / auch was er empfacht / darzu verzeichnen / fein kurtz / Ein gantze rüstung also. G. R. Ein schwartze also. Sch. R. Eine gestreiffete also / R. R. Eine weisse also. W. R. Ein Hacken also. H. Ein Spieß also. Sp. Ein Sturmhuet also. St. Wie hernachfolgende Namen außweisen.
+  cs: |-
+    A když se mají takto přijaté zbroje {Harnasch} a zbraně {Wehren} znovu rozdělit mezi knechty {Knecht}, má to písař {Schreiber} zapsat na dlouhou ceduli: každého knechta křestním jménem a příjmením a k tomu poznamenat, co dostává, a to pěkně zkrátka: celou zbroj takto: G. R., černou takto: Sch. R., pruhovanou takto: R. R., bílou takto: W. R., hákovnici {Hacken} takto: H., píku {Spieß} takto: Sp., útočnou přilbu takto: St.[^1] – jak ukazují následující jména:
+- typ: tabulka
+  de:
+  - - Simon Schlemer.
+    - G. R. Sp.
+  - - Wolff von Furt.
+    - Sch. R. Sp.
+  - - Hans Sachs von Vlm.
+    - R. R. Sp.
+  - - Niclaus Koch von Fridberg.
+    - W. R. Sp.
+  - - Hanß Bader von Wangen.
+    - W. R.
+  - - Sixt Mayer von Vlm.
+    - Sp.
+  - - Leonhart Kugler von Werth.
+    - H. St.
+  - - Martin Meyer von L.
+    - St.
+  - - Wolff Müller von Stertzing.
+    - H.
+  cs:
+  - - Simon Schlemer
+    - G. R. Sp.
+  - - Wolff z Furt
+    - Sch. R. Sp.
+  - - Hans Sachs z Ulmu
+    - R. R. Sp.
+  - - Niclaus Koch z Fridberg
+    - W. R. Sp.
+  - - Hanß Bader z Wangen
+    - W. R.
+  - - Sixt Mayer z Ulmu
+    - Sp.
+  - - Leonhart Kugler z Werth
+    - H. St.
+  - - Martin Meyer z L.
+    - St.
+  - - Wolff Müller ze Stertzing[^2]
+    - H.
+poznamky:
+- n: 1
+  text: |-
+    Zkratky podle německých slov: G. R. = *gantze Rüstung* (celá zbroj), Sch. R. = *schwartze Rüstung* (černá zbroj), W. R. = *weisse Rüstung* (bílá zbroj), H. = *Hacken* (hákovnice), Sp. = *Spieß* (píka), St. = *Sturmhuet* (útočná přilba). Pruhovaná zbroj má v tisku značku R. R. (ověřeno ve skenu, stejně i ve vzoru níže); proč ne G. R. (*gestreiffte*), tisk nevysvětluje – snad proto, že G. R. už označuje celou zbroj. Kdo nemá značku zbroje (Sixt Mayer, Leonhart Kugler, Martin Meyer, Wolff Müller), dostává jen zbraň nebo přilbu.
+- n: 2
+  text: |-
+    *Stertzing* – Sterzing (Vipiteno) v Jižním Tyrolsku. Ostatní místní jména jsou ponechána v podobě tisku; „von L.“ je zkratka, místo nelze určit.

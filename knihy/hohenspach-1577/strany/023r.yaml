@@ -1,0 +1,29 @@
+id: 023r
+list: '23'
+strana: recto
+sken: 65
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    gemachten/ außgethanen Knechten/ sampt jhren besoldungen/ wie das alt Register ist/ allein daß ich das dedit, so ich an der bezalung hinzu schreibe/ nicht mache.
+  cs: |-
+    uznanými i vyřazenými knechty {Knechten} a s jejich žoldy, tak jak je ve starém rejstříku {Register}; jen to dedit, které připisuji při výplatě, tam nepíšu.
+- typ: nadpis
+  uroven: 2
+  de: Volget/ wie man die Embter besetzen vnd Rotten machen solle etc.
+  cs: Následuje, jak se mají obsazovat úřady a dělat roty atd.
+- typ: odstavec
+  de: |-
+    Nach geschehener Musterung führet der Hauptmann das Fendlein zusammen/ zeiget jhnen die Befelchsleuth an/ Wann solches geschehen/ saget der Feldweibel: Lieben Brüder/ jetzt wöllen wir die Ampter besetzen/ Derhalben welcher ein ehrlichen Mann weiß/ der taugenlich darzu ist/ der zeyg jn an/ vnd fragt erstlich den Furierer vmb/ alda soll der Schreiber mit einer kreyden verfaßt sein/ vnnd dieselbigen/ so angeben werden/ in ein Ring auff die Trummel schreiben/ etwa 3. 4. oder 5. Mann/ wie viel jm dann angeben seind.
+  cs: |-
+    Po vykonané přehlídce {Musterung} svolá hejtman {Hauptmann} praporec {Fendlein} dohromady a představí jim velitele {Befelchsleuth}. Když se to stane, řekne šikovatel {Feldweibel}: „Milí bratři, teď obsadíme úřady. Kdo tedy zná poctivého muže, který se k tomu hodí, ať ho ukáže.“ A nejprve se ptá všech dokola na furýra {Furierer}[^1]. Písař {Schreiber} má být přitom opatřen křídou a ty, kdo budou navrženi, napsat do kruhu na buben, asi 3, 4 nebo 5 mužů, kolik mu jich zrovna udají.
+- typ: odstavec
+  de: Darnach saget der Feldweibel/ jetzt wöllen wir das mehr machen/ darumb
+  cs: 'Potom řekne šikovatel: „Teď budeme hlasovat, proto'
+poznamky:
+- n: 1
+  text: |-
+    Vmbfragen – obejít všechny s otázkou, dát hlasovat; jako první úřad se tedy obsazuje místo furýra.

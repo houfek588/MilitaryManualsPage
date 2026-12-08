@@ -1,0 +1,49 @@
+id: 010v
+list: '10'
+strana: verso
+sken: 40
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - — Hauptmann. viiij
+  - — Jung.
+  - — Lentenampt. vj
+  - — Jung.
+  - — Fenderich. v
+  - — Jung.
+  - — Feldweybel. iij
+  - — Schreibr. j
+  - — Feldscherer. j
+  - — Furirer. j
+  - — Waibel.
+  - — Waibel.
+  cs:
+  - — hejtman {Hauptmann}. viiij[^1]
+  - — pachole {Jung}.
+  - — poručík. vj[^2]
+  - — pachole.
+  - — praporečník {Fenderich}. v
+  - — pachole.
+  - — šikovatel {Feldweybel}. iij
+  - — písař. j
+  - — ranhojič {Feldscherer}. j
+  - — furýr {Furirer}. j
+  - — šikovatel {Waibel}.[^3]
+  - — šikovatel.
+- typ: odstavec
+  de: Person 12. Vbersöld 25.
+  cs: Osob 12. Přeplatků {Vbersöld} 25.[^4]
+poznamky:
+- n: 1
+  text: |-
+    Značky rejstříku (viz [[005r|list 5 r]]): čára — před jménem = uznán při přehlídce; římská číslice vpravo = přeplatek v žoldech po 4 zl. nad základní žold 4 zl. (j = 1 žold = 4 zl.; ½ = půl žoldu = 2 zl. – v tisku zvláštní polovinové znaménko, v přepisu originálu ʒ). Hejtman má tedy 4 + 9 × 4 = 40 zl. měsíčně, poručík 28, praporečník 24, šikovatel 16, písař, ranhojič a furýr po 8 zl.; pacholata a šikovatelé bez čísla jen prostý žold 4 zl.
+- n: 2
+  text: Tisk má „Lentenampt“ – tisková chyba (převrácené u/n) za Leutenampt.
+- n: 3
+  text: |-
+    Waibel – patrně dva obecní šikovatelé (Gemeinweibel) volení knechty; přeplatek nemají.
+- n: 4
+  text: |-
+    Přepočet: viiij + vj + v + iij + j + j + j = 9 + 6 + 5 + 3 + 1 + 1 + 1 = 26 žoldů, tisk uvádí 25 (= 100 zl.). U šikovatele je na skenu zřetelně iij; značka u furýra je porušená (snad j, snad jen skvrna). Kdyby furýr přeplatek neměl, součet by souhlasil. Počet osob (12) souhlasí.

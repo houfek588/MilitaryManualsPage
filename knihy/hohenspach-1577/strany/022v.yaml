@@ -1,0 +1,39 @@
+id: 022v
+list: '22'
+strana: verso
+sken: 64
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Vbersöld 135. Vnd auff 33. Schützen 8 ¼. Sold. Summa aller söld 288 ¼. vnd an gelt/ 1153. fl. die bezalung empfangen hab/ Zu vrkund mit eigener hand vnderschrieben/ vnd gewöhnlichem Pittschier fürgedruckt. Geben zu Closter Newburg den 13. Aprilis/ Anno 66.
+  cs: |-
+    135 přeplatků {Vbersöld} a na 33 střelců {Schützen} 8 ¼ žoldu {Sold}, úhrnem všech žoldů 288 ¼, v penězích 1153 zlatých {fl.}[^1], výplatu přijal. Na svědectví toho vlastní rukou podepsáno a obvyklou pečetí přitištěno. Dáno v Klosterneuburgu 13. dubna léta [15]66[^2].
+- typ: nadpis
+  uroven: 2
+  de: Volget die bezalung.
+  cs: Následuje výplata
+- typ: odstavec
+  de: |-
+    Die erste bezalung/ thue ich gemeiniglich nach dem Muster Register (darinn die Rotten eingeschrieben sind) vnd nicht nach den Rotten/ Auch wissen etliche nicht/ wann man die Rotten macht/ ob sie gut gemacht/ oder ausgethan seind worden/ Es weiß auch offt mancher nit/ was jme an der Musterung für besoldung ist gemacht worden/ so kan ichs im Musterregister/ wann ich daraus zal/ fein sehen was jeder für besoldung hat.
+  cs: |-
+    První výplatu dělávám obvykle podle přehlídkového rejstříku {Muster Register} (v němž jsou zapsány roty {Rotten}), a ne podle rot. Někteří totiž, když se dělají roty, nevědí, zda byli uznáni, nebo vyřazeni[^3]; a leckdo často ani neví, jaký žold {besoldung} mu byl při přehlídce {Musterung} přiznán. V přehlídkovém rejstříku pak, když z něho platím, pěkně vidím, jaký žold kdo má.
+- typ: odstavec
+  de: |-
+    Vnnd wann ich ein bezalt hab/ so schreibe ich hinden an den Namen dedit, laß mich auch die mühe nicht verdriessen/ schreib darnach dasselb alt Musterregister gleich wider ab/ mit allen gut
+  cs: |-
+    A když jednomu zaplatím, napíšu za jeho jméno dedit[^4]. Nelituji ani té námahy a potom celý ten starý přehlídkový rejstřík hned znovu opíšu se všemi
+poznamky:
+- n: 1
+  text: |-
+    Částky souhlasí se závěrem vzorového rejstříku na [[018v|listu 18 v]] (288 ¼ žoldu × 4 zl. = 1153 zl.).
+- n: 2
+  text: |-
+    „Anno 66“ = 1566, jak uvádí i záhlaví vzorového rejstříku ([[010r|list 10 r]]); závěr rejstříku na [[018v|listu 18 v]] má u téže přehlídky rok 1560.
+- n: 3
+  text: |-
+    Gut gemacht – uznán a zapsán se žoldem; ausgethan – vyřazen, nepřijat (srov. čárku „gut“ v rejstříku).
+- n: 4
+  text: Dedit (lat.) – „dal“, tj. vyplaceno.

@@ -1,0 +1,30 @@
+id: 002r
+list: '2'
+strana: recto
+sken: 23
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    gehörig / da der Musterplatz ist / auff welchen tag er erscheinen sol / vnd wie der Furirer heißt / jme nachzufragen. Die Paliten sol also lauten.
+  cs: |-
+    patří, kde je přehlídkové místo {Musterplatz}, kterého dne se má dostavit a jak se jmenuje furýr {Furirer}, aby se po něm mohl ptát. Lístek má znít takto:
+- typ: odstavec
+  de: |-
+    Zu Closternewburg / ist der Musterplatz / auff den 10. Aprilis alda zu erscheinen / vnd Hauptmann Hans von Bärch / der Furirer heißt Leonhart von Koburg.
+  cs: |-
+    V Klosterneuburgu[^1] je přehlídkové místo, dostavit se tam 10. dubna; hejtman {Hauptmann} Hans von Bärch, furýr se jmenuje Leonhart von Koburg.
+- typ: odstavec
+  de: |-
+    So bald ein Schreiber auff den Musterplatz kompt / sol er zum Furirer gehen / jhne befragen / was für Knecht kommen sein / vnd mit jme in alle Losement gehen / jeden Knecht / jnsonderheit auffschreiben / ob er gerüst / oder mit einem Hacken kommen sey / vnd wer jhn angenommen / vnd was für Lauffgelt er empfangen hab / Zu sollichem hab ich jedem gewerbsmann ein sondern zedel / kan ich als dann mit jhnen / von des Hauptmanns wegen / gute raittung thun / vnnd nicht betrogen werden / Dann ein Schreiber ist in allweg schuldig des Hauptmanns nutz vnd frommen zufördern / vnd schaden zuwarnen.
+  cs: |-
+    Jakmile písař {Schreiber} přijde na přehlídkové místo, má jít k furýrovi, zeptat se ho, kteří knechti {Knecht} přišli, obejít s ním všechna ubytování {Losement} a zapsat každého knechta zvlášť: zda přišel ve zbroji, nebo s hákovnicí {Hacken}, kdo ho přijal a jaké běžné {Lauffgelt} dostal. K tomu mám pro každého verbíře[^2] zvláštní cedulku; pak s nimi mohu jménem hejtmana řádně zúčtovat a nebudu ošizen. Neboť písař je v každém ohledu povinen hájit hejtmanův užitek a prospěch a chránit ho před škodou.
+poznamky:
+- n: 1
+  text: |-
+    *Closternewburg* – Klosterneuburg na Dunaji severně od Vídně (Dolní Rakousy). Jména hejtmana a furýra jsou vzorová.
+- n: 2
+  text: |-
+    *gewerbsmann* – ten, kdo pro hejtmana verbuje (werben) knechty, verbíř; písař si pro každého vede zvláštní cedulku, aby mohl ověřit, komu a kolik běžného vyplatil.

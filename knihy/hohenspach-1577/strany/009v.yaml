@@ -1,0 +1,30 @@
+id: 009v
+list: '9'
+strana: verso
+sken: 38
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sonder mach jhn erst beim abzelen / ich zeichne auch den strich / der gut bedeut / nicht hinzu / sonder nun allein die vbersöld fleissig. Darumben hab ein Schreiber selbst gute achtung darauff.
+  cs: |-
+    nýbrž ho udělám teprve při odpočítávání [výplaty]. Nepřipisuji [k jménům] ani čáru, která znamená „uznán“, nýbrž pečlivě jen přeplatky {vbersöld}. Proto ať na to písař {Schreiber} sám dobře dává pozor.
+- typ: odstavec
+  de: |-
+    Wiewol ich gemelt hab / wie auch war ist / daß die Musterherrn / oder Commissarii dem Obersten / vnnd der Oberst seinen Hauptleuthen das forder blat gibt / so wil ich an jhnen nachgesetztes klein Muster Register in ein gemein forder blatt stellen / damit es einem gantzen Musterregister gleich seye.
+  cs: |-
+    Ačkoli jsem uvedl – a je to také pravda –, že přední list[^1] dávají přehlídkoví komisaři {Musterherrn} čili komisaři plukovníkovi {Obersten} a plukovník svým hejtmanům {Hauptleuthen}, chci přesto níže uvedený malý přehlídkový rejstřík {Muster Register} opatřit obecným předním listem, aby se podobal celému přehlídkovému rejstříku.
+- typ: odstavec
+  de: |-
+    Es sollen auch des Hauptmans / Leutenampts / Fenderichs / Feldweybels / Schreibers / Feldscherers / der Spielleut / Trabanten / vnd aller Befelchsleute Namen / so am fordern blat begriffen seind / sampt allem des Hauptmanns gesindes namen (doch ohne jhren befelch) in das Muster Register gesetzt werden.
+  cs: |-
+    Do přehlídkového rejstříku se mají zapsat také jména hejtmana, poručíka {Leutenampts}, praporečníka {Fenderichs}, šikovatele {Feldweybels}, písaře, ranhojiče {Feldscherers}, hudebníků, drabantů {Trabanten} a všech velitelů {Befelchsleute}, kteří jsou uvedeni na předním listu, spolu se jmény veškeré hejtmanovy čeledi (avšak bez uvedení jejich úřadu).
+- typ: odstavec
+  de: Oben auff das Muster Register schreibet man / wie hernach folget.
+  cs: 'Nahoru na přehlídkový rejstřík se píše, jak následuje:'
+poznamky:
+- n: 1
+  text: |-
+    forder blat – přední list přehlídkového rejstříku se stavem (Staat) praporce, tj. rozpisem velitelských míst a jejich žoldů (srov. [[007r|list 7 r]]). Vzor následuje na [[010r|listu 10 r]] a dalších.

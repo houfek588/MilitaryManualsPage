@@ -1,0 +1,34 @@
+id: 027v
+list: '27'
+strana: verso
+sken: 74
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vnd schreibs jeder Rott ordentlich zu/ so kans mir nit fehlen an keinem ort.
+  cs: a každé rotě {Rott} to řádně připíšu; tak se nemohu nikde zmýlit.
+- typ: odstavec
+  de: |-
+    Wann ich also auff die Rotten zahlen wil/ so mach ich in der Nacht zuvor mein Raittung vnnd Außzug/ zu jeder Rott/ vnd schreibs ordentlich/ laß mich die mühe nit verdriessen/ so kom ich darnach bey der bezalung desto behender dardurch.
+  cs: |-
+    Když tedy chci vyplácet po rotách, udělám si noc předtím na každou rotu své vyúčtování a výtah[^1] a řádně je sepíšu a nenechám se tou prací odradit; při výplatě se pak tím rychleji dostanu na konec.
+- typ: odstavec
+  de: |-
+    Es sol auch der Schreiber des Leutenampts/ Fenderichs/ Feldweibels/ seinen vnd aller Befelchsleut Namen/ auch die Jungen/ so nicht in Rotten sein/ mit jren Tauff vnd zunamen/ hinden ins Rottregister schreiben/ vnd fein weit voneinander/ damit er/ was sie entlehnen/ auch jhr besoldung vnd abzug/ darauff auch jr bezahlung/ jedem jnsonderheit hinzu schreiben möge.
+  cs: |-
+    Písař {Schreiber} má také jména poručíka {Leutenampts}, praporečníka {Fenderichs}, šikovatele {Feldweibels}, své vlastní i všech velitelů {Befelchsleut}, a také pacholat {Jungen}, která nejsou v rotách, se křestním jménem i příjmením zapsat vzadu do rotního rejstříku {Rottregister}, a to pěkně daleko od sebe, aby ke každému zvlášť mohl připsat, co si vypůjčí, také jeho žold {besoldung} a srážku a k tomu i jeho výplatu.
+- typ: odstavec
+  de: |-
+    Es sol auch ein jeder Schreiber neben dem Rottregister/ besondere Rottzedel haben/ da allein die Rottmeister mit jren namen auffgeschrieben sein/ dieselben zugebrauchen/ wann man Rottenweiß
+  cs: |-
+    Každý písař má mít vedle rotního rejstříku také zvláštní rotní lístky[^2], na nichž jsou zapsáni jen rotmistři {Rottmeister} svými jmény, aby je mohl použít, když se má po rotách {Rottenweiß}
+poznamky:
+- n: 1
+  text: |-
+    Raittung vnnd Außzug – vyúčtování (Raitung, Rechnung) a výtah z rejstříku, tj. předem připravený rozpis žoldu, srážek a výplaty pro každou rotu.
+- n: 2
+  text: |-
+    Rottzedel – rotní lístek, krátký seznam rot podle jmen rotmistrů, kterým písař vyvolává roty k práci, k výdeji komisu a k výplatě.

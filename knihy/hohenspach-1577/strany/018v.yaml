@@ -1,0 +1,52 @@
+id: 018v
+list: '18'
+strana: verso
+sken: 56
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Anno 1560. Adj. 12. Aprilis hab ich mein Fendlein/ das erstmahl zu Closter Newburg gemustert/ vnd den 13. Dato abgezelt/ welches an der Musterung gehabt/
+  cs: |-
+    Léta 1560, dne 12. dubna[^1], jsem svůj praporec {Fendlein} poprvé podrobil přehlídce {gemustert} v Klosterneuburgu[^2] a 13. téhož měsíce jsem jej vyúčtoval. Při přehlídce měl:
+- typ: tabulka
+  de:
+  - - Personen
+    - '145'
+  - - Darauff gehen Vbersöld
+    - '135.'
+  - - Vnd auff 33. Schützen Hackengelt
+    - 8 ¼.
+  - - Summarum aller Söld
+    - 288 ¼.
+  - - Vnd an gelt zu 60. kr.
+    - 1153. fl.
+  cs:
+  - - osob
+    - '145'
+  - - Na ně připadá přeplatků {Vbersöld}
+    - '135'
+  - - A na 33 střelců {Schützen} hákovné
+    - 8 ¼
+  - - Úhrnem všech žoldů {Söld}
+    - 288 ¼[^3]
+  - - A v penězích, [zlatý] po 60 krejcarech
+    - 1153 zl.[^4]
+- typ: odstavec
+  de: |-
+    Das ist nun eins rechten Musterregisters form/ das schon gemustert/ dargezehlt/ vnd beschlossen ist.
+  cs: |-
+    To je tedy podoba řádného přehlídkového rejstříku {Musterregisters}, který je již po přehlídce, sečtený a uzavřený.
+poznamky:
+- n: 1
+  text: |-
+    Adj. = ad diem, dne; „den 13. Dato“ = 13. téhož měsíce. Rok 1560 nesouhlasí se záhlavím vzorového rejstříku ([[010r|list 10 r]]: „M. D. LXVI.“, tj. 1566) ani s kvitancí na [[022v|listu 22 v]] („Anno 66“); zřejmě tisková chyba místo 1566.
+- n: 2
+  text: Closter Newburg – Klosterneuburg u Vídně.
+- n: 3
+  text: |-
+    V tisku spojuje řádky od „Personen 145“ po „33. Schützen“ svorka s nápisem „Sold“: osoby, přeplatky i hákovné se počítají v žoldech. Výpočet souhlasí: 145 + 135 + 8 ¼ = 288 ¼ žoldu; hákovné činí ¼ žoldu na střelce (33 × ¼ = 8 ¼).
+- n: 4
+  text: |-
+    Jeden žold = 4 zlaté (srov. list 20 r): 288 ¼ × 4 = 1153 zl. Výpočet souhlasí; podrobně je rozepsán na [[020v|listu 20 v]].

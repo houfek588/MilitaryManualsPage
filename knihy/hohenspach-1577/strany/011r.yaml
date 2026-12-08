@@ -1,0 +1,43 @@
+id: 011r
+list: '11'
+strana: recto
+sken: 41
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - — Furierer.
+  - — Trommenschlager. j
+  - — Trommenschlager. j
+  - — Pfeiffer. j
+  - — Pfeiffer. j
+  - — Trabant. j
+  - — Trabant. j
+  - — Reutknecht. j
+  - — Koch.
+  - — Tolmetsch.
+  cs:
+  - — furýr {Furierer}.[^1]
+  - — bubeník. j
+  - — bubeník. j
+  - — pištec. j
+  - — pištec. j
+  - — drabant {Trabant}. j
+  - — drabant. j
+  - — podkoní. j[^2]
+  - — kuchař.
+  - — tlumočník {Tolmetsch}.
+- typ: odstavec
+  de: Person 10. Vbersöld 6.
+  cs: Osob 10. Přeplatků {Vbersöld} 6.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Furýr je v předním listu uveden podruhé (na [[010v|listu 10 v]] „Furirer“ s přeplatkem j, zde „Furierer“ bez přeplatku). Ve stavu praporce bývá vedle furýra i vůdce (Führer); zda jde o něj, nebo o druhého furýra, nelze rozhodnout. Ponecháno podle tisku.
+- n: 2
+  text: |-
+    Reutknecht (Reitknecht) – pacholek starající se o hejtmanovy koně; spolu s kuchařem a tlumočníkem patří k hejtmanově čeledi (srov. [[009v|list 9 v]]). Přeplatek j = 1 žold = 4 zl., tj. celkem 8 zl.
+- n: 3
+  text: |-
+    Přepočet: sedm položek po j = 7 žoldů, tisk uvádí 6 (= 24 zl.). Všech sedm značek je na skenu zřetelných; nesoulad je v předloze. Počet osob (10) souhlasí.

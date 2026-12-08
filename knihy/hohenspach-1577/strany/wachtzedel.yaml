@@ -1,0 +1,219 @@
+id: wachtzedel
+list: skládaná tabule
+strana: recto
+sken: 94
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Wachtzedel.
+  cs: Strážní lístek {Wachtzedel}
+- typ: obrazek
+  soubor: sken-0094.jpg
+  popis: |-
+    Skládaná tabule vevázaná za textem knihy: vzorový strážní lístek, na který autor odkazuje na [[029r|listu 29 r]]. Nahoře velký nadpis „Wachtzedel“. Vlevo je pod sebou 31 řádků se jmény rotmistrů, tedy rot praporce; před každým jménem je písmeno druhu roty: 12 × D. (dvojžoldnéři), 13 × H. (střelci z hákovnic) a 6 × A. (prostí knechti). Vpravo je mřížka deseti sloupců číslovaných 1–10, jeden sloupec na každou stráž; za číslem 10 jsou tři kroužky „o o o“ naznačující, že lze pokračovat dál. Vyplněny jsou jen sloupce 1 a 2 písmeny N (noční stráž) a T (denní stráž): v 1. sloupci 15 rot první stráže, ve 2. sloupci 15 rot druhé stráže, přesně podle výpisů na [[030v|listu 30 v]] a [[031v|31 v]]; řádek Jacoba Maurera z W. zůstal v obou sloupcích prázdný (rota tehdy na stráži nebyla). Sloupce 3–10 jsou prázdné. Pod mřížkou je legenda značek. Přeložený list má ohnuté a na levém okraji natržené místo a zvlněný pravý okraj; text je celý čitelný.
+- typ: tabulka
+  de:
+  - - ''
+    - '1'
+    - '2'
+  - - D. Hans von W.
+    - N
+    - ''
+  - - D. Martin Mel von Aichen.
+    - N
+    - ''
+  - - D. Hans Harn von Kam.
+    - N
+    - ''
+  - - D. Jörg Meser von Velß.
+    - N
+    - ''
+  - - D. Hans Schiller von Z.
+    - T
+    - ''
+  - - D. Jacob Mayer von L.
+    - T
+    - ''
+  - - D. Wolff Schmid von Eysach.
+    - ''
+    - N
+  - - D. Marx Mayer von G.
+    - ''
+    - N
+  - - D. Wolff Hall von Landaw
+    - ''
+    - N
+  - - D. Sixt Mayer von Wahl.
+    - ''
+    - N
+  - - D. Dieterich Schmid von L.
+    - ''
+    - T
+  - - D. Leonhard Laur von St.
+    - ''
+    - T
+  - - H. Hans Wagner von K.
+    - N
+    - ''
+  - - H. Dauid Schuster von D.
+    - N
+    - ''
+  - - H. Cuntz Schmid von L.
+    - N
+    - ''
+  - - H. Hans Weber von G.
+    - N
+    - ''
+  - - H. Johann Mayer von St.
+    - N
+    - ''
+  - - H. Samuel Hiller von D.
+    - T
+    - ''
+  - - H. Hainrich Kolb von D.
+    - ''
+    - N
+  - - H. Steffan Geck von D.
+    - ''
+    - N
+  - - H. Hans Franck von L.
+    - ''
+    - N
+  - - H. Daniel Mayer von F.
+    - ''
+    - N
+  - - H. Cuntz von Detelbach.
+    - ''
+    - N
+  - - H. Jörg Hoher von W.
+    - ''
+    - T
+  - - H. Jacob Maurer von W.
+    - ''
+    - ''
+  - - A. Sixt Leble von W.
+    - N
+    - ''
+  - - A. Simon Schlemer.
+    - N
+    - ''
+  - - A. Jacob Lutz von Berge.
+    - T
+    - ''
+  - - A. Sixt Mager von B.
+    - ''
+    - N
+  - - A. Erhard von L.
+    - ''
+    - N
+  - - A. Hans von Ziegen.
+    - ''
+    - T
+  cs:
+  - - ''
+    - 1. stráž
+    - 2. stráž
+  - - D. Hans z W.
+    - N
+    - ''
+  - - D. Martin Mel z Aichen
+    - N
+    - ''
+  - - D. Hans Harn z Kam
+    - N
+    - ''
+  - - D. Jörg Meser z Velß
+    - N
+    - ''
+  - - D. Hans Schiller ze Z.
+    - T
+    - ''
+  - - D. Jacob Mayer z L.
+    - T
+    - ''
+  - - D. Wolff Schmid z Eysach
+    - ''
+    - N
+  - - D. Marx Mayer z G.
+    - ''
+    - N
+  - - D. Wolff Hall z Landaw
+    - ''
+    - N
+  - - D. Sixt Mayer z Wahl
+    - ''
+    - N
+  - - D. Dieterich Schmid z L.
+    - ''
+    - T
+  - - D. Leonhard Laur ze St.
+    - ''
+    - T
+  - - H. Hans Wagner z K.
+    - N
+    - ''
+  - - H. David Schuster z D.
+    - N
+    - ''
+  - - H. Cuntz Schmid z L.
+    - N
+    - ''
+  - - H. Hans Weber z G.
+    - N
+    - ''
+  - - H. Johann Mayer ze St.
+    - N
+    - ''
+  - - H. Samuel Hiller z D.
+    - T
+    - ''
+  - - H. Hainrich Kolb z D.
+    - ''
+    - N
+  - - H. Steffan Geck z D.
+    - ''
+    - N
+  - - H. Hans Franck z L.
+    - ''
+    - N
+  - - H. Daniel Mayer z F.
+    - ''
+    - N
+  - - H. Cuntz z Detelbach
+    - ''
+    - N
+  - - H. Jörg Hoher z W.
+    - ''
+    - T
+  - - H. Jacob Maurer z W.
+    - ''
+    - ''
+  - - A. Sixt Leble z W.
+    - N
+    - ''
+  - - A. Simon Schlemer
+    - N
+    - ''
+  - - A. Jacob Lutz z Berge
+    - T
+    - ''
+  - - A. Sixt Mager z B.
+    - ''
+    - N
+  - - A. Erhard z L.
+    - ''
+    - N
+  - - A. Hans z Ziegen[^1]
+    - ''
+    - T
+- typ: odstavec
+  de: |-
+    Das D/ bedeut Doppelsoldner. Das H/ Hackenschütz/ das A/ bedeut Einfach knecht. Vnd kan man disen Zedel also lang hinauß zeychnen/ biß man 10. 20. oder 23. Wachten darinn verzeychnet hat.
+  cs: |-
+    D. znamená dvojžoldnéře {Doppelsoldner}, H. střelce z hákovnice, A. prostého knechta {knecht}. A tento lístek lze vést tak dlouho dál, až je v něm zapsáno 10, 20 nebo 23 stráží {Wachten}.
+poznamky:
+- n: 1
+  text: |-
+    Přepis se drží tabule. Výpisy stráží na [[030v|listu 30 v]] a [[031v|31 v]] mají místy jiné podoby jmen (výpis → tabule): Hans Lang von Wimpffen → Hans von W.; Martin Moll → Mel; Hans Han → Harn; Jörg Moser von Welß → Meser von Velß; Samuel Heller → Hiller; Sixt Löble von Waden → Leble von W.; Jacob Lutz von Berga → Berge; Wolff Schmidlen Eißna → Wolff Schmid von Eysach; Marx Meyer von Burgaw → von G.; Steffan Beck → Geck; Daniel Meyer von L. → von F.; Cuntz von Deckelbach → Detelbach; Sixt Meyer von Bamberg → Mager von B.; Jörg Holtzer → Hoher; Hans von Ziegenhain → von Ziegen; Meyer v tabuli vesměs Mayer. Rozdělení rot (D./H./A.) i značky N/T ve sloupcích 1 a 2 s výpisy i s pokynem šikovatele na [[031r|listu 31 r]] přesně souhlasí; jen Jacob Maurer von W. (H.) v žádném výpisu není.

@@ -1,0 +1,59 @@
+id: 002v
+list: '2'
+strana: verso
+sken: 24
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Derhalben hat er bey dem Hauptmann sein gerichte Tafel / neben seiner Besoldung.
+  cs: |-
+    Proto má u hejtmana {Hauptmann} vedle svého žoldu {Besoldung} také prostřený stůl[^1].
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Vnd ob der Herr auff dem Musterplatz / Harnasch / Spieß / Hacken vnd Sturmhüt außgeb / wie allwegen geschicht / sol er dasselbige auffschreiben / also.
+  cs: |-
+    A vydává-li pán na přehlídkovém místě {Musterplatz} zbroje {Harnasch}, píky {Spieß}, hákovnice {Hacken} a útočné přilby {Sturmhüt}, jak se vždy děje, má to písař zapsat takto.
+- typ: seznam
+  de:
+  - Item / empfangen so viel gantz Harnasch.
+  - Item / so viel schwartze mit langen Achseln.
+  - Item / so viel gestreiffte mit langen Achseln.
+  - Item / so viel weisse mit langen Achseln.
+  - Item so viel mit kurtzen Achseln.
+  - Item so viel gemeine Spieß.
+  - Item so viel gar schöne Spieß.
+  - Item so viel Hacken mit Fleschen.
+  - Item so viel Hacken ohne Fleschen.
+  - Item so viel Schützen Hauben.
+  - Item so vil Rüstungen / ohn Sturmhüte.
+  cs:
+  - Dále přijato tolik[^2] celých zbrojí.
+  - Dále tolik černých s dlouhými náramenicemi[^3].
+  - Dále tolik pruhovaných s dlouhými náramenicemi.
+  - Dále tolik bílých s dlouhými náramenicemi.
+  - Dále tolik s krátkými náramenicemi.
+  - Dále tolik obyčejných pík.
+  - Dále tolik zvlášť pěkných pík.
+  - Dále tolik hákovnic s prachovnicemi[^4].
+  - Dále tolik hákovnic bez prachovnic.
+  - Dále tolik střeleckých přileb[^5].
+  - Dále tolik zbrojí bez útočných přileb.
+poznamky:
+- n: 1
+  text: |-
+    *gerichte Tafel* – prostřený stůl, tj. strava u hejtmanova stolu jako součást písařova platu.
+- n: 2
+  text: '*so viel* – „tolik a tolik“: písař sem doplní skutečný počet.'
+- n: 3
+  text: |-
+    *schwartze, gestreiffte, weisse* – zbroje černé (začerněné), pruhované (patrně s leštěnými pruhy na černěném podkladu) a bílé (celé leštěné); *lange / kurtze Achseln* – dlouhé nebo krátké náramenice, plátová ochrana ramen a paží.
+- n: 4
+  text: |-
+    *Fleschen* – prachovnice (láhve na prach) jako příslušenství hákovnice.
+- n: 5
+  text: |-
+    *Schützen Hauben* – lehké přilby (lebky) střelců, odlišné od útočných přileb (Sturmhut).

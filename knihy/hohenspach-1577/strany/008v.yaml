@@ -1,0 +1,31 @@
+id: 008v
+list: '8'
+strana: verso
+sken: 36
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vnnd wenig zu viel / man halt jhme nicht was jhme zugesaget sey worden / so ist der Hauptman bald mit eim Knebelspieß ob jhme / vnd der Profoß mit dem Steckenknecht alda / der muß auch ein thaler haben / Ach Gott was wil dann der Knecht thun / er ist zu weit im Land / muß also bleiben / bekommet einer 8. fl. vnd leßt jme der Hauptmann ein jungen passieren / so ist er wol im bund / etc.
+  cs: |-
+    a řekne-li jen o slovo víc – že se mu nedrží, co mu bylo slíbeno –, hned je nad ním hejtman {Hauptman} s kopím s příčkou[^1] a je tu i profous {Profoß} s profousovým pacholkem {Steckenknecht} – i ten musí dostat tolar {thaler}. Ach Bože, co si má pak knecht {Knecht} počít? Je příliš daleko v [cizí] zemi, a tak musí zůstat. Dostane-li někdo 8 zlatých {fl.} a hejtman mu nechá projít [i] pachole,[^2] je s ním zadobře atd.
+- typ: odstavec
+  de: |-
+    So man aber auff das alt Register in der grossen musterung / wider mustern wolle / so sol man durch den strich — noch ein strich .j. also –+– machen. Mustert man zum dritten mal darauff / macht mans also –+–+– doch sol der Schreiber von merers fleiß wegen / allwegen sein MusterRegister von newem abschreiben / mit allen namen / die so außgethan seind / vnnd die anderen sampt jhren vbersölden / vnd welche außthon seind / thu er auch wider auß / darmit ers gleich habe / wie das alt ist / so der Musterherr in henden hat.
+  cs: |-
+    Má-li se však při velké přehlídce {musterung} znovu přehlížet podle starého rejstříku {Register}, má se přes čáru — udělat ještě jedna čárka .j., takto: –+–.[^3] Přehlíží-li se podle něho potřetí, udělá se to takto: –+–+–. Písař {Schreiber} by však kvůli větší pečlivosti měl vždy svůj přehlídkový rejstřík opsat nanovo se všemi jmény – i s těmi, kdo byli vyškrtnuti – a ostatní i s jejich přeplatky {vbersölden}; ty, kdo byli vyškrtnuti, ať opět vyškrtne, aby jej měl stejný jako starý [rejstřík], který má v rukou přehlídkový komisař {Musterherr}.
+- typ: odstavec
+  de: Wolt man dann wider auff newe
+  cs: Má-li se pak znovu přehlížet podle nového
+poznamky:
+- n: 1
+  text: |-
+    Knebelspieß – kopí s příčnou zarážkou (Knebel) pod hrotem; zde jako hrozba stěžujícímu si knechtovi.
+- n: 2
+  text: |-
+    „leßt jme der Hauptmann ein jungen passieren“ – nejspíš: hejtman mu nechá projít přehlídkou jeho pachole (sluhu) jako knechta, takže si přijde na další žold; *wol im bund* = je s hejtmanem zadobře (spolčen). Výklad nejistý.
+- n: 3
+  text: |-
+    „.j.“ naznačuje v sazbě svislou čárku, kterou se vodorovná čára — přeškrtne; vznikne tak značka –+– (srov. [[005v|list 5 v]]).

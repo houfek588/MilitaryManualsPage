@@ -1,0 +1,29 @@
+id: 019v
+list: '19'
+strana: verso
+sken: 58
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Knecht/ so zur bezahlung beschieden/ vnd per nota verzeichnet seind/ für die Musterherren oder Commissari erfordern/ daselbst was jedem gemacht wird/ fleissig in sein Register schreiben/ So kans jhm nicht fehlen.
+  cs: |-
+    předvolat před přehlídkové komisaře {Musterherren} neboli komisaře {Commissari} ty knechty {Knecht}, kteří jsou k výplatě obesláni a zapsáni per nota[^1], a co se tam komu přizná, pilně zapsat do svého rejstříku {Register}. Tak se nemůže zmýlit.
+- typ: nadpis
+  uroven: 2
+  de: Volgt/ wie man die Register soll ordnen.
+  cs: Následuje, jak se mají rejstříky uspořádat
+- typ: odstavec
+  de: |-
+    Darnach so hebet man mit einander an von blat zu blat abzuzehlen/ jeder in seinem Register/ da sol dann des Hauptmans schreiber gute achtung auff den der mit jm abzelt haben/ vnd sehen das sie gleich zusamen concordieren mit Personen/ Hacken/ vnd vbersöld/ vnd vnden an jedes blat verzeichnen/ wie im Musterregisterlin zusehen/ Macht der/ so mit dir abzelt/ mehr als du hast/ Personen oder vbersöld/ da sich jm in sein Register/ vnd laß es passieren/ setz in das deinig auch/ macht er minder/ so bereds/ damit es gleich werd/ vnd wann man also von blat zu blat/ ordentlicher weis abzelt hat/ so thut man das Register
+  cs: |-
+    Potom se spolu začne list po listu počítat, každý ve svém rejstříku. Hejtmanský písař {Hauptmans schreiber} má přitom dobře dávat pozor na toho, kdo s ním počítá, a hledět, aby se oba rejstříky shodovaly v počtu osob, hákovnic {Hacken} a přeplatků {vbersöld}, a dole na každý list to poznamenat, jak je vidět ve vzorovém rejstříčku[^2]. Napočítá-li ten, kdo s tebou počítá, víc osob nebo přeplatků než ty, podívej se mu do rejstříku, nech to projít a zapiš to i do svého; napočítá-li méně, projednej to s ním, aby se to srovnalo. A když se takto řádně sečte list po listu, obrátí se rejstřík
+poznamky:
+- n: 1
+  text: |-
+    Per nota (lat.) – zapsáni s poznámkou, označeni zvláštní značkou; o jakou značku jde, autor blíže neuvádí.
+- n: 2
+  text: |-
+    Musterregisterlin – vzorový rejstřík otištěný výše ([[010r|listy 10 r]] – 18 r); každá jeho strana má dole součet osob, hákovnic a přeplatků.

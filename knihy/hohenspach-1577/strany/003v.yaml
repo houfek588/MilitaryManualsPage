@@ -1,0 +1,37 @@
+id: 003v
+list: '3'
+strana: verso
+sken: 26
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Also jedem jnsonderheit verzeichnen / doch gibt man gemeiniglich am ersten die Rüstungen / darnach die Spieß / als dann die Hacken / vnnd letzlich die Sturmhüt auß.
+  cs: |-
+    Tak se má každému zvlášť zapsat [co dostal]. Obvykle se však nejprve vydávají zbroje {Rüstungen}, potom píky {Spieß}, pak hákovnice {Hacken} a nakonec útočné přilby {Sturmhüt}.
+- typ: odstavec
+  de: |-
+    Vnd auß disem Zedel muß ichs ins rot Register schreiben / so kan ichs an der bezalung ordentlich abziehen.
+  cs: |-
+    A z této cedule to musím přepsat do rotního rejstříku {Register}[^1]; pak to mohu při výplatě řádně srazit.
+- typ: odstavec
+  de: |-
+    Vnd wann der Schreiber die Knecht also ordenlicher weiß auffgeschriben hat / kan er darnach die Register fleissig stellen.
+  cs: |-
+    A když písař {Schreiber} knechty {Knecht} takto po pořádku zapsal, může potom pečlivě sestavit rejstříky.
+- typ: odstavec
+  de: |-
+    Wann er die MusterRegister schreibt sol er die ehrlichen vom Adel / die so / zuvor befelch gehabt / vnd alle Doppelsöldner zu forderst nacheinander / darnach die Schützen / Letzlichen die einfachen Knecht / mit jren Tauff / Zunamen / vnd von wannen sie sein / ordeutlich in das Muster Register schreiben / vnnd keinem kein zeichen / noch einigen Puncten im ersten Register machen / vnd Muster Register auff gantze blat / doch nicht als 10. Mann an ein blat schreiben / Also zwey gleich lautend Register / da an einem blat / so viel als an dem andern geschrieben stehet / machen.
+  cs: |-
+    Když píše přehlídkové rejstříky {MusterRegister}, má do přehlídkového rejstříku zapsat po pořádku nejprve jednoho po druhém počestné šlechtice, ty, kdo předtím zastávali velitelskou funkci[^2], a všechny dvojžoldnéře {Doppelsöldner}, potom střelce {Schützen} a nakonec prosté knechty, s jejich křestními jmény, příjmeními a místem původu. V prvním rejstříku nemá u nikoho dělat žádné znaménko ani tečku. Přehlídkové rejstříky má psát na celé listy, ale ne víc než 10 mužů na jeden list[^3], a tak udělat dva shodné rejstříky, aby na jednom listu stálo zapsáno tolik co na druhém.
+poznamky:
+- n: 1
+  text: |-
+    *ins rot Register* – tak tisk. Nejspíš jde o rejstřík rot (*Rott Register*), podle něhož se při výplatě srážejí ceny vydaných zbraní a zbroje; doslovné čtení „červený rejstřík“ se v textu jinde nevyskytuje. Čtení není jisté.
+- n: 2
+  text: |-
+    *befelch* – velitelská funkce (u praporce). Z interpunkce tisku („die ehrlichen vom Adel / die so / zuvor befelch gehabt“) není jasné, zda jde o jednu skupinu (šlechtici, kteří už dříve veleli), nebo o dvě (šlechtici a bývalí velitelé); na začátek rejstříku se zapisují patrně proto, že jsou spolu s dvojžoldnéři vedeni s vyšším žoldem.
+- n: 3
+  text: |-
+    *nicht als 10. Mann* – zřejmě „nicht mehr als“, ne víc než deset mužů na list; slovo *mehr* v tisku chybí.

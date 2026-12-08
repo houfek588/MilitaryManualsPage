@@ -98,8 +98,9 @@ tvary:
   batterie: [Batterie, Batterey, Battereyen, Batteries, agger tormentarius, Batterieren]
   bazilisek: [Basilisk, Basilisck, Basiliscus, Rana, Basilisceen, Basiliscen, Basilisca, Basilisco]
   berma: [Berm, Berme, lisiere, margovalli, zehen, füß am Wal]
-  bezci: [Leuffer, Leuffern, verlorne Leuffer]
+  bezci: [Leuffer, Leuffern, verlorne Leuffer, Lauffer, Lauffern]
   bezici-houf: [lauffende hauffen, lauffenden hauffen, lauffende Hauffen]
+  bezne: [Lauffgelt, Laufgelt, Laufgeld, Lauffgeld, Lauffgeldt]
   bezpecny-pruvod: [Sicherung, Troestung, Tröstung]
   biric: [Weiblen, Büttel]
   blida: [Bliden, pleiden]
@@ -327,6 +328,7 @@ tvary:
   - Schlanng
   - Büchsen Schlangen
   - lang Schlangen
+  hakovne: [Hackengelt, Hackengeld, Hackengeldt]
   hakovnice:
   - Hakenbüchse
   - Hackenbuchsen
@@ -398,6 +400,7 @@ tvary:
   - hawptman
   - hawbtmann
   - hauptmener
+  hejtmansky-pisar: [Hauptmans schreiber, Hauptmansschreiber, Hauptmanns schreiber, Hauptmans Schreiber]
   herodes: [Herodes]
   herold: [Herold, Heroldt, Herolt, Ernhold, Ehrnhold, Heerolt, heͤrschreier]
   heslo: [Losung, Wort, Wachtzeychen, wortzeychen, Lofung, heimlichs warzeichen, haimlich loß, Loß, lossung, Lohsung]
@@ -627,6 +630,7 @@ tvary:
   - Quatiermeyster
   - Quartier vnd Wachtmeyster
   kvintlik: [Quintat, quintlin, Quentlein]
+  kvitance: [Quittung, Quitantz, Quittantz, Quittungen, quittieren, quittiren]
   kyneta: [Wassergräblin]
   kyros: [Cyro]
   kyrys: [Küriß, Körres, Cürras]
@@ -678,7 +682,7 @@ tvary:
   marcel: [Marcell, Marzel]
   marius: [Marius]
   markdorf: [Marckdorff]
-  markytan: [Marckitänter, Marquitanter, Marckenter, Marcketenter, Marckatenter, Marcatanten, Mercatanten, Mercatanter, Mercatantern, Mercatander]
+  markytan: [Marckitänter, Marquitanter, Marckenter, Marcketenter, Marckatenter, Marcatanten, Mercatanten, Mercatanter, Mercatantern, Mercatander, Marcadanter]
   marolois: [Maralois]
   matrace: [Materitz, maderitz]
   matros: [Matrosen]
@@ -962,7 +966,7 @@ tvary:
   - spissenn
   pikenyr: [Pickenierer, Pickenirer, Pikenier, Spießknecht, Spießknechten, Picquenier, Pickquenierer, Picquenierer]
   pionyr: [Bineurs, Bioneurs]
-  pisar: [Schreiber, Musterschreiber, Schreibers, Obristen Feldschreiber]
+  pisar: [Schreiber, Schreibers, Obristen Feldschreiber, Schreibr]
   platce-zoldu: [Zahlherr, Zahlherren, Zal oder Pfennigmeystern]
   plechova-nadoba: [Plechenbüchsen, Plechbüchsen, Plechebüchsen, Plechnebüchsen, Plechnerbüchsen, Blechen Büchsen, Blechenbüchen, Blechbüchen]
   plocha-basta: [Blatte Bollwerck, plat Boulevart]
@@ -1015,7 +1019,7 @@ tvary:
   podplukovnik: [Oberst Leutenampt]
   podprapornik: [Vorfendrich, vnderfenerich]
   podzbrojmistr: [Vnterzeugmeister, Vnterzeugmeyster, Vnderzeugmeister]
-  pokladnik: [Pfennigmeister, Pfennigmeyster, Pfenningmeyster, Pfenningmeister, Pfennigmeysters, Tresonier]
+  pokladnik: [Pfennigmeister, Pfennigmeyster, Pfenningmeyster, Pfenningmeister, Pfennigmeysters, Tresonier, Transerier, Transerirer]
   pokuta: [Peen]
   polni-dela: [Feldgeschütz, Feltgeschos, Feldtgeschütz, Feldgschütz, Veld Zewg, veltgeschucz]
   polni-hejtman: [Feldhaubtman, Feldhauptmann, Feldhauptman, Feldhauptmans, Feldthauptman, Feldhauptmanschafft, VeldHauptleütten, Feldoberster, Feldobersten, Feldoberst, Feldöbersten, Veltoberster, Veldt Oberster, Veldtoberster, veldhaptman, Veldoberser, veldthaubtmann, Feldtoberst, Feldtobersten, Feldtoberster, Feldthauptleut, Feldthauptleuten]
@@ -1038,6 +1042,7 @@ tvary:
   - VeldtMarschalck
   - Veldt Marschalck
   - Veldtmarschalck
+  polni-pisar: [Feldschreiber, Feldtschreiber, Feldschreibers, Feldtschreibern]
   polni-sance: [Feldschantz, Feldschantzen, Munitio Campestris, Castellum Campestre, fortino]
   polni-znameni: [Kreide, Kreiden, Kreyde, Kreidenschuß, Kreidenschoß, Feldtzeichen]
   polobasta: [halbe Bollwerck, halben Bollwercken]
@@ -1067,6 +1072,7 @@ tvary:
   - Leuthenannten
   - Zewg Lutinanten
   - Zeüg Lutinant
+  - Leutenampts
   posadka: [Besatzung, Besakung, Besatzungen, Zusatz, Garnison, Guarnison, Besaßung, besetzung]
   postoj: [Postur, Stand, Standt]
   postojovy-sik: [Stellordnung]
@@ -1134,7 +1140,6 @@ tvary:
   - gemustert
   - eingemustert
   - Musterplaß
-  - Muster Register
   - mosterung
   - musterplätzen
   - vngemustert
@@ -1147,6 +1152,8 @@ tvary:
   - Musterzetels
   prehlidkovy-komisar: [Musterherr, Musterherren, Musterherrn, Musterherm, General-Musterherr, Muster Herr, Muster Commissarien, Muster Commissarius, Muster Commissari]
   prehlidkovy-mistr: [Mustermeister, Mustermeyster]
+  prehlidkovy-pisar: [Musterschreiber, Muster schreiber, Musterschreibern]
+  prehlidkovy-rejstrik: [Muster Register, Musterregister, Muster Registers, Musterregisterlin, Musterregisters]
   prijezdne: [anreyt gelt, Anrittgeld, reitgelt, anrit, anrit geld, anrit gelts, anrit gelt, Anritgelt, Anrit gelt, anritgelt, Anreitens, anrits gelt, Anrittgelt, Anrittgeldt]
   prikop: [Graben, Gräben, Fossé, fosse, fossa, greben, blinde Gräben]
   prikryty-pokrm: [verdeckt Essen, verdeckten stücke]
@@ -1243,7 +1250,7 @@ tvary:
   prusmyk: [Paß, peß, Pessen, Päß vnd Clausen]
   prut: [Ruthe, Ruhte, Ruhten, Ruthen, Růden, růdt]
   pruvodce: [Gitz, Wegweiser, Wegführer]
-  pruvodni-list: [Paßport, Paßbort, Paßporten, Paßborten, Paßworten, Pasport, Passeport, Pasporten, Paßpfort, Passporten, Basporten, Pastport, Bassbrůffen, Baßporten]
+  pruvodni-list: [Paßport, Paßbort, Paßporten, Paßborten, Paßworten, Pasport, Passeport, Pasporten, Paßpfort, Passporten, Basporten, Pastport, Bassbrůffen, Baßporten, Paßwort]
   pruzkum: [recognoscieren, Recognoscierer]
   prvni-list: [erste Blat, ersten Blat, ersten Blats, erst Blat]
   pulmesic: [halber Mond, halben Mönen, Halbmön, halbe Mön, halbe Mönd, Halber Mon, demies lunes, luna dimidiata]
@@ -1273,7 +1280,7 @@ tvary:
   recnik: [Fürsprech, Fürsprecher, Fürsprechen, Vorsprecher, Redener]
   reduta: [Reduct, Reducten, Redoute, halbe Reducten, receptus]
   regulus: [Regulo]
-  rejstrik: [Register, kriegß Registern, Registerbücher, zal Register, Muster-rodel, Rödel]
+  rejstrik: [Register, kriegß Registern, Registerbücher, zal Register, Muster-rodel, Rödel, Registerlin]
   remeslny-kus: [werckstück, werck stück]
   retransement: [Retrenchement, Retrenche, Abschnitt, Retranchieren, verschantzungen]
   revers: [Reuers, Reuerß, Revers, Reuers brieff, Gegenreuerß]
@@ -1284,6 +1291,7 @@ tvary:
   rota: [Rotte, Rott, Rotten, Rot, Roten, rotten weise, rotten weiß, Rottenweiß, Rotweiß]
   rotmistr: [Rottmeister, Rottmeyster, Rottmeystern, Rotmeister, Rotmeisters, Rotmeistern, rottmeinster, rottmeynsternn, rottmenster, rotmeinster]
   rotni-druh: [Rottgesell, Rottgesellen, Gesell, Gesellen, Rotgesellen]
+  rotni-rejstrik: [Rottregister, Rott Register]
   rovnaci-pravitko: [Richtscheidt, Richtscheid]
   rovnomerne-tezke-teleso: [gleichlich schwer Corpus, gleich gewichtig Corpus, gleichlich schwere Cörper, gleichlich schweren Corpus, gleichlich schweren Cörpers, gleichlich schwerer Cörper, gleichliche schwere Cörper, gleichlichen schweren Corpus, gleichlichen schweren Cörperen, gleichlichen schweren Cörpers]
   rozkaz: [Ordre, Ordres]
@@ -1511,7 +1519,7 @@ tvary:
   strazni-listek: [Wachtzedel, Nachtzedel, wachzedel]
   straznice: [Corps de garde, Corps de guarde, Haupt-Corps de garde, Wachthauß, Wachthäuser]
   strelec: [Schütz, Schütze, Schützen, Handtschützen, schuczenn, schuczen]
-  strelec-z-hakovnice: [Hakenschützen, Hackenschützen, Hacken schützen, Haggenschützen]
+  strelec-z-hakovnice: [Hakenschützen, Hackenschützen, Hacken schützen, Haggenschützen, Hackenschütz]
   strelec-z-rucnice: [Rorschützen, Büchssen Schützen, Handtschütz]
   strelecky-kosik: [Schützenkörblein, Schützenkörbleinen, Corbeilles, corbulæ]
   strettnuti: [treffen]
@@ -1553,6 +1561,7 @@ tvary:
   titus-livius: [Titus Liuius, Liuius, Tito Liuio]
   tlumocnik: [Tollmätsch, Tollmätschen, Tholmetsch, Tholmetschen, Tolmetschen, Dolmetzscher, Dollmätsch, Dolmetschen, Tolmätschen]
   tlusty-penize: [dicker pfenning, dicken pfenning, Dicken, Dickenpfenning, Dickenpfennings]
+  tolar: [Thaler, Taler, Thalern, Thaller]
   traianus: [Traianus]
   traskavy-ohen: [Schlagfewr, Schlagfeur, schlahenden feuren]
   traverza: [Travers, Trauers, Zwerchwal, Loricæ transversæ]
@@ -1572,7 +1581,7 @@ tvary:
   ukolnik: [Verdinger, Verdingeren]
   ukolove-dilo: [Geding, geding, gedingt, verdingt]
   unce: [vntz, Vntz]
-  urad-vojensky: [Ampt, Empter, Vnterämpter, Vnterämptern]
+  urad-vojensky: [Ampt, Empter, Vnterämpter, Vnterämptern, Embter, Ampter]
   uradnici: [Amptleuth, Amptleute, Amptleuten, Amptleuhten, Amptmann, Amptman, Amptleüten der Artelarey]
   urazka: [SchmachRed]
   utocna-palice: [Sturmkolben, Sturmschlägel]
@@ -1844,7 +1853,7 @@ tvary:
   zemsky-usedlik: [Landtsesse, Landtsessen, Landtsäss]
   zeug: [Zeug, Zeugs]
   zimni-lezeni: [Wintterleger]
-  zlaty: [Gulden, Gülden, fl., gulden, flo., florin, Florin, güldins, Hacken gülden, gulden Reinisch, gulten, flor., guldin, Reinischer Florin]
+  zlaty: [Gulden, Gülden, fl., gulden, flo., florin, Florin, güldins, Hacken gülden, gulden Reinisch, gulten, flor., guldin, Reinischer Florin, Hacken güldin]
   zlaty-golden: [Goldgülden, Goldgulden]
   znalec-valecnictvi:
   - Kriegßuerstendige

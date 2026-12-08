@@ -254,6 +254,11 @@ hesla:
   kategorie: jednotky
   hledat: [běžíc\w* houf]
   pozn: Lauffende Hauffen – pohyblivé oddíly vysílané mimo hlavní šik, např. k šarvátkám, přepadům či na stráže.
+- id: bezne
+  cs: běžné
+  kategorie: zold
+  hledat: []
+  pozn: 'Laufgeld – peníze, které nově najatý knecht dostal na cestu na přehlídkové místo; při výplatě prvního žoldu se mu strhávaly.'
 - id: bezpecny-pruvod
   cs: bezpečný průvod
   kategorie: pravo
@@ -888,6 +893,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [kulverin]
   pozn: Schlange (kulverina, kolubrina) – dlouhé dělo na velký dostřel; „těžká kulverina“ (Notschlange) je těžší, „poloviční kulverina“ (halbe Schlange) lehčí.
+- id: hakovne
+  cs: hákovné
+  kategorie: zold
+  hledat: ['\bhákovn(é|ého|ým)\b']
+  pozn: 'Hackengeld – příplatek ke žoldu pro střelce z hákovnice (na prach a olovo).'
 - id: hakovnice
   cs: hákovnice
   kategorie: zbrane
@@ -923,6 +933,11 @@ hesla:
   hledat: ['hejtm[aá]n']
   nepouzivat: [kapitán]
   pozn: Velitel praporce (Fähnlein) pěchoty, u jízdy rytmistr; obecně kterýkoli velitel oddílu. Lavater užívá souběžně franc. Capitain (velitel kompanie) – překládá se rovněž „hejtman“.
+- id: hejtmansky-pisar
+  cs: hejtmanský písař
+  kategorie: velitele
+  hledat: ['\bhejtmansk\w* písař']
+  pozn: 'Hauptmans schreiber – písař praporce, který pro hejtmana vede přehlídkový a rotní rejstřík a počítá výplatu (Hohenspach 1577).'
 - id: herodes
   cs: Herodes Veliký
   kategorie: osoby
@@ -1758,6 +1773,11 @@ hesla:
   kategorie: miry
   hledat: ['\bkvintl[íi]k']
   pozn: Stará lékárnická a obchodní váhová jednotka rovná čtvrtině lotu (cca 3,7–4,4 g).
+- id: kvitance
+  cs: kvitance
+  kategorie: zold
+  hledat: ['\bkvitanc']
+  pozn: 'Quittung – písemné potvrzení o přijetí žoldu, které hejtman dává válečnému pánovi či platebníkovi.'
 - id: kyneta
   cs: vodní příkopek
   kategorie: opevneni
@@ -2856,6 +2876,11 @@ hesla:
   hledat: [maršál]
   nepouzivat: [polní maršál]
   pozn: Nejvyšší velitel jízdy (reisiger Zeug) a zároveň odpovědný za pořádek v ležení a na pochodu.
+- id: polni-pisar
+  cs: polní písař
+  kategorie: velitele
+  hledat: ['\bpoln\w* písař']
+  pozn: 'Feldschreiber – písař ve vojsku (u Hohenspacha souhrnně hejtmanský i přehlídkový písař): vede rejstříky, počítá žold, píše kvitance, strážní lístky a průvodní listy.'
 - id: polni-plukovnik
   cs: polní plukovník
   kategorie: velitele
@@ -3059,6 +3084,16 @@ hesla:
   cs: přehlídkový mistr
   kategorie: zold
   pozn: Úředník provádějící přehlídky (musterunky) praporců a soupisy mužstva pro výplatu žoldu.
+- id: prehlidkovy-pisar
+  cs: přehlídkový písař
+  kategorie: velitele
+  hledat: ['\bpřehlídkov\w* písař']
+  pozn: 'Musterschreiber – písař přehlídkových komisařů, který při přehlídce zapisuje knechty a vede rejstřík válečného pána.'
+- id: prehlidkovy-rejstrik
+  cs: přehlídkový rejstřík
+  kategorie: zold
+  hledat: ['\bpřehlídkov\w* rejstřík']
+  pozn: 'Muster Register – soupis knechtů praporce sepsaný při přehlídce (jméno, původ, zbraň, přeplatky); podle něj se vyplácí žold.'
 - id: prijezdne
   cs: příjezdné
   kategorie: zold
@@ -3389,6 +3424,11 @@ hesla:
   kategorie: jednotky
   hledat: [\brotní\w* druh]
   pozn: Spolubojovník z téže roty (Rotte), skupiny vojáků, kteří spolu táboří a stravují se; „Gesell“ = druh, kamarád – tak se knechti oslovovali navzájem.
+- id: rotni-rejstrik
+  cs: rotní rejstřík
+  kategorie: zold
+  hledat: ['\brotn\w* rejstřík']
+  pozn: 'Rottregister – soupis knechtů po rotách s rotmistry, podle něhož se vyplácí a staví stráže.'
 - id: rotul
   cs: rotul
   kategorie: miry
@@ -4088,6 +4128,11 @@ hesla:
   kategorie: miry
   hledat: [tlust\w* peníz]
   pozn: Dicken (Dickpfennig) – těžká stříbrná mince, asi třetina zlatého.
+- id: tolar
+  cs: tolar
+  kategorie: zold
+  hledat: ['\btolar']
+  pozn: 'Thaler – stříbrná mince; u Hohenspacha (1577) se z výpočtů odvozuje kurz 68 krejcarů.'
 - id: traianus
   cs: Traianus
   kategorie: osoby

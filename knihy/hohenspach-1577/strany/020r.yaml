@@ -1,0 +1,24 @@
+id: 020r
+list: '20'
+strana: recto
+sken: 59
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    widerumb herumb/ vnd summiret Personen/ vbersöld vnd Hacken alles zu sölden/ darnach macht mans durch viere zu güldin/ Die Musterschreiber legens gemeinlich mit Pfennig/ aber ich setz allweg auff ein sunders blat auß/ wie hieneben verzeichnet/ so kan mir nicht felen/ dann es hat sich einer bald mit den Pfennig vberlegt/ Hat er dann im beschlus mehr als du/ laß passieren/ sprich habests auch also/ hat er minder/ so beredts.
+  cs: |-
+    znovu zpátky na začátek a všechny osoby, přeplatky {vbersöld} a hákovnice {Hacken} se sečtou na žoldy {sölden}; potom se to vynásobením čtyřmi převede na zlaté {güldin}[^1]. Přehlídkoví písaři {Musterschreiber} to obvykle počítají na početních penízích[^2], ale já si to vždy rozepíšu na zvláštní list, jak je zapsáno vedle; tak se nemohu zmýlit, neboť s penízi se člověk snadno přepočte. Má-li pak ten druhý v závěrečném součtu víc než ty, nech to projít a řekni, že to máš také tak; má-li méně, projednej to s ním.
+- typ: nadpis
+  uroven: 1
+  de: Volget nun die Bezalung.
+  cs: Nyní následuje výplata
+poznamky:
+- n: 1
+  text: |-
+    Jeden žold činí 4 zlaté, součet žoldů se tedy násobí čtyřmi (ve vzoru 288 ¼ × 4 = 1153 zl., list 20 v).
+- n: 2
+  text: |-
+    Pfennig – početní peníze (žetony), jimiž se počítalo na počítací desce nebo stole.

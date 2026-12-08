@@ -1,0 +1,33 @@
+id: 032v
+list: '32'
+strana: verso
+sken: 84
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: dann Rotten auff jeden Befelchsmann außschreiben sol.
+  cs: rot {Rotten} se pak má na kterého velitele {Befelchsmann} vypsat.
+- typ: odstavec
+  de: |-
+    Vnd wann der Schreiber die Wacht außlesen wil/ vnd die Wacht auffzeucht/ sol er im anderen Glied auff den Hauptman gehen/ sonsten so gehört er vber land/ nicht in die Zugordnung.
+  cs: |-
+    A když chce písař {Schreiber} vyvolat stráž {Wacht} a stráž táhne na své místo, má jít v druhé řadě za hejtmanem {Hauptman}; jinak, na pochodu po zemi, do pochodového šiku {Zugordnung} nepatří.[^1]
+- typ: odstavec
+  de: |-
+    Wann er die Wacht auffgelesen hat/ sol er wider heim in das Losament ziehen/ dann er ist zu wachen nicht schuldig/ sondern er sol des Hauptmanns sachen/ vnd seine Register verwahren. Ob in dem Lager feinds oder fewers not außkem/ daß er darbey sein/ vnd solches durchauß versorget werde/ das er an Registern/ Brieffen vnd schrifften/ keinen schaden neme/ oder leide. Dann jhme dem Hauptmann an demselben mehr/ dann an des Schreibers Wacht gelegen ist.
+  cs: |-
+    Když stráž vyvolá, má táhnout zase domů do ubytování {Losament}, protože není povinen držet stráž, nýbrž má opatrovat hejtmanovy věci a své rejstříky {Register}. Kdyby v ležení {Lager} nastalo nebezpečí od nepřítele nebo ohně, [má] být u toho a postarat se, aby to všechno bylo zajištěno a aby na rejstřících, listinách a písemnostech nevzal ani neutrpěl žádnou škodu. Neboť hejtmanovi na tom záleží víc než na písařově strážní službě.
+- typ: odstavec
+  de: |-
+    Sonsten ist der Schreiber nichts sonder zuthun schuldig. Wil er aber dem Hauptmann auffwarten/ vnd zu zeiten als ein Spenditer/ Einkauffer/ stehet bey
+  cs: |-
+    Jinak není písař povinen dělat nic zvláštního. Chce-li však hejtmanovi posluhovat a občas být jako nákupčí[^2] a obstaravatel
+poznamky:
+- n: 1
+  text: |-
+    im anderen Glied – ve druhé řadě (Glied = řada šiku) hned za hejtmanem. Smysl závěru: písař má v šiku místo jen při vyvádění stráže; na běžném pochodu (vber land) do pochodového šiku nepatří.
+- n: 2
+  text: |-
+    Spenditer (jinde Spenditor), Einkauffer – nákupčí, obstaravatel, který pro hejtmana nakupuje potraviny a další potřeby.

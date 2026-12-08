@@ -1,0 +1,8 @@
+# Knižní specifika a přepisy glosáře pro hohenspach-1577 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/de.yaml.
+
+hesla:
+# --- Významy, které platí jen v této knize
+- id: vojevudce
+  tvary: [Feldherr, Feldherrn, Feldherren, Feldtherr, Feldtherrn, Feldtherren]
+  pozn: Feldherr – u Hohenspacha ve výčtu „Kriegsfürst, Feldherr oder Oberster“ velitel vojska v poli (vojevůdce), odlišný od válečného knížete či pána, který vojsko najímá.

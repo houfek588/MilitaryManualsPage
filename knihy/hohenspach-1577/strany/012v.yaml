@@ -1,0 +1,40 @@
+id: 012v
+list: '12'
+strana: verso
+sken: 44
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - — Hans Schmid von Augspurg. j
+  - — Jörg Meyer von Vlm. ʒ
+  - — Hans Lang von Nörlingen. ij
+  - — Wolff Meyer von Kempten. j
+  - — Hans Linck von Werth. ij
+  - — Jörg Weber von Stam. j
+  - — Dieppold Schenck von L. j
+  - — Sixt Meyer von Krembs. j
+  - — Lienhart Sallinger von L. j
+  - — Dauid Schirmer von S. j
+  cs:
+  - — Hans Schmid z Augsburgu. j[^1]
+  - — Jörg Meyer z Ulmu. ½
+  - — Hans Lang z Nördlingenu. ij
+  - — Wolff Meyer z Kemptenu. j
+  - — Hans Linck z Werth. ij
+  - — Jörg Weber ze Stam. j
+  - — Dieppold Schenck z L. j
+  - — Sixt Meyer z Kremže. j
+  - — Lienhart Sallinger z L. j
+  - — Dauid Schirmer z S. j
+- typ: odstavec
+  de: Person 10. Vbersöld 11.
+  cs: Osob 10. Přeplatků {Vbersöld} 11.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Patrně dvojžoldnéři (srov. pořadí na [[003v|listu 3 v]]): přeplatek j = 1 žold (4 zl.), tj. celkem 8 zl. měsíčně; ½ = půl žoldu (2 zl.), ij = 2 žoldy (8 zl.). Výklad značek viz [[010v|list 10 v]].
+- n: 2
+  text: |-
+    Přepočet: 1 + ½ + 2 + 1 + 2 + 1 + 1 + 1 + 1 + 1 = 11½ žoldu, tisk uvádí 11. Značka u Hanse Schmida je porušená (podobá se f); kdyby šlo o ½ místo j, součet by souhlasil. Počet osob (10) souhlasí.

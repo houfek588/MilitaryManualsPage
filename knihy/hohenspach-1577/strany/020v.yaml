@@ -1,0 +1,139 @@
+id: 020v
+list: '20'
+strana: verso
+sken: 60
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Aussetzung im abzalen/
+  cs: Rozpis při vyúčtování
+- typ: tabulka
+  de:
+  - - Personen
+    - Vbersöld
+    - Hacken
+  - - '22'
+    - '31'
+    - –
+  - - '10'
+    - 37 ½
+    - –
+  - - '10'
+    - 12 ½
+    - –
+  - - '10'
+    - '9'
+    - –
+  - - '10'
+    - '10'
+    - –
+  - - '10'
+    - 8 ½
+    - –
+  - - '10'
+    - '8'
+    - –
+  - - '10'
+    - '9'
+    - –
+  - - '9'
+    - '4'
+    - '5'
+  - - '9'
+    - –
+    - '9'
+  - - '10'
+    - –
+    - '10'
+  - - '8'
+    - '1'
+    - '5'
+  - - '9'
+    - '1'
+    - '2'
+  - - '8'
+    - 3 ½
+    - '2'
+  - - 145 Personen
+    - 135 vbersold
+    - 33 Hacken
+  cs:
+  - - Osoby
+    - Přeplatky {Vbersöld}
+    - Hákovnice {Hacken}
+  - - '22'
+    - '31'
+    - –
+  - - '10'
+    - 37 ½
+    - –
+  - - '10'
+    - 12 ½
+    - –
+  - - '10'
+    - '9'
+    - –
+  - - '10'
+    - '10'
+    - –
+  - - '10'
+    - 8 ½
+    - –
+  - - '10'
+    - '8'
+    - –
+  - - '10'
+    - '9'
+    - –
+  - - '9'
+    - '4'
+    - '5'
+  - - '9'
+    - –
+    - '9'
+  - - '10'
+    - –
+    - '10'
+  - - '8'
+    - '1'
+    - 5[^1]
+  - - '9'
+    - '1'
+    - '2'
+  - - '8'
+    - 3 ½
+    - '2'
+  - - 145 osob
+    - 135 přeplatků
+    - 33 hákovnic[^2]
+- typ: tabulka
+  de:
+  - - 135 vbersöld
+    - 8 ¼ söld Hackengelt
+  - - 8 ¼ Hackengelt
+    - ''
+  - - Summa 288 ¼ sold
+    - ''
+  - - Thut 1153. fl. zu 60. kr.
+    - ''
+  cs:
+  - - 135 přeplatků
+    - 8 ¼ žoldu {söld} hákovného
+  - - 8 ¼ hákovného
+    - ''
+  - - Součet 288 ¼ žoldu
+    - ''
+  - - Činí 1153 zl., [zlatý] po 60 kr.[^3]
+    - ''
+poznamky:
+- n: 1
+  text: |-
+    Řádky souhrnu odpovídají jednotlivým listům vzorového rejstříku (začíná na listu 10 r; posledních šest řádků odpovídá stranám 15 v – 18 r). U listu 17 r ([[017r|8 osob, přeplatek 1]]) uvádí souhrn 5 hákovnic, ačkoli rejstřík tam má 7 jmen se značkou H; celkových 33 hákovnic vychází s číslem 5.
+- n: 2
+  text: |-
+    Součty sloupců souhlasí: osob 145, přeplatků 135 (31 + 37 ½ + 12 ½ + 9 + 10 + 8 ½ + 8 + 9 + 4 + 1 + 1 + 3 ½), hákovnic 33.
+- n: 3
+  text: |-
+    Výpočet souhlasí: 33 hákovnic × ¼ žoldu = 8 ¼ žoldu hákovného; 145 + 135 + 8 ¼ = 288 ¼ žoldu; po 4 zlatých za žold 288 ¼ × 4 = 1153 zl. Druhý sloupec této tabulky v tisku ukazuje převod 33 hákovnic na 8 ¼ žoldu.

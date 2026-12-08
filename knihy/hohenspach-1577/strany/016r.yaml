@@ -1,0 +1,67 @@
+id: 016r
+list: '16'
+strana: recto
+sken: 51
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - - H. —
+    - Anthoni Wild von M.
+  - - H. —
+    - Blasin Beyer von B.
+  - - H. —
+    - Christoff Sterer von K.
+  - - H. —
+    - Darius Bösch von D.
+  - - H. —
+    - Erhart Lang von Eßlingen.
+  - - ''
+    - Fridenrich Thumb.
+  - - H. —
+    - von F.
+  - - H. —
+    - Heinrich Lutz von St.
+  - - H. —
+    - Jörg Lintz von Ißna.
+  - - H. —
+    - Stoffel Mayer von St.
+  cs:
+  - - H. —[^1]
+    - Anthoni Wild z M.
+  - - H. —
+    - Blasin Beyer z B.
+  - - H. —
+    - Christoff Sterer z K.
+  - - H. —
+    - Darius Bösch z D.
+  - - H. —
+    - Erhart Lang z Esslingenu
+  - - ''
+    - Fridenrich Thumb[^2]
+  - - H. —
+    - z F.
+  - - H. —
+    - Heinrich Lutz ze St.
+  - - H. —
+    - Jörg Lintz z Isny
+  - - H. —
+    - Stoffel Mayer ze St.
+- typ: seznam
+  de:
+  - Person 9.
+  - Hacken 9.
+  cs:
+  - 'Osob: 9'
+  - 'Hákovnic {Hacken}: 9[^3]'
+poznamky:
+- n: 1
+  text: |-
+    Značky vzorového rejstříku (výklad na [[005r|listu 5 r]]): H. = střelec s hákovnicí (Hacken), čára „—“ před jménem = knecht uznaný při přehlídce. Každá strana vzoru představuje jeden list rejstříku a dole nese součet osob, hákovnic a případně přeplatků.
+- n: 2
+  text: |-
+    Jméno je v tisku vysázeno samostatně na řádku bez značek, zatímco následující řádek „H. – von F.“ jméno postrádá; jde zřejmě o posunutou sazbu jediného záznamu „Fridenrich Thumb von F.“ (souhlasí s tím abecední řada A–F i součet 9 osob).
+- n: 3
+  text: |-
+    Součet souhlasí: 9 osob, všichni s hákovnicí, bez přeplatků; stejně je strana zapsána v 10. řádku [[020v|souhrnu na listu 20 v]].

@@ -1,0 +1,39 @@
+id: 021r
+list: '21'
+strana: recto
+sken: 61
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Vnd wann ichs also außgesetzt/ gesummirt/ vnd zu güldin gemacht hab/ so schreib ich in das Musterregister den beschluß/ wie dann zu end im Registerlin zusehen ist.
+  cs: |-
+    A když to takto rozepíšu, sečtu a převedu na zlaté {güldin}, zapíšu do přehlídkového rejstříku závěrečný součet, jak je vidět na konci vzorového rejstříčku[^1].
+- typ: odstavec
+  de: |-
+    Vnd wann man also abzalt hat/ so gibt der Commissari dem Heuptman oder seinem Schreiber/ ein zettel an den Kriegszal oder Pfennigmeister/ darmit muß er die zahlung erfordern.
+  cs: |-
+    A když se takto vyúčtuje, dá komisař {Commissari} hejtmanovi {Heuptman} nebo jeho písaři {Schreiber} poukaz na válečného platebníka neboli pokladníka {Pfennigmeister}[^2], s nímž si musí výplatu vyžádat.
+- typ: odstavec
+  de: |-
+    Will man auch dann mit frembder Müntz bezahlen/ Als Ducaten/ Cronen/ Goldgülden/ oder Thalern/ so frag ich wie hoch das stück gerechnet seie/ auff wie viel Kreutzer/ vnnd mach darnach mein Reitung just vnd gerecht/ rechnet der Pfennigmeister etwas mehr als ich/ laß passieren/ ist gewinn/ rechnet er minder/ so bereds/ du werest sonst schuldig daran.
+  cs: |-
+    Chce-li se pak vyplácet cizí mincí, jako dukáty {Ducaten}, korunami {Cronen}, zlatými goldeny {Goldgülden} nebo tolary, zeptám se, za kolik se kus počítá, na kolik krejcarů {Kreutzer}, a podle toho udělám svůj účet přesně a správně. Počítá-li pokladník o něco víc než já, nech to projít, je to zisk; počítá-li méně, ohraď se, jinak bys za to odpovídal ty.
+- typ: odstavec
+  de: |-
+    So verr man aber mit Müntz bezahlen würde/ so habe gute achtung/ darmit du im schiessen nichts vbersehest. Gibt man dann dir das gelt vngezelt/ in secken/
+  cs: |-
+    Bude-li se však vyplácet drobnou mincí[^3], dávej dobrý pozor, abys při vysypávání peněz[^4] nic nepřehlédl. Dají-li ti peníze nepočítané v pytlích
+poznamky:
+- n: 1
+  text: Viz závěrečný zápis vzorového rejstříku na [[018v|listu 18 v]].
+- n: 2
+  text: |-
+    V tisku „Kriegszal oder Pfennigmeister“ – první slovo je zkrácené Kriegszalmeister (válečný platebník); oba názvy označují téhož úředníka, který vyplácí žold.
+- n: 3
+  text: |-
+    Müntz – zde drobná (stříbrná) mince na rozdíl od zlatých a tolarů zmíněných výše.
+- n: 4
+  text: |-
+    Im schiessen – při vysypávání (sesypávání) peněz z pytlů a jejich počítání; význam podle souvislosti, ne zcela jistý.

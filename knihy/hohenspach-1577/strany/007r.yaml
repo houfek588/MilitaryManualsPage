@@ -1,0 +1,28 @@
+id: 007r
+list: '7'
+strana: recto
+sken: 33
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    auff des Musterschreibers register / gleich wol als auff das seinige sehen / damit der Musterschreiber jedem Knecht sein besoldung recht verzeichne / setzt er im Register einen mehr / als jhme von dem Musterherren gemachet ist / schreibs auch hinzu / macht er zu wenig / so berede es / oder ob er einen außthun wolte / der gut gemacht were / rede jhme darumb zu.
+  cs: |-
+    hledět do rejstříku přehlídkového písaře {Musterschreibers} stejně jako do svého, aby přehlídkový písař každému knechtovi {Knecht} správně zapsal jeho žold {besoldung}. Zapíše-li v rejstříku {Register} někomu víc, než mu přiznal přehlídkový komisař {Musterherren}, ať to připíše i [do svého]; zapíše-li málo, ať se ozve; a kdyby chtěl vyškrtnout někoho, kdo byl uznán, ať mu to rozmluví.
+- typ: odstavec
+  de: |-
+    Jn Hungern macht man jetzt vngerade güldin / die nennt man Vyrten / setzt sie also / ¼ bedeut den vngeraden güldin. Alda muß ein Schreiber auch sein sonder auffmerckens haben / hat einer 7. fl. setzet man vbersöld also ʒ. ¼. hat einer 9. fl. vbersöld j. ¼. hat einer 11. fl. vbersold also iʒ. ¼. hat dann einer 13. fl. vbersöld also ij. ¼. vnd also fortan / merck auff das ¼. so kans einem nicht fehlen / sonsten weiß ich nichts sonders in Hungern / gegen den anderen musterungen / allein daß der Leutenampt im fordern blat (oder Staat) nicht begriffen ist / sonder am durchlesen / der erste Mann stehet / wie vorgemeldt / vnnd daß man alda nicht viel einfacher Knecht hat /
+  cs: |-
+    V Uhrách se nyní [v žoldu] přiznávají i liché zlaté {güldin}; říká se jim „Vyrten“[^1] a zapisují se takto: ¼ znamená lichý zlatý. Písař {Schreiber} tam proto musí dávat zvláštní pozor. Má-li někdo 7 zlatých, zapíše se přeplatek {vbersöld} takto: ½. ¼.; má-li někdo 9 zlatých, přeplatek j. ¼.; má-li někdo 11 zlatých, přeplatek takto: i½. ¼.; má-li pak někdo 13 zlatých, přeplatek takto: ij. ¼., a tak dále.[^2] Dávej pozor na tu ¼, pak se nemůžeš zmýlit. Jinak nevím o ničem, čím by se přehlídky {musterungen} v Uhrách zvlášť lišily od jiných, leda že poručík {Leutenampt} není zahrnut v předním listu (neboli stavu {Staat}),[^3] nýbrž při čtení stojí jako první muž, jak bylo řečeno výše, a že tam nemají mnoho prostých knechtů,
+poznamky:
+- n: 1
+  text: |-
+    Vyrten – snad „Vierten“, tj. čtvrtiny: lichý zlatý tvoří čtvrtinu žoldu (1 žold = 4 zlaté), proto se zapisuje jako ¼.
+- n: 2
+  text: |-
+    Přeplatky se zapisují v žoldech po 4 zlatých nad základní žold knechta (4 zl.): j = 1 žold = 4 zl., ½ = půl žoldu = 2 zl. (v tisku zvláštní polovinové znaménko, v přepisu originálu ʒ), ¼ = lichý zlatý = 1 zl.; srov. řadu značek na [[005r|listu 5 r]]. Přepočet souhlasí: 7 = 4 + 2 + 1, 9 = 4 + 4 + 1, 11 = 4 + 6 + 1, 13 = 4 + 8 + 1 zlatých.
+- n: 3
+  text: |-
+    forder blat / Staat – přední list přehlídkového rejstříku s „rozpisem“ (stavem) velitelů a hodností praporce a jejich žoldů, který přehlídkoví komisaři dávají plukovníkovi a plukovník hejtmanům (viz [[009v|list 9 v]]).

@@ -1,0 +1,31 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Kurtzer vnd notwendiger bericht der Feldtschreiberey.
+  cs: Krátká a potřebná zpráva o polním písařství[^1]
+- typ: odstavec
+  de: |-
+    Was einem rechtem Feldschreiber zu wissen hochnötig / Auch in seinem Ampt vnd beruff / eignet vnd gebüret.
+  cs: |-
+    Co je pravému polnímu písaři {Feldschreiber} nezbytně nutné vědět a co mu v jeho úřadu {Ampt} a povolání náleží a přísluší.
+- typ: odstavec
+  de: |-
+    Allen denjenigen / so sich von den Kriegsfürsten / Feldherren / Obersten / vnnd Heuptleuthen / in solchem dienst gebrauchen lassen wöllen / zu einem vnterricht / in Druck gegeben / Durch Stanislaum Hohenspach / von Krayn.
+  cs: |-
+    Všem, kdo se chtějí dát od válečných knížat {Kriegsfürsten}, vojevůdců {Feldherren}, plukovníků {Obersten} a hejtmanů {Heuptleuthen} použít v takové službě, k poučení tiskem vydal Stanislaus Hohenspach z Kraňska.[^2]
+- typ: odstavec
+  de: Gedruckt zu Heidelberg / durch Jacob Müller / ANNO M. D. LXXVII.
+  cs: Vytištěno v Heidelberku u Jacoba Müllera roku 1577.
+poznamky:
+- n: 1
+  text: |-
+    Titul je tištěn černě a červeně; slovo *Feldtschreiberey* je vyvedeno velkým zdobným kaligrafickým písmem s rozvilinami. Polní písařství (Feldschreiberey) zde znamená písařskou a účetní službu u praporce: vedení přehlídkových rejstříků, výdej zbraní a zbroje a vyúčtování žoldu.
+- n: 2
+  text: |-
+    Krayn – Kraňsko (Krain), vévodství habsburských dědičných zemí, dnes střední Slovinsko. O autorovi nejsou kromě tohoto titulu známy bližší údaje. Jméno je v tisku v latinském akuzativu *Stanislaum*.

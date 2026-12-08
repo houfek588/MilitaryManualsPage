@@ -1,0 +1,26 @@
+id: 001r
+list: '1'
+strana: recto
+sken: 21
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Bericht was eines Hauptmanns schreiber Ampt vnd befelch seye.
+  cs: |-
+    Zpráva o tom, jaký je úřad {Ampt} a povinnost hejtmanského písaře {Hauptmanns schreiber}
+- typ: odstavec
+  de: |-
+    ERstlich / sol einer der eins Hauptmanns schreiber werden wil / mit schreiben vnd rechnen wol verfaßt sein / auff daß er alles das / so jme von seinem Hauptmann befohlen wird / Auch an der bezalung seine sachen / versiehen möge.
+  cs: |-
+    Zaprvé: kdo se chce stát hejtmanským písařem, má být dobře zběhlý v psaní a počítání, aby mohl obstarat všechno, co mu jeho hejtman nařídí, a také své věci při výplatě.
+- typ: odstavec
+  de: |-
+    Zum andern / Wann jme von seinem Hauptmann gelt geben würd / Knecht zu bewerben / sol er dasselbige fleissig auffschreiben / was er empfahet / vnnd wieviel. Er sol auch von seinem Hauptmann ein Petenten begeren / darmit / daß er ein vrkund derhalben auffzulegen hab.
+  cs: |-
+    Zadruhé: když mu jeho hejtman dá peníze na najímání knechtů {Knecht}, má pilně zapsat, co přijímá a kolik. Má si také od svého hejtmana vyžádat patent[^1], aby měl o tom listinu, kterou může předložit.
+poznamky:
+- n: 1
+  text: |-
+    *Petent* – patent, otevřená listina (plná moc) hejtmana, jíž se písař při najímání knechtů prokazuje a která zároveň dokládá, kolik peněz k tomu přijal.

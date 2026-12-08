@@ -1,0 +1,83 @@
+id: hohenspach-1577
+nazev: Krátká a potřebná zpráva o polním písařství
+nazev_orig: Kurtzer vnd notwendiger bericht der Feldtschreiberey
+podtitul: 'Was einem rechtem Feldschreiber zu wissen hochnötig, Auch in seinem Ampt vnd beruff eignet vnd gebüret. Allen denjenigen, so sich von den Kriegsfürsten, Feldherren, Obersten, vnd Hauptleuthen, in solchem dienst gebrauchen lassen wöllen, zu einem vnterricht, in Druck gegeben, Durch Stanislaum Hohenspach, von Krayn.'
+autor: Stanislaus Hohenspach
+autor_razeni: 'Hohenspach, Stanislaus'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 'činný kolem 1577, polní písař z Kraňska (von Krayn); bližší údaje nejsou známy'
+vydani: Heidelberg, Jacob Müller, 1577
+rok: 1577
+katalog: VD16 H 4322
+rozsah: '[6], 36 listů, 1 skládaná tabule (Wachtzedel), 8°'
+jazyk: de
+jazyk_orig: raná nová horní němčina
+popis: >-
+  Příručka pro písaře ve vojsku: co má umět a dělat hejtmanský a přehlídkový písař od najímání praporce knechtů
+  přes přehlídku, sestavení přehlídkového rejstříku, rozdělení zbraní a zbroje až po výplatu žoldu, srážky,
+  kvitance, stráže (strážní lístek) a průvodní listy. Výklad doprovázejí vzory rejstříků se jmény knechtů, výpočty žoldu a vzory
+  listin. Tiskař Jacob Müller knihu věnoval rytíři Clausi von Hattstatt, císařskému polnímu hejtmanovi.
+prekladatel: Přepis z OCR a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Tisk má šest nefoliovaných úvodních listů: titulní list [1] r (sken 5; rub se znakem knihovny se vynechává) a
+  věnování tiskaře Jacoba Müllera [2] r – [6] v (skeny 7–16); následují dva prázdné listy (skeny 17–20, vynechány).
+  Text je foliován 1–36: list N r = sken 2N + 19 (fol. 1 r = sken 21, 36 r = sken 91, tiráž); prázdná strana 36 v
+  se vynechává. Za textem je vevázána skládaná tabule „Wachtzedel“ (sken 94; skeny 93 a 95–96 jsou její složené
+  části a rub).
+zdroj_textu: 'Německý text je přepsán podle digitalizace Staatsbibliothek zu Berlin (Hu 21700, PPN831996242) z OCR knihovny opraveného podle skenu.'
+
+sken:
+  instituce: Staatsbibliothek zu Berlin – Preußischer Kulturbesitz
+  kratce: SBB
+  portal: digital.staatsbibliothek-berlin.de
+  paticka: 'Sken: Staatsbibliothek zu Berlin – PK (Public Domain Mark 1.0)'
+  signatura: Hu 21700
+  id: PPN831996242
+  url_dilo: http://resolver.staatsbibliothek-berlin.de/SBB0001A8C700000000
+  url_strana: https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN831996242&PHYSID=PHYS_{sken4}
+  url_obrazek: obrazky/sken-{sken4}.jpg
+  licence: 'Public Domain Mark 1.0 (volné dílo); digitalizace: Staatsbibliothek zu Berlin – Preußischer Kulturbesitz'
+  poznamka: >-
+    Sken = číslo snímku v prohlížeči SBB (PHYS_NNNN). List N r = sken 2N + 19, N v = sken 2N + 20. Obrázky stran
+    jsou uloženy v edici (obrazky/sken-NNNN.jpg, převzaty z PDF knihovny), protože obrazový server SBB nedává
+    přímé adresy snímků.
+
+predsadka: [titul, venovani-1, venovani-2, venovani-3, venovani-4, venovani-5, venovani-6, venovani-7, venovani-8, venovani-9, venovani-10]
+
+poznamky_k_prekladu: |
+  ZDROJ ORIGINÁLU: OCR Staatsbibliothek zu Berlin (zdroje/ocr_sbb.txt – celý text v jednom souboru BEZ dělení na
+  strany; najdi v něm text své strany podle skenu) – švabach, středně kvalitní (ſ, ꝛ, chyby písmen, rozpadlé
+  seznamy). Každou stranu přepiš podle skenu. Zachovej pravopis tisku (vnd/vnnd, Hauptman, Feldtschreiber,
+  Knecht, Fendlin, Muster), rozepiš zkratky (vñ → vnnd, ꝛc. → etc., fl. = gulden ponech „fl.“, kr. = kreuzer, ß.
+  = schilling, β/ß podle tisku), vynech živé záhlaví („Feldschreiberey.“, „Vorrede.“), čísla listů, signatury
+  (A ij) a kustody; slovo rozdělené přes hranici stran patří celé na stranu, kde končí; iniciálu doplň do slova.
+
+  STRUKTURA: titul (sken 5); věnování tiskaře Jacoba Müllera z Güglingen rytíři Clausi von Hattstatt (venovani-1–10,
+  skeny 7–16, „Vorrede“, datováno v Heidelbergu 1577); text fol. 1 r – 36 r: „Bericht was einer Hauptmans schreiber
+  … seye“ a další oddíly (najímání, přehlídka, přehlídkový rejstřík s VZORY – seznamy jmen knechtů s výzbrojí a
+  žoldem, „Das blat ist lär“, rozdělení zbraní, výplata, dvojžoldnéři, střelci, srážky, kvitance, wachtzedel,
+  průvodní listy – „Paßport“); tiráž s tiskařským signetem (36 r). Skládaná tabule „Wachtzedel“ (id `wachtzedel`, sken 94).
+  Úroveň 1 = titul, věnování, hlavní nadpis „Bericht was einer Hauptmans schreiber …“; úroveň 2 = oddíly („Volget
+  wie man sich in bestellung … halten soll“, „Volgt nun die Bezalung“, „Doppelsöldner Rott“ …); úroveň 3 = nadpisy
+  vzorů (např. „Des Hauptmans Hall … Muster Register“). Nevymýšlej nadpisy, které tisk nemá.
+
+  VZORY (rejstříky, výpočty, listiny): seznam jmen a částek přepiš jako blok `seznam` (každá položka = řádek tisku,
+  např. „Hans Schmidt von Augspurg. 4 fl.“) nebo `tabulka`, má-li tisk sloupce (jméno | zbraň | částka); v cs
+  přelož jen obecná slova (von = z, Doppelsöldner = dvojžoldnéř, Schütz = střelec), JMÉNA A MÍSTNÍ JMÉNA PONECH
+  v původní podobě (Hans Müller von Ulm → Hans Müller z Ulmu jen u známých měst; jinak ponech tvar tisku).
+  Součty a výpočty žoldu PŘEPOČÍTEJ a nesoulad uveď v poznámce. Ozdoby a fleurony nepřepisuj. Tiskařský signet
+  na 36 r jen zmínit v popisu/poznámce. Tabule Wachtzedel: blok `obrazek` (soubor `obrazky/sken-0094.jpg` je už
+  v knize) s českým popisem (co tabulka zachycuje, sloupce, jména stráží) + případně text pod tabulkou jako odstavec.
+
+  MĚNA A MÍRY: fl. (Gulden) = zlatý, kr. (Kreuzer) = krejcar, batzen = bac, Monat = měsíc (žoldový měsíc).
+
+  TERMINOLOGIE (glosář `python -I nastroje/glosar_io.py knihy/hohenspach-1577` je závazný a má přednost):
+  Feldschreiber = polní písař, Hauptmans schreiber = hejtmanský písař, Musterschreiber = přehlídkový písař,
+  Schreiber = písař, Muster / Musterung = přehlídka, Musterherr = přehlídkový komisař, Muster Register = přehlídkový
+  rejstřík, Hauptman = hejtman, Leutenant = poručík, Fendrich = praporečník, Feldweibel = šikovatel, Gemeinweibel =
+  obecní šikovatel, Rottmeister = rotmistr, Furier = furýr, Führer = vůdce, Fendlin = praporec, Knecht = knecht,
+  Doppelsöldner = dvojžoldnéř, Schütz / Hacken = střelec / hákovnice, Spieß = píka, Harnisch = zbroj, Gewehr =
+  zbraň, Sold / Besoldung = žold, Bestallung = služební list, Articulsbrieff = artikulní list (nikdy „artikulový“),
+  Lauffgelt = běžné, Wacht = stráž, Wachtzedel = strážní lístek (rozpis stráží), Paßport = průvodní list (pas), Quittung = kvitance,
+  Kriegsfürst = válečný kníže, Feldherr = vojevůdce, Oberster = plukovník, Feldoberster = polní hejtman,
+  Wachtmeister = vachmistr (nikdy „strážmistr“).

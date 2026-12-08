@@ -1,0 +1,81 @@
+id: 026v
+list: '26'
+strana: verso
+sken: 72
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  pokracovani: true
+  de:
+  - - H. St.
+    - Laux Kinig von W.
+    - 1. fl. 12. kr.
+  - - H.
+    - Dauid Moser von München/
+    - 1. Thaler 20. kr.
+  - - ''
+    - Adj 7. May
+    - 3. Thaler.
+  - - ''
+    - Adj 15. dito
+    - 2. Cronen zu 93. kr.
+  - - ''
+    - Adj letsten dito
+    - 2. Ducaten zu 105. kr.
+  cs:
+  - - H. St.
+    - Laux Kinig z W.
+    - 1 zl. 12 kr.
+  - - H.
+    - David Moser z Mnichova
+    - 1 tolar {Thaler}, 20 kr.
+  - - ''
+    - Dne 7. května[^1]
+    - 3 tolary
+  - - ''
+    - Dne 15. téhož
+    - 2 koruny {Cronen} po 93 kr.
+  - - ''
+    - Posledního téhož
+    - 2 dukáty {Ducaten} po 105 kr.
+- typ: tabulka
+  de:
+  - - Thut ewer besoldung sampt dem Hacken gelt auff 2. Monat/
+    - fl. 100. kr.
+  - - Ist ewer aller abzug
+    - fl. 38. kr. 44.
+  - - Bin ich euch noch
+    - fl. 61. kr. 16.
+  - - Daran gib ich euch 39. Cronen zu 93. k.
+    - fl. 60. kr. 27.
+  - - Vnd klein gelt darauff
+    - fl. kr. 49.
+  - - Summa
+    - 61. fl. 16. kr.
+  cs:
+  - - Váš žold {besoldung} i s hákovným {Hacken gelt}[^2] na 2 měsíce činí
+    - 100 zl.
+  - - Srážka vás všech činí
+    - 38 zl. 44 kr.
+  - - Dlužím vám tedy ještě
+    - 61 zl. 16 kr.
+  - - Na to vám dávám 39 korun po 93 kr.
+    - 60 zl. 27 kr.
+  - - A k tomu drobných
+    - 49 kr.
+  - - Součet
+    - 61 zl. 16 kr.[^3]
+- typ: odstavec
+  de: Also seidt jr zalt.
+  cs: Tím jste vyplaceni.
+poznamky:
+- n: 1
+  text: |-
+    Řádky „Adj …“ (ad diem, dne) zapisují zálohy, které si rota jako celek vypůjčila během měsíce; srážejí se všem dohromady.
+- n: 2
+  text: |-
+    O hákovném a „hákovém zlatém“ autor podrobněji píše na [[028r|listu 28 r]]–v.
+- n: 3
+  text: |-
+    Výpočet souhlasí: 100 zl. − 38 zl. 44 kr. = 61 zl. 16 kr.; 39 × 93 kr. = 3627 kr. = 60 zl. 27 kr., s 49 kr. drobných 61 zl. 16 kr. Žold 100 zl. odpovídá 10 střelcům po 5 zl. měsíčně (4 zl. žold + 1 zl. hákovné, srov. list 28 r) na 2 měsíce. Srážka 38 zl. 44 kr. (2324 kr.) vyjde přesně z poloviny ceny 7 hákovnic (po 2 zl.) a 5 útočných přileb (po 1 zl.), tj. 19 zl., z osobních půjček 6 zl. 20 kr., ze 2 korun po 93 kr., 2 dukátů po 105 kr. a celkem 6 tolarů, počítá-li se tolar patrně po 68 kr.

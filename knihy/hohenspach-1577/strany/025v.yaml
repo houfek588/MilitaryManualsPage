@@ -1,0 +1,120 @@
+id: 025v
+list: '25'
+strana: verso
+sken: 70
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Doppel soldner Rott.
+  cs: Rota {Rott} dvojžoldnéřů
+- typ: tabulka
+  de:
+  - - iʒ
+    - Jörg Mayer von Vlm
+    - R. R. sp.
+    - 1. fl. 15. kr. 30. kr.
+  - - ij
+    - Heinrich Lang von Ner.
+    - g. R. sp.
+    - 1. fl. 20. kr.
+  - - jʒ
+    - Wolff Mayer von K.
+    - Sch. R. sp.
+    - 1. Thaler 1. fl.
+  - - j
+    - Hanns L. von W.
+    - W. R. sp.
+    - ''
+  - - j
+    - Jorg Weber von Stein
+    - W. R.
+    - 1. fl. 20. k. 17. kr.
+  - - j
+    - Syxt Mayer von K.
+    - Sch. R. sp.
+    - 1. Thaler
+  - - ''
+    - Adj 7. Maij
+    - ''
+    - 3. Thaler
+  - - ''
+    - Adj 15. dito
+    - ''
+    - 2. Cronen zu 93. kr.
+  - - ''
+    - Adj letsten dito
+    - ''
+    - 2. Ducaten zu 105. kr.
+  cs:
+  - - i½[^1]
+    - Jörg Mayer z Ulmu
+    - R. R., sp.[^2]
+    - 1 zl., 15 kr., 30 kr.[^3]
+  - - ij
+    - Heinrich Lang z Ner.
+    - g. R., sp.
+    - 1 zl. 20 kr.
+  - - j½
+    - Wolff Mayer z K.
+    - Sch. R., sp.
+    - 1 tolar, 1 zl.
+  - - j
+    - Hanns L. z W.
+    - W. R., sp.
+    - ''
+  - - j
+    - Jorg Weber ze Stein
+    - W. R.
+    - 1 zl., 20 kr., 17 kr.
+  - - j
+    - Syxt Mayer z K.
+    - Sch. R., sp.
+    - 1 tolar
+  - - ''
+    - Dne 7. května
+    - ''
+    - 3 tolary
+  - - ''
+    - Dne 15. téhož
+    - ''
+    - 2 koruny {Cronen} po 93 kr.
+  - - ''
+    - Posledního téhož
+    - ''
+    - 2 dukáty {Ducaten} po 105 kr.
+- typ: tabulka
+  de:
+  - - Thut ewer besoldung auff 2. Monat
+    - fl. 112.
+  - - So ist ewer abzug
+    - fl. 50. kr. 58
+  - - Soll euch noch zalen
+    - fl. 61. kr. 27.
+  cs:
+  - - Váš žold {besoldung} na 2 měsíce činí
+    - 112 zl.[^4]
+  - - Vaše srážka tedy činí
+    - 50 zl. 58 kr.[^5]
+  - - Mám vám ještě zaplatit
+    - 61 zl. 27 kr.[^6]
+poznamky:
+- n: 1
+  text: |-
+    Římská číslice před jménem je přeplatek (Vbersold) ve žoldech nad základní žold: j = 1, ij = 2; polovinové znaménko tisku (v přepisu ʒ, v překladu ½) přidává půl žoldu, iʒ = jʒ = 1 ½. Celkem 1 ½ + 2 + 1 ½ + 1 + 1 + 1 = 8 přeplatků.
+- n: 2
+  text: |-
+    Zkratky výzbroje podle [[025r|listu 25 r]]: g. R. = celá zbroj (12 zl.), Sch. R. = černá, R. R. = pruhovaná, W. R. = bílá zbroj (po 10 zl.), sp. = píka (1 zl.).
+- n: 3
+  text: |-
+    Poslední sloupec: peníze, které si knecht vypůjčil („k.“ u Jorga Webera = kr.); řádky Adj (ad diem, dne) zapisují půjčky celé rotě, které se srážejí všem společně.
+- n: 4
+  text: |-
+    Výpočet souhlasí: 6 osob + 8 přeplatků = 14 žoldů po 4 zl. = 56 zl. měsíčně, za 2 měsíce 112 zl.
+- n: 5
+  text: |-
+    Přepočet srážky: polovina ceny výzbroje 33 zl. 30 kr. (5 ½ + 6 ½ + 5 ½ + 5 ½ + 5 + 5 ½ zl.), osobní půjčky 5 zl. 42 kr. a 2 tolary, půjčky rotě 3 tolary, 2 koruny (3 zl. 6 kr.) a 2 dukáty (3 zl. 30 kr.). S tolarem po 68 kr., jak vychází z obdobného výpočtu u roty střelců na listu 26 v, činí srážka 51 zl. 28 kr., tedy o 30 kr. (polovinu ceny jedné píky) víc než tištěných 50 zl. 58 kr.; tištěná částka by vyšla jen s tolarem po 62 kr. nebo bez jedné píky. Nesoulad je v předloze.
+- n: 6
+  text: |-
+    Má být 61 zl. 2 kr.: 112 zl. − 50 zl. 58 kr. = 61 zl. 2 kr.; tuto částku uvádí i součet výplaty na [[026r|následující straně]] (39 korun po 93 kr. = 60 zl. 27 kr. + 35 kr. drobných). Tištěné „kr. 27“ je tisková chyba, snad podle 60 zl. 27 kr.

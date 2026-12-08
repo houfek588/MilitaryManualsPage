@@ -1,0 +1,32 @@
+id: 019r
+list: '19'
+strana: recto
+sken: 57
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Volget wie man sich in besuchung der krancken Knecht verhalten sol.
+  cs: Následuje, jak se má počínat při návštěvě nemocných knechtů
+- typ: odstavec
+  de: |-
+    Also nach beschehener Musterung/ gehet man vnd besichtiget die krancken Knecht/ vnd was man findt/ da das Kr. verzeichnet ist/ macht man mit dem strich — gut/ da soll der Furirer der krancken Knecht Losament wissen/ vnd dem so sie besichtiget/ anzeigen.
+  cs: |-
+    Po vykonané přehlídce {Musterung} se tedy jde prohlédnout nemocné knechty {Knecht}. Ty z nich, u nichž je poznamenáno „Kr.“[^1] a které skutečně najdou, uznají čárkou —. Furýr {Furirer} má přitom znát ubytování {Losament} nemocných knechtů a ukázat je tomu, kdo je prohlíží.
+- typ: odstavec
+  de: |-
+    Vnd wann man die krancken Knecht besucht/ vnd besichtiget hat/ so behelt der Musterschreiber/ desgleichen des Hauptmans schreiber/ jeder sein Register/ biß zu der abzalung/ da sol als dann des Heuptmans schreiber/ vber sein Register sitzen/ vnd mit jhme selbs abzelen/ vnd an jedes blat/ doch mit keinen ziffern/ jme selbst zu besserer Memori verzeichnen/ wieuiel Person/ Hacken vnd vbersold/ so kan er darnach am abzelen desto bas bestehen.
+  cs: |-
+    A když se nemocní knechti navštíví a prohlédnou, ponechá si přehlídkový písař {Musterschreiber} i hejtmanský písař {Hauptmans schreiber} každý svůj rejstřík {Register} až do vyúčtování[^2]. Hejtmanský písař má pak zasednout nad svým rejstříkem, sám si jej přepočítat a na každý list si pro lepší paměť poznamenat – ovšem ne číslicemi –, kolik je na něm osob, hákovnic {Hacken} a přeplatků {vbersold}; tak potom při společném počítání tím lépe obstojí.
+- typ: odstavec
+  de: |-
+    Vnd wann man nun abzelen wil/ soll des Hauptmanns schreiber erstlich die
+  cs: A když se má přikročit k počítání, má hejtmanský písař nejprve
+poznamky:
+- n: 1
+  text: |-
+    Kr. = kranck, nemocný: značka v rejstříku u knechta, který při přehlídce ležel nemocen v ubytování. Čárka „—“ je znamení, že byl knecht uznán (gut gemacht).
+- n: 2
+  text: |-
+    Abzalung, abzelen – v tomto oddíle společné přepočítání rejstříku přehlídkového a hejtmanského písaře list po listu, z něhož vzejde suma výplaty.

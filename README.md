@@ -149,6 +149,11 @@ Kniha `schwendi-1593` (Lazarus von Schwendi, Kriegs Discurs, Frankfurt 1593, vyd
 bsb10202390) je stránkovaná: strana N = sken N + 10 (`001`–`165`); úvod `titul`, `portret` (`portret-4.jpg`), `verse`,
 `venovani-1…4` (věnování Karlu st. ze Žerotína), na konci `rejstrik-1…2` a `signet` (`signet-178.jpg`). Str. 118–165 jsou
 Löwenklauem připojené říšské řády ze Špýru 1570 (služební list jízdy, jezdecký soud, artikulní list knechtů).
+Kniha `hohenspach-1577` (Stanislaus Hohenspach, Feldtschreiberey, Heidelberg 1577; SBB Hu 21700, PPN831996242) je
+foliovaná: fol. N r = sken 2N + 19 (`001r`–`036r`), úvod `titul`, `venovani-1…10`, skládaná tabule `wachtzedel`.
+Obrazový server SBB automatické dotazy odmítá, proto jsou skeny stran uloženy v knize (`obrazky/sken-NNNN.jpg`,
+z PDF knihovny) a `url_obrazek` je relativní cesta; `url_strana` vede do prohlížeče SBB (`PHYS_{sken4}`; zástupné
+`{sken4}`/`{sken5}` umí `url_obrazek` i `url_strana`).
 
 ## Web
 - čtení po **kapitolách** (`#/kap/<id>`) i po **stranách tisku** (`#/strana/018r`), šipky ← → listují,

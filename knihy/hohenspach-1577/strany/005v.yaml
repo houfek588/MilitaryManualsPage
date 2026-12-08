@@ -1,0 +1,28 @@
+id: 005v
+list: '5'
+strana: verso
+sken: 30
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Wird aber einer außgethan / vnnd der strich wer schon gemacht / so durchstreich jn also. –+– Wird aber einer wider gut gemacht / so schreibe darauff –+– also gut / Dann man zelt nach dem strich ab / vnd nicht den Namen. Wird einer aber an der Musterung für kranck versprochen / so mach zu seinem Namen Kr. so kan man jhn / da man die Krancken besucht / so der Schreiber auff einem sonderen zedel haben sol / bald finden / vnnd wann er gut gemacht wird / so streich das Kr. durch / vnnd mach den strich — bedeut gut / zu seinem Namen. Wird aber einer / wie offt beschicht / zu der bezahlung bescheiden / so schreibe zu seinem Namen Nota, so kan man jn bald finden / vnnd am abzelen für die Musterherren erfordern / wird er als dann gut gemachet / so streich das Nota durch / vnnd mach jhme den strich — vnnd hinden sein besoldung darzu.
+  cs: |-
+    Je-li však někdo vyškrtnut a čárka už byla udělána, přeškrtni ji takto: –+–[^1]. Je-li pak znovu uznán, napiš na ni –+– „gut“ (dobře); neboť se odpočítává podle čárky, a ne podle jmen. Je-li však někdo při přehlídce {Musterung} omlouván jako nemocný, napiš k jeho jménu Kr.; pak ho lze snadno najít, když se obcházejí nemocní, které má písař {Schreiber} mít na zvláštní cedulce. A když je uznán, škrtni Kr. a udělej k jeho jménu čárku —, která znamená „uznán“. Je-li však někdo, jak se často stává, odkázán až k výplatě[^2], napiš k jeho jménu Nota; pak ho lze rychle najít a při odpočítávání předvolat před přehlídkové komisaře {Musterherren}. Je-li pak uznán, škrtni Nota, udělej mu čárku — a za ni připiš jeho žold {besoldung}.
+- typ: odstavec
+  de: |-
+    Woltest einen auff ein blinden oder andern namen durchschicken / so gib jme denselben auff ein zedel geschrieben / vnnd befilch jhme / daß er fleissig darauff mercke /
+  cs: |-
+    Kdybys chtěl někoho poslat [přehlídkou] pod slepým[^3] nebo jiným jménem, dej mu to jméno napsané na cedulce a přikaž mu, aby si ho dobře zapamatoval
+poznamky:
+- n: 1
+  text: |-
+    Značka –+– je v tisku vodorovná čárka přeškrtnutá křížkem, na konci s drobným háčkem; přepis je přibližný. *Kr.* = *kranck* (nemocný).
+- n: 2
+  text: |-
+    *zu der bezahlung bescheiden* – odkázán (předvolán) až k výplatě, tj. jeho uznání se odkládá a vyřizuje se až při výplatě.
+- n: 3
+  text: |-
+    *blinder Name* – smyšlené jméno, pod nímž přehlídkou projde najatý člověk nebo někdo už jednou spočtený, aby se vybral žold za neexistujícího knechta (srov. heslo přehlídka – *blinde musterung*). Patří k „podvodným kouskům“, které autor podle [[venovani-6|věnování]] uvádí jen proto, aby se jich čtenář vyvaroval.

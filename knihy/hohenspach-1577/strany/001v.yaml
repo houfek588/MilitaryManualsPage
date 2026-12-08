@@ -1,0 +1,63 @@
+id: 001v
+list: '1'
+strana: verso
+sken: 22
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Vnd wann er die Knecht schreibet / sol er jeden mit Tauff vnnd Zunamen / von wannen er ist / auch wie viel er jhme Lauffgelt gibt / Ob einer gerüst mit Harnisch / oder Hacken / auff dem Musterplatz erscheinen wölle / alles fleissig auffschreiben / kompt einer mit Harnisch / mach zu forderst an sein namen ein R. Kompt er mit Hacken / mach ein H. vnnd hinden an jedes namen / was du jhme für Lauffgelt gibst / oder jme leyhest / Kompt er bloß / sol man jme vornen gar nichts machen. Darauff kan einer gegen dem Hauptman gute Raittung thun. Verzeichne sie wie volget.
+  cs: |-
+    A když knechty {Knecht} zapisuje, má každého pilně zapsat křestním jménem a příjmením, odkud je, také kolik mu dává běžného {Lauffgelt} a zda se chce dostavit na přehlídkové místo {Musterplatz} vystrojen se zbrojí {Harnisch}, nebo s hákovnicí {Hacken}. Přijde-li někdo se zbrojí, napiš před jeho jméno R.[^1]; přijde-li s hákovnicí, napiš H.; a za každé jméno napiš, kolik mu dáváš běžného nebo kolik mu půjčuješ. Přijde-li bez výzbroje, nepíše se mu vpředu nic. Podle toho může písař hejtmanovi {Hauptman} řádně vyúčtovat[^2]. Zapiš je takto:
+- typ: tabulka
+  de:
+  - - R.
+    - Hans Mayger von Vlm / Lauffgelt.
+    - 1. Kro.
+  - - ''
+    - Jme geliehen
+    - 2. kr.
+  - - H.
+    - Jörge Würth von Lauffen / Lauffgelt.
+    - 3. kr.
+  - - ''
+    - Jme geliehen
+    - 2. kr.
+  - - ''
+    - Simon Schlomer / Lauffgelt.
+    - 30. cr.
+  cs:
+  - - R.
+    - Hans Mayger z Ulmu, běžné
+    - 1 kor.[^3]
+  - - ''
+    - půjčeno mu
+    - 2 kr.
+  - - H.
+    - Jörge Würth z Lauffen, běžné
+    - 3 kr.
+  - - ''
+    - půjčeno mu
+    - 2 kr.
+  - - ''
+    - Simon Schlomer, běžné
+    - 30 kr.
+- typ: odstavec
+  de: |-
+    Man sol auch jedem Knecht ein Paliten geben / vnder welchen Hauptmann er
+  cs: |-
+    Každému knechtovi se má také dát lístek[^4] [s údajem], pod kterého hejtmana
+poznamky:
+- n: 1
+  text: |-
+    R. – patrně zkratka slova *Rüstung* (zbroj), H. – *Hacken* (hákovnice); srov. značky výzbroje na [[003r|listu 3 r]]. Kdo přijde „bloß“, tj. bez zbroje i hákovnice, nedostane před jménem žádnou značku.
+- n: 2
+  text: |-
+    *Raittung* – vyúčtování (Rechnung), výraz rakouské a jihoněmecké úřední řeči.
+- n: 3
+  text: |-
+    Kro. = Krone, koruna (zlatá mince). Zkratka *kr.* v dalších řádcích v knize jinak znamená krejcar; tady však běžné 3 krejcary a zápůjčky po 2 krejcarech by byly nepřiměřeně malé, takže tisk snad i zde míní koruny. Poslední částka je psána *cr.* (30 krejcarů = půl zlatého). Čtení *kr.* proto není jisté; v překladu je zkratka ponechána. Částky jsou jen ilustrační vzor.
+- n: 4
+  text: |-
+    *Paliten* – lístek, poukázka (srov. ital. *bolletta*, něm. *Bolleten*); zde lístek pro naverbovaného knechta s údajem o hejtmanovi, přehlídkovém místě, dni dostavení a jménu furýra. Vzor je na následující straně.

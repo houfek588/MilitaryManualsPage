@@ -1,0 +1,38 @@
+id: 028r
+list: '28'
+strana: recto
+sken: 75
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    arbeiten muß/ oder sonsten die Rotten ablesen sol/ oder wann man Commiß/ Proviandt/ Kraut vnd Lot/ auff die Rotten außgibt/ sol ers darmit verlesen.
+  cs: |-
+    pracovat nebo když se mají roty {Rotten} jinak vyvolávat, anebo když se rotám vydává komis {Commiß}, proviant {Proviandt}, prach {Kraut} a olovo; podle nich je má vyvolávat.
+- typ: odstavec
+  de: |-
+    Ein solchen Rottzedel sol er auch dem Furierer vnd Feldweibel geben/ daß darnach ein Furierer oder Feldweibel/ jhme sonsten zugebrauchen hab.
+  cs: |-
+    Takový rotní lístek má dát také furýrovi {Furierer} a šikovateli {Feldweibel}, aby jej pak furýr nebo šikovatel měl i pro jinou potřebu.
+- typ: odstavec
+  de: |-
+    Man scheußt auch offt zu zeiten Schützen auß zu Lauffer/ die sol der Schreiber auch jnsonderheit verzeichnen.
+  cs: |-
+    Často se také čas od času vybírají střelci {Schützen} za běžce {Lauffer}[^1]; ty má písař {Schreiber} rovněž zvlášť zapsat.
+- typ: odstavec
+  de: |-
+    Ob aber einer vnder dem Fendlin so viel Schützen hett/ mehr weder man Hacken gelt gibet/ dann ich wol gesehen/ daß man nun 25. Sold thut 100. fl. Hackengelt/ auff ein Fendlin gibet/ wann schon mehr Schützen darunder sein/ Alda gib ich keinem Jungen/ wann er schon mit einem Hacken durchgehet/ das Hackengelt nicht/ ich gib auch an der bezahlung keinem Schützen mehr dann 4. fl. vmb den 5. oder Hacken güldin müssen sie schiessen/ von solchen 100. fl. nem ich erstlich
+  cs: |-
+    Kdyby však někdo měl v praporci {Fendlin} víc střelců, než na kolik se dává hákovné {Hacken gelt} – viděl jsem totiž, že se nyní na praporec dává 25 žoldů {Sold}, to jest 100 zlatých {fl.} hákovného, i když je v něm střelců víc[^2] –, pak hákovné nedávám žádnému pacholeti {Jungen}, i kdyby prošlo [přehlídkou] s hákovnicí {Hacken}. Ani žádnému střelci nedávám při výplatě víc než 4 zlaté; o pátý, čili hákový zlatý, musí střílet[^3]. Z těchto 100 zlatých si nejprve odeberu
+poznamky:
+- n: 1
+  text: |-
+    Lauffer – běžci (jinde Leuffer, verlorne Leuffer), lehký oddíl vybíraný hlavně ze střelců.
+- n: 2
+  text: |-
+    25 žoldů po 4 zlatých = 100 zlatých na praporec bez ohledu na skutečný počet střelců; písař proto hákovné rozděluje jen některým, jak vykládá dále.
+- n: 3
+  text: |-
+    Střelec dostává základní žold 4 zlaté; pátý zlatý (hákový zlatý) je příplatek, o který se soutěží ve střelbě – kdo obstojí, dostane ke jménu značku H. (viz list 28 v).

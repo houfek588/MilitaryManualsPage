@@ -1,0 +1,36 @@
+id: 005r
+list: '5'
+strana: recto
+sken: 29
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    wann einer gut gemacht würde / so macht man fornen an seinem namen ein solchen strich — vnd hinden daran setzet man die Vbersöld mit sollichen Ziffern ʒ. j. iʒ. ij. iiʒ. iij. iiiʒ. iiij. iiiiʒ. v. vʒ. vj. etc. Das seind nun die Vbersöld / dann der Mann gilt für sich selbs ein Sold / ist 4. fl. zu mehrerm bericht / wil ich 4 Namen setzen / einer sol 10. fl. Der ander 8. fl. Der dritte ein Schütz sein / Darzu macht man ein H. vnnd bedeut HackenSchütz / zum Strich also H. Vnd der vierd sol ein einfacher Knecht sein / wie hernach folget.
+  cs: |-
+    kdykoli je někdo uznán[^1], udělá se před jeho jménem taková čárka — a za ni se připíšou přeplatky {Vbersöld} takovými číslicemi: ½, j, i½, ij, ii½, iij, iii½, iiij, iiii½, v, v½, vj atd.[^2] To jsou tedy přeplatky; neboť muž sám o sobě platí jeden žold {Sold}, to jsou 4 zlaté {fl.}. Pro lepší vysvětlení uvedu 4 jména: jeden má mít 10 zlatých, druhý 8 zlatých, třetí má být střelec {Schütz} – k tomu se připíše H., což znamená střelce z hákovnice, a to k čárce takto: H.; a čtvrtý má být prostý knecht {Knecht}, jak následuje:
+- typ: seznam
+  de:
+  - — Sixt Schmid von Vlm / iʒ. ist 10. fl.
+  - — Hannß Mayer von W. j. ist 8. fl.
+  - H— Wolff Eyselin von Werth — bedeut ein Schützen.
+  - — Hans Lang von Kempten.
+  cs:
+  - — Sixt Schmid z Ulmu, i½, to je 10 zl.
+  - — Hannß Mayer z W., j, to je 8 zl.
+  - H— Wolff Eyselin z Werth — znamená střelce.
+  - — Hans Lang z Kempten.
+- typ: odstavec
+  de: |-
+    Also setzt man alle Namen am mustern / die gut gemacht werden / mit dem strich —. Wird aber einr außgethan / vnnd wider gut gemacht / schreibt man auff den strich gut:
+  cs: |-
+    Tak se při přehlídce {mustern} označí čárkou — všechna jména, která jsou uznána. Je-li však někdo vyškrtnut a znovu uznán, napíše se na čárku „gut“ (dobře).
+poznamky:
+- n: 1
+  text: |-
+    *gut machen* – při přehlídce uznat knechta za způsobilého a započítat ho do žoldu.
+- n: 2
+  text: |-
+    Znak *ʒ* (v tisku zvláštní značka) znamená polovinu. Přeplatek se zapisuje v násobcích jednoho žoldu po 4 zlatých: ½ = 2 zl., j = 4 zl., i½ = 6 zl., ij = 8 zl. … vj = 24 zl. Vzor níže souhlasí: Sixt Schmid i½ → 4 + 6 = 10 zl., Hannß Mayer j → 4 + 4 = 8 zl.; střelec a prostý knecht přeplatek nemají.
