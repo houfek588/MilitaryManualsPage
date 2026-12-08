@@ -1,0 +1,23 @@
+id: 034r
+list: 34 r
+strana: recto
+sken: 81
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Das drit Büchlin von Schlachtordnungen des Driangels.
+  cs: Třetí knížka o šicích {Schlachtordnungen} do trojúhelníku {Driangels}
+- typ: odstavec
+  de: |-
+    IN disem nachfolgenden Büchlin wirdt befunden / wie man die driecketen Schlachtordnung anstellen vnnd schliessen soll / ohn vil nachgedenckens vnd außrechnung / im fall der noth zu ersehen ist / vnd ist diß Büchlin gleicher gestalt wie das erst / allein das nit quatrirte Schlacht / sonder drieckete Schlachten seind / dann man kan mit solchen Schlachten mit halbem Volck dem Feind eben so starck begegnen / vnnd ob er schon noch souil volcks hat: Item / man greiff die driecketen Schlacht an wa man wöll / so ist sie auff einer seyten so starck wie auff der andern / hab auch von 50. mann angefangen / vnnd allweg mit 50. mann erhöcht / biß auff fünfftzigtausent / in der ersten linien stehen die Fendlin / in der andern die summa des Kriegßuocks / in der dritten / was in das erst glid kumpt nach der braite / in der vierten lini / was zů flügeln vberbleibt / vnd thů es mit einer klainen zal / als mit 300. mann in ein
+  cs: |-
+    V této následující knížce se najde, jak se má sestavit a uzavřít trojúhelníkový šik, což lze v případě nouze vyhledat bez dlouhého přemýšlení a počítání. Tato knížka je uspořádána stejně jako první, jenže nejde o čtvercové šiky, nýbrž o trojúhelníkové. S takovými šiky totiž lze s polovičním lidem čelit nepříteli stejně silně, i kdyby měl ještě jednou tolik lidu.[^1] Dále: ať se trojúhelníkový šik napadne kdekoli, je na jedné straně stejně silný jako na druhé. Také jsem začal od 50 mužů a vždy jsem přidával po 50 mužích až do padesáti tisíc. V prvním sloupci stojí praporce {Fendlin}, ve druhém počet válečného lidu,[^2] ve třetím, kolik přijde do první řady {glid} do šířky,[^3] ve čtvrtém sloupci, kolik zbude ke křídlům {flügeln}. A vyzkoušej to na malém počtu, například na 300 mužích v jednom
+poznamky:
+- n: 1
+  text: '*noch souil volcks* – „ještě jednou tolik lidu“, tj. dvojnásobek. Výhody trojúhelníkového šiku jsou Lhorovým tvrzením; v tabulkách jde jen o rozdělení počtu mužů do řad.'
+- n: 2
+  text: Tisk má *Kriegßuocks* – tisková chyba za *Kriegßuolcks*.
+- n: 3
+  text: '*nach der braite* – do šířky, tj. do čela šiku: první řada je nejširší a každá další má o jednoho muže méně. Číslo ve třetím sloupci je největší *n*, pro něž 1 + 2 + … + *n* = *n*(*n* + 1)/2 nepřesáhne daný počet mužů; zbytek jde do čtvrtého sloupce (ke křídlům).'

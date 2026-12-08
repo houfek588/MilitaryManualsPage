@@ -1,0 +1,21 @@
+id: 001r
+list: 1 r
+strana: recto
+sken: 15
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Das erst Büchlin von quatrirten Schlachtordnungen.
+  cs: První knížka o čtvercových šicích {Schlachtordnungen}
+- typ: odstavec
+  de: |-
+    IN disem ersten nachfolgenden Büchlin wirt befunden / wann ein hauffen Kriegsuolck zů Roß oder fůß zů feld ligt / wie man gegen dem feind / die quatrirten oder geuirte Schlachtordnungen anstellen vnd machen soll / hab von 50. mann angefangen / vnnd mit 50. Mann allweg erhöcht / biß auff fünftzig tausent Mann / was nun zwischen der zal fürfelt / es sey wenig oder vil volcks / findestu wieuil in ein glid kommen / Nemlich in der ersten linien herab stehen die fendlin / hab allweg zů 400. ein fendlin gestellt / wiewol die fendlin zů zeiten vast vngleich seind / gibt vnd nimpt hierinn nichts / aber inn der andern linien herab / steht die summa des Kriegsuolcks / wie starck an volck ein beuelchshaber ist / so findt ers in der andern lini / In der dritten linien stehet / wieuil in ein glid kommen desselben deines volcks: in der vierten linien stehet / wieuil zů flügeln anheng vber bleibt / so sich inn die Schlacht nit schickt
+  cs: |-
+    V této první následující knížce se najde, jak se mají proti nepříteli sestavit a udělat kvadrátní čili čtvercové šiky,[^1] když houf válečného lidu {Kriegsuolck}, ať jízdního, nebo pěšího, leží v poli. Začal jsem od 50 mužů a vždy jsem přidával po 50 mužích až do padesáti tisíc mužů. Ať tedy mezi tím připadne jakýkoli počet, ať je lidu málo, nebo mnoho, najdeš, kolik jich přijde do jedné řady {glid}. Totiž v prvním sloupci[^2] shora dolů stojí praporce {fendlin}; vždy jsem počítal jeden praporec na 400 [mužů], a ačkoli bývají praporce někdy velmi nestejné, na tom zde nic nezáleží. Ve druhém sloupci dolů pak stojí počet válečného lidu: kolik lidu který velitel {beuelchshaber} má, to najde ve druhém sloupci. Ve třetím sloupci stojí, kolik z tohoto tvého lidu přijde do jedné řady; ve čtvrtém sloupci stojí, kolik zbude k připojení ke křídlům {flügeln}, co se do šiku {Schlacht} nehodí
+poznamky:
+- n: 1
+  text: '*quatrirte oder geuirte Schlachtordnung* – čtvercový šik, v němž je tolik řad, kolik mužů stojí v jedné řadě (čtverec počtem mužů, nikoli nutně plochou). Počet mužů v řadě je celá část druhé odmocniny z počtu mužů, zbytek se přidává ke křídlům.'
+- n: 2
+  text: '*linie herab* – doslova „linie dolů“, tj. sloupec tabulky. Sloupce jsou v tabulkách nadepsány 1.–4. (Fendle, Knecht, Glid, Flügel), viz [[002r|první stranu tabulek]].'

@@ -1,0 +1,6 @@
+# Knižní specifika a přepisy glosáře pro lhor-1569 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/de.yaml.
+
+hesla:
+- id: sik
+  tvary: [Schlacht, Schlachten]   # u Lhora „Schlacht“ = šik (bitevní sestava), ne bitva

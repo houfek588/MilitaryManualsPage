@@ -1,0 +1,33 @@
+id: titul
+list: titulní list [1] r
+strana: recto
+sken: 7
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: KRiegs Feldbüchlin / von allerlay Schlachtordnungen
+  cs: Válečná polní knížka o všelijakých šicích {Schlachtordnungen}
+- typ: odstavec
+  de: welches in zehen tail getailet / vnd ist bey einem jegklichen Büchlin sein sondere lehr.
+  cs: která je rozdělena na deset dílů a u každé knížky je její zvláštní výklad.
+- typ: odstavec
+  de: Deßgleichen von etlichen außgezaichneten Schlachten / wie hierinn ohn alle weitere nachraytung alßbald zu ersehen ist.
+  cs: Rovněž o několika vykreslených šicích,[^1] jak je zde bez jakéhokoli dalšího přepočítávání ihned vidět.
+- typ: odstavec
+  de: Getruckt zů Dilingen durch Sebaldum Mayer.
+  cs: Vytištěno v Dillingenu u Sebalda Mayera.[^2]
+- typ: odstavec
+  de: Mit Röm. Kay. May. Freyhelt.
+  cs: S privilegiem[^3] Jeho římského císařského Veličenstva.
+- typ: odstavec
+  de: M. D. LXIX.
+  cs: M. D. LXIX. [1569]
+poznamky:
+- n: 1
+  text: '*außgezaichnete Schlachten* – šiky vykreslené v obrazcích; míněny jsou dvě rozkládací tabule s šiky na konci knihy (viz [[priloha-1|přílohu]]).'
+- n: 2
+  text: Sebald Mayer (zemř. 1576), tiskař v Dillingenu nad Dunajem, činný od roku 1550; tiskl mj. pro tamější univerzitu založenou augsburským biskupem Ottou Truchsessem z Waldburgu.
+- n: 3
+  text: '*Freyheit* – tiskařské privilegium, císařská ochrana tisku před dotisky. Tisk má chybně *Freyhelt*.'

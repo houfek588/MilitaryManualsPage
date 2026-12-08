@@ -141,6 +141,10 @@ nepřepisuje z rukopisu, ale z **kritické edice K. Neubauera** (Diss. Heidelber
 snímky stran v `raw/seldeneck-neubauer/`, mimo git) a ověřuje se proti rukopisu; sken BLB přes IIIF (Public Domain),
 ID snímku = 2055175 + sken, prázdné listy 96v–100v se vynechávají; kresby šiků jako výřezy `obrazec-<sken>.jpg`.
 Volitelné pole `titul_popisek` v `kniha.yaml` nahrazuje popisek „Titulní list“ u úvodního obrázku (rukopis bez titulu).
+Kniha `lhor-1569` (Hans Lhor, Kriegs Feldbüchlin von allerlay Schlachtordnungen, Dillingen 1569 – deset knížek tabulek
+čtvercových a trojúhelníkových šiků a odlamování dlouhého pochodového šiku; sken BSB bsb00024636, fol. N r = sken
+2N + 13, úvod `titul`, `venovani-1…5`) má tabulky jako výřezy skenu `tabulka-<sken>.jpg` s popisem (vzor `lochner-1557`);
+prázdné tištěné mřížky se vynechávají, dvě rozkládací tabule šiků jsou `priloha-2`, `priloha-3` (`obrazec-<sken>.jpg`).
 
 ## Web
 - čtení po **kapitolách** (`#/kap/<id>`) i po **stranách tisku** (`#/strana/018r`), šipky ← → listují,

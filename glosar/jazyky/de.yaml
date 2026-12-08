@@ -126,6 +126,7 @@ tvary:
   cestovni-vuz: [Reyßwagen, Reyßwägen, Rayßwag, reißwegen]
   chomout: [Kometh, Komet, Kummatern]
   clona: [Blendung, Blendungen, Blinden, Chandeliers, Velamen]
+  ctverec: [Quadrat, Quatrat]
   ctvrt: [viertel, viertheil]
   ctvrtecni-kulverina: [Quartierschlange, Viertel Schlangen, viertheil Schlangen, viertel Schlangen, vierteil Schlangen, quartirschlangen]
   ctvrtka: [Vierling, Quertlin, Vierdung]
@@ -296,7 +297,7 @@ tvary:
   galerie: [Gallerey, Gallerie, Galerie, Schirmdach, Schirmtach, vinea]
   gartovani: [gard, garten, Gartknecht]
   gedeon: [Gedeon]
-  general: [General]
+  general: [General, Hauptgeneral]
   generalmajor: [General Major]
   glacis: [Glacis, Esplanade]
   glejt: [Geleidt, Geleydt, Geleyt, Compaßbriff, Glayt, Glait, Glaytt]
@@ -851,6 +852,7 @@ tvary:
   ochranny-list: [Saluaguarden, Salvaguardia]
   odchodne: [abzug, abzog]
   oddil: [Trouppen, Trouppe, Trüpplein, Truppen]
+  odlomit: [abbrechen, abzubrechen, abbricht]
   odmerka-naloze: [Ladmaß, Ladung, Ladungs masse, Ladungen]
   odpurce: [Widerpart, Widerparts]
   odstrelovani: [sprengen, Sprengen]
@@ -980,7 +982,7 @@ tvary:
   pobocnik: [General Adjutant, Adjutant, Adjutor]
   pobuda: [Meutzkopff]
   pochoden: [Windlichte]
-  pochodovy-sik: [Zugordnung, zug ordnungen, ziehe ordnung, Zug Ordenung]
+  pochodovy-sik: [Zugordnung, zug ordnungen, ziehe ordnung, Zug Ordenung, langen zug, lange zug]
   podhejtman:
   - Vnterhauptmann
   - Vnterhauptleuth
@@ -1383,6 +1385,15 @@ tvary:
   - gewaltig hauff
   - geuierdte Ordenung
   - Battaille oder Schlachtordnung
+  - geuirte Schlachtordnung
+  - geuierten Schlachtordnung
+  - geuirten Schlachtordnung
+  - quatrirte Schlachtordnung
+  - quatrirten Schlachtordnungen
+  - quatrierte Schlacht
+  - quatrierten Schlacht
+  - Slachtordnungen
+  - Slachtordnung
   sikovatel:
   - Feldweibel
   - Feldtweybel
@@ -1533,6 +1544,7 @@ tvary:
   trhaci-prach: [spring Puluer]
   triplikana: [Triplicana, Triplicanen]
   trojclenka: [Regel De Tri, Regulam De Tri]
+  trojuhelnik: [Driangel, Driangeln, Triangel, drieckete Schlacht, driecketen Schlacht, drieckete Schlachtordnung]
   trubac: [Trommeter, Trometer, Trompeter, Trompeteren, Trummetter, Trometter, Trummeter, Drometer, drometer, Feldtrometer, Feldtrommeter, trumettern]
   trubka: [Trommeten]
   turci: [Türck, Türcken]
@@ -1600,6 +1612,8 @@ tvary:
   - Gemain KriegßVolck
   - Kriegßlewtt
   - Kriegßlewtte
+  - Kriegspersonen
+  - Kriegsperson
   valecny-pan:
   - Kriegsherr
   - Kriegßherr
@@ -1683,6 +1697,8 @@ tvary:
   - Befelchshabern
   - Befelchsmann
   - Befehlichsleuten
+  - Beuelchshaber
+  - Beuelchßhaber
   ventidius: [Ventidius]
   verejny-rad: [Gemein Regiment, Pollicei, Policei, Polliceien]
   vetrna-svice: [Windliecht, Windliechter, windlichtern, Windtliechter]

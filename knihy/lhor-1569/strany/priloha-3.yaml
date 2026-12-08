@@ -1,0 +1,28 @@
+id: priloha-3
+list: rozkládací tabule 2
+strana: recto
+sken: 255
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: obrazec-255.jpg
+  popis: |-
+    Druhá rozkládací tabule se dvěma ukázkami šiků kreslenými kroužky; černě je vyznačen vlastní houf, červeně nepřítel. (1) Vlevo červený čtvercový šik nepřítele o 576 mužích (24 × 24) a proti němu černý trojúhelníkový šik o 325 mužích, obrácený k nepříteli širokou základnou (25 mužů) a špicí od něj. (2) V pravé části velký červený čtvercový šik nepřítele o 961 mužích (31 × 31) a vpravo od něj tři stadia černého šiku o 256 mužích (16 × 16), označená N° 1 – N° 3: N° 3 (zcela vpravo) je čtverec postavený na roh, jehož úhlopříčkou od špice ke špici prochází červeně tečkovaná čára (muži, kteří mají zůstat stát); N° 2 je houf vzadu napůl rozevřený, s řadou mužů stojících uprostřed; N° 1 (u nepřítele) je houf zcela rozevřený do dvou trojúhelníkových křídel spojených pásem o čtyřech řadách, takže čelem pokrývá celou šíři nepřátelského šiku. Tabule je složená a místy přelepená; text nad šiky je vytištěn ve třech blocích, z nichž druhý a třetí tvoří jeden souvislý výklad (řádky přecházejí z jednoho bloku do druhého).
+- typ: odstavec
+  de: |-
+    Item der Feindt käme mit ainer quatrierten Schlacht wie hierunden vor augen mit Rot bezaichnet ist / thůt an zal 576. Mann / Dagegen ist vnser Hauff so mit schwartz bezaichnet nun 325. Mann / will man nun dem Feind auch so braidt vnd souil zu straichen kommen / vnd begegnen als er ist / so můß die Schlacht inn den Driangel geordnet werden / wie hierunten zů sehen ist.
+  cs: |-
+    Dále: kdyby nepřítel přišel se čtvercovým šikem {quatrierten Schlacht}, jak je dole před očima vyznačen červeně, v počtu 576 mužů, a náš houf {Hauff}, vyznačený černě, by proti tomu měl jen 325 mužů: chceme-li se nyní s nepřítelem střetnout ve stejné šíři a se stejným počtem [mužů] k úderu a postavit se mu, jaký je, musí se šik {Schlacht} uspořádat do trojúhelníku {Driangel}, jak je vidět dole.[^1]
+- typ: odstavec
+  de: |-
+    Item der Feindt käme m[i]t einer grossen meng Volck zů einer quatrierten Schlacht / wie hierunten mit der zal Rot außgesetzt ist / thůt 961. Mann dagegen ist vnser hauff nun 256. Mann / damit aber den Feindt auch in der braite also begegnet werde / so můß man disen fortel brauchen / wie hierunten mit schwartz bezaichnet ist / vnnd můß vnser Schlacht inn quadrat gegen dem Feind also geordnet vnnd gestelt werde[n] / wie daß N° 1. darauff stehet / vnnd wann dise Schlacht sich gegen dem Feindt mit dem spitz nahet / so müssen die von dem spitz oder ecken gerad durch die Schlacht wie der strich rot durchzogen ist / dieselben solle[n] still stehn / allßdann solle sich der Hauff hinden auff thůn / wie im andern daruor steht N° 2. vnnd wann sich der hauff gar auffgethan hat / sollen die still gestanden sind / in die mit [?] in vier glider stehen / so ist die Sch[l]acht recht gemacht wie N° 3. außweist vnnd vor dir sichst.
+  cs: |-
+    Dále: kdyby nepřítel přišel s velkým množstvím lidu ve čtvercovém šiku, jak je dole rozestaven počtem červeně, totiž 961 mužů, a náš houf by proti tomu měl jen 256 mužů: aby se však nepříteli čelilo také v šíři, je třeba použít této výhody,[^2] jak je dole vyznačena černě. Náš šik se musí ve čtverci {quadrat} uspořádat a postavit proti nepříteli tak, jak nad ním stojí N° 1. A když se tento šik k nepříteli přibližuje špicí {spitz}, musí ti, kdo stojí od špice čili rohu přímo napříč šikem, kudy je protažena červená čára, zůstat stát na místě. Potom se má houf vzadu otevřít, jak stojí v druhém [obrazci] před ním, N° 2. A když se houf úplně otevře, mají ti, kdo stáli na místě, [vstoupit] doprostřed[?] a postavit se do čtyř řad {glider}; tak je šik udělán správně, jak ukazuje N° 3 a jak vidíš před sebou.[^3]
+poznamky:
+- n: 1
+  text: 'Ověřeno výpočtem: 576 = 24 · 24, nepřátelský čtverec má tedy čelo 24 mužů; trojúhelník o 325 mužích má 25 mužů v první řadě (25 · 26 / 2 = 325, srov. tabulky třetí knížky), takže je i se slabším houfem stejně široký jako nepřítel.'
+- n: 2
+  text: '„fortel“ (Vorteil) = výhoda, výhodný postup, fígl.'
+- n: 3
+  text: 'Výklad je vytištěn ve dvou blocích textu vedle sebe a každý řádek pokračuje z levého bloku do pravého; zde je spojen do jednoho odstavce. 961 = 31 · 31, 256 = 16 · 16. Konec čtvrtého řádku „in die mit“ přechází na pátý řádek „in vier glider stehen“ – nejspíš zkomolené „in die mit[te]“; čtení je nejisté. Popisky N° 1 – N° 3 na tabuli jdou opačně než v textu: text označuje výchozí čtverec jako N° 1 a hotový šik jako N° 3, kdežto na tabuli je čtverec postavený na roh s červenou čarou označen N° 3 a zcela rozevřený houf u nepřítele N° 1.'

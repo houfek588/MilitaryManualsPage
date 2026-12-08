@@ -1,0 +1,71 @@
+id: lhor-1569
+nazev: Válečná polní knížka o všelijakých šicích
+nazev_orig: Kriegs Feldbüchlin von allerlay Schlachtordnungen
+podtitul: welches in zehen tail getailet, vnd ist bey einem jegklichen Büchlin sein sondere lehr. Deßgleichen von etlichen außgezaichneten Schlachten, wie hierinn ohn alle weitere nachraytung alßbald zu ersehen ist.
+autor: Hans Lhor
+autor_razeni: 'Lhor, Hans'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: činný v Dillingen kolem 1569; početní mistr, bližší údaje nejsou známy
+vydani: Dillingen, Sebald Mayer, 1569
+rok: 1569
+katalog: VD16 L 1474
+rozsah: '[4], 113, [1] listů, 4°, a dvě rozkládací tabule se šiky'
+jazyk: de
+jazyk_orig: raná nová horní němčina (švábská)
+popis: >-
+  Početní příručka pro stavění šiků pěchoty věnovaná vojevůdci Sebastianu Schertlinovi von Burtenbach: deset
+  knížek tabulek. Čtvercový šik z daného počtu knechtů (1. knížka) a počet knechtů pro danou řadu (2.),
+  trojúhelníkový šik (3. a 4.) a šest knížek o tom, jak dlouhý pochodový šik (po dvou až sedmi v řadě) rozvinout
+  ve čtvercový. Na konci jsou dvě rozkládací tabule s šiky proti nepříteli vyznačenému červeně.
+prekladatel: Přepis z OCR a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Tisk je foliován (1–113); úvodní čtyři listy a poslední list foliaci nemají a edice je čísluje v hranatých
+  závorkách: titulní list [1] r (sken 7), věnování [2] r – [4] r (skeny 9–13). List N r = sken 2N + 13
+  (fol. 1 r = sken 15, 113 v = sken 240), [114] r = sken 241. Vynechány jsou prázdné strany a strany s prázdnou
+  tištěnou mřížkou tabulky bez čísel (fol. 33 v, 78 v, 85 v, 92 v, 99 v, 106 v, 113 v). Listy 85–96 jsou v tisku chybně
+  očíslovány 49–60; edice čísluje listy průběžně. Za tiskem následuje nadpis přílohy
+  (sken 247) a dvě rozkládací tabule s šiky (skeny 252 a 255).
+zdroj_textu: 'Německý text je přepsán podle digitalizace Bayerische Staatsbibliothek München (Res/4 Mil.g. 92, bsb00024636) z OCR s opravenými chybami podle skenu; tabulky jsou uvedeny jako výřezy skenu s českým popisem (čísla nejsou přepsána).'
+
+sken:
+  instituce: Bayerische Staatsbibliothek München
+  kratce: BSB
+  portal: digitale-sammlungen.de
+  paticka: 'Sken: Bayerische Staatsbibliothek München (Public Domain Mark 1.0)'
+  signatura: Res/4 Mil.g. 92
+  id: bsb00024636
+  urn: urn:nbn:de:bvb:12-bsb00024636-3
+  url_dilo: https://www.digitale-sammlungen.de/de/view/bsb00024636
+  url_strana: https://www.digitale-sammlungen.de/de/view/bsb00024636?page={sken}
+  url_obrazek: https://api.digitale-sammlungen.de/iiif/image/v2/bsb00024636_{sken5}/full/{sirka},/0/default.jpg
+  licence: 'Public Domain Mark 1.0 (volné dílo); digitalizace: Bayerische Staatsbibliothek München'
+  poznamka: >-
+    List N r = sken 2N + 13, list N v = sken 2N + 14 (titulní list [1] r = sken 7). Skeny 1–6 a 256–262 jsou desky,
+    měřítko a prázdné strany; skeny 251, 253 a 254 ukazují rozkládací tabule složené.
+
+predsadka: [titul, venovani-1, venovani-2, venovani-3, venovani-4, venovani-5]
+
+poznamky_k_prekladu: |
+  ZDROJ ORIGINÁLU: OCR BSB (zdroje/ocr_bsb/NNNN.txt, NNNN = sken) – švabach / fraktura, porovnej každou stranu se
+  skenem. Zachovej pravopis tisku (vnd, auff, Schlachtordnung, Fendlin, Büchlin, ai za ei: getailet, Kayser),
+  rozepiš zkratky (vñ → vnnd, dz → das, ꝛc. → etc.), vynech signatury archů, kustody a čísla listů; slovo
+  rozdělené přes hranici stran patří celé na stranu, kde končí.
+
+  STRUKTURA: deset „Büchlin“ (knížek) tabulek. uroven 1 = titul, věnování Sebastianu Schertlinovi ([2] r),
+  každá knížka (Das erst Büchlin … fol. 1 r; Das ander … 27 r; Das dritt … 34 r; Das vierdt … 61 r; uvedení šesti
+  knížek o dlouhém šiku 70 r; Das ander/dritt/vierdt/fünfft/sechst Büchlin … 79 r, 86 r, 93 r, 100 r, 107 r),
+  závěrečné verše ([114] r) a příloha „Volgen hernach etliche außgezaichnete Schlachtordnungen“ (priloha-1);
+  uroven 2 = nadpisy uvnitř (např. „Volgen hernach drey ander Schlachtordnungen“ na první tabuli).
+
+  TABULKY: každá strana tabulky = blok `obrazek` (výřez celé sazby, obrazky/tabulka-<sken>.jpg) s českým popisem:
+  kterou knížku tabulka patří, rozsah počtů na straně (první a poslední řádek), na první straně každé knížky
+  význam sloupců (Fendle | Knecht | Glid | Flügel / Mal; sloupce jsou nadepsány 1.–4.) podle výkladu knížky.
+  Čísla se nepřepisují (volba autora projektu). Rozkládací tabule se šiky (priloha-2, priloha-3): obrázek celé
+  tabule + texty nad šiky jako odstavce de/cs.
+
+  TERMINOLOGIE (shodně s Lochnerem 1557 a Fronspergerem 1564): Fendlin / Fendle = praporec, Knecht = knecht,
+  Schlachtordnung = šik, quatrirte / gevierte Schlachtordnung = čtvercový šik, lange Schlachtordnung = dlouhý
+  šik, Triangel = trojúhelník (trojúhelníkový šik), Glid = řada, Flügel = křídlo, Mal (Mall, 4. sloupec
+  v 5.–10. knížce) = kolikrát, abbrechen = odlomit, linie (v tabulce) = sloupec, Hauff = houf, Schlacht = šik / bitva podle
+  smyslu, Feind = nepřítel, Oberster = plukovník, Feldoberster = polní hejtman (podle glosáře), Hauptman = hejtman,
+  Fendrich = praporečník, Feldweibel = šikovatel, Kriegsman = válečník, E. G. / E. Gn. = Vaše Milost.

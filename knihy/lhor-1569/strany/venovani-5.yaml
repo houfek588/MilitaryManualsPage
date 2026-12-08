@@ -1,0 +1,24 @@
+id: venovani-5
+list: '[4] r'
+strana: recto
+sken: 13
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Werck in gnedigstem willen an vnd auffnemmen / vnd thůe auch E. G. hiemit vnderthenigklichen beuelhen / Datum Wien / den VII. Ianuarij, Anno M. D. LXIX.
+  cs: |-
+    dílo s nejmilostivější vůlí přijmout a vzít za své; a tímto se Vaší Milosti také poníženě poroučím. Dáno ve Vídni 7. ledna léta 1569.[^1]
+- typ: odstavec
+  de: E. G. Gehorsamster
+  cs: Vaší Milosti nejposlušnější
+- typ: odstavec
+  de: Hanns Lhor Arithmeticus.
+  cs: Hanns Lhor, počtář.[^2]
+poznamky:
+- n: 1
+  text: Věnování je datováno ve Vídni, sídle císařského dvora; kniha však vyšla v Dillingenu (viz [[titul|titulní list]]).
+- n: 2
+  text: '*Arithmeticus* – aritmetik, učitel a mistr počtů (Rechenmeister). Bližší údaje o autorovi nejsou známy.'

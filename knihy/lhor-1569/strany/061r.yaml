@@ -1,0 +1,23 @@
+id: 061r
+list: 61 r
+strana: recto
+sken: 135
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Das viert büchlin von Schlachtordnungen des Driangels.
+  cs: Čtvrtá knížka o šicích {Schlachtordnungen} v podobě trojúhelníku {Driangels}
+- typ: odstavec
+  de: |-
+    IN disem Büchlin wirdt auch angezaigt vnd befunden / gleicher gestalt zu suchen wie vorn inn den andern Büchlin der geuierten Schlachtordnung / wieuil einer in ein Glid begert / so sihet er / wieuil er kriegsuolcks dazů haben můß / also ist diß Büchlin auff den Driangel auch gestellt / vnd facht von 10. Mann an in ein glid / vnnd allweg mit einem Mann erhöcht biß auff 316. Mann / das thůt biß vber die fünfftzig tausent Mann / vnnd setz hiemit ein exempel / wie mans verstehn vnnd suchen soll / ein General oder Hauptman begert 27. Mann in das vorder Glid einer driecketen Schlacht / wieuil můß er Volcks darzů haben / such erstlich in der dritten linien die 27. Mann / so wirst du zu ruck gegen vber in der andern linien 378. Mann finden / souil můß er Volcks haben / also ist diß
+  cs: |-
+    I v této knížce se ukazuje a zjišťuje – a hledá se to stejně jako vpředu v druhé knížce o čtvercovém šiku {geuierten Schlachtordnung}[^1] –, kolik [mužů] kdo chce mít v jedné řadě {Glid}; podle toho uvidí, kolik válečného lidu {kriegsuolcks} k tomu musí mít. Tak je i tato knížka sestavena na trojúhelník: začíná od 10 mužů v řadě a pokaždé přidává po jednom muži až do 316 mužů, což dělá až přes padesát tisíc mužů.[^2] A dávám k tomu příklad, jak se tomu má rozumět a jak hledat: generál {General} nebo hejtman {Hauptman} chce mít 27 mužů v přední řadě trojúhelníkového šiku {driecketen Schlacht}; kolik k tomu musí mít lidu? Hledej nejprve ve třetím sloupci těch 27 mužů, pak najdeš zpátky naproti ve druhém sloupci 378 mužů – tolik lidu musí mít.[^3] Tak je tato
+poznamky:
+- n: 1
+  text: '„inn den andern Büchlin“ lze číst i „v ostatních knížkách“; smyslem jde o druhou knížku (fol. 27 r), která je sestavena stejně obráceně: daný počet mužů v řadě → potřebný počet knechtů.'
+- n: 2
+  text: 'Trojúhelník s 316 muži v první řadě (v každé další o jednoho méně) má 316 · 317 / 2 = 50 086 mužů, tedy opravdu „přes padesát tisíc“; nejmenší, s 10 muži v první řadě, má 55 mužů.'
+- n: 3
+  text: 'Ověřeno: 27 + 26 + … + 1 = 27 · 28 / 2 = 378 – příklad sedí (18. řádek tabulky na fol. 62 r). „Zpátky naproti“ = vlevo na témž řádku: 1. sloupec praporce, 2. počet knechtů, 3. muži v první řadě, 4. sloupec je v této knížce prázdný.'

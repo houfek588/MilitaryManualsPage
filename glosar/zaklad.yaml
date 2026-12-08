@@ -443,6 +443,7 @@ hesla:
 - id: ctverec
   cs: čtverec
   kategorie: mereni
+  pozn: Quadrat – geometrický čtverec; u početních příruček (Lochner 1557, Lhor 1569) čtvercový šik se stejným počtem mužů v řadě jako řad, počet v řadě = celá část druhé odmocniny z počtu mužů.
 - id: ctverec-muzstva
   cs: šik čtvercový co do mužstva
   kategorie: jednotky
@@ -2426,6 +2427,11 @@ hesla:
   kategorie: jednotky
   hledat: [\boddíl]
   pozn: Trouppe – oddíl vojska libovolné velikosti; Trüpplein = menší houfek.
+- id: odlomit
+  cs: odlomit (pochodový šik)
+  kategorie: jednotky
+  hledat: [\bodlom\w*]
+  pozn: Abbrechen – rozdělit dlouhý pochodový šik v dané řadě na stejné díly a postavit je vedle sebe, takže vznikne čtvercový šik; Lhor (1569) k tomu má šest knížek tabulek (v kolikáté řadě odlomit a kolikrát) pro pochod po 2–7 vedle sebe.
 - id: odmerka-naloze
   cs: odměrka nálože
   kategorie: zbrane
@@ -4114,6 +4120,7 @@ hesla:
   cs: trojúhelník (šik)
   kategorie: jednotky
   hledat: [\btrojúhelník\w*]
+  pozn: Driangel / drieckete Schlacht – šik v podobě trojúhelníku, v první řadě N mužů a v každé další o jednoho méně (celkem N·(N+1)/2); Lhor (1569) mu věnuje třetí a čtvrtou knížku tabulek.
 - id: trubac
   cs: trubač
   kategorie: velitele

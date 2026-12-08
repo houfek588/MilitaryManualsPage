@@ -1,0 +1,25 @@
+id: venovani-1
+list: '[2] r'
+strana: recto
+sken: 9
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Dem Edlen vnnd Gestrengen Herren / Herren Sebastian Schärtel zů Burtenbach / Röm. Kay. May. Rath vnd Oberster / meinem Gnedigen Herren.
+  cs: Urozenému a statečnému pánu, panu Sebastianu Schertlinovi z Burtenbachu,[^1] radovi a plukovníkovi {Oberster} Jeho římského císařského Veličenstva, mému milostivému pánu.[^2]
+- typ: odstavec
+  de: |-
+    EDler gestrenger Herr / E. gestrengsam / mein erhebene beflissne dienst zum gůten willen zuuor berayt / Wiewol hieuor vil vnd manigfeltige Büchlin von Kriegs vnd Schlachtordnungen / durch
+  cs: |-
+    Urozený, statečný pane, Vaší Statečnosti[^3] jsou napřed s dobrou vůlí připraveny mé oddané[^4] a horlivé služby. Ačkoli již dříve vydali tiskem mnoho rozmanitých knížek o válečných řádech a šicích {Schlachtordnungen}
+poznamky:
+- n: 1
+  text: Sebastian Schertlin von Burtenbach (1496–1577), jeden z nejznámějších landsknechtských vojevůdců 16. století (Pavia 1525, plenění Říma 1527, šmalkaldská válka); od roku 1532 pán na Burtenbachu ve Švábsku. Lhor se na jeho svědectví odvolává i v knížkách o dlouhém šiku ([[072r|fol. 72 r]]). Tisk píše jméno *Schärtel*.
+- n: 2
+  text: Horní řádek adresy („Dem Edlen vnnd“) je ve skenu poškozený (odřený a přehnutý papír); čtení podle zbytků písmen a obvyklé formule.
+- n: 3
+  text: '*E. gestrengsam* – oslovení „Euer Gestrengheit“ (Vaše Statečnost), titul příslušný šlechticům a rytířům; dále v textu Lhor oslovuje adresáta zkratkou *E. G.* (Euer Gnaden, Vaše Milost).'
+- n: 4
+  text: Tisk má *erhebene*, nejspíš tisková chyba za *ergebene* („oddané“).

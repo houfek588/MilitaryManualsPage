@@ -1,0 +1,37 @@
+id: priloha-2
+list: rozkládací tabule 1
+strana: recto
+sken: 252
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: obrazec-252.jpg
+  popis: |-
+    První rozkládací tabule: vlevo nadpis „Volgen hernach drey ander Schlachtordnungen“ (Následují tři další šiky) a ornament, pak tři ukázky šiků kreslené kroužky, nad každou tištěný výklad. Černě je vyznačen vlastní lid, červeně nepřítel. (1) Vlevo červený čtvercový šik nepřítele a proti němu černý čtvercový šik, z jehož čela obráceného k nepříteli vybíhají čtyři malé klínovité „rohy“ (vier ecken), které mají nepřátelský šik roztrhnout. (2) Uprostřed nepřítel (červeně, čtverec postavený na roh) a vlastní lid ve čtyřech čtvercích po 100 mužích v různých fázích: vlevo čtverec postavený na roh, který táhne rohem napřed; nahoře a dole dva čtverce vzadu už rozevřené, které klínem obepínají horní a dolní roh nepřítele; vpravo třetí, který se právě rozevírá. (3) Vpravo nepřítel jako kosočtverec (čtverec postavený na roh), jehož čtyři strany svírají černé trojúhelníky, takže spolu tvoří čtverec. Tabule je složená a přeložené pruhy papíru místy zakrývají jednotlivá písmena textu.
+- typ: nadpis
+  uroven: 2
+  de: Volgen hernach drey ander Schlachtordnungen.
+  cs: Následují tři další šiky {Schlachtordnungen}
+- typ: odstavec
+  de: |-
+    Item dis quatrierte Schlacht mit den vier ecken / so mit schwartz bezaichnet / ist sehr nützlich gegen d[e]n Feindt zu handlen sind schädlich / vnd sonderlich wann der Feindt inn der Ordnung ist / wirdt derohalben [d]arumb also gemacht vnd gestelt / daß man dem Feindt seine Ordnung damit ertrendt / doch das die hinder di[e] vier ecken / in jhrer Ordnung bleiben / durch ein solche Schlachtordnung kan man leichtlich dem Feindt auß d[e]r Ordnung in die flucht bringen.
+  cs: |-
+    Dále: tento čtvercový šik {quatrierte Schlacht} se čtyřmi rohy, vyznačený černě, je velmi užitečný k boji s nepřítelem; [rohy mu] jsou škodlivé,[^1] zvláště když nepřítel stojí v šiku {Ordnung}. Proto je udělán a postaven tak, aby se jím nepříteli roztrhl jeho šik, avšak tak, aby ti, kdo stojí za čtyřmi rohy, zůstali ve svém šiku. Takovým šikem lze nepřítele snadno vyvést ze šiku a obrátit na útěk.
+- typ: odstavec
+  de: |-
+    Item durch [di]se Schlachordnun[g k]an man dem Feindt am maisten schaden vnnd abbruch thůn / ich setz / d[ie z]al deß Feindts sind 40[0]. [M]ann im Quatrat mit rot bezaichnet / dargegen sind vnsers Volcks auch souil / dara[uß] mach ich vier quatriert[e Sch]lachten / allwegen eine mit 100. Mann / zeuch dem Feindt an den ecken entgegen [v]nd so es sich nahet zů de[m F]eindt / thů ich den hauffen hinden auff / wie vor augen schon zwen sind / wie sie se[in] sollen / der dritte thůt s[i]ch auff / der viert sol sich auch auffthůn / dise Schlachtordnung ist fast am nützlic[hs]ten / so man anderst die [o]rte im Feldt haben vnd beykommen kan.
+  cs: |-
+    Dále: tímto šikem lze nepříteli způsobit největší škodu a ztrátu. Řekněme, že nepřítel má 400 mužů ve čtverci {Quatrat}, vyznačených červeně;[^2] proti nim je našeho lidu stejně. Z toho udělám čtyři čtvercové šiky, každý po 100 mužích, a táhnu nepříteli vstříc proti jeho rohům. A když se k nepříteli přiblíží, otevřu houf {hauffen} vzadu – jak máš před očima, dva už jsou takové, jaké mají být, třetí se otevírá a čtvrtý se má otevřít také. Tento šik je vůbec nejužitečnější,[^3] pokud ovšem lze v poli získat [vhodná] místa a dostat se k nim.
+- typ: odstavec
+  de: |-
+    Deßgleichen wann der Feindt mit einem grossen gewalt kompt / mag man auff vier orten den Feindt mit solchen Driangeln der Schlachten begegnen / inn summa der Driangel ist in ander weg wol mehr zugebrauchen.
+  cs: |-
+    Rovněž když nepřítel přijde s velkou mocí, lze se mu na čtyřech místech postavit takovými trojúhelníky {Driangeln} šiků {Schlachten}. Zkrátka: trojúhelník lze užít ještě mnoha jinými způsoby.
+poznamky:
+- n: 1
+  text: 'Věta je v originálu neúplná („ist sehr nützlich gegen den Feindt zu handlen sind schädlich“); doplnění v hranatých závorkách je výklad: klínovité rohy na čele šiku vnikají do nepřátelských řad.'
+- n: 2
+  text: 'Písmena v hranatých závorkách v německém textu zakrývají přeložené pruhy papíru (falce tabule); jsou doplněna podle smyslu a šířky mezery. Počet 400 odpovídá čtyřem čtvercům po 100 mužích (10 × 10), které podle textu stojí proti stejně silnému nepříteli.'
+- n: 3
+  text: '„fast am nützlichsten“ – „fast“ znamená v dobové němčině „velmi, zcela“, ne „skoro“.'

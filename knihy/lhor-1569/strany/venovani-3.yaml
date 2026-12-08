@@ -1,0 +1,20 @@
+id: venovani-3
+list: '[3] r'
+strana: recto
+sken: 11
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    mühe vnd arbeit (wie E. G. als ein hochuerstendiger zůerwegen hat) vnderstanden / vnd solches in disem begriff zusammen gebracht / vnnd also für die Augen gestellt / gleich wie auß einem Compendio geschwindt / ohne vil nachgedenckens vnnd außrechnen zu ersehen ist / wie hierinn klärlich wirdt angezaigt. Nemlich / so ein hauffen Kriegsvolcks zů Feldt ligt / es sey zů Roß oder Fůß / wie ein geuierdte Schlachtordnung / deßgleichen ein drieckete mag angestellt vnd beschlossen werden / dann jhr gar wenig seind / die radiciren / extrahieren oder außziehen künnen /
+  cs: |-
+    námahou a prací (jak Vaše Milost jakožto vysoce zkušený znalec může posoudit) podjal toho, sestavil to v tomto souhrnu a takto postavil před oči, aby se to dalo jako z kompendia[^1] rychle a bez dlouhého přemýšlení a počítání vyhledat, jak je zde zřetelně ukázáno. Totiž když houf válečného lidu {Kriegsvolcks} leží v poli, ať jízdní, nebo pěší,[^2] jak lze sestavit a uzavřít čtvercový šik {Schlachtordnung} a rovněž trojúhelníkový; neboť je jich velmi málo, kdo umějí odmocňovat, extrahovat neboli vytahovat [odmocninu],[^3]
+poznamky:
+- n: 1
+  text: '*Compendium* – stručná příručka, výtah.'
+- n: 2
+  text: '*zů Roß oder Fůß* – doslova „na koni nebo pěšky“, tj. jízda nebo pěchota.'
+- n: 3
+  text: '*radiciren / extrahieren oder außziehen* – tři výrazy pro odmocňování (lat. *radicem extrahere*, „vytáhnout kořen“). Počet mužů v řadě čtvercového šiku je celá část druhé odmocniny z počtu mužů; tabulky knihy tento výpočet nahrazují.'

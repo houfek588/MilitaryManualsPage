@@ -15,7 +15,7 @@ sjednocení v `zdroje/ZADANI_REVIZE.md`). Níže jsou místa, která revize nech
 - **Terminologie:** Haufe = houf (husitská čeština), Wagenburg = vozová hradba, reißwagen = válečný vůz, knecht =
   pacholek, spis = píka u pěchoty / kopí u jízdy, Eidgenossen = spříseženci, „Jtem“ = „Dále“, synovi tyká.
 - **Čísla:** 81v 12 000 pěších podle Neubauerovy opravy (rukopis 1200); 86v „patnáct“ ponecháno s poznámkou (správně 16).
-- **Rok 1480** v kniha.yaml slouží k řazení; Neubauer datuje „konec 15. stol.“, poslední části před 1494.
+- **Rok 1494** v kniha.yaml (horní mez datace): Neubauer datuje „konec 15. stol.“, poslední části vznikly před rokem 1494.
 - **Český název** „Válečná kniha Philippa von Seldeneck“ je jen návrh.
 
 ## Revize – dávka A: fol. 78r–86v (sken 169–186), první řád vozové hradby

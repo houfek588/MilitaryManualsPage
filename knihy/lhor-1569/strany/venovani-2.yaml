@@ -1,0 +1,22 @@
+id: venovani-2
+list: '[2] v'
+strana: verso
+sken: 10
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    etliche [verst]endige an das Liecht geben / darin gleichwol stattliche / vnnd fürderliche Demonstrationes vnnd Præcepta, wie man sich im Feld vnnd Ordnung der Schlacht halten solle angezaigt / aber doch daneben kein außtruckenliche erleuterung / wie man eine rechte Quatrat oder geuierte Ordnung / deßgleichen eines Driangels / ohne zuuor langes bedenckens vnnd außrechnung / geschwindt im fall der not anstellen / derselben noch wenig oder vil diß Kriegsvolcks zů geben oder abbrechen solle (nit) begriffen. Derwegen ich mich verschiner zeit nit ohne geringe
+  cs: |-
+    někteří znalci,[^1] a v nich jsou sice ukázány znamenité a užitečné výklady a pravidla,[^2] jak se má člověk chovat v poli a při sestavování šiku {Schlacht}, avšak není v nich obsaženo žádné výslovné objasnění, jak se má správný čtverec {Quatrat} čili čtvercový šik {geuierte Ordnung} a stejně tak trojúhelník {Driangels}[^3] rychle v případě nouze sestavit bez předchozího dlouhého přemýšlení a počítání a kolik mu podle toho, je-li tohoto válečného lidu {Kriegsvolcks} málo, nebo mnoho, přidat, nebo odlomit {abbrechen}.[^4] Proto jsem se v minulé době s nemalou
+poznamky:
+- n: 1
+  text: Začátek prvního řádku strany zakrývá ve skenu přelepená oprava papíru; čitelné je jen „…endige an das Liecht geben“. Slovo *etliche* dokládá kustoda na předchozí straně, doplnění *[verst]endige* („znalci“) je odhad podle délky mezery a smyslu.
+- n: 2
+  text: '*Demonstrationes vnnd Præcepta* – latinsky „ukázky (důkazy) a pravidla“, v tisku sázeno antikvou.'
+- n: 3
+  text: '*Quatrat oder geuierte Ordnung* – čtvercový šik se stejným počtem mužů v řadě jako řad; *Driangel* – trojúhelníkový šik (třetí a čtvrtá knížka).'
+- n: 4
+  text: '*noch* stojí nejspíš za *nach* („podle toho, je-li lidu málo, nebo mnoho“); *abbrechen* tu znamená ubrat přebytečné muže, kteří se do šiku nevejdou (srov. sloupec Flügel v tabulkách). Závorkové *(nit)* patří k *begriffen*: „není obsaženo“.'
