@@ -1,0 +1,23 @@
+id: 090
+list: '90'
+strana: verso
+sken: 100
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Der oberst Prouiantmeister.
+  cs: Nejvyšší proviantmistr {Prouiantmeister}
+- typ: odstavec
+  de: |-
+    JSt nach dem Feldtmarschalck vnnd Zeugmeister das fürnempst Ampt im Krieg. Sein Person soll ein ansehenlicher / vnd auffrichtiger / vertrawter Mann seyn / bey dem kein Finantz / Vntrew / oder Vnfleiß / statt habe. Vnd sollen jme Vnterprouiantmeister / Commißdiener / vnd dergleichen Personen / notturfftiglich vnterhalten werden. Doch sollen dieselben dem Kriegsherren geschworen seyn / vnnd von demselben bezahlt / vnd vnderhalten werden / nicht durch den obersten Prouiantmeister. Keiner soll für sich selbs in der Commiß mit Prouiant handlen / oder was kauffen vnd verkauffen / sonder allein von deß Kriegesherrn wegen. In der ersten Berahtschlagung deß Kriegs / soll man bedacht seyn / vnd sich entschliessen / waher vnd wie man die Prouiant in der Freundt oder Feindt Landt bekommen möge. Item / wie man die Zufuhr gehaben möge / zu Wasser oder auff Wägen. Item / ob man sich auff die freye Zufuhr verlassen könne / oder ob der Kriegsherr ein sondere Commiß müsse oder wölle auffrichten / welcher man im Krieg schier nimmer entrahten kan. Da man die meist Prouiantierung auff die freye Zufuhr stellen will / da ist von nöten / den Stätten vnd Flecken im Landt / vnnd bey den Frembden in der Nachbaurschafft / jedem ein gewissen Tax auffzulegen / wie viel sie wochentlich Brot / Fleisch / Wein / Bier / etc. auff ein gewiß Gewicht vnd Maß in das Läger sollen lieffern. Vnd die Oberkeit dahin an jedem Ort anzuhalten / daß sie drob sey / daß solche Zufuhr ordentlich geleistet werde / oder man wölle sie darvmb straffen. Da gehört nun darzu / daß die Oberkeit an jedem Ort jre sondere Commissari darzu verordnen / die darauff Acht haben / vnd solches verrichten. Item / daß sie den Bürgern vnd Vnderthanen aufferlegen / was vnd wie viel jeder lieffern vnd zuführen / vnnd wie sie abwechslen sollen. Item / wie die Verlegung der Prouiant vnter jnen / vnd dann auß gemeinem Säckel soll angeordnet werden.
+  cs: |-
+    Je to po polním maršálkovi {Feldtmarschalck} a zbrojmistrovi {Zeugmeister} nejpřednější úřad {Ampt} ve válce. Má to být vážený, upřímný a důvěryhodný muž, u něhož nemá místo žádná finta {Finantz}, nevěrnost ani nedbalost. A podle potřeby se mu mají vydržovat podproviantmistři, komisní služebníci[^1] a podobné osoby. Ti však mají být přísahou zavázáni válečnému pánovi {Kriegsherren} a jím placeni a vydržováni, nikoli nejvyšším proviantmistrem. Nikdo nesmí v komisu {Commiß} obchodovat s proviantem {Prouiant} na vlastní účet ani něco kupovat a prodávat, nýbrž jedině jménem válečného pána. Hned při první poradě o válce je třeba promyslet a rozhodnout, odkud a jak lze získat proviant v přátelské nebo nepřátelské zemi. Dále, jak lze zajistit přísun, po vodě nebo na vozech. Dále, zda se lze spolehnout na svobodný přísun, nebo zda válečný pán musí či chce zřídit zvláštní komis, bez něhož se ve válce téměř nikdy nelze obejít. Chce-li se zásobování postavit většinou na svobodném přísunu, je třeba městům a městečkům v zemi i cizím v sousedství uložit každému určitou sazbu {Tax}, kolik mají týdně dodávat do ležení {Läger} chleba, masa, vína, piva atd. podle určité váhy a míry. A vrchnost {Oberkeit} na každém místě přimět, aby dbala na řádné plnění takového přísunu, jinak bude za to potrestána. K tomu pak náleží, aby vrchnost na každém místě k tomu ustanovila své zvláštní komisaře {Commissari}, kteří na to budou dohlížet a obstarávat to. Dále, aby uložila měšťanům a poddaným, co a kolik má kdo dodat a přivézt a jak se mají střídat. Dále, jak se má mezi nimi a pak z obecní pokladny zařídit financování[^2] proviantu.
+poznamky:
+- n: 1
+  text: |-
+    Commißdiener – nižší úředníci komisu (zásobovací správy válečného pána): písaři, skladníci, pekaři, řezníci apod.
+- n: 2
+  text: |-
+    Verlegung – „založení“, tj. předběžné zaplacení (zálohování) nákupu proviantu, který se pak ve vojsku prodával.

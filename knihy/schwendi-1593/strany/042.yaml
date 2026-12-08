@@ -1,0 +1,44 @@
+id: '042'
+list: '42'
+strana: verso
+sken: 52
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    wol möglich / zeitlich zu fürkommen / daß er bey nächtlicher Weil / da er ein ernstlichen Anschlag drauff macht / nit in die Wacht falle / vnd dieselb erlege / vnd zu rück treibe / vnd wider davon ziehe / ehe man im Läger auffkommen / vnd Gegenwehr thun mag. Dann die Hauffen auff den Lermenplatz / vnd in jr Schlachtordnung zu bringen / nimpt zu viel Zeit. Vnd da es schon erfolgt / ists mißlich / auß dem Läger zu ziehen / oder Volck zuschicken / weil man deß Feinds Stärcke / vnd Vorhaben / nit wissen mag. Darvmb ists im Krieg nit ein geringer Vortheil vnd Sicherheit / daß man das Läger jederzeit an denen Orten / da der Feind herkommen mag / verschantze.
+  cs: |-
+    dobře možné včas zabránit, aby nepřítel, chystá-li v noci vážně míněný úklad, vpadl na stráž {Wacht}, pobil ji, zahnal zpět a zase odtáhl dřív, než se v ležení {Läger} povstane a může se klást odpor. Neboť přivést houfy {Hauffen} na poplachové shromaždiště {Lermenplatz} a do jejich bitevního šiku {Schlachtordnung} zabere příliš mnoho času. A i když se to podaří, je ošemetné vytáhnout z ležení nebo poslat lid [na pomoc], protože nelze znát sílu a úmysl nepřítele. Proto je ve válce nemalou výhodou a bezpečností, když se ležení vždy opevní šancemi na těch místech, odkud může nepřítel přijít.
+- typ: odstavec
+  de: |-
+    Der Feldtherr soll nimmermehr gestatten / daß die Kriegsleut auff der Wacht ohn Harnisch auffziehen / oder dieselben von sich legen: sonder jeder soll bey höchster Straff sein Wehr vnd Harnisch zur Handt haben / vnd behalten.
+  cs: |-
+    Vojevůdce {Feldtherr} nemá nikdy dovolit, aby válečníci {Kriegsleut} nastupovali na stráž bez zbroje {Harnisch} nebo ji odkládali; nýbrž každý má pod nejvyšším trestem mít a držet svou zbraň {Wehr} a zbroj po ruce.
+- typ: odstavec
+  de: |-
+    Die Feldtobersten pflegen gemeinglich / ehe man an die Feind kompt / bey nächtlicher Weil ein blinden Lermen zu machen: damit sie sehen / wie sich jhr Volck in die Ordnung schicke / vnd dardurch abgericht werde.
+  cs: |-
+    Polní hejtmani {Feldtobersten} obvykle dříve, než se dojde k nepříteli, vyhlásí v noci slepý poplach {Lermen}[^1], aby viděli, jak se jejich lid staví do šiku, a aby se tím vycvičil.
+- typ: odstavec
+  de: |-
+    Aber sehr gut ists / da die Hauffen / wann sie ins Läger kommen / vnd mans an der Zeit gehaben mag / strack auff den Lermenplatz geführt / vnd jeder an sein Stell in die Schlachtordnung gestelt wirdt.
+  cs: |-
+    Velmi dobré však je, když se houfy, jakmile přijdou do ležení a je-li na to čas, hned odvedou na poplachové shromaždiště a každý se postaví na své místo v bitevním šiku.
+- typ: nadpis
+  uroven: 2
+  de: Lermen im Läger.
+  cs: Poplach v ležení
+- typ: odstavec
+  de: |-
+    WAnn man auch an eim Ort still ligt / oder sich deß Feinds besorgt / so soll der Feldtoberst sich mit den Obersten vnd Befelchsleuten entschliessen / mit was Ordnung man gedencke deß Feinds zugewarten / vnd wie / vnd wahin jeder Hauff soll gestellt werden. Demnach gibt man dieselbe Ordnung vnnd Verzeichnuß den Obersten / oder zeigts jnen sonst an / damit sich ein jeder darnach wisse zu richten. Macht auch etwa ein blinden Lermen / vmbzusehen / wie sich das Volck drein schicke.
+  cs: |-
+    Když se také leží na jednom místě nebo se obáváme nepřítele, má se polní hejtman s plukovníky {Obersten} a veliteli {Befelchsleuten} usnést, v jakém šiku {Ordnung} hodlají nepřítele očekávat a jak a kam se má každý houf {Hauff} postavit. Potom se tento šik a jeho rozpis dá plukovníkům nebo se jim jinak oznámí, aby každý věděl, jak se podle toho řídit. Někdy se také vyhlásí slepý poplach, aby se vidělo, jak si přitom lid počíná.
+- typ: odstavec
+  de: Wann Lermen im Läger wirdt / bey Tag vnd Nacht / so
+  cs: Když nastane v ležení poplach, ať ve dne, nebo v noci,
+poznamky:
+- n: 1
+  text: |-
+    „blinden Lermen“ – slepý (cvičný, předstíraný) poplach, vyhlášený bez skutečného nebezpečí, aby se vyzkoušela a nacvičila pohotovost vojska.

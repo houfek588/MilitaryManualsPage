@@ -1,0 +1,31 @@
+id: '100'
+list: '100'
+strana: verso
+sken: 110
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    General Obersten vber die Reuter. Er hat sein auffsehen auff den Feldherrn. Wirdt in Kriegsrath gezogen. Handlet den Obersten jhre Sachen bey dem Feldherrn. Gibt jhnen Bescheid auß deß Feldherrn Befelch. Hat sein auffsehen / daß ein jeder Oberster sein Befelch wol vnnd recht verrichte. Item ist drob / daß die Züg vnnd Schlachtordnung recht gemacht vnd gehalten werden. Vnd da man mit den Feinden handelt / lässet er sich bey den Regimenten finden. Lässet sich auch sonsten zu allem / so jhm der Feldtherr befilcht / gebrauchen.
+  cs: |-
+    generálního plukovníka jízdy. Řídí se vojevůdcem {Feldherrn}. Bývá přizván do válečné rady. Vyřizuje plukovníkům {Obersten} jejich záležitosti u vojevůdce. Dává jim pokyny z vojevůdcova rozkazu. Dohlíží, aby každý plukovník dobře a správně vykonával své pověření. Dále dbá, aby se pochody a bitevní šik {Schlachtordnung} správně sestavovaly a dodržovaly. A když dojde na střetnutí s nepřítelem, je k nalezení u pluků {Regimenten}. Dává se také jinak použít ke všemu, co mu vojevůdce uloží.
+- typ: nadpis
+  uroven: 2
+  de: Landsknecht Oberster.
+  cs: Plukovník lancknechtů {Landsknecht}
+- typ: odstavec
+  de: |-
+    DEr Oberst soll in auffrichtung seins Regiments gros acht haben / daß er Redliche Hauptleut bestelle / vnnd die nach Ehren trachten / vnd nit jr thun allein auff Schwelgerey vnd Finantz stellen / vnd deß armen Kriegsmanns sonst nit achten / wie jetzo ein zeithero leyder vil zu sehr im brauch gewesen / vnnd die Teutsch ehr vnd redlichkeit vnder den Landsknechten nicht wenig dadurch geschwecht worden. Der Oberst soll auch seinen Haupt vnd Bewerbsleuten zum ernstlichsten eynbinden / daß sie keine vngnugsame / vnmannische / vbelgestalte Leut bewerben: sonder allein gerade / starcke / vnd mannliche Personen außwehlen vnd annemmen / darauß man gute Kriegsleut zieglen könne. Dann wo die Natur vnnd Stercke mangeln / ist wenig großmüthigkeit vnnd Hertzhafftigkeit zu hoffen.
+  cs: |-
+    Plukovník {Oberst} má při zřizování svého pluku {Regiments} velmi dbát, aby ustanovil poctivé hejtmany {Hauptleut}, kteří usilují o čest a nezakládají své počínání jen na hýření a fintách {Finantz} a jinak nedbají o chudého válečníka – jak se to bohužel nyní už nějakou dobu až příliš vžilo a jak tím německá čest a poctivost mezi lancknechty nemálo utrpěla. Plukovník má také svým hejtmanům a verbířům co nejpřísněji uložit, aby nenaverbovali žádné nezpůsobilé, nemužné a neforemné lidi, nýbrž aby vybírali a přijímali jen rovné, silné a mužné osoby, z nichž lze vychovat dobré válečníky. Neboť kde chybí přirozenost a síla, lze doufat jen v málo velkomyslnosti a statečnosti.
+- typ: odstavec
+  de: |-
+    Der Oberst hat sein eigen Regiment / besetzt sein Empter selbs / vnnd zeigts im ring an. Wer an sein Leut zu sprechen / muß es vor seim Stab thun / vnnd hat jm der Feldherr selbs nit macht eynzugreiffen / oder etwas vnder seim Regiment / dann durch sein Mittel zu straffen. Wer sein Ehr / Leib vnnd Leben verwirckt / dessen Gut im Läger ist dem Obersten verfallen. Er mag begnadigen die an jren Ehren oder Leben vervrtheilt werden. Die Obersten wöllen den zehenden Pfenning von allen Beutten haben. Er gibt seinen Metzgern vnnd Mercatantern Paßporten / item / seinen Kriegsleuten vnnd sonst niemands.
+  cs: |-
+    Plukovník má vlastní pluk, sám obsazuje své úřady {Empter} a oznamuje je v kruhu {ring}. Kdo má něco proti jeho lidem, musí to uplatnit před jeho soudní holí {Stab},[^1] a ani sám vojevůdce nemá moc do toho zasahovat nebo cokoli v jeho pluku trestat jinak než jeho prostřednictvím. Kdo propadne svou čest, tělo a život, toho majetek v ležení {Läger} připadá plukovníkovi. Smí omilostnit ty, kdo jsou odsouzeni na cti nebo na hrdle. Plukovníci si nárokují desátý peníz ze vší kořisti {Beutten}. Vydává průvodní listy {Paßporten} svým řezníkům a markytánům {Mercatantern}, dále svým válečníkům {Kriegsleuten}, a nikomu jinému.
+poznamky:
+- n: 1
+  text: |-
+    Tj. před plukovním soudem, jemuž plukovník předsedá skrze svého rychtáře.

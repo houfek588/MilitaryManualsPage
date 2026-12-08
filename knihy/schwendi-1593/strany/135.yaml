@@ -1,0 +1,48 @@
+id: '135'
+list: '135'
+strana: recto
+sken: 145
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    loßschiessen / noch Geschrey / Gesang / vnd andere Vnruhe machen. Wer das vbertritt / der soll darvmb nach Erkandtnuß gestraffet werden.
+  cs: |-
+    vystřelit ani křičet, zpívat či jinak dělat nepokoj. Kdo to přestoupí, má za to být potrestán podle nálezu.
+- typ: odstavec
+  de: |-
+    73. Item / es soll keiner alte Vneinigkeit oder Feindtschafft im Feld oder Besatzung / so lang der Zug weret / äfern / noch mit thätlichen Vornemmen rächnen: sonder dieselbige Sachen einstellen / oder durch den Feldtmarschalck vnd seine Befelchsleut vergleichen lassen / oder sich ordentlichs Rechten gebrauchen. Welcher darüber thet / der soll darvmb gerechtfertigt vnd gestrafft werden.
+  cs: |-
+    73. Dále nikdo nesmí v poli ani v posádce {Besatzung}, dokud trvá tažení {Zug}, oživovat[^1] staré rozepře nebo nepřátelství ani se mstít násilným činem; má takové věci odložit, nebo je dát urovnat polnímu maršálkovi {Feldtmarschalck} a jeho velitelům {Befelchsleut}, anebo se obrátit na řádný soud {Rechten}. Kdo by se proti tomu provinil, má za to být souzen a potrestán.
+- typ: odstavec
+  de: |-
+    74. Item / da einer oder mehr mit dem andern vneinig würden / vnd mit der That an einander wüchsen: so soll ein jeder / der solchen Vnwillen sihet oder erfehrt / vnnd dabey ist / Fried nemmen / vnd darauff die vertragene Parteyen denselben Frieden strack vnverwidert zu halten schüldig seyn / so lang die Feldtbestallung wehret.
+  cs: |-
+    74. Dále, kdyby se jeden nebo více znesvářili s druhým a pustili se do sebe, má každý, kdo takovou roztržku vidí nebo se o ní dozví a je při tom, vzít mír {Frieden},[^2] a strany takto smířené jsou pak povinny tento mír bez odmlouvání přísně dodržovat, dokud trvá polní služba.
+- typ: odstavec
+  de: |-
+    75. Item / es soll auch keiner seine ordentliche Wacht verseumen / noch sich derselben verweygern / oder vor gebürlicher Zeit / vnd ehe man jne abführet / davon abziehen: sonder an dem Ort / dahin er verordnet / vnverrückt bleiben. Welcher das vbertritt / der soll vor dem Feldtmarschalck / seim Obersten vnd Rittmeister / vorgestelt werden. Da er sich dessen nicht gnugsamb verantworten kan / so soll darvmb vor dem Reutterrechten Erkandtnuß gehen / vnnd er seine Besoldung verlieren / oder ohn Paßbort vom Hauffen geschafft / oder sonsten nach Gestalt der Sachen gestrafft werden.
+  cs: |-
+    75. Dále nikdo nesmí zanedbat svou řádnou stráž {Wacht}, ani se jí vzpírat, ani z ní odejít před náležitým časem a dříve, než ho odvedou; má bez hnutí setrvat na místě, kam byl ustanoven. Kdo to přestoupí, má být postaven před polního maršálka, svého plukovníka {Obersten} a rytmistra {Rittmeister}. Nemůže-li se z toho dostatečně ospravedlnit, má o tom rozhodnout jezdecký soud, a on má ztratit svůj žold {Besoldung}, nebo být bez průvodního listu {Paßbort} vyhnán z vojska, anebo jinak potrestán podle povahy věci.
+- typ: odstavec
+  de: |-
+    76. Es soll auch ein jeder mit seim Harnisch vnd andern gebürenden Wehren / darauff er gemustert ist / auff die Wacht ziehen / vnd soll weder auff Tag noch Nachtwacht / von seinem Pferdt / ohn sonder Ehehafft / nicht abstehen. Welcher anders betretten / der ist dem Feldmarschalck das Pferd vnd Harnisch verfallen / davon dem Wachtmeister der halb Theil gebürt / vnnd soll noch weiter nach Erkandtnuß gestrafft werden.
+  cs: |-
+    76. Také má každý nastupovat na stráž ve své zbroji {Harnisch} a s ostatními náležitými zbraněmi, s nimiž byl přehlédnut {gemustert}, a ani na denní, ani na noční stráži nesmí bez zvláštní pádné překážky[^3] sesednout z koně {Pferdt}. Kdo bude přistižen, že jedná jinak, propadá kůň a zbroj polnímu maršálkovi, z čehož polovina náleží vachmistrovi {Wachtmeister}, a má být ještě dále potrestán podle nálezu.
+- typ: odstavec
+  de: |-
+    77. Item / es soll keiner auff der bestelten Schilt oder Scharwacht ohn noth Lermen machen / sondern seine Schar oder Schiltwacht mit höchstem fleiß versehen / damit dem Kriegsherrn vnnd dem
+  cs: |-
+    77. Dále nikdo nesmí na ustanovené hlídce nebo obchůzce {Scharwacht} bez potřeby dělat poplach {Lermen}, nýbrž má svou obchůzku nebo hlídku {Schiltwacht} obstarávat s nejvyšší pečlivostí, aby válečnému pánovi {Kriegsherrn} a
+poznamky:
+- n: 1
+  text: |-
+    „äfern“ – znovu otevírat, oživovat, oplácet (stněm. „äfern“ = opakovat, znovu vyčítat).
+- n: 2
+  text: |-
+    „Fried nemmen“ – podle válečného obyčeje mohl každý přítomný mezi rvoucími se „vzít“ (vyhlásit) mír; kdo jej pak porušil, propadal přísnému trestu (srov. Fronsbergerův artikulní list).
+- n: 3
+  text: |-
+    „Ehehafft“ – zákonná, uznatelná překážka (nemoc, služební úkol apod.), která omlouvá nesplnění povinnosti.

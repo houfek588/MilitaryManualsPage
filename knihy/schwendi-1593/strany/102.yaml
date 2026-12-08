@@ -1,0 +1,34 @@
+id: '102'
+list: '102'
+strana: verso
+sken: 112
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Regiment Spittalmeister vnd Spittalordnung haben / den krancken Knechten Hilff zu thun / sich jhrer anzunemmen / vnd sie etwa / wann man lang still ligt / oder auffbricht / mit Verordnung deß Feldtherrn in die nechste Flecken zu verschaffen vnd verlegen / damit sie Wart haben / vnnd nicht so jämmerlich etwa im Felde verderben müssen.
+  cs: |-
+    pluku {Regiment} mít špitálmistra {Spittalmeister} a špitální řád, aby nemocným knechtům {Knechten} pomáhali, ujímali se jich a – když se dlouho stojí na místě nebo když se odtahuje – je s nařízením vojevůdce {Feldtherrn} dopravili a umístili do nejbližších městeček, aby tam měli péči a nemuseli snad tak bídně hynout v poli.
+- typ: odstavec
+  de: |-
+    Zu Vnterhalt solches Spittals vnd angehöriger Personen / item zu Hilff der Krancken / ausser deß Herren Vorlehen / zeucht man jedem Knecht an seiner Besoldung von jedem Monat Sold ein Batzen / oder weniger / oder mehr ab. Darvon soll hernach durch die Spittals verordnete / Rechnung beschehen den Führern / vnd etlichen von dem gemeinem Mann vnter jedem Fendlin. Wer im Spittal stirbt / den erbt das Spittal. Item / der Oberst soll nit gestatten / daß die Hauptleut die Knecht mit der Prouiant / oder Tuch / vnd Wahren verfortheilen.
+  cs: |-
+    Na vydržování takového špitálu a osob k němu náležejících a dále na pomoc nemocným – kromě toho, co [válečný] pán zálohou zapůjčí[^1] – se každému knechtovi {Knecht} srazí z jeho žoldu {Besoldung} z každého měsíčního žoldu jeden bacen {Batzen}, nebo méně, nebo více. Z toho mají potom ti, kdo jsou ke špitálu ustanoveni, skládat účet vůdcům {Führern} a několika mužům z obce {gemeinem Mann} každého praporce {Fendlin}. Kdo ve špitále zemře, toho dědí špitál. Dále plukovník {Oberst} nemá dovolit, aby hejtmané {Hauptleut} knechty šidili na proviantu {Prouiant}, suknu a zboží.
+- typ: nadpis
+  uroven: 2
+  de: Reutter vnd Knecht Profoß.
+  cs: Profous jízdy a knechtů {Profoß}
+- typ: odstavec
+  de: |-
+    JEder Profoß schätzet vnter seinem Regiment vnd in seim Quartier die Prouiant / nach Verordnung deß Feldmarschalcks vnnd obersten Prouiantmeisters. Er empfähet Maß / Elen / vnd Gewicht von jhnen. Er hat sein Tax von den Mercatantern vnnd der Prouiant / nach jhrer Verordnung. Nimpt er weiter / so ist er sträfflich. Wer falsch Elen / Maß / vnd Gewicht / vnter seinem Quartier gebraucht / der ist Leib vnd Gut dem Obersten verfallen / vnd hat der Profoß sein Theil auch darbey. Der Profoß hat von allen Rindern die Zungen. Er hat auch sein Gerechtigkeit von jedem / den er in die Eisen schlegt. Der Profoß vergleicht geringe Sachen vnnd Klagen zwischen den Kriegsleuten vnnd Mercatantern. Aber in wichtigen Sachen thut er nichts ohn Vorwissen seins Obersten. Nichts gebürt jhme von dem / so man auff dem Kopff oder Rücken ins Läger träget. Lässet der Profoß oder Stockmeister einen / sonder Wissen
+  cs: |-
+    Každý profous ve svém pluku {Regiment} a ve svém kvartýru {Quartier} stanovuje ceny proviantu {Prouiant} podle nařízení polního maršálka {Feldmarschalcks} a nejvyššího proviantmistra {Prouiantmeisters}. Od nich přejímá míry, lokte {Elen} a váhy. Od markytánů {Mercatantern} a z proviantu vybírá svou sazbu {Tax} podle jejich nařízení. Bere-li víc, je trestný. Kdo v jeho kvartýru užívá falešný loket, míru nebo váhu, propadá tělem i statkem plukovníkovi {Obersten} a profous má z toho také svůj díl. Profousovi náležejí jazyky ze všeho [poraženého] hovězího dobytka. Má také svůj poplatek[^2] od každého, koho dá do želez. Profous urovnává drobné záležitosti a stížnosti mezi válečníky {Kriegsleuten} a markytány. V důležitých věcech však nic nečiní bez vědomí svého plukovníka. Z toho, co se do ležení {Läger} přináší na hlavě nebo na zádech, mu nic nepřísluší. Pustí-li profous nebo žalářník {Stockmeister} někoho bez vědomí
+poznamky:
+- n: 1
+  text: |-
+    „ausser deß Herren Vorlehen“ – vedle záloh (půjček na žold), které nemocným poskytuje válečný pán.
+- n: 2
+  text: |-
+    „Gerechtigkeit“ – zde dávka, poplatek náležející profousovi z úřadu (patrně poplatek za uvěznění v železech, tzv. Eisengeld).

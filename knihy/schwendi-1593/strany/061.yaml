@@ -1,0 +1,37 @@
+id: '061'
+list: '61'
+strana: recto
+sken: 71
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Vnter demselben arbeitet folgends das Kriegsvolck oder die Schantzbawren.
+  cs: |-
+    Pod nimi pak pracuje válečný lid {Kriegsvolck} nebo šancíři {Schantzbawren}.
+- typ: odstavec
+  de: |-
+    Wann man nun also auff einem oder anderm weg an den Wahl oder die Wehren kompt / so hebt man an mit aller macht die Wehren vnd Wähl nider zu reissen / vnnd zu vntergraben / vnd arbeitet zum sprengen. Vnd das ist der sicherst weg / vnd der fertigst. Wiewol man etwan / wann man schwerer vnd langsamer an die Wehren kommen mag / draussen in den Contrescarpen vor dem Graben stollen senckt / vnnd dieselben durch den Graben herdurch biß vnter den Wahl vnnd die Währen treibt / vnd sich zum sprengen richt. Aber dasselb ist viel langsamer vnd mißlicher dann das erste / vnd gerahtet selten wol.
+  cs: |-
+    Když se tedy jednou nebo druhou cestou dojde k valu nebo k obranným postavením, začne se vší silou strhávat a podkopávat obranná postavení a valy a pracuje se k odstřelu {sprengen}. A to je nejjistější a nejrychlejší cesta. Někdy se sice, když se lze k obranným postavením dostat jen obtížněji a pomaleji, venku v kontreskarpě {Contrescarpen} před příkopem {Graben} zapustí štoly {stollen} a vedou se skrze příkop až pod val a obranná postavení[^1] a chystá se odstřel. To je však mnohem pomalejší a nejistější než první způsob a zřídka se dobře podaří.
+- typ: odstavec
+  de: |-
+    Man nimbt sich aber gewönglich nun vmb die Bollwerck an / vnd vntergräbt dieselben / nicht mit einem oder zweien / sondern mit vil stollen / vnd vntersetzt sie mit Puluer / vnnd zünds zu seiner zeit an. Im Graben soll man gar heimblich vnnd still seyn / damit es der Feind nicht innen werde / vnnd entgegen grabe. Da ers aber thut / da gehören freydige erfahrne Leut / vnnd gute Wacht darzu / die sich nicht lassen abtreiben / sondern dem Feind fürkommen / vnd jhn vntergraben / oder zum ersten anzünden.
+  cs: |-
+    Obvykle se však nyní [útočník] zaměří na bašty {Bollwerck}: podkopávají se, ne jednou nebo dvěma, nýbrž mnoha štolami, podloží se prachem {Puluer} a v pravý čas se zapálí. V příkopu se má počínat velmi tajně a tiše, aby to nepřítel nezpozoroval a nekopal naproti. Učiní-li to však, patří k tomu smělí a zkušení lidé a dobrá stráž {Wacht}, kteří se nedají zahnat, nýbrž nepřítele předejdou a podkopou jej, anebo [svou minu] zapálí jako první.
+- typ: odstavec
+  de: |-
+    Vnd wann man zum sprengen fertig ist / so soll man auch zum Sturm gefaßt seyn / vnnd gleich mit an denen orten anlauffen / da das Puluer die Wehren / Wahl / vnnd Pollwerck / auff ein Hauffen werffen soll. Da nun das sprengen gerahtet / so hat der Sturm desto mehr Vortheils vnnd Nachdrucks. Da es aber nicht gute Wirckung hat / so seyn auch die Stürm gewönglich vergebens: vnd gehen mit grossem schaden ab.
+  cs: |-
+    A když je vše k odstřelu připraveno, má se být připraven i k útoku {Sturm} a hned zaútočit na těch místech, kde má prach rozmetat obranná postavení, val a baštu na hromadu. Podaří-li se odstřel, má útok tím větší výhodu a průraznost. Nemá-li však dobrý účinek, bývají i útoky obvykle marné a končí s velkou škodou.
+- typ: odstavec
+  de: |-
+    Die Stürm sollen ordentlich auff einander bestelt / vnnd Sturmleytern dem Kriegsvolck mit eyngetheilt / vnd mehr dann an einem ort angelauffen werden. Dann so muß jeder Theil drinnen besorgen / man werde am andern Theil nit fest halten. Etwan laufft man an einem ort an / da man nicht Stürmen wil noch kan / die drinnen desto mehr zu zertheilen oder zu erschrecken.
+  cs: |-
+    Útoky mají být řádně rozvrženy jeden po druhém, válečnému lidu mají být přiděleny útočné žebříky {Sturmleytern} a útočit se má na více než jednom místě. Neboť tak se musí každá část posádky uvnitř obávat, že druhá část nevydrží. Někdy se zaútočí na místě, kde se útočit nechce ani nemůže, aby se obránci tím více rozptýlili nebo zastrašili.
+poznamky:
+- n: 1
+  text: |-
+    Tisk má *die Währen* (OCR i sken), zřejmě tisková chyba za *Wehren* (obranná postavení).

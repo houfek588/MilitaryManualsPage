@@ -1,0 +1,53 @@
+id: '022'
+list: '22'
+strana: verso
+sken: 32
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Das Kriegsregiment hat die Art vnd Natur / daß es wil mehr Schärpffe / Ernst / vnd Strackheit / dann viel Milte vnd Lindigkeit haben.
+  cs: |-
+    Válečný řád {Kriegsregiment} má takovou povahu a přirozenost, že vyžaduje víc ostrosti, přísnosti a neústupnosti než mnoho mírnosti a shovívavosti.
+- typ: odstavec
+  de: |-
+    Zum Anfang muß es gleich ins Werck gestelt / vnd steiff vnd vest gehandthabt werden.
+  cs: Hned od počátku se musí uvést ve skutek a pevně a neochvějně udržovat.
+- typ: odstavec
+  de: |-
+    Es soll / so viel jmmer möglich / sein Ordnung / vnd schrifftlich verfaßt Gesatz vnd Articul haben / darnach sich jeder in seim Stand / wie nach einer Regul vnd Richtschnur / wisse zu richten.
+  cs: |-
+    Má mít, pokud jen možno, svůj řád a písemně sepsané zákony a artikuly, podle nichž by se každý ve svém postavení dovedl řídit jako podle pravidla a měřítka.
+- typ: odstavec
+  de: |-
+    Die Bestallungen vnd Articul der Reutter vnd Knecht / vnd der Obersten vnd Befelchsleut / sollen zur zeit der Bewerbung berahtschlagt / vnd von sich geben / vnd von jedem sein Gegenreuerß genommen werden. Wann man aber ins Feldt zusammen kommet / so soll der Kriegsherr als baldt den Kriegsraht besetzen / von den höchsten Emptern / vnd von etlichen mehr stattlichen vnd erfahrnen Personen.
+  cs: |-
+    Služební listy {Bestallungen} a artikuly jezdců {Reutter} a knechtů {Knecht}, jakož i plukovníků {Obersten} a velitelů {Befelchsleut}, se mají uvážit a vydat v době náboru a od každého se má vzít jeho protirevers {Gegenreuerß}[^1]. Když se pak v poli shromáždí, má válečný pán {Kriegsherr} ihned obsadit válečnou radu nejvyššími úřady {Emptern} a několika dalšími váženými a zkušenými osobami.
+- typ: odstavec
+  de: |-
+    Deß Kriegsherrn Leutenant / der Feldtmarschalck / Zeugmeister / oberst Prouiantmeister / gehören in Raht wegen jhrer Empter. Vnd mit diesen soll die Bestellung deß Feldtregiments erstlich berahtschlagt vnd angeordnet werden. Vnnd sonderlich soll drin / so viel möglich / Gottslästerung / vnnd vbermässige Trunckenheit / vnd Vnzucht / fürkommen werden.
+  cs: |-
+    Poručík {Leutenant} válečného pána[^2], polní maršálek {Feldtmarschalck}, zbrojmistr {Zeugmeister} a nejvyšší proviantmistr {Prouiantmeister} patří do rady z titulu svých úřadů. S nimi se má nejprve uvážit a nařídit uspořádání polní správy. A zvláště se v něm má, pokud možno, předejít rouhání, nadměrnému opilství a nemravnosti.
+- typ: odstavec
+  de: |-
+    Folgendts soll der Kriegsherr ein gemeinen Kriegsraht halten / vnd die Obersten von Reuttern vnd Knechten / auch die Rittmeister vnd älteste Hauptleut darzu fordern / vnd jnen sein Ordnung vnd Bedencken fürhalten / vnd drauff jren Raht vnd Gutachten begeren.
+  cs: |-
+    Potom má válečný pán svolat společnou válečnou radu, povolat k ní plukovníky jezdců i knechtů, též rytmistry {Rittmeister} a nejstarší hejtmany {Hauptleut}, předložit jim svůj řád a úvahu a žádat o jejich radu a dobré zdání.
+- typ: odstavec
+  de: |-
+    Da sie jhnen nun dasselb gefallen lassen / ist gut / begeren sie dann etwas drinnen zu verbessern / oder zu endern / so soll er sich mit jhnen / so viel immer möglich / drin vergleichen / vnd sie folgendts zusammen mehren lassen / daß sie trewlich vnd vestiglich darüber halten wollen.
+  cs: |-
+    Líbí-li se jim to, je dobře; žádají-li v tom něco zlepšit nebo změnit, má se s nimi o tom, pokud jen možno, dohodnout a potom je nechat společně odhlasovat, že to budou věrně a pevně dodržovat.
+- typ: odstavec
+  de: |-
+    Letzlich sollen solche Ordnungen dem Kriegsvolck / so weit es von nöten / im Läger durch offentlich außblasen vnnd außruffen /
+  cs: |-
+    Nakonec se mají takové řády válečnému lidu {Kriegsvolck}, nakolik je to třeba, v ležení {Läger} veřejně vytroubit a vyhlásit
+poznamky:
+- n: 1
+  text: |-
+    Gegenreuerß – protizávazek (revers), jímž najatý stvrzoval přijetí služebního listu a zavazoval se k jeho dodržování.
+- n: 2
+  text: |-
+    Míněn generálporučík (General Leutenant), zástupce válečného pána ve vrchním velení, viz kapitolu na [[024|str. 24]].

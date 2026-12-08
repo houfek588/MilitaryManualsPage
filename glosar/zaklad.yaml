@@ -384,6 +384,11 @@ hesla:
   kategorie: osoby
   hledat: [camill]
   pozn: Marcus Furius Camillus, římský vojevůdce, dobyvatel Vejí, nazývaný „druhý zakladatel Říma“.
+- id: cekaci-plat
+  cs: čekací plat
+  kategorie: zold
+  hledat: ['\bčekací\w* plat']
+  pozn: 'Wartgeld – plat jezdcům (a jejich rytmistrům), kteří jsou najati „na čekání“: zavazují se být na zavolání pohotově, ještě než jsou povoláni do pole a přijímají plný žold (Schwendi 1593, říšský řád jízdy 1570).'
 - id: celedin
   cs: čeledín (sakoman)
   kategorie: jednotky
@@ -1178,6 +1183,11 @@ hesla:
   kategorie: mista
   hledat: [jeruzal]
   pozn: Hlavní město Judska.
+- id: jezdecky-soud
+  cs: jezdecký soud
+  kategorie: pravo
+  hledat: ['\bjezdeck\w* soud']
+  pozn: 'Reutterrecht – soud jezdců pod polním maršálkem, v němž zasedají přísežní jezdci (podle říšského řádu jízdy 1570 dvanáct); obdoba soudu pluku knechtů pod rychtářem.'
 - id: jezek
   cs: ježek
   kategorie: jednotky
@@ -3711,6 +3721,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: ['\b[šs]pingard\w*']
   pozn: Spingarda – lehké dělo malé ráže 15. století na kolové lafetě nebo na hradbě.
+- id: spitalmistr
+  cs: špitálmistr
+  kategorie: sluzba
+  hledat: ['\bšpitálmist\w*']
+  pozn: 'Spittalmeister – správce polního špitálu pro nemocné a raněné vojáky (Schwendi navrhuje špitální řád u každého regimentu).'
 - id: spor
   cs: spor (rozepře)
   kategorie: pravo
@@ -3873,6 +3888,12 @@ hesla:
   kategorie: jednotky
   hledat: [\bstřel(ec|ce|ci|cem|ců|cům|cích)\b]
   pozn: Střelec z ručnice (scoppettiere, schioppettero) – pěší voják s ruční palnou zbraní (ručnicí); v italských válkách 20. let 16. století se jeho zbraň od arkebuzy ostře nerozlišovala.
+- id: strelec-z-hakovnice
+  cs: střelec z hákovnice
+  kategorie: jednotky
+  hledat: ['střel\w* z hákovnic']
+  nepouzivat: [hákovník]
+  pozn: 'Hakenschütze – pěší střelec s hákovnicí (těžší ruční palnou zbraní s hákem k zachycení o hradbu); podle rozhodnutí 2026-12-03 nikdy „hákovník“.'
 - id: strelec-z-rucnice
   cs: střelec z ručnice
   kategorie: jednotky

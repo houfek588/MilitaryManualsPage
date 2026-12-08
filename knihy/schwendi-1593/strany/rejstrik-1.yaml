@@ -1,0 +1,143 @@
+id: rejstrik-1
+list: rejstřík
+strana: verso
+sken: 176
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Register vber diß Kriegsbuch.
+  cs: Rejstřík k této válečné knize[^1]
+- typ: seznam
+  de:
+  - Vom Krieg vnd Kriegsherrn 1
+  - Von bestellung der Empter / vnnd deß Kriegs Regiments 19
+  - Deß Kriegsherrn General Leutenant / oder Feldtoberster 24
+  - Vom Läger schlagen 30
+  - Vom Feldtzeichen 31
+  - Von der Wagenburg ibid.
+  - Von den Lägern 34
+  - Profiant Ordnung 35
+  - Von Zugordnung 37
+  - Troß Ordnung 39
+  - Von bestellung der Wacht im Feldläger 40
+  - Lermen im Läger 42
+  - Von der Fütterung 43
+  - Von handlung mit dem Feind / vnd Scharmützeln / vnnd Schlachten 44
+  - Vom abziehen vorm Feind 47
+  - Vom Nacheilen 50
+  - Vom Türcken Krieg ibid.
+  - Was nach erlangtem Sig zuthun 53
+  - Vom Brennfahnen ibid.
+  - Von den Belägerungen der Stätt vnd Vestungen ibid.
+  - Von ergebung der Plätz 63
+  - Abziehen von einer Vestung 64
+  - Von den Beutten in Schlachten vnd stürmen ibid.
+  - Von besatzung vnd fürsehung eines Platzes gegen der belägerung 65
+  - Deß Feldtherrn Leutenant 75
+  - Von deß Feldtmarschalcks ampt ibidem.
+  - Vom Vntermarschalck 82
+  - Rumormeister 83
+  - Oberster Zeugmeister ibid.
+  - Wagenburgmeister / Oberster Wagenmeister 88
+  - Der Oberst Profiantmeister 90
+  - Capitan de Iusticia, ober Oberster Profoß 94
+  - General Reutter Oberst 95
+  - Der Oberst Quartiermeister 96
+  - Oberster Wachtmeister vber die Reutter ibid.
+  - Oberster vber etliche Fahnen Reutter 97
+  - Rittmeister 98
+  - Reutter Fendrich ibid.
+  - Reutter Wachtmeister 99
+  - Oberster Wachtmeister vber die Knecht ibid.
+  - General Oberster vber die Fußknecht ibidem.
+  - Landsknecht Oberster 100
+  - Reutter vnd Knecht Profoß 102
+  - Hauptleut vber die Knecht 103
+  - Landsknecht Fendrich 104
+  - Wachtmeister ibid.
+  - Quartiermeister ibid.
+  - Feldtwaybel / Waybeln ibid.
+  - Führer / Furier 105
+  - Von den Kriegsleutten in gemeyn ibid.
+  - Von den Muster Commissarien / vnd den Musterungen 106
+  - Von der Reutter wartgeldt 111
+  - Von der bezahlung deß Kriegsvolcks vnnd den Kriegs Zahlmeistern ibid.
+  - |-
+    Von erhaltung deß Krancken vnnd verwundten Kriegsvolcks im Feld / vnd anrichtung einer Spital ordnung vnter den Regimenten 114
+  cs:
+  - O válce a válečném pánovi {Kriegsherrn}, [[001|str. 1]]
+  - |-
+    O ustanovení úřadů {Empter} a o válečném řádu {Kriegs Regiments}, [[019|str. 19]]
+  - |-
+    Generálporučík {General Leutenant} válečného pána neboli polní hejtman {Feldtoberster}, [[024|str. 24]]
+  - O rozbíjení ležení {Läger}, [[030|str. 30]]
+  - O polním znamení {Feldtzeichen}, [[031|str. 31]]
+  - O vozové hradbě {Wagenburg}, [[031|tamtéž]]
+  - O leženích, [[034|str. 34]]
+  - Řád proviantu {Profiant}, [[035|str. 35]]
+  - O pochodovém šiku {Zugordnung}, [[037|str. 37]]
+  - Řád trénu {Troß}, [[039|str. 39]]
+  - O ustanovení stráže {Wacht} v polním ležení, [[040|str. 40]]
+  - Poplach {Lermen} v ležení, [[042|str. 42]]
+  - O pícování {Fütterung}, [[043|str. 43]]
+  - |-
+    O jednání s nepřítelem, o šarvátkách {Scharmützeln} a bitvách, [[044|str. 44]]
+  - O ústupu před nepřítelem, [[049|str. 49]][^2]
+  - O pronásledování, [[050|str. 50]]
+  - O turecké válce, [[050|tamtéž]]
+  - Co činit po dosaženém vítězství, [[053|str. 53]]
+  - O paličském praporci {Brennfahnen}, [[053|tamtéž]]
+  - O obléhání měst a pevností {Vestungen}, [[053|tamtéž]]
+  - O vzdávání míst, [[063|str. 63]]
+  - Odtažení od pevnosti, [[064|str. 64]]
+  - O kořisti {Beutten} v bitvách a při útocích, [[064|tamtéž]]
+  - O obsazení a zaopatření místa proti obléhání, [[065|str. 65]]
+  - Poručík vojevůdce {Feldtherrn}, [[075|str. 75]]
+  - O úřadu polního maršálka {Feldtmarschalcks}, [[075|tamtéž]]
+  - O podmaršálkovi {Vntermarschalck}, [[082|str. 82]]
+  - Rumormistr {Rumormeister}, [[083|str. 83]]
+  - Nejvyšší zbrojmistr {Oberster Zeugmeister}, [[083|tamtéž]]
+  - |-
+    Mistr vozové hradby {Wagenburgmeister}, nejvyšší vozmistr {Wagenmeister}, [[088|str. 88]]
+  - Nejvyšší proviantmistr {Profiantmeister}, [[090|str. 90]]
+  - |-
+    Kapitán justice {Capitan de Iusticia} neboli nejvyšší profous {Profoß}, [[094|str. 94]][^3]
+  - Generální plukovník jízdy {General Reutter Oberst}, [[095|str. 95]]
+  - Nejvyšší kvartýrmistr {Quartiermeister}, [[096|str. 96]]
+  - Nejvyšší vachmistr nad jízdou {Oberster Wachtmeister}, [[096|tamtéž]]
+  - |-
+    Plukovník {Oberster} nad několika korouhvemi {Fahnen} jezdců, [[097|str. 97]]
+  - Rytmistr {Rittmeister}, [[098|str. 98]]
+  - Jezdecký korouhevník {Fendrich}, [[098|tamtéž]]
+  - Vachmistr jízdy {Wachtmeister}, [[099|str. 99]]
+  - Nejvyšší vachmistr nad knechty {Knecht}, [[099|tamtéž]]
+  - |-
+    Nejvyšší plukovník nad pěchotou {General Oberster vber die Fußknecht}, [[099|tamtéž]]
+  - Plukovník lancknechtů {Landsknecht}, [[100|str. 100]]
+  - Profous jízdy a knechtů, [[102|str. 102]]
+  - Hejtmané nad knechty {Hauptleut}, [[103|str. 103]]
+  - Praporečník lancknechtů, [[104|str. 104]]
+  - Vachmistr, [[104|tamtéž]]
+  - Kvartýrmistr, [[104|tamtéž]]
+  - Šikovatelé {Feldtwaybel}, obecní šikovatelé {Waybeln}, [[104|tamtéž]]
+  - Vůdce {Führer}, furýr {Furier}, [[105|str. 105]]
+  - O válečnících {Kriegsleutten} obecně, [[105|tamtéž]]
+  - |-
+    O přehlídkových komisařích {Commissarien} a o přehlídkách {Musterungen}, [[106|str. 106]]
+  - O čekacím platu {wartgeldt} jezdců, [[111|str. 111]]
+  - |-
+    O placení válečného lidu {Kriegsvolcks} a o válečných platebnících {Zahlmeistern}, [[111|tamtéž]]
+  - |-
+    O péči o nemocný a raněný válečný lid v poli a o zřízení špitálního řádu u pluků {Regimenten}, [[114|str. 114]]
+poznamky:
+- n: 1
+  text: |-
+    Rejstřík je v tisku sázen ve dvou sloupcích; položky jsou zde v pořadí čtení (levý sloupec, pak pravý). Položka „Wagenburgmeister / Oberster Wagenmeister“ přechází z konce levého sloupce do pravého. „Ibid.“ (ibidem) = tamtéž, tj. na téže straně jako předchozí položka. Názvy kapitol jsou přeloženy shodně s nadpisy v textu. Rejstřík pokračuje na [[rejstrik-2|další straně]].
+- n: 2
+  text: |-
+    V tisku chybně „47“ (číslice je navíc špatně otištěná); kapitola „Vom Abziehen vorm Feind“ začíná podle nadpisu v textu na [[049|str. 49]], kam vede i odkaz.
+- n: 3
+  text: |-
+    V tisku „Capitan de Iusticia, ober Oberster Profoß“ – „ober“ je tisková chyba místo „oder“ (neboli).

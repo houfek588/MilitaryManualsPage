@@ -1,0 +1,43 @@
+id: '124'
+list: '124'
+strana: verso
+sken: 134
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    dann ein Jung: welcher aber völlig 12 hat / zween Jungen passieret werden.
+  cs: |-
+    než jedno pachole {Jung}; kdo však má plných 12 [koní], tomu se mají uznat dvě pacholata.
+- typ: odstavec
+  de: |-
+    23. Item / ein jeder Herr oder Juncker / so 6 Pferd / oder darüber hat / soll darunter einen Knecht mit einem langen Rohr gestaffieret haben / der zu Roß damit vmbgehen / vnd sich vor dem Feindt gebrauchen könne / dieweil sich befindt / daß solche lange Rohr dem Kriegswesen / vnd den Reuttern selbs / in viel wegen vorm Feindt zu Gutem kommen.
+  cs: |-
+    23. Dále má mít každý pán nebo junkr {Juncker}, který má 6 koní {Pferd} nebo více, mezi nimi jednoho pacholka vystrojeného dlouhou ručnicí[^1], který by s ní uměl zacházet na koni a použít ji proti nepříteli; neboť se ukazuje, že takové dlouhé ručnice jsou válečnictví i samotným jezdcům {Reuttern} před nepřítelem v mnoha ohledech k užitku.
+- typ: odstavec
+  de: |-
+    24. Item / es sollen der Oberst vnd die Rittmeister / vermög dieser jrer Bestallung schüldig seyn / keine Pferd zu werben / oder ins Register / vnd in die Musterung zu bringen / da der Juncker oder Herr nit selbs Persönlich im Feld gegenwertig ist / noch die Pferd vnter keinem frembden Namen / vnd dem sie nicht eygentlich zugehören / durchreitten lassen.
+  cs: |-
+    24. Dále jsou plukovník {Oberst} a rytmistři {Rittmeister} podle tohoto svého služebního listu {Bestallung} povinni neverbovat žádné koně, nezapisovat je do rejstříku {Register} ani je nepřivádět k přehlídce {Musterung}, není-li junkr nebo pán sám osobně v poli přítomen; a také nenechat koně projet přehlídkou pod cizím jménem, tj. pod jménem někoho, komu ve skutečnosti nepatří.
+- typ: odstavec
+  de: |-
+    25. Item / dieweil es auch jetzo auffkompt / daß etliche Herrn oder Junckern jre Pferd vnter die Fahnen schreiben lassen / vnd doch mit jrer Person / oder einem oder zweyen Klöpffern / die sie vorgeben vbrig zu haben / frey / vnd niemandt vnterworffen seyn wöllen / darauß allerley Vngleicheit / Vngehorsamb / vnnd Vnordnung im Kriegswesen / vnd vor dem Feindt erfolgt / dieweil solche Leut niemandt Gehör geben / vnnd allein wie es sie gelüst / thun vnnd reiten wöllen: demnach sollen die Rittmeister keine Herren vnnd vom Adel vnter jren Reuttern gestatten / die nicht gleich andern in das Register geschrieben / vnd mit Pflichten vnd Gehorsamb verbunden seyn.
+  cs: |-
+    25. Dále: nyní se také rozmáhá, že někteří páni nebo junkři dávají své koně zapsat pod korouhve {Fahnen}, ale sami se svou osobou nebo s jedním či dvěma klepry, o nichž předstírají, že je mají navíc, chtějí být svobodní a nikomu nepodřízení. Z toho ve válečnictví i před nepřítelem vzniká všelijaká nerovnost, neposlušnost a nepořádek, protože takoví lidé nikoho neposlouchají a chtějí jednat a jezdit jen podle své libosti. Proto nemají rytmistři trpět mezi svými jezdci žádné pány a šlechtice, kteří nejsou stejně jako ostatní zapsáni do rejstříku a vázáni závazkem {Pflichten} a poslušností.
+- typ: odstavec
+  de: |-
+    26. Item / es sollen die Rittmeister / so viel jmmer möglich / jhre Reutter auß denen vom Adel / vnd nit von Einspännigerknechten bewerben. Es sollen auch denselben in den Musterungen keine lange Reien / sonder allein etlichen alten verdienten vnd bekandten Knechten / auff besondere Befürderung vnd Anhalten deß Rittmeisters / etliche wenig Pferd / nach ermessen deß Commissarien / gut gemacht werden.
+  cs: |-
+    26. Dále mají rytmistři, pokud jen možno, najímat své jezdce ze šlechticů, a ne z jednokoňových pacholků[^2]. Těm se také při přehlídkách nemají uznávat žádné dlouhé zástupy; jen některým starým, zasloužilým a známým pacholkům se může na zvláštní přímluvu a žádost rytmistra uznat několik málo koní podle uvážení komisaře {Commissarien}.
+- typ: odstavec
+  de: 27. Item / es soll jeder Herr vnnd Juncker von Hauß auß / seine
+  cs: 27. Dále má každý pán a junkr hned z domova své
+poznamky:
+- n: 1
+  text: |-
+    langes Rohr – dlouhá ručnice (jezdecká arkebuza), na rozdíl od krátkých pěstních ručnic (pistolí, Faustbüchsen), jimiž byli jezdci vyzbrojeni podle čl. 1.
+- n: 2
+  text: |-
+    Einspännigerknechte – jednokoňoví (nešlechtičtí) najatí jezdci, kteří slouží se svým jediným koněm, na rozdíl od šlechticů přivádějících vlastní družinu.

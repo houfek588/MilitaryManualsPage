@@ -1,0 +1,52 @@
+id: '055'
+list: '55'
+strana: recto
+sken: 65
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Das ist ein sicherer Vortheil / da man weyß / daß ein Statt oder Platz nicht dermassen prouiantiert ist / daß sie lang halten mag / oder so baldt keiner Entsatzung gewarten kan. Vnnd darauff seindt auch dem Feldtobersten seine Anschläge zu machen. nemblich / wie er heymblich Verrähterey vnd Vneinigkeit in der Statt möge anstifften / wie er jhnen die zukommende Prouiant vnd Entsatzung möge abstricken / Feur in die Statt oder Munition stecken / etc.
+  cs: |-
+    Jistou výhodou je, když se ví, že město nebo místo není zásobeno proviantem natolik, aby vydrželo dlouho, anebo že nemůže tak brzy očekávat vyproštění {Entsatzung}. Na to má také polní hejtman {Feldtobersten} zaměřit své záměry, totiž jak by ve městě tajně podnítil zradu a nesvornost, jak by obleženým odřízl přivážený proviant {Prouiant} a vyproštění, jak by zapálil město nebo [zásoby] munice {Munition} atd.
+- typ: odstavec
+  de: |-
+    Das berennen vnd einsperren der Statt / soll zugleich geschehen / vnnd mit solcher Ordnung vnd Ernst / daß die in der Statt weydlich hinein gejagt / vnd erschreckt werden.
+  cs: |-
+    Oběhnutí[^1] a uzavření města se má provést zároveň, a to v takovém pořádku a s takovou rázností, aby ti ve městě byli řádně zahnáni dovnitř a zastrašeni.
+- typ: odstavec
+  de: |-
+    Also soll der Feldtherr mit allem andern Zuthun dermassen eilends vnd ernstlich gefaßt seyn / daß die in der Statt kein rast noch ruhe haben können / sonder als bald der Schrecken in sie komme. Dann da man langsam mit der Sach vmbgehet / fassen die Feind ein Hertz / vnnd lernen sich verbawen / vnnd zu der Gegenwehr schicken.
+  cs: |-
+    Stejně tak má být vojevůdce {Feldtherr} se vším ostatním potřebným tak rychle a důkladně připraven, aby ti ve městě nemohli mít oddechu ani klidu, nýbrž aby na ně hned padl strach. Neboť když se s věcí zachází zvolna, nepřátelé se vzchopí, naučí se opevňovat a připraví se k obraně.
+- typ: odstavec
+  de: |-
+    Der Feldtherr pflegt auch den Platz im ersten darfür rücken im Namen deß Kriegsherrn auffzufordern.
+  cs: |-
+    Vojevůdce také obvykle hned při prvním přitažení před místo vyzve [obležené] jménem válečného pána {Kriegsherrn}, aby se vzdali.
+- typ: odstavec
+  de: |-
+    Da man nicht durch andere Weg guten Bericht weyß von aller Gelegenheit deß Platzes / so wirdt durch das berennen vnnd besichtigen der beste Vortheil etwa nicht so baldt erkennet vnd erlernet / vnnd folgen nachtheilige vnnd verzügliche Irrthumb darauß. Darvmb soll der Feldtherr keinen Kosten sparen / daß er zuvor alle Ding außkundtschaffte / vnnd auch sondere Abriß vom Platz bekomme.
+  cs: |-
+    Nemá-li se jinými cestami dobrá zpráva o celé povaze místa, pak se při oběhnutí a prohlídce nejlepší výhoda často tak brzy nepozná a nezjistí, a z toho pak plynou škodlivé a zdržující omyly. Proto nemá vojevůdce šetřit žádnými náklady, aby si předem všechno vyzvěděl a opatřil si také zvláštní nákresy místa.
+- typ: odstavec
+  de: |-
+    So baldt man das Läger für einen Platz schlegt / so soll man gleich denselben Tag eines theils Geschütz stellen / vnnd die obern Wehren beschiessen / damit man dest weniger Schaden im Läger leiden / vnd dest besser schantzen möge.
+  cs: |-
+    Jakmile se před místem rozbije ležení {Läger}, má se hned téhož dne postavit část děl {Geschütz} a ostřelovat horní obranná postavení[^2], aby ležení utrpělo tím menší škodu a dalo se tím lépe šancovat.
+- typ: odstavec
+  de: |-
+    Weil man das Läger schlegt / vnd die Schantzen zuricht / gehört starck wachen darzu für die Außfäll.
+  cs: |-
+    Zatímco se rozbíjí ležení a upravují šance {Schantzen}, je k tomu třeba silných stráží proti výpadům {Außfäll}.
+- typ: odstavec
+  de: Wann der Platz gar in der Ebene ligt / vnd also böß zu
+  cs: Leží-li místo úplně v rovině, a je proto nesnadné
+poznamky:
+- n: 1
+  text: |-
+    *berennen* – oběhnout, obklíčit místo jízdou a uzavřít je, aby do něj nemohly přijít posily ani zásoby (první fáze obléhání).
+- n: 2
+  text: |-
+    *obere Wehren* – obranná postavení na hradbách a věžích, odkud obránci střílejí (horní střelecká postavení, ochozy, kavalíry).

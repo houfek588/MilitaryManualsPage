@@ -1,0 +1,28 @@
+# Knižní specifika a přepisy glosáře pro schwendi-1593 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/de.yaml.
+
+hesla:
+# --- Významy, které platí jen v této knize
+- id: vojevudce
+  tvary: [Feldtherr, Feldtherrn, Feldtherren, Feldherr, Feldherrn]
+  pozn: Feldherr – u Schwendiho velitel vojska v poli (válečný pán sám nebo jeho generálporučík), důsledně odlišený od válečného pána (Kriegsherr), který válku vede a platí („Kriegs oder Feldtherr“).
+- id: kavalir
+  tvary: [Katzen]
+  pozn: Katze – u Schwendiho vyvýšené dělostřelecké postavení na valu (kavalír), nikoli obléhací „kočka“.
+- id: obecni-sikovatel
+  tvary: [Webel, Weblen, Waybeln]
+  pozn: „Feldtwebel / Weblen“ – u Schwendiho šikovatele praporce ustanovuje plukovník, obecní šikovatele (Weibel) volí obec knechtů.
+
+# --- Knižní hesla
+- id: nejvyssi-plukovnik-pechoty
+  cs: nejvyšší plukovník nad pěchotou
+  kategorie: velitele
+  tvary: [General Oberster vber die Fußknecht, General Oberster vber die Fueßknecht, General Obersten vber die Fußknecht, General Oberster vber das Fußvolck]
+  hledat: ['\bnejvyšší\w* plukovní\w* nad pěchotou']
+  pozn: Schwendiho General Oberster über die Fußknecht – velitel veškeré pěchoty vojska, nadřízený plukovníkům jednotlivých regimentů knechtů.
+- id: generalni-plukovnik-jizdy
+  cs: generální plukovník jízdy
+  kategorie: velitele
+  tvary: [General Reutter Oberst, General Reutter Obersten, General Reuteroberst, General Obersten vber die Reutter]
+  hledat: ['\bgenerální\w* plukovní\w* jízdy']
+  pozn: Velitel veškeré jízdy vojska, nadřízený plukovníkům nad korouhvemi jezdců.

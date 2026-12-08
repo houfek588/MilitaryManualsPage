@@ -1,0 +1,47 @@
+id: '123'
+list: '123'
+strana: recto
+sken: 133
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    denselbigen / wo es von nöten / vnnd so offt sie Rottweiß vom Fahn auff Züge oder Wacht verschickt werden / jr Auffsehens zu haben wissen.
+  cs: |-
+    věděli, že se mají řídit jím, kdykoli je toho třeba a kdykoli jsou po rotách posíláni od korouhve na výpravy {Züge} nebo na stráž {Wacht}.
+- typ: odstavec
+  de: |-
+    17. Es sollen auch die Obersten vnnd Rittmeister schüldig seyn / was sie weiters auff jr Befelchsleut vnnd gemeine Reutter empfangen / namhafft zu machen / auch getrewlich vnd auffrichtig vnter sie außzutheilen. Da auch einer das vbertretten wirdt / soll er darvmb zu reden gestelt / vnd gestrafft werden.
+  cs: |-
+    17. Plukovníci {Obersten} a rytmistři {Rittmeister} jsou také povinni oznámit, co dalšího přijímají na své velitele {Befelchsleut} a na prosté jezdce {Reutter}, a věrně a poctivě to mezi ně rozdělit. Kdo by to přestoupil, má být za to volán k odpovědnosti a potrestán.
+- typ: odstavec
+  de: |-
+    18. Item / es soll auch jeder Rottmeister mit sein zugeordneten 50 Pferden / ordentlich nach einander im Musterregister verzeichnet vnd geschrieben werden / vnd je einer nach dem andern mit denselben in der Musterung durchreitten.
+  cs: |-
+    18. Dále má být také každý rotmistr {Rottmeister} se svými přidělenými 50 koňmi {Pferden} řádně po sobě zapsán a zaznamenán v přehlídkovém rejstříku a jeden po druhém s nimi projet přehlídkou {Musterung}.
+- typ: odstavec
+  de: |-
+    19. Item / es sollen auch solche Rottmeister auff den Zügen vnd Fütterungen / vnnd sonsten / wo es von nöten / sonder Auffsehens auff jhre vntergebene Reutter haben: damit man die Vbelthäter dest besser erkündigen / vnnd zu gebürlichen Straffen anhalten mög.
+  cs: |-
+    19. Dále mají takoví rotmistři na výpravách a při pícování {Fütterungen} a jinde, kde je toho třeba, zvlášť dohlížet na jim podřízené jezdce, aby bylo možno pachatele tím snáze vypátrat a přidržet k náležitým trestům.
+- typ: odstavec
+  de: |-
+    20. Dieweil auch die langen Reyen im gantzen Kriegswesen auß vielen Vrsachen beschwerlich vnnd nachtheilig seyn / so sollen keinem Rittmeister vber 12 Pferd / vnd keinem vom Adel vber 6 oder 8 Pferd / vnnd keinem Grafen oder Herrn vber 10 oder 12 Pferd passiert vnd gut gethan werden. Es were dann / daß ein stattlicher vermöglicher Graf / Herr / oder vom Adel / mit einer mehrern Anzahl gantz wol staffiert vnd außgerüst / in der Musterung erschiene. Demselbigen mögen die Muster Commissarien etliche Pferd wol weiter passieren lassen.
+  cs: |-
+    20. Protože také dlouhé zástupy {Reyen}[^1] jsou v celém válečnictví z mnoha důvodů obtížné a škodlivé, nemá se žádnému rytmistrovi uznat a připsat přes 12 koní, žádnému šlechtici přes 6 nebo 8 koní a žádnému hraběti nebo pánovi přes 10 nebo 12 koní. Leda by se k přehlídce dostavil význačný a zámožný hrabě, pán nebo šlechtic s větším počtem [koní] zcela dobře vystrojených a vyzbrojených; tomu mohou přehlídkoví komisaři {Commissarien} uznat ještě několik koní navíc.
+- typ: odstavec
+  de: |-
+    21. Item / es sollen auch die Obersten vnd Rittmeister nicht gestatten / daß sich jrer viel in einen Reyen zusammen schlagen / vnnd vnter eins Namen in der Musterung durchreitten: sonder es soll jeder mit seinem Tauff vnd Zunamen / vnnd seinen Pferden / ordentlich in dem Musterregister verzeichnet seyn vnd durchreitten.
+  cs: |-
+    21. Dále nemají plukovníci a rytmistři dovolit, aby se jich mnoho spojilo do jednoho zástupu a projelo přehlídkou pod jedním jménem; naopak má být každý se svým křestním jménem a příjmením a se svými koňmi řádně zapsán v přehlídkovém rejstříku a tak projet.
+- typ: odstavec
+  de: |-
+    22. Item / es soll auch vnter diesen Reuttern eim jeden Herrn oder vom Adel / so 5 oder 6 Pferd hat / nit mehr / dann ein Bub: der aber nur 4 oder 3 Pferd hat / kein Jung passieret werden. Da auch einer schon mehr / dann 6 Pferd hat / soll jhme dannoch nicht mehr /
+  cs: |-
+    22. Dále se má mezi těmito jezdci každému pánovi nebo šlechtici, který má 5 nebo 6 koní, uznat nejvýše jedno pachole {Bub}; kdo však má jen 4 nebo 3 koně, tomu žádné pachole {Jung}. A má-li někdo i více než 6 koní, nemá se mu přesto uznat víc
+poznamky:
+- n: 1
+  text: |-
+    lange Reyen – zde dlouhé řady koní, s nimiž jeden pán nebo rytmistr projíždí přehlídkou pod svým jménem (jeho družina); velké družiny znamenaly mnoho neschopných koní a služebnictva a možnost podvodů při přehlídce (srov. čl. 21). Jinak Reyen = zástup v šiku.

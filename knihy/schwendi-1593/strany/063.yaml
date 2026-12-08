@@ -1,0 +1,44 @@
+id: '063'
+list: '63'
+strana: recto
+sken: 73
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    bedacht seyn / oder des eussersten gewarten. Der nähest vnnd sicherste weg / wie obgemelt / ist / gegen den beschossenen vnnd gesprengten / oder gefällten Wehren vnnd Bollwercken / den Graben auß zufüllen / vnnd die außfüllung so hoch zu machen / daß man ein Straß biß an die Bollwerck gehaben / vnnd biß an der Feind Brustwehr kommen / vnd sie folgends mit Stürmen / vnnd stähtem angreiffen zu der ergebung nöten / oder mit Gewalt zwingen möchte / wie daß der Türck im brauch hat.
+  cs: |-
+    anebo očekávat to nejhorší. Nejbližší a nejjistější cesta je, jak výše řečeno, zasypat příkop {Graben} proti rozstříleným a odstřeleným nebo zřiceným obranným postavením a baštám {Bollwercken} a udělat násyp tak vysoký, aby se po něm dalo jít jako po cestě až k baštám a dostat se až k nepřátelské předprsni {Brustwehr}, a potom je útoky {Stürmen} a ustavičným napadáním donutit ke vzdání nebo je přemoci násilím, jak to mají ve zvyku Turci {Türck}.
+- typ: nadpis
+  uroven: 2
+  de: Von Ergebung der Plätz.
+  cs: O vzdávání míst
+- typ: odstavec
+  de: |-
+    WAnn mann den Platz durch ergebung vnd leidliche Mittel bekommen mag / so soll man den Belägerten die Noth eines verzweiffelten Sturms nicht leichtlich aufflegen: sondem der Feldtherr soll viel mehr stähtigs dahin bedacht seyn / wie er sie bey zeiten zu der Ergebung reytzen möge: als durch Brieffe / die man vnter die Gemeyn hinein scheußt / vnnd durch gefangene / oder Herold vnnd Trommeter: etwan durch verheissungen vnnd bestechung der Obersten / etc.
+  cs: |-
+    Lze-li místo získat vzdáním a snesitelnými podmínkami, nemají se obležení snadno uvádět do nouze zoufalého útoku[^1], nýbrž[^2] vojevůdce {Feldtherr} má mnohem spíše ustavičně pomýšlet na to, jak by je včas pohnul ke vzdání: například listy, které se vstřelí mezi obecný lid {Gemeyn}, a prostřednictvím zajatců nebo heroldů {Herold} a trubačů {Trommeter}; někdy sliby a uplácením plukovníků {Obersten} atd.
+- typ: odstavec
+  de: |-
+    Die ergebung folgen auff sonderliche Conditionen / als etwan auff Gnad vnnd Vngnad / nichts außgenommen: in welchem fall der Feldtherr nach des Kriegsherrn gefallen macht hat Straff fürzunemmen. Etwan ergeben sich die Kriegsleut in Ritterliche gefengnuß / jhr Ehr vnnd Leben vorbehalten. Etwan auff ein freyen Abzug / mit jhren Wehren / Fendlein / Hab / vnnd Gut. Etwan ohn Fendlin / oder Wehren / vnnd ohn Gut / allein so viel sie bey sich tragen mögen. Etwan ist den Bürgern auch erlaubt mit abzuziehen / etwan müssen sie in der Statt bleiben. Etwan müssen sie mit weissen Stäblin abziehen. Vnnd seyn der Bedingung viel.
+  cs: |-
+    Vzdání se děje za zvláštních podmínek, například na milost a nemilost, bez jakékoli výjimky; v takovém případě má vojevůdce moc trestat podle vůle válečného pána {Kriegsherrn}. Někdy se válečníci {Kriegsleut} vzdávají do rytířského zajetí[^3] s výhradou cti a života. Někdy se svobodným odchodem, se svými zbraněmi {Wehren}, praporci {Fendlein}, majetkem a statky. Někdy bez praporců nebo zbraní a bez statků, jen s tím, co mohou unést na sobě. Někdy je i měšťanům dovoleno odejít s nimi, někdy musí zůstat ve městě. Někdy musí odtáhnout s bílými holemi[^4]. A takových podmínek je mnoho.
+- typ: odstavec
+  de: |-
+    Wann der Platz mit dem Sturm erobert wirdt / so bleibt dem Kriegsvolck die Plünderung frey: doch dem Kriegsherrn Geschütz / Munition / vnd Prouiand vorbehalten.
+  cs: |-
+    Je-li místo dobyto útokem {Sturm}, zůstává válečnému lidu {Kriegsvolck} plenění volné; válečnému pánovi jsou však vyhrazena děla {Geschütz}, munice {Munition} a proviant {Prouiand}.
+poznamky:
+- n: 1
+  text: |-
+    Tj. nemá se jim brát možnost kapitulace, takže by se ze zoufalství bránili do posledního.
+- n: 2
+  text: Tisk má *sondem* – tisková chyba za *sondern*.
+- n: 3
+  text: |-
+    *Ritterliche gefengnuß* – čestné zajetí, z něhož se zajatec vykupuje výkupným a v němž je s ním zacházeno podle válečného obyčeje.
+- n: 4
+  text: |-
+    *mit weissen Stäblin* – s bílými holemi či proutky v rukou, na znamení odzbrojení a kapitulace; potupná forma odchodu posádky.

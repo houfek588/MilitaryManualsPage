@@ -1,0 +1,46 @@
+id: '032'
+list: '32'
+strana: verso
+sken: 42
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Etwan verschantzt man nun das Geschütz / oder das Ort / daß am blösesten vnd gefährlichsten ist / vnd da man der Feind eynfall am meisten besorgt. Item / in der Feind Noth vnnd Gefahr gebraucht man auch das Kriegsvolck also / daß jedes Regiment sein Quartier verschantze / vnnd das sind sie zu thun schuldig. Vnnd thet ein Kriegsherr nicht vbel / da ers im Articul Brieff möcht eynbringen.
+  cs: |-
+    Někdy se pak šancemi opevňují děla {Geschütz} nebo místo, které je nejvíce odkryté a nejnebezpečnější a kde se nejvíce obávají vpádu nepřátel. Dále v nouzi a nebezpečí před nepřítelem se válečného lidu {Kriegsvolck} užívá také tak, že každý pluk {Regiment} opevní šancemi svůj kvartýr {Quartier}, a to jsou povinni dělat. A válečný pán {Kriegsherr} by neudělal špatně, kdyby to dal pojmout do artikulního listu {Articul Brieff}.
+- typ: odstavec
+  de: |-
+    Der Feldmarschalck macht mit den Wagenburgmeistern ein Rollen vnd vergleichung aller Wägen / vnnd wie sie jederzeit ziehen / vnd in wie viel Reyhen sie sich theilen sollen / nach gelegenheit des Wegs vnd Lands / auch des Feinds. Vnd da die Reyhen gegen dem Feind gehen / bestelt mans mit desto mehr Hakenschützen.
+  cs: |-
+    Polní maršálek {Feldmarschalck} sestaví s mistry vozové hradby {Wagenburgmeistern} soupis a rozvrh všech vozů, jak mají vždy jet a do kolika řad se mají rozdělit, podle povahy cesty a krajiny a také podle nepřítele. A jdou-li řady směrem k nepříteli, obsadí se tím více střelci z hákovnic.
+- typ: odstavec
+  de: |-
+    Vnd da man in das Läger zeucht / werden die Wagenmeister verwarnet / wie vnd wohin / vnd mit was anzahl Wägen sie sollen in jhr Quartier rücken. Als dann stelt mans in die Ordnung für jedes Quartier / vnd lesset es als bald auff die Fütterung fahren.
+  cs: |-
+    A když se vtahuje do ležení {Läger}, dostanou vozmistři {Wagenmeister} zprávu, jak, kam a s jakým počtem vozů mají vjet do svého kvartýru. Potom se vozy postaví do řádu před každý kvartýr a hned se nechají vyjet pro píci {Fütterung}.
+- typ: odstavec
+  de: |-
+    Die Wagenburgmeister sollen auch nicht mehr Wägen fordern / dann sie bedürffen / vnd gleichheit vnter den Regimenten von Reutern vnd Knechten halten.
+  cs: |-
+    Mistři vozové hradby také nemají žádat více vozů, než potřebují, a mají zachovávat rovnost mezi pluky jezdců {Reutern} a knechtů {Knechten}.
+- typ: odstavec
+  de: |-
+    Die Wagenmeister von den Regimenten sollen alle Abend / wann man auffbricht / sich bescheidens von den Obersten Wagenburgmeistern / oder dem Capitan der Iusticia erholen: vnnd derselb von dem Feldmarschalck. Die nicht zu den Wägen gehören / oder die jenigen / so sich darbey Vngehorsam erzeigen / vnnd gleichsfals im Troß / die sollen durch den Capitan von der Justicien / vnnd dem Obersten Wagenburgmeister abgeschafft / vnnd darvmb gestrafft werden.
+  cs: |-
+    Vozmistři pluků si mají každý večer, když se [nazítří] vytahuje, vyžádat rozkazy od nejvyšších mistrů vozové hradby nebo od kapitána justice {Capitan der Iusticia}[^1], a ten od polního maršálka. Ty, kdo k vozům nepatří, nebo ty, kdo se při nich projeví neposlušně, a stejně tak v trénu {Troß}, má kapitán justice a nejvyšší mistr vozové hradby odstranit a za to potrestat.
+- typ: odstavec
+  de: |-
+    Zu der Wagenburg gehören auch sondere Streitwägen / die mit Doppelhaken bestelt seyn. Die pflegt man eynzutheilen / vnd in die Außkröpffungen zu Streichwehren zu gebrauchen / neben anderm Geschütz / wie solches die Gelegenheit am besten gibt.
+  cs: |-
+    K vozové hradbě {Wagenburg} patří také zvláštní bojové vozy {Streitwägen} osazené dvojitými hákovnicemi. Ty se obvykle rozdělují a používají ve vysunutých zlomech {Außkröpffungen} jako boční obrana {Streichwehren} vedle jiných děl, jak to nejlépe dovolí příležitost.
+- typ: odstavec
+  de: |-
+    Ein jeder Streitwagen soll sechs Doppelhaken haben / mit Patronen vnnd aller zugehör / die auff den Wägen in sondern
+  cs: |-
+    Každý bojový vůz má mít šest dvojitých hákovnic s kartušemi {Patronen} a veškerým příslušenstvím, které leží na vozech ve zvláštních
+poznamky:
+- n: 1
+  text: |-
+    Capitan der Iusticia (dále Capitan von der Justicien) – kapitán justice, tj. nejvyšší profous; viz jeho kapitolu na [[094|str. 94]].

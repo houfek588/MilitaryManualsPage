@@ -1,0 +1,39 @@
+id: 019
+list: '19'
+strana: recto
+sken: 29
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    beschehen / vnnd die Obersten vnnd Rittmeister darzu angehalten vnnd verpflicht werden / daß sie mit Ernst auff der Wacht vnnd Zügen drob halten / daß die Junckern jhre völlige Anzahl Pferd bey den Fahnen haben / oder das ohn Widerrede vnnd Widersetzung der Abgang dem Kriegsherrn zum besten komme.
+  cs: |-
+    a plukovníci {Obersten} a rytmistři {Rittmeister} mají být k tomu přidržováni a zavázáni, aby na stráži {Wacht} a na pochodech vážně dbali, aby junkři {Junckern} měli u korouhví {Fahnen} svůj plný počet koní, anebo aby úbytek bez odmluvy a odporu šel ku prospěchu válečného pána {Kriegsherrn}.
+- typ: odstavec
+  de: |-
+    Vnter den Knechten ist sonderlich von Nöthen / wann die Fendlein geschwecht werden vnd abgehen / daß die Anlehen nicht auff die Hauptleut vnd Fendlein in Gemeyn / vermög der Muster Regiester / beschehen: Sondern auff die Rotten vnd die Personen / so zu gegen / oder gewißlich vorhanden seind. Dann sonst begegnet dem Kriegsherrn grosser Betrug vnnd Schaden dardurch.
+  cs: |-
+    U knechtů {Knechten} je zvláště třeba, když praporce {Fendlein} slábnou a ubývají, aby se zálohy na žold {Anlehen}[^1] nevyplácely hejtmanům {Hauptleut} a praporcům vcelku podle přehlídkových rejstříků, nýbrž na roty {Rotten} a na osoby, které jsou přítomny nebo s jistotou na místě. Jinak tím válečný pán utrpí velký podvod a škodu.
+- typ: nadpis
+  uroven: 2
+  de: Von bestellung der Empter / vnnd deß Kriegs Regiments.
+  cs: O ustanovení úřadů {Empter} a o válečném řádu {Kriegs Regiments}
+- typ: odstavec
+  de: |-
+    DIe grosse Kriegsfürsten / so grosse ding in der Welt verricht haben / die haben es nicht so gar auß eigener Tugent / als durch Mittel weydlich trewer Gehülffen vnd Befelchhaber gethan / die sie auß sonderem Glück bey jhren zeiten zur Hand gehaben mögen / vnd auß sonderlicher geschicklichkeit an sich ziehen vnd zieglen künden. Darvmb ist eins Kriegsfürsten Notturfft / zu den Kriegsbefehlen gnugsame Leut zu kiesen / vnnd in Friedszeiten dieselbigen jhm anhängig vnnd trew zu machen / nicht allein durch Gelt / sondern durch Geschicklichkeit vnd Freundlichkeit.
+  cs: |-
+    Velká válečná knížata {Kriegsfürsten}, která vykonala na světě velké věci, toho nedosáhla ani tak vlastní zdatností jako prostřednictvím statečných a věrných pomocníků a velitelů {Befelchhaber}, jež mohla za svých časů zvláštním štěstím mít po ruce a jež dokázala zvláštní obratností k sobě připoutat a vychovat. Proto válečný kníže potřebuje vybrat pro válečná velitelská místa dostatečně způsobilé lidi a v době míru si je připoutat a zajistit si jejich věrnost, a to nejen penězi, nýbrž obratností a vlídností.
+- typ: odstavec
+  de: |-
+    Die man in der Eyl vnnd auff ein Noth bestelt / die pflegen gern zu dienen wie die Taglöhner / die jhr Taglohn allgemach zu bringen / vnd auff den feyerabend / vnnd das sie wol gespeiset vnnd bezahlt werden / mehr Nachdenckens / dann auff des Haußvatters Nutz / vnd wie es jhm weiter gang / haben.
+  cs: |-
+    Ti, které člověk najme ve spěchu a z nouze, obvykle slouží jako nádeníci, kteří si svou denní mzdu pomalu odslouží a víc myslí na konec práce a na to, aby byli dobře nasyceni a zaplaceni, než na prospěch hospodáře a na to, jak se mu dál povede.
+- typ: odstavec
+  de: Der Krieg stehet nicht allein auff Redlichen Leuten /
+  cs: Válka nestojí jen na řádných lidech,
+poznamky:
+- n: 1
+  text: |-
+    Anlehen – záloha na žold (částečná výplata), kterou dostávalo vojsko, když se nemohl vyplatit celý měsíční žold.

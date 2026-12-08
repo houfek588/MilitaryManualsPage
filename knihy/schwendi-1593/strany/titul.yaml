@@ -1,0 +1,39 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 3
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Kriegs Discurs / VOn Bestellung deß gantzen Kriegswesens / vnnd von den Kriegsämptern /
+  cs: |-
+    Válečná rozprava o uspořádání celého válečnictví a o válečných úřadech {Kriegsämptern}
+- typ: odstavec
+  de: |-
+    weilandt deß Edlen Teutschen Helden Herrn Lazarussen von Schwendi / Freyherrn zu Hohen Landsperg / Herrn zu Kilchoffen / Pfandherrn zu Burckheim / Driberg / vnnd deß H. Reichs Vogtey Kaysersperg etc. Röm. Keys. Maiest. Raht / vnd Feldtobersten in Obern Vngern:
+  cs: |-
+    zesnulého urozeného německého hrdiny pana Lazara ze Schwendi, svobodného pána na Hohenlandsbergu, pána na Kirchhofenu, zástavního pána v Burkheimu, Tribergu a v říšském fojtství Kaysersberg atd., rady Jeho římského císařského Veličenstva a polního hejtmana {Feldtobersten} v Horních Uhrách[^1]:
+- typ: odstavec
+  de: |-
+    Allen Hohes vnd Nidern stands / Fürsten / Graffen / Herrn / Rittermässigen / vnd Kriegsleuten / Teutscher Nation / zu sonderm Nutz / Dienst / vnnd Gefallen / an Tag geben.
+  cs: |-
+    Všem knížatům, hrabatům, pánům, rytířstvu a válečnému lidu {Kriegsleuten} německého národa, vysokého i nízkého stavu, ke zvláštnímu užitku, službě a zalíbení na světlo vydáno.
+- typ: odstavec
+  de: |-
+    Gedruckt zu Franckfurt am Mayn / in verlegung Andreæ Wechels seligen Erben / Claudi de Marne vnd Johan Aubri / im Jahr 1593.
+  cs: |-
+    Vytištěno ve Frankfurtu nad Mohanem nákladem dědiců zesnulého Andrease Wechela, Clauda de Marne a Johanna Aubryho, roku 1593.[^2]
+- typ: odstavec
+  de: Mit Röm. Keys. Maiest. Gnad vnd Priuilegio speciali.
+  cs: |-
+    S milostí a zvláštním privilegiem Jeho římského císařského Veličenstva.
+poznamky:
+- n: 1
+  text: |-
+    Lazarus von Schwendi (1522–1583) byl svobodným pánem na Hohenlandsbergu (Hohlandsbourg v Horním Alsasku, s rezidencí v Kientzheimu), pánem na Kirchhofenu v Breisgau (tisk *Kilchoffen*), zástavním pánem v Burkheimu na Kaiserstuhlu a v Tribergu ve Schwarzwaldu (tisk *Driberg*) a držitelem říšského fojtství v Kaysersbergu v Alsasku. Jako císařský polní hejtman velel v letech 1565–1568 v Horních Uhrách (severovýchod dnešního Maďarska a východ Slovenska) proti Janu Zikmundovi Zápolskému a Turkům; dobyl mj. Tokaj a Sátmár.
+- n: 2
+  text: |-
+    Wechelova tiskárna, založená ve Frankfurtu Andreasem Wechelem (zemřel 1581), pokračovala pod jeho zetěm Claudem de Marne a Johannem Aubrym. Mezi titulem a impresem je na titulním listu tiskařský signet Wechelových dědiců: Pegas nad okřídlenou Merkurovou holí (kaduceem) ovinutou hady, po stranách rohy hojnosti (srov. [[signet|signet na konci knihy]]). Části titulu jsou tištěny červeně.

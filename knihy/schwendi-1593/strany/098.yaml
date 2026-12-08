@@ -1,0 +1,38 @@
+id: 098
+list: '98'
+strana: verso
+sken: 108
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    schaden thun / sondern sie darvmb straffen: vnd da Klag kompt / zu der erstattung anhalten. Er soll auff seine Rittmeister vnd andere Befelchsleut ernstlich Acht haben / daß sie jren Befehlen trewlich nachkommen / vnnd dem Kriegsherrn nichts versaumen / oder veruntrewen.
+  cs: |-
+    škodili, nýbrž je za to trestat, a když přijde stížnost, přimět je k náhradě. Má bedlivě dohlížet na své rytmistry {Rittmeister} a jiné velitele {Befelchsleut}, aby věrně plnili své rozkazy a nic válečnému pánovi {Kriegsherrn} nezanedbali ani nezpronevěřili.
+- typ: nadpis
+  uroven: 2
+  de: Rittmeister.
+  cs: Rytmistr {Rittmeister}
+- typ: odstavec
+  de: |-
+    BEwirbt sein Fahnen Reuter vnder seim Obersten / vermög der Bestallung. Hat sein Auffsehen auff sein Obersten / vnd thut was er jm gebührender Weiß schafft. Helt alle Abend bey jhm vmb Bescheid an. Regiert seine vndergebene Reuter vermög der Bestallung / hälts beym Fahnen in der Ordnung / führts auff die Wacht. Ist darob / daß sie recht versehen werde / item / daß die Reuter in guter ordnung leben / den andern jr Quartier / Fütterung / Prouiant / Beut / etc. nit angreiffen. Item / den armen Leuten kein schaden thun. Was jm begegnet / zeigt er jederzeit seinem Obersten an. Er / oder seine Reuter / reiten sonder erlaubnuß nicht auß dem Läger. Er lesset die Knecht / so etwas verwircken / in die Eysen schlagen. Die straff geschicht mit vorwissen des Obersten. Die Junckern / wann sie was verbrechen / mag er in verstrickung nemmen / vnd zum Reutterrechten angeloben lassen. Er macht sein Schlachtordnung vorm Feind / vnnd ist darob / daß die Reuter jr Ordnung vnd Platz wissen zu halten / so offt ein Lermen ist / vnd hält im ersten Glied. Item / er soll wissen / wann man die Ordnung schwencken / oder die Roß vmbwenden soll. Er vermahnet auch die Reuter vorm Treffen / wie sie sich halten / vnnd auff was seiten sie sich / wann sie durchbrechen / wenden / vnd wider samblen sollen.
+  cs: |-
+    Verbuje svou korouhev {Fahnen} jezdců {Reuter} pod svým plukovníkem {Obersten} podle služebního listu {Bestallung}. Řídí se svým plukovníkem a činí, co mu ten náležitým způsobem nařídí. Každý večer se u něj hlásí pro pokyny. Vede své podřízené jezdce podle služebního listu, drží je u korouhve v šiku {Ordnung} a vyvádí je na stráž {Wacht}. Dbá, aby stráž byla řádně obstarána, dále aby jezdci žili v dobrém pořádku a nesahali jiným na jejich kvartýr {Quartier}, píci {Fütterung}, proviant {Prouiant}, kořist {Beut} atd. Dále aby chudým lidem nepůsobili žádnou škodu. Co se mu přihodí, vždy oznámí svému plukovníkovi. On ani jeho jezdci bez dovolení nevyjíždějí z ležení {Läger}. Pacholky, kteří se něčím proviní, dá zakovat do železa. Trest se děje s vědomím plukovníka. Junkery {Junckern},[^1] kteří se něčeho dopustí, smí vzít do vazby na slib[^2] a dát jim slíbit, že se postaví před jezdecký soud {Reutterrechten}. Před nepřítelem sestavuje svůj bitevní šik {Schlachtordnung} a dbá, aby jezdci uměli při každém poplachu {Lermen} udržet svůj šik a své místo; sám stojí v první řadě {Glied}. Dále má vědět, kdy se má šik stočit nebo koně {Roß} obrátit. Před srážkou také jezdce napomíná, jak se mají chovat a na kterou stranu se mají obrátit a znovu shromáždit, když prorazí [nepřítelem].
+- typ: nadpis
+  uroven: 2
+  de: Reuter Fendrich.
+  cs: Jezdecký korouhevník {Fendrich}
+- typ: odstavec
+  de: |-
+    DEr Rittmeister vberantwort dem Fendrich sein Fahnen vor den Reutern / mit aller ernstlichen erinnerung. Der Fendrich soll in allen Lermen vnd Feindsnöthen bey dem ersten zu Pferd sein / vnd so bald er ein wenig Leut bey sich hat / auff den Lermenplatz rücken. In abwesen des Rittmeisters / soll er selbs
+  cs: |-
+    Rytmistr {Rittmeister} předá korouhevníkovi před jezdci {Reutern} svou korouhev {Fahnen} se vším vážným napomenutím. Korouhevník má při každém poplachu {Lermen} a v nebezpečí od nepřítele být mezi prvními v sedle, a jakmile má u sebe trochu lidí, vytáhnout na poplachové shromaždiště {Lermenplatz}. V nepřítomnosti rytmistra má sám
+poznamky:
+- n: 1
+  text: |-
+    „Junckern“ – urození jezdci korouhve (šlechtici sloužící s vlastními koňmi), na rozdíl od jejich pacholků (Knecht), které rytmistr může trestat sám.
+- n: 2
+  text: |-
+    „verstrickung“ – čestná vazba: provinilec se zaváže slibem, že se nevzdálí a dostaví se k soudu.

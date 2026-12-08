@@ -1,0 +1,33 @@
+id: rejstrik-2
+list: rejstřík
+strana: recto
+sken: 177
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - Der Keyserlichen Maiest. vnd deß H. Reichs Reutter bestallung 119
+  - Von bestellung deß Feldes vnnd deß Reutterrechten 143
+  - Wie das Reutterrecht zu bestellen / vnd zu besetzen 146
+  - Wie das Reutterrecht gehalten werden soll ibid.
+  - Articul auff die Teutschen Knecht 150
+  - |-
+    Verzeichnuß etlicher sondern Puncten / obgeschriebener Bestallung vnnd den Articuln anhängig 162
+  cs:
+  - |-
+    Služební list {bestallung} jízdy Jeho císařského Veličenstva a Svaté říše, [[119|str. 119]]
+  - |-
+    O ustanovení pole a jezdeckého soudu {Reutterrechten}, [[143|str. 143]]
+  - Jak se má jezdecký soud zřídit a obsadit, [[146|str. 146]]
+  - Jak se má jezdecký soud konat, [[146|tamtéž]]
+  - Artikuly pro německé knechty {Knecht}, [[150|str. 150]]
+  - |-
+    Soupis některých zvláštních bodů, které náležejí k výše psanému služebnímu listu a artikulům, [[162|str. 162]]
+- typ: odstavec
+  de: ENDE.
+  cs: Konec.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Pod slovem ENDE na skenu prosvítá tiskařský signet z rubové strany listu (viz [[signet|signet]]).

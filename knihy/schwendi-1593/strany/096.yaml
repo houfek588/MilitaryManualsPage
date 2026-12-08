@@ -1,0 +1,40 @@
+id: 096
+list: '96'
+strana: verso
+sken: 106
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    im Kriegsraht gebraucht / vnnd verricht gegen den Reutern / was er jhm in den Zügen vnd im Läger befilcht. Er hat sein Auffsehen auff all jhr thun / daß es ordentlich vnnd recht zu gange / neben dem Feldtmarschalck. Was sie an Prouiant / oder sonst Mangel haben / oder bedürffen / das bestelt er durch Mittel des Feldtherrn. Auff die Fütterung soll er auch sonderlich sein Auffsehens haben. Item / auff den Wachten vnd Zügen / daß die Reuter in völligem anzahl bey den Fahnen seyen. Item / in den Musterungen / daß der Kriegsherr nicht vernachtheilt werde.
+  cs: |-
+    používán ve válečné radě a vyřizuje u jezdců {Reutern}, co mu [vojevůdce] na pochodech a v ležení {Läger} uloží. Spolu s polním maršálkem {Feldtmarschalck} dohlíží na všechno jejich počínání, aby se dálo řádně a správně. Čeho mají nedostatek nebo co potřebují, ať proviantu {Prouiant}, nebo jiného, to obstarává prostřednictvím vojevůdce {Feldtherrn}. Zvlášť má také dohlížet na pícování {Fütterung}. Dále na strážích {Wachten} a pochodech, aby jezdci byli u korouhví {Fahnen} v plném počtu. Dále při přehlídkách {Musterungen}, aby válečný pán {Kriegsherr} nebyl zkracován.
+- typ: nadpis
+  uroven: 2
+  de: Der oberst Quartiermeister.
+  cs: Nejvyšší kvartýrmistr {Quartiermeister}
+- typ: odstavec
+  de: |-
+    ER ist fürnemblich auff den Feldtmarschalck bescheiden. Er zeucht mit jhm vorhin / zu Besichtigung vnd Schlagung der Läger. Er theilt das Läger zwischen Reutern vnd Knechten / vnd der Artillerey. Item / er gibt jedem Regiment sein Quartier. Losiert den Feldtherrn vnd andere Empter / jedes nach seiner Gebühr. Da jrrung der Quartier halben fürfellt zwischen den andern Quartiermeistern / da entscheidet ers / oder läst es an Feldtmarschalck gelangen. Da man in der Wagenburg ligt / da bestellt er dieselb nach des Feldtmarschalcks Befelh / neben dem Wagenburgmeister vnd Wagenmeister.
+  cs: |-
+    Je přidělen především k polnímu maršálkovi {Feldtmarschalck}. Jezdí s ním napřed, aby prohlédli a vyměřili ležení {Läger}. Rozděluje ležení mezi jezdce {Reutern}, knechty {Knechten} a dělostřelectvo {Artillerey}. Dále přiděluje každému pluku {Regiment} jeho kvartýr {Quartier}. Ubytovává vojevůdce a jiné úřady {Empter}, každého podle toho, co mu náleží. Dojde-li mezi ostatními kvartýrmistry {Quartiermeistern} ke sporu kvůli kvartýrům, rozhodne jej sám, anebo jej předloží polnímu maršálkovi. Leží-li se ve vozové hradbě {Wagenburg}, uspořádá ji podle rozkazu polního maršálka spolu s mistrem vozové hradby {Wagenburgmeister} a vozmistrem {Wagenmeister}.
+- typ: odstavec
+  de: |-
+    Er soll darob seyn / daß es mit den Quartiren gleich vnd auffrecht zu gehe / vnd kein Gefahr / oder da man in einem Flecken ligt / kein Finantz gebraucht werde.
+  cs: |-
+    Má dbát, aby se při rozdělování kvartýrů postupovalo rovně a poctivě, aby se neužívalo žádné lsti[^1] a aby se, když se leží v nějakém městečku, neprovozovaly žádné finty {Finantz}.
+- typ: nadpis
+  uroven: 2
+  de: Oberster Wachtmeister vber die Reuter.
+  cs: Nejvyšší vachmistr nad jízdou {Oberster Wachtmeister}
+- typ: odstavec
+  de: |-
+    WAnn der Hauff groß ist / macht man etwan einen / etwan zween Wachtmeister vber die Reuter / die holen vom Feldtherrn die Lohsung / vnnd bringens demjenigen / so auff die Wacht verordnet. Sonst seyn sie fürnemlich auff den
+  cs: |-
+    Když je vojsko velké, ustanovuje se nad jízdou {Reuter} někdy jeden, někdy dva vachmistři {Wachtmeister}. Ti si vyzvedávají u vojevůdce heslo {Lohsung} a přinášejí je tomu, kdo je určen na stráž {Wacht}. Jinak jsou přiděleni především k
+poznamky:
+- n: 1
+  text: |-
+    „Gefahr“ – zde ve starém významu Gefährde, tj. úskok, podvod, zvýhodňování (srov. „ohne Gefahr“ = bez lsti).

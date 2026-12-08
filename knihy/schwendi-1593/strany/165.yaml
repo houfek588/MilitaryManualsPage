@@ -1,0 +1,55 @@
+id: '165'
+list: '165'
+strana: recto
+sken: 175
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    wo es sonst von nöthen / gebraucht werden: dere jeder sol neben seinem kurtzen Wehr / ein kurtze fewrschlagende Büchß am Gürtel bey sich haben / vnd tragen. Die vberentzige 50 personen aber / sollen mit blossen Knechten / vnd langen Spiessen besetzt vnnd vnderhalten werden. Welches alles also in die bestallungen vnd bewerbungen den Obersten vnd Hauptleutten forthin eyngebunden werden sol.
+  cs: |-
+    jinde, kde bude třeba; každý z nich má vedle své krátké zbraně {Wehr} mít a nosit u pasu krátkou ručnici s křesacím zámkem.[^1] Zbývajících 50 osob se však má obsadit a vydržovat holými knechty {Knechten}[^2] s dlouhými píkami {Spiessen}. To vše se má napříště takto vkládat do služebních listů {bestallungen} a náborových povolení plukovníků a hejtmanů {Hauptleutten}.
+- typ: odstavec
+  de: |-
+    6. Die vbrigen 200 Knecht sollen Hakenschützen seyn / aber mit guten Sturmhüten / Rappiren / dergleichen mit guten birschrohrn / fewr oder schwamschlossen / staffirt seyn. Sie sollen auch Monatlich geübt / vnd jnen an Backen anzuschlagen vnnd abzuschiessen eyngebunden werden. Welcher dann mit seim schiessen nit besteht / dem sol zur straff der Hak nidergelegt / vnd ein blosser Spieß geben werden. Hergegen sol einer auß den gemeynen blossen Knechten / so taugliche vorhanden / an die statt genommen werden / damit sie dardurch zum wolschiessen vnd zur freydigkeit / auch sich einer vor dem andern sehen zu lassen / gereytzt werden.
+  cs: |-
+    6. Ostatních 200 knechtů mají být střelci z hákovnic, avšak vybavení dobrými útočnými přilbami {Sturmhüten}, rapíry a rovněž dobrými loveckými puškami s ohňovými nebo troudovými zámky.[^3] Mají být také každý měsíc cvičeni a má se jim uložit, aby zbraň přikládali k líci a z ní stříleli.[^4] Kdo pak ve střelbě neobstojí, tomu se má za trest hákovnice odebrat a dát holá píka {Spieß}. Naproti tomu se má na jeho místo vzít někdo z obecných holých knechtů, jsou-li mezi nimi způsobilí, aby tím byli podněcováni k dobré střelbě a ke statečnosti a aby se jeden před druhým snažil vyniknout.
+- typ: odstavec
+  de: |-
+    7. Vnd dieweil die frembden Nationen anheben sich auch der doppelhaken vnter den Schützen zugebrauchen: so sollen vnter jedem Fendlin 10 Schützen mit Doppelhaken auch vnterhalten werden.
+  cs: |-
+    7. A poněvadž cizí národy začínají mezi střelci {Schützen} užívat také dvojitých hákovnic, má se v každém praporci {Fendlin} vydržovat také 10 střelců s dvojitými hákovnicemi.
+- typ: odstavec
+  de: |-
+    8. Vnd sollen von gedachten Schützen die 100 mit 5 gülden / vnd 50 mit 6 / 40 mit 7 vnd 8 gülden / vnd die vbrigen 10 / so doppelhaken tragen / mit 10 gülden Monatlich vnterhalten / vnd die vortheil nach eines jeden erfahrung / tauglicheit vnnd verdienst / mit sonderm fleiß / vnd ohne gunst / durch die Commissarien außgetheilt / vnd derwegen sondere erkündigung gehalten werden.
+  cs: |-
+    8. Z řečených střelců se má 100 vydržovat měsíčně po 5 zlatých {gülden}, 50 po 6, 40 po 7 a 8 zlatých a zbývajících 10, kteří nosí dvojité hákovnice, po 10 zlatých; příplatky[^5] mají komisaři {Commissarien} rozdělovat podle zkušenosti, způsobilosti a zásluh každého, se zvláštní pečlivostí a bez přízně, a mají o tom provádět zvláštní šetření.
+- typ: odstavec
+  de: |-
+    9. Es sollen auch vnter jedem Fendlin Knecht / zum wenigsten 8 oder 10 vom Adel / oder andere versuchte erfahrne Kriegsleutt / mit etwas mehrer besoldung vnderhalten werden / die mit jhren Kläppern so sie selbs vnterhalten sollen / gefaßt seyn / auff jhre Obersten oder Hauptman zu warten / wo es von nöthen: sonderlich aber zu führung der Schützen sich gebrauchen zu lassen.
+  cs: |-
+    9. V každém praporci knechtů se má také vydržovat s poněkud vyšším žoldem {besoldung} nejméně 8 nebo 10 šlechticů nebo jiných osvědčených, zkušených válečníků, kteří mají být opatřeni svými klepry {Kläppern}, jež si mají sami vydržovat,[^6] aby byli k službám svému plukovníkovi {Obersten} nebo hejtmanovi, kde bude třeba, zvláště však aby se dali užít k vedení střelců.
+- typ: odstavec
+  de: Ende.
+  cs: Konec.
+poznamky:
+- n: 1
+  text: |-
+    „Kurtze fewrschlagende Büchß“ – krátká ručnice se zámkem, který sám vykřesá jiskry (zpravidla kolový zámek), tj. pistole nošená u pasu; srov. „kurtz fewr rohr“ pikenýrů na [[164|str. 164]].
+- n: 2
+  text: |-
+    Holý knecht (blosser Knecht) – knecht bez plné zbroje, s píkou a jen lehkou ochranou, na nejnižším žoldu. Praporec tedy tvoří 100 zbrojných pikenýrů, 50 mužů s obouručními meči či halapartnami, 50 holých knechtů s píkami a 200 střelců (čl. 6–8), celkem předepsaných 400 osob.
+- n: 3
+  text: |-
+    „Birschrohr“ – lehká lovecká (pirschovací) puška. „Fewr oder schwamschlossen“ – ohňovým zámkem je patrně míněn kolový zámek, troudovým (Schwammschloss) zámek, který zapaluje troudem; výklad obou pojmů není zcela jistý.
+- n: 4
+  text: |-
+    Tj. mířit s pažbou přiloženou k tváři, jak se střílelo z lehkých ručnic, na rozdíl od opírání o hruď.
+- n: 5
+  text: |-
+    Vortheil – příplatek k žoldu (výhoda) pro zkušenější a lépe vyzbrojené knechty.
+- n: 6
+  text: |-
+    Šlechtici a zkušení válečníci měli vlastní koníky a sloužili plukovníkovi či hejtmanovi k posílkám a k vedení střelců.

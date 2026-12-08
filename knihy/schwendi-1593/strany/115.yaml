@@ -1,0 +1,39 @@
+id: '115'
+list: '115'
+strana: recto
+sken: 125
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Krancken angeloffen / vnnd die ordenlich Zahlung nicht bey der Handt / neben seinem Obersten bey dem Feldtherrn vmb ein fürlehen auff die Krancken anhalte. Darauff der Feldtherr als bald dem Zahlmeister derwegen Befelch thue. Item / weil das Kriegsvolck / so erkranckt oder beschädigt / sich schwerlich im Feldt erholen / oder da man im Zug / nachfolgen kan: soll der Feldtherr auff ein solchen Fall / auff anhalten der Obersten vnd Befelchsleut den Reuttern vnnd Knechten allwegen ein oder mehr Plätz / Stätt oder Flecken / in der Nähe verordnen / dahin sie die Krancken vnnd beschädigten führen / vnnd jhnen Raht thun: doch mit ernstlichem Befelch / als bald ein jeder besserung erlangt / sich bey seinem Eyd wider zum Hauffen zu verfügen / vnd daß die Muster Commissari dißfals neben den Obersten / jhr erkündigungen vnd Musterungen zu halten schuldig seyen. Item / daß den Mustermeistern jederzeit darvon ordentliche verzeignussen zugestellt werde.
+  cs: |-
+    nemocných a řádná výplata nebyla po ruce, ať spolu se svým plukovníkem {Obersten} žádá u vojevůdce {Feldtherrn} o zálohu pro nemocné. Vojevůdce ať pak kvůli tomu ihned dá rozkaz platebníkovi {Zahlmeister}. Dále: protože válečný lid {Kriegsvolck}, který onemocní nebo je raněn, se v poli těžko zotavuje, a když se táhne, jen stěží může vojsko následovat, má vojevůdce v takovém případě na žádost plukovníků a velitelů {Befelchsleut} vždy jezdcům {Reuttern} a knechtům {Knechten} určit jedno nebo více míst, měst nebo městeček {Flecken} v blízkosti, kam by nemocné a raněné odvezli a postarali se o ně; avšak s přísným rozkazem, aby se každý, jakmile se mu polepší, pod svou přísahou {Eyd} hned vrátil k vojsku, a aby přehlídkoví komisaři {Commissari} byli povinni spolu s plukovníky konat v té věci svá šetření a přehlídky {Musterungen}. Dále, aby se přehlídkovým mistrům {Mustermeistern} o tom vždy odevzdávaly řádné soupisy.
+- typ: odstavec
+  de: |-
+    Auff solche Plätz werden die Obersten auch jederzeit wol wissen den Krancken sondere Feldtscherer / vnnd andere Personen / da es von nöthen / zu zuordnen / die jhrer pflegen.
+  cs: |-
+    Na taková místa budou plukovníci také vždy dobře vědět, jak nemocným přidělit zvláštní ranhojiče {Feldtscherer} a podle potřeby i jiné osoby, které by je ošetřovaly.
+- typ: odstavec
+  de: |-
+    Also mag mit der Artillerey ein gleicher weg an die Hand genommen werden.
+  cs: Stejný postup lze zvolit i u dělostřelectva {Artillerey}.
+- typ: odstavec
+  de: |-
+    Was aber die Fußknecht belangt / ist dieser weg etwan durch etliche Teutsche Obersten gebraucht worden / den der Feldtherr mit seiner verbesserung auch an die Hand nemmen kan. Erstlich / daß mit den Obersten vnd Officier vber jedes Regiment / dahin gehandlet werde / daß in jhren Monatlichen Bezahlungen / von jedem Monatsold / er treffe groß oder klein Hansen an / ein Batzen oder N. Kreutzer abgezogen vnd inbehalten werden.
+  cs: |-
+    Pokud však jde o pěšáky {Fußknecht}, užívali někteří němečtí plukovníci tohoto postupu, který může vojevůdce se svými vylepšeními rovněž převzít. Zaprvé, aby se s plukovníky a důstojníky {Officier} každého pluku {Regiment} vyjednalo, aby se při jejich měsíčních výplatách z každého měsíčního žoldu {Monatsold}, ať to padne na vysoce, či nízko postavené[^1], strhl a zadržel jeden bacen {Batzen} nebo N. krejcarů {Kreutzer}[^2].
+- typ: odstavec
+  de: |-
+    Item / daß vnder jedem Regiment ein taugliche Person zu Spittalmeister verordnet / dem solch Gelt durch den Führer von jedem Fendlin / daß er neben einer Verzeichnuß vom Hauptman empfahen soll / zugestellt werde. Der Spittalmeister aber forter darvmb ordentliche Rechnung seiner Außgab vnnd Eynnamb / bey seinem Eyd thun müsse.
+  cs: |-
+    Dále, aby se u každého pluku ustanovil schopný člověk za špitálmistra {Spittalmeister} a aby mu tyto peníze odevzdával vůdce {Führer} každého praporce {Fendlin}, který je má přijímat od hejtmana {Hauptman} spolu se soupisem. Špitálmistr pak ať z nich pod svou přísahou skládá řádné vyúčtování svých výdajů a příjmů.
+poznamky:
+- n: 1
+  text: |-
+    er treffe groß oder klein Hansen an – doslova „ať to padne na velkého nebo malého Hanse“, tj. na vysoce i nízko postavené.
+- n: 2
+  text: |-
+    N. – výše částky není v tisku uvedena, ponechává se k doplnění podle okolností.

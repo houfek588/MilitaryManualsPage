@@ -1,0 +1,54 @@
+id: 082
+list: '82'
+strana: verso
+sken: 92
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    die Befelchsleut vnnd Junckern darvmb für sich fordern / vnnd mit Ernst zu Rede stellen / vnnd wissen wöllen / wie es damit geschaffen / vnnd wo der Mangel herkompt: vnnd demnach sie zu erstattung jhrer Anzahl anhalten / oder dem Feldtherrn darvon Bericht thun: damit kein vorsetziger Betrug vnnd Verfortheilung des Kriegsherrn nicht gestattet werde.
+  cs: |-
+    kvůli tomu předvolat velitele {Befelchsleut} a junkry {Junckern}, vážně je vzít k odpovědnosti a chtít vědět, jak se to s tím má a odkud nedostatek pochází; a podle toho je přimět, aby svůj počet doplnili, anebo o tom podat zprávu vojevůdci {Feldtherrn}, aby se nepřipustil žádný úmyslný podvod a ošizení válečného pána {Kriegsherrn}.
+- typ: odstavec
+  de: |-
+    Da man handelt von ergebung einer Statt / vnnd die erfolgt: so nimbt er dieselb von des Kriegs vnd Feldtherrn wegen eyn / lasset die Bürger schweren / vnd nimbt die Gefangene in gelübd.
+  cs: |-
+    Když se jedná o vzdání města a k němu dojde, přejímá je jménem válečného pána a vojevůdce, dává měšťany přísahat a bere zajatce do slibu.[^1]
+- typ: odstavec
+  de: |-
+    Jhm gebührt auch etliche Gerechtigkeit / die doch am meisten bey des Kriegs vnnd Feldtherrn bewilligung stehet / vnnd wie man sich zu anfang mit jhm vergleicht.
+  cs: |-
+    Náležejí mu také některé poplatky a práva,[^2] což však nejvíce záleží na svolení válečného pána a vojevůdce a na tom, jak se s ním na začátku dohodnou.
+- typ: nadpis
+  uroven: 2
+  de: Vom Vntermarschalck.
+  cs: O podmaršálkovi {Vntermarschalck}
+- typ: odstavec
+  de: |-
+    MAn pflegt dem Feldtmarschalck ein Vntermarschalck oder Leutenant zu halten / damit er desto besser sein Befehl an allen Orten verrichten mög. Des Vntermarschalcks befelhl zeucht sich gantz vnnd gar auff das jenig / was dem Feldtmarschalck in wenigern sachen / denen er etwan selbst nicht abwarten kan / zu verrichten gebührt.
+  cs: |-
+    Polnímu maršálkovi {Feldtmarschalck} se obvykle přiděluje podmaršálek neboli poručík {Leutenant}, aby mohl tím lépe vykonávat své velení na všech místech. Úřad podmaršálka se zcela týká toho, co přísluší vykonávat polnímu maršálkovi v menších věcech, kterým se snad sám nemůže věnovat.
+- typ: odstavec
+  de: |-
+    Wann klag im Läger kompt von den armen Leuten / so schickt der Feldtmarschalck den Vntermarschalck zu den Junckern / oder jhren Obersten / vnd Rittmeistern / vnnd befilcht das genommen gut wider zu geben.
+  cs: |-
+    Přijde-li do ležení {Läger} stížnost od chudých lidí, pošle polní maršálek podmaršálka k junkrům nebo k jejich plukovníkům {Obersten} a rytmistrům {Rittmeistern} a přikáže vrátit pobraný majetek.
+- typ: odstavec
+  de: |-
+    Etwan werden durch jhn dieser oder ander Verwirckung halber die Junckern in gelübd genommen.
+  cs: |-
+    Někdy jsou skrze něho kvůli tomuto nebo jinému provinění junkři vzati do slibu.
+- typ: odstavec
+  de: |-
+    Er zeigt den Reuttern die begleitungen der Prouiand / item / die Fütterungen / item / die Züg vnnd Wachten an / vnnd führt die Wachten auff: Reitt selbs an statt des Feldtmarschalcks auff die Fütterungen: hat Acht / daß die Zugordnung gehalten werden: Bereitt die Wachten: holet die Lohsung: sicht zu / daß es auff den Prouiandplätzen recht zugehe / vnnd daß die Strassen rein seyen.
+  cs: |-
+    Ohlašuje jezdcům {Reuttern} doprovody proviantu, dále pícování {Fütterungen}, dále pochody {Züg} a stráže {Wachten} a vyvádí stráže na stanoviště; sám místo polního maršálka vyjíždí na pícování; dbá, aby se dodržoval pochodový šik {Zugordnung}; objíždí stráže; vyzvedává heslo {Lohsung}; dohlíží, aby na proviantních tržištích šlo vše správně a aby cesty byly čisté [od nepřítele a lupičů].
+poznamky:
+- n: 1
+  text: |-
+    in gelübd nemmen – vzít do slibu (přísežného závazku), tj. propustit na čestné slovo, že se dotyčný na vyzvání dostaví nebo neuprchne.
+- n: 2
+  text: |-
+    Gerechtigkeit – dobově „právo, nárok“, zde podíly a poplatky, které polnímu maršálkovi jako odměna úřadu příslušely (např. z kořisti, z výkupného či od markytánů).

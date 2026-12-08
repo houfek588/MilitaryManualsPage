@@ -1,0 +1,39 @@
+id: '024'
+list: '24'
+strana: verso
+sken: 34
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Die Empter im Krieg wöllen vollkommentlich / vnnd mit gnugsamen Personen bestelt / vnd nichts dran ersparet seyn. Vnd soll sich ein Kriegsherr hüten / viel Empter einer Person auffzulegen / oder zu befehlen.
+  cs: |-
+    Úřady {Empter} ve válce mají být úplně a dostatečným počtem osob obsazeny a nemá se na nich nic šetřit. A válečný pán {Kriegsherr} se má vyvarovat toho, aby mnoho úřadů ukládal nebo svěřoval jedné osobě.
+- typ: odstavec
+  de: |-
+    Gute vnd gnugsame Bestellung vnnd Versehung der Empter / ist die meist Grundtvestin alles guten Regiments vnd Ordnung im Krieg.
+  cs: |-
+    Dobré a dostatečné obsazení a zajištění úřadů je hlavním základem veškeré dobré správy a pořádku ve válce.
+- typ: nadpis
+  uroven: 2
+  de: Folgen die Empter deß Kriegs.
+  cs: Následují válečné úřady
+- typ: nadpis
+  uroven: 2
+  de: Deß Kriegsherren General Leutenant / oder Feldtoberster.
+  cs: Generálporučík {General Leutenant} válečného pána neboli polní hejtman {Feldtoberster}
+- typ: odstavec
+  de: |-
+    DEr Kriegsherr soll / wa er jmmer kan / selbs im Feld seyn: vnd das Regiment / so viel möglich / in seinen Händen behalten. Wa er aber nicht kan / so soll er einen stattlichen / gnugsamen / vertrawten Mann / zu seinem Leutenant verordnen: nemblich ein solchen / der deß Kriegs erfahren / listig vnd bedächtig sey / gegen dem Feindt voller Muhts vnd Hertzhafftigkeit / gegen dem Kriegsvolck Ernst / doch mit Bescheidenheit: in fürfallender Noth oder Gelegenheit voller Rahts / Vernunfft / vnnd Behendigkeit zu allen Dingen / voller Wackerkeit / Arbeit / vnnd Mühesambkeit.
+  cs: |-
+    Válečný pán {Kriegsherr} má být, kdykoli jen může, sám v poli a velení pokud možno držet ve svých rukou. Nemůže-li však, má ustanovit za svého poručíka {Leutenant}[^1] váženého, schopného a důvěryhodného muže: totiž takového, který je ve válce zkušený, lstivý a rozvážný, vůči nepříteli plný odvahy a srdnatosti, vůči válečnému lidu {Kriegsvolck} přísný, avšak s mírou; v nastalé nouzi nebo příležitosti plný rady, rozumu a pohotovosti ke všem věcem, plný bdělosti, pracovitosti a vytrvalosti v námaze.
+- typ: odstavec
+  de: |-
+    Wann aber der Kriegsherr keinen mit solcher Vollkommenheit gehaben mag / vnd etwa einen zu seinem Leutenant verordnet / der deß Kriegs nicht so gar erfahren / vnnd vom Fürstlichen Geschlecht / vnd dem Kriegsherrn verwandt ist / so sollen jm dest mehr stattlicher / erfahrner Leut zu Kriegsrähten zugeordnet / vnd jhme aufferlegt werden / daß er ohn jr Vorwissen nichts handle. Vnd da man je bey eim Feldtobersten die Erfahrenheit nit so vollkommen gehaben mag / so soll doch in allweg die Hertzhafftigkeit / vnd ein guster Verstandt / vnnd Wackerkeit bey jme nicht mangeln. Dann ohne das / ist nichts mit jme zu verrichten.
+  cs: |-
+    Nemůže-li však válečný pán mít nikoho tak dokonalého a ustanoví-li snad za svého poručíka někoho, kdo není ve válce tolik zkušený a je z knížecího rodu a s válečným pánem spřízněn, mají mu být přiděleni tím více vážení a zkušení lidé jako váleční radové {Kriegsrähten} a má mu být uloženo, aby bez jejich vědomí nic nepodnikal. A nelze-li už u polního hejtmana {Feldtobersten} mít tak dokonalou zkušenost, nesmí mu přece v žádném případě chybět srdnatost, dobrý rozum a bdělost. Neboť bez toho se s ním nedá nic vykonat.
+poznamky:
+- n: 1
+  text: |-
+    Leutenant – zde generálporučík (General Leutenant), místodržitel válečného pána, který za jeho nepřítomnosti vede celé vojsko; tisk ho dále nazývá i Feldtoberster (polní hejtman).

@@ -1,0 +1,31 @@
+id: 081
+list: '81'
+strana: recto
+sken: 91
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    der fürnembsten Obersten / zuvor berahtschlagen lassen / was jhr Gutachten sey / vnnd wie sie meynen daß der Feind anzugreiffen / vnnd die Hauffen zu ordnen / vnnd wer vor dem andern bey dem Angriff seyn solle. Demselben nach soll er sich richten / vnnd bey jhme selbs alle Notturfft entschlossen haben: Auch zuvor die Hauffen / da Feinds halber kein ander Bedencken fürfällt / darauff vben vnnd abrichten: damit sie sich desto besser in zeit der Noth darein wissen zu schicken. Item / er soll auch mit den Beuten fürsehung thun / damit kein Vnordnung darin vnter dem Kriegsvolck entstehe. Man wolle sich dann gemeyner Beuten gebrauchen / oder jeder was er kriegt / behalten. In Belägerung der Stätte / berennet er die Statt / führt die Schützen / berahtschlagt mit dem Zeugmeister / wo am besten zu Schantzen / vnnd die Statt zu beschiessen: schlägt die Läger an mehr ort / die in der Statt eyn zusperren: lasset sie verschantzen für die Außfäll / da es von nöthen: verhelt den Sturm mit den Reisigen. Ists so hoch von nöthen / so ermahnet vnd erfordert er jhren ein Theil / daß sie abstanden / vnd mit Stürmen.
+  cs: |-
+    předních plukovníků {Obersten} nechat předem poradit, jaké je jejich dobré zdání a jak soudí, že se má na nepřítele zaútočit, jak se mají šiky {Hauffen} uspořádat a kdo má být při útoku před druhým. Podle toho se má řídit a mít u sebe o všem potřebném rozhodnuto. Také má šiky předem, pokud kvůli nepříteli nevznikne jiná překážka, v tom cvičit a vycvičit, aby se v čas nouze tím lépe uměly do toho vpravit. Dále má učinit opatření ohledně kořisti {Beuten}, aby kvůli ní nevznikl mezi válečným lidem nepořádek – leda by se rozhodlo, že kořist bude společná, nebo že si každý ponechá, co ukořistí.[^1] Při obléhání měst město oblehne jízdou,[^2] vede střelce {Schützen}, radí se se zbrojmistrem {Zeugmeister}, kde je nejlépe stavět šance a odkud město ostřelovat; rozbíjí ležení {Läger} na více místech, aby uzavřel ty ve městě; dá je, je-li třeba, opevnit šancemi proti výpadům {Außfäll}; při útoku {Sturm} zajišťuje okolí jízdou {Reisigen}. Je-li toho nanejvýš třeba, napomene a vyzve část jezdců, aby sesedli a útočili s ostatními.
+- typ: odstavec
+  de: |-
+    Er soll Practiken / Kundtschafften / vnnd Verrähtereyen in der Statt vnnd Feindläger haben. Vnd sollen die Kundschafften auff jhn bescheiden seyn / oder einen vertrawten Ehrlichen Mann / der sie in befelch habe. Doch stehet es bey dem Feldherrn / ob er die geheymbsten alle auff sich wolle bescheiden haben. Item / er soll auch zu jederzeit / vnd an allen orten / da der Krieg hingerahtet / mit einer guten anzahl Land vnd Wegkündiger Führer / gleich vom anfang versehen seyn / die bey Tag vnnd Nacht die Leut wissen zu vnd vom Feind zu führen. Vnnd dieselben sollen gleichsfals auff einen ehrlichen vertrawten Mann / der Befelch vber sie habe / bescheiden seyn. Item / er soll von allem Kriegsvolck die Muster Rodell haben / vnnd wissen / wie starck jeder Fahn oder Regiment ist / vnd demnach auff den Zügen vnd Wachten sein Nachforschen vnd Auffmercken haben / wie starck jeder ziehe / vnd wie starck er Wache. Vnnd da er mangel vnd Betrug find / soll er
+  cs: |-
+    Má mít ve městě i v nepřátelském ležení své úklady,[^3] zvědy {Kundschafften} a zrádce. Zvědové mají podléhat jemu nebo nějakému důvěryhodnému a poctivému muži, který je bude mít na starosti. Záleží však na vojevůdci {Feldherrn}, zda chce mít všechny nejtajnější z nich podřízeny sobě. Dále má být kdykoli a na všech místech, kam válka zavede, hned od začátku opatřen dobrým počtem průvodců znalých země i cest, kteří umějí ve dne i v noci vést lidi k nepříteli i od něho. Ti mají rovněž podléhat poctivému a důvěryhodnému muži, který nad nimi bude mít velení. Dále má mít přehlídkové seznamy[^4] veškerého válečného lidu {Kriegsvolck} a vědět, jak silná je každá korouhev nebo pluk {Regiment}, a podle toho na pochodech {Zügen} a při strážích {Wachten} zjišťovat a dávat pozor, jak silně kdo táhne a jak silně drží stráž. A najde-li nedostatek a podvod, má
+poznamky:
+- n: 1
+  text: |-
+    Smysl věty „Man wolle sich dann gemeyner Beuten gebrauchen / oder jeder was er kriegt / behalten“ není zcela jasný; patrně: zvláštní opatření není třeba, pokud se předem stanoví, že kořist je společná (dělí se), anebo že každý smí ponechat, co sám ukořistí.
+- n: 2
+  text: |-
+    berennen – rychle obklíčit město jízdou a uzavřít je ještě před příchodem hlavního vojska a zahájením obléhání.
+- n: 3
+  text: |-
+    Practiken – tajná jednání a úklady (zpravodajská síť, podplácení), jimiž se mělo dosáhnout zrady nebo vydání města.
+- n: 4
+  text: |-
+    Muster Rodell (Musterrolle) – jmenné seznamy válečného lidu sepsané při přehlídce, podle nichž se vyplácel žold.

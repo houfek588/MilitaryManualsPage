@@ -1,0 +1,73 @@
+id: verse
+list: báseň
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: In imaginem Baronis Suendii.
+  cs: Na podobiznu barona Schwendiho
+- typ: odstavec
+  de: |-
+    POtis hic Apelles pingere arguta manu
+    Oculos acres, frontisque honorem heroicæ,
+    Os Martium, proceri & artus corporis
+    Mille inter alios eminentis Suendii:
+    Sed acrioris vim non potuit ingeni,
+    Dioque virtutes in pectore abditas.
+    Clarabit has non interitura posteris
+    Augusta tum Quinti memoria Karoli,
+    Tum Maximilliani alterius, Cæsarum:
+    Queis pace fidus sicut Achates adfuit,
+    Ita copiis inuictis bello præfuit.
+    Mortale si quid in his, æternabunt ducem
+    Cum Scalde Mosa, cum Mosella Sommia:
+    Ocellus & Ister fluminum, Arnates, Samos,
+    Tibiscus, ab hoc toties cruore barbaro
+    Tincti. Fluuiis succedent deficientibus
+    Cum Pallade Musæ, fati legum nesciæ,
+    Quas cum Gradiuo solus ex prætoribus
+    Huiusce sæcli fœdere coniunxit nouo.
+    Fortem vetabunt hæ, catumque ducem mori.
+  cs: |-
+    Zde dokázal Apellés[^1] umnou rukou vykreslit
+    bystré oči i důstojnost hrdinného čela,
+    tvář Martovu a údy statného těla
+    Schwendiho, jenž vynikal mezi tisíci jinými;
+    však sílu jeho ještě bystřejšího ducha zachytit nemohl
+    ani ctnosti skryté v jeho božské hrudi.
+    Ty potomkům proslaví nehynoucí
+    vznešená památka jednak Karla Pátého,
+    jednak Maxmiliána Druhého, císařů,
+    jimž v míru stál věrně po boku jako Achatés[^2]
+    a ve válce vedl jejich nepřemožená vojska.
+    Je-li v tom něco smrtelného, zvěční vojevůdce
+    Šelda s Mázou, s Moselou Somma,
+    Dunaj, klenot řek, Hornád, Someš
+    a Tisa, jím tolikrát krví barbarů
+    zbarvené.[^3] A až řeky vyschnou, nastoupí po nich
+    s Palladou Múzy, jež neznají zákonů osudu,
+    které on jediný z vojevůdců tohoto věku
+    novým svazkem spojil s Gradivem.[^4]
+    Ty nedopustí, aby statečný a moudrý vojevůdce zemřel.
+- typ: odstavec
+  de: I. L. A. A.
+  cs: I. L. A. A.[^5]
+poznamky:
+- n: 1
+  text: |-
+    Apellés, nejslavnější malíř řeckého starověku (4. stol. př. n. l.), dvorní malíř Alexandra Velikého; básník jím lichotivě míní autora dřevořezového [[portret|portrétu]]. Báseň je složena v jambických senárech (trimetrech).
+- n: 2
+  text: |-
+    Achatés, věrný druh Aeneův z Vergiliovy Aeneidy, příslovečný vzor oddaného přítele a průvodce. Schwendi sloužil Karlu V. jako válečník a diplomat a Maxmiliánovi II. jako důvěrný rádce a v letech 1565–1568 jako polní hejtman v Uhrách.
+- n: 3
+  text: |-
+    Řeky v originále: *Scaldis* (Šelda), *Mosa* (Máza), *Mosella* (Mosela), *Sommia* (Somma) – bojiště nizozemských a francouzských válek Karla V. a Filipa II., jichž se Schwendi účastnil (mj. tažení na Sommu 1557, bitva u Saint-Quentinu); *Ister* (Dunaj), *Arnates* (nejspíš Hornád, maď. Hernád), *Samos* (Someš, maď. Szamos) a *Tibiscus* (Tisa) – řeky Horních Uher, kde Schwendi v letech 1565–1568 válčil proti Turkům a Janu Zikmundovi Zápolskému (dobytí Tokaje na Tise a Sátmáru na Someši). Ztotožnění *Arnates* s Hornádem je pravděpodobné, ne jisté.
+- n: 4
+  text: |-
+    Pallas (Athéna, Minerva) – bohyně moudrosti i války; Múzy – bohyně umění a vědění; *Gradivus* – „kráčející do boje“, básnické příjmení boha války Marta. Smysl: Schwendi jako jediný vojevůdce své doby spojil válečnictví se vzdělaností a literární činností.
+- n: 5
+  text: |-
+    Šifra autora básně. Nejspíš jde o vydavatele Johannesa Leunclavia (Hans Löwenklau, 1541–1594), který se latinsky psal *Ioannes Leunclavius Amelburnus* (podle vestfálského Amelsbürenu) a německy podepsal i [[venovani-4|věnování]] („Hans Lewenklaw von Amelbeurn“); význam posledního písmene není jistý.

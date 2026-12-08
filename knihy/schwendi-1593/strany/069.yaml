@@ -1,0 +1,30 @@
+id: 069
+list: '69'
+strana: recto
+sken: 79
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    man die Quartier auß / vnnd legt das Kriegsvolck an die Wehren. Ein Anzahl Volcks bescheidet man auff den Platz / denen / so den Sturm verwarten / oder Noth leiden / zu Hilff zu kommen. Item / die auff das Feur sehen / vnnd wo es eingeworffen würde / oder auffgienge / zum löschen gefasset seyn. Derwegen auch vor jedem Hauß Fässer mit Wasser sollen stehen / vnd viel geweychte Küh vnd Ochsenhäut im Vorraht seyn: auch die Häuser / so mit Schindlen vnd Stroh gedeckt seyn / abgedeckt werden.
+  cs: |-
+    rozdělí se kvartýry {Quartier} a válečný lid {Kriegsvolck} se rozloží na obranná postavení. Nějaký počet lidu se určí na náměstí[^1], aby přišel na pomoc těm, kdo očekávají útok {Sturm} nebo jsou v nouzi. Dále [se určí lidé], kteří dávají pozor na oheň a jsou připraveni hasit, kdyby byl někde vhozen nebo vypukl. Proto mají také před každým domem stát sudy s vodou a v zásobě má být mnoho namočených kravských a volských koží; také domy kryté šindelem a slámou se mají odkrýt.
+- typ: odstavec
+  de: |-
+    Etliche heymbliche Schildtwachten verordenet man auff die Gräben hinauß / so weit sie sicher seyn mögen / vmb zu losen. Den gibt man jhr sondere Losung / damit mans kenne / wann sie kommen / vnd was anzeigen. Da Reutter in der Besatzung seyn / so verordnet mans etwa auff den Platz oder Gassen. Aber in der Noth vnnd im Sturm sollen sie sich bey dem andern Kriegsvolck auff der Wehr finden lassen. Viel Scharmützel vnnd Außfälle soll der Oberst nit zulassen. Wann man Außfälle thun wil / vnd etwa ein Gelegenheit ersicht / in die Schantz zu fallen / vnnd den Feinden das Geschütz abzujagen / oder zu vernaglen / welchs dann mit gutem Raht geschehen soll / so lasse der Oberst das Geschütz an dasselb Ort verordnen / damit die Feind in jhrem von vnd zulauffen mögen beschädigt werden. Wann man sicht / wa der Feind Schantzen / vnnd sein Geschütz stellen wil / dahin soll der Oberst sein meist Geschütz auch lassen richten. Etwa führt man alles grobe Geschütz an ein Ort / vnnd vnterstehet sich den Feindt auß der Schantz zu schiessen / oder jhme das schantzen zu wehren / so lang man kan. Das soll aber geschehen / da man mit Kraut vnnd Lot wol gefaßt ist. Dann ob schon dem Feindt grosser Schaden also pflegt zu geschehen / so bleibt er doch zu letzt der Stärcker / vnd verbawet sich dest mehr / vnd fahrt fort. Vnd ist schier vnerhört / daß man ein wolgefasten Feind vor eim Platz hinweg geschossen / oder das schantzen vnd beschiessen hab wehren mögen.
+  cs: |-
+    Několik skrytých hlídek {Schildtwachten} se vyšle ven do příkopů, jak daleko mohou být v bezpečí, aby naslouchaly. Těm se dá zvláštní heslo {Losung}, aby se poznalo, když se vracejí a něco hlásí. Je-li v posádce {Besatzung} jízda {Reutter}, určí se někdy na náměstí nebo do ulic. Ale v nouzi a při útoku se mají dostavit k ostatnímu válečnému lidu na obranná postavení. Mnoho šarvátek {Scharmützel} a výpadů {Außfälle} nemá plukovník {Oberst} dopouštět. Chce-li se učinit výpad a naskytne-li se příležitost vpadnout do šance {Schantz} a vzít nepřátelům děla {Geschütz} nebo je zatlouct[^2] – což se má dít po dobré poradě –, ať plukovník namíří děla na to místo, aby nepřátelé utrpěli škodu, když budou odbíhat a přibíhat. Vidí-li se, kde chce nepřítel šancovat a stavět svá děla, tam má plukovník namířit i většinu svých děl. Někdy se všechna těžká děla soustředí na jedno místo a podnikne se pokus vystřílet nepřítele ze šance nebo mu bránit v šancování, jak dlouho to jde. To se však má dít jen tehdy, když je člověk dobře zásoben prachem {Kraut} a olovem. Neboť ačkoli tím nepřítel obvykle utrpí velkou škodu, zůstane přece nakonec silnější, tím více se opevní a pokračuje dál. A je skoro neslýchané, že by se dobře vybaveného nepřítele podařilo od místa odstřelit nebo mu zabránit v šancování a ostřelování.
+- typ: odstavec
+  de: |-
+    Wann der Feind näherer herzu rückt mit seim schantzen / vnd sich vmb die Contrescarpen annemmen / vnnd auff den Graben
+  cs: |-
+    Když nepřítel se svým šancováním postoupí blíže a chce se zmocnit kontreskarpy {Contrescarpen} a dostat se k příkopu {Graben}
+poznamky:
+- n: 1
+  text: |-
+    *Platz* – zde náměstí (shromaždiště ve městě), nikoli celé opevněné místo.
+- n: 2
+  text: |-
+    *vernaglen* – zatlouct do zátravky děla hřeb, a tím je učinit nepoužitelným.

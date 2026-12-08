@@ -145,6 +145,10 @@ Kniha `lhor-1569` (Hans Lhor, Kriegs Feldbüchlin von allerlay Schlachtordnungen
 čtvercových a trojúhelníkových šiků a odlamování dlouhého pochodového šiku; sken BSB bsb00024636, fol. N r = sken
 2N + 13, úvod `titul`, `venovani-1…5`) má tabulky jako výřezy skenu `tabulka-<sken>.jpg` s popisem (vzor `lochner-1557`);
 prázdné tištěné mřížky se vynechávají, dvě rozkládací tabule šiků jsou `priloha-2`, `priloha-3` (`obrazec-<sken>.jpg`).
+Kniha `schwendi-1593` (Lazarus von Schwendi, Kriegs Discurs, Frankfurt 1593, vyd. Hans Löwenklau; sken BSB
+bsb10202390) je stránkovaná: strana N = sken N + 10 (`001`–`165`); úvod `titul`, `portret` (`portret-4.jpg`), `verse`,
+`venovani-1…4` (věnování Karlu st. ze Žerotína), na konci `rejstrik-1…2` a `signet` (`signet-178.jpg`). Str. 118–165 jsou
+Löwenklauem připojené říšské řády ze Špýru 1570 (služební list jízdy, jezdecký soud, artikulní list knechtů).
 
 ## Web
 - čtení po **kapitolách** (`#/kap/<id>`) i po **stranách tisku** (`#/strana/018r`), šipky ← → listují,

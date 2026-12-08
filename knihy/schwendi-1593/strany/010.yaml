@@ -1,0 +1,61 @@
+id: '010'
+list: '10'
+strana: verso
+sken: 20
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Hoffnung zum Gewinn vnnd Sieg vor sich / dann Besorgens zum Schaden vnd Verlust.
+  cs: naděje na zisk a vítězství než obav ze škody a ztráty.
+- typ: odstavec
+  de: |-
+    Wer im Krieg sein Sach allein auff das Glück vnd Wagen stelt / der beharrets selten lang.
+  cs: |-
+    Kdo ve válce staví svou věc jen na štěstí a hazard, ten u ní zřídka dlouho vydrží.
+- typ: odstavec
+  de: |-
+    Großmütigkeit vnd Ernst / Geschicklicheit vnd Vortheiligkeit vrsacht gewönglich Glück vnd guten Außgang deß Kriegs.
+  cs: |-
+    Velkomyslnost a vážnost, obratnost a umění získat výhodu obvykle přinášejí štěstí a dobrý konec války.
+- typ: odstavec
+  de: |-
+    Doch ist das Glück im Krieg / wie der Würffel / es tragt allerley schantzen. Der gröst Vortheil ist / der Sicherheit zu spielen / vnd auch bey guten Schantzen nicht zu viel zu wagen vnnd auffzusetzen.
+  cs: |-
+    Štěstí ve válce je však jako kostka: padá všelijak.[^1] Největší výhodou je hrát na jistotu a ani při dobrých vrzích příliš neriskovat a nevsazovat.
+- typ: odstavec
+  de: |-
+    Bey bösem Spiel gehört noch mehr darzu / an sich zu halten / vnd wol auffzusehen / damit man den Verlust nit eins mals auff sich lade / sonder bessern Glücks erwarten möge.
+  cs: |-
+    Při špatné hře je ještě víc třeba držet se zpátky a dobře dávat pozor, aby si člověk nenaložil celou ztrátu najednou, nýbrž mohl vyčkat lepšího štěstí.
+- typ: odstavec
+  de: |-
+    Es ist wol wahr / daß ohn Gefahr vnd Wagen nichts statlichs im Krieg mag verricht werden. Doch soll man jmerzu mit guter Vernunfft die sicheriste Mittel abwegen vnd bedencken / vnd nit blind oder ohn noth / oder grosse Gelegenheit / vnd Vortheiligkeit / hinein gehen. Darumb wer Vnglück im Krieg fliehen wil / der gebe sich so wenig bloß / als er jmmer kan: vbergeb nimmermehr sein Vortheil: thue nichts dann zeittig / mit gutem Raht / guter Ordnung / vnd Gelegenheit. Wann es schon in eusserster Noth gewagt / vnnd eins für alles auff die Faust oder Schlacht gesetzt muß seyn / so gehört doch nichts desto weniger der best Raht / vnd Ordnung / vnd Zeitigkeit oder Vortheil darzu / so jmmer möglich ist / zu gebrauchen. Was man nit wagen muß / das sol man nimmer thun / man sehe dann das Spiel / gleich wie gewonnen für sich.
+  cs: |-
+    Je sice pravda, že bez nebezpečí a odvahy riskovat nelze ve válce vykonat nic znamenitého. Vždy však má člověk s dobrým rozumem zvažovat a promýšlet nejbezpečnější prostředky a nepouštět se do ničeho naslepo nebo bez nutnosti či bez velké příležitosti a výhody. Proto kdo chce ve válce uniknout neštěstí, ať se odkrývá co nejméně; ať se nikdy nevzdává své výhody; ať nic nečiní jinak než včas, s dobrou radou, v dobrém pořádku a za příhodných okolností. I když je třeba v krajní nouzi riskovat a vsadit všechno najednou na ostří meče čili na bitvu, přece k tomu nicméně patří užít, pokud je to jen možné, té nejlepší rady, pořádku a vhodného času či výhody. Co člověk riskovat nemusí, to nemá nikdy dělat, leda by viděl hru před sebou jakoby už vyhranou.
+- typ: odstavec
+  de: |-
+    Wer sein kriegen also anstellte / daß er nichts verliere / dem mangelt nimmermehr Gelegenheit etwas zu gewinnen.
+  cs: |-
+    Kdo by své válčení zařídil tak, aby nic neztratil, tomu nikdy nebude chybět příležitost něco získat.
+- typ: odstavec
+  de: |-
+    Ein Kriegsherr soll dem Frieden nimmermehr so wol trawen / daß er sich nicht zum Krieg vnd der Gegenwehr gefaßt halte.
+  cs: |-
+    Válečný pán {Kriegsherr} nemá nikdy míru důvěřovat natolik, aby se nedržel připraven k válce a k obraně.
+- typ: odstavec
+  de: |-
+    Je mehr man deß Friedes begeret / je mehr man sich zum Krieg gefaßt machen soll.
+  cs: Čím víc člověk touží po míru, tím víc se má připravit k válce.[^2]
+- typ: odstavec
+  de: Niemandts legt deme leicht Gewalt oder Vnrecht an / den
+  cs: Nikdo snadno nepáchá násilí nebo bezpráví na tom, o kom
+poznamky:
+- n: 1
+  text: |-
+    *Schantz* (z franc. *chance*) – vrh kostkou, šance ve hře; Schwendi užívá obrazu hry v kostky i v následujících odstavcích („bey guten Schantzen“, „bey bösem Spiel“).
+- n: 2
+  text: |-
+    Srov. Vegetiovo „Qui desiderat pacem, praeparet bellum“ (*Epitoma rei militaris* III, prolog), známé jako „Si vis pacem, para bellum“.

@@ -1,0 +1,50 @@
+id: '104'
+list: '104'
+strana: verso
+sken: 114
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Landsknecht Fendrich.
+  cs: Praporečník lancknechtů {Fendrich}
+- typ: odstavec
+  de: |-
+    ER hat Acht / vnd wart auff sein Fendlin. Er soll allzeit den Lermenplatz besichtigen. Item / die Schlachtordnungen / daß sie recht beschlossen seyn. Item / er spricht den Knechten in Schlachten vnd Stürmen zu / daß sie mannlich fortrücken: vnd da sie stutzen / soll er mit dem Fendlin fort tringen. Item / an den Pässen am ersten durchfallen / damit die Knecht desto ehe folgen. Von den gemeinen Beuten / hat er doppel Beut: von den eintzigen Beuten / wil er den dritten Pfenning haben.
+  cs: |-
+    Dbá na svůj praporec {Fendlin} a stará se o něj. Má vždy prohlédnout poplachové shromaždiště {Lermenplatz}. Dále bitevní šiky {Schlachtordnungen}, zda jsou správně uzavřeny. Dále v bitvách a při útocích {Stürmen} povzbuzuje knechty {Knechten}, aby mužně postupovali vpřed, a když se zarazí, má s praporcem prorážet vpřed. Dále má v průsmycích první prorazit, aby ho knechti tím spíše následovali. Ze společné kořisti {Beuten} má dvojí díl, z jednotlivé kořisti si nárokuje třetí peníz.[^1]
+- typ: nadpis
+  uroven: 2
+  de: Wachtmeister.
+  cs: Vachmistr {Wachtmeister}
+- typ: odstavec
+  de: |-
+    SAgt Zug vnd Wacht an / oder wann man Fendlin / oder Rottenweiß Volck verschicken soll. Er vergleicht sich der Wacht / mit den Reisigen. Er holet die Losung bey dem Feldtherrn oder Obersten. Er führet die Wacht auff / vmbgehts / vnnd besichtigets. Wen er straffbar befindt / den soll er anzeigen / vnd nichts vngestrafft auff der Wacht hingehen lassen.
+  cs: |-
+    Ohlašuje pochod a stráž {Wacht}, nebo když se mají vyslat lidé po praporcích {Fendlin} či po rotách {Rottenweiß}. O stráži se dohodne s jízdou {Reisigen}. Vyzvedává si heslo {Losung} u vojevůdce {Feldtherrn} nebo plukovníka {Obersten}. Vyvádí stráž, obchází ji a prohlíží. Koho shledá trestuhodným, toho má oznámit a nic na stráži nenechat projít bez trestu.
+- typ: nadpis
+  uroven: 2
+  de: Quartiermeister.
+  cs: Kvartýrmistr {Quartiermeister}
+- typ: odstavec
+  de: |-
+    NImpt das Quartier vom obersten Quartiermeister / theilets vnter die Hauptleut / oder Fendlin auß / vnnd auff die Empter / wie es sich gebürt. Er fordert Haupt vnnd Befelchsleut zum Obersten. Holet Bescheidt / wann man auffseyn wil: vnd verricht sonst / was jhm der Oberst befilcht.
+  cs: |-
+    Přejímá kvartýr {Quartier} od nejvyššího kvartýrmistra a rozděluje jej mezi hejtmany {Hauptleut} či praporce a na úřady {Empter}, jak se sluší. Svolává hejtmany a velitele {Befelchsleut} k plukovníkovi. Vyžádá si pokyny, když se má vyrazit, a jinak vykonává, co mu plukovník {Oberst} uloží.
+- typ: nadpis
+  uroven: 2
+  de: Feldtwebel / Weblen.
+  cs: Šikovatelé {Feldtwebel}, obecní šikovatelé {Weblen}
+- typ: odstavec
+  de: |-
+    DJe Feldwebel setzt der Oberst. Sie machen die Schlachtordnung / vergleichen sich der Glieder / vor vnd nach dem Fendlin: Item / der langen vnd kurtzen Wehren: Item / der lauffenden / vnnd angehenckten Schützen. Sie führen die
+  cs: |-
+    Šikovatele ustanovuje plukovník {Oberst}. Sestavují bitevní šik {Schlachtordnung} a dohadují se o řadách {Glieder} před praporcem {Fendlin} a za ním, dále o dlouhých a krátkých zbraních, dále o volných a přidělených střelcích {Schützen}.[^2] Vyvádějí
+poznamky:
+- n: 1
+  text: |-
+    „gemeine Beute“ – kořist získaná společně (v bitvě, při dobytí místa) a dělená podle podílů; „eintzige Beute“ – kořist, kterou jednotlivec ukořistí sám; z ní si praporečník nárokuje třetinu.
+- n: 2
+  text: |-
+    „lauffende Schützen“ – volní střelci vysílaní před šik k šarvátce; „angehenckte Schützen“ – střelci přičlenění po stranách nebo v rozích šiku pikenýrů (tzv. rukávy).

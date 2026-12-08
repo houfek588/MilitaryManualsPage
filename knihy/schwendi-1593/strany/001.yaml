@@ -1,0 +1,26 @@
+id: '001'
+list: '1'
+strana: recto
+sken: 11
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Herrn Lazarussen von Schwendi / Freyherrn zu hohen Landssperg / etc. Kriegs Discurs.
+  cs: |-
+    Pana Lazara ze Schwendi, svobodného pána na Hohenlandsbergu atd., Válečná rozprava
+- typ: nadpis
+  uroven: 2
+  de: Vom Krieg vnd Kriegsherrn.
+  cs: O válce a válečném pánovi {Kriegsherrn}
+- typ: odstavec
+  de: |-
+    ZWey Ding hat Gott der Allmächtig geordnet / die der Menschen Leben vnd Wesen / vnd all jhr Thun fürnemblich regieren / vnd zu gutem End bringen: Nemblich die Vernunfft / vnd die Zeit. Die Vernunfft soll aller ding / damit sie vmbgehet / Natur / Art / vnd Eygenschafft bedencken vnd wissen / vnd sich in allem jrem thun / Fleiß / Sorgfeltigkeit / Arbeit / vnd Geschickligkeit gebrauchen: vnd dann der zeit warnemmen. Dann da man derselben Beyfall vnd Gelegenheit nicht hat / ist alles menschlich rathen vnd thaten vergebens / oder gehet mißlich / vnd ohne Frucht / vnd mit Schaden ab. Die natürlichen Sachen geben solches zu erkennen / die man alle nach jhrer Art / vnnd der Zeit mueß verrichten: vnd mit andern der Menschen thun vnnd fürnemmen hats ein gleiche Meinung. Die Schiffarht auff dem Meer wil jr künstlich vnnd vernünfftige Zurichtung vnnd Anstellung haben / vnd dann jhr Zeit vnd Gelegenheit. Dann ob wol die Schiff zum besten außgerüst vnd versehen seyn / so kan man doch zu vngelegener zeit / als im Winter vnd im widrigen Wind / nicht wol mit fort: vnd da mans vnderstehet / leidet man drüber Gefahr vnd Noth. Also auch mit andern Menschlichen Handlungen / vnd sonderlich den Regimenten vnd Kriegssachen.
+  cs: |-
+    Dvě věci ustanovil všemohoucí Bůh, které především řídí život a bytí lidí i všechno jejich konání a přivádějí je k dobrému konci: totiž rozum a čas. Rozum má u všech věcí, s nimiž zachází, uvážit a znát jejich povahu, způsob a vlastnosti a ve všem svém konání užívat píle, pečlivosti, práce a dovednosti; a potom má dbát času. Neboť nemá-li člověk jeho přízeň a příležitost, je všechno lidské radění a konání marné, nebo dopadá špatně, bez užitku a se škodou. Ukazují to věci v přírodě, které je nutno všechny konat podle jejich povahy a v jejich čase; a s ostatním lidským konáním a podnikáním je tomu stejně. Plavba po moři vyžaduje umné a rozumné vystrojení a přípravu, a k tomu svůj čas a příležitost. Neboť i když jsou lodi co nejlépe vystrojeny a zásobeny, v nevhodném čase, jako v zimě a při protivném větru, se přece nedá dobře plout; a když se o to člověk pokusí, utrpí přitom nebezpečí a nouzi. Tak je tomu i s ostatními lidskými záležitostmi, a zvláště s vládami[^1] a válečnými věcmi.
+poznamky:
+- n: 1
+  text: |-
+    *Regiment* znamená v Schwendiho rozpravě většinou vládu, vládnutí nebo stát (panství, „die grossen Regiment“ = velké státy), nikoli vojenský pluk; překládá se podle smyslu.

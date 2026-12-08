@@ -1,0 +1,49 @@
+id: '033'
+list: '33'
+strana: recto
+sken: 43
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Kästen ligen / vnd sollen zu jedem sechs Schützen verordnet werden / die darauff warten. Also gehört auch zu der gantzen Wagenburg allweg ein besonder Fußvolck im Läger vnnd im Zug / daß darzu verordnet vnd bescheiden sey.
+  cs: |-
+    truhlách; a ke každému [vozu] se má ustanovit šest střelců {Schützen}, kteří u něho slouží. Rovněž k celé vozové hradbě {Wagenburg} patří vždy zvláštní pěchota {Fußvolck} v ležení i na pochodu, která je k tomu ustanovena a určena.
+- typ: odstavec
+  de: |-
+    Man kan sich auch zu der Wagenburg der kleinen Stücklein oder Falkonötlin gebrauchen / die sich vberwerffen / vnd vngefährlich ein Pfund schiessen / vnd mit einem Pferd oder zweien Personen sich führen vnnd wegen lassen: der Gestalt / daß allweg zwischen 10 oder 5 Stücklin / außkröpffung oder streichen / mit 2 oder 3 Streitwägen gemacht: vnd je ein Stücklin biß in 30 schuch von dem andern gestelt / vnd mit Kettinen auffstützen / so an die Stücklin gehenckt / zu samen verhafft werden.
+  cs: |-
+    K vozové hradbě lze užít také malých dělek neboli falkonetů {Falkonötlin}, která se dají přehazovat[^1], střílejí zhruba librovou kouli a dají se vézt a pohybovat jedním koněm nebo dvěma lidmi; a to tak, že se vždy po 10 nebo 5 dělkách udělá ze 2 nebo 3 bojových vozů {Streitwägen} vysunutý zlom {außkröpffung} neboli boční obrana {streichen}; každé dělko se postaví až 30 stop {schuch} od druhého a navzájem se spojí řetězy a podpěrami, které se na dělka zavěsí.
+- typ: odstavec
+  de: |-
+    Da mann dann deren Stücklin ein hundert im Feldt hat / vnd 30 Streitwägen darzu / so kan man ein grosse weite mit eynfahen vnnd bestellen / vnnd dieselben in allen Fällen von vnd zum Feind fertig vnd vortheilig gebrauchen.
+  cs: |-
+    Má-li pak člověk v poli sto takových dělek a k tomu 30 bojových vozů, může jimi obemknout a obsadit velký prostor a užívat jich ve všech případech, při ústupu od nepřítele i při postupu proti němu, pohotově a s výhodou.
+- typ: odstavec
+  de: |-
+    Wann man dann das gantz Läger in die Wagenburg legen wil / so theilt mans vnter die Reißwägen eyn / oder stelts wo die Gefahr vnd Besorgnuß am grösten.
+  cs: |-
+    Chce-li se pak celé ležení {Läger} uložit do vozové hradby, rozdělí se [dělka] mezi cestovní vozy {Reißwägen}[^2], nebo se postaví tam, kde je nebezpečí a obava největší.
+- typ: odstavec
+  de: |-
+    Die Kettinen führt man auff den Streiwägen. Item / Kugeln vnd Munition: vnd was darzu gehört / in jhren sondern Kästen.
+  cs: |-
+    Řetězy se vezou na bojových vozech, dále koule {Kugeln} a munice {Munition} a co k tomu patří, v jejich zvláštních truhlách.
+- typ: odstavec
+  de: |-
+    Da aber der Feldherr schon im offenen Feldt sein Läger jederzeit schlagen wil / so sol er doch auff ein gewisse vnd stähte außtheilung vnd ordnung deß Lägers entschlossen seyn / vnd darnach das Läger jederzeit / so viel die gelegenheit der Landsart jmmer erleiden wil / schlagen lassen: vnd darneben die Wägen nichts desto weniger in guter Ordnung regieren vnnd führen. Dann also wirdt er desto ordentlicher vnd sicherer ziehen / vnd ligen / auch sein Volck dahin gewöhnen vnnd abrichten mögen / daß es sich desto leichter wirdt können lägern / vnnd daß schier ein jeder selbs wirdt wissen / wohin er gehört / vnnd wie er sich am Zug vnnd im Läger / Lermen vnd Feinds nöhten / bey Tag vnd Nacht / drein schicken soll.
+  cs: |-
+    Chce-li však vojevůdce {Feldherr} rozbíjet své ležení vždy v otevřeném poli, má se přesto rozhodnout pro určité a stálé rozdělení a uspořádání ležení a podle toho nechat ležení vždy rozbíjet, nakolik to jen povaha krajiny dovolí; a vedle toho má vozy nicméně řídit a vést v dobrém pořádku. Tak totiž bude táhnout i ležet tím spořádaněji a bezpečněji a bude moci svůj lid přivyknout a vycvičit k tomu, aby se mohl tím snáze utábořit a aby skoro každý sám věděl, kam patří a jak se má zachovat na pochodu i v ležení, při poplachu {Lermen} a v nouzi před nepřítelem, ve dne i v noci.
+- typ: odstavec
+  de: Der Feldtherr soll neben dem Feldtmarschalck / Zeugmeister /
+  cs: |-
+    Vojevůdce má být spolu s polním maršálkem {Feldtmarschalck}, zbrojmistrem {Zeugmeister},
+poznamky:
+- n: 1
+  text: |-
+    sich vberwerffen – smysl nejistý; nejspíše že se lehká dělka dají přehodit (přenést) přes vůz či překážku, případně otočit na podstavci.
+- n: 2
+  text: |-
+    Reißwägen – cestovní (zavazadlové) vozy, z nichž se sestavovala vlastní hradba, na rozdíl od bojových vozů (Streitwägen).

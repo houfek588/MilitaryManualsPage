@@ -1,0 +1,54 @@
+id: '034'
+list: '34'
+strana: verso
+sken: 44
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    etwan auch dem Wagenburgmeister / da man sich der Wagenburg gebraucht / selbs beim Läger schlagen seyn / vnd alle Gelegenheit vnd Notturfft wol besichtigen.
+  cs: |-
+    případně i s mistrem vozové hradby {Wagenburgmeister}, používá-li se vozová hradba {Wagenburg}, být sám přítomen zakládání ležení {Läger} a dobře si prohlédnout všechny okolnosti a potřeby.
+- typ: odstavec
+  de: |-
+    Hernach theilt der Feldtmarschalck die Quartier vnd Wachten auß / vnd der Zeugmeister bestelt sein Geschütz vnd Munition / vnd führen die Wagenmeister jeder jre Wägen für sein Quartier.
+  cs: |-
+    Potom polní maršálek {Feldtmarschalck} rozdělí kvartýry {Quartier} a stráže {Wachten}, zbrojmistr {Zeugmeister} rozestaví svá děla {Geschütz} a munici {Munition} a vozmistři {Wagenmeister} dovedou každý své vozy ke svému kvartýru.
+- typ: nadpis
+  uroven: 2
+  de: Von den Lägern.
+  cs: O leženích
+- typ: odstavec
+  de: |-
+    IM Lägerschlagen bedenckt man sicherheit vnnd bequemlicheit. Die Sicherheit / von wegen deß Feinds / daß man nit vnversehens vberfallen oder vberhöcht werden möge mit dem Geschütz / item / daß ein theil den andern entsetzen / vnd zum Lermenplatz geraumb vnd wol kommen möge: die Bequemlicheit / daß man könne Prouiant / Fütterung / Wasser / vnd Beholtzung haben: daß die Reuter wol zum Wasser mögen kommen / vnnd in die Gründ gelegt werden: die Knecht aber / in die höhe / zum Geschütz.
+  cs: |-
+    Při zakládání ležení se dbá bezpečnosti a pohodlí. Bezpečnosti kvůli nepříteli: aby nás nemohl nenadále přepadnout ani na nás z vyšších míst střílet z děl; dále aby jedna část mohla druhé přijít na pomoc a aby se všichni mohli volně a snadno dostat na poplachové shromaždiště {Lermenplatz}. Pohodlí: aby bylo možné mít proviant {Prouiant}, píci {Fütterung}, vodu a dříví; aby se jezdci {Reuter} mohli snadno dostat k vodě a byli rozloženi v nížinách, knechti {Knecht} však na výšinách, u děl.
+- typ: odstavec
+  de: |-
+    In zertheilten Lägern muß man die Wachten desto fleissiger bestellen / vnd die vnsichern ort verschantzen / vnnd mit Geschütz oder Streitwägen versehen. Sonderlich sollen die Reuter / da sie blos oder weit liegen / mit einer anzahl Schützen oder Fußvolck verwacht werden. Vnd were fast rahtsamb / daß jedes Regiment Reuter ein anzahl Schützen hette / die stets auff sie warteten / sie verwachteten / vnd neben / vnd mit jnen zu vnd von den Feinden zügen. Dann also würden sie grossen Vortheil vnd Sicherheit gehaben.
+  cs: |-
+    V rozdělených leženích je třeba tím pečlivěji ustanovovat stráže, nebezpečná místa opevnit šancemi {verschantzen} a opatřit je děly nebo bojovými vozy {Streitwägen}. Zvláště jezdci, leží-li nekrytí nebo daleko, mají být střeženi určitým počtem střelců {Schützen} nebo pěchoty {Fußvolck}. A bylo by velmi radno, aby každý pluk {Regiment} jízdy měl určitý počet střelců, kteří by mu byli stále k ruce, střežili ho a táhli vedle něho a s ním k nepříteli i od nepřítele. Tak by jezdci měli velkou výhodu a bezpečnost.
+- typ: odstavec
+  de: |-
+    Item / die grösse der Läger soll seyn nach anzahl des Volcks / die Gassen vnd Plätz geraumb vnd weit genug.
+  cs: |-
+    Dále: velikost ležení má odpovídat počtu lidu, uličky a prostranství mají být prostorné a dost široké.
+- typ: odstavec
+  de: Das Geschütz stellt man gegen dem Feind am gefährlichsten ort.
+  cs: Děla se stavějí proti nepříteli na nejnebezpečnějším místě.
+- typ: odstavec
+  de: |-
+    Der Lermenplatz ist hinderm Geschütz. Der soll so weit vnnd geraumb seyn / daß man die Hauffen zu Roß vnd Fuß in ein Ordentliche Schlachtordnung kan stellen.
+  cs: |-
+    Poplachové shromaždiště je za děly. Má být tak rozlehlé a prostorné, aby bylo možné houfy {Hauffen} jízdních i pěších postavit do řádného bitevního šiku {Schlachtordnung}.
+- typ: odstavec
+  de: |-
+    Zu nehest am Geschütz / hinder dem Lermenplatz / legt man die Regiment vnnd das Fußvolck. In mitte des Platzes hinder dem Fußvolck / hat der Kriegs vnd Feldtherr sein Quartier / mit jhrem
+  cs: |-
+    Nejblíže k dělům, za poplachovým shromaždištěm, se kladou pluky a pěchota. Uprostřed prostranství za pěchotou má svůj kvartýr válečný pán a vojevůdce {Feldtherr}[^1] se svým
+poznamky:
+- n: 1
+  text: |-
+    „der Kriegs vnd Feldtherr“ – válečný pán, případně vojevůdce, který za něho vede vojsko v poli. Přivlastňovací „mit jhrem“ (s jejich) v tisku odpovídá dvojímu podmětu.

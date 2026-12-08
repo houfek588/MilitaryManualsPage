@@ -1,0 +1,48 @@
+id: 039
+list: '39'
+strana: recto
+sken: 49
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Alle drey Hauffen / oder Züg / nemblich Vorzug / Mittelzug / vnd Nachzug / soll jeder sein besondern Obersten haben / auff welchen die andern Befelchsleut in abwesen deß Feldtherrn jhr Achtung geben. Item / wann man auffzeucht / so verordnet man erstlich ein Futterfahnen vnd Fendrich / sampt dem obersten Wagenmeister / ins Feldt. Dahin sollen sich forter alle Wägen vnd Troß versamblen / vnd ferners Bescheids gewarten.
+  cs: |-
+    Každý ze tří houfů {Hauffen} neboli vojů, totiž předvoj {Vorzug}, prostřední voj a zadní voj {Nachzug}, má mít svého zvláštního plukovníka {Obersten}, na něhož mají ostatní velitelé {Befelchsleut} v nepřítomnosti vojevůdce {Feldtherrn} hledět. Dále: když se vytahuje, vyšle se nejprve do pole pícovací korouhev[^1] s praporečníkem {Fendrich} a s nejvyšším vozmistrem {Wagenmeister}. Tam se pak mají shromáždit všechny vozy a trén {Troß} a čekat na další rozkaz.
+- typ: odstavec
+  de: |-
+    Wann aber der Hauff groß ist / so ist sehr gut / daß jedem Zug oder Hauffen sein sonderer Fahnen zugeordnet / vnd bey denselben durch die Regiments Wagenmeister alle Wägen vnd Troß / so in Vorzug / Mittelzug / vnd Nachzug gehören / sich versamblen / vnd auffgehalten werden / vnd folgends zum Futterfahnen fortrücken.
+  cs: |-
+    Je-li však vojsko velké, je velmi dobré, aby se každému voji neboli houfu přidělila zvláštní korouhev {Fahnen} a aby se u ní plukovní vozmistři postarali, že se všechny vozy a trén, které patří k předvoji, prostřednímu a zadnímu voji, shromáždí a zadrží, a potom aby postoupily k pícovací korouhvi.
+- typ: odstavec
+  de: |-
+    Wann nun die Hauffen in jhr Zugordnung gebracht / rückt der Reutter Troß mit dem Futterfahnen erstlich fort / etwas beyseits oder hinter dem Vorzug. Aber kein reisiger Knecht wirt darvnter gestattet / sonder soll preiß seyn. Hernach rücken Troß vnnd Wägen / so zum Vorzug gehören / mit jhrem Fahnen auch fort: darnach der Fahnen deß Mittelzugs: letzlich auch der Fahnen deß Nachzugs: jeder mit seim Troß vnd Wägen / vnnd auff sein Mittelhauffen / oder Nachzug / oder darvor / wie es geordnet wirt. Vnd gehet das Geschütz vnd Munition zum ersten / Item / deß Kriegs vnd Feldtherrn Wägen vnd Troß.
+  cs: |-
+    Když jsou pak houfy seřazeny do pochodového šiku {Zugordnung}, vyrazí nejprve trén jízdy {Reutter} s pícovací korouhví, poněkud stranou nebo za předvojem. Žádný jízdní pacholek {reisiger Knecht} však mezi ním nesmí být, jinak má být vydán v plen[^2]. Potom vyrazí se svou korouhví i trén a vozy, které patří k předvoji, po nich korouhev prostředního voje a nakonec i korouhev zadního voje, každá se svým trénem a vozy, a to za svým prostředním houfem nebo zadním vojem, anebo před ním, jak bude nařízeno. Napřed jdou děla {Geschütz} a munice {Munition}, dále vozy a trén válečného pána a vojevůdce.
+- typ: odstavec
+  de: |-
+    Bey den Wägen sollen die Obersten vnnd Rittmeister niemands / dann jre Wagenmeister vnd Trabanten / vnd die Hauptleut jeder zween Schützen lassen.
+  cs: |-
+    U vozů nemají plukovníci a rytmistři {Rittmeister} nechávat nikoho kromě svých vozmistrů a drabantů {Trabanten} a hejtmani {Hauptleut} každý jen dva střelce {Schützen}.
+- typ: odstavec
+  de: |-
+    Vnd ziehen die Mercatanter auch jeder bey dem Troß jhres Hauffens / darauff sie bescheyden.
+  cs: |-
+    A také markytáni táhnou každý u trénu toho houfu, k němuž jsou přikázáni.
+- typ: nadpis
+  uroven: 2
+  de: Troßordnung.
+  cs: Řád trénu
+- typ: odstavec
+  de: |-
+    VBer zu viel grossen Troß soll der Feldtherr nit gestatten / so viel jmmer möglich / sonder sich zu anfang mit den Obersten vnd Befelchsleuten einer Ordnung vergleichen: wie derselb
+  cs: |-
+    Příliš velký trén nemá vojevůdce pokud jen možno dovolovat, nýbrž se má hned na začátku s plukovníky a veliteli {Befelchsleuten} dohodnout na řádu, jak má být
+poznamky:
+- n: 1
+  text: |-
+    „Futterfahnen“ – pícovací korouhev, oddíl s korouhví, pod níž se shromažďují a pochodují vozy a trén (původně korouhev vyjíždějící pro píci).
+- n: 2
+  text: |-
+    „sonder soll preiß seyn“ – doslova „má být v plen“: jízdní pacholek, který se přimísí k trénu, smí být (i s koněm) zabaven jako kořist. Smyslem je nejspíš zabránit, aby se bojeschopní jezdci skrývali v trénu.

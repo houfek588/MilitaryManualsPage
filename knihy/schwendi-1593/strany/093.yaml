@@ -1,0 +1,34 @@
+id: 093
+list: '93'
+strana: recto
+sken: 103
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    jedes Regiment Knecht etlich derselben Mühlen verordnen / vnd sondere Wägen darzu vnderhalten. So kan ein Wagen derselben wol ein Dutzet vnd mehr führen.
+  cs: |-
+    každý pluk {Regiment} knechtů {Knecht} určit několik takových mlýnků a vydržovat k tomu zvláštní vozy. Jeden takový vůz může klidně vézt tucet i více mlýnků.
+- typ: odstavec
+  de: |-
+    Daß gebeuttet Viehe soll dem Prouiantmeister angezeigt / vnd in Vorraht erkaufft werden.
+  cs: |-
+    Ukořistěný dobytek se má ohlásit proviantmistrovi {Prouiantmeister} a odkoupit do zásoby.
+- typ: odstavec
+  de: |-
+    Wann der Kriegsherr in seinem Land / oder in der Nähe kriegt / vnd das Land Prouiant reich ist / so kan jm der oberst Prouiantmeister ein grossen Nutzen schaffen / wann er die Commiß ordentlich vnd wol anricht / vnd die Prouiant vnder den Hauffen außtheilt / entweder vmb bar Gelt / wann ordentliche Bezahlung vorhanden: oder aber in mangel derselben / auff deß Kriegsvolcks Besoldung. Dann also kompt dem Kriegsherrn das Gelt jmmerzu wider mit grossem Gewin in die Hand / oder aber er kan den Krieg desto besser erharren / vnd das Kriegsvolck guts Theils mit Prouiant bezahlen. Allein ist auff das hoch acht zu haben / daß die Prouiant im leidlichen guten Wehrt geschätzt werde / vnd daß es gute auffrechte Waar sey / deren der arm Kriegsman zu seiner Notturfft geniessen möge. Item / wann man die Prouiant nicht vberflüssig im Feld gehaben mag / vnd es auch an Zahlung mangelt / so pflegt man auff die Regiment ein außtheilung zu machen / also / daß man auff ein Person des Tags ein Pfund Fleisch / zwey oder drey Pfund Brots / ein halbe oder gantze Maß Wein / oder so viel / oder mehr Bier / außtheilt: Item / auff die Pferd ein anzahl Habern: vnd den Hauffen also damit auffhelt / damit man desto weiter mit der Prouiant zu reichen mög / vnnd das Volck sein Notturfft habe. Vnnd das ist auch sonderlich gut vnnd von nöthen / wann man keine freye Zufuhr haben mag.
+  cs: |-
+    Válčí-li válečný pán {Kriegsherr} ve své zemi nebo nablízku a je-li země bohatá na proviant {Prouiant}, může mu nejvyšší proviantmistr zjednat velký užitek, jestliže komis {Commiß} řádně a dobře zařídí a proviant rozdělí mezi vojsko, buď za hotové peníze, je-li řádné placení k dispozici, nebo, když se ho nedostává, na žold {Besoldung} válečného lidu {Kriegsvolcks}. Tak se totiž válečnému pánovi peníze stále vracejí do ruky s velkým ziskem, anebo může válku tím lépe vydržet a válečný lid z velké části platit proviantem. Jen je třeba velmi dbát na to, aby se proviant oceňoval snesitelnou a dobrou cenou a aby to bylo dobré a poctivé zboží, jež může chudý válečník požívat ke své potřebě. Dále, nelze-li mít v poli proviantu nadbytek a nedostává-li se také na placení, dělává se pro pluky příděl, totiž tak, že se na osobu denně vydává jedna libra {Pfund} masa, dvě nebo tři libry chleba, půl nebo celý máz {Maß} vína nebo stejně tolik či více piva; dále na koně určité množství ovsa; a tak se tím vojsko udržuje, aby se s proviantem vystačilo tím déle a lid měl, co potřebuje. A to je také zvláště dobré a potřebné, nelze-li mít svobodný přísun.
+- typ: odstavec
+  de: |-
+    Da man etwan ein Zug wolt fürnemmen durch der Feinde Land / vnnd die Prouiant nicht hinach bringen könde / da soll der Prouiantmeister mit abgebrandtem Haber / vnnd anderm Mehl gefaßt seyn: Item / mit Biscotten / vnnd gedörretem Fleisch / Speck / Käß / frischen Butter / vnd dergleichen: vnnd ein anzahl Seck / die man an Halß vnd die Arm hengt / in Vorraht haben / den
+  cs: |-
+    Kdyby se chtělo podniknout tažení {Zug} nepřátelskou zemí a proviant by nebylo možno dopravovat za vojskem, má být proviantmistr zásoben praženým ovsem[^1] a jinou moukou, dále suchary,[^2] sušeným masem, slaninou, sýrem, čerstvým máslem a podobně; a mít do zásoby určitý počet pytlů, které se zavěšují na krk a na paže, aby je mohl
+poznamky:
+- n: 1
+  text: |-
+    abgebrandter Haber – oves pražený (sušený v sušárně), z něhož se mlela trvanlivá mouka na kaši.
+- n: 2
+  text: Biscotten (it. biscotto) – dvakrát pečený trvanlivý chléb, suchar.

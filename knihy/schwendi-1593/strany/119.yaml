@@ -1,0 +1,50 @@
+id: '119'
+list: '119'
+strana: recto
+sken: 129
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Der Keyserlichen Maiestät vnd deß H. Reichs Reutterbestallung.
+  cs: Služební list jízdy Jeho císařského Veličenstva a Svaté říše
+- typ: odstavec
+  de: Item / von Bestellung deß Felds vnd deß ernewerten Reutterrechten.
+  cs: Dále o ustanovení pole a o obnoveném jezdeckém soudu {Reutterrechten}.[^1]
+- typ: odstavec
+  de: Item / der Teutschen Knecht Articul.
+  cs: Dále artikuly německých knechtů {Knecht}.[^2]
+- typ: odstavec
+  de: |-
+    1. ERstlich sollen die Reutter mit wolgeübten Knechten / vnnd guten Rüstungen / nemblich / wol deckenden Schürtzen / Ermelen / Röck / Kreps / Handt vnnd Hauptharnisch / deren jeder zum wenigsten mit zweyen gerechten Faust vnnd feurschlagenden Büchsen gefaßt vnnd versehen sey / auff vnser vnnd deß Reichs Erfordern / vnd Auffmanen / am bestimpten Musterplatz / welcher jnen jederzeit benennet werden soll / gegen Erlegung eines halben Monats Solds / auff das Anrittgeldt / zum fürderlichsten zu der Musterung erscheinen / auch vom Tag der Musterung an zureiten / vns vnnd dem H. Reich damit drey Monat lang / die nechsten nach einander / vnd folgends so lang Wir vnnd das H. Reich jhrer bedürffen würden / getrewlich / redlich / vnnd auffrecht zu dienen schüldig seyn.
+  cs: |-
+    1. Zaprvé jsou jezdci {Reutter} povinni na naše a Říše vyžádání a vyzvání dostavit se co nejrychleji k přehlídce {Musterung} na určené přehlídkové místo {Musterplatz}, které jim bude pokaždé oznámeno, s dobře vycvičenými pacholky a s dobrou zbrojí {Rüstungen}, totiž s dobře kryjícími šosy {Schürtzen}, rukávy, suknicemi, kyrysy, plátovými rukavicemi a přilbami {Hauptharnisch}[^3], přičemž každý z nich má být vybaven a opatřen nejméně dvěma řádnými pěstními ručnicemi s kolečkovým zámkem[^4]; a to proti složení půlměsíčního žoldu {Solds} na příjezdné {Anrittgeldt}. A počítaje ode dne přehlídky[^5] jsou povinni nám a Svaté říši s tím sloužit věrně, poctivě a upřímně tři měsíce po sobě jdoucí a potom tak dlouho, dokud jich my a Svatá říše budeme potřebovat.
+- typ: odstavec
+  de: |-
+    2. Item / vor dem Anritt soll jhnen auff jedes Pferd das Nachtgelt N. Creutzer / vnd auff ein Wagen N. Creutzer passieret werden / doch soll ein jeder sein Anritt bey seinen Pflichten den Muster Commissarien anzuzeigen / vnnd jedes Tags vier Meilen zu reiten schüldig seyn: aber den fünfften Tag mögen sie still ligen.
+  cs: |-
+    2. Dále, za cestu k přehlídce se jim má uznat noclehovné N. krejcarů {Creutzer} na každého koně {Pferd} a N. krejcarů na vůz[^6]; avšak každý je povinen svůj příjezd při svém závazku {Pflichten} ohlásit přehlídkovým komisařům {Commissarien} a ujet každý den čtyři míle {Meilen}; pátý den však smějí odpočívat.
+- typ: odstavec
+  de: |-
+    3. Damit sollen sie auff den Musterplatz reiten / vnd der Musterung allda erwarten. Im Fall aber die Musterung etliche Tag verschoben würde / sollen dieselbige Tag auff das Pferd N. Creutzer / neben dem Wagengelt weiter passiert / vnd bezahlt werden.
+  cs: |-
+    3. Tak mají dojet na přehlídkové místo a tam přehlídky vyčkat. Kdyby však byla přehlídka o několik dní odložena, má se jim za tyto dny dále uznat a zaplatit N. krejcarů na koně spolu s vozným.
+poznamky:
+- n: 1
+  text: |-
+    Bestellung deß Felds – slavnostní ustavení polního zřízení a jezdeckého soudu; řád je otištěn na [[143|str. 143]] nn.
+- n: 2
+  text: Artikulní list pro německé knechty je otištěn na [[150|str. 150]] nn.
+- n: 3
+  text: |-
+    Výčet jezdecké zbroje (Schürtzen, Ermelen, Röck, Kreps, Handt vnnd Hauptharnisch) – šosy chránící boky a stehna, plátové rukávy (paže), suknice (Röck – patrně jezdecké kabáty nebo plátové sukně; výklad nejistý), kyrys (Krebs, prsní a zádový plát), plátové rukavice a přilba.
+- n: 4
+  text: |-
+    Faust vnnd feurschlagende Büchsen – pistole (Faustbüchse, „pěstní“ ručnice) s kolečkovým zámkem, který zažehuje prach jiskrou z kousku pyritu přitlačeného k otáčejícímu se ocelovému kolečku (feuerschlagend).
+- n: 5
+  text: |-
+    vom Tag der Musterung an zureiten – „zu reiten“ je zde hornoněmecké raiten = počítat (srov. Reytung = účet, [[117|str. 117]]): služba a žold se počítají ode dne přehlídky (srov. čl. 7).
+- n: 6
+  text: |-
+    N. – výše částky není v tisku uvedena, ponechává se k doplnění v konkrétním služebním listu. Nachtgelt – denní (noclehové) peníze na cestu k přehlídce.

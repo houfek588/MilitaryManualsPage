@@ -1,0 +1,30 @@
+id: 083
+list: '83'
+strana: recto
+sken: 93
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Im Reuterrechten führet er allemahl die Klag an stat des Feldtmarschalcks / vnd in Sachen / da dem Profosen nicht zu klagen gebührt. In summa / er verricht alles / was jhm durch den Feldtmarschalck befohlen wirdt. Man helt dem Feldtmarschalck auch ein Profosen / mit seiner zu gehörd. Der verricht auch viel ding an statt des Feldtmarschalcks / auff dem Prouiandplatz. Hat die Mercatander vnder jhm / zeucht Stand vnnd Straffgeld / oder andere des Feldtmarschalcks Gerechtigkeiten eyn / schätzt die Prouiand in der Reuterläger / vnnd vergleicht sich derwegen mit den andern Profosen im Läger / vnnd thut alles ander / was jhm der Feldtmarschalck befilcht.
+  cs: |-
+    Před jezdeckým soudem {Reuterrechten} vede vždy žalobu místo polního maršálka {Feldtmarschalcks}, a také ve věcech, v nichž nepřísluší žalovat profousovi {Profosen}. Zkrátka vykonává vše, co mu polní maršálek přikáže. Polnímu maršálkovi se také přiděluje profous i s jeho příslušenstvím.[^1] Ten místo polního maršálka vykonává také mnoho věcí na proviantním tržišti. Má pod sebou markytány, vybírá stánkové a pokuty či jiné poplatky náležející polnímu maršálkovi, oceňuje proviant v jezdeckých leženích a dohaduje se o tom s ostatními profousy v ležení {Läger}; a činí vše ostatní, co mu polní maršálek přikáže.
+- typ: nadpis
+  uroven: 2
+  de: Rumormeister.
+  cs: Rumormistr {Rumormeister}
+- typ: odstavec
+  de: |-
+    DEr Feldtmarschalck macht etwan auß befelch des Feldtherrn ein Rumormeister / vnd gibt jm von allen Hauffen Reuter / die streyffen vor dem Läger zu allen orten / vnnd in den Zügen / vnnd auff den Fütterungen: vnnd sehen / wo das Kriegsvolck außlaufft / vnnd vbel Haußheltet / vnnd den Leuten schaden zu füget. Da treiben sie es in die Ordnung / vnnd wehren / vnnd straffen / vnnd bringen die Verbrecher ins Läger zu jhren Obersten. Etwan gibt man jhnen von den Regimenten Profosen oder jhre Leutenant zu / welche diejenigen / so dermassen auff dem Kistenfegen vnnd böser that ergriffen werden / stracks in die Eisen schlagen. Man braucht jhn gewönglich / wann man kein Capitan de Iusticia haltet: oder wann die vnordnung so groß / vnnd des Kriegsvolcks viel / ordnet man jhn neben dem Capitan de Iusticia / sein Befelch zu verrichten. Etwan ordnet man auch auff jedes Regiment Reuter sein sondern Rumormeister / weil der Vnordnung bey jhnen so viel ist.
+  cs: |-
+    Polní maršálek někdy z rozkazu vojevůdce {Feldtherrn} ustanoví rumormistra a dá mu ze všech oddílů jezdce {Reuter}, kteří objíždějí na všech stranách před ležením, na pochodech {Zügen} a při pícování {Fütterungen} a dívají se, kde válečný lid {Kriegsvolck} vybíhá, zle řádí a škodí lidem. Tu je zaženou zpět do šiku {Ordnung}, brání tomu, trestají a přivádějí provinilce do ležení k jejich plukovníkům {Obersten}. Někdy se jim přidělí profousové od pluků {Regimenten} nebo jejich poručíci {Leutenant}, kteří ty, kdo jsou takto přistiženi při vymetání truhel {Kistenfegen} a jiném zlém skutku, hned dají do želez. Rumormistra se obvykle užívá, když se nedrží žádný kapitán justice {Capitan de Iusticia}; nebo když je nepořádek tak velký a válečného lidu mnoho, ustanoví se vedle kapitána justice, aby vykonával svou službu. Někdy se také ke každému jezdeckému pluku ustanoví zvláštní rumormistr, protože u nich je tolik nepořádku.
+- typ: nadpis
+  uroven: 2
+  de: Oberster Zeugmeister.
+  cs: Nejvyšší zbrojmistr {Oberster Zeugmeister}
+poznamky:
+- n: 1
+  text: |-
+    mit seiner zu gehörd – i s tím, co k němu patří, tj. s jeho pacholky (Steckenknechte), katem a dalším personálem profousského úřadu.

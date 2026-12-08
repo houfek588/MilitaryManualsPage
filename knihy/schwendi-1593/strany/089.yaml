@@ -1,0 +1,39 @@
+id: 089
+list: '89'
+strana: recto
+sken: 99
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sonderlich auff den Capitan der Justicien bescheiden ist / wie oben vermeldet. Sie haben aber doch auch jhr sonder Regiment vnd Anordnung.
+  cs: |-
+    zvláště podléhá kapitánovi justice {Capitan der Justicien}, jak bylo řečeno výše. Mají však také svou zvláštní správu a uspořádání.
+- typ: odstavec
+  de: |-
+    Die sonderen Streitwägen mit Doppelhacken / die man zu der Wagenburg mit den kleinen Stücklin / so ineinander verkettet seyn / davon oben Meldung geschehen / gebraucht: gehören in die Artillerey / vnd seyn vnter deß Wagenburgmeisters Befelch. Vnd werden auch etwa im Zug / vnd wann man in der Wagenburg ligt / vnter die andern Wägen eingetheilt / nach jrer Anzahl: also / daß allweg zwischen zwentzig oder dreissig Wägen / ein oder zween solcher Streitwägen stehen / vnnd außgerücket seyn zum streychen gegen den Feinden / waher man sich jrer besorgt. Etwa stellet man auch die Falckonetlin darneben / vnnd brauchts in der Außkröpffung.
+  cs: |-
+    Zvláštní bojové vozy {Streitwägen} s dvojitými hákovnicemi {Doppelhacken}, kterých se užívá k vozové hradbě {Wagenburg} spolu s malými dělíčky navzájem sřetězenými, o nichž byla zmínka výše,[^1] patří k dělostřelectvu {Artillerey} a jsou pod velením mistra vozové hradby {Wagenburgmeisters}. A někdy se na pochodu {Zug} i když se leží ve vozové hradbě rozdělují mezi ostatní vozy podle svého počtu, tak aby vždy mezi dvaceti nebo třiceti vozy stál jeden nebo dva takové bojové vozy, vysunuté k boční palbě[^2] proti nepřátelům tam, odkud se jich obávají. Někdy se vedle nich staví také falkonetky a užívá se jich ve vysunutých zlomech {Außkröpffung}.
+- typ: odstavec
+  de: |-
+    Der Wagenburgmeister hat alle Wägen nach der Ordnung verzeichnet / vnd ist daran / daß jedes Regiments Wägen beysammen bleiben / vnnd durch jhren sondern Wagenmeister geregieret werden / welchen er auch jeder zeit jhr Ordnung gibt auß Befelch deß Feldtmarschalcks.
+  cs: |-
+    Mistr vozové hradby má všechny vozy sepsány podle pořadí a dbá na to, aby vozy každého pluku {Regiments} zůstávaly pohromadě a byly řízeny svým zvláštním vozmistrem {Wagenmeister}, jemuž také vždy z rozkazu polního maršálka {Feldtmarschalcks} dává jejich pořadí.
+- typ: odstavec
+  de: |-
+    Der oberst Wagenmeister ist dem Wagenburgmeister in allen Dingen zur Handt / helt die Wägen in der Ordnung / lest einfahren wie sichs gehört / zeigt den Wagenmeistern von den Regimenten an / wie sie jeden Tag vor vnd nach ziehen. Nimpt derwegen alle Abendt vom Feldtmarschalck Bescheidt.
+  cs: |-
+    Nejvyšší vozmistr je mistrovi vozové hradby ve všech věcech po ruce, udržuje vozy v pořadí, nechává je vjíždět, jak se patří, a oznamuje vozmistrům od pluků, jak mají každý den táhnout vpředu a vzadu. Proto si každý večer bere pokyny od polního maršálka.
+- typ: odstavec
+  de: |-
+    Die nit fort können / lest er zur Seiten außfahren / vnd wann sie hernach kommen / wider an jre Stell einrücken. Also auch die / so sich Morgens saumen. Jeder der auff ein Wagen Besoldung hat / soll der Wagenburgordnung vnterworffen seyn / vnnd wann sie der Wägen zur Fütterung bedörffen / soll es mit seim Vorwissen beschehen / vnd als bald hernach sollen sie wider einrücken. Der Wagenburgmeister zeucht mit dem Feldtmarschalck vnd Zeugmeister fort / vnnd ordnet jedem Regiment seine Wägen für sein Quartier / wann man in der Wagenburg ligt.
+  cs: |-
+    Ty, které nemohou dál, nechá vyjet stranou, a když potom dojedou, znovu zařadit na jejich místo. Stejně tak ty, kdo se ráno opozdí. Každý, kdo má žold {Besoldung} na vůz, má podléhat řádu vozové hradby, a potřebují-li vozy k pícování {Fütterung}, má se to dít s jeho vědomím a hned potom se mají zase zařadit. Mistr vozové hradby táhne napřed s polním maršálkem a zbrojmistrem {Zeugmeister} a přiděluje každému pluku jeho vozy u jeho kvartýru {Quartier}, když se leží ve vozové hradbě.
+poznamky:
+- n: 1
+  text: Viz kapitolu „Von der Wagenburg“ na [[031|str. 31]].
+- n: 2
+  text: |-
+    streychen – „bestřelovat“, tj. vést boční (křížovou) palbu podél fronty vozové hradby.

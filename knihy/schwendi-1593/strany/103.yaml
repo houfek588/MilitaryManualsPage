@@ -1,0 +1,62 @@
+id: '103'
+list: '103'
+strana: recto
+sken: 113
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vnd Willen deß Obersten / auß den Eisen / der was verwirckt / oder malefitzisch / tritt er an desselben statt / oder ist in deß Obersten Straff. Was man mit dem Troß zu thun hat / als das Läger zu säubern / Wellen zu machen / oder dergleichen / verricht der Profoß. Wer nicht erscheinet / ist gut preiß. Wann Feur auffgehet / soll der Profoß mit seinen Leuten strack zulauffen / vnnd löschen.
+  cs: |-
+    a vůle plukovníka {Obersten} ze želez někoho, kdo se něčím provinil nebo spáchal hrdelní zločin,[^1] nastupuje sám na jeho místo, anebo propadá plukovníkovu trestu. Co je třeba dělat s trénem {Troß}, jako čistit ležení {Läger}, dělat otýpky[^2] a podobně, to obstarává profous {Profoß}. Kdo se nedostaví, je vydán na milost a nemilost.[^3] Když vypukne oheň, má profous se svými lidmi ihned přiběhnout a hasit.
+- typ: nadpis
+  uroven: 2
+  de: Hauptleut vber die Knecht.
+  cs: Hejtmané nad knechty {Hauptleut}
+- typ: odstavec
+  de: |-
+    DJe Hauptleut empfahen jhr Lauffgelt vom Obersten / vnnd bringen die Knecht auff den Musterplatz. Da soll sie der Oberst anhalten / wie obgemeldt / daß sie gute Leut bringen / das Lauffgelt trewlich außtheilen / vnnd den Knechten nichts abziehen.
+  cs: |-
+    Hejtmané přijímají své běžné[^4] od plukovníka {Obersten} a přivádějí knechty {Knecht} na přehlídkové místo {Musterplatz}. Plukovník je má, jak bylo výše řečeno, přidržovat k tomu, aby přiváděli dobré lidi, běžné věrně rozdělovali a knechtům nic nesráželi.
+- typ: odstavec
+  de: |-
+    Grosser Nutz deß Kriegsherren ists / wann neben dem Lauffgelt / den Hauptleuten ein Anzahl Gelts fürgestreckt wirdt / guten ehrlichen Kriegsleuten / so sie bewerben / auff jhr Besoldung darzuleihen / damit sie desto besser von Hauß abkommen / vnd sich staffieren mögen / vnd man also dest bessere Leut bekomme. Solch Gelt wirdt vorter den Hauptleuten an jhrer Bezahlung wider abgezogen.
+  cs: |-
+    Válečnému pánovi {Kriegsherren} velmi prospívá, když se hejtmanům vedle běžného zálohou poskytne určitý obnos peněz, aby jej půjčovali dobrým a poctivým válečníkům {Kriegsleuten}, které verbují, na jejich žold {Besoldung}, aby se mohli tím snáze vypravit z domova a vystrojit se, a tak se získali tím lepší lidé. Tyto peníze se pak hejtmanům zase srazí z jejich výplaty.
+- typ: odstavec
+  de: |-
+    Die Hauptleut sollen sich nicht an einem Ort oder Landt bewerben / sonder sich an mehr Orten / vnd weit von einander außtheilen: damit sie dest mehr guter Leut bekommen mögen.
+  cs: |-
+    Hejtmané nemají verbovat na jednom místě nebo v jedné zemi, nýbrž se rozdělit na více míst a daleko od sebe, aby mohli získat tím více dobrých lidí.
+- typ: odstavec
+  de: |-
+    Die Hauptleut sollen sich jhrer Knecht trewlich annemmen / vnd alle Finantz vnd Vervortheilung meiden / bey hoher Straff.
+  cs: |-
+    Hejtmané se mají svých knechtů věrně ujímat a pod těžkým trestem se varovat veškeré finty {Finantz} a šizení.
+- typ: odstavec
+  de: |-
+    Die Hauptleut sollen gut Regiment / vnnd auff Zügen vnd Wachten / gute Ordnung halten / vermög deß Articulbrieffs.
+  cs: |-
+    Hejtmané mají udržovat dobrou kázeň a na pochodech a strážích {Wachten} dobrý pořádek podle artikulního listu {Articulbrieffs}.
+- typ: odstavec
+  de: |-
+    Sie erholen sich alles Bescheids / im Läger / vnnd sonst / von jhren Obersten.
+  cs: Všechny pokyny si v ležení i jinde vyžadují od svých plukovníků.
+- typ: odstavec
+  de: |-
+    Im Zug halten allweg einer oder zween Hauptleut auff / vnd treiben nach.
+  cs: |-
+    Na pochodu vždy jeden nebo dva hejtmané zůstávají vzadu a pobízejí opozdilce.
+poznamky:
+- n: 1
+  text: „malefitzisch“ – kdo se dopustil hrdelního zločinu (lat. maleficium).
+- n: 2
+  text: „Wellen“ – otýpky chrastí, fašiny k opevňovacím pracím.
+- n: 3
+  text: |-
+    „ist gut preiß“ – doslova „je dobrou kořistí“: kdo se k práci nedostaví, s tím smí profous naložit jako s propadlým (potrestat ho, zabavit mu věci).
+- n: 4
+  text: |-
+    „Lauffgelt“ – běžné, peníze vyplácené nově naverbovaným knechtům na cestu na přehlídkové místo; později se zúčtovávaly se žoldem.

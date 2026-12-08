@@ -1,0 +1,44 @@
+id: 099
+list: '99'
+strana: recto
+sken: 109
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    die Schlachtordnung helffen machen. Den Fahnen soll er gegen dem Feind selbs führen / vnd im Treffen nit sencken / sondern auffrecht halten. Er soll im Treffen den Reutern zusprechen / vnd mit den hindern Glidern fluchs nachdringen vnd fortbrechen. Die Ordnung / wann sie der Rittmeister macht / soll er jeder zeit vmbreiten vnd besichtigen.
+  cs: |-
+    pomáhat sestavovat bitevní šik {Schlachtordnung}. Korouhev {Fahnen} má proti nepříteli nést sám a ve srážce ji nesklánět, nýbrž držet zpříma. Ve srážce má jezdce {Reutern} povzbuzovat a se zadními řady {Glidern} rychle dorážet a prorážet vpřed. Šik, když jej rytmistr {Rittmeister} sestaví, má pokaždé objet a prohlédnout.
+- typ: nadpis
+  uroven: 2
+  de: Reuter Wachtmeister.
+  cs: Vachmistr jízdy {Wachtmeister}
+- typ: odstavec
+  de: |-
+    JEdes Regiment vnter den Reutern soll ein eigen Wachtmeister haben. Die / so nach dem Rennfahnen den Vorzug haben / vnd die ersten ins Läger kommen / die Wachen dieselbe Nacht / vnd also gehets vmb. Der Wachtmeister führt seine Reuter auff vnnd ab / im Sommer von achten biß auff vier. Alsdann wechselt er ab / biß auff zwelffen: vnd forter von zwelffen biß auff acht: oder wie es der Oberst jederzeit verordnet. Im Winter beschicht etwa die abwechslung öffter / vnd nemblich vier mal. Er holet die Lohsung / vnd vmbreit die Wachten / vnd sicht in summa zu / daß kein Mangel da sey.
+  cs: |-
+    Každý pluk {Regiment} jízdy {Reutern} má mít vlastního vachmistra. Ti, kdo mají po předvojové korouhvi {Rennfahnen} přednost na pochodu a přijdou do ležení {Läger} první, drží tu noc stráž, a tak se to střídá dokola. Vachmistr své jezdce vyvádí na stráž a odvádí z ní, v létě od osmi do čtyř. Potom je vystřídá až do dvanácti a dále od dvanácti do osmi,[^1] nebo jak kdy plukovník {Oberst} nařídí. V zimě se střídá někdy častěji, totiž čtyřikrát. Vyzvedává heslo {Lohsung}, objíždí stráže {Wachten} a vůbec dohlíží, aby nebylo v ničem nedostatku.
+- typ: nadpis
+  uroven: 2
+  de: Oberster Wachtmeister vber die Knecht.
+  cs: Nejvyšší vachmistr nad knechty {Oberster Wachtmeister}
+- typ: odstavec
+  de: |-
+    MAn verordnet auch bey grossem Hauffen ein Obersten Wachtmeister vber die Regiment Knecht. Der ist auff den Feldtherrn bescheiden / holet von jhm die Lohsung / bringts den Obersten / oder gibts den Vnterwachtmeistern / so die Wacht verrichten. Sonst ist sein Befehl vber der Fußknecht wacht / gleich wie oben vom Reuter Obersten Wachtmeister vermeldt.
+  cs: |-
+    Při velkém vojsku se také ustanovuje nejvyšší vachmistr nad pluky knechtů {Knecht}. Ten je přidělen k vojevůdci {Feldtherrn}, vyzvedává si od něj heslo a přináší je plukovníkům {Obersten}, nebo je dává podvachmistrům, kteří obstarávají stráž {Wacht}. Jinak je jeho pověření nad stráží pěchoty {Fußknecht} stejné, jak bylo výše řečeno o nejvyšším vachmistrovi jízdy.
+- typ: nadpis
+  uroven: 2
+  de: General Oberster vber die Fueßknecht.
+  cs: Nejvyšší plukovník nad pěchotou {General Oberster vber die Fueßknecht}
+- typ: odstavec
+  de: |-
+    DA viel Regiment im Feld seyn / vnd man statliche Fürsten vom Blut / oder sonst im Feld hat / die man gern mit sonderm Kriegsbefelchen versehe: Verordnet man ein General Obersten vber das Fußvolck. Sein Ampt ist / wie deß
+  cs: |-
+    Když je v poli mnoho pluků {Regiment} a když jsou v poli vznešená knížata královské krve nebo jiní, jimž by se rádo svěřilo zvláštní válečné velení, ustanovuje se nejvyšší plukovník nad pěchotou. Jeho úřad {Ampt} je jako úřad
+poznamky:
+- n: 1
+  text: |-
+    Patrně tři letní směny po osmi hodinách: od osmi večer do čtyř ráno, od čtyř do dvanácti v poledne a od dvanácti do osmi večer.

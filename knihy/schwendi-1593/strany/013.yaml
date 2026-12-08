@@ -1,0 +1,46 @@
+id: '013'
+list: '13'
+strana: recto
+sken: 23
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Gedancken darauff legen / daß er sein Volck wol vnd vortheilig bewehrt mache.
+  cs: úvahu do toho, aby svůj lid dobře a výhodně vyzbrojil.
+- typ: odstavec
+  de: |-
+    Des Viehes künden sich die Menschen nicht nützlich gebrauchen / sie schaffen dann jhme sein notturfft. Ein Krigsherr hat sich auff sein Volck nicht zuverlassen / er schaffe dann jhme / daß es sein notturfft gehaben / vnd sich vor Frost vnd Nässe / Hunger vnd Durst / zuerhalten. Darvmb der Kriegs vnd Feldtherr dißfals nicht weniger soll für sein Kriegsvolck sorgfeltig seyn / als ein guter Fuhrman vmb seine Pferde pflegt zuthun / daß sie nemblichen wol beherbergt / gefütert / versehen / vnd beschlagen werden. Dann er weyß / daß er sonst nicht fortkommen kan. Vnd solches vmb so viel desto mehr / daß die Kriegsleut sich nicht allein nach der Natur regieren / sondern der Vernunfft fähig seind / vnnd wollen noch etwas weiters / dann das Vieh / haben: nemblich / daß man sie mit trewen meyne / vnd sie mit Recht vnnd Ordnung regiere / dardurch gewint man jhre Gemüter / vnnd erhältet nicht allein den Leib vnnd die Stercke / sondern auch den Willen vnnd das Hertz.
+  cs: |-
+    Dobytka nemohou lidé užitečně využívat, pokud mu neopatří, čeho potřebuje. Válečný pán[^1] se nemůže spolehnout na svůj lid, pokud mu nezajistí, aby měl, čeho potřebuje, a mohl se uchránit před mrazem a vlhkem, hladem a žízní. Proto má válečný pán a vojevůdce {Feldtherr} v tom ohledu pečovat o svůj válečný lid {Kriegsvolck} neméně, než jak má ve zvyku pečovat dobrý vozka o své koně, totiž aby byli dobře ustájeni, nakrmeni, opatřeni a okováni. Neboť ví, že jinak se nedostane dál. A to tím spíše, že válečníci se neřídí jen přirozeností, nýbrž jsou schopni rozumu a chtějí mít ještě něco víc než dobytek: totiž aby to s nimi člověk myslel poctivě a vládl jim podle práva a řádu. Tím se získávají jejich mysli a zachovává se nejen jejich tělo a síla, ale i vůle a srdce.
+- typ: odstavec
+  de: |-
+    Ein Kriegsfürst soll vom meisten biß auff das wenigst Achtung vnnd Sorg haben / damit dem Kriegsvolck durch die Befehlsleut kein Vervortheilung / Vntrew / oder Vnrecht begegne.
+  cs: |-
+    Válečný kníže {Kriegsfürst} má od největšího až po nejmenší dbát a pečovat o to, aby se válečnému lidu ze strany velitelů {Befehlsleut} nedělo žádné ošizení,[^2] nevěrnost ani bezpráví.
+- typ: odstavec
+  de: |-
+    Straff vnd Regiment wil der Krieg haben / aber kein Grollheit oder Tyranney.
+  cs: Válka vyžaduje trest a kázeň, ale žádnou zlovůli ani tyranii.
+- typ: odstavec
+  de: |-
+    Die Kriegsgesatz vnnd Ordnung sollen mehr im Krieg Regieren vnd Straffen / dann die Obersten vnnd Befehlhaber / die einmütigkeit vnd ein gemeyner Vorsatz / vnter dem Kriegsvolck / ist nicht das wenigst mittel zum Sieg.
+  cs: |-
+    Ve válce mají vládnout a trestat spíše válečné zákony a řády než plukovníci {Obersten} a velitelé. Svornost a společný úmysl mezi válečným lidem nejsou tím nejmenším prostředkem k vítězství.
+- typ: odstavec
+  de: |-
+    Der seine Leut durch mittel der Religion / vnd durch die Predig wol layten vnd eynnemen kan / der hat im vbrigen desto leichter vnnd sicherer zu Regieren / die eynbildung des Gewissens ist ein wichtig ding / bey den Menschen: aber am Muth ist viel mehr gelegen. Das Gewissen sollen die Pfaffen eynbilden / vnnd layten: Ehr vnd Muth aber die Obersten vnd Befehlsleut.
+  cs: |-
+    Kdo dovede své lidi dobře vést a získat prostředkem náboženství a kázání, ten jim pak ve všem ostatním vládne tím snadněji a bezpečněji; vštěpování svědomí je u lidí důležitá věc, ale na odvaze záleží mnohem víc. Svědomí mají vštěpovat a řídit kněží,[^3] čest a odvahu však plukovníci a velitelé.
+poznamky:
+- n: 1
+  text: |-
+    Tisk *Krigsherr* – tisková chyba za *Kriegsherr*. Spojení *der Kriegs vnd Feldtherr* v následující větě označuje válečného pána, který sám vede vojsko v poli.
+- n: 2
+  text: |-
+    *Vervortheilung* – ošizení, zkrácení (na žoldu, proviantu apod.); míněno zřejmě běžné zneužívání, kdy velitelé zadržovali knechtům žold nebo si přivlastňovali peníze určené pro ně.
+- n: 3
+  text: |-
+    *Pfaffen* – kněží, kazatelé; v době tisku slovo ještě nemusí být hanlivé.

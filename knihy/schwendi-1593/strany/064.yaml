@@ -1,0 +1,34 @@
+id: '064'
+list: '64'
+strana: verso
+sken: 74
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Aber vor dem Sturm soll der Feldtherr außruffen lassen / der Kirchen / vnd Frawen / vnd Jungfrawen / vnd der Kinder / vnd vnwehrhafften zu verschonen: Item / die Satt nicht anzuzünden. Die Plünderung soll der Feldtherr nicht lang gestatten / sondern das Volck bald herauß fordern / vnd ein Besatzung hinein verordnen / vnnd den Platz raumen / vnd wider schliessen lassen / da er anderst den Platz zu behalten begert: Wo nicht / so schleyfft man jhn voll / oder zündet jhn darzu an. Wann man aber den Platz zu behalten begehrt / vnnd es ein Namhaffte Statt ist / so soll der Feldtherr als bald denen / so er hinein legt / Gesatz vnd Ordnung geben / damit sie friedlich vnd wol mit den Bürgern leben: Vnnd dann vnter den Bürgern das Regiment also bestellen / damit sie gegen jhrem newen Herrn ein gut Hertz vnd Willen fassen mögen / vnnd nicht auff Verrähterey / vnd das ärgst / gegen jhm gedencken.
+  cs: |-
+    Před útokem {Sturm} však má vojevůdce {Feldtherr} dát vyhlásit, aby se šetřilo kostelů, žen, panen, dětí a bezbranných, dále aby se město[^1] nezapalovalo. Plenění nemá vojevůdce dovolovat dlouho, nýbrž má lid brzy povolat ven, ustanovit do místa posádku {Besatzung}, dát místo vyklidit a znovu uzavřít, chce-li ovšem místo podržet; pokud ne, srovná se úplně se zemí nebo se k tomu ještě zapálí. Chce-li se však místo podržet a je-li to význačné město, má vojevůdce těm, které do něj položí, hned dát zákony a řád, aby žili s měšťany pokojně a dobře; a potom mezi měšťany zřídit správu tak, aby ke svému novému pánovi pojali dobré srdce a vůli a nepomýšleli proti němu na zradu a na to nejhorší.
+- typ: odstavec
+  de: |-
+    Wann aber etliche vnder jhnen so gar Verdechtig vnnd Vntrew seyn / so ist das sicherste / sie gestrafft / oder auß der Statt geschafft.
+  cs: |-
+    Jsou-li však někteří z nich velmi podezřelí a nevěrní, je nejbezpečnější je potrestat nebo vypovědět z města.
+- typ: nadpis
+  uroven: 2
+  de: Abziehen vor einer Vestung.
+  cs: Odtažení od pevnosti
+- typ: odstavec
+  de: |-
+    DA die Belägerung ohn frucht abgehet / vnnd die sach auff einem Abzug stehet / da gehört dem Feldtherrn zu / sein Vernunfft vnd Großmütigkeit zu erzeigen / vnd sein Reputation nichts dest weniger zu erhalten / den Befelchsleuten vnd dem Kriegsvolck zu zusprechen / den vergebenen Außgang / so viel möglich / zu verglimpffen: vnd sie eins bessern zu vertrösten: vnd fürzukommen / damit sie nicht etwan zerlauffen. Item / auff newe Anschläge bedacht zu seyn / vnnd den Abzug also fürzunemmen / vnd das Geschütz vnnd Munition so zeitlich fort zuschicken / daß jhm kein weiter Schimpff vnd Nachtheil begegne.
+  cs: |-
+    Když obléhání skončí bez úspěchu a věc dojde k odtažení, přísluší vojevůdci {Feldtherrn}, aby projevil svůj rozum a velkomyslnost a přesto si zachoval svou pověst; aby promluvil k velitelům {Befelchsleuten} a válečnému lidu {Kriegsvolck}, marný výsledek pokud možno omluvil, dodal jim naděje na něco lepšího a postaral se, aby se snad nerozprchli. Dále aby pomýšlel na nové záměry a odtažení provedl tak a děla {Geschütz} a munici {Munition} odeslal tak včas, aby ho nestihla žádná další potupa ani škoda.
+- typ: nadpis
+  uroven: 2
+  de: Von den Beuten in Schlachten vnd Stürmen.
+  cs: O kořisti v bitvách a při útocích
+poznamky:
+- n: 1
+  text: Tisk má tiskovou chybu *die Satt* místo *die Statt* (město).

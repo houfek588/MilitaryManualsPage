@@ -1,0 +1,43 @@
+id: '053'
+list: '53'
+strana: recto
+sken: 63
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Vneinigkeit vnd Meutterey vnter jhnen ist. Item / wann die Bezahlung mangelt / vnd wann sie in Summa nicht lenger tauren mögen / oder zum Schlagen gar zu schwach seyn.
+  cs: |-
+    je mezi nimi nesvornost a vzpoura {Meutterey}. Dále když se nedostává platu a když zkrátka nemohou déle vydržet nebo jsou k bitvě příliš slabí.
+- typ: nadpis
+  uroven: 2
+  de: Was nach erlangtem Sieg zu thun.
+  cs: Co činit po dosaženém vítězství
+- typ: odstavec
+  de: |-
+    NAch eroberter Schlacht ist der Alte Brauch gewesen / sich an die Waalstatt zu lägern / oder in der Feindt Läger: vnd den folgenden Tag durch offenen Gottsdienst / vnd gemein Gebett / Gott zu dancken / vnnd für die Erschlagenen zu bitten. Item / die namhafften Leut ehrlich bestetten zu lassen / vnnd auff der Waalstatt Gruben zu machen / vnnd Freundt vnd Feinde zu begraben. Das ist aber das meist vnd fürnembst / daß der Feldherr sich deß Siegs nicht vbernemme / sonder Gott die Ehr vnnd den Danck gebe / vnd sich aller Bescheidenheit vnd Miltigkeit verhalte: daneben sich deß Siegs wol gebrauche / vnd warnemme / wie dem Feindt weiter abzubrechen / vnd was die Zeit vnnd Gelegenheit gebe / damit dem Krieg ein End gemacht / oder ein guter Frieden vnd Vertrag erhalten werde.
+  cs: |-
+    Po vybojované bitvě bývalo starým zvykem položit se ležením na bojišti nebo v nepřátelském ležení {Läger} a příští den veřejnou bohoslužbou a společnou modlitbou poděkovat Bohu a modlit se za padlé. Dále dát vzácné osoby čestně pohřbít, na bojišti vykopat jámy a pochovat přátele i nepřátele. Nejdůležitější a nejpřednější však je, aby se vojevůdce {Feldherr} vítězstvím nedal zpychnout, nýbrž vzdal Bohu čest a díky a choval se ve všem skromně a mírně; a vedle toho aby vítězství dobře využil a hleděl, jak nepříteli dále uškodit a co čas a příležitost dávají, aby se válce učinil konec nebo aby se dosáhlo dobrého míru {Frieden} a smlouvy.
+- typ: nadpis
+  uroven: 2
+  de: Vom Brennfahnen.
+  cs: O paličském praporci
+- typ: odstavec
+  de: |-
+    DEr Feldoberst soll sein Branntmeister / vnd sein eygenen Brennfahnen haben / vnnd wann es sein Befelch ist zu brennen / so soll derselb Fahnen fliegen. Doch / daß sonst niemands Macht habe zu bremmen / dann allein er: vnd wen man sonst begreifft / der soll darvmb fürgestellt / vnd gestrafft werden.
+  cs: |-
+    Polní hejtman {Feldoberst} má mít svého výpalného mistra {Branntmeister} a svůj vlastní paličský praporec {Brennfahnen}; a když je jeho rozkazem pálit, má ten praporec vlát. Nikdo jiný než on však nemá mít moc pálit[^1]; a koho by při tom jinak přistihli, ten má být za to postaven [před soud] a potrestán.
+- typ: nadpis
+  uroven: 2
+  de: Von den Belägerungen der Stätt vnd Vestungen.
+  cs: O obléhání měst a pevností {Vestungen}
+- typ: odstavec
+  de: |-
+    DEr Kriegsherr vnnd Feldtoberst soll sich wol bedencken / vnd zeittig berahtschlagen / daß er sich in kein vnnotwendige / langwirige / vnnd mißliche Belägerung begebe.
+  cs: |-
+    Válečný pán {Kriegsherr} a polní hejtman mají dobře uvážit a včas se poradit, aby se nepouštěli do žádného zbytečného, zdlouhavého a nejistého obléhání.
+poznamky:
+- n: 1
+  text: Tisk má „zu bremmen“, zjevná tisková chyba místo „zu brennen“ (pálit).
