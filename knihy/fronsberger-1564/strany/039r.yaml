@@ -24,7 +24,7 @@ bloky:
   de: |-
     Wa etwann Fürsten/Herrn/oder andere Potentaten in eim Feldtzug weren/so pflegt man jhnen etwann ein Heerbaucker zuhalten/deß befelch ist wie des Trommeters/wartet stätigs auff sein öbersten Herren/sein besoldung wird gestellt zum N. Herren.
   cs: |-
-    Jsou-li v tažení {Feldtzug} knížata, páni nebo jiní mocnáři, bývá zvykem vydržovat jim kotláře {Heerbaucker}[^3]. Jeho povinnost je jako povinnost trubače: stále je k službám svému nejvyššímu pánovi. Jeho žold se ponechává na [uvážení] pána N.
+    Jsou-li v tažení {Feldtzug} knížata, páni nebo jiní mocnáři, bývá zvykem vydržovat jim kotláře {Heerbaucker}. Jeho povinnost je jako povinnost trubače: stále je k službám svému nejvyššímu pánovi. Jeho žold se ponechává na [uvážení] pána N.
 - typ: nadpis
   uroven: 2
   de: Ein bestallung der Reysigen/die mag gemindert oder gemehret werden.
@@ -38,12 +38,12 @@ bloky:
   de: |-
     Zum anderen/soll ein jhedes in der Musterung gůt gemacht pferd Monatlich mit zwölff gülden/den gülden zu sechtzig kreutzern gerechnet/versoldet werden.
   cs: |-
-    Za druhé: každý kůň uznaný při přehlídce {Musterung} za dobrý[^4] má být žoldován měsíčně dvanácti zlatými, zlatý počítaje po šedesáti krejcarech {kreutzern}.
+    Za druhé: každý kůň uznaný při přehlídce {Musterung} za dobrý[^3] má být žoldován měsíčně dvanácti zlatými, zlatý počítaje po šedesáti krejcarech {kreutzern}.
 - typ: odstavec
   de: |-
     Zum dritten jn auff zwölff gerüste pferd ein Troßpferd gerechnet/vnd demselben Monatlich sechs gülden bezalt werden.
   cs: |-
-    Za třetí: má se jim[^5] na dvanáct vyzbrojených koní počítat jeden trénní kůň {Troßpferd} a za něj se má měsíčně platit šest zlatých.
+    Za třetí: má se jim[^4] na dvanáct zbrojných koní počítat jeden trénní kůň {Troßpferd} a za něj se má měsíčně platit šest zlatých.
 - typ: odstavec
   de: |-
     Zum vierdten/soll auff zwölff pferd ein wol gerüster vnnd in der Musterung gůt gemachter Wagen Monatlich mit vier vnd zwentzig gülden erhalten werden.
@@ -51,14 +51,14 @@ bloky:
     Za čtvrté: na dvanáct koní má být vydržován jeden dobře vystrojený a při přehlídce uznaný vůz, a to měsíčně čtyřiadvaceti zlatými.
 - typ: odstavec
   de: |-
-    Zum fünfften/sollen die reysigen kräncke pferd/so sich der eins oder mehr in der gemusterten anzal zůtrügen/wie die gesunden gůt gemachte pferd monatlich versoldet/dergleichen die gefangne/soferr sie in des Kriegßherrn dienst nidergeworffen/vnterhalten vnd besöldt/auch bezalt werden.
+    Zum fünfften/sollen die reysigen krancke pferd/so sich der eins oder mehr in der gemusterten anzal zůtrügen/wie die gesunden gůt gemachte pferd monatlich versoldet/dergleichen die gefangne/soferr sie in des Kriegßherrn dienst nidergeworffen/vnterhalten vnd besöldt/auch bezalt werden.
   cs: |-
     Za páté: nemocní jezdečtí koně, přihodí-li se jich v přehlédnutém počtu jeden nebo více, mají být žoldováni měsíčně jako zdraví uznaní koně; stejně tak mají být vydržováni, žoldováni a placeni zajatci, pokud byli zajati ve službě válečného pána {Kriegßherrn}.
 - typ: odstavec
   de: |-
     Zum sechsten/sollen die Reysigen/von jren häußlichen wonungen auß/biß zur Musterung auff ein jedes gerüst pferd/das in der Musterung zůgelassen wird/tag vnd nacht sechs batzen/dergleichen auff jeden dermassen gerüsten wagen zwölff batzen gegeben werden/damit sie allweg vier tag ziehen/vnd den fünfften still ligen/vnnd keynen tag vber vier meil wegs zureitten schuldig sein sollen.
   cs: |-
-    Za šesté: jezdcům se má od jejich domovů až k přehlídce dávat na každého vyzbrojeného koně, který je při přehlídce připuštěn, na den a noc šest bacenů {batzen} a stejně tak na každý takto vystrojený vůz dvanáct bacenů; přitom mají vždy čtyři dny jet a pátý den odpočívat a nemají být povinni ujet za den víc než čtyři míle {meil} cesty[^6].
+    Za šesté: jezdcům se má od jejich domovů až k přehlídce dávat na každého zbrojného koně {gerüst pferd}, který je při přehlídce připuštěn, na den a noc šest bacenů {batzen} a stejně tak na každý takto vystrojený vůz dvanáct bacenů; přitom mají vždy čtyři dny jet a pátý den odpočívat a nemají být povinni ujet za den víc než čtyři míle {meil} cesty[^5].
 - typ: odstavec
   de: |-
     Zum sibenden/so bald die Reutter auff den Musterplatz ankommen vnd gemustert/soll jnen sampt dem anreyt gelt/ein gantzer Monat sold hinauß gegeben/vnd sie
@@ -73,13 +73,10 @@ poznamky:
     Tj. trubač nemá vlastní vůz, ale sdílí jeden cestovní vůz s dalšími deseti koňmi (jezdci) švadrony; jezdecké vozy se přidělovaly podle počtu koní (srov. níže jeden vůz na dvanáct koní).
 - n: 3
   text: |-
-    Heerpauker – hráč na kotle (velké jezdecké bubny), dobově „kotlář“; kotle a trubky byly odznakem vysoké šlechty a knížat.
+    „gůt gemacht“ – při přehlídce schválený, uznaný za způsobilého (přehlídkový komisař koně i výzbroj prohlédl a „udělal dobrým“); jen takový kůň se počítal do žoldu.
 - n: 4
   text: |-
-    „gůt gemacht“ – při přehlídce schválený, uznaný za způsobilého (přehlídkový komisař koně i výzbroj prohlédl a „udělal dobrým“); jen takový kůň se počítal do žoldu.
+    V tisku „Zum dritten jn auff zwölff …“ – „jn“ = „jnen“ (jim); chybí sloveso („soll … gerechnet werden“), doplněno podle smyslu. Méně pravděpodobně je „jn“ tisková chyba za „ist“.
 - n: 5
   text: |-
-    V tisku „Zum dritten jn auff zwölff …“ – „jn“ = „jnen“ (jim); chybí sloveso („soll … gerechnet werden“), doplněno podle smyslu. Méně pravděpodobně je „jn“ tisková chyba za „ist“.
-- n: 6
-  text: |-
-    Německá míle (Meile) měřila asi 7–7,5 km; denní pochod tedy nejvýše asi 30 km.
+    Čtyři německé míle odpovídají asi 30 km denního pochodu.

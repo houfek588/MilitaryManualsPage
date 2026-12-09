@@ -10,18 +10,18 @@ bloky:
   de: |-
     Empter so vnter keyn Regiment/allein vnter den General Obersten gehörig.
   cs: |-
-    Úřady, které nepatří pod žádný pluk {Regiment}, nýbrž jen pod nejvyššího polního hejtmana {General Obersten}
+    Úřady {Empter}, které nepatří pod žádný pluk {Regiment}, nýbrž jen pod nejvyššího polního hejtmana {General Obersten}
 - typ: nadpis
   uroven: 3
   de: |-
     Verzeychnuß vnd meldung aller ämpter so in ein gewaltigen Heerzug gehören/Erstlich der General Oberst.
   cs: |-
-    Soupis a výčet všech úřadů, které patří k velkému válečnému tažení. Nejprve nejvyšší polní hejtman
+    Soupis a výčet všech úřadů, které patří k velkému válečnému tažení {Heerzug}. Nejprve nejvyšší polní hejtman
 - typ: odstavec
   de: |-
     VNter diesen gemelten Obersten gehören alle Regiment zu Pferd vnnd Fůß/auch die Arckelley/vnd waß ein gantzer Feldzug erfordert.
   cs: |-
-    Pod tohoto jmenovaného nejvyššího [hejtmana] patří všechny pluky na koních i pěšky, také dělostřelectvo {Arckelley} a vše, co vyžaduje celé tažení {Feldzug}.
+    Pod tohoto jmenovaného nejvyššího [hejtmana] patří všechny pluky jízdní i pěší, také dělostřelectvo {Arckelley} a vše, čeho je třeba k celému tažení {Feldzug}.
 - typ: nadpis
   uroven: 3
   de: Item des General Obersten.
@@ -68,15 +68,15 @@ bloky:
   cs:
   - polní maršálek {Feldtmarschalck}
   - jeho poručík
-  - hejtmani neboli rytmistři {Rittmeyster} veškeré jízdy
+  - hejtmani {Hauptleut} neboli rytmistři {Rittmeyster} veškeré jízdy
   - jejich poručíci
   - kvartýrmistr {Quartiermeyster} jízdy
   - vachmistr {Wachtmeyster} jízdy
-  - profous {Profoß} jízdy a rytířstva
+  - profous {Profoß} jízdy a rytířstva {Ritterschafft}
 - typ: nadpis
   uroven: 3
   de: Empter vnter ein jedes Geschwader Reuter.
-  cs: Úřady u každého jízdního oddílu {Geschwader}
+  cs: Úřady u každé švadrony {Geschwader} jezdců
 - typ: seznam
   de:
   - Ein Hauptmann oder Rittmeyster.
@@ -85,4 +85,4 @@ bloky:
   cs:
   - hejtman neboli rytmistr
   - jeho poručík
-  - praporečník {Fänderich}
+  - korouhevník {Fänderich}

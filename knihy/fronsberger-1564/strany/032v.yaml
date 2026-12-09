@@ -29,7 +29,7 @@ bloky:
   - 'Darnach den Wagen mit den Zündtstricken.'
   - 'Darnach die Kugelwägen zum grossen geschütz.'
   cs:
-  - 'Potom vůz s rumpály, páčidly, kladivy, palicemi, kleštěmi a podobnými věcmi, jichž se užívá u kladkostrojů {zügen}[^1] ke zdvihání.'
+  - 'Potom vůz s rumpály, páčidly, kladivy, palicemi, kleštěmi {Zangen} a podobnými věcmi, jichž se užívá ke zdvihání kladkostroji[^1].'
   - 'Dále potom všechny čtvrtkartouny {Quarthanen}.'
   - 'Potom všechny zpěvačky {Singerin}.'
   - 'Dále ke každé zpěvačce její lafetu {gefeß}.'
@@ -44,19 +44,21 @@ bloky:
   - 'Potom velké blázny neboli moždíře.'
   - 'Dále potom vůz s podpěrnými trámy, špalky a podložkami.'
   - 'Potom vůz s kovárnou a s tím, co k ní patří.'
-  - 'Potom vůz s vytěráky {Wischern}, pěchy {Ansetzkolben} a také s nabíjecími lžícemi k velkým dělům {geschütz}.'
-  - 'Potom vůz s tesařským a kolářským nářadím a vůz s kovářským nářadím.'
+  - 'Potom vůz s vytěráky {Wischern}, nabijáky {Ansetzkolben} a také s nabíjecími lopatkami[^3] k těžkým dělům {grossen geschütz}.'
+  - 'Potom vůz s tesařským a kolářským nářadím {zeug} a kovářský zbrojní vůz {zeugwagen}.'
   - 'Potom vůz s provazy k ojnicím, hřeby k ojnicím a sochory, které se strkají do kol, když se jede z kopce.'
   - 'Dále potom vozy s prachem {Puluer}, potom vozy s koulemi k polním dělům {Feldtgeschütz}.'
   - 'Potom vůz s doutnáky {Zündtstricken}.'
-  - 'Potom vozy s koulemi k velkým dělům.'
+  - 'Potom vozy s koulemi k těžkým dělům.'
 - typ: odstavec
   de: |-
     Vnd allwegen die kleynsten Kuglen sollen vor den grossen geführt werden/zugleich wie das geschütz geführt wird.
   cs: |-
-    A vždy se mají nejmenší koule {Kuglen} vézt před velkými, stejně jako se vezou děla.
+    A nejmenší koule {Kuglen} se mají vždy vézt před velkými, stejně jako se vezou děla {geschütz}.
 poznamky:
 - n: 1
-  text: züge – zde kladkostroje (Flaschenzüge), jimiž se těžké hlavně zvedaly z vozů a do lafet.
+  text: „so man zu den zügen gebraucht/auffzurichten“ – „züge“ zde patrně kladkostroje (Flaschenzüge), jimiž se těžké hlavně zvedaly z vozů a do lafet; méně pravděpodobné je čtení „spřežení“.
 - n: 2
   text: Narr („blázen“) – dobová přezdívka moždíře; tisk ji klade na roveň „Böler“.
+- n: 3
+  text: „beyd Schauflen“ – doslova „obojí lopatky“; snad nabíjecí lopatky pro velké i menší kusy (srov. 015v „Ladschaufflen … zu kleynem vnd grossen Geschütz“).

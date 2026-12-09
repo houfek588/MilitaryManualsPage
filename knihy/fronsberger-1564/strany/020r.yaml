@@ -9,7 +9,7 @@ bloky:
   de: |-
     Item ein Wagen mit hüffeisen/vnd zu dem ein gebreuchliche anzal hüffnägel den Rossen/der Arckelley zu gůt.
   cs: |-
-    Dále jeden vůz s podkovami a k tomu obvyklý počet podkovářských hřebíků pro koně dělostřelectva {Arckelley}.
+    Dále jeden vůz s podkovami a k tomu obvyklý počet podkovářských hřebíků pro koně {Rossen} dělostřelectva {Arckelley}.
 - typ: odstavec
   de: Item ein Wagen mit Binder/Wagner/Zimmergezeug.
   cs: Dále jeden vůz s bednářským, kolářským a tesařským nářadím.
@@ -20,7 +20,7 @@ bloky:
     Dále jeden vůz s provazy k ojnicím[^1], postraňky a jinými provazy, které patří do pole.
 - typ: odstavec
   de: Item ein Wagen mit beschlagen Lannstangen vnd Zilscheyter.
-  cs: Dále jeden vůz s okovanými ojnicovými tyčemi a vahadly {Zilscheyter}[^2].
+  cs: Dále jeden vůz s okovanými ojnicovými tyčemi a vahadly {Zilscheyter}.
 - typ: odstavec
   de: |-
     Item ein Wagen mit Stahel vnnd allerley eisen zu allerley notturfft zuuerschmiden.
@@ -30,7 +30,7 @@ bloky:
   de: |-
     Item ein Wagen mit allerley Zimmerhöltzern/groß vnnd kleyn zu Setzbäwmen/gestroben/rester vnd anderer notturfft.
   cs: |-
-    Dále jeden vůz se všelijakým tesařským dřívím, velkým i malým, na podpěrné trámy, vzpěry, krokve[^3] a jiné potřeby.
+    Dále jeden vůz se všelijakým tesařským dřívím, velkým i malým, na podpěrné trámy, vzpěry, krokve[^2] a jiné potřeby.
 - typ: odstavec
   de: |-
     Item ein Wagen mit runden stangen/zu zeltbäwmen/Leyttern/sprossen/vnd Zellt nägeln.
@@ -48,12 +48,12 @@ bloky:
   de: |-
     Item ein Wagen mit vnaußgemachten Lannenbäwmen/Langwinden vnnd Deichsseln/wo man mit Deichssel wägen ferth.
   cs: |-
-    Dále jeden vůz s nedohotovenými ojnicemi, lanšvity[^4] a ojemi, jezdí-li se s vozy s ojí.
+    Dále jeden vůz s nedohotovenými ojnicemi, lanšvity[^3] a ojemi, jezdí-li se s vozy s ojí.
 - typ: odstavec
   de: |-
     Item es sollen mitgefürt werden zu jedem geschlecht der Büchsen zwey ledig Reder/deßgleichen etliche Pratzen Reder die vornen vnter den gefessen gehent/damit wo etwann ein Rad brech oder zerschossen würde/oder sonst abgieng/daß man von stundan ein anders habe/darzu ist gůt daß man etliche gemeyne wägen Reder zur fürsorg auch mit füre.
   cs: |-
-    Dále se má k každému druhu děl {Büchsen} vézt s sebou po dvou volných kolech a rovněž několik kol k předkům[^5], která jdou vpředu pod lafetami {gefessen}, aby se hned mělo jiné kolo, kdyby se nějaké zlomilo, bylo prostřeleno nebo jinak vyřazeno. K tomu je dobré vézt s sebou pro jistotu také několik obyčejných kol od vozů.
+    Dále se má k každému druhu děl {Büchsen} vézt s sebou po dvou volných kolech a rovněž několik kol k předkům[^4], která jdou vpředu pod lafetami {gefessen}, aby se hned mělo jiné kolo, kdyby se nějaké zlomilo, bylo prostřeleno nebo jinak vyřazeno. K tomu je dobré vézt s sebou pro jistotu také několik obyčejných kol od vozů.
 - typ: odstavec
   de: |-
     Item es sollen auch mit gefürt werden etliche halbe gefeß/die man zur notturfft haben vnd brauchen möge.
@@ -68,7 +68,7 @@ bloky:
   de: |-
     Item etlich Wägen mit Landsknecht spiessen/die sollen halb geschifft/vnd halb vngeschifft sein.
   cs: |-
-    Dále několik vozů s lancknechtskými píkami {Landsknecht spiessen}; ty mají být z poloviny osazena na ratištích a z poloviny bez ratišť.
+    Dále několik vozů s lancknechtskými píkami {Landsknecht spiessen}; ty mají být zpola osazené na ratištích a zpola bez ratišť.
 - typ: odstavec
   de: |-
     Item man soll mitfüren ein anzal Spießeisen vnnd Nägel/damit man sie anschlecht/damit wo etwann ein knecht vmb ein eisen oder stange kompt/daß man jhm wider helffen möge.
@@ -78,10 +78,8 @@ poznamky:
 - n: 1
   text: Lanne – ojnice (svory), dvojice tyčí, mezi něž se zapřahá kůň; srov. pozn. na 19v.
 - n: 2
-  text: Zielscheit = Ortscheit (orčík) – vahadlo, k němuž se připínají postraňky.
-- n: 3
   text: Setzbaum – podpěrný trám; gestroben – patrně vzpěry (Strebe); rester – patrně krokve (Rafen); čtení i výklad nejisté.
-- n: 4
+- n: 3
   text: Langwied – lanšvit, podélné dřevo spojující přední a zadní nápravu vozu.
-- n: 5
+- n: 4
   text: Protzräder – kola předku (dvoukolového podvozku), na nějž se při jízdě zavěšuje zadní konec lafety.

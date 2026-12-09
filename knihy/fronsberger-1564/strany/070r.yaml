@@ -7,14 +7,14 @@ overeno_clovekem: false
 bloky:
 - typ: nadpis
   uroven: 2
-  de: Die Gerichtsordnung vnter den Landsknechten zufüren vnd zuhalten.
+  de: Die Gerichtsordnung vnter den Landsknechten zufůren vnd zuhalten.
   cs: |-
     Soudní řád {Gerichtsordnung}, jak jej mezi lancknechty {Landsknechten} zavádět a zachovávat
 - typ: odstavec
   de: |-
     ANfencklich wa ein Herr ein Regiment auffrichten wil/so soll der Oberst Feldhauptmann nach einem verstendigen Kriegßmann trachten/der geschickt vnnd Kriegßrechts erfaren sey/denselbigen mag er zu einem Schultheyssen machen/vnd jhm den stab vberlifern/jn Eydspflicht ermanen/vnd einbinden/daß er denselbigen stab wöll füren/dem armen als dem reichen/niemants zu lieb noch zu leyd/sonder nach dem Göttlichen Rechten ein vrtheyl sprechen.
   cs: |-
-    Předně: když chce pán zřídit pluk {Regiment}, má se nejvyšší polní hejtman {Oberst Feldhauptmann} poohlédnout po rozumném válečníkovi, který je schopný a zkušený ve válečném právu. Toho může učinit rychtářem {Schultheyssen}, předat mu hůl {stab}[^1], napomenout ho k přísežné povinnosti a zavázat ho, aby tu hůl vedl chudému jako bohatému, nikomu k lásce ani ke škodě, a vynášel rozsudek podle Božího práva.
+    Předně: když chce pán zřídit pluk {Regiment}, má se nejvyšší polní hejtman {Oberst Feldhauptmann} poohlédnout po rozumném válečníkovi, který je schopný a zkušený ve válečném právu. Toho může učinit rychtářem {Schultheyssen}, předat mu hůl {stab}, napomenout ho k přísežné povinnosti {Eydspflicht} a zavázat ho, aby tu hůl vedl chudému jako bohatému, nikomu k libosti ani k újmě, a vynášel rozsudek podle Božího práva.
 - typ: odstavec
   de: |-
     Zum andern/soll der Schultheyß vmb zwölff geschickte Männer sehen vnnd trachten/dieselbigen sollen darauff bestelt werden/vnd wachtfrey sein/vnd hat jnen zu gebieten vnd zubefehlen was billich ist.
@@ -24,7 +24,7 @@ bloky:
   de: |-
     Zum dritten/soll der Schultheyß sampt den Zwölffern dem Obersten ein Eyd thůn/zu Gott vnd dem heyligen Euangelio/daß sie wöllen vrtheylen vnd Recht sprechen/dem armen als dem reichen/dem reichen als dem armen/hierin nicht gedencken feindschafft/geuätterschafft/weder gunst/gab/neid noch haß/sondern sie sollen sein trewlich vnd vngefährlich in allen sachen/als weit jr verstand reychet vnd außweiset/das sie wölten das Gott der Allmechtig am jüngsten Gericht vber jhr arme seel richten soll/mit seinen heyligen zwölff botten.
   cs: |-
-    Za třetí: rychtář spolu s dvanácti [přísedícími] {Zwölffern} má přísahat plukovníkovi {Obersten} při Bohu a svatém evangeliu, že chtějí soudit a nalézat právo chudému jako bohatému a bohatému jako chudému, a nehledět přitom na nepřátelství, kmotrovství, přízeň, dary, závist ani nenávist, nýbrž ve všech věcech jednat věrně a bez zlé lsti, kam až jejich rozum sahá a ukazuje, tak jak by chtěli, aby všemohoucí Bůh se svými svatými dvanácti apoštoly soudil jejich ubohou duši na posledním soudu.
+    Za třetí: rychtář spolu s dvanácti [přísedícími] {Zwölffern} má přísahat nejvyššímu [polnímu hejtmanovi] {Obersten}[^1] při Bohu a svatém evangeliu, že chtějí soudit a nalézat právo chudému jako bohatému a bohatému jako chudému, a nehledět přitom na nepřátelství, kmotrovství, přízeň, dary, závist ani nenávist, nýbrž ve všech věcech jednat věrně a bez zlé lsti, kam až jejich rozum sahá a ukazuje, tak jak by chtěli, aby všemohoucí Bůh se svými svatými dvanácti apoštoly soudil jejich ubohou duši na posledním soudu.
 - typ: odstavec
   de: |-
     Zum vierdten/ist der Gerichtschreiber schuldig mitzuschwören ein eyd/wie obgemelt/daß er vmb sein gebürlicheyt im Rechten/vnd ausserhalb deß Rechten schreiben wöll/nicht zuuil noch zuwenig/sonder was in Recht sey fürbracht. Es soll auch der Gerichtsweybel mit schwören/daß er vmb sein gebürlicheyt fürbieten/zu rechter zeit vnd weil/trewlich vnd vngefährlich/darmit keyner vor dem Rechten in versaumnuß komme.
@@ -35,7 +35,7 @@ bloky:
   de: |-
     Folgen hernach die Gerichtsleuth/so dem Schultheyssen schuldig seind zuthůn nach billichkeyt/etc.
   cs: |-
-    Následuje, co jsou soudní přísedící {Gerichtsleuth} povinni rychtáři činit podle náležitosti atd.
+    Následuje, co jsou soudní přísedící {Gerichtsleuth} povinni rychtáři činit, jak je náležité atd.
 - typ: odstavec
   de: |-
     ZVM ersten sollen die Richter/mit sampt dem Schultheyssen ein Eydt thůn zu Gott vnd seinem heyligen Euangelio/alles was sie richten vnd vrtheylen zuverschweigen biß in jr gruben.
@@ -54,7 +54,7 @@ bloky:
 poznamky:
 - n: 1
   text: |-
-    Hůl (Stab) – odznak soudní moci; rychtář ji při soudu drží a hůl se „vede“ či „láme“ (nad odsouzeným). Předáním hole se rychtář uvádí do úřadu.
+    „dem Obersten“ – nejspíš týž nejvyšší polní hejtman {Oberst Feldhauptmann}, který podle prvního článku rychtáře ustanovuje; může jít i o plukovníka pluku.
 - n: 2
   text: |-
-    „vmb sein gebürlicheyt“ – za svůj náležitý poplatek (Gebühr), tj. písař a soudní šikovatel brali od stran za úkony stanovený plat.
+    „vmb sein gebürlicheyt“ – za svůj náležitý poplatek (Gebühr): písař a soudní šikovatel brali od stran za úkony stanovený plat (sazby viz [[070v|l. LXX v]]).

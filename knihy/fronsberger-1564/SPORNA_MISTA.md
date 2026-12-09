@@ -1,370 +1,356 @@
 # Sporná místa k rozhodnutí – Fronsperger 1564
 
-Souhrn sekcí „Sporná místa“ ze zpráv kontrolorů a překladatelů (zdroje/kontrola/). U každého místa je strana, citace originálu a zvolené řešení; v textu edice je obvykle i poznámka překladatele. Až rozhodneš, stačí upravit příslušný soubor strany v strany/<id>.yaml.
+Stav po **2. kole revize** (13 dávek `zdroje/kontrola/revize2-R01.md` … `revize2-R13.md`, závazné zadání
+`zdroje/ZADANI_REVIZE_2.md`). V tomto kole byl `de` znovu porovnán se skenem BSB (bsb00045899) řádek po řádku, překlad
+zkontrolován věta po větě a doplněny odkazy do současného glosáře. Revizoři prošli i sporná místa z 1. kola:
+co šlo rozhodnout, je rozhodnuto (oddíly „Rozhodnutá stará sporná místa“ ve zprávách), zbytek je přenesen sem.
+Přehled z 1. kola je archivován v `zdroje/kontrola/SPORNA_MISTA-kolo1.md`. Všechny strany mají
+`overeno_clovekem: false`.
 
-## 010v-041v
+## Rozhodnutí 2. kola přijatá výchozím způsobem (lze změnit)
 
-1. **017r** falkonet: *„fünffhundert schütz thůt sibenzehenthalben Centner bley/Tausent schütz dreytzehen Centner“* – podle
-   poměru (1½ centu na 100 ran) má být 7½ a 15 centů. Přeloženo podle tisku („šestnáct a půl“, „třináct“) + pozn.
-2. **017r** *„hundert schützen/vnd jedem hundert schütz fünff vnd zwentzig Centner Bley“* – správně 5 centů (25 centů je pro 500
-   střelců); v tisku zřejmě vypadl řádek. Ponecháno + pozn.
-3. **014v** *„zu den Bölern mit seinen Kuglen“* – čteno jako tisk. chyba za *steinen* („kamennými“); v `de` ponecháno *seinen*.
-4. **013r** *„man machts oder scheussets auch etwann von einem stück“* – přeloženo „dělá nebo odlévá“ (*geussets*).
-5. **015r** *„eysener vnd gegoßner schlege zu den Fewrwercken“* – „schránky (granáty)“; alternativa „palice/formy“. *Schäfflein* –
-   „oštěpy“ nejisté; *Feldtbärn* = žlaby (jesle) – alternativa nosítka.
-6. **015v** *„zimmerholtz/laden/lunden/latten“* – „lunden“ nevyloženo (fošny? Lünsen?).
-7. **012r** *„Choren“* – v tisku zřetelně C; přeloženo „oddělení“; možné čtení *Thoren* (brány).
-8. **011r** *„mit einander heben vnd legen“* – „spolu všechno nést“ + pozn. (možná i vytahování z ležení a táboření).
-9. **010v** *„wie eins ohne das ander sein kan“* – logicky spíš „nemůže“; přeloženo neutrálně „nakolik může jeden být bez druhého“.
-10. **Foliace**: tisk má na skenu 39 (soubor 016r) číslo XVII místo XVI; `list` v datech ponechán XVI.
-11. **Nadpisy knih** (034r, 040r): „Das Dritt/Vierdt Bůch.“ + podtitul sloučeny do jednoho nadpisu 1 (stejně jako 017v). Rozhodnout,
-    zda podtitul nedávat jako samostatný nadpis.
-12. **Chybějící dřevořezy**: doplněny bloky `drevorez-75.jpg` (034r) a `drevorez-85.jpg` (040r) – soubory je třeba vyříznout ze skenů.
-13. **035r** je nepřeložená (`chybi_preklad`); CS na 034v končí „…má spolu s jinými“ – překladatel 035r musí navázat
-    („schopnými, zkušenými a cvičenými muži, které si k tomu předem vybral, sestavit šik…“).
+- **Tiskové chyby** zůstávají v `de` podle tisku (např. *vud*, *anch*, *Hauptmaun*, *abgeschosseu*) a překlad jde podle
+  smyslu, u věcně důležitých s poznámkou. Tiché opravy z 1. kola byly vráceny podle tisku.
+- **Kroužek nad u** (*zů*, *gůt*, *můß*) je v `de` přesně podle tisku, oběma směry: v 1. kole někde chyběl,
+  jinde přebýval.
+- **Der Oberst** bez přívlastku: podle kontextu buď „nejvyšší [polní hejtman]“ (vrchní velitel), nebo „plukovník“ (velitel
+  pluku); v nejistých místech poznámka. Odkaz `{Oberster}` vede na heslo plukovník (poznámka hesla dosud tvrdí „vždy
+  plukovník“, viz návrhy).
+- **Jízda:** Fähnlein = korouhev, Fähnrich = korouhevník (u pěchoty praporec / praporečník) podle PRAVIDLA_PREKLADU.md.
+  Profos der Reutter = profous jízdy.
+- **Schiltwacht = hlídka** v celé knize podle glosáře (dříve místy „stálá stráž“). *Item* = „Dále“ bez dvojtečky.
+  *Key. May.* = Veličenstvo (ne „Majestát“).
+- **Bollwerck:** v textu „bašta“ i „bolverk“. Kde tisk staví vedle sebe *Pasteyen vnd Bollwerck* (097v, 098r), stojí
+  „bašty a bolverky“. Glosář má heslo bašta a tvar „bolverk“ v něm hledá. Rozhodnout, zda sjednotit na bašta všude.
+- **Nadpisy knih** (017v, 034r, 040r, 079r) zůstávají sloučené s podtitulem v jednom nadpisu úrovně 1.
+- **Foliace:** list LIX v tisku je (sken 125) a dvojstrany LVIII v – LIX r a LXVIII v – LXIX r navazují. Poznámka 1. kola
+  o chybějících listech platila jen pro starší digitalizaci (bsb10150061). Chybná foliace XVII místo XVI na 016r je
+  potvrzená.
+- **Nové výřezy:** `obrazky/drevorez-120.jpg` (koncová vinětka 056v) a `drevorez-253.jpg` (ozdoba pod tiráží, 122v).
+- **Glosář (společný):** opraveny chybné tvary z OCR – válečná sekera *Streit vnnd Mordt äxte* (dříve „ärte“)
+  a stolník *Trůcksäß, Oberster Trůcksäß* (dříve „Trückfäß“). Ostatní návrhy revizorů glosář nemění, jsou ve zprávách:
+  - nová hesla, mimo jiné liberej / barvy (Liberey), vykupné (rantzieren), biřic (Bittel), jatka (Metzge), polní bitva,
+    záchod, ohňostrojná „krysa“ (rassen), pomocný pacholek (Spetknecht), mistr příkopů (Grabmeyster);
+  - homonyma, kvůli nimž byly odkazy odstraněny: Kundtschafft (svědectví × zvěd × zpravodajství), Büchsen (dělo ×
+    ručnice), Regiment (pluk × správa), Mär (zvěst × hlasování), zeug, Spieß, Züg, laden, Bock, Hans;
+  - výjimka u hesla plukovník pro „der Oberst“ = vrchní velitel.
+- **Rejstřík osob a míst:** kandidáti jsou v oddílech „Osoby a místa pro rejstřík“ zpráv R01, R03, R07, R10, R12 a R13.
 
-## 027r-038r
+## Revize 2. kola – dávka R01 (titul – 008v)
 
-Překladatelská zpráva T2 (strany v této dávce):
-- **27r** *es were dann ein sonder person …* – ponechal jsem, poznámka je zkrácená. Výklad „výjimka pro držitele úřadu“ je přijatelný.
-- **27v** *noch ein pferdt oder zwen Trabanten* – překlad podle tisku je v pořádku. Poznámka teď cituje paralelu na 28r.
-- **27v** *wasserfäll in hohen wägen* – ponecháno „vodní spády ve vysokých cestách“ s poznámkou. **K rozhodnutí:** možná
-  jde o „hohlen wegen“ (úvozy, srov. „hole weg“ na 30r), tedy výmoly vymleté vodou v úvozech. Návrh CS: „strže vymleté vodou v úvozech“.
-- **27v** *ander gewöhnliche weg* → „jiné, běžně užívané cesty“ (tj. ne zkratky přes hory). Považuji za vyřešené.
-- **28v** *mit vnd außgang deß Monats* – poznámka (vypadlé „eingang“) je v pořádku.
+### Sporná místa (k rozhodnutí)
 
-Překladatelská zpráva T3:
-- **30r** *lärer* = měrky (Lehre), **30r** *rencken* = zatáčky – souhlasím, poznámky ponechány.
-- **32v** *zügen* = kladkostroje – ponecháno s poznámkou. Alternativa „spřežení“ mi v kontextu „auffzurichten“ připadá méně pravděpodobná.
-- **32v** *beyd Schauflen* – „a také s nabíjecími lžícemi“. **K rozhodnutí:** může jít i o „obojí lžíce“ (k velkým i malým kusům)
-  nebo o nástroj, který má vytěrák a pěch na obou koncích. Návrh: ponechat.
-- **33r** *Büchsen/Mödel/Zangen vnd Kolwegen*, *Stimeysen* – poznámky ponechány (zkráceny), čtení zůstává nejisté.
-- **35r** *gespitzt/geuierdt*, **37r** *Stard* = Stand, **37r** neúplné „nit allein …“ – souhlasím s řešením překladatele.
-- **36r** *Küriß/plätzen* – **k rozhodnutí.** Návrh: „kyrysy, [placenými] místy“, kde *Platz* = placené místo (kůň), na které
-  se vyplácí žold. Ve hře je i výklad „místa v ležení“. V textu stojí „místy {plätzen}[^2]“.
-- **31v** *Wagenleuth* = vozky – ponecháno podle glosáře (výklad „koláři“ je možný, ale nedoložený).
+1. **predmluva-1 – „jetztwerenden vorstendigen Kriegssachen“** (přeneseno, venovani-1-026v č. 4): přeloženo „nynějším
+   a nastávajícím“; *vorstendig* může být i „stávající, (zde) příslušný“. Návrh: ponechat.
+2. **Glosář vs. kniha – Oberst bez přívlastku**: poznámka hesla `plukovnik` říká, že samostatné *Oberst* se překládá „vždy
+   plukovník“, i kde jde o vrchního velitele. Fronsperger v 1. knize (003v, 004r, 007r, 008r) míní *der Oberst* =
+   *General Oberst*; ponecháno „nejvyšší [hejtman] {Oberst}“. Rozhodnout, zda tuto výjimku zapsat do poznámky hesla
+   (stejně jako výjimka pro Devátou knihu Solmse), nebo překládat mechanicky „plukovník“.
+3. **003v – „polního maršálka … als Obersten vber die Reysigen“**: podle hesla plukovník přeloženo „jakožto plukovníka nad
+   jízdou“. Alternativa „jakožto nejvyššího velitele jízdy“ je čtivější. Návrh: ponechat podle glosáře.
+4. **007v dřevořez**: praporec na trubce nese erb, na skenu nelze určit, zda orlici; v popisu jen „erb“.
 
-Další místo:
-- **33v** *die sollichs vberfüren vnnd vbertretten / vngefährlicher weiß* – překladatel to přeložil jako „budou za to – bez úskoku – vždy zatčeni“.
-  Formule je nejasná (spíš „approximately“ či „ohne Gefährde“ = „bez zlého úmyslu“ jako součást přísahy). Ponechal jsem ji, ale stojí za druhý pohled.
+### Nejistá čtení
 
-## 042r-051v
+- 003r *rühe* (OCR *rhůe*) – na skenu spíš *rühe*; přijato.
+- 002r *genugsam* – kroužek nad u nezřetelný, přijato bez kroužku.
+- 003r *gemůths* – kroužek zřetelný; 003r *Hauptmanns* (tisk *Hauptmañs*).
+- 008r *Monats. N.gülden* – v tisku tečka za *Monats*; v `de` ponecháno bez ní (tečka je zřejmě náhodná).
 
-1. **046v** *„Die Schützen verordnet man gemeynlich vber fünff mit inn ein glid“*: přeloženo „po více než pěti do řady“ +
-   poznámka. Možná je i jiná interpretace, třeba hloubka pěti řad. Dosavadní překlad měl „po pěti“.
-2. **049v** *„wann man pflegt vmb den Hacken gülden zuschiessen“*: přeloženo „střílí o hákový zlatý“ + poznámka. Jde snad
-   o zkoušku nebo soutěž, za kterou dostávali střelci z hákovnic odměnu či příplatek. Ověřit v literatuře.
-3. **043v** *„daß ein jedes Fändlin nit vber vier hundert knecht habe/Fünff hundert were besser“*: přeloženo doslova.
-   Logicky by sedělo spíš „nit vnter“, ale sken má *vber*, takže jsem to nechal bez poznámky.
-4. **044r–044v** *„Oberster Hauptmann“* v článcích pro podřízené hejtmany jsem přeložil jako plukovník + poznámka. Glosář ho mapuje na
-   nejvyššího polního hejtmana; navrhuji doplnit do pozn. hesla, že význam závisí na kontextu.
-5. **050v** Pod koncem textu je na skenu velký **ozdobný uzel (typografická vinětka)**. Blok `obrazek` jsem nepřidal, protože to
-   není vyobrazení k textu. Rozhodnout, jestli se vinětky do edice zařazují.
-6. **043r** *„Dann fragt der Feldtweybel vmb einem Weybel vmb“*: přeloženo „dá kolem dokola volit obecního šikovatele“.
-   Jde o hlasování obce, *Weybel* jsou tu obecní šikovatelé (srov. 047v).
-7. **042r** Poznámka k *Protestierende Ständ* datuje vzor listu do doby šmalkaldské války / knížecího povstání. Jde
-   o interpretaci, případně ji zkrátit.
-8. **041v (mimo dávku)**: Poslední blok končí kustodem *„ermelten“* / CS „zmíněného“, které patří na 042r. Kontrolor
-   041v by je měl odstranit. Na 041v je také „polního maršála“, „trabantů“, „Revers“ a „jmenovací listiny“ – nejsou podle glosáře.
+## Revize 2 – dávka R02 (009r–018v)
 
-## 052r-062v
+### Sporná místa (k rozhodnutí)
 
-1. **052v *Ammissaten* / 010r *Ambesaten*** – podle popisu úřadu na 052v–053r jde o mužstvem volené mluvčí a vyslance
-   obce („*DIse Ammissaten werden genommen vnd erwölt von dem gemeynen Mann … solche mängel … an ihren Obersten
-   Feldtsherren oder Herrschafft zubringen*“), tj. *Ambosaten/Ambasaten* (z ital. *ambasciata*), **ne lanspesáty**
-   (*lancia spezzata*). Glosář je však mapuje na heslo *lanspesat*. Navrženo: CS „ambasáti“; poznámka 2 na **010r**
-   („Fronsperger je uvádí jen v tomto výčtu“) je chybná a měla by se opravit spolu s položkou „lanspesáti {Ambesaten}“
-   → „ambasáti {Ambesaten}“ (010r jsem neměnil – mimo dávku).
-2. **061r–061v *der Oberst*** – profous oznamuje hrdelní věci „*dem Obersten Feldthauptmann*“ a čeká rozkaz „*vom
-   Obersten*“; přeloženo „nejvyšší polní hejtman / nejvyšší [hejtman]“. Na ostatních místech 4. knihy (jmenování
-   profouse, přísaha, *auß befelch des Obersten*) překládám „plukovník“. Možná i v 061r míní Fronsperger plukovníka.
-3. **057r „Die Gerichts Ordnung.“** – nadpis uvádí oddíl o rychtáři, vachmistrovi, kvartýrmistrovi a profousovi, ne
-   vlastní soudní řád (ten je na 070r, „Die Gerichtsordnung vnter den Landsknechten…“). Dal jsem `uroven: 2` a přeložil
-   „Soudní řád“; zvážit, zda nadpis na 070r nemá mít vyšší váhu, případně přeložit zde „Soudní zřízení“.
-4. **058v** *„… bey dem Profandt kauffen zutregt/vnnd was dergleichen ämpter seind/Darnach theylt er…“* – „*vnnd was
-   dergleichen ämpter seind*“ visí ve větě; přeloženo „a [podobně] u dalších takových úřadů“. Možná patří k výčtu
-   ubytovaných úřadů (plukovník, rychtář, profous „a podobné úřady“).
-5. **061v** *„zwen Trabanten/etwann drey vnnd vier/oder vier Steckenknecht/vnd ein Jung“* – přeloženo doslova
-   („dva drabanti, někdy tři a čtyři, nebo čtyři pacholci a jedno pachole“); smysl počtů nejasný.
-6. **058v** *„in besatzung der Statt vnd Wachten“* – „Statt“ = město, nebo stanoviště (Stätte)? Přeloženo neutrálně
-   „při obsazování míst a stráží“.
-7. **055v** odkaz tisku „2.Chro. 20.“ stojí za příběhem Amasjáše (2 Pa 25), patří k Jóšafatovi – ponecháno podle tisku
-   s poznámkou.
-8. **053v** *Hurn vnnd Buben* → „nevěstky a chlapci“. Alternativa „ženy a pacholata“ je měkčí, ale méně věrná.
-9. **054v** *anwenden* (OCR, 060r) – možná *anwerden* („zbavit se, odprodat“); přeloženo „odbývat a prodávat“.
+1. **012r *Choren*** (přeneseno) – „mit seinen versperten vnnd verwarten Choren vnd plätzen“; v tisku zřetelně *Ch*,
+   v edici jinde nedoloženo. CS „odděleními“ + pozn. (alternativa *Thoren* = brány). Návrh: ponechat.
+2. **015r *Schäfflein*** (přeneseno) – „Hellenparthen/Barthesanen vnd Schäfflein/Füß vnd Lämeysen/auch Puluerfläschen/häfelin
+   vnnd fäßlin/so zum Sturm gebrauchet“; CS „oštěpů“ + pozn. s alternativou „škopků“ (jihoněm. Schäffle). Rozhodnout.
+3. **015v *landen/lunden*** (přeneseno, upřesněno) – tisk „zimmerholtz/landen/lunden/latten“; *landen* je patrně tisková
+   chyba za *laden* (prkna). *lunden*: druh řeziva? doutnáky (glosář má *Lunden* u *doutnák*, na téže straně jsou ale
+   „Lunten“ jinde)? zákolníky (Lünsen)? Ponecháno nepřeloženo s poznámkou.
+4. **010r Oberster jízdy** – „alle Reysigen jhren Obersten/der wird genannt Feldmarschalck“ přeloženo „svého plukovníka“
+   (souběžně s „Aller Fůßknecht Oberster“ = plukovník pěchoty). Alternativa „svého nejvyššího velitele“. Ostatní *Oberst*
+   bez přívlastku na stranách 009r–011r (= General Oberst) jsou „nejvyšší [hejtman]“, *der Obersten vnd Kriegßräth*
+   „nejvyšších [velitelů]“ – podle pokynu koordinátora.
+5. **Tiskové chyby v `de` ponechané podle tisku**: *vud* (010v, 017r), *anch* (015v), *Afftergerschirr* (015r), *Flalckonen*
+   (017r), *landen* (015v). První kolo převracená písmena (*vud*) normalizovalo; pokud se má v celé knize postupovat jinak,
+   sjednotit.
+6. **Korouhevník u jízdy** – na 009r nyní „korouhevník {Fänderich}“ podle pokynu; na **037v** (mimo dávku) je nadpis
+   „praporečníka {Fänderich} jízdy“ – sjednotit.
+7. **„groß Geschütz“** – překládáno „velká děla“, ne „těžká děla“ (glosář *tezka-dela*), protože Fronsperger do „grossen
+   geschütz“ počítá i polní děla (012v: „alle geschlecht des grossen geschütz/als Mawrbrecherin vnd Feldgeschütz“) a staví
+   je proti „kleyn geschütz“. Rozhodnout, zda v glosáři u knihy zavést výjimku.
 
-## 063r-073v
+### Nejistá čtení
 
-1. **List LXIX v tisku existuje – v digitalizaci chybí dvojstrana.** 068r končí kustodou *fordert* („…oder wo es
-   die notturfft er-“), ale sken 140 začíná „gehalten werden/sondern von jedem Fändlin drey ordnen“ a články na
-   něm jsou číslovány *Zum achtzehenden … Zum vier vnd zwentzigsten* (předtím šly nečíslované *Item*). Podle
-   signatur: l. LXVII = **M**, LXVIII = **M ij**, LXX = **M iiij** – tedy **M iij = LXIX** existuje. Sken 140 je
-   proto nejspíš **rub listu LXIX**, chybí LXVIIIv a LXIXr (dokončení artikulu „Item were sach…“ a články 1–17
-   třetího artikulního listu). Zadání („LXIX v tisku neexistuje“) i komentář v `kniha.yaml` to tvrdí opačně –
-   u LIX a XXXIX kustody navazují (skutečná chyba foliace), u LXIX ne. Data jsem ponechal v `068v.yaml`
-   (list LXVIII, verso) a mezeru popsal poznámkou. **Návrh:** přejmenovat 068v → `069v` (list LXIX), přidat
-   `068v` a `069r` se stavem `chybi_original`, opravit komentář v `kniha.yaml` a dohledat text v jiném exempláři
-   (VD16 F 3130; Google Books 7aBMAAAAcAAJ je pravděpodobně týž exemplář BSB).
-2. **062v (mimo dávku)** – CS posledního bloku obsahuje celou větu včetně pokračování, které je nyní přeloženo na
-   063r („…od nich, na taženích či na stráži…“). Je třeba CS na 062v ukončit slovy „…ať proti nepřátelům, nebo“.
-   062v má navíc nadpis artikulního listu s `uroven: 1` (podle kniha.yaml má být 2), „nejvyšší polní kapitán“,
-   „praporčíci (fajndrichi)“ a neopravené OCR.
-3. **064r** *„welcher dann frid geben wölt“* – chybí zápor; přeloženo „Kdo by pak [ne]chtěl mír dát“ + pozn.
-4. **064r** *„Es soll auch keyner stechen oder mit seiner wehr schiessen bey leib straff“* – doslovně
-   „nemá bodat ani střílet“; vykládáno jako svévolné bodání a střelba v ležení (pozn.).
-5. **065r / 067v** *„auff dem Spiel nichts abschlahen“* / *„nichts auffschlahen“* – při hře „nic neupírat“ /
-   „nic nepřirážet“; význam nejistý.
-6. **066r** *„oder an gemeyne pfendt kommen“* – přeloženo „přijít do společné kořisti“; *pfendt* nejasné.
-7. **066r** *„Welcher das vberige“* – zkomolené místo, přeloženo podle smyslu „kdo by to přestoupil“.
-8. **070v** čl. 14 *„dem Gerichtschreiber ein halben“* – půl ortu? (pozn.: osmina zlatého).
-9. **073v** *„richten durch die drey Räth“* – „skrze tři rady“; smysl nejistý.
-10. **Fürsprech**: v dávce „řečník“ (dobový český právní termín), na 074r (už zkontrolováno jiným kontrolorem)
-    „mluvčí“. Sjednotit – viz návrh do glosáře.
-11. **Dřevořezy**: doplněny bloky `drevorez-140.jpg` (vinětka, 068v) a `drevorez-147.jpg` (právo dlouhých kopí,
-    073r) – soubory je třeba vyříznout ze skenů.
+- 016v *dritthalben* – na skenu spíš *drithalben*/*dritthalben* (nečitelné ligatury), ponecháno.
+- 014r, 014v *gnůg* – ring nad *u* na skenu neprůkazný; ponecháno podle 1. kola.
+- 009v nadpis *Fůßknecht* – v nadpisu ring nezřetelný, v seznamu „Fůßknecht Hauptleuth“ zřetelný; ponecháno.
 
-## 074r-083v
+## Revize 2 – dávka R03 (019r–028v)
 
-1. **077r – 109 mužů.** Tisk: *Item 109. Mann … so kommen 10. Mann in ein glid/gehet gleich auff*. 10 × 10 = 100, takže
-   „vyjde to přesně“ platí jen pro 100. CS: „Dále 109 [správně 100] mužů … vyjde to přesně.“ s poznámkou. Tisk je na skenu
-   jednoznačně 109.
-2. **077r – 400 mužů.** Tisk uvádí 19 v řadě a 39 navíc. Početně to souhlasí (361 + 39), ale 20 × 20 = 400. Ponecháno
-   podle tisku, s poznámkou.
-3. **077r – 650 a 078v – 8000.** Tisk má 28 (správně 25: 625 + 25) a 87 (správně 89: 7921 + 79). Na skenu ověřeno, jde
-   o chyby tisku, ne OCR. CS: „28 [správně 25]“ a „87 [správně 89]“. Ostatních 59 položek je aritmeticky správně
-   (i 700: 26² = 676, zbytek 24).
-4. **Formát výpočtů šiků.** Každé *Item* je v tisku samostatný odstavec. Podle § 4 pravidel jsem každou stranu převedl
-   na jeden blok `seznam` (DE = celé věty tisku, CS = sjednocená věta „Dále N mužů: má-li se z nich postavit čtvercový
-   bitevní šik, připadne do jedné řady X mužů a zbude Y mužů“). Varianta `tabulka` (počet | v řadě | zbývá) by byla
-   přehlednější, ale DE by musel ztratit text tisku. Lze ji případně vygenerovat na webu z čísel.
-5. **080v *Katzen*** – „kočky“ jsem vyložil jako vyvýšené postavení (kavalír) nebo dřevěnou schránku plněnou zeminou.
-   Kontext (*gemacht vnd herzů gefürdert … mit erden/mist … außgefüllt*) ukazuje spíš na přenosnou konstrukci.
-6. **082r *den zil vnnd andern starcken handrohren*** – *zil* čtu jako „Zielrohr“, přesnou pušku k míření. Navrženo
-   „puškám k míření {zil}“ s poznámkou.
-7. **082v *der Züg mit jhren Krügen*** – „kladkostroje s jejich kladkami“; *Krüge* ve významu kladka/blok není jisté.
-8. **083v *in die streitwehren*** (tisk) × 082r *in die streichwehren*. Nejspíš jde o tiskovou chybu za *streichwehren*.
-   V DE ponecháno podle tisku, CS má neutrální „obranná postavení“.
-9. **Navázání 083v → 084r.** 083v končí *also so die feind daher fielen/daß* a CS končí „…zařízené tak, aby se, kdyby
-   tudy nepřátelé vtrhli,“. Na 084r CS začíná „aby se dala spustit palba…“. Kontrolor 084r by měl začátek upravit
-   na „dala spustit palba z varhanových děl ve srubu…“.
-10. **„gemeyner Mann“ = obec.** Na 074r překládám podle glosáře „obec“, kdežto 073v (dosud nekontrolováno) má
-    „shromáždění vojska (gemajn)“ a „landsknechti“ místo „lancknechti“. Při kontrole 073v sjednotit.
-11. **079r a 081r, 082r: *JTem* na začátku kapitoly** je přeloženo jednotně „Dále:“ (podle pravidla), i když na začátku
-    Páté knihy to zní nezvykle. Alternativa je „Předně:“.
-12. **Úrovně nadpisů v Páté knize.** *Folgen die fünff wesenliche Stück* a *Zubedencken auch sonst allerley…* jsem
-    snížil na úroveň 3, protože mají stejný stupeň písma jako ostatní podnadpisy. Kapitoly úrovně 2 v Páté knize
-    (088r *Gemeyne Puncten*, 093r *Von der Prouant* …) zatím nikdo nesjednotil.
-13. **079r – dřevořez** `drevorez-159.jpg` je potřeba vyříznout ze skenu 159.
+### Sporná místa (k rozhodnutí)
 
-## 084r-093v
+1. **019r** *die geng/ring/vnd abweg zu verschrancken* – *ring* nejasné; CS „stezky“ + poznámka. Odkaz na heslo *kruh* zrušen. Návrh: ponechat.
+2. **019r** *gleicher gestalt sein die wägen* – čteno jako *Waage* = vahadlo (poznámka). Návrh: přidat tvar do hesla *vahadlo* (viz níže), nebo ponechat bez odkazu.
+3. **019v** *damit so man die Büchsen schmieden … heben soll* – *schmieden* v kontextu zvedání nedává dobrý smysl (snad *schmiegen*, nebo „připoutat železem“). CS „kovat“ + poznámka. Ponecháno.
+4. **019v / 021v** *Kantzwägen* – „převozní vozy“ (odhad), poznámky na obou stranách. Nerozhodnuto.
+5. **019v** *gestraub höltzer* – „vzpěry“, nejisté (poznámka).
+6. **020r** *Setzbäwmen/gestroben/rester* – „podpěrné trámy, vzpěry, krokve“, nejisté (poznámka).
+7. **020v** *leheren … dardurch man die kuglen der feind vnd freund geußt* – kalibrové měrky; smysl „koule nepřátel i přátel“ nejasný (poznámka).
+8. **021v** *hondten oder binnen* – čtení *hondten* ve skenu jasné, význam nejistý („podlážky“, poznámka).
+9. **021v** *Mülen als Roß/Windt/zug vnd treyb* – „koňské, větrné, tažné a hnané“; *zug vnd treyb* možná jeden druh. Poznámka. Nerozhodnuto.
+10. **023r** *bey dem ansatz auff das höchst auffrichten* – *ansatz* = záď hlavně (výklad podle smyslu, poznámka).
+11. **024r** *kauffen beytroß* – „podřadné koně“, slovo jinde nedoloženo (poznámka).
+12. **024r** *so geben sie auch etwann die besten Pferdt an die statt* – CS „nejlepší koně dávají pryč a nahrazují jinými“; alternativa „při přehlídce předvádějí [vypůjčené] nejlepší koně“. Obě čtení v poznámce.
+13. **026v** *Gestreb/Ansetz* – „vzpěry, nástavce“, *Ansetz* nejisté (poznámka). *Hürt oder Brücken darauff man scheusset* = lísy nebo [dělové] podlahy – nyní s odkazy {Hürt} → lísa, {Brücken} → most (glosář zmiňuje i ložnou podlahu).
+14. **027r** *es were dann ein sonder person so ein Ampt bey der Arckelley hette* – smysl výjimky nejasný (poznámka).
+15. **027v** *noch ein pferdt oder zwen Trabanten* – patrně tisková chyba (srov. 028r *eins oder zwey gerüste Pferdt*); překlad podle tisku + poznámka.
+16. **027v** *wasserfäll in hohen wägen* – ve skenu jasně *hohen*; výklad „strže vymleté vodou na horských cestách“ nebo (čtení *hohlen*) „v úvozech“. Poznámka ponechána. Návrh CS při rozhodnutí pro úvozy: „strže vymleté vodou v úvozech“.
+17. **028r** *was sie ein gantzen Monat kosten* – v tisku spíše *ste* (poškozené *sie*); v `de` ponecháno *sie*.
+18. **028v** *mit vnd außgang deß Monats* – patrně vypadlé *eingang* (poznámka).
+19. **Glosář × kniha – *Oberst*:** pozn. hesla *plukovník* říká „samostatné Oberst/Obersten … vždy plukovník“, u Fronspergera však *die Obersten / der Oberst* bez přívlastku často znamená nejvyššího polního hejtmana. Odkaz `{Obersten}` proto vede na *plukovník*, přestože CS zní „nejvyšší [polní hejtman]“. Návrh: do pozn. hesla doplnit výjimku pro Fronspergera (jako u Deváté knihy).
+20. **Besatzung** = posádka (závazné), ale v 2. knize často obléhané místo (021r „do všech koutů a míst posádky“, 023r, 025r, 026v „obléhané/dobyté místo {Besatzung}“). Ponecháno podle kontextu; glosář to v pozn. hesla uvádí.
 
-1. **088r** *„ins Feldt vnd Besatzung“* (3×: *kundtschafft zulegen ins Feldt vnd Besatzung*, *denen man ins Feldt vnd
-   Besatzung grosse gaben versprechen thů*, *ob man etlich ins Feld vnnd Besatzung fahen … mög*). Čteno jako „do pole
-   [a zpět] do posádky“: zvědy vysílat do pole, za výpravu do pole slíbit v posádce odměnu, zajatce chytit v poli
-   a přivést do posádky. Formulace tisku je ale nejasná.
-2. **089v** *„darzů mag man Weiber haben/zů anderer notturfft der Mann auch gebreuchlich“* – přeloženo „k jiným
-   potřebám, k nimž se užívá také mužů“ (+ pozn.). Možné je i čtení „k jiné potřebě mužů“ (eufemismus).
-3. **084v** *„brinnende rassen“* – význam nejistý (zápalný „běžec“ po šňůře?), ponecháno v uvozovkách s poznámkou.
-4. **084r** *„nie gantz eben auffrecht“* – tisk čte *nie* (OCR i sken), smyslově by sedělo i *nit*; ponecháno *nie*.
-5. **086r** *„faule vnd wichtige vrsachen“* – snad tisková chyba za *nichtige*; přeloženo „chabé i [zdánlivě] závažné“.
-6. **093v** tisková chyba v roční spotřebě žita (*„Fünff hundert personen 1660. Scheffel brauchen Tausent Mann ein
-   Jar“*) – správně 1680 / 3360; přeloženo doslova s poznámkou. U špaldy pro 1000 osob na týden tisk 158 místo 157.
-7. **Úrovně nadpisů v Páté knize**: import má střídavě 2 a 3 („Was einer Besatzung tröstlich ist“ = 3, „Gemeyne
-   Puncten…“, „Wie man den Kriegßrath…“, „Wachtmeyster“, „Ein feiner anschlag…“, „Etliche meldung…“, „Von der Prouant…“
-   = 2; dílčí výpočty = 3). V tisku mají všechny stejnou velikost písma. Ponecháno podle importu; doporučuji sjednotit
-   pro celou Pátou knihu najednou.
-8. **Oberst v Páté knize** = velitel posádky; překládáno „plukovník“ podle glosáře a nadpisu *Obersten einer
-   Besatzung*. *Oberst Hauptmann* (092v, válečné právo obecně) = nejvyšší hejtman.
+### Nejistá čtení
 
-## 094r-103v
+- 019r *den zůg* (diakritika nad u nezřetelná, čteno ů).
+- 025r *nůtz*, 028r *nütz* (ü/ů na skenu těžko rozlišitelné; 028r ponecháno).
+- 028r *ste* = *sie* (viz výše).
 
-1. **096v** *„zu jedem Reißwagen ein Spetknecht/zwen Hacken…“* – *Spetknecht* neznám; čteno jako nářadí (snad zvedák,
-   „Knecht“), ponecháno nepřeloženo v uvozovkách. Stejně *„daß man rinden in vnd hinder den Wägen … legt“* – „rinden“
-   nejasné (kůra? tisková chyba?). Navrhuji ověřit v jiném vydání (1555/1573).
-2. **098r** *„mit jhren tartschen leschen vnd themmen“* – přeloženo „svými ‚tarčemi‘ hasit“ s poznámkou; jde patrně
-   o hasicí náčiní (plácačky, kožené nádoby).
-3. **100r** *„von denselbigen starrdten“* – nejasné slovo (Warten? Stätten?), přeloženo „od těch stanovišť“.
-4. **094v** *Kochkärn oder Rattenkärn* – „Rattenkern“ nevysvětleno.
-5. **095v** *„was also den feinden vnd nachbawren genommen wird“* – smysl spíš „přátelům/vlastním poddaným“; ponecháno
-   doslovně s poznámkou.
-6. **094r–095r** Čísla výpočtů v tisku nejsou vždy konzistentní (14 C 4 lb, 13 mírek 1 a třetina, 120/1200 mírek,
-   u krup čtvrtka „na deset osob“ vs. výsledky odpovídající čtvrtce na osobu). Přeloženo přesně podle tisku,
-   vysvětlení v poznámkách – rozhodnout, zda tak ponechat.
-7. **096v** *„die schlechte leuth/auch gemeynen nutz inn hohen Stand gebracht“* – doslova „povýšili nízké lidi i obecný
-   prospěch do vysokého stavu“; snad porušený text.
-8. **101r** *Anno 43.* – tisk; historicky 1542. Ponecháno „[15]43“ + poznámka.
-9. **Verše**: překlad je věrný a rytmicky volný, rým jen tam, kde vyšel přirozeně (např. 102r *počestnost /
-   spravedlnost*). Případné přebásnění je na rozhodnutí redaktora.
+## Revize 2 – dávka R04 (029r–038v)
 
-## 104r-113v
+### Sporná místa (k rozhodnutí)
 
-1. **104r** *„Daß dir dein Boßheyt nicht bring rew“* – doslova „aby ti tvá zloba nepřinesla lítost“. Přeloženo „aby ti
-   jeho zloba nepřinesla žal“ s poznámkou (podezření na tiskovou chybu *dein* za *sein*). Alternativa: ponechat doslovně.
-2. **106v** *„Gewinst eim das sein mit gwalt an / Dem mach ein anders vnderthan“* – přeloženo „dej mu do moci něco
-   jiného“ (odškodni ho). Možné i „učiň ho poddaným jinak (vlídně)“. Poznámka uvádí obě čtení.
-3. **111v** *„wird jhnen bey den zubleiben/vnd ein verwalter zugeben/ein hoher danck sein“* – CS „budou mu velmi vděčni,
-   že mohou zůstat u svých a dát za sebe zástupce“. Alternativně *beyden* = „obojí“.
-4. **111v** *„die vnwackern zum alten entschlaffnen hauffen abfertigen“* – CS doslovně „odeslat ke starému zesnulému
-   houfu“ + pozn. (eufemismus pro trest smrti?). Lze zvolit volnější „poslat na onen svět“, nebo neutrální „odvolat“.
-5. **111v** *„kuttinieren vnd spicken“* – význam *kuttinieren* nejistý (snad *contaminieren*); CS „zkazit a prošpikovat
-   [jedem]“.
-6. **108v** *„fräffner errettung“* – „smělé záchraně“ (*frevel* = smělý, opovážlivý); alternativně „rázné“.
-7. **109v** *„Carolus der groß/vnnd der seinen Namen mit wercken bekrefftiget/Henricus Barbarossa“* – vztaženo ke Karlovi
-   Velikému („jenž své jméno stvrdil činy“); lze vztáhnout i k Barbarossovi.
-8. **110r** *„Beuelchsleuth/Regiment/Herren“* – CS „velitelé, plukovní páni {Regiment/Herren}“; tisk odděluje virgulí,
-   může jít o „pluky (plukovníky), pány“.
-9. **107v** Kustoda na 107v zní *„Vorrede“*, ale 108r žádný nadpis „Vorrede“ nemá (začíná rovnou iniciálou). Nedoplňoval
-   jsem; text 108r má povahu předmluvy k „Ordnungen vnd Lehr“.
-10. **Chybějící dřevořez**: 107v – navržen blok `obrazek` `drevorez-216.jpg` (soubor nutno vyříznout ze skenu 216).
-11. **Úroveň nadpisů** oddílů po 107v ponechána `uroven: 2` (pod úrovní 1 „Folgen hernach…“). Verše 104r–107r mají
-    podnadpisy `uroven: 3` (pod „Die Lehr…“ na 102r, úroveň 2).
-12. **Přesuny mezi stranami**: import u 109v–113v systematicky posouval konec odstavce na následující stranu
-    (OCR stránky N+1 v souboru N). Opraveno v celé dávce; doporučuji zkontrolovat stejnou chybu i na 114r a dál
-    (114r podle všeho už v pořádku – začíná „ZV dem Sturm“, nadpis „Vom Sturm“ jsem doplnil na 113v).
+1. **036r – „wie es mit dem dienen der besoldung/… den Wagen/Troßpferden/Küriß/plätzen/schaden … gehalten werden soll“** (přeneseno).
+   - Nyní: „kyrysy {Küriß}, místy[^2]“.
+   - Návrh: „kyrysy, [placenými] místy“, kde *Platz* = placené místo (kůň), na které se vyplácí žold. Možné je i „místy v ležení“.
+   - Varianta, že jde o jedno slovo „Kürißplätzen“ (místa kyrysníků), není doložená.
+2. **032v – „Darnach den Wagen mit den Wischern/Ansetzkolben/beyd Schauflen zu dem grossen geschütz“** (přeneseno).
+   - Nyní: „a také s nabíjecími lopatkami[^3]“, poznámka „obojí lopatky“ (srov. 015v „zu kleynem vnd grossen Geschütz“).
+   - Návrh: ponechat. Na téže straně je „beyd Fewrbüchsen“ = „oba ohnivé moždíře“.
+3. **033r – „Darnach die Büchsen/Mödel/Zangen vnd Kolwegen“** a **„Stäben vnd Stimeysen“** (přeneseno).
+   - Nyní: „pušky, licí formy, kleště a vozy s uhlím“ / „tyčemi a dláty“, s poznámkami.
+   - Nejisté zůstává „Büchsenmödel“ (formy na koule) a „Kohlwägen“.
+4. **030r – „was die lange züg an den rencken vermögen“** (přeneseno). Nyní „co dlouhá spřežení v zatáčkách zmohou“, *Rank* = zákrut. Ponechat.
+5. **037r – „deß Obersten vnd Kriegßräth“:** přeloženo „nejvyššího [velitele]“ s poznámkou. U jízdy může jít i o polního maršálka (034v ho nazývá „Oberst vber den Reysigen Zeug“).
 
-## 114r-122v
+### Nejistá čtení
 
-1. **118r** *„Laß er nachts sein Läger mit führen/Trommen/Pfeiffen …“* – tisk zřetelně „führen“; přeloženo „s ohni“
-   (předpoklad tiskové chyby za *fewren*), s poznámkou. Alternativa: „s vozy“ (*Fuhren*).
-2. **118v** *„die verlaßne Flůt vnuersehenlich einzunemen“* – nejasné (*Kluft* = soutěska? *Flut* = brod?); přeloženo „opuštěný
-   přechod“ + pozn.
-3. **118v** *„laß nachts die Wachten vom Blasen vnnd Trommen“* – doslova „od troubení“ (= přestat?), smysl lsti však vyžaduje
-   pokračovat; přeloženo „nechá stráže [ohlašovat se] troubením a bubnováním“ + pozn.
-4. **118v** nadpis *„Kundtschafft.“* nad oddílem o přechodu řek – zřejmě chyba sazby (správně asi *Passierung*); přeloženo věrně
-   „Zpravodajství“. Totéž slovo je nadpisem i na 117v.
-5. **119r** *„Oder leg sein Herr in einem Stättlin“* – *Herr* patrně za *Heer* (vojsko); přeloženo „jeho vojsko“, DE ponecháno.
-6. **118v** *„Von Klausen vnd enden wegschlegen“* – *enden* asi za *engen*; přeloženo „úzkých cestách“.
-7. **114r** *„etliche vnachtsame aber doch redliche männer“* – čteno „nenápadné, ale spolehlivé“ (pozn.); alternativa
-   „neopatrné, ale statečné“. **117v** *„Vnachtsam Thaten“* = „činy nehodné pozornosti“ (tj. bezvýznamné podniky).
-8. **115r** *„die Besatzung bey gleichem pfacht vnterhalten“* – „zásobovat posádku za stejnou míru“; *Pfacht* nejisté.
-9. **120r** *„die schwechste gemeyniglich die lincken seitten seines feinds treffen mögen“* – čteno „udeřit na nejslabší místo
-   nepřítele, obvykle jeho levé křídlo“; možné i „aby nejslabší [jeho houfy] narazily na levé křídlo nepřítele“ (dřívější
-   překlad).
-10. **122v** Ozdobná viněta (proplétaný uzel) – doplněn blok `obrazek` *drevorez-246.jpg*; výřez ze skenu 246 je třeba
-    vytvořit. Tiráž je na skenu 247 (rub posledního listu); u ní je jen malá tiskařská lilie, blok pro ni nepřidán.
-11. **114v / 115r** Fronsperger zaměňuje antické příklady (Tarquinius ↔ Kýros, Zópyros ↔ „otec“); přeloženo věrně + pozn.
+- 038r *verloßiert*, *weist*, *vorreytter*: ověřeno ve výřezu skenu (ꝛ = r). *vorreytter* je tedy „předjezdci“, ne tisková chyba.
+- 031v *Feldzug*, 033v *Feldzeugmeyster*: ve výřezu potvrzeno bez -t-.
+- 029v *taxiert*: v tisku slabé „t“, ponecháno (stejně jako v 1. kole).
 
-## dvojstrany-kontrola
+## Revize 2. kola – dávka R05 (039r–048v)
 
-1. *geschickt vnnd außrichtig* 2× (039r) – ponecháno; viz výše, poznámka přeformulována (nerozhoduje mezi omylem a záměrem).
-2. *Zum dritten jn* (039r) – nově čteno jako *jn* = jim + vynechané *soll*; viz níže sporné místo A.
-3. *gestellt zum N. Herren* (039r) – „ponechává na [uvážení] pána N.“.
-4. *dem tod die haut nachtregt* (038v) – viz sporné místo B.
-5. Barfüsser Münch – poznámka ponechána, zkrácena.
-6. *seineu*, *anzichen* – tiskové chyby ponechány, souhlasím.
-7. *wie hieuor vom Gerichtßweybel* (059r) – poznámka doplněna o alternativu.
-8. *von vbersölden nit vnterhalten* (059r) – doslovný překlad ponechán, smysl vysvětlen poznámkou 4.
-9. *schuldig würd* (068v, art. 3) – výklad „zůstal [žold] dlužen“ ponechán (sedí s obdobným artikulem 068r).
-10. *groß noch kleyn Hans* – „ani velký, ani malý pán“ shodně s 090v; ponecháno.
-11. *gebůßt sein* (069r) – ponecháno.
-12. *Gemeyn halten* – ponecháno.
-13. *der Eyd … gegeben werden* – „rychtář má předříkat přísahu“ ponecháno.
+### Sporná místa (k rozhodnutí)
 
-## preklad-023r-029r
+1. **046v (přeneseno, 042r-051v č. 1)** *„Die Schützen verordnet man gemeynlich vber fünff mit inn ein glid“* – sken má *vber fünff*. Nyní „po více než pěti do řady“ s pozn. 3. Možné výklady: (a) víc než pět střelců v řadě, (b) chyba za *vnter* nebo *zu*, (c) hloubka pěti řad. Návrh: ponechat. Stálo by za to vyhledat paralelu (Reißner, Solms).
+2. **039v (přeneseno)** *„ausserhalb deß Römischen Reichs“* – „vyjma Římské říše“ s poznámkou (nesloužit proti Říši), alternativou je „mimo území Říše“. Návrh: ponechat.
+3. **045v** *„darmit seine vnterknecht seines Hauptmanns/vnnd sein Quartier dabey wissen zuerkennen vnd zufinden“* – předmět slovesa chybí. Nový překlad: „aby podle něho knechti pod ním dokázali poznat a najít kvartýr svého hejtmana i jeho vlastní“. Alternativa: „aby knechti jeho hejtmana podle něho poznali a našli jeho (praporečníkův) kvartýr“.
+4. **041v** *„auch sonst vnd dem Kriegßuolck gůte Ordnung … anzustellen“* – *vnd* je zřejmě tisková chyba za *bey* nebo *vnter* (sken má *vnd*). Přeloženo podle smyslu („u válečného lidu“), bez poznámky. Rozhodnout, zda poznámku doplnit.
 
-1. **23r** „das geladen Geschütz/bey dem ansatz auff das höchst auffrichten … sonst schadet es nichts wie tieff das maul vornen in das wasser hange“ → „na zadním konci {ansatz} co nejvýš zdvihnout … jinak nevadí, jak hluboko visí ústí ve vodě“. Ansatz vykládám jako záď hlavně: vzduch uzavřený v hlavni nepustí vodu k náboji. Je k tomu poznámka.
-2. **24r** „kauffen beytroß/schwach vnd kleyn“ → „podřadné koně {beytroß}“. Slovo jsem jinde nedoložil. Také „so geben sie auch etwann die besten Pferdt an die statt“ → „nejlepší koně dávají pryč a nahrazují jinými“ (smysl je nejistý).
-3. **24r** „Haußzeugmeyster“ → „zbrojmistr zbrojnice“ (správce stálé zbrojnice), poznámka.
-4. **26r** „Item ein Jungen zu der Fůßknecht rüstung“ → „pachole na pěší zbroj“ (patrně zbroj zbrojmistra pro boj pěšky).
-5. **26v** „Gestreb/Ansetz“ → „vzpěry, nástavce“. „Ansetz“ je nejisté. „Hürt oder Brücken darauff man scheusset“ → „lísy nebo podlahy, z nichž se střílí“ (dělové plošiny).
-6. **26v** „den drittheyl näher dann es … werth ist“ → „o třetinu levněji“.
-7. **27r** „es were dann ein sonder person so ein Ampt bey der Arckelley hette“ – smysl výjimky je nejasný, viz poznámka.
-8. **27v** „noch ein pferdt oder zwen Trabanten“ – podle obdobného místa o šancmistrovi (28r: „eins oder zwey gerüste Pferdt“) jde patrně o chybu tisku. Přeloženo podle tisku, s poznámkou.
-9. **27v** „wasserfäll in hohen wägen“ → „vodní spády ve vysokých cestách“. Alternativní čtení „Wogen“ (vysoké vlny) je v poznámce.
-10. **27v** „darumb můß man offt ander gewöhnliche weg suchen“ → „jiné, obvyklé cesty“ (tj. vyhnout se horským zkratkám). Formulace je sporná.
-11. **28v** „mit vnd außgang deß Monats“ – patrně chybí „eingang“, poznámka.
-12. **25v** „im vorzug vornen …, im nachzug … dahinden“ – Vorzug/Nachzug jsem přeložil podle glosáře jako předvoj a zadní voj („při tažení proti nepříteli vpředu v předvoji, při tažení od nepřítele vzadu v zadním voji“).
-13. Přepis zkratek podle pokynu: vñ → vnd, dañ → dann, Hauptmañ → Hauptmann, Herꝛ → Herr. Zkratka ꝛc. se v dávce nevyskytla.
+### Nejistá čtení
 
-## preklad-029v-038v
+- **042v *Kůchin*** – nad *u* je na skenu drobný kroužek (ne přehláska). Čteno jako *ů*.
+- **048r *Darnach wöhlt man wider*** – konec slova je ve skenu nezřetelný (*wöhle*?). Ponecháno *wöhlt*.
+- **047r *zutrüge*** – přehláska nebo kroužek nad *u* nejsou jisté. Ponecháno *ü*.
+- **039v *schuldig sein/darfür*** – virgule na konci řádku není na skenu zřetelná. Ponechána.
+- Tiskové chyby ponechané v `de` podle tisku: *Hauptmaun* (042v), *Fänlin* (045v), *trennnug* (046v), *genierten*, *ziheordungen* (047r), *Befech* (047v, nadpis).
 
-1. **030r** „die Kuglen durch die lärer treiben“ → „prohnat kalibrovými měrkami“. Lärer čtu jako Lehre (měrka, kalibr), srov. „leheren“ na 20v.
-2. **030r** „was die lange züg an den rencken vermögen“ → „co dlouhá spřežení zmohou v zatáčkách“ (Rank = zákrut). Jde o odhad.
-3. **032v** „so man zu den zügen gebraucht/auffzurichten“ → „jichž se užívá u kladkostrojů ke zdvihání“ (Züge = Flaschenzüge). Alternativní čtení: „při přepřahání“.
-4. **032v** „beyd Schauflen“ → „a také nabíjecí lopatky“. „Beyd“ zde chápu jako „i, také“.
-5. **033r** „Büchsen/Mödel/Zangen vnd Kolwegen“ → „pušky, formy, kleště a vozy s uhlím“. Možná jde o „Büchsenmödel“ a „Kohlwägen“, viz poznámka. „Stimeysen“ → „dláta“ (Stemmeisen?), nejisté. „zilscheyttern“ → „zaměřovací klíny“ podle T1. Jiný překladatel to na jiné straně přeložil jako „váhy k vozu“, je potřeba sjednotit.
-6. **035r** „gespitzt / geuierdt“ → „zašpičatělý (do klínu) / čtvercový“.
-7. **036r** „Küriß/plätzen“ → „kyrysy, místy“. Slovo „plätzen“ je nejasné, viz poznámka.
-8. **037r** „da die Statt … Stard halten“ → „stanoviště“. Čtu jako „Stand“, „Stard“ je snad tisková chyba.
-9. **037r** „nit allein zu versehung jrs Ampts“ → věta je v originále neúplná (chybí „sondern auch…“). Přeložil jsem „a to nejen kvůli výkonu jejich úřadu“.
-10. **038v** „ausserhalb deß Römischen Reichs“ → „vyjma Římské říše“ (nesloužit proti Říši). Alternativa: „mimo území Říše“.
-11. **031v** „Wagenleuth“ → „vozky“ podle glosáře, ačkoli v kontextu řemeslníků (tesaři) by mohlo jít i o koláře.
-12. Nadpisy typu „Ampt/Befelch vnd Besoldung“ jsem v celé dávce jednotně překládal „úřad, povinnosti a žold“. 040r má „úřad, velení a přísaha“, 034r „úřad a pravomoc“. Doporučuji sjednotit (Befelch = pověření, povinnost, u nižších funkcí nesedí „velení“).
+## Revize 2 – dávka R06 (049r–058v)
 
-## preklad-dvojstrany
+### Sporná místa (k rozhodnutí)
 
-1. **039r** „geschickt vnnd außrichtig/darumb so man an feinden ist/… geschickt vnnd außrichtig/darumb so man jhn …“ –
-   dittografie v tisku (ověřeno ve skenu). DE ponechán podle tisku; CS: „Obratný a pohotový [má být] proto, aby…“, poznámka 1.
-2. **039r** „Zum dritten jn auff zwölff gerüste pferd ein Troßpferd gerechnet“ – „jn“ patrně tisková chyba (za „ist“/„soll“);
-   „na dvanáct vyzbrojených koní se počítá jeden trénní kůň“, poznámka.
-3. **039r** „sein besoldung wird gestellt zum N. Herren“ → „Jeho žold se ponechává na N., [jeho] pánovi.“ – formulářové N.
-4. **038v** „es ist im eben als dem der all stund dem tod die haut nachtregt“ → „sluší mu to právě tak, jako tomu, kdo každou
-   hodinu nosí smrti svou kůži“ – rčení, vztah zájmena „im“ nejistý; poznámka.
-5. **038v** „als zu vnsern jetzigen zeiten ein Barfüsser Münch“ → „jako v našich nynějších časech bosáka“ – poznámka (františkáni).
-6. **038v** tiskové chyby ponechané v DE: „seineu geschefften“ (obrácené n), „auffsitzen vnnd anzichen“ (c místo e) – ve skenu
-   zřetelné; překlad podle smyslu, bez poznámky.
-7. **059r** „wie hieuor vom Gerichtßweybel angezeygt“ – soudní šikovatel je popsán až níže na téže straně; „výše“ ponecháno, poznámka.
-8. **059r** „so sonst seim Stand nach von vbersölden nit vnterhalten werden mag“ → „kterého by jinak podle jeho postavení nebylo
-   možno vydržovat z přeplatků“ – doslovně; smysl patrně: úřad je odměnou pro zasloužilého knechta bez nároku na přeplatek.
-9. **068v** „daß man in einer kleynen zeit durch kriegßnöt oder vnfall schuldig würd“ → „že by jim [pán] … zůstal [žold] dlužen“ –
-   výklad podle analogického artikulu na 68r; poznámka s alternativou.
-10. **068v** „groß noch kleyn Hans“ → „ani velký, ani malý pán“ + poznámka (shodně s dřívějšími stranami, kde je „Hans“ v poznámce).
-11. **069r** „soll er gebůßt sein“ → „ten tím má svůj trest odpykán“ – poznámka o zabití rušitele míru bez trestu.
-12. **069r** „Gemeyn halten“ → „obecní shromáždění {Gemeyn}“ (glosářové heslo obec) + poznámka o zákazu shromáždění.
-13. **068v** „der Eyd durch den Schultheyssen gegeben werden“ → „má rychtář předříkat přísahu“ (přísahu „dává“ = předříká a přijímá).
+1. **049v** *„deßgleichen wann man pflegt vmb den Hacken gülden zuschiessen/daß er die wiß auff einander zulesen“* – CS
+   „…když se, jak bývá zvykem, střílí o hákový zlatý, aby je uměl jednoho po druhém vyvolávat“ + pozn. Glosář řadí
+   *Hacken gülden* pod *zlatý*; ověřit v literatuře (soutěž × kvalifikační střelba pro hákovné).
+2. **054r** *„es sey für die Freunde oder Feind“* – přeloženo „ať proti přátelům, či nepřátelům“ (knecht prodal kůži, slouží
+   komukoli). Alternativa „ať pro přátele, či proti nepřátelům“ (dosavadní). Navrhuji ponechat nové znění.
+3. **052r** *„Aber die Obersten haben gemeynlich jhre eygen Spiel“* a **058r** *„in desselben abwesen dem Obersten“* –
+   přeloženo „plukovník“, s poznámkou o možném nejvyšším polním hejtmanovi.
+4. **055r** *„Nachdem ob er auch nach billigkeyt sey fürgenommen“* – tisk má zřetelně *ob er*; smysl „je-li však [válka]
+   podniknuta podle práva“ – snad tisková chyba za *aber*. Překlad podle smyslu, bez poznámky.
+5. **056v** *„dann wo sie vntereinander zertrennet werden“* – „budou-li se mezi sebou rozsekávat“; možné i „rozdělí-li se
+   (rozpadnou-li se) mezi sebou“.
+6. **053v** *„dann er wird mit seinem Troß mit einem nachzug versorgt“* – „se svým trénem je opatřen a chráněn zadním vojem“.
 
-## preklad-venovani-1-022v
+### Nejistá čtení
 
-1. **19r** „die geng/ring/vnd abweg zu verschrancken“ – „ring“ jsem přeložil jako „stezky“ s poznámkou. Význam je nejasný.
-2. **19r** „gleicher gestalt sein die wägen“ – vykládám jako Waage = vahadlo (navazuje na postraňky), ne „vozy“. Je k tomu poznámka.
-3. **19r** „Deychselwägen besser dann die Landtwägen“ – Landwagen vykládám jako vůz s ojnicemi a koni zapřaženými za sebou (vyplývá z kontextu).
-4. **19v** „damit so man die Büchsen schmieden … heben soll“ → „když se mají děla kovat [nebo] zvedat“. „Schmieden“ v tomto kontextu nedává dobrý smysl, je k tomu poznámka. „Kantzwägen“ → „převozní vozy“ (odhad podle 21v).
-5. **19v** „gestraub höltzer“ → „vzpěry“ (možná šroubové zvedáky).
-6. **19v/20r** „Lunnen, Lannagel, Lannseyler, Lannstangen, Lannenbäwm“ – „Lanne“ vykládám jako ojnice (svory). „legeisen“ → „náhradní kování“ (nejisté).
-7. **20r** „Zilscheyter“ → „zaměřovací klíny“; „Setzbäwmen/gestroben/rester“ → „podpěrné trámy, vzpěry, krokve“. Vše nejisté.
-8. **20v** „Reyßspieß … Brechscheiben“ → „jezdecká kopí … chrániče rukou“. „leheren … dardurch man die kuglen der feind vnd freund geußt“ → „kalibry, podle nichž se lijí koule nepřátel i přátel“ (snad pro ukořistěná děla).
-9. **21v** „Mülen als Roß/Windt/zug vnd treyb“ → „koňské, větrné, tažné a hnané“. Poslední dva druhy jsou nejasné.
-10. **22v** „so mag jhne der Zeugmeyster paßieren lassen“ → „může ho nechat jít“ (tj. nepřijmout). Alternativně „nechat projít“ = přijmout na zkoušku; podle navazujícího odstavce (zkouška střelbou) je ale správnější první výklad.
-11. **predmluva-2** „so darff demnach einer wol nicht halb soviel als hierinn begriffen/gewar werden“ – dvojí čtení, viz poznámka 2.
-12. **predmluva-1** – věta „Darmit aber nicht jemand…“ je v originále anakolut. Zachoval jsem ji a doplnil poznámku.
+- 049v *zustellen* (bez kroužku nad u, ponecháno); 052r *Züg* a 054v *darzů gerüffen*, 057v *angerüfft* – nadepsané znaménko
+  nad u je drobné, mezi ů a ü nerozlišitelné; volil jsem obvyklou podobu tisku.
+- 052v *Profandt* (tisk spíš *Profande*, slabý otisk) – ponecháno *Profandt*.
+- 055v *Gottsförchtig* – na skenu snad *Göttsförchtig*; ponecháno.
+- 055r *beschalffen*, 052r *Trommenschäger*, *Trommerschlager* – tiskové chyby ponechány.
 
-## titul-010r
+## Revize 2 – dávka R07: 059r–068v (fronsberger-1564)
 
-1. **003v** *„deren jeder erwehlet vnnd besetz/auch nachmals alle ämpter vnter sein Regiment gehörig … soll er … versehen“* –
-   čteno jako „z nichž každý má být vybrán a dosazen. Potom má [nejvyšší hejtman] obsadit všechny úřady…“. Možné je i čtení
-   „z nichž každý vybere a obsadí všechny úřady svého pluku“. Navrženo ponechat první čtení.
-2. **003r** *„der jung zu viel mißgläubig“* – přeloženo „příliš nedůvěřivý“. Smysl (u mladého spíš lehkověrnost) naznačuje
-   možnou tiskovou chybu za *leichtgläubig*; bez poznámky.
-3. **005r** *„seltzam schnöde rachtungen … auffnemen“* – přeloženo „snášet podivné a nestoudné smlouvání“ (+ pozn.).
-   *Rachtung* = narovnání/úmluva; alternativa „nestoudné nabídky na dohodu (úplatky)“.
-4. **009v** Svorka *„gehören vnter den Profosen“* stojí u řádků Steckenknecht/Nachrichter; ze skenu nelze určit, zda zahrnuje i
-   Hurnweybel a Stockmeyster. Česky ponecháno stejně nejednoznačně (u posledního řádku).
-5. **titul** *„vor oder in Besatzungen“* – „před posádkami nebo v nich“ (= při obléhání i v posádce). Alternativa
-   „při obléhání nebo v posádkách“ je srozumitelnější, ale interpretační.
-6. **titul** „Regiment“ přeloženo podle `kniha.yaml` jako „pluk“; v titulu jde spíš o „zřízení, správu vojska“ (vysvětleno
-   poznámkou). Zvážit název „Válečný řád a zřízení“.
-7. **Chybějící dřevořezy**: na titulu, 004v (váleční radové – 4 muži v rozhovoru, pes) a 007r (nejvyšší profous s holí před
-   ležením) jsou v tisku celostránkové dřevořezy, ale v `obrazky/` pro ně není soubor, takže nejsou v datech. Navrhuji je
-   vyříznout ze skenů (obrazek13+…) a doplnit bloky `obrazek` – pravděpodobně se to týká i dalších úřadů v 1. knize.
-8. **003v / 007r / 008r** *der Oberst* bez přívlastku označuje v 1. knize nejvyššího polního hejtmana (Generála), ne
-   plukovníka; překládáno „nejvyšší [hejtman]“. Kde jde o velitele pluku (*Oberster der Fůßknecht*), „plukovník“.
+### Sporná místa (k rozhodnutí)
 
-## venovani-1-026v
+1. **059v** *„…vnnd was dergleichen ämpter seind/Darnach theylt er…“*: vazba je nejasná (souvisí s předchozím výčtem úřadů?). Nyní přeloženo „a co je podobných úřadů“ s pozn. 1. Návrh ponechat.
+2. **059r** *„wie hieuor vom Gerichtßweybel angezeygt“*: „výše“ odkazuje na 058r (pozn. 1). *„von vbersölden nit vnterhalten“*: přeloženo „z přeplatků se nevydržuje“. Návrh ponechat.
+3. **061v** *„zwen Trabanten/etwann drey vnnd vier/oder vier Steckenknecht/vnd ein Jung“*: výčet je přeložen doslova s pozn. 2. Není jasné, zda „drey vnnd vier“ patří k drabantům.
+4. **062v / 068v** *„er sey Edel oder vnedel, groß oder kleyn Hans“*: CS „malý či velký pán“. Navrhuji jednotné heslo glosáře (viz níže), aby šlo poznámky na 062v, 065v, 068v a 090v nahradit odkazem.
+5. **064r** *„welcher dann frid geben wölt“*: v tisku chybí zápor. Přeloženo „kdo by pak [ne]chtěl mír dát“ + pozn. Návrh ponechat.
+6. **064r** *„Es soll auch keyner stechen oder mit seiner wehr schiessen bey leib straff“*: vykládáno jako svévolné bodání a střelba v ležení (pozn.).
+7. **065r / 067v** *„auff dem Spiel nichts abschlahen“* / *„nichts auffschlahen“*: přeloženo „nic neupírat“ / „nic nepřirážet“ (pozn. 2 na 067v). Přesný herní význam je nejistý (zvyšovat sázku? připisovat na dluh?).
+8. **066r** *„oder an gemeyne pfendt kommen“*: přeloženo „přijít do společné kořisti“, význam *pfendt* (zástava, zabavený statek) je nejistý (pozn. 2).
+9. **066r** *„Welcher das vberige“*: zkomolené místo, přeloženo podle smyslu (pozn. 1).
+10. **067v** *„wo einer den andern müßigen … würde“*: *müßigen* je patrně tisková chyba (za *nötigen*/*nöten*?). Přeloženo „nutil“ (pozn. 1).
+11. **068r** *„vmb ein dicken pfenning“* (pokuta, kterou rotní druzi vymáhají za nenastoupení na stráž): pozn. 2 uvádí hodnotu „asi třetina zlatého“. Pro tlustý peníz/Dicken je to obvyklé, ale ověřit proti heslu glosáře *tlusty-penize*.
 
-1. **019v** *„Item ein wagen mit holtz/äxten vnd Beiheln“* – v tisku je lomítko (sken 46), proto „s dřevem, sekerami
-   a sekyrkami“. Pokud jde o složeninu *Holtzäxten* (lomítko jako tisková chyba), pak „se sekerami na dřevo a sekyrkami“.
-2. **022v** *„so mag jhne der Zeugmeyster paßieren lassen“* – „může ho nechat jít“ (= nepřijmout). Navazující odstavec
-   (*Wölt aber … einen gern behalten*) tento výklad podporuje; alternativa „nechat projít“ by smysl obrátila.
-3. **predmluva-2** *„so darff demnach einer wol nicht halb soviel als hierinn begriffen/gewar werden“* – přeloženo „nepozná
-   snad ani polovinu toho, co je zde obsaženo“; druhé čtení (*dürfen* = potřebovat) je v poznámce.
-4. **predmluva-1** *„jetztwerenden vorstendigen Kriegssachen“* – „nynějším a nastávajícím“; *vorstendig* může být i
-   „vorhanden/zuständig“ (= stávajícím). Ponecháno.
-5. **024r** *„so geben sie auch etwann die besten Pferdt an die statt“* – „nejlepší koně dávají pryč a nahrazují jinými“;
-   možné je i „při přehlídce předvádějí [vypůjčené] nejlepší koně“. Ponecháno s otazníkem.
-6. **021v** *„Mülen als Roß/Windt/zug vnd treyb“* – „koňské, větrné, tažné a hnané“; *zug vnd treyb* možná jeden druh
-   (mlýn poháněný tahem zvířat). S poznámkou.
-7. **019r** *„gleicher gestalt sein die wägen“* = vahadla (Waage). Po sjednocení *Zilscheyter* = vahadla (020r) jde
-   pravděpodobně o tutéž součást; zvážit společné heslo.
-8. Překladatelova sporná místa 23r (*ansatz*), 24r (*beytroß*), 26r (*Fůßknecht rüstung*), 26v (*Ansetz*, *Hürt oder
-   Brücken*), 19v (*schmieden*, *gestraub höltzer*, *Kantzwägen*), 20r (*Setzbäwmen/gestroben/rester*) – výklady jsem posoudil
-   jako přijatelné a ponechal je s (zkrácenými) poznámkami.
+### Nejistá čtení
+
+- *thůn / thůt* (059v, 060v): ů nebo ü? Ponecháno ů, jak tisk běžně sází.
+- *mütwillens* (060v), *besonder/besönder* (061r), *mißhändler/mußhändler* (065r): ponechána obvyklá čtení.
+- *nicht / niche*, *spricht / spriche* (061v): zlomené *t*, ponecháno *nicht / spricht*. Stejně *notturfft / notturffe* (061v).
+- *Fußuolck* (060r): poškozené písmeno.
+- *Feldthauptmann* vs. *Feldhauptmann* (061r, 066v): obojí se v tisku střídá, přepisováno podle skenu.
+- *züchten / zůchten* (068v, art. 4): na skenu není přehláska zřetelná, ponecháno *züchten*.
+- *Scharmürtzeln* (067r): tisk skutečně má *r*, ne OCR chyba (srov. 067v *Scharmützel*).
+- Tiskové chyby ponechané podle tisku: *außspechen, jhuen, zudeinen, mackt, neunen, masen, erforder, folge, Bittel*.
+
+## Revize 2. kola – dávka R08 (069r–078v)
+
+### Sporná místa (k rozhodnutí)
+
+1. **Oberst v soudním řádu (070r–074v).** Přeloženo jako „nejvyšší [polní hejtman]“, s hranatou závorkou a poznámkou. Opírá se to o 073r *Oberst Feldthauptmann, den der Fürst vber das Regiment Landtsknecht auffwirfft*. Věcně jde o velitele pluku lancknechtů, tedy o funkci plukovníka. **Návrh:** ponechat. Případně jednotně psát „plukovník“ s poznámkou, že tisk tutéž osobu nazývá i *Oberst Feldhauptmann*.
+2. **Tituly „Majestát“ × „Veličenstvo“.** Na 069v a 072v jsem podle PRAVIDLA § 3 opravil na „Veličenstvo“. Strany 062v, 063r, 063v, 064r, 065r, 065v a 068v (mimo dávku) mají stále „císařský Majestát“. Tentýž artikulní list (068v → 069v) je proto nyní terminologicky nejednotný. **Návrh:** na 062v–068v nahradit „Majestát“ → „Veličenstvo“.
+3. **070v čl. 14** *„ein ort eines güldins/dem Gerichtschreiber ein halben zugeben“*. Půl ortu, nebo půl zlatého? CS: „soudnímu písaři polovinu“ s poznámkou. **Návrh:** ponechat.
+4. **070v čl. 8 a 072v *den Richter vberstat / die Richter vberstehn*.** Nově „dotírat na přísedící“. Dosud bylo „obtěžovat“ a „stavět se za záda“. Smysl *überstân* je nejistý.
+5. **074v čl. 16** *„vnd nit einer den anderen so liederlich vbergeben“*. Nově „aby jeden druhého tak lehkovážně nevydával [trestu]“, s poznámkou. Dosud bylo „neopouštěl“.
+6. **071r *mein höchstes pfand/das ich Fürsten vnd Herren nachtrag*.** Nově „mou nejvyšší zástavou, kterou nosím ve službách knížat a pánů“. Doslova „nosím za knížaty a pány“.
+7. **072v čl. 5** *„sonder durch seinen angedingten Fürsprechen“* × 072r *„erlaubten Fürsprechen“*: „sjednaný“ / „povolený“ řečník. Ponecháno odlišně podle tisku.
+
+### Nejistá čtení
+
+- **070r nadpis *zufůren*** – nad u je kroužek. Čteno *ů*.
+- **072v *zuthůn?*** – znaménko nad u je nezřetelné. Ponecháno *ů*.
+- **069r *Fůßknecht*** – drobný kroužek nad u. Ponecháno *ů*.
+- **070v *gülden*** – dvě tečky (ü). Ponecháno.
+- **071v *anff*** a **072r *Gottts*** – zřetelné tiskové chyby, ponechané v `de` s poznámkou.
+- **072r „jeib“** (*leib/ ehr*) – písmeno je poškozené. Čteno *leib*.
+- Tiskové chyby ponechané v `de`: *Schutheyssen* (070v), *richen* (071v), *anff* (071v), *Gottts* (072r), *Landtskecht* (073r, nadpis), *verraterey* (076r).
+
+## Revize 2. kola – dávka R09 (079r–088v)
+
+### Sporná místa (k rozhodnutí)
+
+1. **088r „ins Feldt vnd Besatzung“ (3×)** – nové jednotné čtení „v poli i v posádce“ (pozn. 1). Alternativou je doslovné „do pole [a zpět] do posádky“ (zvědy vyslat ven, zajatce přivést dovnitř). Návrh: ponechat nové čtení, případně ověřit v paralelním textu (Fronsperger, *Kriegßbuch* 1573, oddíl o posádkách).
+2. **084v „rassen“** – CS „hořící ‚krysy‘“ + pozn. Nejisté. Kdyby se našla paralela (*Ratzen / Feuerratten* v pyrotechnických příručkách 16. stol.), lze poznámku zpevnit. Jinak je alternativou ponechat slovo nepřeložené v uvozovkách.
+3. **082v „der Züg mit jhren Krügen“** (přeneseno, 074r-083v č. 7) – „kladkostroje s jejich kladkami“ + pozn. Význam *Krüge* jako kladka (kladnice) není doložen. Návrh: ponechat.
+4. **Úrovně nadpisů v Páté knize** (přeneseno, 074r-083v č. 12 a 084r-093v č. 7). Na skenech mají nadpisy *Rathschalg* (079v), *Folgt weiter ein betrachtung* (081r), *Zubedencken auch sonst* (082r), *Was einer Besatzung tröstlich* (085r), *Schießlöcher versorgen* (086r), *So man fewrwerck* a *Handlung mit dem Kriegßvolck* (086v) i *Gemeyne Puncten* (088r) **stejnou velikost písma**. Jen *Zubedencken.* (080r), *Nota.* a *Artickel.* (087r) jsou menší. V datech je 088r a další na úrovni 2, předchozí na úrovni 3. Nic jsem neměnil, protože jednotné řešení přesahuje dávku. Návrh: buď (a) všechny velké nadpisy Páté knihy dát na úroveň 2 a *Folgen die fünff…*, *Vnderscheyd…*, *Zubedencken.*, *Nota.*, *Artickel.* na úroveň 3, nebo (b) všechny dát na úroveň 3 včetně 088r a dalších.
+5. **079r / 040r / 010v `{Regiment}` ve smyslu „zřízení“** – na 079r jsem odkaz odstranil, protože vede na heslo *pluk*. Na 040r (nadpis Čtvrté knihy) a 010v zůstává „zřízení {Regiment}“ se stejným problémem. Návrh: sjednotit (odkaz odstranit, nebo do glosáře doplnit heslo *zřízení (Regiment)*).
+6. **085v „Kehrn“** (*zu Küchen/Kehrn/Bronnen/Speißgaden*) – přeloženo „sklepům“ podle 1. kola. Význam je nejistý (Kehr = sklep? chodba? záchod?). Návrh: ověřit v DWB nebo ve Schwäb. Wb.
+7. **083v / 087r tiskové chyby ponechané v `de`**: *abgeschosseu*, *vund* (083v), *guaden* (087r), *beuchlen* (088r), *zerspingen enzündt*, *wil* (082v), *wag* (080r), *nie hinschiessen* (080v). Pozn. má jen *wag*, protože tam chyba mění smysl. Ostatní jsou zjevné (obrácené n/u, chybějící písmeno), a proto bez poznámky, stejně jako *Hauptmaun* na 042v.
+
+### Nejistá čtení
+
+- **ů × ü / u** – u řady slov jsem rozhodoval podle detailního výřezu (kroužek × dvě tečky × nic). Kde nebylo jasné, ponechal jsem čtení 1. kola: *Zündstrick, Zündtpuluer, Zündtstricken* (081v, nadepsaný znak spíš ů), *zerrünnen* (082v), *Kůe* (080v), *Wüllin* (085v), *krůg/Krůg* (083r), *zutrüge* (087v), *gütlich* (086v).
+- **084r *nie*** – poslední písmeno je drobné. Čtu *nie* (shodně s OCR), *nit* nelze zcela vyloučit.
+- **082r *Basiliscen*** – čtu jedno *e*. Varianta *Basilisceen* z 1. kola na skenu není.
+- **083r / 085v *äxte / äxten*** – frakturové *x* se sestupnou kličkou. Čtení 1. kola *ärte/ärten* bylo chybné.
+
+## Revize 2. kola – dávka R10 (089r–098v)
+
+### Sporná místa (k rozhodnutí)
+
+1. **094v *Kochkärn oder Rattenkärn*** (přeneseno, nerozhodnuto). „Rattenkern“ zůstává nevysvětleno. Hypotéza: *Rottenkern*, tj. jádro přidělované rotám. Navržené CS ponechat: „Jádro na vaření neboli ‚Rattenkern‘“.
+2. **095v *„was also den feinden vnd nachbawren genommen wird“*** (přeneseno). Podle souvislosti se bere vlastním poddaným a platí se jim po válce. Snad jde o tiskovou chybu za *freunden*, k tomu srov. hned dál *wo es die freund nicht nemen*. Ponecháno doslova s poznámkou. Návrh CS při opravě: „Co se takto vezme přátelům a sousedům“.
+3. **096v *„daß man rinden in vnd hinder den Wägen … legt“*** (přeneseno). Sken čte zřetelně *rinden*, význam je nejasný (kůra? tisková chyba?). Ponecháno v uvozovkách s poznámkou. Doporučuji porovnat s vydáním 1555 nebo 1573.
+4. **096v *„die schlechte leuth/auch gemeynen nutz inn hohen Stand gebracht“*** (přeneseno). Patrně porušený text (snad *auß gemeynem nutz* nebo *gemeynen man*). Ponecháno „povýšili nízké lidi, ba i obecní prospěch“ s poznámkou.
+5. **Úrovně nadpisů v Páté knize** (přeneseno, bod 7 zprávy 084r–093v):
+   - V dávce mají úroveň 2: *Wie man den Kriegßrath…*, *Wachtmeyster*, *Ein feiner anschlag…*, *Etliche meldung…*, *Von der Prouant…*, *Statt Ordnung vnd Belägerung*.
+   - Ostatní mají úroveň 3, např. *Wie man die Wachten … besetzen soll* (090v) a oba *Ein anschlag…* (098r, 098v).
+   - V tisku mají stejné písmo. Doporučuji sjednotit pro celou knihu najednou.
+6. **096v/097r *Büchsen* s klestím a slámou** (nové). Zní tak: *soll man vil Büchsen durch reiß/holtz/büschlen stro/häw … zuhand richten, damit … das beschossen loch … verwerffen*. Přeloženo „pušky [zastrčené] v klestí…“. Možné je i čtení *Büchsen* = nádoby nebo zápalné „puškové“ náplně. Návrh: ponechat a ověřit v jiném vydání.
+7. **090v *weder groß noch kleyn Hans*.** Odkaz na *kohout* odstraněn, rčení vysvětluje poznámka. Do knižního glosáře navrhuji `bez_odkazu: [Hans]`, aby se omyl neopakoval.
+
+### Nejistá čtení
+
+- 089v *zůuor* (konec řádku *zu-|uor*): kroužek nad *u* nelze na konci řádku rozlišit, ponecháno *zůuor*.
+- 089v *Kriegßratß*: zřetelné koncové *ß*, ponecháno jako tisková chyba.
+- 091v *anläuff*: znaménko nad *a* čteno jako přehláska.
+- 095r *Aso mag man* a 095v *ankommen man / damit*: zřetelné tiskové chyby, ponechány bez poznámky (smysl nemění).
+- 098v *fůß / Fůß*: znaménko nad *u* je nezřetelné, ponecháno podle 1. kola.
+- 097v první slovo *ort* (kustoda na 097r je *ort der*): na skenu skvrna podobná přehlásce, ponecháno *ort*.
+
+## Revize 2 – dávka R11 (099r–108v)
+
+### Sporná místa (k rozhodnutí)
+
+1. **104r** *„Daß dir dein Boßheyt nicht bring rew“* (přeneseno) – CS „aby ti jeho zloba nepřinesla žal“ + pozn. Alternativy:
+   doslovně „tvá zloba“, nebo *Boßheit* = špatnost/slabost („aby ti tvá slabost nepřinesla žal“).
+2. **106v** *„Gewinst eim das sein mit gwalt an / Dem mach ein anders vnderthan“* (přeneseno) – CS „dej mu za to do moci něco
+   jiného“ + pozn. Alternativa „učiň ho [sobě] poddaným jinak“.
+3. **105r** *„Ob deine würden ligen nider“* (nové) – CS „I kdyby tvoji [lidé] padli“; možné i *Würden* = důstojnost. Poznámka.
+4. **101v** *„Herodes bawt vor Jherusalem Wellschütten … darauff Josephus im Krieg der Juden mit vnnd durch list viel
+   practiciert“* (nové) – CS bere Josepha jako zpravodaje („vypráví, že se při tom mnoho podnikalo lstí“); lze číst i tak, že
+   lstmi působil Josephus sám (jako obránce Jotapaty). Navrhuji ponechat.
+5. **Bollwerck = bolverk / bašta** (nové, celoknižní) – glosář má pro *Bollwerck* heslo **bašta**, kniha však důsledně píše
+   „bolverk“ (068v, 084v, 097v, 098r, 099v, 100v, 111v, 112r). Ponecháno „bolverk“ kvůli jednotě; rozhodnout, zda sjednotit na
+   „bašta“, nebo doplnit „bolverk“ do glosáře knihy jako výjimku.
+6. **100r a dál *der Oberst(er)* = „nejvyšší [hejtman]“** – odkaz `{Oberster}` vede na heslo plukovník; v textu i poznámce je
+   vysvětleno, že jde o vrchního velitele. Případně zvážit zvláštní tvar v glosáři knihy.
+
+### Nejistá čtení
+
+- 099v *kundtschaffe* (konec řádku, patrně *kundtschafft* s ulomeným t) – v `de` ponecháno *kundtschafft*.
+- 100r *möß* (1. odstavec) – přehláska na skenu nezřetelná, ponecháno *möß*; ve 4. odstavci zřetelně *moß*.
+- 104v *zusprůch* – nadepsané znaménko nejisté (ů/ü).
+- 101v *ist not* – tisk vypadá jako *noe* (poškozené t); ponecháno *not*.
+
+## Revize 2 – dávka R12 (109r–115v)
+
+### Sporná místa (k rozhodnutí)
+
+1. **110r** *„SO sollen auch alle Beuelchsleuth/Regiment/Herren/Pfenningmeyster …“* (přeneseno, č. 8) – tisk odděluje
+   virgulemi, takže *Regiment* může být samostatná položka („správa“, pluky) a *Herren* jiná („páni“). V knihách edice
+   není paralela *Regiment Herren*. ČJ ponecháno „plukovní páni {Regiment/Herren}“; alternativa: „velitelé, pluky, páni,
+   pokladníci …“.
+2. **111v** *„alle gelaßne Schnabelweyd wercklich kuttinieren vnnd spicken“* (přeneseno, č. 5) – *kuttinieren* nejasné
+   (lat. *contaminare*? nebo od *Kot* „zkálet“?). ČJ „důkladně zkazit a prošpikovat [jedem]“, pozn. ponechána.
+3. **115r** *„die Besatzung bey gleichem pfacht vnterhalten“* (přeneseno, 114r-122v č. 8) – *Pfacht* (úřední míra, cejch)
+   nejisté. ČJ „zásobovat posádku za stejnou míru“ + pozn.
+4. **109r** *„die geschwind vnthättig stercke der sinnen“* (nové) – tisk zřetelně *vnthättig* bez tildy; smysl vyžaduje
+   *vnd thättig*. Přepis podle tisku, ČJ „bystrá a činná“ + pozn. 1.
+5. **111r** *„auff Bergen/Bühlen/Klufften/Flütten/Thälen …“* (nové) – tisk *Flütten* (ne *Flätten* „pláně“, jak bylo
+   v přepisu). ČJ „ve vodách“ + pozn. (snad *Fluten*; možné i alem. *Flühen* „skalní stěny“). Srov. 118v *Flůt* (sporné
+   místo 114r-122v č. 2) – obě místa by měl posoudit týž člověk.
+6. **110r** *„das sein hellen hauffen verdrüßlich/gewinnlich oder abscheuchlich mache“* (nové) – *gewinnlich* do řady
+   „protivné … odpudivé“ nezapadá (snad tisková chyba za *grausamlich* / *gewinselich*?). ČJ „hrozné“ ponecháno.
+7. **111r** *„würblen/wenden/zucken/spitzen/rundieren“* (nové) – v tisku čtu spíš *zufen* (nebo *zuken*, písmeno
+   s příčkou), přepis ponechán *zucken* = „trhnutí“. Ke kontrole člověkem.
+8. **115r** Agathoklés (nové, jen pro pozn.) – Plútarchos (Moralia 176E) uvádí historku o posměvačích bez jména města;
+   Fronsperger ji klade k obléhání Syrakus. Přeloženo věrně, pozn. nepřidávána.
+
+### Nejistá čtení
+
+- 109r *Hirten heußlin* – ß zřetelné (zvětšeno 2×); smysl „pastýřská chýše“ (casa Romuli) to potvrzuje.
+- 110r *Trůcksäß* – dlouhé ſ bez pravé příčky, nad u kroužek (zvětšeno 3×).
+- 113r *ben Bůrgern*, *meit* – tisk, ponecháno jako tiskové chyby (pozn. 2).
+- 114r *die jüngste* – tisk „di:“ (poškozené e?), ponecháno *die*.
+- 112r *gůter vnnd* (konec strany) – kroužek nad u nezřetelný, ponecháno *gůter*.
+
+## Revize 2 – dávka R13 (116r–122v)
+
+### Sporná místa (k rozhodnutí)
+
+1. **118v *die verlaßne Flůt vnuersehenlich einzunemen*** (přeneseno) – tisk zřetelně *Flůt*. Přeloženo
+   „opuštěný přechod“ + pozn. (snad *Klůft* = soutěska, nebo *Flut* = vodní tok, srov. *Flutten* na 118r).
+   Návrh: ponechat, případně „opuštěný [vodní] přechod“.
+2. **122v `drevorez-253.jpg`** – nutno vytvořit výřez ze skenu 253 (ozdoba asi v 41–44 % výšky, střed stránky);
+   do té doby hlásí `over_strany.py` 1 chybu. Pokud správce drobné tiskařské ozdoby do edice nechce, blok smazat.
+3. **119v *gewichtlich gefaßt*** (polní dělostřelectvo) – přeloženo „nabité správnou vahou [prachu]“; možné je
+   i „pevně (s náležitou vahou) osazené na lafetách“ (*fassen* = lafetovat). Návrh: ponechat, rozhodne odborník.
+4. **119v *wo jhr hauff am schwechsten ist, gemeyniglich bereyt zurück durchbrechen*** – *jhr* může být „jejich
+   [lehké jízdy / vlastních knechtů]“ i „nepřátel“; přeloženo neutrálně „tam, kde je jejich houf nejslabší, být
+   připraveni prorazit [jím] zezadu“.
+5. **117r *vnd die noch zu hauß seind*** – nejasné, zda jde o „ty [jeho lidi], kdo jsou ještě doma“ (vyšlou se
+   s lehkou jízdou), nebo o panství pánů, kteří jsou ještě doma. Ponecháno první čtení.
+
+### Nejistá čtení
+
+- 118v *Müller* – tisk zřetelně *Müller*; podle souvislosti zvíře (mezci, *Mäuler/Mul*), dána poznámka.
+- 122v tiráž *Hüter* – nad *u* drobné znaménko (ü/ů), ponecháno *Hüter* podle hesla glosáře.
+- 116r *zuvmbschantzen* – tisk *zuvm̃schantzen*, rozepsáno *vmb* (jak dosud).

@@ -37,23 +37,23 @@ bloky:
   - 'Potom vozy, které vezou krumpáče, motyky a lopaty.'
   - 'Potom vozy, které vezou ohnivé koule {fewrkuglen} a kamenné koule k moždířům {Bölern}.'
   - 'Dále vozy, které vezou podkovy a podkováky.'
-  - 'Potom vozy, které vezou kozy {Böck}[^1] a hákovnice {Hackenbüchsen}.'
+  - 'Potom vozy, které vezou kozy[^1] a hákovnice {Hackenbüchsen}.'
   - 'Potom vozy s ručnicemi {Handroren}.'
   - 'Potom vozy s halapartnami {Hellenparten}.'
   - 'Potom vozy s píkami {Spiessen}.'
   - 'Potom vozy s olovem.'
-  - 'Potom pušky, formy {Mödel}, kleště a vozy s uhlím[^2].'
-  - 'Dále potom vůz se sírou a ledkem {Salpeter}.'
+  - 'Potom pušky, licí formy {Mödel}, kleště {Zangen} a vozy s uhlím[^2].'
+  - 'Dále potom vůz se sírou {Schwäbel} a ledkem {Salpeter}.'
   - 'Potom vůz s náhradními nabijáky {Ladstangen} a s tím, co k nim patří.'
   - 'Potom vůz s ohnivými pánvemi[^3].'
   - 'Potom vozy se zbrojí {Harnisch}.'
   - 'Potom vozy s chomouty a sedly.'
-  - 'Dále vůz s tyčemi {Stäben} a dláty[^4].'
+  - 'Dále vůz s tyčemi a dláty[^4].'
   - 'Potom vozy s koly.'
-  - 'Vůz s dlouhými tyčemi a vahadly {zilscheyttern}[^5].'
+  - 'Vůz s dlouhými tyčemi a vahadly {zilscheyttern}.'
   - 'Vůz s lany.'
   - 'Vůz s nosítky.'
-  - 'Dále vozy s nosnými koši a putnami, jichž se užívá při kopání šancí.'
+  - 'Dále vozy s nosnými koši a putnami, jichž se užívá při šancování {schantzen}.'
   - 'Vůz s velkými nápravami.'
   - 'Dále vůz s malými nápravami a kolářským dřevem.'
   - 'Vůz s kulatými tyčemi, které patří ke stanům {Gezelten}.'
@@ -62,12 +62,10 @@ bloky:
   - 'Vůz s útočnými žebříky {Sturmleytern}; ty jsou poslední.'
 poznamky:
 - n: 1
-  text: Böck – kozy, dřevěné stojany (podpěry), z nichž se střílelo z těžkých hákovnic.
+  text: Böck – kozy, dřevěné podstavce, z nichž se střílelo z těžkých hákovnic (srov. 013v – dvojité hákovnice se střílejí „auff einem Bock“, v polní bitvě „auff Böcken“); nejde tu patrně o zvedací kozy k dělům.
 - n: 2
   text: Čtení nejisté; „Büchsen/Mödel“ snad jedno slovo („Büchsenmödel“, formy na lití kulí), „Kolwegen“ nejspíš „Kohlwägen“ (vozy s dřevěným uhlím pro kovárnu).
 - n: 3
   text: Fewrpfannen – železné pánve nebo koše na oheň k osvětlení ležení a k udržování ohně pro zapalování.
 - n: 4
   text: Stimeysen – nejspíš „Stemmeisen“ (dláta, páčidla); čtení nejisté.
-- n: 5
-  text: Zilscheit – patrně „Ortscheit“, vahadlo (orčík), na něž se zapřahají postraňky; srov. 15r a 20r.

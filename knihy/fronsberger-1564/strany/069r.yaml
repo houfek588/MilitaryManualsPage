@@ -9,7 +9,7 @@ bloky:
   de: |-
     Zum sechsten/ist das zůtrincken verbotten/dermassen/welcher voll wird/der auffruhr oder anders anricht/der soll gestrafft werden an leib vnd gůt.
   cs: |-
-    Za šesté: Připíjení {zůtrincken}[^1] je zakázáno, a to tak, že kdo se opije a způsobí pozdvižení nebo něco jiného, má být potrestán na těle a na statku.
+    Za šesté: Připíjení {zůtrincken} je zakázáno, a to tak, že kdo se opije a způsobí pozdvižení nebo něco jiného, má být potrestán na těle a na statku.
 - typ: odstavec
   de: |-
     Zum sibenden/welcher Kindbetterin/schwangere Weiber oder Jungfrawen/alte leuth/oder Priesterschafft/vnd andere Geystliche leuth/auch die Kirchen güter/vnd was darzů gehört/in vnehren hielt/der soll gestrafft werden ohn alle gnad/sonder sollen die schützen vnd schirmen/vnd in keyn weg beleydigen.
@@ -19,15 +19,15 @@ bloky:
   de: |-
     Zum achten soll keyner alten schaden rechen im Feld/vnd keyn args nit fürnemmen/oder er soll gestrafft werden/nach vngnaden vnd erkantnuß.
   cs: |-
-    Za osmé: Nikdo nemá v poli mstít staré křivdy ani podnikat nic zlého, jinak bude potrestán bez milosti, podle uvážení [plukovníka][^2].
+    Za osmé: Nikdo nemá v poli mstít staré křivdy ani podnikat nic zlého, jinak bude potrestán bez milosti, podle uvážení [plukovníka][^1].
 - typ: odstavec
   de: |-
     Zum neundten/wann die Knecht mit einander inn vneynigkeyt oder auffruhr kämen/soll sich keyn Parthey wider die ander rotten/sonder von stundan frid nemen/welcher aber den friden nit halten wölt/vnd einer den frid zum dritten mal nicht hielt/vnd darüber entleibet würd/soll er gebůßt sein/so er bey leben bleibt/soll er peinlich anklagt vnd gestrafft werden.
   cs: |-
-    Za deváté: Když se knechti {Knecht} spolu dostanou do nesvárů nebo pozdvižení, nemá se žádná strana srocovat proti druhé, nýbrž [mají] ihned přijmout mír {frid}. Kdo by však mír nechtěl dodržet, nedodržel by ho ani potřetí a byl by přitom zabit, ten tím má svůj trest odpykán[^3]; zůstane-li naživu, má být hrdelně {peinlich} obžalován a potrestán.
+    Za deváté: Když se knechti {Knecht} spolu dostanou do nesvárů nebo pozdvižení, nemá se žádná strana srocovat proti druhé, nýbrž [mají] ihned přijmout mír {frid}. Kdo by však mír nechtěl dodržet a porušil ho potřetí a byl by přitom zabit, ten tím má svůj trest odpykán[^2]; zůstane-li naživu, má být hrdelně {peinlich} obžalován a potrestán.
 - typ: odstavec
   de: |-
-    Zum zehenden/keyne meuterey/aufflauffe/auffruhr noch lärmen vnter jhnen zumachen/in keyn weiß noch weg/wa aber solliches beschehe/soll man sie straffen ohn alle gnad.
+    Zum zehenden/keyne meuterey/auffläuffe/auffruhr noch lärmen vnter jhnen zumachen/in keyn weiß noch weg/wa aber solliches beschehe/soll man sie straffen ohn alle gnad.
   cs: |-
     Za desáté: Nemají mezi sebou nijakým způsobem dělat žádnou vzpouru {meuterey}, srocení, pozdvižení ani hluk; kdyby se tak však stalo, mají být potrestáni bez jakékoli milosti.
 - typ: odstavec
@@ -54,7 +54,7 @@ bloky:
   de: |-
     Zum fünfftzehenden/wa Reysige vnd Fůßknecht ligen/so sollen die Fůßknecht den Reysigen weichen/auff daß die pferde können vnterkommen/doch inn zimlichen sachen.
   cs: |-
-    Za patnácté: Kde leží jízda {Reysige} a pěší knechti {Fůßknecht} [pohromadě], mají pěší knechti ustoupit jízdě, aby se koně mohli ustájit, ovšem v přiměřených věcech.
+    Za patnácté: Kde leží jízda {Reysige} a pěší knechti {Fůßknecht} [pohromadě], mají pěší knechti ustoupit jízdě, aby se koně mohli ustájit, ovšem v přiměřené míře.
 - typ: odstavec
   de: |-
     Zum sechtzehenden/ob ander Nationen oder Landschafft im Feld lägen/soll sie keyner verspotten/in keyn weiß noch weg.
@@ -64,17 +64,14 @@ bloky:
   de: |-
     Zum sibentzehenden/soll auch keyn Gemeyn vnter den Knechten inn keyn weg
   cs: |-
-    Za sedmnácté: Mezi knechty se také nemá v žádném případě žádné obecní shromáždění {Gemeyn}[^4]
+    Za sedmnácté: Mezi knechty se také nemá v žádném případě žádné obecní shromáždění {Gemeyn}[^3]
 poznamky:
 - n: 1
   text: |-
-    Zutrinken – dobový zvyk připíjet si navzájem „do dna“ a nutit druhého k pití stejné míry; vedl k opilství a rvačkám, proto ho artikulní listy zakazovaly.
+    „nach vngnaden vnd erkantnuß“ – bez nároku na milost a podle uvážení; čí uvážení, tisk neuvádí. Doplněn plukovník podle ostatních článků (4., 12., 24.).
 - n: 2
   text: |-
-    „nach vngnaden vnd erkantnuß“ – podle nemilosti (tj. bez nároku na milost) a uvážení; čí uvážení, tisk neuvádí; doplněn plukovník podle ostatních artikulí (12., 17., 24.).
+    „soll er gebůßt sein“ – kdo potřetí poruší vyhlášený mír a je přitom zabit, tím za své provinění „zaplatil“: jeho zabití se netrestá a nevyžaduje se za ně odškodnění.
 - n: 3
   text: |-
-    „soll er gebůßt sein“ – kdo potřetí poruší vyhlášený mír (Frieden gebieten/nehmen) a je přitom zabit, tím za své provinění „zaplatil“; jeho zabití se netrestá a nevyžaduje se za něj odškodnění.
-- n: 4
-  text: |-
-    Gemeine halten – svolat obec, tj. shromáždění mužstva bez velitelů; artikulní listy je zakazovaly, protože z nich často vycházely vzpoury. Místo toho mají praporce volit po třech zástupcích (pokračování na l. LXIXv).
+    Svolávat obec (shromáždění mužstva bez velitelů) artikulní listy zakazovaly, protože z takových shromáždění často vycházely vzpoury. Místo toho má každý praporec zvolit tři zástupce (pokračování na [[069v|l. LXIX v]]).

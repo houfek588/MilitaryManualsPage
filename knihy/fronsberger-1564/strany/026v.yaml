@@ -7,7 +7,7 @@ overeno_clovekem: false
 bloky:
 - typ: odstavec
   de: |-
-    ITem so ein Schloß oder Statt beschossen vnnd gewunnen würdet/es werde auffgeben oder mit dem Sturm gewunnen/so ist alle Munition deß Obersten Zeugmeysters/als Büchsen/Puluer/Kuglen/deßgleichen alle wehr/harnisch/spieß/hacken/handtgeschütz/vnd was zu der handwehr gehört.
+    ITem so ein Schloß oder Statt beschossen vnnd gewunnen würdet/es werde auffgeben oder mit dem Sturm gewunnen/so ist alle Munition des Obersten Zeugmeysters/als Büchsen/Puluer/Kuglen/deßgleichen alle wehr/harnisch/spieß/hacken/handtgeschütz/vnd was zu der handwehr gehört.
   cs: |-
     Dále: když se ostřeluje a dobude zámek nebo město, ať se vzdá, nebo je dobyto útokem {Sturm}, patří všechna munice {Munition} nejvyššímu zbrojmistrovi {Obersten Zeugmeysters}, totiž děla {Büchsen}, střelný prach {Puluer}, koule {Kuglen}, a také všechny zbraně, zbroje {harnisch}, píky {spieß}, hákovnice {hacken}, ruční palné zbraně {handtgeschütz} a vše, co patří k ruční výzbroji.
 - typ: odstavec
@@ -37,7 +37,7 @@ bloky:
   de: |-
     ITem nach eroberung der Besatzung gehört dem Schantzmeyster all Schantzkörb/Gestreb/Ansetz/vnnd alles anders Holtzwerck/daß man nicht mitfürt/das mag er nach seinem nutz verkauffen wem er wil/es seien Hürt oder Brücken/darauff man scheusset ist alles sein.
   cs: |-
-    Dále: po dobytí obleženého místa patří šancmistrovi všechny šancovní koše {Schantzkörb}, vzpěry, nástavce[^3] a všechno ostatní dřevo, které se neveze dál; to může se ziskem prodat, komu chce. Ať jsou to lísy, nebo podlahy {Brücken}, z nichž se střílí, všechno je jeho.
+    Dále: po dobytí obleženého místa patří šancmistrovi všechny šancovní koše {Schantzkörb}, vzpěry, nástavce[^3] a všechno ostatní dřevo, které se neveze dál; to může se ziskem prodat, komu chce. Ať jsou to lísy {Hürt}, nebo podlahy {Brücken}, z nichž se střílí, všechno je jeho.
 - typ: nadpis
   uroven: 3
   de: Freiheyt vnd gerechtigkeyt der gantzen Arckelley.
@@ -46,7 +46,7 @@ bloky:
   de: |-
     ITem so einer im Feldtläger einen entleibt/ohn fürsatz/fleucht er zu der Arckelley/begert freiheyt/die soll jhm gegeben vnd gehalten werden/es were dann der beschedigt oder entleibt deß thäters Oberster oder Hauptmann/oder hette ander dergleichen treffenlich beweglich vrsachen/so soll nit freiheyt gegeben werden.
   cs: |-
-    Dále: zabije-li někdo v polním ležení {Feldtläger} někoho bez úmyslu, uteče k dělostřelectvu a žádá útočiště {freiheyt}[^4], má mu být poskytnuto a zachováno. Leda by zraněný nebo zabitý byl plukovníkem {Oberster} nebo hejtmanem {Hauptmann} pachatele, nebo by tu byly jiné podobně závažné a pádné důvody; pak se útočiště poskytnout nemá.
+    Dále: zabije-li někdo v polním ležení {Feldtläger} někoho bez úmyslu, uteče k dělostřelectvu a žádá útočiště {freiheyt}, má mu být poskytnuto a zachováno. Leda by zraněný nebo zabitý byl plukovníkem {Oberster} nebo hejtmanem {Hauptmann} pachatele, nebo by tu byly jiné podobně závažné a pádné důvody; pak se útočiště poskytnout nemá.
 - typ: odstavec
   de: |-
     Zu bekrefftigung sollicher freiheyt/were sach daß jemands wider solche der Arckelley freiheyt gewaltig eingriff thete/so seind alle Arckelley Personen von jren pflichten vnnd Eyden ledig/mögen mit ehren/vnnd ohn verletzung jhrer pflicht/auß dem
@@ -56,8 +56,6 @@ poznamky:
 - n: 1
   text: Fiscalische Güter – statky patřící státní pokladně (fisku) poraženého; připadají válečnému pánu, kdežto movitá válečná výzbroj dobytého místa připadá zbrojmistrovi.
 - n: 2
-  text: Sturmglocke – zvon, jímž se ve městě zvonilo na poplach. Podle tzv. zvonového práva připadaly zvony dobytého města dělostřelcům a musely se od nich vykoupit.
+  text: Podle tzv. zvonového práva připadaly zvony dobytého města dělostřelcům a město či válečný pán je od nich musel vykoupit.
 - n: 3
   text: Ansetz – význam nejistý; snad nástavce či podpěry šancí nebo dřevěné podložky (lože) pod děla v palebném postavení.
-- n: 4
-  text: Freiheit – zde právo útočiště (azylu); kdo zabil bez úmyslu, byl u dělostřelectva chráněn před okamžitou pomstou či zatčením.
