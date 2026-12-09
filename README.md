@@ -8,6 +8,8 @@ Web je čistě statický (HTML + CSS + JS, data vložená jako `<script>`), tak�
 - **GitHub Pages**: web sestavuje a nasazuje GitHub Actions (`.github/workflows/pages.yml`) při každém pushi do `main`:
   zkontroluje data všech knih (`over_strany.py`; chyba = nenasadí se), spustí `build.py` a nasadí `docs/`.
   Nastavení repozitáře: Settings → Pages → Build and deployment → Source: **GitHub Actions**.
+  Na ostatních větvích (`develop`, revize…) a v pull requestech běží stejná kontrola, build a testy bez nasazení
+  (`.github/workflows/kontrola.yml`) – chyba se tak ukáže dřív, než se větev sloučí do `main`.
   Lokálně se `docs/` dál sestavuje příkazem `python -I nastroje/build.py` (náhled, offline použití).
 
 ## Struktura
@@ -33,7 +35,8 @@ nastroje/
   over_strany.py            kontrola dat (struktura, párování, poznámky, terminologie, obrázky; --prisne pro CI)
   kolize_glosare.py         podklad k rozhodnutí kolizí tvarů glosáře (k_rozhodnuti) → glosar/KOLIZE_K_ROZHODNUTI.md
   over_glosar_odkazy.py     kontrola nefunkčních odkazů {Termín} do glosáře napříč knihami (--souhrn / --detail)
-  overeno_clovekem.py       označení stran, které ručně ověřil člověk (pole overeno_clovekem)
+  overeno_clovekem.py       označení stran, které ručně ověřil člověk (pole overeno_clovekem + otisk obsahu)
+  overeni.py                otisk obsahu ověřené strany (ochrana proti pozdějším změnám)
   yaml_io.py                sdílené ukládání YAML stran v jednotném formátu (funkce dump)
   glosar_io.py              třívrstvé slučování glosáře (zaklad ← jazyk ← kniha); samostatně vypíše terminologii knihy
   zaloz_strany.py           založení prázdných stran knihy bez pracovního překladu (převod snímek → list/strana)
@@ -64,7 +67,9 @@ Fronsberger/                původní pracovní překlad (export z Google Docs) 
 1. Korektura: uprav `knihy/<kniha>/strany/<id>.yaml` (nebo terminologii v `glosar.yaml`).
 2. Kontrola: `python -I nastroje/over_strany.py knihy/fronsberger-1564 [id …]`
 3. Ruční ověření: po přečtení a schválení strany `python -I nastroje/overeno_clovekem.py knihy/fronsberger-1564 001r-002v --kdo "jméno"`
-   (`--zrusit` zruší, `--prehled` vypíše ověřené). `stav: zkontrolovano` = strojová kontrola, `overeno_clovekem: true` = ověřil člověk.
+   (`--zrusit` zruší, `--prehled` vypíše ověřené a změněné, `--zmeny` porovná s posledním commitem). `stav: zkontrolovano` = strojová kontrola,
+   `overeno_clovekem: true` = ověřil člověk; uložený otisk obsahu (`overeno_otisk`) hlídá, aby se ověřená strana už nezměnila
+   (změna = chyba v `over_strany.py` i v CI, viz PRAVIDLA_PREKLADU.md § 5).
 4. Sestavení webu: `python -I nastroje/build.py`
    Build trvá několik sekund a je deterministický: soubory nesou `?v=<otisk obsahu>`, takže prohlížeč stahuje znovu jen
    to, co se opravdu změnilo, a nezměněná kniha nevytvoří změnu v gitu. Rejstřík v `data.js` ukládá výskyty jako

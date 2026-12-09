@@ -26,6 +26,7 @@ stav: zkontrolovano    # chybi_original | chybi_preklad | castecne | prelozeno |
 overeno_clovekem: false  # true = stranu prošel a schválil člověk (nastavuje JEN člověk, viz § 5)
 # overeno_datum: '2026-11-13'   # doplní nástroj overeno_clovekem.py
 # overeno_kdo: 'jméno'          # volitelné
+# overeno_otisk: '…'            # otisk obsahu – doplní nástroj, ochrana ověřené strany (§ 5)
 # sken_jinde:          # jen u strany, která v hlavním skenu chybí: náhled z jiného exempláře / vydání
 #   obrazek: https://…/{sirka}/…   # IIIF obrázek s {sirka}
 #   strana: https://…             # stránka v prohlížeči
@@ -164,6 +165,11 @@ zaznamenává samostatné pole **`overeno_clovekem`**:
 - **Agenti (přepisovač, překladatel i kontrolor) toto pole nikdy nenastavují na `true` a nemažou ho.** Stranu, která má
   `overeno_clovekem: true`, agent **samostatně nikdy nepřepisuje ani neupravuje** – soubor ponechá nedotčený a případné
   nalezené nesrovnalosti pouze zapíše do sporných míst ve své zprávě (s citací a návrhem opravy pro rozhodnutí člověkem).
+- **Ochranu hlídá otisk obsahu** `overeno_otisk` (bloky, poznámky, `sken_jinde`; počítá `nastroje/overeni.py`, zapisuje
+  `overeno_clovekem.py`). `over_strany.py` hlásí každou změnu ověřené strany i ověřenou stranu bez otisku jako CHYBU,
+  takže ji CI nepustí na web, a build ji do opravy nezobrazí jako ověřenou. Schválenou opravu člověk potvrdí novým
+  ověřením (otisk se přepočítá); `--prehled` vypíše změněné ověřené strany, `--zmeny` porovná ověřené strany
+  s posledním commitem (odhalí i zrušené ověření). Pole `overeno_*` agent nikdy nemění ani nemaže.
 
 ## 6. Pomůcky
 - `knihy/<kniha>/zdroje/ocr_bsb/NNNN.txt` – OCR skenu NNNN (číslo = `sken`), po řádcích. Na kontrolu úplnosti.

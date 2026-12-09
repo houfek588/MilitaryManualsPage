@@ -1,19 +1,22 @@
 /* Edice vojenských manuálů – Hledání napříč knihovnou a společný glosář (docs/hledani.html).
    Katalog (kapitoly, hesla, glosář) je ve window.HLEDANI_KATALOG; plné texty knih se načítají až při dotazu
-   z docs/hledani/<kniha>.js (window.HLEDANI_TEXT) – funguje i z file://. */
+   z docs/hledani/<kniha>.cs.js (překlad) a <kniha>.or.js (originál) – jen jazyk, ve kterém se hledá, nejvýš
+   SOUBEZNE souborů najednou (window.HLEDANI_TEXT) – funguje i z file://. */
 (() => {
 'use strict';
 const J = typeof window !== 'undefined' && window.JADRO ? window.JADRO : require('./jadro.js');
 const {bezDiakritiky, najdiPozici, stoleti, esc} = J;
 const LIMIT_UKAZEK = 20;          // úryvků na knihu; další v hledání uvnitř knihy
 const LIMIT_KAPITOL = 10;
-const JAZYK_TEXTU = {vse: 'Vše', cs: 'Jen překlad', de: 'Jen originál'};
+const JAZYK_TEXTU = {cs: 'Překlad', de: 'Originál', vse: 'Obojí'};
+const VYCHOZI_J = 'cs';            // výchozí hledání v překladu (tam jsou i původní termíny v [závorkách]) – poloviční přenos dat
+const SOUBEZNE = 4;                // kolik souborů s textem knih se stahuje současně
 
 // ---------- čisté funkce (testy v Node.js)
 
 // stav stránky z hashe (#q=…&jazyk=de&stoleti=16&j=cs nebo #heslo/<id>); ?q= z formuláře v hlavičce jiných stránek
 function nactiStav(hash, search) {
-  const st = {q: '', jazyk: 'vse', stoleti: 'vse', j: 'vse', heslo: null};
+  const st = {q: '', jazyk: 'vse', stoleti: 'vse', j: VYCHOZI_J, heslo: null};
   const h = String(hash || '').replace(/^#\/?/, '');
   if (h.startsWith('heslo/')) { st.heslo = decodeURIComponent(h.slice(6)); return st; }
   const par = new URLSearchParams(String(search || '').replace(/^\?/, ''));
@@ -29,7 +32,7 @@ function stavNaHash(st) {
   if (st.q) p.set('q', st.q);
   if (st.jazyk !== 'vse') p.set('jazyk', st.jazyk);
   if (st.stoleti !== 'vse') p.set('stoleti', st.stoleti);
-  if (st.j !== 'vse') p.set('j', st.j);
+  if (st.j !== VYCHOZI_J) p.set('j', st.j);
   const s = p.toString();
   return s ? '#' + s : '';
 }
@@ -83,26 +86,46 @@ const VYSL = $('#hledani-vysledky'), FILTRY = $('#hledani-filtry'), POLE = $('#h
 let st = nactiStav(location.hash, location.search);
 let poradiVykresleni = 0;
 
-// plné texty knih: dynamický <script>, jednou na knihu
-const TEXTY = {}, CEKA = {};
-window.HLEDANI_TEXT = (id, data) => {
-  TEXTY[id] = data;
-  (CEKA[id] || []).forEach(c => c.ok(data));
-  delete CEKA[id];
+// plné texty knih: dynamický <script> na knihu a jazyk (0 = překlad, 1 = originál), nejvýš SOUBEZNE najednou
+const TEXTY = {}, CEKA = {}, FRONTA = [];
+let bezi = 0;
+const castiJazyka = j => j === 'cs' ? [0] : j === 'de' ? [1] : [0, 1];
+window.HLEDANI_TEXT = (id, cast, data) => {
+  const t = TEXTY[id] || (TEXTY[id] = {p: data.p, b: data.b.map(r => ['', '', r[1], r[2]]), _m: new Set()});
+  data.b.forEach((r, i) => { t.b[i][cast] = r[0]; });
+  t._m.add(cast);
+  delete t._n;                                         // normalizovaný text se při dalším hledání přepočítá
+  const klic = id + ':' + cast;
+  (CEKA[klic] || []).forEach(c => c.ok());
+  delete CEKA[klic];
 };
-function nactiText(k) {
-  if (TEXTY[k.id]) return Promise.resolve(TEXTY[k.id]);
+function dalsiZFronty() {
+  while (bezi < SOUBEZNE && FRONTA.length) {
+    const {src, klic} = FRONTA.shift();
+    bezi++;
+    const s = document.createElement('script');
+    s.src = src;
+    const hotovo = () => { bezi--; s.remove(); dalsiZFronty(); };
+    s.onload = hotovo;
+    s.onerror = () => { (CEKA[klic] || []).forEach(c => c.chyba()); delete CEKA[klic]; hotovo(); };
+    document.head.appendChild(s);
+  }
+}
+function nactiCast(k, cast) {
+  if (TEXTY[k.id] && TEXTY[k.id]._m.has(cast)) return Promise.resolve();
+  const klic = k.id + ':' + cast;
   return new Promise((ok, chyba) => {
-    if (!CEKA[k.id]) {
-      CEKA[k.id] = [];
-      const s = document.createElement('script');
-      s.src = k.f;
-      s.onerror = () => { (CEKA[k.id] || []).forEach(c => c.chyba()); delete CEKA[k.id]; s.remove(); };
-      document.head.appendChild(s);
+    if (!CEKA[klic]) {
+      CEKA[klic] = [];
+      FRONTA.push({src: k.f[cast], klic});
+      dalsiZFronty();
     }
-    CEKA[k.id].push({ok, chyba});
+    CEKA[klic].push({ok, chyba});
   });
 }
+const maText = (k, j) => TEXTY[k.id] && castiJazyka(j).every(c => TEXTY[k.id]._m.has(c));
+const nactiText = (k, j) => Promise.all(castiJazyka(j).map(c => nactiCast(k, c)));
+const CHYBA = {};                                      // knihy, jejichž text se nepodařilo načíst
 
 const odkazKniha = (k, cesta) => `${encodeURIComponent(k.id)}/index.html${cesta || ''}`;
 const nazevKnihy = k => `${esc(k.nazev)} <span class="m">${esc(k.autor)}, ${esc(k.rok)}</span>`;
@@ -171,7 +194,7 @@ function vykresliVysledky(knihy, povolene, nq) {
   const sekce = knihy.map(k => {
     const ki = KNIHY.indexOf(k);
     const hesla = hledejHeslaKnihy(k, nq), kap = hledejKapitoly(k, nq);
-    const text = TEXTY[k.id];
+    const text = maText(k, st.j) ? TEXTY[k.id] : CHYBA[k.id] ? null : undefined;
     let txt = '<p class="prazdne">Načítám text knihy…</p>', pocet = 0;
     if (text === null) txt = '<p class="prazdne">Text knihy se nepodařilo načíst.</p>';
     else if (text) {
@@ -211,7 +234,7 @@ function vykresli() {
   }
   const nq = bezDiakritiky(st.q);
   VYSL.innerHTML = vykresliVysledky(knihy, povolene, nq);
-  knihy.filter(k => TEXTY[k.id] === undefined).forEach(k => nactiText(k).catch(() => { TEXTY[k.id] = null; }).then(() => {
+  knihy.filter(k => !maText(k, st.j) && !CHYBA[k.id]).forEach(k => nactiText(k, st.j).catch(() => { CHYBA[k.id] = true; }).then(() => {
     if (rid !== poradiVykresleni) return;               // mezitím jiný dotaz – vykreslí ho jeho vlastní běh
     requestAnimationFrame(() => { if (rid === poradiVykresleni) VYSL.innerHTML = vykresliVysledky(knihy, povolene, nq); });
   }));

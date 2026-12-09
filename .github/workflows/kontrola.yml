@@ -1,0 +1,44 @@
+# Kontrola dat, build a testy na všech pracovních větvích a v pull requestech – BEZ nasazení.
+# Nasazení na GitHub Pages dělá jen pages.yml po push do main (se stejnými kontrolami), takže chyba se ukáže
+# už ve větvi (develop, revize…) a ne až po sloučení do main.
+name: Kontrola (bez nasazení)
+
+on:
+  push:
+    branches-ignore: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kontrola-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  kontrola:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Kontrola dat stran (stejná jako před nasazením)
+        run: |
+          chyba=0
+          for k in knihy/*/; do
+            if python -I nastroje/over_strany.py "$k" --prisne > kontrola.txt; then
+              tail -n 1 kontrola.txt
+            else
+              cat kontrola.txt; chyba=1
+            fi
+          done
+          exit $chyba
+      - name: Sestavení webu
+        run: python -I nastroje/build.py --prisne
+      - name: Automatické testy a kontrola výstupu
+        run: python -m unittest discover -s testy -t . -v

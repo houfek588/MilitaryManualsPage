@@ -187,6 +187,22 @@ class TestHledaniJs(unittest.TestCase):
                   "console.log(JSON.stringify(['1528','1601','1600','kolem 1588','asi 1530?','',null,'1700'].map(J.stoleti)));")
         self.assertEqual(_spust_node(skript, {}, JADRO_JS), [16, 17, 16, 16, 16, None, None, 17])
 
+    def test_alt_text_obrazku(self):
+        skript = (
+            "const J=require(process.argv[1]);"
+            "console.log(JSON.stringify(["
+            "J.altText('Dělo s mířidly C a D. Zorná čára {linea uisuale}[^2] vede přes [[030r|stranu 30]].'),"
+            "J.altText('**Erb** {Wappen} města'),"
+            "J.altText(''),"
+            "J.altText('slovo '.repeat(60))]));"
+        )
+        out = _spust_node(skript, {}, JADRO_JS)
+        self.assertEqual(out[0], 'Dělo s mířidly C a D.')       # jen první věta, bez značek
+        self.assertEqual(out[1], 'Erb města')                   # bez [termínů] a **
+        self.assertEqual(out[2], 'vyobrazení')
+        self.assertLessEqual(len(out[3]), 141)
+        self.assertTrue(out[3].endswith('…'))
+
     def test_stav_hash_tam_a_zpet(self):
         skript = (
             "const H=require(process.argv[1]);"
@@ -200,8 +216,8 @@ class TestHledaniJs(unittest.TestCase):
         self.assertEqual(out['a'], {'q': 'šturm', 'jazyk': 'de', 'stoleti': '16', 'j': 'cs', 'heslo': None})
         self.assertEqual(out['b']['q'], 'Feldhauptman')
         self.assertEqual(out['c']['heslo'], 'polni-hejtman')
-        self.assertEqual(out['d']['j'], 'vse')
-        self.assertEqual(out['ha'], '#q=%C5%A1turm&jazyk=de&stoleti=16&j=cs')
+        self.assertEqual(out['d']['j'], 'cs')   # výchozí: hledání v překladu
+        self.assertEqual(out['ha'], '#q=%C5%A1turm&jazyk=de&stoleti=16')   # j=cs je výchozí
         self.assertEqual(out['hb'], '#q=Feldhauptman')
         self.assertEqual(out['prazdny'], '')
 

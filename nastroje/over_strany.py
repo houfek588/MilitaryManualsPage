@@ -6,6 +6,8 @@ Použití:
   … --prisne   # u stran se stavem prelozeno/zkontrolovano hlásí i varování terminologie
 Terminologie: zakázaný výraz (`nepouzivat`) se hlásí jen v bloku, jehož originál obsahuje tvar téhož hesla
 (nebo na heslo ukazuje {Termín}) – „desátník“ je chyba u Rottmeister (rotmistr), ne u Corporal (desátník).
+Ověřené strany (overeno_clovekem: true) jsou chráněné otiskem obsahu (overeno_otisk, nastroje/overeni.py):
+každá změna textu, poznámek nebo obrázků ověřené strany je CHYBA, dokud ji člověk znovu neověří.
 Výstup: CHYBA = musí se opravit; VAROVÁNÍ = zkontroluj.
 """
 import re, sys, pathlib
@@ -15,6 +17,7 @@ KOREN = pathlib.Path(__file__).resolve().parent.parent
 if str(KOREN) not in sys.path:
     sys.path.insert(0, str(KOREN))
 from nastroje import build, glosar_io
+from nastroje.overeni import stav_overeni
 
 TYPY = {'nadpis', 'odstavec', 'seznam', 'verse', 'obrazek', 'tabulka'}
 STAVY = {'chybi_original', 'chybi_preklad', 'castecne', 'prelozeno', 'zkontrolovano'}
@@ -89,6 +92,12 @@ def zkontroluj_knihu(kniha, ids=None, prisne=False):
             warns.append(f'overeno_clovekem: true, ale stav je {d.get("stav")}')
         elif ov and not d.get('overeno_datum'):
             warns.append('overeno_clovekem: true bez overeno_datum')
+        if ov is True:
+            chyba_overeni = stav_overeni(d)[1]
+            if chyba_overeni:
+                errs.append(chyba_overeni)
+        elif d.get('overeno_otisk') or d.get('overeno_datum'):
+            warns.append('strana není ověřená, ale má zbylé overeno_otisk / overeno_datum – smaž je (overeno_clovekem.py --zrusit)')
         sj = d.get('sken_jinde')
         if sj is not None and not (isinstance(sj, dict) and all(sj.get(k) for k in ('obrazek', 'strana', 'popis'))
                                    and '{sirka}' in str(sj.get('obrazek'))):

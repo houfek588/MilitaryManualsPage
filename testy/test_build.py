@@ -183,16 +183,23 @@ class TestBuildSyntetickaKniha(unittest.TestCase):
             souhrn = build.build_kniha(kdir, prisne=True, out_root=out_root)
             kat = souhrn['_hledani']
             self.assertEqual(kat['id'], 'test-1555')
-            raw = (out_root / 'hledani' / 'test-1555.js').read_text(encoding='utf-8')
-            prefix = 'window.HLEDANI_TEXT("test-1555",'
-            self.assertTrue(raw.startswith(prefix))
-            text = json.loads(raw.strip()[len(prefix):-2])
-            self.assertEqual(len(text['b']), kat['bloku'])
-            for cs, orig, oi, pi in text['b']:
-                self.assertNotIn('{', cs)                       # bez značek edice
-                self.assertTrue(0 <= oi < len(kat['oddily']))
-                self.assertTrue(0 <= pi < len(text['p']))
-            self.assertTrue(kat['f'].startswith('hledani/test-1555.js?v='))
+            texty = []
+            for cast, pripona in enumerate(('cs', 'or')):   # překlad a originál zvlášť – načítá se jen hledaný jazyk
+                raw = (out_root / 'hledani' / f'test-1555.{pripona}.js').read_text(encoding='utf-8')
+                prefix = f'window.HLEDANI_TEXT("test-1555",{cast},'
+                self.assertTrue(raw.startswith(prefix))
+                text = json.loads(raw.strip()[len(prefix):-2])
+                self.assertEqual(len(text['b']), kat['bloku'])
+                for t_bloku, oi, pi in text['b']:
+                    self.assertNotIn('{', t_bloku)               # bez značek edice
+                    self.assertTrue(0 <= oi < len(kat['oddily']))
+                    self.assertTrue(0 <= pi < len(text['p']))
+                texty.append(text)
+            self.assertIn('Plukovník', texty[0]['b'][-1][0])
+            self.assertIn('Der Oberst', texty[1]['b'][-1][0])
+            self.assertTrue(kat['f'][0].startswith('hledani/test-1555.cs.js?v='))
+            self.assertTrue(kat['f'][1].startswith('hledani/test-1555.or.js?v='))
+            self.assertFalse((out_root / 'hledani' / 'test-1555.js').exists())
             # společný glosář bere jen hesla základní vrstvy, která mají výskyt v nějaké knize
             gdir = root / 'glosar'
             (gdir / 'jazyky').mkdir(parents=True)

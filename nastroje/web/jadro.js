@@ -41,7 +41,19 @@ function stoleti(rok) {
 
 const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 
-const JADRO = {bezDiakritiky, plain, najdiPozici, stoleti, esc};
+// krátký alternativní text obrázku: popis bez značek edice a bez [původních termínů], jen první věta (nejvýš
+// ~MAX znaků) – celý popis je v <figcaption> hned pod obrázkem, čtečka ho tak nečte dvakrát ani se značkami
+function altText(popis, max = 140) {
+  const t = plain(popis).replace(/\s*\[[^\]]*\]/g, '').replace(/\s+/g, ' ').trim();
+  if (!t) return 'vyobrazení';
+  const veta = t.match(/^.+?[.!?](?=\s|$)/);
+  if (veta && veta[0].length <= max) return veta[0];
+  if (t.length <= max) return t;
+  const kus = t.slice(0, max);
+  return kus.slice(0, Math.max(kus.lastIndexOf(' '), max / 2)).replace(/[\s,;:–-]+$/, '') + '…';
+}
+
+const JADRO = {bezDiakritiky, plain, najdiPozici, stoleti, esc, altText};
 if (typeof module !== 'undefined' && module.exports && typeof document === 'undefined') module.exports = JADRO;
 else window.JADRO = JADRO;
 })();

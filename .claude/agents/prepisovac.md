@@ -46,4 +46,4 @@ Na konci zapiš zprávu do souboru určeného zadáním (jinak `knihy/<kniha>/zd
 Do odpovědi vrať jen krátké shrnutí.
 
 ## Ruční ověření
-Pole `overeno_clovekem` zaznamenává kontrolu člověkem (PRAVIDLA_PREKLADU.md § 5). Nikdy ho nenastavuj na `true` a nové strany zakládej s `overeno_clovekem: false`. **Stranu, která má `overeno_clovekem: true`, agent samostatně nikdy nepřepisuje ani neupravuje** (ani v režimu auditu OCR) – soubor ponech nedotčený a případné nalezené nesrovnalosti pouze zapiš do sporných míst ve své zprávě (s citací a návrhem opravy pro rozhodnutí člověkem).
+Pole `overeno_clovekem` zaznamenává kontrolu člověkem (PRAVIDLA_PREKLADU.md § 5). Nikdy ho nenastavuj na `true` a nové strany zakládej s `overeno_clovekem: false`. **Stranu, která má `overeno_clovekem: true`, agent samostatně nikdy nepřepisuje ani neupravuje** (ani v režimu auditu OCR) – soubor ponech nedotčený a případné nalezené nesrovnalosti pouze zapiš do sporných míst ve své zprávě (s citací a návrhem opravy pro rozhodnutí člověkem). Změnu ověřené strany hlídá otisk obsahu (`overeno_otisk`): `over_strany.py` ji hlásí jako CHYBU. Pole `overeno_*` nikdy neměň ani nemaž.

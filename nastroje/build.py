@@ -17,12 +17,16 @@ KOREN = pathlib.Path(__file__).resolve().parent.parent
 if str(KOREN) not in sys.path:
     sys.path.insert(0, str(KOREN))
 from nastroje import glosar_io
+from nastroje.overeni import stav_overeni
 
 WEB = KOREN / 'nastroje' / 'web'
 DOCS = KOREN / 'docs'
-# Knihy s alespoň CAST_PRAG bloky dělí bloky do dynamicky načítaných částí casti/cN.js (funguje i z file://)
+# Velké knihy dělí bloky do dynamicky načítaných částí casti/cN.js (funguje i z file://): rozhoduje velikost
+# dat bloků (CAST_PRAG_KB), ne jejich počet – kniha s dlouhými odstavci má málo bloků, ale megabajty textu.
+# Části mají zhruba CAST_CIL_KB a vždy celé strany (strana se načte z jediné části).
 CAST_PRAG = 1000
-CAST_VELIKOST = 250
+CAST_PRAG_KB = 350
+CAST_CIL_KB = 200
 # YAML: rychlý C parser (libyaml), je-li k dispozici – jinak čistý Python (stejný výsledek, jen pomaleji)
 _LOADER = getattr(yaml, 'CSafeLoader', yaml.SafeLoader)
 
@@ -295,18 +299,26 @@ def titul_oddilu(s):
 
 
 def hledaci_data(meta, jazyk, ji, pages, blocks, sections, hesla, out_root=None):
-    """Data pro stránku Hledání: plný text knihy do docs/hledani/<kniha>.js (načítá se až při dotazu)
-    a souhrn knihy (kapitoly, hesla rejstříku) do společného katalogu."""
+    """Data pro stránku Hledání: plný text knihy ve dvou souborech – docs/hledani/<kniha>.cs.js (překlad)
+    a <kniha>.or.js (originál); stránka načte jen jazyk, ve kterém se hledá. Souhrn knihy (kapitoly, hesla
+    rejstříku) jde do společného katalogu."""
     idx_oddilu = {s['id']: i for i, s in enumerate(sections)}
     folia = [folio_text(p, meta.get('strankovani')) for p in pages]
-    text = dict(p=folia, b=[[plain(b.get('cs')), plain(b.get('de')), idx_oddilu.get(b.get('s'), -1), b['p']] for b in blocks])
-    js = (f"window.HLEDANI_TEXT({json.dumps(meta['id'])},"
-          + json.dumps(text, ensure_ascii=False, separators=(',', ':')) + ');\n')
     cil = (pathlib.Path(out_root) if out_root is not None else DOCS) / 'hledani'
     cil.mkdir(parents=True, exist_ok=True)
-    (cil / f"{meta['id']}.js").write_text(js, encoding='utf-8')
+    stary = cil / f"{meta['id']}.js"          # dřívější společný soubor obou jazyků
+    if stary.exists():
+        stary.unlink()
+    soubory = []
+    for cast, (pripona, klic) in enumerate((('cs', 'cs'), ('or', 'de'))):
+        text = dict(p=folia, b=[[plain(b.get(klic)), idx_oddilu.get(b.get('s'), -1), b['p']] for b in blocks])
+        js = (f"window.HLEDANI_TEXT({json.dumps(meta['id'])},{cast},"
+              + json.dumps(text, ensure_ascii=False, separators=(',', ':')) + ');\n')
+        jmeno = f"{meta['id']}.{pripona}.js"
+        (cil / jmeno).write_text(js, encoding='utf-8')
+        soubory.append(f"hledani/{jmeno}?v={otisk(js)}")
     return dict(id=meta['id'], nazev=meta['nazev'], autor=meta['autor'], rok=meta['rok'], jazyk=jazyk, jazyk_nazev=ji['nazev'],
-                bloku=len(blocks), f=f"hledani/{meta['id']}.js?v={otisk(js)}",
+                bloku=len(blocks), f=soubory,
                 oddily=[[s['id'], titul_oddilu(s), folia[s['p']] if s.get('p') is not None and s['p'] < len(folia) else ''] for s in sections],
                 hesla=[[h['id'], h['cs'], (h['de'] or [])[:4], len(h['v'])] for h in hesla])
 
@@ -556,8 +568,12 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
         if d.get('sken_jinde'):  # strana chybí v hlavním skenu – náhled z jiného exempláře / vydání
             sj = d['sken_jinde']
             pages[-1]['sj'] = dict(obrazek=sj.get('obrazek'), strana=sj.get('strana'), popis=sj.get('popis'))
-        if d.get('overeno_clovekem'):  # ruční kontrola člověkem
-            pages[-1]['ov'] = dict(datum=str(d.get('overeno_datum') or ''), kdo=d.get('overeno_kdo') or '')
+        if d.get('overeno_clovekem'):  # ruční kontrola člověkem – platí jen s neporušeným otiskem obsahu
+            platne, chyba_overeni = stav_overeni(d)
+            if platne:
+                pages[-1]['ov'] = dict(datum=str(d.get('overeno_datum') or ''), kdo=d.get('overeno_kdo') or '')
+            else:
+                print(f'  ! {pid}: na webu není jako ověřená – {chyba_overeni}')
     for i in stack:
         sections[i]['do'] = len(blocks)
 
@@ -613,12 +629,21 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
     casti_dir = out / 'casti'
     casti_meta = None
     bloky_inline = blocks
-    if len(blocks) >= CAST_PRAG:
+    velikosti = [len(json.dumps(b, ensure_ascii=False, separators=(',', ':')).encode('utf-8')) for b in blocks]
+    if len(blocks) >= CAST_PRAG or sum(velikosti) > CAST_PRAG_KB * 1024:
         casti_dir.mkdir(parents=True, exist_ok=True)
         casti_meta = []
         aktivni_soubory = set()
-        for ci, od_c in enumerate(range(0, len(blocks), CAST_VELIKOST)):
-            do_c = min(len(blocks), od_c + CAST_VELIKOST)
+        hranice, soucet = [0], 0   # hranice částí jen na začátcích stran
+        for p in pages:
+            blok_strany = sum(velikosti[p['od']:p['do']])
+            if soucet and soucet + blok_strany > CAST_CIL_KB * 1024:
+                hranice.append(p['od'])
+                soucet = 0
+            soucet += blok_strany
+        hranice.append(len(blocks))
+        hranice = sorted(set(hranice))
+        for ci, (od_c, do_c) in enumerate(zip(hranice, hranice[1:])):
             cast_js = f'window.EDICE_CAST({ci},' + json.dumps(blocks[od_c:do_c], ensure_ascii=False, separators=(',', ':')) + ');\n'
             jmeno = f'c{ci}.js'
             aktivni_soubory.add(jmeno)
@@ -680,8 +705,9 @@ def main():
     katalog_js = 'window.HLEDANI_KATALOG = ' + json.dumps(katalog, ensure_ascii=False, separators=(',', ':')) + ';\n'
     (DOCS / 'hledani').mkdir(exist_ok=True)
     (DOCS / 'hledani' / 'katalog.js').write_text(katalog_js, encoding='utf-8')
-    for stary in (DOCS / 'hledani').glob('*.js'):     # texty knih, které už v knihovně nejsou
-        if stary.stem != 'katalog' and stary.stem not in {k['id'] for k in knihy}:
+    platne = {'katalog.js'} | {f'{k["id"]}.{p}.js' for k in knihy for p in ('cs', 'or')}
+    for stary in (DOCS / 'hledani').glob('*.js'):     # texty knih, které už v knihovně nejsou, a starý formát <kniha>.js
+        if stary.name not in platne:
             stary.unlink()
     seo_idx = seo_hlava(
         PROJEKT['nazev'],

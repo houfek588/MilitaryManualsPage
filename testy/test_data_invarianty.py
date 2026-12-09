@@ -120,16 +120,18 @@ class TestDataInvarianty(unittest.TestCase):
                 self.assertIn(k['jazyk'], kat['jazyky'])
                 data = _nacti_edici(k['id'])
                 self.assertEqual(k['bloku'], len(data['bloky']))
-                soub = DOCS / k['f'].split('?')[0]
-                prefix = f'window.HLEDANI_TEXT({json.dumps(k["id"])},'
-                traw = soub.read_text(encoding='utf-8').strip()
-                self.assertTrue(traw.startswith(prefix) and traw.endswith(');'))
-                text = json.loads(traw[len(prefix):-2])
-                self.assertEqual(len(text['b']), k['bloku'])
-                self.assertEqual(len(text['p']), len(data['stranky']))
-                for cs, orig, oi, pi in text['b']:
-                    self.assertTrue(0 <= oi < len(k['oddily']))
-                    self.assertTrue(0 <= pi < len(text['p']))
+                self.assertEqual(len(k['f']), 2)                  # překlad (.cs.js) a originál (.or.js) zvlášť
+                for cast, f in enumerate(k['f']):
+                    soub = DOCS / f.split('?')[0]
+                    prefix = f'window.HLEDANI_TEXT({json.dumps(k["id"])},{cast},'
+                    traw = soub.read_text(encoding='utf-8').strip()
+                    self.assertTrue(traw.startswith(prefix) and traw.endswith(');'))
+                    text = json.loads(traw[len(prefix):-2])
+                    self.assertEqual(len(text['b']), k['bloku'])
+                    self.assertEqual(len(text['p']), len(data['stranky']))
+                    for _t, oi, pi in text['b']:
+                        self.assertTrue(0 <= oi < len(k['oddily']))
+                        self.assertTrue(0 <= pi < len(text['p']))
                 self.assertEqual([o[0] for o in k['oddily']], [s['id'] for s in data['oddily']])
         for h in kat['glosar']:
             self.assertIn(h['id'], zaklad_ids)
@@ -138,8 +140,8 @@ class TestDataInvarianty(unittest.TestCase):
                 self.assertTrue(0 <= ki < len(kat['knihy']))
                 self.assertGreater(n, 0)
         # žádné osiřelé texty po smazaných knihách
-        texty = {f.stem for f in (DOCS / 'hledani').glob('*.js')} - {'katalog'}
-        self.assertEqual(sorted(texty), self.knihy)
+        texty = {f.name for f in (DOCS / 'hledani').glob('*.js')} - {'katalog.js'}
+        self.assertEqual(sorted(texty), sorted(f'{k}.{p}.js' for k in self.knihy for p in ('cs', 'or')))
 
 
 if __name__ == '__main__':

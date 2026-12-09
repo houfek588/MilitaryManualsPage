@@ -13,7 +13,7 @@ const normEn = s => { const x = String(s || '').toLowerCase().replace(/ſ/g,'s')
 const normFr = s => String(s || '').toLowerCase().replace(/ſ/g,'s').replace(/ß/g,'ss').replace(/œ/g,'oe').replace(/æ/g,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]/g,'').replace(/v/g,'u').replace(/[jy]/g,'i').replace(/(.)\1+/g,'$1');
 const vyberNorm = jaz => jaz === 'de' ? normNem : jaz === 'it' ? normIt : jaz === 'en' ? normEn : jaz === 'fr' || jaz === 'es' ? normFr : normObecna;
 // bezDiakritiky, plain a najdiPozici jsou ve společném jádru (jadro.js) – sdílí je čtečka, Knihovna i Hledání
-const {bezDiakritiky, plain, najdiPozici} = typeof window !== 'undefined' && window.JADRO ? window.JADRO : require('./jadro.js');
+const {bezDiakritiky, plain, najdiPozici, altText} = typeof window !== 'undefined' && window.JADRO ? window.JADRO : require('./jadro.js');
 
 function vytvorNajdiHeslo(demap, demapx, koncovky) {
   const poradi = {};
@@ -234,7 +234,7 @@ function vykresli(od, doo, moznosti = {}) {
     (cs.match(/\[\^(\d+)\]/g) || []).forEach(m => pouzite.add(m.slice(2, -1)));
     const tridy = ['radek', b.t, b.c ? 'c' : '', b.z ? 'z' : '', jeU1 && !u1NaPredelu ? 'u1-zacatek' : ''].filter(Boolean).join(' ');
     if (b.t === 'obrazek') {
-      h += `<div class="${tridy}" id="b${i}"><figure><a class="obr-plne" href="obrazky/${esc(b.img)}" target="_blank" rel="noopener" title="Otevřít obrázek v plné velikosti"><img loading="lazy" src="obrazky/${esc(b.img)}" alt="${esc(b.popis || 'vyobrazení')}"></a>${b.popis ? `<figcaption>${inline(b.popis, ctx)}</figcaption>` : ''}</figure></div>`;
+      h += `<div class="${tridy}" id="b${i}"><figure><a class="obr-plne" href="obrazky/${esc(b.img)}" target="_blank" rel="noopener" title="Otevřít obrázek v plné velikosti"><img loading="lazy" src="obrazky/${esc(b.img)}" alt="${esc(altText(b.popis))}"></a>${b.popis ? `<figcaption>${inline(b.popis, ctx)}</figcaption>` : ''}</figure></div>`;
       continue;
     }
     let de, cz;
