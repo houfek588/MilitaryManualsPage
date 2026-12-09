@@ -1,4 +1,8 @@
-"""Testy třívrstvého sdíleného glosáře (glosar/zaklad.yaml + glosar/jazyky/*.yaml + knihy/*/glosar.yaml)."""
+"""Testy třívrstvého sdíleného glosáře (glosar/zaklad.yaml + glosar/jazyky/*.yaml + knihy/*/glosar.yaml).
+
+Strukturální kontroly jsou obecné (platí pro každý projekt); kontroly konkrétních rozhodnutí tohoto projektu
+(očekávaná hesla, povinné jazykové vrstvy) jsou v datech: glosar/kontroly.yaml. Bez dat se testy přeskočí.
+"""
 import pathlib
 import sys
 import tempfile
@@ -13,6 +17,12 @@ from nastroje import build, glosar_io
 
 GLOSAR_DIR = KOREN / 'glosar'
 KNIHY_DIR = KOREN / 'knihy'
+KONTROLY = GLOSAR_DIR / 'kontroly.yaml'
+
+
+def knihy():
+    """Složky knih (knihy/<kniha>/kniha.yaml); bez složky knihy/ prázdný seznam."""
+    return sorted(d for d in KNIHY_DIR.iterdir() if (d / 'kniha.yaml').exists()) if KNIHY_DIR.is_dir() else []
 
 
 def kolize_tvaru(hesla, norm):
@@ -33,15 +43,18 @@ def kolize_tvaru(hesla, norm):
 class TestSdilenaStrukturaGlosare(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.zaklad = yaml.safe_load((GLOSAR_DIR / 'zaklad.yaml').read_text(encoding='utf-8'))
-        cls.zaklad_ids = {h['id']: h for h in cls.zaklad['hesla']}
+        if not (GLOSAR_DIR / 'zaklad.yaml').exists():
+            raise unittest.SkipTest('glosar/zaklad.yaml neexistuje – projekt nemá sdílený glosář')
+        cls.zaklad = yaml.safe_load((GLOSAR_DIR / 'zaklad.yaml').read_text(encoding='utf-8')) or {}
+        cls.zaklad_ids = {h['id']: h for h in cls.zaklad.get('hesla') or []}
 
     def test_zaklad_bez_duplicit_a_platne_kategorie(self):
         kategorie = self.zaklad.get('kategorie') or {}
-        self.assertGreater(len(kategorie), 0)
+        if self.zaklad.get('hesla'):
+            self.assertGreater(len(kategorie), 0, 'glosar/zaklad.yaml má hesla, ale žádné kategorie')
         videne = set()
         videne_cs = {}
-        for h in self.zaklad['hesla']:
+        for h in self.zaklad.get('hesla') or []:
             hid = h['id']
             self.assertTrue(hid.isascii(), f'Ne-ASCII id v glosar/zaklad.yaml: {hid}')
             self.assertNotIn(hid, videne, f'Duplicitní id v glosar/zaklad.yaml: {hid}')
@@ -55,33 +68,38 @@ class TestSdilenaStrukturaGlosare(unittest.TestCase):
             self.assertNotIn('de', h, f'Jazykové pole de nepatří do zaklad.yaml ({hid})')
             self.assertNotIn('tvary', h, f'Jazykové pole tvary nepatří do zaklad.yaml ({hid})')
 
-        # Ověření sjednocených rozhodnutí z GLOSAR.md § 4
-        self.assertEqual(self.zaklad_ids['basta']['cs'], 'bašta')
-        self.assertEqual(self.zaklad_ids['most']['cs'], 'most')
-        self.assertEqual(self.zaklad_ids['svah-hradba']['cs'], 'svah hradby / valu')
-        self.assertNotIn('svah', self.zaklad_ids)
-        self.assertEqual(self.zaklad_ids['slechtic-od-del']['cs'], 'šlechtic dělostřelectva')
-        self.assertEqual(self.zaklad_ids['rota']['cs'], 'rota')
-        self.assertEqual(self.zaklad_ids['rada']['cs'], 'řada')
-        self.assertEqual(self.zaklad_ids['lecka']['cs'], 'léčka')
-        self.assertEqual(self.zaklad_ids['pulmesic-sik']['cs'], 'půlměsíc (šik)')
+    def test_rozhodnuti_projektu(self):
+        """Přijatá rozhodnutí glosáře (glosar/kontroly.yaml): očekávaná česká hesla, zrušená id, povinné vrstvy."""
+        if not KONTROLY.exists():
+            self.skipTest('glosar/kontroly.yaml neexistuje – projekt nemá zapsaná rozhodnutí ke kontrole')
+        kontroly = yaml.safe_load(KONTROLY.read_text(encoding='utf-8')) or {}
+        for hid, cs in (kontroly.get('hesla') or {}).items():
+            with self.subTest(heslo=hid):
+                self.assertIn(hid, self.zaklad_ids, f'Heslo {hid} z kontroly.yaml chybí v glosar/zaklad.yaml')
+                self.assertEqual(self.zaklad_ids[hid]['cs'], cs)
+        for hid in kontroly.get('nesmi_existovat') or []:
+            self.assertNotIn(hid, self.zaklad_ids, f'Zrušené heslo {hid} je zpět v glosar/zaklad.yaml')
+        for jazyk in kontroly.get('jazykove_vrstvy') or []:
+            with self.subTest(jazyk=jazyk):
+                sf = GLOSAR_DIR / 'jazyky' / f'{jazyk}.yaml'
+                self.assertTrue(sf.exists(), f'Chybí jazyková vrstva {sf.name}')
+                data = yaml.safe_load(sf.read_text(encoding='utf-8')) or {}
+                self.assertGreater(len(data.get('tvary') or {}), 0, f'Prázdné tvary v {sf.name}')
 
     def test_jazykove_vrstvy_bez_osirelych_klicu(self):
-        soubory = sorted((GLOSAR_DIR / 'jazyky').glob('*.yaml'))
-        self.assertGreaterEqual(len(soubory), 2)
-        for sf in soubory:
+        for sf in sorted((GLOSAR_DIR / 'jazyky').glob('*.yaml')):
             data = yaml.safe_load(sf.read_text(encoding='utf-8')) or {}
             tvary = data.get('tvary') or {}
-            self.assertGreater(len(tvary), 0, f'Prázdné tvary v {sf.name}')
             for hid, seznam in tvary.items():
                 self.assertIn(hid, self.zaklad_ids, f'Osiřelé id „{hid}“ v {sf.name} (chybí v zaklad.yaml)')
                 self.assertIsInstance(seznam, list)
                 self.assertGreater(len(seznam), 0, f'Prázdný seznam tvarů pro {hid} v {sf.name}')
 
     def test_knizni_glosare_slouceni_a_bez_duplicit(self):
-        for k in sorted(d for d in KNIHY_DIR.iterdir() if (d / 'kniha.yaml').exists()):
+        for k in knihy():
             with self.subTest(kniha=k.name):
-                lok = yaml.safe_load((k / 'glosar.yaml').read_text(encoding='utf-8')) or {}
+                lok_f = k / 'glosar.yaml'   # knižní glosář je nepovinný
+                lok = (yaml.safe_load(lok_f.read_text(encoding='utf-8')) or {}) if lok_f.exists() else {}
                 lok_ids = [h['id'] for h in lok.get('hesla') or []]
                 self.assertEqual(len(lok_ids), len(set(lok_ids)), f'Duplicitní id v {k.name}/glosar.yaml')
 

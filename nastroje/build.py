@@ -1,8 +1,10 @@
 """Sestaví statický web edice do složky docs/ (GitHub Pages i offline otevření dvojklikem).
 
 Použití:  python -I nastroje/build.py
-Vstup:    knihy/<kniha>/{kniha.yaml, glosar.yaml, strany/*.yaml, obrazky/*}
-          nastroje/web/{app.js, app.css, kniha.html, index.html}
+Vstup:    projekt.yaml                    nastavení a texty webu (šablona s popisem klíčů: projekt.example.yaml)
+          obsah/o-projektu.html           text stránky O projektu (projekt.yaml → o_projektu)
+          knihy/<kniha>/{kniha.yaml, glosar.yaml, strany/*.yaml, obrazky/*}  (složka knihy/ může chybět)
+          nastroje/web/{app.js, app.css, kniha.html, index.html, …}
 Výstup:   docs/index.html                 rozcestník knih
           docs/assets/app.js, app.css     společná aplikace
           docs/<kniha>/index.html         čtečka knihy
@@ -35,7 +37,30 @@ def nacti_yaml(text):
     return yaml.load(text, Loader=_LOADER)
 
 
-PROJEKT = nacti_yaml((KOREN / 'projekt.yaml').read_text(encoding='utf-8'))
+def nacti_projekt(cesta=None):
+    """Nastavení webu z projekt.yaml; chybějící soubor = prázdné nastavení (main() pak ohlásí chybějící `nazev`)."""
+    cesta = pathlib.Path(cesta) if cesta is not None else KOREN / 'projekt.yaml'
+    if not cesta.exists():
+        return {}
+    data = nacti_yaml(cesta.read_text(encoding='utf-8')) or {}
+    if not isinstance(data, dict):
+        raise ValueError(f'{cesta.name}: kořen musí být slovník klíč: hodnota')
+    return data
+
+
+PROJEKT = nacti_projekt()
+# Jazyk originálu knihy, která v kniha.yaml nemá klíč `jazyk` (čtou ho i další nástroje přes build.VYCHOZI_JAZYK)
+VYCHOZI_JAZYK = str(PROJEKT.get('vychozi_jazyk') or 'de').strip().lower()
+
+
+def texty_projektu():
+    """Texty čtečky knihy z projekt.yaml → texty (každý jde v kniha.yaml přepsat stejným klíčem)."""
+    return {k: v for k, v in (PROJEKT.get('texty') or {}).items() if v is not None}
+
+
+def dosad(sablona, **hodnoty):
+    """Dosadí {klíč} do textu z projekt.yaml; neznámé {…} nechá beze změny (žádná výjimka kvůli závorkám v textu)."""
+    return re.sub(r'\{(\w+)\}', lambda m: str(hodnoty[m.group(1)]) if m.group(1) in hodnoty else m.group(0), str(sablona or ''))
 
 
 def otisk(data):
@@ -48,9 +73,15 @@ def otisk(data):
 
 
 def s_verzemi(html, soubory):
-    """Doplní k odkazům na soubory ?v=<otisk obsahu>; soubory = {jméno v HTML: obsah nebo cesta}."""
+    """Doplní k odkazům na soubory ?v=<otisk obsahu>; soubory = {jméno v HTML: obsah nebo cesta}.
+
+    Shoda jen s celým názvem souboru v atributu href/src (assets/app.js, ../assets/app.js, data.js) –
+    myapp.js ani app.js.map otisk souboru app.js nedostanou."""
     for jmeno, obsah in soubory.items():
-        html = html.replace(f'{jmeno}"', f'{jmeno}?v={otisk(obsah)}"')
+        vzor = re.compile(r'((?:href|src)="(?:[^"]*/)?' + re.escape(jmeno) + r')"')
+        if vzor.search(html):
+            v = otisk(obsah)
+            html = vzor.sub(lambda m: f'{m.group(1)}?v={v}"', html)
     return html
 
 
@@ -64,35 +95,48 @@ def kopiruj_zmenene(zdroj, cil):
 esc = lambda t: htmlmod.escape(str(t or ''), quote=True)
 
 
-# Ikony sociálních sítí (Simple Icons, CC0) – vkládají se přímo do HTML, fungují i offline.
+# Ikony sociálních sítí – vkládají se přímo do HTML (fungují i offline). Facebook, Instagram, YouTube a X jsou
+# ze Simple Icons (CC0); GitHub (značky < >) a web (glóbus) jsou jednoduché vlastní tvary. Klíč, který tu není,
+# se zobrazí jako textový odkaz s názvem klíče.
+_P = lambda d: f'<path d="{d}"/>'
 IKONY = {
-    'facebook': ('Facebook', 'M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z'),
-    'instagram': ('Instagram', 'M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913a5.885 5.885 0 001.384 2.126A5.868 5.868 0 004.14 23.37c.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558a5.898 5.898 0 002.126-1.384 5.86 5.86 0 001.384-2.126c.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913a5.89 5.89 0 00-1.384-2.126A5.847 5.847 0 0019.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227a3.81 3.81 0 01-.899 1.382 3.744 3.744 0 01-1.38.896c-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421a3.716 3.716 0 01-1.379-.899 3.644 3.644 0 01-.9-1.38c-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 100 12.324 6.162 6.162 0 100-12.324zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405a1.441 1.441 0 01-2.88 0 1.44 1.44 0 012.88 0z'),
+    'facebook': ('Facebook', _P('M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z')),
+    'instagram': ('Instagram', _P('M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913a5.885 5.885 0 001.384 2.126A5.868 5.868 0 004.14 23.37c.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558a5.898 5.898 0 002.126-1.384 5.86 5.86 0 001.384-2.126c.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913a5.89 5.89 0 00-1.384-2.126A5.847 5.847 0 0019.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227a3.81 3.81 0 01-.899 1.382 3.744 3.744 0 01-1.38.896c-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421a3.716 3.716 0 01-1.379-.899 3.644 3.644 0 01-.9-1.38c-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678a6.162 6.162 0 100 12.324 6.162 6.162 0 100-12.324zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405a1.441 1.441 0 01-2.88 0 1.44 1.44 0 012.88 0z')),
+    'youtube': ('YouTube', _P('M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z')),
+    'x': ('X', _P('M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z')),
+    'github': ('GitHub', _P('M8.5 6 2.5 12l6 6 1.4-1.4L5.3 12l4.6-4.6zm7 0-1.4 1.4 4.6 4.6-4.6 4.6 1.4 1.4 6-6z')),
+    'web': ('Web', '<circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>'
+                   '<ellipse cx="12" cy="12" rx="4.2" ry="10" fill="none" stroke="currentColor" stroke-width="2"/>'
+                   '<path d="M2 12h20" fill="none" stroke="currentColor" stroke-width="2"/>'),
 }
+IKONY['twitter'] = IKONY['x']
+
+
+def _odkaz_site(klic, url, titulek, s_textem=False):
+    """Odkaz na sociální síť: ikona (známý klíč), jinak text s názvem klíče."""
+    nazev, svg = IKONY.get(klic, (str(klic).capitalize(), ''))
+    if not svg:
+        return f'<a href="{esc(url)}" target="_blank" rel="noopener" title="{esc(titulek(nazev))}">{esc(nazev)}</a>'
+    ikona = f'<svg viewBox="0 0 24 24" aria-hidden="true">{svg}</svg>'
+    if s_textem:
+        ucet = str(url).rstrip('/').rsplit('/', 1)[-1]
+        return f'<a href="{esc(url)}" target="_blank" rel="noopener" title="{esc(titulek(nazev))}">{ikona}{nazev} @{esc(ucet)}</a>'
+    return f'<a href="{esc(url)}" target="_blank" rel="noopener" title="{esc(titulek(nazev))}" aria-label="{nazev}">{ikona}</a>'
 
 
 def socialni_html():
-    out = []
-    for klic, url in (PROJEKT.get('socialni') or {}).items():
-        if not url or klic not in IKONY:
-            continue
-        nazev, d = IKONY[klic]
-        out.append(f'<a href="{esc(url)}" target="_blank" rel="noopener" title="{nazev} – {esc((PROJEKT.get("skupina") or {}).get("nazev"))}" '
-                   f'aria-label="{nazev}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{d}"/></svg></a>')
-    return ''.join(out)
+    """Ikony sociálních sítí v hlavičce (projekt.yaml → socialni); titulek doplní název skupiny, je-li zadaná."""
+    skupina = (PROJEKT.get('skupina') or {}).get('nazev')
+    titulek = lambda nazev: f'{nazev} – {skupina}' if skupina else nazev
+    return ''.join(_odkaz_site(k, url, titulek) for k, url in (PROJEKT.get('socialni') or {}).items() if url)
 
 
 def autor_socialni_html():
     """Odkazy na osobní sítě autora (projekt.yaml → autor_socialni) pro podpis na stránce O projektu."""
-    out = []
-    for klic, url in (PROJEKT.get('autor_socialni') or {}).items():
-        if not url or klic not in IKONY:
-            continue
-        nazev, d = IKONY[klic]
-        ucet = url.rstrip('/').rsplit('/', 1)[-1]
-        out.append(f'<br><a href="{esc(url)}" target="_blank" rel="noopener" title="{nazev} – {esc(PROJEKT["autor"])}">'
-                   f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{d}"/></svg>{nazev} @{esc(ucet)}</a>')
-    return ''.join(out)
+    autor = PROJEKT.get('autor')
+    titulek = lambda nazev: f'{nazev} – {autor}' if autor else nazev
+    return ''.join('<br>' + _odkaz_site(k, url, titulek, s_textem=True)
+                   for k, url in (PROJEKT.get('autor_socialni') or {}).items() if url)
 
 
 def varovani(html, zdroj):
@@ -108,11 +152,12 @@ def seo_hlava(titulek, popis, rel_cesta='', og_obrazek='assets/logo.png'):
     if len(pop) > 220:
         pop = pop[:219].rsplit(' ', 1)[0] + '…'
     base = str(PROJEKT.get('url') or '').rstrip('/')
+    locale = PROJEKT.get('locale', 'cs_CZ')
     radky = [
         f'<meta name="description" content="{esc(pop)}">',
         '<meta property="og:type" content="website">',
-        '<meta property="og:locale" content="cs_CZ">',
-        f'<meta property="og:site_name" content="{esc(PROJEKT["nazev"])}">',
+        *([f'<meta property="og:locale" content="{esc(locale)}">'] if locale else []),
+        f'<meta property="og:site_name" content="{esc(PROJEKT.get("nazev"))}">',
         f'<meta property="og:title" content="{esc(titulek)}">',
         f'<meta property="og:description" content="{esc(pop)}">',
         '<meta name="twitter:card" content="summary">',
@@ -124,6 +169,13 @@ def seo_hlava(titulek, popis, rel_cesta='', og_obrazek='assets/logo.png'):
         if og_obrazek:
             radky.append(f'<meta property="og:image" content="{esc(base)}/{esc(og_obrazek.lstrip("/"))}">')
     return '\n'.join(radky)
+
+
+def seo_popis(klic, **hodnoty):
+    """Popis stránky pro vyhledávače z projekt.yaml → seo.<klic> se zástupnými značkami {nazev}, {podtitul}, {pocet}…"""
+    P = PROJEKT
+    zaklad = dict(nazev=P.get('nazev') or '', podtitul=P.get('podtitul') or P.get('nazev') or '')
+    return dosad((P.get('seo') or {}).get(klic) or '', **{**zaklad, **hodnoty})
 
 
 def skeny_zdroje_html(zdroje):
@@ -141,10 +193,17 @@ def skeny_zdroje_html(zdroje):
     return ', '.join(polozky)
 
 
-def staticka_stranka(sablona, knihy=None, zdroje_skenu=None, seo='', katalog_js=''):
-    """Rozcestník a O projektu: doplní údaje z projekt.yaml."""
+def mailto(predmet):
+    """Odkaz mailto: na e-mail projektu s předmětem (správně URL-enkódovaným); bez e-mailu ''."""
+    email = PROJEKT.get('email')
+    if not email:
+        return ''
+    return f'mailto:{esc(email)}?subject={urllib.parse.quote(predmet)}' if predmet else f'mailto:{esc(email)}'
+
+
+def dar_html():
+    """Výzva k podpoře projektu (projekt.yaml → dar); bez údajů o daru výzva k ozvání se e-mailem, bez e-mailu ''."""
     P = PROJEKT
-    sk = P.get('skupina') or {}
     dar = P.get('dar') or {}
     casti = []
     if dar.get('odkaz'):
@@ -155,28 +214,77 @@ def staticka_stranka(sablona, knihy=None, zdroje_skenu=None, seo='', katalog_js=
         qr = (f'<figure><img src="assets/{esc(dar["qr"])}" alt="QR kód pro platbu{" na účet " + esc(dar["ucet"]) if dar.get("ucet") else ""}" width="200" height="206">'
               '<figcaption>Naskenujte v mobilní aplikaci své banky (QR platba).</figcaption></figure>') if dar.get('qr') else ''
         casti.append(f'<div class="dar-qr">{qr}<div>{ucet}</div></div>')
-    if not casti:
-        casti.append(f'<p>Chcete-li projekt podpořit, napište mi prosím na <a href="mailto:{esc(P["email"])}?subject=Podpora%20projektu">{esc(P["email"])}</a> – rád pošlu podrobnosti.</p>')
-    dar_html = ('<div class="dar"><p>Překlady vznikají ve volném čase a jejich zpracování (výpočetní kapacita pro AI, '
-                'čas na ruční kontrolu, případně tisk) něco stojí. Pokud vám edice pomáhá, ať při reenactmentu, '
-                'studiu, výzkumu nebo vedení skupiny, budu vděčný za jakýkoli příspěvek. Děkuji!</p>' + ''.join(casti) + '</div>')
+    if not casti and P.get('email'):
+        casti.append(f'<p>Chcete-li projekt podpořit, napište mi prosím na <a href="{mailto("Podpora projektu")}">{esc(P["email"])}</a> – rád pošlu podrobnosti.</p>')
+    vyzva = f'<p>{dar["vyzva"]}</p>' if dar.get('vyzva') else ''      # HTML z projekt.yaml (důvěryhodný zdroj)
+    return f'<div class="dar">{vyzva}{"".join(casti)}</div>' if vyzva or casti else ''
+
+
+def hlaseni_html():
+    """Věta „Najdete-li chybu…“ (formulář a/nebo e-mail z projekt.yaml); bez obojího ''."""
+    P = PROJEKT
+    mail_oprava = f'<a href="{mailto(P.get("nazev", "") + " – oprava")}">{esc(P["email"])}</a>' if P.get('email') else ''
+    formular = (P.get('formular') or {}).get('odeslat')
+    if formular:
+        return (f'Najdete-li chybu, nahlaste ji prosím přes <a href="{esc(formular.replace("/formResponse", "/viewform"))}" '
+                f'target="_blank" rel="noopener">formulář</a> (v knize je u každé strany odkaz „nahlásit chybu“, který stranu '
+                f'předvyplní sám)' + (f', nebo napište na {mail_oprava}.' if mail_oprava else '.'))
+    return f'Najdete-li chybu, dejte prosím vědět na {mail_oprava}.' if mail_oprava else ''
+
+
+def paticka_html():
+    """Patička statických stránek; autor, e-mail, skupina a verze se vypíšou jen tehdy, jsou-li v projekt.yaml."""
+    P = PROJEKT
+    sk = P.get('skupina') or {}
+    casti = ['<a href="index.html">Knihovna</a>', '<a href="hledani.html">Hledání</a>', '<a href="o-projektu.html">O projektu</a>']
+    kontakt = ', '.join(x for x in (esc(P.get('autor')), f'<a href="mailto:{esc(P["email"])}">{esc(P["email"])}</a>' if P.get('email') else '') if x)
+    if kontakt:
+        casti.append(kontakt)
+    if sk.get('nazev'):
+        casti.append(f'pro skupinu <a href="{esc(sk.get("url"))}" target="_blank" rel="noopener">{esc(sk["nazev"])}</a>'
+                     if sk.get('url') else f'pro skupinu {esc(sk["nazev"])}')
+    if P.get('verze'):
+        casti.append(f'<span class="verze">verze {esc(P["verze"])}</span>')
+    return ' · '.join(casti)
+
+
+def obsah_o_projektu():
+    """Text stránky O projektu: soubor z projekt.yaml → o_projektu (výchozí obsah/o-projektu.html), jinak základní
+    obsah (podpora, autor, zdroje skenů) z údajů v projekt.yaml. Soubor smí obsahovat zástupné značky {{…}}."""
+    soubor = KOREN / str(PROJEKT.get('o_projektu') or 'obsah/o-projektu.html')
+    if soubor.is_file():   # úvodní komentář souboru (návod k zástupným značkám) do webu nepatří
+        return re.sub(r'\A\s*<!--.*?-->[ \t]*\n?', '', soubor.read_text(encoding='utf-8'), count=1, flags=re.S)
+    casti = []
+    if dar_html():
+        casti.append('  <h2 class="sekce">Podpora projektu</h2>\n  {{DAR}}\n')
+    if PROJEKT.get('autor') or PROJEKT.get('email'):
+        mail = '<br><a href="mailto:{{EMAIL}}">{{EMAIL}}</a>' if PROJEKT.get('email') else ''
+        casti.append(f'  <h2 class="sekce">Autor</h2>\n  <p class="podpis">{{{{AUTOR}}}}{mail}{{{{AUTOR_SOCIALNI}}}}</p>\n')
+    casti.append('{{SKENY_ODSTAVEC}}')
+    return '\n'.join(casti)
+
+
+def staticka_stranka(sablona, knihy=None, zdroje_skenu=None, seo='', katalog_js=''):
+    """Rozcestník, Hledání a O projektu: doplní texty a údaje z projekt.yaml."""
+    P = PROJEKT
+    sk = P.get('skupina') or {}
     repo = (f' Nebo založte issue na <a href="{esc(P["repozitar"])}/issues" target="_blank" rel="noopener">GitHubu</a>.'
             if P.get('repozitar') else '')
-    mail_oprava = f'<a href="mailto:{esc(P["email"])}?subject=Vojensk%C3%A9%20manu%C3%A1ly%20%E2%80%93%20oprava">{esc(P["email"])}</a>'
-    formular = (P.get('formular') or {}).get('odeslat')
-    hlaseni = (f'Najdete-li chybu, nahlaste ji prosím přes <a href="{esc(formular.replace("/formResponse", "/viewform"))}" '
-               f'target="_blank" rel="noopener">formulář</a> (v knize je u každé strany odkaz „nahlásit chybu“, který stranu '
-               f'předvyplní sám), nebo napište na {mail_oprava}.' if formular else f'Najdete-li chybu, dejte prosím vědět na {mail_oprava}.')
-    paticka = (f'<a href="index.html">Knihovna</a> · <a href="hledani.html">Hledání</a> · <a href="o-projektu.html">O projektu</a> · '
-               f'{esc(P["autor"])}, <a href="mailto:{esc(P["email"])}">{esc(P["email"])}</a> · '
-               f'pro skupinu <a href="{esc(sk.get("url"))}" target="_blank" rel="noopener">{esc(sk.get("nazev"))}</a> · '
-               f'<span class="verze">verze {esc(P.get("verze"))}</span>')
+    skeny = skeny_zdroje_html(zdroje_skenu)
     t = (WEB / sablona).read_text(encoding='utf-8')
-    for k, v in {'{{WEB}}': esc(P['nazev']), '{{PODTITUL}}': esc(P.get('podtitul')), '{{AUTOR}}': esc(P['autor']),
-                 '{{EMAIL}}': esc(P['email']), '{{SKUPINA}}': esc(sk.get('nazev')), '{{SKUPINA_URL}}': esc(sk.get('url')),
-                 '{{DAR}}': dar_html, '{{REPO}}': repo, '{{PATICKA}}': paticka, '{{SOCIALNI}}': socialni_html(),
-                 '{{AUTOR_SOCIALNI}}': autor_socialni_html(), '{{HLASENI}}': hlaseni,
-                 '{{SKENY_ZDROJE}}': skeny_zdroje_html(zdroje_skenu), '{{SEO}}': seo}.items():
+    # 1) texty z projekt.yaml (HTML, mohou obsahovat zástupné značky), 2) údaje (escapované)
+    uvod, ai = P.get('uvod'), P.get('ai_upozorneni')
+    for k, v in {'{{OBSAH}}': obsah_o_projektu() if '{{OBSAH}}' in t else '',
+                 '{{UVOD}}': f'<p class="uvod">{uvod}</p>' if uvod else '',
+                 '{{AI_UPOZORNENI}}': f'<p class="upozorneni">{ai}</p>' if ai else ''}.items():
+        t = t.replace(k, v)
+    for k, v in {'{{WEB}}': esc(P.get('nazev')), '{{NAZEV_URL}}': urllib.parse.quote(str(P.get('nazev') or '')),
+                 '{{PODTITUL}}': esc(P.get('podtitul')), '{{AUTOR}}': esc(P.get('autor')),
+                 '{{EMAIL}}': esc(P.get('email')), '{{SKUPINA}}': esc(sk.get('nazev')), '{{SKUPINA_URL}}': esc(sk.get('url')),
+                 '{{DAR}}': dar_html(), '{{REPO}}': repo, '{{PATICKA}}': paticka_html(), '{{SOCIALNI}}': socialni_html(),
+                 '{{AUTOR_SOCIALNI}}': autor_socialni_html(), '{{HLASENI}}': hlaseni_html(),
+                 '{{SKENY_ODSTAVEC}}': f'  <p class="m">Skeny tisků: {skeny}.</p>\n' if skeny else '',
+                 '{{SKENY_ZDROJE}}': skeny, '{{SEO}}': seo}.items():
         t = t.replace(k, v)
     if knihy is not None:
         t = t.replace('/*KNIHY*/[]', json.dumps(knihy, ensure_ascii=False))
@@ -268,14 +376,12 @@ JAZYKY = {
     'pl': dict(nazev='Polština', orig='Polský originál', titul='Karta tytułowa', norm=norm_obecna, koncovky=()),
     'cs': dict(nazev='Čeština', orig='Český originál', titul='Titulní list', norm=norm_obecna, koncovky=()),
 }
-KONCOVKY_JAZYK = {k: v['koncovky'] for k, v in JAZYKY.items()}
-TITULNI_LIST = {k: v['titul'] for k, v in JAZYKY.items()}
-NORM = {k: v['norm'] for k, v in JAZYKY.items()}
 
 
 def jazyk_info(kod):
-    """Vrátí konfiguraci jazyka; neznámý ISO kód bezpečně spadne na norm_obecna bez KeyError."""
-    kod = str(kod or 'de').strip().lower()
+    """Vrátí konfiguraci jazyka; neznámý ISO kód bezpečně spadne na norm_obecna bez KeyError.
+    Bez kódu platí výchozí jazyk projektu (projekt.yaml → vychozi_jazyk)."""
+    kod = str(kod or VYCHOZI_JAZYK).strip().lower()
     if kod in JAZYKY:
         return JAZYKY[kod]
     return dict(nazev=kod.upper(), orig='Originál', titul='Titulní list', norm=norm_obecna, koncovky=())
@@ -306,9 +412,6 @@ def hledaci_data(meta, jazyk, ji, pages, blocks, sections, hesla, out_root=None)
     folia = [folio_text(p, meta.get('strankovani')) for p in pages]
     cil = (pathlib.Path(out_root) if out_root is not None else DOCS) / 'hledani'
     cil.mkdir(parents=True, exist_ok=True)
-    stary = cil / f"{meta['id']}.js"          # dřívější společný soubor obou jazyků
-    if stary.exists():
-        stary.unlink()
     soubory = []
     for cast, (pripona, klic) in enumerate((('cs', 'cs'), ('or', 'de'))):
         text = dict(p=folia, b=[[plain(b.get(klic)), idx_oddilu.get(b.get('s'), -1), b['p']] for b in blocks])
@@ -317,7 +420,7 @@ def hledaci_data(meta, jazyk, ji, pages, blocks, sections, hesla, out_root=None)
         jmeno = f"{meta['id']}.{pripona}.js"
         (cil / jmeno).write_text(js, encoding='utf-8')
         soubory.append(f"hledani/{jmeno}?v={otisk(js)}")
-    return dict(id=meta['id'], nazev=meta['nazev'], autor=meta['autor'], rok=meta['rok'], jazyk=jazyk, jazyk_nazev=ji['nazev'],
+    return dict(id=meta['id'], nazev=meta['nazev'], autor=meta.get('autor') or '', rok=meta.get('rok') or '', jazyk=jazyk, jazyk_nazev=ji['nazev'],
                 bloku=len(blocks), f=soubory,
                 oddily=[[s['id'], titul_oddilu(s), folia[s['p']] if s.get('p') is not None and s['p'] < len(folia) else ''] for s in sections],
                 hesla=[[h['id'], h['cs'], (h['de'] or [])[:4], len(h['v'])] for h in hesla])
@@ -480,18 +583,52 @@ def vyskyty_hesel(hesla, texty, zavorky, klice_hesla):
 
 
 def poradi(kniha_dir, meta=None):
-    """Pořadí stran edice = pořadí skenů (pole `sken`); funguje pro foliaci i stránkování."""
+    """Pořadí stran edice = pořadí skenů (pole `sken`); funguje pro foliaci i stránkování.
+    Parametr `meta` se nepoužívá – zůstává jen kvůli kompatibilitě volání poradi(kniha_dir, meta)."""
     klice = []
-    for f in (kniha_dir / 'strany').glob('*.yaml'):
+    for f in (pathlib.Path(kniha_dir) / 'strany').glob('*.yaml'):
         m = re.search(r'^sken:\s*(\d+)', f.read_text(encoding='utf-8'), flags=re.M)
         klice.append((int(m.group(1)) if m else 10 ** 6, f.stem))
     return [i for _, i in sorted(klice)]
 
 
+def nacti_metadata(kniha_dir):
+    """kniha.yaml s kontrolou povinných klíčů (čitelná chyba místo KeyError uprostřed buildu).
+
+    Povinné: `nazev` a `sken` s `url_strana` a `url_obrazek` (čtečka z nich skládá odkazy na skeny stran).
+    `id` je výchozí název složky; ostatní klíče (autor, rok, nazev_orig, predsadka…) jsou volitelné."""
+    kniha_dir = pathlib.Path(kniha_dir)
+    meta = nacti_yaml((kniha_dir / 'kniha.yaml').read_text(encoding='utf-8')) or {}
+    if not isinstance(meta, dict):
+        raise ValueError(f'kniha {kniha_dir.name}: kniha.yaml musí být slovník klíč: hodnota')
+    meta.setdefault('id', kniha_dir.name)
+    chybi = [k for k in ('nazev', 'sken') if not meta.get(k)]
+    if not chybi:
+        if not isinstance(meta['sken'], dict):
+            raise ValueError(f"kniha {meta['id']}: klíč 'sken' musí být slovník (instituce, url_strana, url_obrazek…)")
+        chybi = [f'sken.{k}' for k in ('url_strana', 'url_obrazek') if not meta['sken'].get(k)]
+    if chybi:
+        raise ValueError(f"kniha {meta['id']}: chybí povinný klíč " + ', '.join(f"'{k}'" for k in chybi) + ' v kniha.yaml')
+    return meta
+
+
+def autor_rok(meta, oddelovac):
+    """„autor<oddělovač>rok“ z vyplněných údajů (bez prázdných částí)."""
+    return oddelovac.join(str(x) for x in (meta.get('autor'), meta.get('rok')) if x)
+
+
+def vychozi_stav(strana):
+    """Stav strany bez pole `stav`: bez bloků chybi_original, všechny bloky s překladem prelozeno, jinak chybi_preklad."""
+    bloky = [b for b in strana.get('bloky') or [] if b.get('typ') != 'obrazek']
+    if not bloky:
+        return 'chybi_original'
+    return 'prelozeno' if all(b.get('cs') not in (None, '') for b in bloky) else 'chybi_preklad'
+
+
 def build_kniha(kniha_dir, prisne=False, out_root=None):
     kniha_dir = pathlib.Path(kniha_dir)
-    meta = nacti_yaml((kniha_dir / 'kniha.yaml').read_text(encoding='utf-8'))
-    jazyk = meta.get('jazyk', 'de')
+    meta = nacti_metadata(kniha_dir)
+    jazyk = meta.get('jazyk') or VYCHOZI_JAZYK
     glos = glosar_io.nacti_glosar(kniha_dir, jazyk=jazyk)
     ji = jazyk_info(jazyk)
     norm, koncovky = ji['norm'], ji['koncovky']
@@ -523,7 +660,9 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
         stack.append(len(sections) - 1)
         return sec
 
-    for pidx, pid in enumerate(poradi(kniha_dir, meta)):
+    predsadka = meta.get('predsadka')            # chybí = titulní list „titul“; prázdný seznam = bez předsádky
+    prvni_predsadky = (['titul'] if predsadka is None else list(predsadka) or [None])[0]
+    for pidx, pid in enumerate(poradi(kniha_dir)):
         try:
             d = nacti_yaml((kniha_dir / 'strany' / f'{pid}.yaml').read_text(encoding='utf-8'))
             if not isinstance(d, dict):
@@ -539,7 +678,7 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
                 sections[stack.pop()]['do'] = od
             pending_frontispis = dict(p=pidx, od=od, blocks=[])
         prvni = (d.get('bloky') or [{}])[0]
-        if pid == meta.get('predsadka', ['titul'])[0] and not sections and prvni.get('typ') != 'nadpis':
+        if pid == prvni_predsadky and not sections and prvni.get('typ') != 'nadpis':
             new_section(1, 'Titulní list', ji['titul'], pidx, od)
         for b in d.get('bloky') or []:
             t = b.get('typ')
@@ -563,7 +702,7 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
                 rec['z'] = 1
             blocks.append(rec)
         pages.append(dict(id=pid, list=d.get('list'), strana=d.get('strana'), sken=d.get('sken'),
-                          stav=d.get('stav'), od=od, do=len(blocks),
+                          stav=d.get('stav') or vychozi_stav(d), od=od, do=len(blocks),
                           pozn={str(n['n']): n['text'] for n in d.get('poznamky') or []}))
         if d.get('sken_jinde'):  # strana chybí v hlavním skenu – náhled z jiného exempláře / vydání
             sj = d['sken_jinde']
@@ -660,73 +799,97 @@ def build_kniha(kniha_dir, prisne=False, out_root=None):
     for p in pages:
         stats[p['stav']] = stats.get(p['stav'], 0) + 1
     data = dict(meta={k: meta[k] for k in meta if k not in ('poznamky_k_prekladu',)},
-                projekt=dict(nazev=PROJEKT['nazev'], email=PROJEKT['email'], autor=PROJEKT['autor'], verze=PROJEKT.get('verze'),
-                             formular=PROJEKT.get('formular') if (PROJEKT.get('formular') or {}).get('odeslat') else None),
+                projekt=dict(nazev=PROJEKT.get('nazev'), email=PROJEKT.get('email'), autor=PROJEKT.get('autor'), verze=PROJEKT.get('verze'),
+                             formular=PROJEKT.get('formular') if (PROJEKT.get('formular') or {}).get('odeslat') else None,
+                             texty=texty_projektu()),
                 kategorie=glos.get('kategorie', {}), stranky=pages, bloky=bloky_inline, bloky_pocet=len(blocks),
                 casti=casti_meta, oddily=sections, hesla=hesla, demap=demap_presne, demapx=demap_vyjimky,
-                koncovky=koncovky, orig_nazev=ji['orig'], stav=stats, overeno=sum(1 for p in pages if p.get('ov')), titul_zaloha=titul_zaloha)
+                koncovky=koncovky, orig_nazev=ji['orig'], jazyk=jazyk, stav=stats, overeno=sum(1 for p in pages if p.get('ov')), titul_zaloha=titul_zaloha)
     js = 'window.EDICE = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')) + ';\n'
     (out / 'data.js').write_text(js, encoding='utf-8')
     hledani = hledaci_data(meta, jazyk, ji, pages, blocks, sections, hesla, out_root=out_root)
     html = (WEB / 'kniha.html').read_text(encoding='utf-8')
     html = s_verzemi(html, {'data.js': js, 'jadro.js': WEB / 'jadro.js', 'app.js': WEB / 'app.js', 'app.css': WEB / 'app.css', 'tema.js': WEB / 'tema.js'})
-    kniha_popis = meta.get('popis') or f"{meta['nazev']} ({meta['autor']}, {meta['rok']}) – dvojjazyčná edice s českým překladem a věcným rejstříkem."
+    sken = meta['sken']
+    texty = {**texty_projektu(), **{k: meta[k] for k in ('preklad_paticka',) if k in meta}}
+    kniha_popis = meta.get('popis') or re.sub(r'\s*\(\s*\)', '', seo_popis('kniha', nazev=meta['nazev'], autor=meta.get('autor') or '',
+                                                                    rok=meta.get('rok') or '', autor_rok=autor_rok(meta, ', ')))
     kniha_og_img = f"{meta['id']}/obrazky/{titul_zaloha}" if titul_zaloha else 'assets/logo.png'
-    html = html.replace('{{SEO}}', seo_hlava(f"{meta['nazev']} – {meta['autor']} ({meta['rok']})", kniha_popis, f"{meta['id']}/", kniha_og_img))
-    html = html.replace('{{NAZEV}}', esc(meta['nazev'])).replace('{{AUTOR}}', esc(meta['autor'])).replace('{{ROK}}', esc(meta['rok']))
-    html = html.replace('{{WEB}}', esc(PROJEKT['nazev'])).replace('{{EMAIL}}', esc(PROJEKT['email']))
+    seo_titulek = meta['nazev'] + (f" – {meta['autor']}" if meta.get('autor') else '') + (f" ({meta['rok']})" if meta.get('rok') else '')
+    html = html.replace('{{SEO}}', seo_hlava(seo_titulek, kniha_popis, f"{meta['id']}/", kniha_og_img))
+    titulek = meta['nazev'] + (' – ' + autor_rok(meta, ' ') if autor_rok(meta, ' ') else '')
+    html = html.replace('{{TITULEK}}', esc(titulek)).replace('{{AUTOR_ROK}}', esc(autor_rok(meta, ' · ')))
+    html = html.replace('{{NAZEV}}', esc(meta['nazev'])).replace('{{AUTOR}}', esc(meta.get('autor'))).replace('{{ROK}}', esc(meta.get('rok')))
+    html = html.replace('{{WEB}}', esc(PROJEKT.get('nazev'))).replace('{{EMAIL}}', esc(PROJEKT.get('email')))
     html = html.replace('{{PODTITUL}}', esc(PROJEKT.get('podtitul')))
     html = html.replace('{{SOCIALNI}}', socialni_html())
     html = html.replace('{{VERZE_WEBU}}', esc(PROJEKT.get('verze')))
-    html = html.replace('{{SKEN_ZDROJ}}', esc(meta['sken'].get('paticka') or ('Sken: ' + meta['sken'].get('instituce', ''))))
+    # patička knihy: zdroj skenu · překlad – nahlásit chybu (odkaz jen s e-mailem nebo formulářem z projekt.yaml)
+    pata = [esc(sken.get('paticka') or (f"Sken: {sken['instituce']}" if sken.get('instituce') else ''))]
+    hlasit = ''
+    if PROJEKT.get('email') or (PROJEKT.get('formular') or {}).get('odeslat'):
+        href = mailto(f"{meta['nazev']} – oprava") or '#'
+        hlasit = f'<a href="{href}" data-hlasit="">nahlaste chybu</a>'
+    preklad = esc(texty.get('preklad_paticka'))
+    if preklad or hlasit:
+        pata.append(f'{preklad} –\n  {hlasit}' if preklad and hlasit else preklad or hlasit)
+    if PROJEKT.get('verze'):
+        pata.append(f'<span class="verze">verze {esc(PROJEKT["verze"])}</span>')
+    pata = [x for x in pata if x]
+    html = html.replace('{{PATICKA_KNIHY}}', ' ·\n  ' + ' · '.join(pata) if pata else '')
     html = html.replace('{{PREDMET}}', urllib.parse.quote(f"{meta['nazev']} – oprava"))
     (out / 'index.html').write_text(varovani(html, 'nastroje/web/kniha.html (texty knihy v knihy/<kniha>/)'), encoding='utf-8')
-    print(f"web {PROJEKT.get('verze')} · {meta['id']}: {len(pages)} stran (ověřeno člověkem {data['overeno']}), {len(blocks)} bloků, {len(sections)} oddílů, {len(hesla)} hesel, data.js {len(js) // 1024} kB, {stats}")
-    return dict(id=meta['id'], nazev=meta['nazev'], nazev_orig=meta['nazev_orig'], autor=meta['autor'], autor_razeni=meta.get('autor_razeni') or meta['autor'], rok=meta['rok'],
+    print(f"web {PROJEKT.get('verze') or '–'} · {meta['id']}: {len(pages)} stran (ověřeno člověkem {data['overeno']}), {len(blocks)} bloků, {len(sections)} oddílů, {len(hesla)} hesel, data.js {len(js) // 1024} kB, {stats}")
+    return dict(id=meta['id'], nazev=meta['nazev'], nazev_orig=meta.get('nazev_orig') or '', autor=meta.get('autor') or '',
+                autor_razeni=meta.get('autor_razeni') or meta.get('autor') or '', rok=meta.get('rok') or '',
                 jazyk=jazyk, jazyk_nazev=ji['nazev'], popis=meta.get('popis', ''), stav=stats, stran=len(pages), overeno=data['overeno'],
-                _sken=(meta['sken'].get('instituce'), meta['sken'].get('portal')), _hledani=hledani)
+                _sken=(sken.get('instituce'), sken.get('portal')), _hledani=hledani)
 
 
-def main():
-    prisne = '--prisne' in sys.argv
-    sys.stdout.reconfigure(encoding='utf-8')
-    DOCS.mkdir(exist_ok=True)
-    (DOCS / 'assets').mkdir(exist_ok=True)
+def postav_web(docs=None, knihy_dir=None, prisne=False):
+    """Sestaví celý web do složky docs (výchozí DOCS) z knih v knihy_dir (výchozí KOREN/knihy).
+    Bez složky knih nebo bez knih vznikne web s prázdnou knihovnou."""
+    docs = pathlib.Path(docs) if docs is not None else DOCS
+    knihy_dir = pathlib.Path(knihy_dir) if knihy_dir is not None else KOREN / 'knihy'
+    if not PROJEKT.get('nazev'):
+        raise ValueError("projekt.yaml: chybí povinný klíč 'nazev' (název webu)")
+    docs.mkdir(exist_ok=True)
+    (docs / 'assets').mkdir(exist_ok=True)
     for f in ('jadro.js', 'app.js', 'hledani.js', 'app.css', 'tema.js', 'logo.png', 'favicon.png', 'fonts.css'):
-        shutil.copy2(WEB / f, DOCS / 'assets' / f)
-    shutil.copytree(WEB / 'fonts', DOCS / 'assets' / 'fonts', dirs_exist_ok=True)
-    if (PROJEKT.get('dar') or {}).get('qr'):
-        shutil.copy2(WEB / PROJEKT['dar']['qr'], DOCS / 'assets' / PROJEKT['dar']['qr'])
-    knihy = [build_kniha(d, prisne=prisne) for d in sorted((KOREN / 'knihy').iterdir()) if (d / 'kniha.yaml').exists()]
+        shutil.copy2(WEB / f, docs / 'assets' / f)
+    shutil.copytree(WEB / 'fonts', docs / 'assets' / 'fonts', dirs_exist_ok=True)
+    for stary in (docs / 'assets' / 'fonts').iterdir():   # fonty, které už v nastroje/web/fonts nejsou
+        if stary.is_file() and not (WEB / 'fonts' / stary.name).exists():
+            stary.unlink()
+    qr = (PROJEKT.get('dar') or {}).get('qr')
+    if qr:
+        if (WEB / qr).is_file():
+            shutil.copy2(WEB / qr, docs / 'assets' / qr)
+        else:
+            print(f'  ! projekt.yaml → dar.qr: soubor nastroje/web/{qr} neexistuje, QR kód se nezobrazí')
+    slozky = sorted(d for d in knihy_dir.iterdir() if (d / 'kniha.yaml').exists()) if knihy_dir.is_dir() else []
+    if not slozky:
+        print(f'  ! žádná kniha ({knihy_dir.name}/<kniha>/kniha.yaml) – web bude mít prázdnou knihovnu')
+    knihy = [build_kniha(d, prisne=prisne, out_root=docs) for d in slozky]
     zdroje_skenu = [k.pop('_sken') for k in knihy]
     # rozcestník: knihy chronologicky podle roku vydání (rok z kniha.yaml; bez roku na konec)
     knihy.sort(key=lambda k: (int(m.group()) if (m := re.search(r'\d{3,4}', str(k.get('rok') or ''))) else 9999, k['id']))
     katalog = katalog_hledani([k.pop('_hledani') for k in knihy])
     katalog_js = 'window.HLEDANI_KATALOG = ' + json.dumps(katalog, ensure_ascii=False, separators=(',', ':')) + ';\n'
-    (DOCS / 'hledani').mkdir(exist_ok=True)
-    (DOCS / 'hledani' / 'katalog.js').write_text(katalog_js, encoding='utf-8')
+    (docs / 'hledani').mkdir(exist_ok=True)
+    (docs / 'hledani' / 'katalog.js').write_text(katalog_js, encoding='utf-8')
     platne = {'katalog.js'} | {f'{k["id"]}.{p}.js' for k in knihy for p in ('cs', 'or')}
-    for stary in (DOCS / 'hledani').glob('*.js'):     # texty knih, které už v knihovně nejsou, a starý formát <kniha>.js
+    for stary in (docs / 'hledani').glob('*.js'):     # texty knih, které už v knihovně nejsou, a starý formát <kniha>.js
         if stary.name not in platne:
             stary.unlink()
-    seo_idx = seo_hlava(
-        PROJEKT['nazev'],
-        f"{PROJEKT.get('podtitul') or PROJEKT['nazev']}. Dvojjazyčné edice {len(knihy)} vojenských traktátů ze 16. a 17. století s věcným rejstříkem a odkazy na skeny.",
-        '',
-    )
-    seo_o = seo_hlava(
-        f"O projektu – {PROJEKT['nazev']}",
-        f"O projektu {PROJEKT['nazev']}: dvojjazyčné edice raně novověkých vojenských příruček, metodika překladu, zdroje skenů a možnosti zapojení.",
-        'o-projektu.html',
-    )
-    (DOCS / 'index.html').write_text(varovani(staticka_stranka('index.html', knihy, seo=seo_idx), 'nastroje/web/index.html'), encoding='utf-8')
-    (DOCS / 'o-projektu.html').write_text(varovani(staticka_stranka('o-projektu.html', zdroje_skenu=zdroje_skenu, seo=seo_o), 'nastroje/web/o-projektu.html'), encoding='utf-8')
-    seo_h = seo_hlava(
-        f"Hledání a glosář – {PROJEKT['nazev']}",
-        f"Hledání v překladech i originálech všech {len(knihy)} knih a společný glosář vojenských termínů 16. a 17. století s výskyty v jednotlivých knihách.",
-        'hledani.html',
-    )
-    (DOCS / 'hledani.html').write_text(varovani(staticka_stranka('hledani.html', seo=seo_h, katalog_js=katalog_js), 'nastroje/web/hledani.html'), encoding='utf-8')
+    nazev = PROJEKT['nazev']
+    seo_idx = seo_hlava(nazev, seo_popis('index', pocet=len(knihy)), '')
+    seo_o = seo_hlava(f"O projektu – {nazev}", seo_popis('o_projektu', pocet=len(knihy)), 'o-projektu.html')
+    (docs / 'index.html').write_text(varovani(staticka_stranka('index.html', knihy, seo=seo_idx), 'nastroje/web/index.html'), encoding='utf-8')
+    (docs / 'o-projektu.html').write_text(varovani(staticka_stranka('o-projektu.html', zdroje_skenu=zdroje_skenu, seo=seo_o),
+                                                   'nastroje/web/o-projektu.html a ' + str(PROJEKT.get('o_projektu') or 'obsah/o-projektu.html')), encoding='utf-8')
+    seo_h = seo_hlava(f"Hledání a glosář – {nazev}", seo_popis('hledani', pocet=len(knihy)), 'hledani.html')
+    (docs / 'hledani.html').write_text(varovani(staticka_stranka('hledani.html', seo=seo_h, katalog_js=katalog_js), 'nastroje/web/hledani.html'), encoding='utf-8')
     base = str(PROJEKT.get('url') or '').rstrip('/')
     if base:
         cesty = [f'{base}/', f'{base}/hledani.html', f'{base}/o-projektu.html'] + [f'{base}/{k["id"]}/' for k in knihy]
@@ -734,9 +897,21 @@ def main():
                    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                    + ''.join(f'  <url><loc>{esc(u)}</loc></url>\n' for u in cesty)
                    + '</urlset>\n')
-        (DOCS / 'sitemap.xml').write_text(sitemap, encoding='utf-8')
-        (DOCS / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n', encoding='utf-8')
-    (DOCS / '.nojekyll').write_text('', encoding='utf-8')
+        (docs / 'sitemap.xml').write_text(sitemap, encoding='utf-8')
+        (docs / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n', encoding='utf-8')
+    (docs / '.nojekyll').write_text('', encoding='utf-8')
+    return knihy
+
+
+def main():
+    sys.stdout.reconfigure(encoding='utf-8')
+    if {'-h', '--help'} & set(sys.argv[1:]):
+        print(__doc__)
+        return
+    try:
+        postav_web(prisne='--prisne' in sys.argv)
+    except ValueError as e:          # chybějící povinný údaj v projekt.yaml / kniha.yaml
+        sys.exit(f'CHYBA: {e}')
 
 
 if __name__ == '__main__':

@@ -200,7 +200,7 @@ Fáze 5 (Výkon, optimalizace médií a SEO)
 
 ### ✅ Fáze 4 — Vícejazyčnost, sdílený glosář (Varianta A) a vyhledávání napříč knihovnou *(HOTOVO)*
 
-**Cíl:** Připravit projekt na libovolné další jazyky (FR, LA, ES, NL…), odstranit duplikaci a drift glosářů přes třívrstvý pojmový model (podrobná specifikace v [`GLOSAR.md`](GLOSAR.md)) a doplnit vyhledávání + filtry na úvodní stránce knihovny.
+**Cíl:** Připravit projekt na libovolné další jazyky (FR, LA, ES, NL…), odstranit duplikaci a drift glosářů přes třívrstvý pojmový model (podrobná specifikace v [`GLOSAR.md`](../GLOSAR.md)) a doplnit vyhledávání + filtry na úvodní stránce knihovny.
 
 Fáze je rozdělena do **3 samostatných mezikroků**, které na sebe čistě navazují a každý končí zeleným buildem a testy:
 
@@ -216,9 +216,9 @@ Fáze je rozdělena do **3 samostatných mezikroků**, které na sebe čistě na
 - **Dotčené soubory:** `nastroje/build.py`, `nastroje/over_strany.py`, `nastroje/web/app.js`, `testy/*`.
 - **Definition of Done:** ✅ Splněno (21/21 testů OK, `build.py --prisne` OK).
 
-#### ✅ Mezikrok 4.2 — Třívrstvý sdílený glosář (Varianta A — viz [`GLOSAR.md`](GLOSAR.md)) (`C1`) *(HOTOVO)*
+#### ✅ Mezikrok 4.2 — Třívrstvý sdílený glosář (Varianta A — viz [`GLOSAR.md`](../GLOSAR.md)) (`C1`) *(HOTOVO)*
 - **Úkoly:**
-  - [x] **Rozhodnutí 13 nalezených driftů/kolizí** (`basta` → `bašta`, `svah` → `svah-hradba`, `most` → `most`, `rota` vs. `rada`, `zaloha` vs. `lecka`, `pulmesic` vs. `pulmesic-sik`, `slechtic-od-del`, `protimina`, `heslo`, `hlidka`, `kridlo`, `obchuzka`, `stanoviste` — viz `GLOSAR.md § 4`).
+  - [x] **Rozhodnutí 13 nalezených driftů/kolizí** (`basta` → `bašta`, `svah` → `svah-hradba`, `most` → `most`, `rota` vs. `rada`, `zaloha` vs. `lecka`, `pulmesic` vs. `pulmesic-sik`, `slechtic-od-del`, `protimina`, `heslo`, `hlidka`, `kridlo`, `obchuzka`, `stanoviste` — viz [`archiv/GLOSAR_migrace.md`](GLOSAR_migrace.md), dříve `GLOSAR.md § 4`).
   - [x] **Sdílený loader `nastroje/glosar_io.py`:** deterministický merge `glosar/zaklad.yaml` ← `glosar/jazyky/<jazyk>.yaml` ← `knihy/<slug>/glosar.yaml` s prioritou knižních homonym.
   - [x] **Napojení na `build.py`, `over_strany.py` a `over_glosar_odkazy.py`.**
   - [x] **Migrace stávajících 8 knih:** `glosar/zaklad.yaml` (957 pojmů), `glosar/jazyky/de.yaml` (766), `glosar/jazyky/it.yaml` (247), knižní `glosar.yaml` ztenčeny z `3 159` → `78` hesel (0 nově rozbitých odkazů, +204 dříve nefunkčních `{…}` automaticky opraveno).
@@ -227,10 +227,10 @@ Fáze je rozdělena do **3 samostatných mezikroků**, které na sebe čistě na
 - **Dotčené soubory:** `GLOSAR.md`, `glosar/*`, `nastroje/glosar_io.py`, `knihy/*/glosar.yaml`, `nastroje/{build.py,over_strany.py,over_glosar_odkazy.py}`, `testy/test_glosar.py`, `README.md`, `PRIDANI_KNIHY.md`.
 - **Doladění (zjištěno revizí 2026-12-03, `revize02.md`):**
   - [x] Test kolizí tvarů slíbený v `GLOSAR.md § 5` bod 3 doplněn (`test_kolize_tvaru_jsou_rozhodnute`); kolize jsou zapsané v `glosar/jazyky/{de,it}.yaml` (`homonyma` / `k_rozhodnuti`).
-  - [x] Rozhodnuto 36 německých a 6 italských kolizí z `k_rozhodnuti` (obě sekce jsou prázdné). Rozhodnutí jsou zapsaná v [`glosar/ROZHODNUTI.md`](glosar/ROZHODNUTI.md) a vygenerovaná přes `nastroje/kolize_glosare.py` → `glosar/KOLIZE_K_ROZHODNUTI.md`. Po rozhodnutí přeloženy i dotčené pasáže (Feldoberster, Lermenplatz, Zugordnung, Beutmeister, Kriegs Oberster).
+  - [x] Rozhodnuto 36 německých a 6 italských kolizí z `k_rozhodnuti` (obě sekce jsou prázdné). Rozhodnutí jsou zapsaná v `glosar/ROZHODNUTI.md` (soubor už v repozitáři není) a vygenerovaná přes `nastroje/kolize_glosare.py` → `glosar/KOLIZE_K_ROZHODNUTI.md`. Po rozhodnutí přeloženy i dotčené pasáže (Feldoberster, Lermenplatz, Zugordnung, Beutmeister, Kriegs Oberster).
   - [x] Pokyny agentům (`.claude/agents/*.md`) a `PRAVIDLA_PREKLADU.md` § 3 odkazují na všechny tři vrstvy a na výpis sloučeného glosáře `python -I nastroje/glosar_io.py knihy/<kniha>`.
   - [x] Zrušen parametr `povolit`. Zákazy `nepouzivat` se kontrolují kontextově: platí jen tam, kde originál obsahuje tvar hesla nebo kde na heslo vede `{Termín}`. Kontrola originálu i rejstřík dávají přednost nejdelšímu spojení (*Oberste Feldhauptman*, „nejvyšší polní hejtman“).
-  - [x] Logická revize glosáře ([`glosar/REVIZE_GLOSARE.md`](glosar/REVIZE_GLOSARE.md)) přinesla tyto opravy:
+  - [x] Logická revize glosáře (`glosar/REVIZE_GLOSARE.md`, soubor už v repozitáři není) přinesla tyto opravy:
     - zúžené výrazy `hledat`, které chytaly cizí slova;
     - odstraněno 35 zbytečných knižních záznamů;
     - sloučená hesla `delo`, `hradba` a `proviantni-pan`;

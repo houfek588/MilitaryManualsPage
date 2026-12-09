@@ -1,6 +1,9 @@
-"""Jednorázový import pracovního překladu Lavaterova Kriegs-Büchlein (export Google Docs .md) do YAML stran.
+"""Archiv – jednorázový import pro knihu lavater-1651, ponecháno jako vzor.
+Spouští se z kořene projektu: python -I nastroje/archiv/import_lavater.py
 
-Použití: python -I nastroje/import_lavater.py
+Jednorázový import pracovního překladu Lavaterova Kriegs-Büchlein (export Google Docs .md) do YAML stran.
+
+Použití: python -I nastroje/archiv/import_lavater.py
 Vstup:  Lavater/Lavater, Hans Conrad_ Kriegs-Büchlein.md, knihy/lavater-1651/zdroje/dta/*.txt (viz dta_strany.py)
 Výstup: knihy/lavater-1651/strany/<id>.yaml, obrazky/, zdroje/import_report.txt
 
@@ -11,10 +14,11 @@ se založí prázdné (stav chybi_original) – text doplní překladatel podle 
 import base64, re, sys, pathlib
 from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))   # nastroje/ (yaml_io, dta_strany)
 import import_md as IM   # sdílené pomůcky: parse_blocks, lang, bracket_terms, gale_church, merge, dump
 from dta_strany import normalizuj
 
-KOREN = pathlib.Path(__file__).resolve().parent.parent
+KOREN = pathlib.Path(__file__).resolve().parents[2]   # nastroje/archiv/ → kořen projektu
 MD = KOREN / 'Lavater' / 'Lavater, Hans Conrad_ Kriegs-Büchlein.md'
 KNIHA = KOREN / 'knihy' / 'lavater-1651'
 

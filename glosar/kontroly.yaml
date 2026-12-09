@@ -1,0 +1,20 @@
+# Kontroly konkrétních rozhodnutí glosáře TOHOTO projektu – čte je testy/test_glosar.py.
+# Obecné (strukturální) kontroly glosáře platí vždy; tyto jen hlídají, aby se přijatá rozhodnutí nevrátila.
+# V novém projektu soubor smaž (testy se přeskočí) nebo ho nahraď vlastními rozhodnutími.
+
+# jazykové vrstvy glosar/jazyky/<jazyk>.yaml, které musí existovat a mít neprázdné `tvary`
+jazykove_vrstvy: [de, en, es, fr, it]
+
+# id hesla v glosar/zaklad.yaml → očekávané české heslo (sjednocená rozhodnutí z migrace glosáře, archiv/GLOSAR_migrace.md)
+hesla:
+  basta: bašta
+  most: most
+  svah-hradba: svah hradby / valu
+  slechtic-od-del: šlechtic dělostřelectva
+  rota: rota
+  rada: řada
+  lecka: léčka
+  pulmesic-sik: půlměsíc (šik)
+
+# id, která v glosar/zaklad.yaml být nesmějí (sloučená nebo zrušená hesla)
+nesmi_existovat: [svah]

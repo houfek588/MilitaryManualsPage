@@ -18,6 +18,8 @@ popis: >-
   italských, francouzských a nizozemských) vojenských slov užívaných v knize.
 prekladatel: Přepis ze skenu (OCR jen pomocně) a překlad s pomocí LLM, 2026
 strankovani: strany
+# věta na stránce „O edici“ za „Strany jsou označeny podle stránkování tisku (str. 1, 2, …)“
+strankovani_poznamka: předsádka a tabule s mědirytinami čísla nemají
 strany_poznamka: >-
   Úvod tvoří 8 nečíslovaných stran (sken 0–7): titulní list, erb hraběte z Pembroke, dvě věnování (hraběti Henrymu
   z Pembroke a jeho synu Williamu Herbertovi; prázdná strana, sken 5, se vynechává), oslovení „všem válečníkům“ a pochvalné verše. Text je stránkován

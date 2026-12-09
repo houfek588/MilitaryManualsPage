@@ -3,25 +3,33 @@
 Použití:
   python -I nastroje/over_strany.py knihy/fronsberger-1564            # všechny strany
   python -I nastroje/over_strany.py knihy/fronsberger-1564 018r 018v  # vybrané
-  … --prisne   # u stran se stavem prelozeno/zkontrolovano hlásí i varování terminologie
+  … --prisne   # u stran se stavem prelozeno/zkontrolovano hlásí i varování terminologie;
+                 chybějící dřevoryt (drevorez-*.jpg) je CHYBA místo varování
 Terminologie: zakázaný výraz (`nepouzivat`) se hlásí jen v bloku, jehož originál obsahuje tvar téhož hesla
 (nebo na heslo ukazuje {Termín}) – „desátník“ je chyba u Rottmeister (rotmistr), ne u Corporal (desátník).
 Ověřené strany (overeno_clovekem: true) jsou chráněné otiskem obsahu (overeno_otisk, nastroje/overeni.py):
 každá změna textu, poznámek nebo obrázků ověřené strany je CHYBA, dokud ji člověk znovu neověří.
 Výstup: CHYBA = musí se opravit; VAROVÁNÍ = zkontroluj.
 """
-import re, sys, pathlib
-import yaml
+import argparse, re, sys, pathlib
 
 KOREN = pathlib.Path(__file__).resolve().parent.parent
 if str(KOREN) not in sys.path:
     sys.path.insert(0, str(KOREN))
-from nastroje import build, glosar_io
+from nastroje import build, glosar_io, yaml_io
 from nastroje.overeni import stav_overeni
 
 TYPY = {'nadpis', 'odstavec', 'seznam', 'verse', 'obrazek', 'tabulka'}
 STAVY = {'chybi_original', 'chybi_preklad', 'castecne', 'prelozeno', 'zkontrolovano'}
 MAX_OBRAZEK_KB = 500
+VYCHOZI_JAZYK = getattr(build, 'VYCHOZI_JAZYK', 'de')   # jazyk knihy bez pole `jazyk` v kniha.yaml
+# Typické chyby OCR v originále podle jazyka knihy: (regulární výraz, text varování). Kontrolují se jen u OCR,
+# ne u ručního přepisu (kniha se složkou zdroje/dta). Jazyk bez záznamu se nekontroluje – přidej řádek.
+OCR_PODEZRELE = {
+    'de': (re.compile(r'\bf(oll|ift|ein)\b'), 'v de možná chyba OCR (foll/ift/fein)'),
+    'it': (re.compile(r'\bf(i|e|ono|opra|ua|ue|econdo)\b|ſ'),
+           'v originále možná chyba OCR (ſ čtené jako f: fi/fe/fono/fopra/fua… nebo nepřevedené ſ)'),
+}
 
 
 def text_of(v):
@@ -32,11 +40,14 @@ def text_of(v):
     return str(v)
 
 
-def zkontroluj_knihu(kniha, ids=None, prisne=False):
-    """Zkontroluje YAML strany knihy. Vrací (pocet_stran, pocet_chyb, pocet_varovani, zpravy)."""
+def zkontroluj_knihu(kniha, ids=None, prisne=False, glosar_dir=None):
+    """Zkontroluje YAML strany knihy. Vrací (pocet_stran, pocet_chyb, pocet_varovani, zpravy).
+
+    glosar_dir = sdílený glosář; výchozí <kořen projektu>/glosar podle umístění knihy (glosar_io.nacti_glosar).
+    """
     kniha = pathlib.Path(kniha)
-    jazyk = (yaml.safe_load((kniha / 'kniha.yaml').read_text(encoding='utf-8')) or {}).get('jazyk', 'de')
-    glos = glosar_io.nacti_glosar(kniha, jazyk=jazyk)
+    jazyk = yaml_io.nacti(kniha / 'kniha.yaml', {}).get('jazyk') or VYCHOZI_JAZYK
+    glos = glosar_io.nacti_glosar(kniha, jazyk=jazyk, glosar_dir=glosar_dir)
     zakaz = [(re.compile(r'\b' + re.escape(x) + r'\b', re.I), h['id'], h['cs'])
              for h in glos['hesla'] for x in h.get('nepouzivat', [])]
     ji = build.jazyk_info(jazyk)
@@ -47,12 +58,12 @@ def zkontroluj_knihu(kniha, ids=None, prisne=False):
     def pojmy_bloku(orig, cs):  # heslo → tvar z originálu (nebo {Termín}), k němuž se zákaz vztahuje
         pojmy = build.hesla_v_originalu(build.plain(orig), de_map, norm, max_slov)
         for m in re.finditer(r'\{([^}]*)\}', cs):
-            hid = de_map.get(norm(m.group(1).split('/')[0])) or de_map.get(norm(m.group(1)))
+            hid = glosar_io.heslo_znacky(m.group(1), de_map, norm)
             if hid:
                 pojmy.setdefault(hid, m.group(1))
         return pojmy
     files = [kniha / 'strany' / f'{i}.yaml' for i in ids] if ids else sorted((kniha / 'strany').glob('*.yaml'))
-    ocr = not (kniha / 'zdroje' / 'dta').exists()
+    ocr = None if (kniha / 'zdroje' / 'dta').exists() else OCR_PODEZRELE.get(jazyk)
     ids_stran = {x.stem for x in (kniha / 'strany').glob('*.yaml')}
 
     def odkazy(text):  # [[id strany|text]] – cíl musí existovat, text bez dalších značek
@@ -72,7 +83,7 @@ def zkontroluj_knihu(kniha, ids=None, prisne=False):
     for f in files:
         errs, warns = [], []
         try:
-            d = yaml.safe_load(f.read_text(encoding='utf-8'))
+            d = yaml_io.nacti(f)
         except Exception as e:
             zpravy.append(f'{f.stem}: CHYBA YAML: {e}')
             n_err += 1
@@ -162,10 +173,8 @@ def zkontroluj_knihu(kniha, ids=None, prisne=False):
                 for m, hid, spr in nalez:
                     if hid in pojmy:
                         warns.append(f'blok {k}: „{m.group(0)}“ → podle glosáře „{spr}“ (v originálu „{pojmy[hid]}“)')
-            if ocr and jazyk == 'de' and re.search(r'\bf(oll|ift|ein)\b', text_of(de)):
-                warns.append(f'blok {k}: v de možná chyba OCR (foll/ift/fein)')
-            if ocr and jazyk == 'it' and re.search(r'\bf(i|e|ono|opra|ua|ue|econdo)\b|ſ', text_of(de)):
-                warns.append(f'blok {k}: v originále možná chyba OCR (ſ čtené jako f: fi/fe/fono/fopra/fua… nebo nepřevedené ſ)')
+            if ocr and ocr[0].search(text_of(de)):
+                warns.append(f'blok {k}: {ocr[1]}')
         for n in d.get('poznamky') or []:
             errs += [f'poznámka {n.get("n")}: {x}' for x in odkazy(str(n.get('text') or ''))]
         notes = {int(n['n']) for n in d.get('poznamky') or []}
@@ -182,11 +191,20 @@ def zkontroluj_knihu(kniha, ids=None, prisne=False):
     return len(files), n_err, n_warn, zpravy
 
 
-def main():
-    args = [a for a in sys.argv[1:] if not a.startswith('--')]
-    prisne = '--prisne' in sys.argv
+def main(argv=None):
     sys.stdout.reconfigure(encoding='utf-8')
-    n_files, n_err, n_warn, zpravy = zkontroluj_knihu(args[0], args[1:] or None, prisne=prisne)
+    ap = argparse.ArgumentParser(description='Kontrola datových souborů stran knihy (CHYBA = oprav, VAROVÁNÍ = zkontroluj).')
+    ap.add_argument('kniha', help='složka knihy, např. knihy/fronsberger-1564')
+    ap.add_argument('strany', nargs='*', help='id stran ke kontrole (výchozí: všechny strany knihy)')
+    ap.add_argument('--prisne', action='store_true',
+                    help='varování terminologie i u stran ve stavu prelozeno; chybějící dřevoryt je CHYBA')
+    argv = sys.argv[1:] if argv is None else argv
+    if not {'-h', '--help'} & set(argv) and not [x for x in argv if not x.startswith('-')]:
+        ap.error('zadej složku knihy (např. knihy/fronsberger-1564), případně i id stran')
+    a = ap.parse_intermixed_args(argv)
+    if not (pathlib.Path(a.kniha) / 'kniha.yaml').is_file():
+        ap.error(f'{a.kniha} není složka knihy (chybí kniha.yaml)')
+    n_files, n_err, n_warn, zpravy = zkontroluj_knihu(a.kniha, a.strany or None, prisne=a.prisne)
     for z in zpravy:
         print(z)
     print(f'— {n_files} stran, {n_err} chyb, {n_warn} varování')

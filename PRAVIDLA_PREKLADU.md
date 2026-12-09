@@ -1,14 +1,17 @@
 # Pravidla překladu a datového formátu
 
-Platí pro všechny knihy v `knihy/` a pro oba agenty (`.claude/agents/prekladatel.md`, `.claude/agents/kontrola-prekladu.md`).
-Konkrétní kniha může mít výjimky v `knihy/<kniha>/kniha.yaml` (pole `poznamky_k_prekladu`) a v zadání agentům
-`knihy/<kniha>/zdroje/ZADANI_AGENTUM.md` (překlad) a `ZADANI_REVIZE.md` (korektura). Výjimky knihy mají přednost
-před výchozími hodnotami v těchto pravidlech.
+Platí pro všechny knihy v `knihy/` a pro všechny tři agenty (`.claude/agents/prepisovac.md`,
+`.claude/agents/prekladatel.md`, `.claude/agents/kontrola-prekladu.md`). Pravidla jsou obecná (nezávislá na oboru);
+oborový a jazykový profil – výchozí terminologie, chyby OCR podle jazyka, dobová slovní zásoba, mince a reálie, persona
+agentů – je v [PROFIL_OBORU.md](PROFIL_OBORU.md). Konkrétní kniha může mít výjimky v `knihy/<kniha>/kniha.yaml`
+(pole `poznamky_k_prekladu`) a v zadání agentům `knihy/<kniha>/zdroje/ZADANI_AGENTUM.md` (překlad)
+a `ZADANI_REVIZE.md` (korektura). Výjimky knihy mají přednost před výchozími hodnotami v těchto pravidlech i v profilu.
 
-**Jazyk originálu.** Edice je psaná pro německé tisky; kniha může mít i jiný jazyk originálu (`kniha.yaml` →
-`jazyk: it` – Tartaglia). Pole `de` ve stranách i glosáři pak obsahuje text a tvary **originálu** (název pole je
-historický), pravidla pro OCR a výchozí terminologii v § 2–3 platí pro němčinu a kniha má vlastní v
-`poznamky_k_prekladu` a `zdroje/ZADANI_AGENTUM.md`. Build podle jazyka volí normalizaci tvarů pro odkazy do glosáře.
+**Jazyk originálu** je v `kniha.yaml` → `jazyk` (`de`, `it`, `fr`, `en`, `es`…; chybí-li, platí `projekt.yaml` →
+`vychozi_jazyk`). Pole `de` ve stranách i glosáři obsahuje text a tvary **originálu** v jakémkoli jazyce (název pole je
+historický; build a validátor přijímají ve stranách i `orig`, v glosáři `tvary`). Pravidla přepisu a OCR pro konkrétní
+jazyky a výchozí terminologie jsou v PROFIL_OBORU.md § 2–3, kniha může mít vlastní v `poznamky_k_prekladu`
+a `zdroje/ZADANI_AGENTUM.md`. Build podle jazyka volí normalizaci tvarů pro odkazy do glosáře.
 
 ## 1. Jeden soubor = jedna strana tisku
 
@@ -60,10 +63,10 @@ poznamky:              # poznámky překladatele k této straně
 ```
 
 ### Zrcadlové párování (nejdůležitější pravidlo)
-- Každý blok obsahuje **německý originál a jeho český překlad, které si odpovídají 1 : 1**.
+- Každý blok obsahuje **originál a jeho český překlad, které si odpovídají 1 : 1**.
   Na webu stojí vedle sebe; když nesedí, sloupce se rozjedou.
 - Členění řídí **tisk**: jeden odstavec tisku = jeden blok. Odstavec v tisku začíná nový řádek s odsazením,
-  často slovem *Item*, *Zum ersten/andern…*, *So…*, nebo iniciálou. Český překlad rozděl/sluč přesně podle toho.
+  často ustáleným slovem (v němčině *Item*, *Zum ersten/andern…*, *So…*) nebo iniciálou. Český překlad rozděl/sluč přesně podle toho.
 - Nadpisy jsou **kotvy**: nadpis je vždy samostatný blok, nikdy se neslučuje s textem.
 - Odstavec přecházející na další stranu se rozdělí na hranici strany: konec patří na tuto stranu, pokračování
   na další stranu s `pokracovani: true`. Český text rozděl ve stejném místě věty (bez „…“).
@@ -79,24 +82,22 @@ poznamky:              # poznámky překladatele k této straně
   `typ: obrazek`, `soubor: drevorez-<sken>.jpg` (NN = číslo skenu; druhý obrázek na téže straně `drevorez-<sken>b.jpg`)
   a `popis`. Soubor nevytvářej – výřez ze skenu doplní správce projektu.
 
-## 2. Německý originál (`de`)
-- Zachovej dobový pravopis tisku: *vnd, seyn, Kriegßvolck, jhm, auff, Profoß*. Nemodernizuj.
-- **Oprav chyby OCR** podle smyslu a podle tisku: dlouhé *ſ* čtené jako *f* (*foll → soll, ift → ist, fein → sein*,
-  ale *Fein(d)* zůstává), *ond → vnd*, *Herz → Herr* (zkratka *Herꝛ*), *k → tz* (*Geschük → Geschütz, ganken → gantzen*),
-  *ß/ſs*, rozdělená slova přes konec řádku (*fürnem lichsten → fürnemlichsten*), *Xoffz → Roß* apod.
-  Když si nejsi jistý, podívej se do skenu (viz § 6). Zjevnou tiskovou chybu originálu ponech.
-- Lomítko */* je dobová čárka (virgule) – ponech ho.
-- Znaky tisku jednotně: *å* (a s nadepsaným e) → *ä*; *ů* ponech; zkratky s nadtržením rozepiš (*vñ → vnd, gegē → gegen*);
-  *ꝛc.* (OCR čte jako *rc.*, *2c.*, *2.*) → *etc.*; *Herꝛ* → *Herr*.
+## 2. Originál (`de`)
+Konkrétní převody a typické chyby OCR podle jazyka (u němčiny *ſ/f*, *ond → vnd*, *k → tz*, *ꝛc. → etc.* …, dříve
+uvedené zde) jsou v PROFIL_OBORU.md § 2.
+- Zachovej dobový pravopis tisku (příklady v profilu). Nemodernizuj.
+- **Oprav chyby OCR** podle smyslu a podle tisku: záměny podobných písmen, dlouhé *ſ*, ligatury, rozdělená slova
+  přes konec řádku. Když si nejsi jistý, podívej se do skenu (viz § 6). Zjevnou tiskovou chybu originálu ponech.
+- Dobovou interpunkci ponech (např. lomítko */* = dobová čárka, virgule).
+- Znaky tisku převáděj jednotně a zkratky s nadtržením rozepiš podle profilu jazyka.
 - `seznam` použij pro soupisy krátkých položek bez slovesa (výčty úřadů, sazebníky, inventáře); odstavce tisku
   s celými větami („Item ein Wagen, darauff man …“) ponech jako samostatné bloky `odstavec`.
-- Iniciály, které OCR vynechává (*Ere, As*), doplň v podobě tisku – zdobná iniciála + velké druhé písmeno: *WEre, DAs, SEin*.
-- *Item* na začátku odstavce překládej jednotně „Dále“.
+- Iniciály, které OCR vynechává, doplň v podobě tisku – zdobná iniciála + velké druhé písmeno (*WEre, DAs, SEin*).
 - Odstraň zbytky formátování (`*`, `\`), zalomení řádků uvnitř odstavce a dělení slov.
 
 ## 3. Český překlad (`cs`)
 - Věrný, ale **plynulý a čtivý**: spisovná současná čeština s lehkým dobovým zabarvením. Žádný doslovný
-  „německý slovosled“, ale ani převyprávění. Dlouhá souvětí se lomítky smíš rozdělit na víc vět.
+  slovosled originálu, ale ani převyprávění. Dlouhá souvětí se lomítky smíš rozdělit na víc vět.
 - Zachovej obsah úplně: nic nevypouštěj, nic nepřidávej. Doplněk nutný pro srozumitelnost dej do
   hranatých závorek: „má [uvážit], jaká města…“.
 - **Terminologie podle glosáře** – závazná. Glosář je třívrstvý (`glosar/zaklad.yaml` ← `glosar/jazyky/<jazyk>.yaml` ←
@@ -108,33 +109,16 @@ poznamky:              # poznámky překladatele k této straně
   **Vlastní jména do `{…}` nedávej**; původní podobu jména uveď případně v poznámce.
 - Vlastní jména: ustálená česká podoba (Maxmilián, Titus Livius, Frankfurt nad Mohanem), u méně známých
   původní podoba.
-- Čísla, míry a mince přelož přesně (žádné přepočty v textu; přepočet patří do poznámky).
-- Oslovení a formule listin (*N.*, *E. F. G.*) překládej dobově: „N.“, „Vaše knížecí Milost“. Panovnické tituly
-  ve správném pádě: *Key: May: / Röm: Key: May:* = „Jeho (římské) císařské Veličenstvo“ („Jeho Veličenstva“,
-  „Jeho Veličenstvu“ – ne „Majestát“), *Kö: May:* = „Jeho královské Veličenstvo“, *F. G.* = „Jeho knížecí Milost“,
-  *E. E. G.* = „Vaše urozená Statečnost“.
-- **Čísla a mince**: v souvislém textu slovy jednotky („12 zlatých“), v tabulkách a sazebnících zkratkou („12 zl.“);
-  *fl. / Gulden / Florin* = zlatý, *kr.* = krejcar, *Batzen* = bacen, *ß* = šilink. Součtový řádek sázený v tisku
-  samostatně na střed („– 120 Florin“) připoj na konec odstavce za pomlčku, pokud kniha.yaml neurčí jinak.
-  **Početní chybu předlohy** (součet nesedí s položkami) v textu ponech a vysvětli v poznámce.
+- Čísla, míry a mince přelož přesně (žádné přepočty v textu; přepočet patří do poznámky). Zápis jednotek a mincí,
+  oslovení, formule listin a tituly podle PROFIL_OBORU.md § 4–5.
+- Součtový řádek sázený v tisku samostatně na střed („– 120 Florin“) připoj na konec odstavce za pomlčku, pokud
+  kniha.yaml neurčí jinak. **Početní chybu předlohy** (součet nesedí s položkami) v textu ponech a vysvětli v poznámce.
 - **Verše** (`verse`): zachovej počet řádků a smysl; rým ani metrum nejsou nutné, ale verš má jít číst jako verš.
 - Plynulost „středně“: přirozená věta a slovosled, rozdělená souvětí, ale žádné převyprávění ani modernizace reálií.
-
-### Výchozí terminologie (platí, pokud glosář nebo kniha.yaml neurčí jinak)
-| Tisk | Překlad | Pozor |
-|---|---|---|
-| *Oberst, Oberster, Obrister* | plukovník | velitel celého vojska (nad plukovníky) = „vrchní velitel“; *oberster Hauptman* = nejvyšší hejtman; *oberster Feldhauptman* = nejvyšší polní hejtman |
-| *Kriegsherr* | válečný pán | |
-| *Kriegsleute / Kriegsvolk* | válečníci / válečný lid | ne „vojáci“ |
-| *Fähnlein, Fendlin, Fenlein* | praporec | u jízdy *korouhev*; *Fähnrich* = praporečník (u jízdy korouhevník) |
-| *Knecht* | knecht (voják) / pacholek (sluha) | *Jung, Knab* = pachole |
-| *Feldweibel* | šikovatel | civilní *Weibel* = biřic |
-| *Regiment* | zřízení (správa, řád) / pluk (útvar) | podle smyslu |
-| *Zeugmeister / Büchsenmeister* | zbrojmistr / puškař | |
-| *Artalerey, Artollerey* | dělostřelectvo | |
-| *Profos / Schultheis* | profous / rychtář | |
-| *Item* | Dále | bez dvojtečky |
 - Uvozovky „…“, pomlčka –, tři tečky …, nezlomitelné mezery netřeba.
+
+**Výchozí terminologie oboru** (platí, pokud glosář nebo kniha.yaml neurčí jinak; dříve tabulka zde v § 3) je
+v PROFIL_OBORU.md § 3.
 
 ## 4. Poznámky překladatele
 - Archaické nebo sporné termíny, věcné nejasnosti, dobové reálie → poznámka `poznamky` + značka `[^n]` za slovem
@@ -146,9 +130,9 @@ poznamky:              # poznámky překladatele k této straně
 - Odkaz na jinou stranu edice (hlavně na tabuli s mědirytinou): `[[id strany|text odkazu]]`, např.
   „K tomu viz `[[tab-08|druhou mědirytinu]]` {Kupfferblat}“. Funguje v `cs`, `popis` i v poznámkách; web
   z něj udělá proklik s náhledem obrázku. Do textu odkazu nepatří `{Termín}` ani `[^n]` (dej je za `]]`).
-  U Lavatera se odkazy na mědirytiny označují skriptem `nastroje/odkazy_rytiny.py` (číslování tabulí viz jeho
-  záhlaví), odkazy na čísla stran („Čti s. 5“, „str. 58–59“) skriptem `nastroje/odkazy_strany.py`;
-  `over_strany.py` hlásí odkaz na neexistující stranu.
+  U Lavatera se odkazy na mědirytiny označovaly skriptem `nastroje/archiv/odkazy_rytiny.py` (číslování tabulí viz
+  jeho záhlaví), odkazy na čísla stran („Čti s. 5“, „str. 58–59“) skriptem `nastroje/archiv/odkazy_strany.py`
+  (vzory pro jiné knihy, PRIDANI_KNIHY.md § 9); `over_strany.py` hlásí odkaz na neexistující stranu.
 - Popis obrázku (`popis`): co vyobrazení ukazuje (postavy, zbraně, děj, krajina) a **přepis i překlad nápisů**
   a popisků v obrázku („nápis LANDS-KNECHT – lancknecht“). U erbu popiš štít a klenot, u portrétu koho zobrazuje.
 - Nákresy, tabulky a vyobrazení převeď do srozumitelné textové podoby: u `obrazek` napiš `popis`, tabulky
@@ -160,8 +144,9 @@ poznamky:              # poznámky překladatele k této straně
 `stav: zkontrolovano` znamená strojovou kontrolu (agent kontrola-prekladu). Ruční kontrolu člověkem
 zaznamenává samostatné pole **`overeno_clovekem`**:
 - `false` = stranu zatím ověřil jen stroj; `true` = stranu prošel a schválil člověk (+ `overeno_datum`, volitelně `overeno_kdo`).
-- Nastavuje se příkazem `python -I nastroje/overeno_clovekem.py knihy/<kniha> 001r 001v` (rozsah `001r-010v`,
-  jméno `--kdo "…"`, zrušení `--zrusit`, přehled `--prehled`).
+- Nastavuje se příkazem `python -I nastroje/overeno_clovekem.py knihy/<kniha> 001r 001v` (rozsah `001r..010v`
+  v pořadí skenů – zápis `001r-010v` funguje jen tam, kde id stran samy pomlčku neobsahují; jméno `--kdo "…"`,
+  zrušení `--zrusit`, přehled `--prehled`, porovnání s posledním commitem `--zmeny`).
 - **Agenti (přepisovač, překladatel i kontrolor) toto pole nikdy nenastavují na `true` a nemažou ho.** Stranu, která má
   `overeno_clovekem: true`, agent **samostatně nikdy nepřepisuje ani neupravuje** – soubor ponechá nedotčený a případné
   nalezené nesrovnalosti pouze zapíše do sporných míst ve své zprávě (s citací a návrhem opravy pro rozhodnutí člověkem).
@@ -172,12 +157,19 @@ zaznamenává samostatné pole **`overeno_clovekem`**:
   s posledním commitem (odhalí i zrušené ověření). Pole `overeno_*` agent nikdy nemění ani nemaže.
 
 ## 6. Pomůcky
-- `knihy/<kniha>/zdroje/ocr_bsb/NNNN.txt` – OCR skenu NNNN (číslo = `sken`), po řádcích. Na kontrolu úplnosti.
+- Text originálu po skenech v `knihy/<kniha>/zdroje/` (číslo souboru NNNN = `sken`), po řádcích – na kontrolu úplnosti:
+  `ocr_bsb/NNNN.txt` (BSB), `ocr_erara/NNNN.txt` (e-rara; id stran v `ocr_erara/ids.tsv`), `ocr_ia/NNNN.txt`
+  (Internet Archive – často slabší, ověřuj proti skenu), `dta/NNNN.txt` (ruční přepis Deutsches Textarchiv – přesný).
+  Které zdroje kniha má, uvádí `zdroje/ZADANI_AGENTUM.md`; rukopisy a knihy bez OCR se přepisují přímo ze skenu.
 - Sken strany: adresa je v `knihy/<kniha>/kniha.yaml` → `sken.url_obrazek` (zástupné znaky `{sken5}` = číslo
-  snímku doplněné na 5 číslic, `{sirka}` = šířka v px, např. 1400). Pro BSB např.
+  snímku doplněné na 5 číslic, `{sken4}` na 4, `{sirka}` = šířka v px, např. 1400). Pro BSB např.
   `https://api.digitale-sammlungen.de/iiif/image/v2/<bsb-id>_00043/full/1400,/0/default.jpg`.
   Stáhni `curl -s -o <scratchpad>/s43.jpg <url>` do vlastní podsložky scratchpadu a otevři nástrojem Read – použij
   při pochybnostech (čísla, termíny, nečitelné OCR); sporný detail si zvětši výřezem (`/x,y,w,h/1000,/0/…`).
+  Je-li `url_obrazek` relativní cesta (`obrazky/sken-{sken4}.jpg`), jsou skeny uložené v knize
+  (`knihy/<kniha>/obrazky/sken-NNNN.jpg`) – otevři soubor přímo.
 - Zadání knihy: `knihy/<kniha>/zdroje/ZADANI_AGENTUM.md` (překlad) a `ZADANI_REVIZE.md` (korektura) – přečti
   před prací, mají přednost před výchozími hodnotami.
-- Kontrola souborů: `python -I nastroje/over_strany.py knihy/<kniha> 018r 018v …` (bez seznamu = všechny).
+- Terminologie knihy: `python -I nastroje/glosar_io.py knihy/<kniha>` (§ 3).
+- Kontrola souborů: `python -I nastroje/over_strany.py knihy/<kniha> 018r 018v …` (bez seznamu = všechny;
+  `--prisne` = přísnější kontrola terminologie a chybějících výřezů obrázků jako v CI).

@@ -1,0 +1,178 @@
+# Knihy edice
+
+Katalog knih v `knihy/` (26 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
+Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání knihy [PRIDANI_KNIHY.md](PRIDANI_KNIHY.md).
+Údaje o knize a skenu jsou závazně v `knihy/<kniha>/kniha.yaml` – při přidání knihy doplň i tento přehled.
+
+## Katalog
+
+- `fronsberger-1564` (Fronsperger, Kriegs Ordnung vnd Regiment, sken BSB)
+- `lavater-1651` (Lavater, Kriegs-Büchlein, Curych 1651; německý text z přepisu Deutsches Textarchiv, CC BY-SA 4.0)
+- `bern-1615` (Město Bern, Kurtzer Begriff vnd Anleitung Des Kriegs Exercitij vnd Vbung, Bern 1615; sken UB Bern / e-rara)
+- `solms-1559` (Reinhard hrabě ze Solmsu, Kriegsbeschreibung – Das erst bis neundt Buch, Lich 1559; sken BSB)
+- `ott-1530` (Michael Ott von Echterdingen, Kriegsordnung, Augsburg kolem 1530; sken BSB bsb00089558)
+- `wintzenberger-1588` (Daniel Wintzenberger, Beschreibung einer Kriegs-Ordnung, Drážďany 1588; sken BSB bsb00032546)
+- `tartaglia-1554` (Niccolò Tartaglia, Quesiti et inventioni diverse, Benátky 1554 – **italský originál**, `jazyk: it`;
+  sken BSB bsb11221340; přeloženy knihy I–VI s dodatkem)
+- `della-valle-1528` (Battista della Valle, Vallo, Benátky 1528 – italsky; sken Getty Research Institute v Internet
+  Archive vallolibrocotine00dell)
+- `cataneo-1574` (Girolamo Cataneo, Most briefe tables, Londýn 1574 – **anglický překlad** z italštiny, `jazyk: en`;
+  sken Boston Public Library v Internet Archive mostbriefetables00cata; číselné tabulky zatím jen jako obrázky)
+- `ryff-1558` (Walther Hermann Ryff, Der Geometrischen Büxenmeisterey, Norimberk 1558 – kniha II Ryffovy „Architektury“,
+  německý převod Tartaglii: dělostřelectvo, opevňování a Turín, šiky; sken BSB bsb00087691; poznámky odkazují na
+  paralelní místa v `tartaglia-1554`)
+- `cornazzano-1520` (Antonio Cornazzano, De re militari, Florencie 1520 – italská báseň v tercínách, originál po
+  tercínách, překlad prózou; sken Biblioteca Nazionale Centrale di Roma v Internet Archive bub_gb_4ZoqHCi4uhkC,
+  chybějící listy podle druhého exempláře a přetisku 1536 – pole `sken_jinde`)
+- `lochner-1557` (Zacharias Lochner, Zwey Büchlein der gerechneten Schlachtordnung, Norimberk 1557 – tabulky
+  čtvercových šiků pro 1–250 praporců a 100–100 000 mužů; sken BSB bsb00032540; tabulky jako výřezy skenu s popisem,
+  odchylky tisku od výpočtu uvedeny v popisu)
+- `dubellay-1553` (Guillaume du Bellay [připsáno; autorem je patrně Raymond de Fourquevaux], Instructions sur le
+  faict de la guerre, Paříž 1553 – **francouzský originál**, `jazyk: fr`; sken ETH-Bibliothek Zürich na e-rara 10007720,
+  id stran e-rara nejsou souvislá – `sken.id_skoky`; foliace přeskakuje listy 85–88)
+- `cleve-1558` (Filip Klevský, pán z Ravensteinu, Instruction de toutes manieres de guerroyer, tant par terre que
+  par mer, Paříž 1558 – **francouzský originál**, `jazyk: fr`, stránkováno; sken Google Books v Internet Archive
+  bub_gb_qjs8AAAAcAAJ; přepis ze skenu, OCR archivu jen pomocně; německý překlad téže knihy je Devátá kniha `solms-1559`)
+- `barret-1598` (Robert Barret, The Theorike and Practike of Moderne Warres, Londýn 1598 – **anglický originál**,
+  `jazyk: en`, stránkováno; dialog šlechtice s kapitánem v šesti knihách; mikrofilm Early English Books v Internet
+  Archive; strana N = sken N + 7, od str. 159 sken N + 9 (dvě skládané tabule ležení); marginálie jako poznámky,
+  obrazce a početní tabulky jako výřezy skenu s popisem; Barretův výklad cizích slov na konci knihy)
+- `smythe-1590` (Sir John Smythe, Certain Discourses … Concerning the formes and effects of diuers sorts of weapons,
+  Londýn 1590 – **anglický originál**, `jazyk: en`, foliováno; obhajoba dlouhého luku a kritika „nizozemských“
+  válečníků; mikrofilm Early English Books v Internet Archive; nefoliovaná předmluva (Proeme) `u001r`–`u017v`
+  = sken 2N, fol. N r = sken 2N + 34; marginálie a čitelné rukopisné přípisky čtenáře jako poznámky)
+- `chantareau-1540` (Jacques Chantereau, Le miroir des armes militaires et instruction des gens de pied – **francouzský
+  rukopis** kolem 1540, BnF Français 650, `jazyk: fr`, foliováno; věnovací exemplář pro Františka I. s kresbami šiků
+  v ozdobných rámech a skládanými tabulemi fol. 31–40; sken Gallica (f = zobrazení), přepis paleograficky z PDF,
+  protože Gallica blokuje automatický přístup; list N r = f 2N + 5, skládané listy N r = f 4N − 56, N v = f 4N − 55)
+- `salazar-1536` (Diego de Salazar, Tratado de re militari, Alcalá de Henares 1536 – **španělský originál**, `jazyk: es`,
+  foliováno; dialog Gonzala Fernándeze de Córdoba („Gran Capitán“) s vévodou z Nájery v sedmi knihách, volné
+  přepracování Machiavelliho „Dell'arte della guerra“; sken BSB bsb10196118 (NoC-NC), přepis ze skenu, OCR BSB jen
+  pomocně; fol. N r = sken 2N + 5; obrazce šiků a ležení s legendou značek na fol. 18 v; španělské tvary glosáře
+  normalizuje build jako francouzské)
+- `vega-1569` (Luis Gutiérrez de la Vega, Nuevo tractado y compendio de re militari, Medina del Campo 1569 – **španělský
+  originál**, `jazyk: es`, foliováno od titulu; příručka kapitána španělské pěchoty o pochodu, ubytování, strážích
+  a šikování tercií; BNE R/35791 (CC BY 4.0) – BNE nemá IIIF a blokuje automatický přístup, proto jsou náhledy skenů
+  dvoustrany z PDF uložené v `obrazky/sken-NNNN.jpg` (`url_obrazek: obrazky/sken-{sken4}.jpg`); list N r = sken N + 2,
+  N v = sken N + 3; přepis ze skenu nejdřív samostatně (agent `prepisovac`), OCR BNE jen pomocně)
+- `valdes-1589` (Francisco de Valdés, Espeio y deceplina militar, Brusel 1589 – **španělský originál**, `jazyk: es`;
+  dialog Londoña a Vargase o úřadu nejvyššího šikovatele; tištěné marginálie jsou poznámky „Marginálie: *…* – …“;
+  list N r = sken N + 2, N v = sken N + 3)
+- `londono-1589` (Sancho de Londoño, Discurso sobre la forma de reduzir la disciplina militar, psáno 1568 –
+  **španělský originál**, `jazyk: es`; přívazek téhož svazku s vlastní foliací, list N r = sken N + 44, N v = sken N + 45).
+  Valdés i Londoño sdílejí sken BNE R/8454 (CC BY 4.0) a mají náhledy z PDF v `obrazky/`.
+- `seldeneck-1480` (Philipp von Seldeneck, Kriegsbuch – **německý rukopis** konce 15. stol., BLB Karlsruhe,
+  Cod. Durlach 18, fol. 78r–116r, foliováno; řády vozové hradby, přísahy, řád pěchoty, polní zřízení jízdy) se
+  nepřepisuje z rukopisu, ale z **kritické edice K. Neubauera** (Diss. Heidelberg 1963, digitalizace UB Bielefeld;
+  snímky stran v `raw/seldeneck-neubauer/`, mimo git) a ověřuje se proti rukopisu; sken BLB přes IIIF (Public Domain),
+  ID snímku = 2055175 + sken, prázdné listy 96v–100v se vynechávají; kresby šiků jako výřezy `obrazec-<sken>.jpg`.
+  Volitelné pole `titul_popisek` v `kniha.yaml` nahrazuje popisek „Titulní list“ u úvodního obrázku (rukopis bez titulu).
+- `lhor-1569` (Hans Lhor, Kriegs Feldbüchlin von allerlay Schlachtordnungen, Dillingen 1569 – deset knížek tabulek
+  čtvercových a trojúhelníkových šiků a odlamování dlouhého pochodového šiku; sken BSB bsb00024636, fol. N r = sken
+  2N + 13, úvod `titul`, `venovani-1…5`) má tabulky jako výřezy skenu `tabulka-<sken>.jpg` s popisem (vzor `lochner-1557`);
+  prázdné tištěné mřížky se vynechávají, dvě rozkládací tabule šiků jsou `priloha-2`, `priloha-3` (`obrazec-<sken>.jpg`).
+- `schwendi-1593` (Lazarus von Schwendi, Kriegs Discurs, Frankfurt 1593, vyd. Hans Löwenklau; sken BSB
+  bsb10202390) je stránkovaná: strana N = sken N + 10 (`001`–`165`); úvod `titul`, `portret` (`portret-4.jpg`), `verse`,
+  `venovani-1…4` (věnování Karlu st. ze Žerotína), na konci `rejstrik-1…2` a `signet` (`signet-178.jpg`). Str. 118–165 jsou
+  Löwenklauem připojené říšské řády ze Špýru 1570 (služební list jízdy, jezdecký soud, artikulní list knechtů).
+- `hohenspach-1577` (Stanislaus Hohenspach, Feldtschreiberey, Heidelberg 1577; SBB Hu 21700, PPN831996242) je
+  foliovaná: fol. N r = sken 2N + 19 (`001r`–`036r`), úvod `titul`, `venovani-1…10`, skládaná tabule `wachtzedel`.
+  Obrazový server SBB automatické dotazy odmítá, proto jsou skeny stran uloženy v knize (`obrazky/sken-NNNN.jpg`,
+  z PDF knihovny) a `url_obrazek` je relativní cesta; `url_strana` vede do prohlížeče SBB (`PHYS_{sken4}`; zástupné
+  `{sken4}`/`{sken5}` umí `url_obrazek` i `url_strana`).
+- `albrecht-1555` (Albrecht Pruský, Kriegsordnung, rukopis, Královec 1555; SBB Ms. boruss. fol. 441, PPN77302557X)
+  je přepsána přímo ze skenu (bez OCR). Má dvojí foliaci: tužkovou předsádku (`kartuse`, `exlibris`, `titul`,
+  `venovani-1…15`, `verse-1…12`, `rejstrik-1…6`) a inkoustovou `001r`–`213r` (fol. 1 r = sken 47; list 76 ve foliaci
+  chybí; dvojstrany mají id levého listu). Skeny jsou jako u Hohenspacha uloženy v knize (`obrazky/sken-NNNN.jpg`),
+  kresby na smíšených stranách jako výřezy `obrazky/obrazec-<sken>.jpg`. Pracovní zadání a zprávy překladu a revize
+  jsou v `knihy/albrecht-1555/zdroje/`.
+
+## Zdroje
+
+Originály podle roku vzniku. Licence skenu je u každé knihy v `kniha.yaml` (`sken.licence`, na webu `sken.paticka`);
+podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
+
+- `seldeneck-1480` – Philipp von Seldeneck, *Kriegsbuch*, rukopis, jihozápadní Německo, konec 15. století. Sken:
+  Badische Landesbibliothek Karlsruhe, Cod. Durlach 18, [titleinfo 1609781](https://digital.blb-karlsruhe.de/blbhs/content/titleinfo/1609781)
+  – Public Domain Mark 1.0. Text podle kritické edice K. Neubauera (Diss. Heidelberg 1963; digitalizace UB Bielefeld,
+  urn:nbn:de:0070-disa-7889463).
+- `cornazzano-1520` – Antonio Cornazzano, *De re militari*, Florencie, dědicové Filippa di Giunta, 1520. Sken:
+  Biblioteca Nazionale Centrale di Roma, 68.11.C.45 (Google Books, Internet Archive),
+  [bub_gb_4ZoqHCi4uhkC](https://archive.org/details/bub_gb_4ZoqHCi4uhkC) – Public Domain Mark 1.0.
+- `della-valle-1528` – Battista della Valle, *Libro continente appertenentie ad capitanii* (Vallo), Benátky, Piero
+  de Ravani, 1528. Sken: Getty Research Institute, 9928375040001551 (Internet Archive),
+  [vallolibrocotine00dell](https://archive.org/details/vallolibrocotine00dell) – volné dílo.
+- `ott-1530` – Michael Ott von Echterdingen (připisováno), *Kriegsordnung*, [Augsburg, Silvan Otmar, kolem 1530]
+  (VD16 O 1451). Sken: Bayerische Staatsbibliothek München, Res/2 A.lat.b. 788#Beibd.1,
+  [bsb00089558](https://www.digitale-sammlungen.de/de/view/bsb00089558) – Public Domain Mark 1.0.
+- `salazar-1536` – Diego de Salazar, *Tratado de re militari*, Alcalá de Henares, Miguel de Eguía, 1536 (BV001489751).
+  Sken: Bayerische Staatsbibliothek München, Res/2 App.mil. 35, [bsb10196118](https://www.digitale-sammlungen.de/de/view/bsb10196118)
+  – rightsstatements.org NoC-NC 1.0.
+- `chantareau-1540` – Jacques Chantereau, *Le miroir des armes militaires et instruction des gens de pied*, rukopis,
+  kolem 1540. Sken: Bibliothèque nationale de France, Français 650 (Gallica),
+  [btv1b10509400n](https://gallica.bnf.fr/ark:/12148/btv1b10509400n) – digitalizace © BnF, nekomerční užití volné
+  s uvedením „Source gallica.bnf.fr / BnF“.
+- `dubellay-1553` – Guillaume du Bellay (připisováno; patrně Raymond de Fourquevaux), *Instructions sur le faict de
+  la guerre*, Paříž, Michel de Vascosan, 1553. Sken: ETH-Bibliothek Zürich, Rar 7952,
+  [e-rara 10007720](https://www.e-rara.ch/zut/content/titleinfo/10007720) / [DOI 10.3931/e-rara-30978](https://doi.org/10.3931/e-rara-30978)
+  – Public Domain Mark.
+- `tartaglia-1554` – Niccolò Tartaglia, *Quesiti et inventioni diverse*, Benátky, 1554 (BV010857339). Sken: Bayerische
+  Staatsbibliothek München (exemplář Staats- und Stadtbibliothek Augsburg, 4 Phys 215),
+  [bsb11221340](https://www.digitale-sammlungen.de/de/view/bsb11221340) – Public Domain Mark 1.0.
+- `albrecht-1555` – Albrecht Pruský, *Kriegsordnung*, rukopis, Královec 1555. Sken: Staatsbibliothek zu Berlin –
+  Preußischer Kulturbesitz, Ms. boruss. fol. 441, [PPN77302557X](http://resolver.staatsbibliothek-berlin.de/SBB000144D000000000)
+  – Public Domain Mark 1.0.
+- `lochner-1557` – Zacharias Lochner, *Zwey Büchlein der gerechneten Schlachtordnung*, Norimberk, Gabriel Hayn, 1557
+  (VD16 L 2245). Sken: Bayerische Staatsbibliothek München, Sc.mil. 233 p,
+  [bsb00032540](https://www.digitale-sammlungen.de/de/view/bsb00032540) – Public Domain Mark 1.0.
+- `cleve-1558` – Filip Klevský, *Instruction de toutes manieres de guerroyer, tant par terre que par mer*, Paříž,
+  Guillaume Morel, 1558. Sken: Google Books (exemplář augustiniánského konventu v Mnichově) v Internet Archive,
+  [bub_gb_qjs8AAAAcAAJ](https://archive.org/details/bub_gb_qjs8AAAAcAAJ) – volné dílo.
+- `ryff-1558` – Walther Hermann Ryff, *Der Geometrischen Büxenmeisterey*, Norimberk, Gabriel Heyn, 1558 (VD16 R 4002).
+  Sken: Bayerische Staatsbibliothek München, Res/2 A.civ. 162, [bsb00087691](https://www.digitale-sammlungen.de/de/view/bsb00087691)
+  – Public Domain Mark 1.0.
+- `solms-1559` – Reinhard Graf zu Solms, *Dises Buch vnd Kriegsbeschreibung ... Das erst bis fünfft Buch*, Lich 1559
+  (VD16 R 938). Sken: Bayerische Staatsbibliothek München, Rar. 986, [bsb00085168](https://www.digitale-sammlungen.de/de/view/bsb00085168)
+  – Public Domain Mark 1.0.
+- `fronsberger-1564` – Fronsperger, *Kriegs Ordnung vnd Regiment*, Frankfurt a. M. 1564 (VD16 F 3130). Sken: Bayerische
+  Staatsbibliothek München, 2 Polon. 9#Beibd.1, [bsb00045899](https://www.digitale-sammlungen.de/de/view/bsb00045899)
+  (úplný sken; starší digitalizace bsb10150061 a Google Books vynechávají listy XXXVIII v–XXXIX r, LVIII v–LIX r
+  a LXVIII v–LXIX r) – rightsstatements.org NoC-NC 1.0. Tentýž exemplář je v [Google Books](https://books.google.cz/books?id=7aBMAAAAcAAJ).
+- `lhor-1569` – Hans Lhor, *Kriegs Feldbüchlin von allerlay Schlachtordnungen*, Dillingen, Sebald Mayer, 1569
+  (VD16 L 1474). Sken: Bayerische Staatsbibliothek München, Res/4 Mil.g. 92,
+  [bsb00024636](https://www.digitale-sammlungen.de/de/view/bsb00024636) – Public Domain Mark 1.0.
+- `vega-1569` – Luis Gutiérrez de la Vega, *Nuevo tractado y compendio de re militari*, Medina del Campo, Francisco
+  del Canto, 1569. Sken: Biblioteca Nacional de España, R/35791,
+  [BNE Digital](https://bnedigital.bne.es/bd/es/card?id=d448f909-4c11-4a73-8d11-f1a0bafdfbdc) – CC BY 4.0 (atribuce BNE).
+- `cataneo-1574` – Girolamo Cataneo, *Most briefe tables …*, Londýn, William Williamson pro Johna Wighta, 1574. Sken:
+  Boston Public Library, Rare Books Department (Internet Archive),
+  [mostbriefetables00cata](https://archive.org/details/mostbriefetables00cata) – volné dílo.
+- `hohenspach-1577` – Stanislaus Hohenspach, *Kurtzer vnd notwendiger bericht der Feldtschreiberey*, Heidelberg,
+  Jacob Müller, 1577 (VD16 H 4322). Sken: Staatsbibliothek zu Berlin – Preußischer Kulturbesitz, Hu 21700,
+  [PPN831996242](http://resolver.staatsbibliothek-berlin.de/SBB0001A8C700000000) – Public Domain Mark 1.0.
+- `wintzenberger-1588` – Daniel Wintzenberger, *Beschreibung einer Kriegs-Ordnung*, Drážďany, Gimel Bergen, 1588
+  (VD16 W 3555). Sken: Bayerische Staatsbibliothek München, Sc.mil. 233 b,
+  [bsb00032546](https://www.digitale-sammlungen.de/de/view/bsb00032546) – Public Domain Mark 1.0.
+- `londono-1589` a `valdes-1589` – Sancho de Londoño, *Discurso sobre la forma de reduzir la disciplina militar*,
+  a Francisco de Valdés, *Espeio y deceplina militar*, Brusel, Roger Velpius, 1589 (jeden svazek). Sken: Biblioteca
+  Nacional de España, R/8454, [BNE Digital](https://bnedigital.bne.es/bd/es/card?id=8f59af0f-c354-441b-9e9c-3417acb854bf)
+  – CC BY 4.0 (atribuce BNE).
+- `smythe-1590` – Sir John Smythe, *Certain Discourses … Concerning the formes and effects of diuers sorts of weapons*,
+  Londýn, Richard Johnes, 1590 (STC 22883). Sken: mikrofilm Early English Books v Internet Archive,
+  [bim_early-english-books-1641-1700_certain-discourses-c_smythe-sir-john_1590](https://archive.org/details/bim_early-english-books-1641-1700_certain-discourses-c_smythe-sir-john_1590)
+  – volné dílo.
+- `schwendi-1593` – Lazarus von Schwendi, *Kriegs Discurs*, Frankfurt nad Mohanem, 1593 (VD16 S 5074). Sken: Bayerische
+  Staatsbibliothek München, Res/4 Mil.g. 161, [bsb10202390](https://www.digitale-sammlungen.de/de/view/bsb10202390)
+  – Public Domain Mark 1.0.
+- `barret-1598` – Robert Barret, *The Theorike and Practike of Moderne Warres*, Londýn, 1598 (STC 1500; ESTC S100498).
+  Sken: mikrofilm Early English Books 1475–1640 v Internet Archive,
+  [bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598](https://archive.org/details/bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598)
+  – volné dílo.
+- `bern-1615` – Město Bern (připisováno Valentinu Friderichovi), *Kurtzer Begriff vnd Anleitung Des Kriegs Exercitij
+  vnd Vbung*, Bern (Abraham Weerli) 1615. Sken: Universitätsbibliothek Bern, `MUE Rar alt 559`,
+  [e-rara 2050509](https://www.e-rara.ch/bes_1/content/titleinfo/2050509) / [DOI 10.3931/e-rara-7750](https://doi.org/10.3931/e-rara-7750)
+  – Public Domain Mark.
+- `lavater-1651` – Hans Conrad Lavater, *Kriegs-Büchlein*, Curych, 1651. Přepis a snímky: Deutsches Textarchiv
+  (exemplář Herzog August Bibliothek Wolfenbüttel, A: 83.1 Quod. (3)),
+  [lavater_kriegsbuechlein_1659](https://www.deutschestextarchiv.de/book/show/lavater_kriegsbuechlein_1659) – **CC BY-SA 4.0**
+  (týká se přepisu, z něhož vychází německý text edice).

@@ -35,7 +35,9 @@ STRANA = (
 
 
 def _kniha(root):
-    k = root / 'kniha'
+    # struktura projektu <root>/knihy/kniha + prázdný <root>/glosar: sdílený glosář se nehledá mimo dočasnou složku
+    (root / 'glosar').mkdir()
+    k = root / 'knihy' / 'kniha'
     (k / 'strany').mkdir(parents=True)
     (k / 'obrazky').mkdir()
     (k / 'kniha.yaml').write_text(

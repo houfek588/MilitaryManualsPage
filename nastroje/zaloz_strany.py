@@ -12,8 +12,7 @@ Použití:
 """
 import argparse, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-import yaml
-from yaml_io import dump
+from yaml_io import dump, nacti
 
 ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
 ap.add_argument('kniha', help='složka knihy, např. knihy/ott-1530')
@@ -25,11 +24,11 @@ ap.add_argument('--foliace-od', type=int, help='první list s tištěným (arabs
 ap.add_argument('--predpona', default='', help='předpona id (např. u → u001r) pro nečíslovaný úvod před foliovanou částí')
 ap.add_argument('--vynech', default='', help='snímky, které se nezakládají (čárkami: 2,84)')
 ap.add_argument('--zkouska', action='store_true', help='jen vypsat, nic nezapisovat')
-a = ap.parse_args()
 sys.stdout.reconfigure(encoding="utf-8")
+a = ap.parse_args()
 
 K = pathlib.Path(a.kniha)
-meta = yaml.safe_load((K / 'kniha.yaml').read_text(encoding='utf-8'))
+meta = nacti(K / 'kniha.yaml', {})
 folio = meta.get('strankovani', 'folio') != 'strany'
 vynech = {int(x) for x in a.vynech.split(',') if x.strip()}
 (K / 'strany').mkdir(exist_ok=True)

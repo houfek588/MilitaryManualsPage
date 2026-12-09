@@ -1,5 +1,6 @@
 """Paritní a logické testy JavaScriptu (nastroje/web/app.js) proti Pythonu (nastroje/build.py) přes Node.js."""
 import json
+import os
 import pathlib
 import shutil
 import subprocess
@@ -20,6 +21,8 @@ JADRO_JS = KOREN / 'nastroje' / 'web' / 'jadro.js'
 def _spust_node(skript, vstup, soubor=APP_JS):
     node = shutil.which('node')
     if not node:
+        if os.environ.get('VYZADOVAT_NODE') == '1':
+            raise AssertionError('Node.js není dostupný v PATH, ale VYZADOVAT_NODE=1 (CI)')
         raise unittest.SkipTest('Node.js není dostupný v PATH')
     res = subprocess.run(
         [node, '-e', skript, str(soubor)],
@@ -178,9 +181,33 @@ class TestParitaPyJs(unittest.TestCase):
         self.assertEqual(out['vse'], [0, 1, 2])
 
 
+    def test_rozbor_hashe_ctecky(self):
+        """Dotaz s & ? + a neplatné % v hashi: dekóduje se jen cesta, dotaz zůstane pro URLSearchParams."""
+        skript = (
+            "const api=require(process.argv[1]);"
+            "const r=h=>{const x=api.rozeberHash(h);return {c:x.c,q:new URLSearchParams(x.dotaz).get('q'),j:new URLSearchParams(x.dotaz).get('j')};};"
+            "console.log(JSON.stringify(["
+            "r('#/hledat?q='+encodeURIComponent('a&b ?c+d 100%')+'&j=de'),"
+            "r('#/kap/o-uradu/12'), r('#/heslo/50%'), r('#/heslo/'+encodeURIComponent('máz')), r(''), r('#/')]));"
+        )
+        out = _spust_node(skript, {})
+        self.assertEqual(out[0], {'c': ['hledat'], 'q': 'a&b ?c+d 100%', 'j': 'de'})
+        self.assertEqual(out[1]['c'], ['kap', 'o-uradu', '12'])
+        self.assertEqual(out[2]['c'], ['heslo', '50%'])          # neplatné % nevyhodí výjimku
+        self.assertEqual(out[3]['c'], ['heslo', 'máz'])
+        self.assertEqual(out[4]['c'], [''])
+        self.assertEqual(out[5]['c'], [''])
+
 
 class TestHledaniJs(unittest.TestCase):
     """Čisté funkce stránky Hledání (nastroje/web/hledani.js) a sdíleného jádra (jadro.js)."""
+
+    def test_stavy_stran_jeden_zdroj(self):
+        skript = "const J=require(process.argv[1]);console.log(JSON.stringify([J.STAVY, J.STAVY_KRATCE]));"
+        stavy, kratce = _spust_node(skript, {}, JADRO_JS)
+        self.assertEqual(set(stavy), {'zkontrolovano', 'prelozeno', 'castecne', 'chybi_preklad', 'chybi_original'})
+        self.assertEqual(set(kratce), set(stavy))
+        self.assertEqual(kratce['prelozeno'], 'přeloženo')
 
     def test_stoleti(self):
         skript = ("const J=require(process.argv[1]);"

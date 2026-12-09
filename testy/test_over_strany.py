@@ -13,7 +13,9 @@ from nastroje import over_glosar_odkazy, over_strany
 
 class TestOverStrany(unittest.TestCase):
     def _zaklad(self, root):
-        k = root / 'kniha'
+        # struktura projektu <root>/knihy/kniha + prázdný <root>/glosar: sdílený glosář se nehledá mimo dočasnou složku
+        (root / 'glosar').mkdir()
+        k = root / 'knihy' / 'kniha'
         (k / 'strany').mkdir(parents=True)
         (k / 'obrazky').mkdir(parents=True)
         (k / 'kniha.yaml').write_text('id: kniha\njazyk: de\n', encoding='utf-8')

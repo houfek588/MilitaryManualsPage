@@ -52,6 +52,14 @@
     upravVse();
     var b = document.getElementById('prepinac-tema');
     if (b) b.addEventListener('click', prepni);
+    // „Přeskočit na obsah“: přesune fokus na <main> bez změny adresy (#… v adrese řídí čtečku knihy i Hledání)
+    var s = document.querySelector('a.preskocit');
+    if (s) s.addEventListener('click', function (e) {
+      var cil = document.getElementById((s.getAttribute('href') || '').slice(1));
+      if (!cil) return;
+      e.preventDefault();
+      cil.focus();
+    });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', navaz); else navaz();
 })();

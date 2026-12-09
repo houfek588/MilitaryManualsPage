@@ -9,13 +9,38 @@ Pokud v projektu (např. v izolovaném testovacím adresáři) složka `glosar/`
 načte se samostatný `knihy/<slug>/glosar.yaml` stejně jako dříve.
 """
 import pathlib
-import yaml
+import sys
 
-_LOADER = getattr(yaml, 'CSafeLoader', yaml.SafeLoader)
+KOREN = pathlib.Path(__file__).resolve().parent.parent
+if str(KOREN) not in sys.path:
+    sys.path.insert(0, str(KOREN))
+from nastroje import yaml_io
 
 
 def _nacti_yaml(cesta):
-    return yaml.load(cesta.read_text(encoding='utf-8'), Loader=_LOADER) or {}
+    return yaml_io.nacti(cesta, {})
+
+
+def vychozi_jazyk():
+    """Jazyk knihy bez pole `jazyk` v kniha.yaml: `VYCHOZI_JAZYK` z build.py (bez něj 'de').
+
+    build.py importuje tento modul, proto se build načítá až při volání (a přednostně už načtený modul).
+    """
+    for jmeno in ('nastroje.build', '__main__'):
+        m = sys.modules.get(jmeno)
+        if m is not None and hasattr(m, 'VYCHOZI_JAZYK') and hasattr(m, 'mapa_tvaru'):
+            return m.VYCHOZI_JAZYK
+    try:
+        from nastroje import build
+    except Exception:  # build.py nejde načíst (např. chybí projekt.yaml) – glosář se načte i tak
+        return 'de'
+    return getattr(build, 'VYCHOZI_JAZYK', 'de')
+
+
+def heslo_znacky(termin, de_map, norm):
+    """Id hesla, na které vede značka `{Termín}` (stejné pravidlo jako build.py a app.js):
+    nejdřív text před lomítkem (`{Oberst/Obersten}` → Oberst), pak celý text; nenalezeno → None."""
+    return de_map.get(norm(termin.split('/')[0])) or de_map.get(norm(termin))
 
 
 def _dedup(seznam):
@@ -37,7 +62,7 @@ def nacti_glosar(kniha_dir, jazyk=None, glosar_dir=None):
     kniha_dir = pathlib.Path(kniha_dir)
     if jazyk is None:
         kf = kniha_dir / 'kniha.yaml'
-        jazyk = (_nacti_yaml(kf).get('jazyk') if kf.exists() else None) or 'de'
+        jazyk = (_nacti_yaml(kf).get('jazyk') if kf.exists() else None) or vychozi_jazyk()
     if glosar_dir is None:
         # Pro knihy/<slug> je sdílený glosář v <koren>/glosar; v dočasném testovacím adresáři nemusí existovat.
         glosar_dir = kniha_dir.parent.parent / 'glosar'
@@ -146,6 +171,9 @@ if __name__ == '__main__':
     import sys
     if hasattr(sys.stdout, 'reconfigure'):
         sys.stdout.reconfigure(encoding='utf-8')
+    if {'-h', '--help'} & set(sys.argv[1:]):
+        print(__doc__)
+        sys.exit(0)
     argv = [a for a in sys.argv[1:] if not a.startswith('--')]
     if len(argv) != 1:
         sys.exit('Použití: python -I nastroje/glosar_io.py knihy/<kniha> [--pozn]\n'

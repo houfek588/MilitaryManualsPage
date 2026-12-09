@@ -98,6 +98,66 @@ class TestBuildPomocne(unittest.TestCase):
         self.assertEqual(html, 'BSB München (digitale-sammlungen.de), UB &lt;Bern&gt; (e-rara.ch)')
 
 
+    def test_s_verzemi_jen_presny_nazev_souboru(self):
+        html = ('<script src="../assets/app.js"></script><script src="../assets/myapp.js"></script>'
+                '<link href="app.js.map"><script src="data.js"></script><a href="x" title="app.js">')
+        out = build.s_verzemi(html, {'app.js': 'A', 'data.js': 'D'})
+        self.assertIn(f'src="../assets/app.js?v={build.otisk("A")}"', out)
+        self.assertIn('src="../assets/myapp.js"', out)          # jiný soubor se stejným koncem jména
+        self.assertIn('href="app.js.map"', out)
+        self.assertIn('title="app.js"', out)                      # jen v href/src
+        self.assertIn(f'src="data.js?v={build.otisk("D")}"', out)
+
+    def test_dosad_zastupne_znacky(self):
+        self.assertEqual(build.dosad('{nazev}: {pocet} knih {neznamy}', nazev='Web', pocet=3), 'Web: 3 knih {neznamy}')
+        self.assertEqual(build.dosad(None), '')
+
+
+class TestBuildProjekt(unittest.TestCase):
+    """Údaje z projekt.yaml: nepovinné části (skupina, e-mail, sítě) se bez hodnot nevykreslí."""
+
+    def setUp(self):
+        self._puvodni = build.PROJEKT
+
+    def tearDown(self):
+        build.PROJEKT = self._puvodni
+
+    def test_paticka_a_hlaseni_bez_volitelnych_udaju(self):
+        build.PROJEKT = {'nazev': 'Web'}
+        self.assertEqual(build.paticka_html(), '<a href="index.html">Knihovna</a> · <a href="hledani.html">Hledání</a> · '
+                                               '<a href="o-projektu.html">O projektu</a>')
+        self.assertEqual(build.hlaseni_html(), '')
+        self.assertEqual(build.dar_html(), '')
+        self.assertEqual(build.socialni_html(), '')
+        self.assertNotIn('<a href=""', build.staticka_stranka('index.html', []))
+
+    def test_skupina_volitelna_a_predmet_e_mailu(self):
+        build.PROJEKT = {'nazev': 'Vojenské manuály', 'email': 'a@b.cz', 'skupina': {'nazev': 'Skupina'}}
+        self.assertIn('pro skupinu Skupina', build.paticka_html())
+        self.assertIn('mailto:a@b.cz?subject=Vojensk%C3%A9%20manu%C3%A1ly%20%E2%80%93%20oprava', build.hlaseni_html())
+        build.PROJEKT = {'nazev': 'A & B', 'email': 'a@b.cz'}
+        self.assertNotIn('skupin', build.paticka_html())
+        self.assertIn('subject=A%20%26%20B%20%E2%80%93%20oprava', build.hlaseni_html())
+
+    def test_socialni_site_zname_i_nezname(self):
+        build.PROJEKT = {'nazev': 'Web', 'socialni': {'youtube': 'https://y.example/k', 'mastodon': 'https://m.example/@k',
+                                                      'facebook': ''}}
+        html = build.socialni_html()
+        self.assertIn('aria-label="YouTube"><svg', html)
+        self.assertIn('>Mastodon</a>', html)                      # neznámá síť = textový odkaz
+        self.assertNotIn('Facebook', html)                        # prázdná adresa se nevypíše
+        self.assertIn('title="YouTube"', html)                    # bez skupiny jen název sítě
+
+    def test_web_bez_knih(self):
+        with tempfile.TemporaryDirectory() as td:
+            docs = pathlib.Path(td) / 'docs'
+            knihy = build.postav_web(docs=docs, knihy_dir=pathlib.Path(td) / 'neexistuje')
+            self.assertEqual(knihy, [])
+            self.assertIn('const KNIHY = [];', (docs / 'index.html').read_text(encoding='utf-8'))
+            self.assertTrue((docs / 'hledani.html').exists() and (docs / 'o-projektu.html').exists())
+            self.assertIn('"knihy":[]', (docs / 'hledani' / 'katalog.js').read_text(encoding='utf-8'))
+
+
 class TestBuildSyntetickaKniha(unittest.TestCase):
     def _vytvor_knihu(self, root, rozbity_yaml=False, s_drevorezem=False):
         kdir = root / 'test-1555'
@@ -290,6 +350,35 @@ class TestBuildSyntetickaKniha(unittest.TestCase):
             self.assertEqual([h['id'] for h in data['hesla']], ['basta'])
             # Neznámý jazykový kód nesmí spadnout
             self.assertEqual(build.jazyk_info('pt')['nazev'], 'PT')
+
+    def test_minimalni_kniha_bez_volitelnych_klicu(self):
+        """Jen povinné klíče (nazev, sken.url_strana, sken.url_obrazek): bez id, autora, roku, jazyka, glosáře
+        i s prázdnou předsádkou se kniha sestaví."""
+        with tempfile.TemporaryDirectory() as td:
+            root = pathlib.Path(td)
+            kdir = root / 'mini'
+            (kdir / 'strany').mkdir(parents=True)
+            (kdir / 'kniha.yaml').write_text(
+                'nazev: Mini\npredsadka: []\nsken:\n  url_strana: "https://example.org/{sken}"\n'
+                '  url_obrazek: "https://example.org/{sken}/{sirka}.jpg"\n', encoding='utf-8')
+            (kdir / 'strany' / '001.yaml').write_text('id: "001"\nsken: 1\nbloky:\n  - typ: odstavec\n    de: Text\n    cs: Text\n',
+                                                    encoding='utf-8')
+            souhrn = build.build_kniha(kdir, prisne=True, out_root=root / 'docs')
+            self.assertEqual((souhrn['id'], souhrn['autor'], souhrn['rok'], souhrn['jazyk']), ('mini', '', '', build.VYCHOZI_JAZYK))
+            html = (root / 'docs' / 'mini' / 'index.html').read_text(encoding='utf-8')
+            self.assertIn('<title>Mini</title>', html)
+            self.assertNotIn('{{', html)
+            raw = (root / 'docs' / 'mini' / 'data.js').read_text(encoding='utf-8')
+            data = json.loads(raw.removeprefix('window.EDICE = ').rstrip().rstrip(';'))
+            self.assertEqual(data['oddily'][0]['cs'], 'Úvod')         # prázdná předsádka = bez „Titulní list“
+
+    def test_chybejici_povinny_klic_citelna_chyba(self):
+        with tempfile.TemporaryDirectory() as td:
+            kdir = pathlib.Path(td) / 'bez-skenu'
+            (kdir / 'strany').mkdir(parents=True)
+            (kdir / 'kniha.yaml').write_text('nazev: X\nsken:\n  url_strana: "https://example.org/{sken}"\n', encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, r"kniha bez-skenu: chybí povinný klíč 'sken.url_obrazek'"):
+                build.build_kniha(kdir, out_root=pathlib.Path(td) / 'docs')
 
 
 if __name__ == '__main__':

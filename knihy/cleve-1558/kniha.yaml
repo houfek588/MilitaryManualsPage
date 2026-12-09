@@ -18,6 +18,8 @@ popis: >-
   části válka na moři – admirál, výběr a vyzbrojení lodí, signály a boj loďstev.
 prekladatel: Přepis ze skenu (OCR jen pomocně) a překlad s pomocí LLM, 2026
 strankovani: strany
+# věta na stránce „O edici“ za „Strany jsou označeny podle stránkování tisku (str. 1, 2, …)“
+strankovani_poznamka: předsádka a tabule s mědirytinami čísla nemají
 strany_poznamka: >-
   Úvod (titulní list, privilegium, obsah obou částí) tvoří 8 nečíslovaných stran (sken 0–7); text je stránkován
   1–151 (strana N = sken N + 7). Druhá část (válka na moři) začíná stranou 125. Strany 148 a 149 jsou v tisku

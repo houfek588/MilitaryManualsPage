@@ -8,7 +8,7 @@ Výstup na stranu (NNNN = číslo snímku, odpovídá poli `sken`):
   obrázky „[obrázek]“. Živá záhlaví, kustody, signatury a čísla stran (fw) se vynechávají.
 Text se normalizuje stejně jako v edici (funkce `normalizuj`): ſ→s, uͤ→ü, ꝛ→r, m̃→mm, ñ→nn; pravopis zůstává.
 """
-import re, sys, pathlib, unicodedata
+import argparse, re, sys, pathlib, unicodedata
 import xml.etree.ElementTree as ET
 
 TEI = '{http://www.tei-c.org/ns/1.0}'
@@ -22,7 +22,6 @@ def normalizuj(t):
     t = re.sub(r'([mn])̃', r'\1\1', t)          # m̃ → mm, ñ → nn
     t = t.replace('ͤ', '').replace('̃', '')  # zbylé nadepsané e / vlnovky
     t = unicodedata.normalize('NFC', t)
-    t = t.replace('’', '’')
     return t
 
 
@@ -104,9 +103,13 @@ def chod(el, S, v_hlave=False):
     S.text(el.tail)
 
 
-def main():
-    kniha = pathlib.Path(sys.argv[1])
-    tei = ET.parse(kniha / sys.argv[2]).getroot()
+def main(argv=None):
+    ap = argparse.ArgumentParser(description='Rozdělí TEI přepis z Deutsches Textarchiv po stranách do zdroje/dta/NNNN.txt.')
+    ap.add_argument('kniha', help='složka knihy, např. knihy/lavater-1651')
+    ap.add_argument('tei', help='TEI XML relativně ke složce knihy, např. zdroje/lavater_dta.xml')
+    a = ap.parse_args(argv)
+    kniha = pathlib.Path(a.kniha)
+    tei = ET.parse(kniha / a.tei).getroot()
     text = tei.find(TEI + 'text')
     S = Strany()
     chod(text, S)

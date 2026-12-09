@@ -1,6 +1,9 @@
-"""Jednorázový import pracovního překladu a předpřipravení Druhé knihy Reinharda ze Solmsu (1559).
+"""Archiv – jednorázový import pro knihu solms-1559, ponecháno jako vzor.
+Spouští se z kořene projektu: python -I nastroje/archiv/import_solms.py
 
-Použití: python -I nastroje/import_solms.py
+Jednorázový import pracovního překladu a předpřipravení Druhé knihy Reinharda ze Solmsu (1559).
+
+Použití: python -I nastroje/archiv/import_solms.py
 Vstup:
   Solms/Reinhard zu Solms. Dises Buch vnd Kriegsbeschreibung.md
   knihy/solms-1559/zdroje/ocr_bsb/NNNN.txt
@@ -14,7 +17,7 @@ from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import import_md as IM
 
-KOREN = pathlib.Path(__file__).resolve().parent.parent
+KOREN = pathlib.Path(__file__).resolve().parents[2]   # nastroje/archiv/ → kořen projektu
 MD = KOREN / 'Solms' / 'Reinhard zu Solms. Dises Buch vnd Kriegsbeschreibung.md'
 KNIHA = KOREN / 'knihy' / 'solms-1559'
 OCR_DIR = KNIHA / 'zdroje' / 'ocr_bsb'

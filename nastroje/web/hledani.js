@@ -84,6 +84,7 @@ const HESLO = Object.fromEntries(K.glosar.map(h => [h.id, h]));
 const $ = s => document.querySelector(s);
 const VYSL = $('#hledani-vysledky'), FILTRY = $('#hledani-filtry'), POLE = $('#hq');
 let st = nactiStav(location.hash, location.search);
+const TITULEK = document.title;                        // „Hledání a glosář – <název webu>“ ze šablony hledani.html
 let poradiVykresleni = 0;
 
 // plné texty knih: dynamický <script> na knihu a jazyk (0 = překlad, 1 = originál), nejvýš SOUBEZNE najednou
@@ -135,13 +136,13 @@ const plural = (n, a, b, c) => `${n} ${n === 1 ? a : n >= 2 && n <= 4 ? b : c}`;
 function vykresliFiltry() {
   const tl = (klic, hodnota, popis) => {
     const novy = {...st, [klic]: hodnota, heslo: null};
-    return `<a class="tl" href="${stavNaHash(novy) || '#'}" aria-pressed="${String(st[klic]) === String(hodnota)}">${esc(popis)}</a>`;
+    return `<a class="tl" href="${stavNaHash(novy) || '#'}"${String(st[klic]) === String(hodnota) ? ' aria-current="true"' : ''}>${esc(popis)}</a>`;
   };
   const jazyky = [...new Set(KNIHY.map(k => k.jazyk))];
   const stoleti_ = [...new Set(KNIHY.map(k => stoleti(k.rok)).filter(Boolean))].sort((a, b) => a - b);
   const skupina = (popis, obsah) => `<div class="hledat-filtr" role="group" aria-label="${esc(popis)}"><span class="m">${esc(popis)}:</span>${obsah}</div>`;
   FILTRY.innerHTML = st.heslo ? '' :
-    skupina('Jazyk originálu', tl('jazyk', 'vse', 'Vše') + jazyky.map(j => tl('jazyk', j, K.jazyky[j] || j)).join('')) +
+    (jazyky.length > 1 ? skupina('Jazyk originálu', tl('jazyk', 'vse', 'Vše') + jazyky.map(j => tl('jazyk', j, K.jazyky[j] || j)).join('')) : '') +
     (stoleti_.length > 1 ? skupina('Století', tl('stoleti', 'vse', 'Vše') + stoleti_.map(s => tl('stoleti', String(s), `${s}. stol.`)).join('')) : '') +
     (st.q.length >= 2 ? skupina('Hledat v', Object.entries(JAZYK_TEXTU).map(([k, p]) => tl('j', k, p)).join('')) : '');
 }
@@ -182,7 +183,7 @@ function ukazka(k, text, v, q) {
   const t = text.b[v.i][v.jaz], o = k.oddily[text.b[v.i][2]];
   const a = Math.max(0, v.od - 80), z = Math.min(t.length, v.do + 80);
   const cesta = o ? `#/kap/${encodeURIComponent(o[0])}/${v.i}` : `#/hledat?q=${encodeURIComponent(q)}`;
-  return `<a class="vysledek" href="${odkazKniha(k, cesta)}"><div${v.jaz ? ' class="de"' : ''}>${a ? '…' : ''}${esc(t.slice(a, v.od))}<mark>${esc(t.slice(v.od, v.do))}</mark>${esc(t.slice(v.do, z))}${z < t.length ? '…' : ''}</div>
+  return `<a class="vysledek" href="${odkazKniha(k, cesta)}"><div${v.jaz ? ` class="de" lang="${esc(k.jazyk)}"` : ''}>${a ? '…' : ''}${esc(t.slice(a, v.od))}<mark>${esc(t.slice(v.od, v.do))}</mark>${esc(t.slice(v.do, z))}${z < t.length ? '…' : ''}</div>
     <div class="m">${o ? esc(zkrat(o[1], 70)) + ' · ' : ''}${esc(text.p[text.b[v.i][3]] || '')}${v.jaz ? ' · v originálu' : ''}</div></a>`;
 }
 
@@ -224,7 +225,7 @@ function vykresli() {
   const rid = ++poradiVykresleni;
   if (POLE.value.trim() !== st.q && document.activeElement !== POLE) POLE.value = st.q;
   vykresliFiltry();
-  document.title = st.heslo && HESLO[st.heslo] ? `${HESLO[st.heslo].cs} – Hledání a glosář` : st.q ? `„${st.q}“ – Hledání a glosář` : 'Hledání a glosář';
+  document.title = (st.heslo && HESLO[st.heslo] ? `${HESLO[st.heslo].cs} – ` : st.q ? `„${st.q}“ – ` : '') + TITULEK;
   if (st.heslo) { VYSL.innerHTML = vykresliHeslo(st.heslo); return; }
   const knihy = filtrujKnihy(KNIHY, st);
   const povolene = knihy.length === KNIHY.length ? null : new Set(knihy.map(k => KNIHY.indexOf(k)));

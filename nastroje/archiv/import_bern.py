@@ -1,6 +1,9 @@
-"""Jednorázový import pracovního překladu Bernské příručky (1615) do YAML stran.
+"""Archiv – jednorázový import pro knihu bern-1615, ponecháno jako vzor.
+Spouští se z kořene projektu: python -I nastroje/archiv/import_bern.py
 
-Použití: python -I nastroje/import_bern.py
+Jednorázový import pracovního překladu Bernské příručky (1615) do YAML stran.
+
+Použití: python -I nastroje/archiv/import_bern.py
 Vstup:  Bern/Des Kriegs Exercitij vnd Vbung_.md
 Výstup: knihy/bern-1615/strany/<id>.yaml, obrazky/erb-bern.png, zdroje/import_report.txt
 """
@@ -10,7 +13,7 @@ from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import import_md as IM  # parse_blocks, clean_inline, strip_emph, gale_church, merge, dump
 
-KOREN = pathlib.Path(__file__).resolve().parent.parent
+KOREN = pathlib.Path(__file__).resolve().parents[2]   # nastroje/archiv/ → kořen projektu
 MD = KOREN / 'Bern' / 'Des Kriegs Exercitij vnd Vbung_.md'
 KNIHA = KOREN / 'knihy' / 'bern-1615'
 

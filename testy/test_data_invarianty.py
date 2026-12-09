@@ -1,5 +1,12 @@
-"""Integrační kontrola invariantů vygenerovaného webu v docs/."""
+"""Integrační kontrola invariantů vygenerovaného webu v docs/.
+
+Kontroluje web sestavený z aktuálních dat: bez knih nebo bez docs/ se přeskočí, stejně tak když je docs/ starší než
+zdroje (knihy/, glosar/, projekt.yaml, nastroje/build.py, nastroje/web/) – pak nejdřív python -I nastroje/build.py.
+S proměnnou prostředí VYZADOVAT_DOCS=1 (CI po sestavení webu) chybějící nebo zastaralé docs/ test neprojde.
+"""
+import html as htmlmod
 import json
+import os
 import pathlib
 import re
 import sys
@@ -11,6 +18,30 @@ if str(KOREN) not in sys.path:
 
 DOCS = KOREN / 'docs'
 KNIHY = KOREN / 'knihy'
+
+
+def _nejnovejsi_zdroj():
+    """(mtime, cesta) nejnovějšího zdroje webu – pro rozpoznání zastaralého docs/."""
+    vzory = ['projekt.yaml', 'nastroje/build.py', 'nastroje/glosar_io.py', 'nastroje/web/**/*', 'glosar/zaklad.yaml', 'glosar/jazyky/*.yaml',
+             'knihy/*/kniha.yaml', 'knihy/*/glosar.yaml', 'knihy/*/strany/*.yaml']
+    nej = (0.0, None)
+    for vzor in vzory:
+        for f in KOREN.glob(vzor):
+            if f.is_file():
+                nej = max(nej, (f.stat().st_mtime, f))
+    return nej
+
+
+def _instituce_skenu(knihy):
+    """Instituce skenů z kniha.yaml (bez závorky na konci – tak je vypisuje o-projektu.html)."""
+    from nastroje import yaml_io
+    out = set()
+    for slug in knihy:
+        meta = yaml_io.nacti(KNIHY / slug / 'kniha.yaml', {})
+        inst = str((meta.get('sken') or {}).get('instituce') or '').strip()
+        if inst:
+            out.add(re.sub(r'\s*\([^)]*\)\s*$', '', inst).strip() or inst)
+    return sorted(out)
 
 
 def _nacti_edici(slug):
@@ -36,9 +67,23 @@ def _nacti_edici(slug):
 class TestDataInvarianty(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.knihy = sorted(d.name for d in KNIHY.iterdir() if (d / 'kniha.yaml').exists())
-        if not DOCS.exists():
-            raise unittest.SkipTest('Složka docs/ neexistuje – spusť nejdřív python -I nastroje/build.py')
+        cls.knihy = sorted(d.name for d in KNIHY.iterdir() if (d / 'kniha.yaml').exists()) if KNIHY.is_dir() else []
+        vyzadovat = os.environ.get('VYZADOVAT_DOCS') == '1'
+        if not cls.knihy:
+            raise unittest.SkipTest('Žádná kniha (knihy/<kniha>/kniha.yaml) – web není co kontrolovat')
+        index = DOCS / 'index.html'
+        if not index.exists():
+            duvod = 'Složka docs/ neexistuje – spusť nejdřív python -I nastroje/build.py'
+            if vyzadovat:
+                raise AssertionError(duvod)
+            raise unittest.SkipTest(duvod)
+        cas, zdroj = _nejnovejsi_zdroj()
+        if cas > index.stat().st_mtime:
+            duvod = (f'docs/ je starší než zdroj {zdroj.relative_to(KOREN).as_posix()} – '
+                     'spusť python -I nastroje/build.py a testy znovu')
+            if vyzadovat:
+                raise AssertionError(duvod)
+            raise unittest.SkipTest(duvod)
 
     def test_staticke_stranky_bez_nenahrazenych_placeholdu(self):
         for nazev in ('index.html', 'o-projektu.html', 'hledani.html'):
@@ -46,11 +91,10 @@ class TestDataInvarianty(unittest.TestCase):
             self.assertTrue(cesta.exists(), f'Chybí {cesta}')
             html = cesta.read_text(encoding='utf-8')
             self.assertNotRegex(html, r'\{\{[A-Z0-9_]+\}\}', f'Nenahrazený placeholder v {nazev}')
-        # o-projektu musí uvádět více zdrojů skenů než jen BSB
+        # o-projektu musí uvádět instituce skenů všech knih (kniha.yaml → sken.instituce)
         o_proj = (DOCS / 'o-projektu.html').read_text(encoding='utf-8')
-        self.assertIn('Bayerische Staatsbibliothek', o_proj)
-        self.assertIn('Universitätsbibliothek Bern', o_proj)
-        self.assertIn('Getty Research Institute', o_proj)
+        for inst in _instituce_skenu(self.knihy):
+            self.assertIn(htmlmod.escape(inst, quote=True), o_proj, f'o-projektu.html neuvádí zdroj skenů {inst}')
         # SEO: meta description, Open Graph, sitemap.xml a robots.txt
         for nazev in ('index.html', 'o-projektu.html', 'hledani.html'):
             html = (DOCS / nazev).read_text(encoding='utf-8')
@@ -63,7 +107,7 @@ class TestDataInvarianty(unittest.TestCase):
             self.assertIn(f'/{slug}/</loc>', sm)
 
     def test_vsechny_knihy_maji_platna_data_a_obrazky(self):
-        self.assertGreaterEqual(len(self.knihy), 1)
+        self.assertGreaterEqual(len(self.knihy), 1, 'knihy/ neobsahuje žádnou knihu')
         for slug in self.knihy:
             with self.subTest(kniha=slug):
                 idx = DOCS / slug / 'index.html'
@@ -75,7 +119,8 @@ class TestDataInvarianty(unittest.TestCase):
                 bloky = data['bloky']
                 oddily = data['oddily']
                 self.assertGreater(len(stranky), 0)
-                self.assertGreater(len(oddily), 0)
+                if bloky:   # kniha jen se založenými prázdnými stranami (chybi_original) oddíly nemá
+                    self.assertGreater(len(oddily), 0)
 
                 oddil_ids = {s['id'] for s in oddily}
                 for s in oddily:
@@ -113,8 +158,9 @@ class TestDataInvarianty(unittest.TestCase):
         kat = json.loads(raw.removeprefix('window.HLEDANI_KATALOG = ').rstrip().rstrip(';'))
         self.assertEqual(sorted(k['id'] for k in kat['knihy']), self.knihy)
         from nastroje import build
-        zaklad = build.nacti_yaml((KOREN / 'glosar' / 'zaklad.yaml').read_text(encoding='utf-8'))
-        zaklad_ids = {h['id'] for h in zaklad['hesla']}
+        zaklad_f = KOREN / 'glosar' / 'zaklad.yaml'
+        zaklad = (build.nacti_yaml(zaklad_f.read_text(encoding='utf-8')) or {}) if zaklad_f.exists() else {}
+        zaklad_ids = {h['id'] for h in zaklad.get('hesla') or []}
         for k in kat['knihy']:
             with self.subTest(kniha=k['id']):
                 self.assertIn(k['jazyk'], kat['jazyky'])

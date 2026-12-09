@@ -6,7 +6,7 @@
   --de:#6d6d6d; --mark:#fbe1e1; --hover:rgba(173,12,12,.06); --pas:rgba(173,12,12,.8);
   --st-zkontrolovano:#2e7d4f; --st-prelozeno:#6b8f3a; --st-castecne:#c08a1e; --st-chybi_preklad:#b3261e; --st-chybi_original:#8c8577;
   --text:"Open Sans", "Segoe UI", Arial, sans-serif;
-  --head:Metropolis, Montserrat, "Segoe UI", Arial, sans-serif;
+  --head:Montserrat, "Segoe UI", Arial, sans-serif;
   --jmeno:"Josefin Sans", Montserrat, "Segoe UI", Arial, sans-serif;
   --orig:var(--text);
   --serif:var(--text);
@@ -28,6 +28,9 @@ h1,h2,h3,h4,.dl b{font-family:var(--head);font-weight:700}
 .wrap{max-width:1180px;margin:0 auto;padding:0 16px}
 main.wrap{padding-bottom:60px;min-height:70vh}
 main:focus{outline:none}
+/* odkaz „Přeskočit na obsah“ – viditelný jen při fokusu z klávesnice */
+.preskocit{position:absolute;left:8px;top:-60px;z-index:100;padding:8px 14px;background:var(--bg);color:var(--link);border:2px solid var(--accent);border-radius:3px;font:700 14px var(--head);text-decoration:none}
+.preskocit:focus{top:8px}
 
 /* hlavička – lišta nahoře */
 .hlava{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -42,8 +45,8 @@ main:focus{outline:none}
 .hledat{flex:1;min-width:180px}
 .hledat input{width:100%;padding:7px 11px;font:14px var(--text);border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--ink)}
 .hledat input:focus{outline:none;border-color:var(--accent)}
-.tl{font:600 13px var(--head);padding:7px 12px;border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--ink);cursor:pointer}
-.tl:hover{border-color:var(--accent);color:var(--accent)} .tl[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.tl{font:700 13px var(--head);padding:7px 12px;border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--ink);cursor:pointer}
+.tl:hover{border-color:var(--accent);color:var(--accent)} .tl[aria-pressed="true"],.tl[aria-current="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
 .tl.ikona{padding:6px 9px}
 .socialni{display:flex;gap:2px;align-items:center}
 .kniha-lista{position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line);background:var(--panel)}   /* lepkavá lišta konkrétní knihy */
@@ -283,7 +286,7 @@ dialog.hlaseni{width:min(520px,calc(100vw - 32px));max-height:calc(100vh - 32px)
 dialog.hlaseni::backdrop{background:rgba(0,0,0,.45)}
 .hlaseni h2{margin:0 0 4px;font:700 20px var(--head);color:var(--ink)}
 .hlaseni .m{color:var(--muted);font-size:13px;margin:0 0 12px;font-weight:400}
-.hlaseni label{display:block;margin:0 0 12px;font:600 13px var(--head)}
+.hlaseni label{display:block;margin:0 0 12px;font:700 13px var(--head)}
 .hlaseni input,.hlaseni textarea{display:block;width:100%;margin-top:4px;padding:8px 10px;font:15px/1.4 var(--text);
   border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--ink)}
 .hlaseni textarea{resize:vertical;min-height:90px}

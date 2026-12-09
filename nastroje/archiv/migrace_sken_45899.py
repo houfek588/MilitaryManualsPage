@@ -1,4 +1,7 @@
-"""Jednorázová migrace edice Fronsperger 1564 z neúplného skenu bsb10150061 na úplný sken bsb00045899.
+"""Archiv – jednorázová migrace pro knihu fronsberger-1564, ponecháno jako vzor.
+Spouští se z kořene projektu: python -I nastroje/archiv/migrace_sken_45899.py
+
+Jednorázová migrace edice Fronsperger 1564 z neúplného skenu bsb10150061 na úplný sken bsb00045899.
 
 bsb10150061 (= Google Books 7aBMAAAAcAAJ) vynechává tři dvojstrany: XXXVIII v + XXXIX r, LVIII v + LIX r,
 LXVIII v + LXIX r. Pracovní překlad proto měl rub následujícího listu pod chybným číslem.
@@ -12,7 +15,7 @@ import yaml
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from import_md import dump
 
-KNIHA = pathlib.Path(__file__).resolve().parent.parent / 'knihy' / 'fronsberger-1564'
+KNIHA = pathlib.Path(__file__).resolve().parents[2] / 'knihy' / 'fronsberger-1564'
 S = KNIHA / 'strany'
 PREDSADKA = {'titul': 1, 'venovani-1': 3, 'venovani-2': 4, 'predmluva-1': 5, 'predmluva-2': 6}
 ROMAN = [(100, 'C'), (90, 'XC'), (50, 'L'), (40, 'XL'), (10, 'X'), (9, 'IX'), (5, 'V'), (4, 'IIII'), (1, 'I')]

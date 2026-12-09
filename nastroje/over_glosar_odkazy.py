@@ -40,21 +40,6 @@ def _iter_texty(hodnota):
         yield str(hodnota)
 
 
-def _sestav_mapu(glos, norm, koncovky):
-    """Stejná mapa tvar → id hesla jako v build.py (včetně koncovek a bez_odkazu)."""
-    de_map = {}
-    for h in glos.get('hesla') or []:
-        for v in h.get('tvary') or h.get('de') or []:
-            de_map.setdefault(norm(v), h['id'])
-    presne = dict(de_map)
-    for k, hid in presne.items():
-        for suf in koncovky:
-            de_map.setdefault(k + suf, hid)
-    for v in glos.get('bez_odkazu') or []:
-        de_map.pop(norm(v), None)
-    return de_map
-
-
 def _kontext(text, od, do_, okoli=40):
     a = max(0, od - okoli)
     z = min(len(text), do_ + okoli)
@@ -62,8 +47,8 @@ def _kontext(text, od, do_, okoli=40):
     return ('…' if a else '') + uk + ('…' if z < len(text) else '')
 
 
-def zkontroluj_knihu(kniha_dir):
-    """Najde všechny nefunkční odkazy `{Termín}` v knize.
+def zkontroluj_knihu(kniha_dir, glosar_dir=None):
+    """Najde všechny nefunkční odkazy `{Termín}` v knize (glosar_dir viz glosar_io.nacti_glosar).
 
     Vrací slovník:
       kniha: slug knihy
@@ -73,11 +58,11 @@ def zkontroluj_knihu(kniha_dir):
     """
     kniha_dir = pathlib.Path(kniha_dir)
     meta = build.nacti_yaml((kniha_dir / 'kniha.yaml').read_text(encoding='utf-8'))
-    jazyk = meta.get('jazyk', 'de')
-    glos = glosar_io.nacti_glosar(kniha_dir, jazyk=jazyk)
+    jazyk = meta.get('jazyk') or getattr(build, 'VYCHOZI_JAZYK', 'de')
+    glos = glosar_io.nacti_glosar(kniha_dir, jazyk=jazyk, glosar_dir=glosar_dir)
     ji = build.jazyk_info(jazyk)
-    norm, koncovky = ji['norm'], ji['koncovky']
-    de_map = _sestav_mapu(glos, norm, koncovky)
+    norm = ji['norm']
+    de_map, _ = build.mapa_tvaru(glos, norm, ji['koncovky'])   # stejná mapa jako web i over_strany.py
 
     celkem = 0
     nefunkcni = []
@@ -94,10 +79,8 @@ def zkontroluj_knihu(kniha_dir):
             for m in RX_TERM.finditer(text):
                 celkem += 1
                 raw = m.group(1)
-                n1 = norm(raw.split('/')[0])
-                n2 = norm(raw)
-                hid = de_map.get(n1) or de_map.get(n2)
-                if not hid:
+                if not glosar_io.heslo_znacky(raw, de_map, norm):
+                    n1, n2 = norm(raw.split('/')[0]), norm(raw)
                     nefunkcni.append(dict(
                         strana=pid,
                         sken=sken,
@@ -129,6 +112,9 @@ def _format_strana(z):
 
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
+    if {'-h', '--help'} & set(sys.argv[1:]):
+        print(__doc__)
+        return
     raw_args = sys.argv[1:]
     souhrn_jen = '--souhrn' in raw_args
     detail = '--detail' in raw_args
@@ -146,7 +132,10 @@ def main():
         i += 1
 
     if not cesty:
-        cesty = sorted(d for d in (KOREN / 'knihy').iterdir() if (d / 'kniha.yaml').exists())
+        knihy_dir = KOREN / 'knihy'
+        cesty = sorted(d for d in knihy_dir.iterdir() if (d / 'kniha.yaml').exists()) if knihy_dir.is_dir() else []
+        if not cesty:
+            print('Žádná kniha (knihy/<kniha>/kniha.yaml) – není co kontrolovat.')
 
     celk_odk = celk_chyb = 0
     for k in cesty:

@@ -1,14 +1,17 @@
-"""Označí v překladu, popisech obrázků a poznámkách odkazy na čísla stran („Čti s. 5 a 7“, „str. 58–59“,
+"""Archiv – jednorázové označení odkazů pro knihu lavater-1651 (ruční seznamy VYNECHAT a RUCNE), ponecháno jako vzor.
+Spouští se z kořene projektu: python -I nastroje/archiv/odkazy_strany.py
+
+Označí v překladu, popisech obrázků a poznámkách odkazy na čísla stran („Čti s. 5 a 7“, „str. 58–59“,
 „na 13. řádku 3. strany“) značkou [[id strany|číslo]] – na webu z nich je proklik.
 
 Jen pro knihy se stránkováním (kniha.yaml: strankovani: strany); číslo se páruje s polem `list` strany.
 Skript je idempotentní (již označená místa přeskočí). Použití:
-  python -I nastroje/odkazy_strany.py knihy/lavater-1651             # provede změny
-  python -I nastroje/odkazy_strany.py knihy/lavater-1651 --zkouska   # jen vypíše, co by změnil
+  python -I nastroje/archiv/odkazy_strany.py knihy/lavater-1651             # provede změny
+  python -I nastroje/archiv/odkazy_strany.py knihy/lavater-1651 --zkouska   # jen vypíše, co by změnil
 """
 import re, sys, pathlib
 import yaml
-sys.path.insert(0, str(pathlib.Path(__file__).parent))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))   # nastroje/ (yaml_io)
 from yaml_io import dump
 
 args = [a for a in sys.argv[1:] if not a.startswith('--')]

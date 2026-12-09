@@ -1,4 +1,7 @@
-"""Jednorázový import pracovního překladu (export z Google Docs .md) do datového formátu edice.
+"""Archiv – jednorázový import pro knihu fronsberger-1564 (sdílené pomůcky používají i ostatní importy v archivu), ponecháno jako vzor.
+Spouští se z kořene projektu: python -I nastroje/archiv/import_md.py
+
+Jednorázový import pracovního překladu (export z Google Docs .md) do datového formátu edice.
 
 Vstup:  Fronsberger/Fronsberger, Leonhard. Kriegs Ordnung Vnd Regiment.md
 Výstup: knihy/fronsberger-1564/strany/<id>.yaml   (jeden soubor = jedna strana tisku)
@@ -19,7 +22,7 @@ import base64, json, re, sys, pathlib
 from collections import Counter, defaultdict
 import yaml
 
-KOREN = pathlib.Path(__file__).resolve().parent.parent
+KOREN = pathlib.Path(__file__).resolve().parents[2]   # nastroje/archiv/ → kořen projektu
 MD = KOREN / 'Fronsberger' / 'Fronsberger, Leonhard. Kriegs Ordnung Vnd Regiment.md'
 KNIHA = KOREN / 'knihy' / 'fronsberger-1564'
 

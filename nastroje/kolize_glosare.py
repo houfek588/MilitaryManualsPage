@@ -20,21 +20,28 @@ KOREN = pathlib.Path(__file__).resolve().parent.parent
 if str(KOREN) not in sys.path:
     sys.path.insert(0, str(KOREN))
 
-import yaml
-from nastroje import build, glosar_io
+from nastroje import build, glosar_io, yaml_io
 
 RX_PRED_TERMINEM = re.compile(r'((?:[\wÀ-ž]+[  ]){0,2}[\wÀ-ž]+)\s*\{([^}]*)\}')
 
 
 def nacti(cesta):
-    return yaml.safe_load(cesta.read_text(encoding='utf-8')) or {}
+    return yaml_io.nacti(cesta, {}) if cesta.exists() else {}
 
 
 def main():
+    if hasattr(sys.stdout, 'reconfigure'):
+        sys.stdout.reconfigure(encoding='utf-8')
+    if {'-h', '--help'} & set(sys.argv[1:]):
+        print(__doc__)
+        return
     argv = sys.argv[1:]
     vystup = pathlib.Path(argv[argv.index('--vystup') + 1]) if '--vystup' in argv else KOREN / 'glosar' / 'KOLIZE_K_ROZHODNUTI.md'
     zaklad = {h['id']: h for h in nacti(KOREN / 'glosar' / 'zaklad.yaml').get('hesla') or []}
-    knihy = [(k, nacti(k / 'kniha.yaml')) for k in sorted((KOREN / 'knihy').iterdir()) if (k / 'kniha.yaml').exists()]
+    knihy_dir = KOREN / 'knihy'
+    slozky = sorted(knihy_dir.iterdir()) if knihy_dir.is_dir() else []
+    knihy = [(k, nacti(k / 'kniha.yaml')) for k in slozky if (k / 'kniha.yaml').exists()]
+    vychozi = getattr(build, 'VYCHOZI_JAZYK', 'de')
 
     out = ['# Kolize tvarů glosáře k rozhodnutí', '',
            '> VYGENEROVÁNO – obnovíš: `python -I nastroje/kolize_glosare.py`. Ručně sem piš jen řádky',
@@ -56,7 +63,7 @@ def main():
         skupiny = defaultdict(list)                      # (id, id…) → [tvary]
         for tvar, ids in kolize.items():
             skupiny[tuple(ids)].append(str(tvar))
-        knihy_jaz = [(k, m) for k, m in knihy if (m.get('jazyk') or 'de') == jazyk]
+        knihy_jaz = [(k, m) for k, m in knihy if (m.get('jazyk') or vychozi) == jazyk]
         # data knih načti jednou
         data = []
         for k, _ in knihy_jaz:
@@ -100,7 +107,8 @@ def main():
                 out += ['_V textech žádné knihy se nevyskytuje – stačí tvar ponechat u jednoho hesla._', '']
 
     if not any(r.startswith('### ') for r in out):
-        out += ['_Žádné kolize k rozhodnutí. Přijatá rozhodnutí jsou v [ROZHODNUTI.md](ROZHODNUTI.md)._', '']
+        out += ['_Žádné kolize k rozhodnutí. Přijatá rozhodnutí jsou v `homonyma` v `glosar/jazyky/<jazyk>.yaml`, '
+                'zásady v [GLOSAR.md](../GLOSAR.md)._', '']
     out = zachovej_odpovedi(out, vystup)
     vystup.write_text('\n'.join(out) + '\n', encoding='utf-8', newline='\n')
     print(f'Zapsáno: {vystup}')

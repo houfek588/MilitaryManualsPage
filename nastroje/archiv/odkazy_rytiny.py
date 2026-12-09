@@ -1,18 +1,21 @@
-"""Lavater: označí v překladu odkazy na mědirytiny značkou [[tab-NN|text]] (proklik na stranu s tabulí).
+"""Archiv – jednorázové označení odkazů pro knihu lavater-1651, ponecháno jako vzor.
+Spouští se z kořene projektu: python -I nastroje/archiv/odkazy_rytiny.py
+
+Lavater: označí v překladu odkazy na mědirytiny značkou [[tab-NN|text]] (proklik na stranu s tabulí).
 
 Lavater čísluje mědirytiny ve dvou řadách:
   - První díl (pevnost) a výklad cizích slov: „das 1./2. Kupffer(blat)“ = tab-01 / tab-02.
   - Třetí díl (šiky, str. 101–112): „blat I–VI“ = tab-07 … tab-12 (tab-04–06 jsou listy cvičení III–V).
 Skript je idempotentní (již označená místa přeskočí). Použití:
-  python -I nastroje/odkazy_rytiny.py            # provede změny
-  python -I nastroje/odkazy_rytiny.py --zkouska  # jen vypíše, co by změnil
+  python -I nastroje/archiv/odkazy_rytiny.py            # provede změny
+  python -I nastroje/archiv/odkazy_rytiny.py --zkouska  # jen vypíše, co by změnil
 """
 import re, sys, pathlib
 import yaml
-sys.path.insert(0, str(pathlib.Path(__file__).parent))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))   # nastroje/ (yaml_io)
 from yaml_io import dump
 
-S = pathlib.Path(__file__).resolve().parent.parent / 'knihy' / 'lavater-1651' / 'strany'
+S = pathlib.Path(__file__).resolve().parents[2] / 'knihy' / 'lavater-1651' / 'strany'
 ZKOUSKA = '--zkouska' in sys.argv
 NEOZNACENO = r'(?<![\[|])'          # mimo již existující [[…|…]]
 

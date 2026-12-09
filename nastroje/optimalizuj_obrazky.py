@@ -1,6 +1,7 @@
 """Bezpečná optimalizace obrázků v knihy/*/obrazky/ (bez změny názvů souborů ani ztráty čitelnosti).
 
-- JPG: progresivní optimalizovaný JPEG (quality=82, strip EXIF), šířka max. 1400 px (vysoké šiky se nezmenšují na výšku).
+- JPG: progresivní optimalizovaný JPEG (quality=78, strip EXIF), šířka max. 1200 px, výška max. 3200 px
+  (vysoké úzké šiky se zmenšují jen nad tuto výšku). Hodnoty: konstanty JPG_KVALITA, MAX_SIRKA, MAX_VYSKA.
 - PNG: převod zbytečně neprůhledného RGBA → RGB + maximální bezztrátová komprese (compress_level=9, optimize=True).
 - Soubor přepíše jen tehdy, pokud úspora činí alespoň 5 %.
 
@@ -8,11 +9,16 @@ Použití:
   python -I nastroje/optimalizuj_obrazky.py --zkouska        # jen spočítá úsporu
   python -I nastroje/optimalizuj_obrazky.py                  # optimalizuje všechny knihy
   python -I nastroje/optimalizuj_obrazky.py knihy/solms-1559 # jen vybranou knihu
+Vyžaduje Pillow: pip install -r requirements-dev.txt
 """
 import io
 import pathlib
 import sys
-from PIL import Image, ImageOps
+
+try:
+    from PIL import Image, ImageOps
+except ImportError:
+    sys.exit('Chybí knihovna Pillow – nainstaluj: pip install -r requirements-dev.txt')
 
 KOREN = pathlib.Path(__file__).resolve().parent.parent
 MAX_SIRKA = 1200
@@ -58,9 +64,16 @@ def optimalizuj_soubor(cesta, zkouska=False):
 
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
+    if {'-h', '--help'} & set(sys.argv[1:]):
+        print(__doc__)
+        return
     zkouska = '--zkouska' in sys.argv
     args = [pathlib.Path(a) for a in sys.argv[1:] if not a.startswith('--')]
-    knihy = args if args else sorted(d for d in (KOREN / 'knihy').iterdir() if (d / 'obrazky').is_dir())
+    knihy_dir = KOREN / 'knihy'
+    if args:
+        knihy = args
+    else:
+        knihy = sorted(d for d in knihy_dir.iterdir() if (d / 'obrazky').is_dir()) if knihy_dir.is_dir() else []
 
     celk_puv = celk_nov = celk_zmen = celk_soub = 0
     for k in knihy:
@@ -83,7 +96,7 @@ def main():
         uspora = (1 - k_nov / k_puv) * 100 if k_puv else 0.0
         print(f'{k.name}: {k_zmen} upraveno · {k_puv / 1048576:.2f} MB → {k_nov / 1048576:.2f} MB (−{uspora:.1f} %)')
 
-    uspora_c = (1 - celk_nov / max(1, celk_puv)) * 100
+    uspora_c = (1 - celk_nov / celk_puv) * 100 if celk_puv else 0.0
     rezim = 'ZKOUŠKA' if zkouska else 'HOTOVO'
     print(f'— {rezim}: {celk_zmen}/{celk_soub} obrázků · {celk_puv / 1048576:.2f} MB → {celk_nov / 1048576:.2f} MB (−{uspora_c:.1f} %)')
 

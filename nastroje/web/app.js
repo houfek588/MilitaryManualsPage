@@ -13,7 +13,7 @@ const normEn = s => { const x = String(s || '').toLowerCase().replace(/ſ/g,'s')
 const normFr = s => String(s || '').toLowerCase().replace(/ſ/g,'s').replace(/ß/g,'ss').replace(/œ/g,'oe').replace(/æ/g,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z]/g,'').replace(/v/g,'u').replace(/[jy]/g,'i').replace(/(.)\1+/g,'$1');
 const vyberNorm = jaz => jaz === 'de' ? normNem : jaz === 'it' ? normIt : jaz === 'en' ? normEn : jaz === 'fr' || jaz === 'es' ? normFr : normObecna;
 // bezDiakritiky, plain a najdiPozici jsou ve společném jádru (jadro.js) – sdílí je čtečka, Knihovna i Hledání
-const {bezDiakritiky, plain, najdiPozici, altText} = typeof window !== 'undefined' && window.JADRO ? window.JADRO : require('./jadro.js');
+const {bezDiakritiky, plain, najdiPozici, altText, STAVY} = typeof window !== 'undefined' && window.JADRO ? window.JADRO : require('./jadro.js');
 
 function vytvorNajdiHeslo(demap, demapx, koncovky) {
   const poradi = {};
@@ -65,6 +65,15 @@ function vypoctiPoziciBubliny(rect, bub, vp, scroll) {
   return {left: Math.round(scroll.x + x), top: Math.round(scroll.y + yView), nahore: !doleVe && nahoreVic};
 }
 
+// hash čtečky (#/kap/<id>/<blok>, #/hledat?q=…&j=de) → {c: části cesty, dotaz}; dekóduje se jen cesta (každá část
+// zvlášť, neplatné % zůstane, jak je), dotaz zůstává zakódovaný pro URLSearchParams – & ? + v hledaném textu přežijí
+function rozeberHash(hash) {
+  const h = String(hash || '').replace(/^#\/?/, '');
+  const i = h.indexOf('?');
+  const dek = s => { try { return decodeURIComponent(s); } catch (e) { return s; } };
+  return {c: (i < 0 ? h : h.slice(0, i)).split('/').map(dek), dotaz: i < 0 ? '' : h.slice(i + 1)};
+}
+
 function castiProRozsah(casti, od, doo) {
   if (!casti || !casti.length) return [];
   if (od == null || doo == null) return casti;
@@ -72,14 +81,17 @@ function castiProRozsah(casti, od, doo) {
 }
 
 if (typeof module !== 'undefined' && module.exports && typeof document === 'undefined') {
-  module.exports = {normNem, normIt, normEn, normFr, normObecna, vyberNorm, bezDiakritiky, plain, vytvorNajdiHeslo, potomciOddilu, slucTiskoveRozsahy, najdiPozici, vypoctiPoziciBubliny, castiProRozsah};
+  module.exports = {normNem, normIt, normEn, normFr, normObecna, vyberNorm, bezDiakritiky, plain, vytvorNajdiHeslo, potomciOddilu, slucTiskoveRozsahy, najdiPozici, vypoctiPoziciBubliny, castiProRozsah, rozeberHash};
   return;
 }
 
 const E = window.EDICE, M = E.meta;
 const $ = s => document.querySelector(s);
 const OBSAH = $('#obsah');
-const STAVY = {zkontrolovano:'zkontrolováno strojově', prelozeno:'přeloženo (čeká na kontrolu)', castecne:'částečně přeloženo', chybi_preklad:'bez překladu', chybi_original:'bez textu'};
+// texty z projekt.yaml → texty (build je předá v E.projekt.texty); kniha.yaml je může přepsat stejným klíčem
+const P = E.projekt || {}, TEXTY = P.texty || {};
+const text = k => String(M[k] ?? TEXTY[k] ?? '');
+const LZE_HLASIT = Boolean(P.email || P.formular);      // odkaz „nahlásit chybu“ jen s e-mailem nebo formulářem
 const STAV_PORADI = ['zkontrolovano','prelozeno','castecne','chybi_preklad','chybi_original'];
 
 // ---------- úložiště (nemusí být k dispozici)
@@ -132,7 +144,7 @@ const oddil = {}; ODD.forEach((s, i) => { s.i = i; oddil[s.id] = s; s.deti = [];
 ODD.forEach(s => { if (s.rodic) oddil[s.rodic].deti.push(s); });
 const strana = {}; STR.forEach((p, i) => { p.i = i; strana[p.id] = p; });
 const heslo = {}; E.hesla.forEach(h => heslo[h.id] = h);
-const JAZYK = M.jazyk || 'de';
+const JAZYK = M.jazyk || E.jazyk || 'de';
 const normDe = vyberNorm(JAZYK);
 const NAZEV_ORIG = E.orig_nazev || {de: 'Německý originál', it: 'Italský originál', fr: 'Francouzský originál', la: 'Latinský originál', es: 'Španělský originál', nl: 'Nizozemský originál', en: 'Anglický originál', pl: 'Polský originál', cs: 'Český originál'}[JAZYK] || 'Originál';
 
@@ -184,9 +196,8 @@ function hodnota(v, typ, ctx) {
 // nahlášení chyby: e-mail (záloha) – v = {sporny, navrh, vysvetleni} z formuláře, pokud už je uživatel vyplnil
 const odkazStrany = p => location.href.split('#')[0] + (p ? '#/strana/' + p.id : '');
 const hlasit = (p, v = {}) => {
-  const P = E.projekt || {};
   const predmet = `${M.nazev}${p ? ' – ' + folio(p) : ''} – oprava`;
-  const telo = `Kniha: ${M.nazev} (${M.nazev_orig}, ${M.rok})
+  const telo = `Kniha: ${M.nazev} (${[M.nazev_orig, M.rok].filter(Boolean).join(', ')})
 Strana: ${p ? `${folio(p)} (soubor ${p.id}.yaml, sken ${p.sken})` : v.strana || ''}
 Odkaz: ${odkazStrany(p)}
 
@@ -204,7 +215,7 @@ const ovZnacka = p => p.ov
 function predel(p, prvni, extraTrida = '') {
   const strn = p.strana === 'verso' ? 'levá strana' : 'pravá strana';
   return `<div class="predel${extraTrida ? ' ' + extraTrida : ''}" id="p-${p.id}"><span class="ik">📄</span><span>${prvni ? 'Strana' : 'Začátek strany'} <b>${M.strankovani === 'strany' && /^\d+$/.test(p.list) ? p.list : folio(p)}</b> (${skenPopis(p)}, ${strn})</span>
-    <a href="#/strana/${p.id}">samostatná strana</a><a href="${skenUrl(p)}" target="_blank" rel="noopener">sken ↗</a><a href="${hlasit(p)}" data-hlasit="${p.id}" title="Poslat opravu nebo připomínku k této straně">nahlásit chybu</a>
+    <a href="#/strana/${p.id}">samostatná strana</a><a href="${skenUrl(p)}" target="_blank" rel="noopener">sken ↗</a>${LZE_HLASIT ? `<a href="${hlasit(p)}" data-hlasit="${p.id}" title="Poslat opravu nebo připomínku k této straně">nahlásit chybu</a>` : ''}
     <span class="stav"><span class="tecka" style="background:var(--st-${p.stav})"></span>${STAVY[p.stav] || p.stav}${ovZnacka(p)}</span></div>`;
 }
 function poznamkyStrany(p, pouzite) {
@@ -312,11 +323,11 @@ V.obsah = () => {
     <p class="uvod">${[M.autor + (M.autor_zivot ? ` (${M.autor_zivot})` : ''), M.vydani, M.rozsah, M.vd16 || M.katalog]
       .filter(Boolean).map(esc).join('. ')}.</p>
     <p>${esc(M.popis || '')}</p>
-    <p class="m">Překlad: ${esc(M.prekladatel || '')}. Sken: ${esc(M.sken.instituce)}, ${esc(M.sken.signatura)} (<a href="${M.sken.url_dilo}" target="_blank" rel="noopener">${esc(M.sken.portal || 'digitalizace')} ↗</a>).</p>
+    <p class="m">Překlad: ${esc(M.prekladatel || '')}. Sken: ${esc(M.sken.instituce)}, ${esc(M.sken.signatura)}${M.sken.url_dilo ? ` (<a href="${M.sken.url_dilo}" target="_blank" rel="noopener">${esc(M.sken.portal || 'digitalizace')} ↗</a>)` : ''}.</p>
     <div class="postup">${postup}</div><div class="legenda">${leg}</div>
     <p class="m"><span class="ov">✓</span> Ověřeno člověkem: <b>${E.overeno || 0}</b> z ${celk} stran (ostatní prošly jen strojovou kontrolou).</p>
-    <p><a class="chip" href="#/kap/${ODD[0].id}">Začít číst</a><a class="chip" href="#/strany">Listovat po stranách</a><a class="chip" href="#/rejstrik">Věcný rejstřík</a><a class="chip" href="#/tisk">Stáhnout PDF</a></p>
-  </div><figure><a href="${skenUrl(tit)}" target="_blank" rel="noopener"><img src="${skenObr(tit, 520)}" alt="${esc(M.titul_popisek || `Titulní list tisku z roku ${M.rok}`)}" loading="lazy" onerror="${zalohaOnErr}"></a><figcaption>${esc(M.titul_popisek || 'Titulní list')} (${esc(M.sken.kratce || M.sken.instituce)})</figcaption></figure></div>
+    <p>${ODD.length ? `<a class="chip" href="#/kap/${ODD[0].id}">Začít číst</a>` : ''}<a class="chip" href="#/strany">Listovat po stranách</a><a class="chip" href="#/rejstrik">Věcný rejstřík</a><a class="chip" href="#/tisk">Stáhnout PDF</a></p>
+  </div>${tit ? `<figure><a href="${skenUrl(tit)}" target="_blank" rel="noopener"><img src="${skenObr(tit, 520)}" alt="${esc(M.titul_popisek || (M.rok ? `Titulní list tisku z roku ${M.rok}` : 'Titulní list tisku'))}" loading="lazy" onerror="${zalohaOnErr}"></a><figcaption>${esc(M.titul_popisek || 'Titulní list')} (${esc(M.sken.kratce || M.sken.instituce)})</figcaption></figure>` : ''}</div>
   <div class="sekce-radek"><h2 class="sekce">Obsah</h2>${maVetve ? '<button type="button" class="tl" id="toc-vse" aria-pressed="false">Rozbalit vše</button>' : ''}</div>
   <div id="toc-hlavni">${vykresliStromObsahu(null)}</div>`;
 };
@@ -331,7 +342,7 @@ V.kap = (id, blok) => {
   const pod = s.deti.length ? `<p class="m">Obsahuje: ${s.deti.map(d => `<a href="#/kap/${d.id}">${esc(strop(plain(d.cs || d.de), 60))}</a>`).join(' · ')}</p>` : '';
   setTimeout(() => blok != null && cil('b' + blok), 0);
   return `<p class="drobky"><a href="#/">Obsah</a>${cesta ? ' › ' + cesta : ''}</p>
-    <h1>${inline(s.cs || s.de, null)}<span class="de">${inline(s.de, null)}</span></h1>
+    <h1>${inline(s.cs || s.de, null)}<span class="de" lang="${JAZYK}">${inline(s.de, null)}</span></h1>
     <p class="m">${rozsah} · <a href="#/tisk/${s.id}">PDF této části</a></p>${pod}${nav}
     <div class="ctecka">${zahlaviSloupcu}${vykresli(s.od, s.do)}</div>${nav}`;
 };
@@ -367,7 +378,8 @@ V.strany = () => {
 
 V.rejstrik = () => {
   const kat = Object.entries(E.kategorie);
-  return `<h1>Věcný rejstřík<span class="de">Termíny, úřady, zbraně, osoby a místa s odkazy do textu</span></h1>
+  const podnadpis = text('rejstrik_podnadpis');
+  return `<h1>Věcný rejstřík${podnadpis ? `<span class="de">${esc(podnadpis)}</span>` : ''}</h1>
     <input class="filtr" id="filtr" type="search" placeholder="Filtrovat hesla (česky i v originále)…" aria-label="Filtrovat hesla">
     ${kat.map(([k, nazev]) => {
       const hs = E.hesla.filter(h => h.kat === k).sort((a, b) => a.cs.localeCompare(b.cs, 'cs'));
@@ -414,11 +426,11 @@ V.hledat = (q, jazFiltr = 'vse') => {
     ['vse', 'Vše'],
     ['cs', 'Jen překlad'],
     ['de', 'Jen originál'],
-  ].map(([k, pop]) => `<a class="tl" href="#/hledat?q=${encodeURIComponent(q)}${k === 'vse' ? '' : '&j=' + k}" aria-pressed="${jazFiltr === k}">${pop}</a>`).join('');
+  ].map(([k, pop]) => `<a class="tl" href="#/hledat?q=${encodeURIComponent(q)}${k === 'vse' ? '' : '&j=' + k}"${jazFiltr === k ? ' aria-current="true"' : ''}>${pop}</a>`).join('');
   const radky = vys.map(v => {
     const b = BL[v.i], p = STR[b.p], s = oddil[b.s];
     const a = Math.max(0, v.od - 80), z = Math.min(v.t.length, v.do + 80);
-    return `<a class="vysledek" href="#/kap/${s.id}/${v.i}"><div${v.jaz === 'de' ? ' class="de"' : ''}>${a ? '…' : ''}${esc(v.t.slice(a, v.od))}<mark>${esc(v.t.slice(v.od, v.do))}</mark>${esc(v.t.slice(v.do, z))}${z < v.t.length ? '…' : ''}</div>
+    return `<a class="vysledek" href="#/kap/${s.id}/${v.i}"><div${v.jaz === 'de' ? ` class="de" lang="${JAZYK}"` : ''}>${a ? '…' : ''}${esc(v.t.slice(a, v.od))}<mark>${esc(v.t.slice(v.od, v.do))}</mark>${esc(v.t.slice(v.do, z))}${z < v.t.length ? '…' : ''}</div>
       <div class="m">${esc(strop(plain(s.cs || s.de), 70))} · ${folio(p)}${v.jaz === 'de' ? ' · v originálu' : ''}</div></a>`;
   }).join('');
   return `<h1>Hledání: „${esc(q)}“</h1>
@@ -498,12 +510,12 @@ async function tiskni() {
 
 V.oEdici = () => `<h1>O edici</h1>
   <p>${esc(M.autor)}: <i>${esc(M.nazev_orig)}</i>, ${esc(M.vydani)} (${esc(M.katalog || M.vd16 || '')}).</p>
-  <p>${esc(M.zdroj_textu || '')} Zachovává dobový pravopis včetně lomítek (virgulí).
+  <p>${esc(M.zdroj_textu || '')} ${esc(text('pravopis_poznamka'))}
   Český překlad se drží odstavců tisku, aby bylo možné oba texty číst vedle sebe. Odborné termíny se při prvním výskytu na stránce uvádějí v závorce v podobě z tisku <span class="term">[takto]</span> a vedou do věcného rejstříku;
   doplňky překladatele jsou v [hranatých závorkách].</p>
-  <p>${M.strankovani === 'strany' ? 'Strany jsou označeny podle stránkování tisku (str. 1, 2, …); předsádka a tabule s mědirytinami čísla nemají.' : 'Strany jsou označeny podle foliace tisku: <b>r</b> (recto) = líc listu, pravá strana dvojstrany; <b>v</b> (verso) = rub, levá strana.'} „Sken č.“ odkazuje na pořadí snímku v digitalizaci ${esc(M.sken.kratce || M.sken.instituce)}.</p>
+  <p>${M.strankovani === 'strany' ? `Strany jsou označeny podle stránkování tisku (str. 1, 2, …)${M.strankovani_poznamka ? '; ' + esc(M.strankovani_poznamka) : ''}.` : 'Strany jsou označeny podle foliace tisku: <b>r</b> (recto) = líc listu, pravá strana dvojstrany; <b>v</b> (verso) = rub, levá strana.'} „Sken č.“ odkazuje na pořadí snímku v digitalizaci ${esc(M.sken.kratce || M.sken.instituce)}.</p>
   <p class="m">Licence skenů: ${esc(M.sken.licence || '')}.</p>
-  <p>Překlad vznikl převážně s pomocí AI a postupně ho kontroluje člověk – u každé strany je vyznačeno, zda už byla ověřena. Opravy a připomínky posílejte přes odkaz „nahlásit chybu“ u příslušné strany. Více na stránce <a href="../o-projektu.html">O projektu</a>.</p>
+  <p>${text('preklad_o_edici') ? esc(text('preklad_o_edici')) + ' ' : ''}${LZE_HLASIT ? 'Opravy a připomínky posílejte přes odkaz „nahlásit chybu“ u příslušné strany. ' : ''}Více na stránce <a href="../o-projektu.html">O projektu</a>.</p>
   <p class="m">Ovládání: ← → předchozí/další kapitola nebo strana · T obsah knihy · O skrýt/zobrazit originál · / hledat.</p>`;
 V.nenalezeno = () => '<h1>Nenalezeno</h1><p><a href="#/">Zpět na obsah</a></p>';
 
@@ -573,9 +585,7 @@ function route() {
   const rid = ++routeSeq;
   zavriBublinu();
   zavriObsahDrawer(false);
-  const hash = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
-  const [cesta, dotaz] = hash.split('?');
-  const c = cesta.split('/');
+  const {c, dotaz} = rozeberHash(location.hash);
   const chybi = chybejiciCastiProCestu(c, dotaz);
   if (!chybi.length) { vykresliPohled(c, dotaz); return; }
   OBSAH.innerHTML = '<p class="prazdne">Načítám text…</p>';
@@ -728,7 +738,7 @@ document.addEventListener('click', e => {
 });
 
 // ---------- okno „nahlásit chybu“ (Google Formuláře; bez nastavení v projekt.yaml zůstává e-mail)
-const FORM = (E.projekt || {}).formular;
+const FORM = P.formular;
 let HLASENI = null, hlasStrana = null;
 function oknoHlaseni() {
   if (HLASENI) return HLASENI;
@@ -744,7 +754,7 @@ function oknoHlaseni() {
     <label>Vysvětlení<textarea name="vysvetleni" rows="4" placeholder="proč, případně zdroj"></textarea></label>
     <label>E-mail <span class="m">(nepovinný – jen pokud chcete odpověď)</span><input name="email" type="email" autocomplete="email"></label>
     <p class="hlaseni-stav" role="status" aria-live="polite"></p>
-    <p class="m hlaseni-gdpr">Hlášení se ukládá do Google Formulářů autora projektu.</p>
+    ${FORM.poznamka ? `<p class="m hlaseni-gdpr">${esc(FORM.poznamka)}</p>` : ''}
     <div class="tlacitka"><button type="button" class="tl" data-zavrit>Zavřít</button><button type="submit" class="tl hlavni">Odeslat</button></div>
   </form>`;
   document.body.appendChild(d);

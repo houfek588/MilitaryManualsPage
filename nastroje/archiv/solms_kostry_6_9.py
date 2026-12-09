@@ -1,4 +1,7 @@
-"""Solms: založí kostry stran Šesté až Deváté knihy (skeny 491–681) a stáhne obrázkové strany ze skenu BSB.
+"""Archiv – jednorázové založení stran pro knihu solms-1559, ponecháno jako vzor.
+Spouští se z kořene projektu: python -I nastroje/archiv/solms_kostry_6_9.py
+
+Solms: založí kostry stran Šesté až Deváté knihy (skeny 491–681) a stáhne obrázkové strany ze skenu BSB.
 
 Foliace (ověřeno podle čísel listů v OCR): sudé skeny jsou rubové strany, liché lícové.
   6. kniha: titul 491, list N r = 491 + 2N (1r = 493 … 27r = 545)
@@ -8,13 +11,13 @@ Foliace (ověřeno podle čísel listů v OCR): sudé skeny jsou rubové strany,
 Prázdné strany (jen prosvítání protější sazby) se nezakládají: 492, 548, 584, 586, 588, 618, 620; 682–687 (prázdné listy, deska).
 Strany vznikají ve stavu chybi_original (bloky doplní překladatel podle OCR a skenu); obrázkové strany mají připravený blok obrazek.
 
-Použití: python -I nastroje/solms_kostry_6_9.py   (existující strany nepřepisuje)
+Použití: python -I nastroje/archiv/solms_kostry_6_9.py   (existující strany nepřepisuje)
 """
 import pathlib, sys, time, urllib.request
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from import_md import dump
 
-K = pathlib.Path(__file__).resolve().parent.parent / 'knihy' / 'solms-1559'
+K = pathlib.Path(__file__).resolve().parents[2] / 'knihy' / 'solms-1559'
 PRAZDNE = {492, 548, 584, 586, 588, 618, 620}
 OBRAZKY = {491, 546, 547, 555, 556, 557, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 585, 587, 610, 617, 619, 681}
 KNIHY = [  # (kniha, první sken, poslední sken, sken titulu, zvláštní strany {sken: (id, list, frontispis)})

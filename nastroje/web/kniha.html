@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{NAZEV}} – {{AUTOR}} {{ROK}}</title>
+<title>{{TITULEK}}</title>
 {{SEO}}
 <link rel="icon" href="../assets/favicon.png" type="image/png">
 <link rel="stylesheet" href="../assets/app.css">
 <script src="../assets/tema.js"></script>
 </head>
 <body>
+<a class="preskocit" href="#obsah">Přeskočit na obsah</a>
 <header class="hlava">
   <div class="wrap hlava-in">
     <a class="znak" href="../index.html" title="{{WEB}} – úvodní stránka a všechny knihy"><img src="../assets/logo.png" alt="{{WEB}} – úvodní stránka" width="42" height="40"></a>
@@ -27,7 +28,7 @@
 <div class="kniha-lista">
   <div class="wrap kniha-lista-in">
     <button id="prepinac-obsah" class="tl ikona" type="button" aria-expanded="false" aria-controls="obsah-drawer" title="Obsah knihy (klávesa T)" aria-label="Otevřít obsah knihy">☰</button>
-    <a class="kniha-nazev" href="#/" title="Úvod knihy"><b>{{NAZEV}}</b><small>{{AUTOR}} · {{ROK}}</small></a>
+    <a class="kniha-nazev" href="#/" title="Úvod knihy"><b>{{NAZEV}}</b><small>{{AUTOR_ROK}}</small></a>
     <button id="prepinac-orig" class="tl" type="button" aria-pressed="true" title="Zobrazit/skrýt originál (klávesa O)">Originál</button>
     <button id="prepinac-lista" class="tl ikona mobil-jen" type="button" aria-expanded="false" aria-controls="kniha-ovladani" title="Hledání a navigace" aria-label="Hledání a navigace">🔍</button>
     <div class="kniha-ovladani" id="kniha-ovladani">
@@ -46,9 +47,7 @@
 <aside id="obsah-drawer" class="drawer" aria-label="Obsah knihy" hidden></aside>
 <div id="tisk-vystup"></div>
 <footer class="pata wrap">
-  <a href="../index.html">← Všechny knihy</a> · <a href="../hledani.html">Hledání a glosář</a> · <a href="../o-projektu.html">O projektu</a> · <a href="#/o-edici">O edici</a> ·
-  {{SKEN_ZDROJ}} · Překlad: AI s postupnou kontrolou člověkem –
-  <a href="mailto:{{EMAIL}}?subject={{PREDMET}}" data-hlasit="">nahlaste chybu</a> · <span class="verze">verze {{VERZE_WEBU}}</span>
+  <a href="../index.html">← Všechny knihy</a> · <a href="../hledani.html">Hledání a glosář</a> · <a href="../o-projektu.html">O projektu</a> · <a href="#/o-edici">O edici</a>{{PATICKA_KNIHY}}
 </footer>
 <div id="bublina" role="tooltip" hidden></div>
 <script src="data.js"></script>

@@ -1,17 +1,20 @@
-"""Solms: sjednocení překladu (rozhodnutí autora 2026-11-17).
+"""Archiv – jednorázová úprava překladu pro knihu solms-1559, ponecháno jako vzor.
+Spouští se z kořene projektu: python -I nastroje/archiv/solms_plukovnik.py
+
+Solms: sjednocení překladu (rozhodnutí autora 2026-11-17).
 
 1. Oberst / Oberster / Obersten (samostatně) = „plukovník“ – dříve střídavě „nejvyšší velitel“, „nejvyšší polní
    hejtman“, „představený“. Složeniny (Oberster Feldhauptman, Oberster Zeugmeister…) se nemění.
 2. Fendlin / Fendlein u jízdy = „korouhev“ (u pěchoty zůstává „praporec“).
 
-Použití: python -I nastroje/solms_plukovnik.py [--zkouska]
+Použití: python -I nastroje/archiv/solms_plukovnik.py [--zkouska]
 """
 import re, sys, pathlib, yaml
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from import_md import dump
 
 sys.stdout.reconfigure(encoding='utf-8')
-S = pathlib.Path(__file__).resolve().parent.parent / 'knihy' / 'solms-1559' / 'strany'
+S = pathlib.Path(__file__).resolve().parents[2] / 'knihy' / 'solms-1559' / 'strany'
 ZKOUSKA = '--zkouska' in sys.argv
 
 # „nejvyšší velitel“ ve všech pádech → „plukovník“ (v knize se tak překládá výhradně samostatné Oberst/Oberster/Obersten)

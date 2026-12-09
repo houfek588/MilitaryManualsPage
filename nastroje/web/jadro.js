@@ -53,7 +53,11 @@ function altText(popis, max = 140) {
   return kus.slice(0, Math.max(kus.lastIndexOf(' '), max / 2)).replace(/[\s,;:–-]+$/, '') + '…';
 }
 
-const JADRO = {bezDiakritiky, plain, najdiPozici, stoleti, esc, altText};
+// názvy stavů stran (pole `stav` ve strany/*.yaml) – jediný zdroj pro čtečku (STAVY) i dlaždice Knihovny (STAVY_KRATCE)
+const STAVY = {zkontrolovano: 'zkontrolováno strojově', prelozeno: 'přeloženo (čeká na kontrolu)', castecne: 'částečně přeloženo', chybi_preklad: 'bez překladu', chybi_original: 'bez textu'};
+const STAVY_KRATCE = {...STAVY, prelozeno: 'přeloženo', castecne: 'částečně'};
+
+const JADRO = {bezDiakritiky, plain, najdiPozici, stoleti, esc, altText, STAVY, STAVY_KRATCE};
 if (typeof module !== 'undefined' && module.exports && typeof document === 'undefined') module.exports = JADRO;
 else window.JADRO = JADRO;
 })();
