@@ -131,7 +131,7 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
 - `ryff-1558` – Walther Hermann Ryff, *Der Geometrischen Büxenmeisterey*, Norimberk, Gabriel Heyn, 1558 (VD16 R 4002).
   Sken: Bayerische Staatsbibliothek München, Res/2 A.civ. 162, [bsb00087691](https://www.digitale-sammlungen.de/de/view/bsb00087691)
   – Public Domain Mark 1.0.
-- `solms-1559` – Reinhard Graf zu Solms, *Dises Buch vnd Kriegsbeschreibung ... Das erst bis fünfft Buch*, Lich 1559
+- `solms-1559` – Reinhard Graf zu Solms, *Dises Buch vnd Kriegsbeschreibung ... Das erst bis neundt Buch*, Lich 1559
   (VD16 R 938). Sken: Bayerische Staatsbibliothek München, Rar. 986, [bsb00085168](https://www.digitale-sammlungen.de/de/view/bsb00085168)
   – Public Domain Mark 1.0.
 - `fronsberger-1564` – Fronsperger, *Kriegs Ordnung vnd Regiment*, Frankfurt a. M. 1564 (VD16 F 3130). Sken: Bayerische
