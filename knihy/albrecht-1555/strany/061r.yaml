@@ -1,0 +1,50 @@
+id: 061r
+list: '61'
+strana: recto
+sken: 167
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Einem ietzlichen obersten werden auch gehalten 4 Trabanten / welche auch aus den gemeinen knechten sollen genummen werden / Thun die vbersoldt / auff die 4 Trabanten 16 gulden /
+  cs: |-
+    Každému plukovníkovi {obersten} se také drží 4 drabanti {Trabanten}, kteří se rovněž mají brát z obyčejných knechtů {knechten}. Přeplatky {vbersoldt} na 4 drabanty činí 16 zlatých {gulden}.
+- typ: seznam
+  de:
+  - Seinem schreiber 3 Soldt /
+  - Seinem Tolmetschen 2 soldt /
+  - Seinem kaplan 2 Soldt /
+  - Seinem Spiel 4 soldt /
+  - Auff seinen Jungen einen soldt /
+  - Auch wirt im versoldet ein wagen thut den monat 37½ gulden /
+  - |-
+    Seinem wundtartzt mit sampt seinem knecht vnd rettschafft / auff ein monat 30 gulden
+  - Als vil er reisig pferdt hat / werden bey den Reuttern versoldet /
+  cs:
+  - Jeho písaři {schreiber} 3 žoldy {Soldt}.
+  - Jeho tlumočníkovi {Tolmetschen} 2 žoldy.
+  - Jeho kaplanovi 2 žoldy.
+  - Jeho hudbě {Spiel} 4 žoldy.
+  - Na jeho pachole {Jungen} jeden žold.
+  - Platí se mu také vůz; to činí měsíčně 37½ zlatého.
+  - |-
+    Jeho ranhojiči {wundtartzt} i s jeho pacholkem a náčiním[^1] na jeden měsíc 30 zlatých.
+  - Kolik má jezdeckých koní, ti se platí u jezdců {Reuttern}.
+- typ: odstavec
+  de: |-
+    Suma auff die personen eins obersten einen monat lang 131½ gulden / one die soldt die sie zuuor vnder den fendlein haben
+  cs: |-
+    Úhrnem na osoby jednoho plukovníka za jeden měsíc 131½ zlatého, kromě žoldů, které mají již u praporců {fendlein}.[^2]
+- typ: odstavec
+  de: Thut auff die personen der 6 obersten einen monat lang 789 gulden
+  cs: Na osoby šesti plukovníků to činí za jeden měsíc 789 zlatých.[^3]
+poznamky:
+- n: 1
+  text: |-
+    rettschafft – Gerätschaft, nářadí a náčiní (ranhojičské potřeby); srov. „artzney“ na [[060v|fol. 60 v]].
+- n: 2
+  text: |-
+    Přepočet: drabanti 16; písař 3 žoldy = 12; tlumočník 8; kaplan 8; hudba 16; pachole 4; vůz 37½; ranhojič 30 – celkem 131½ zl. ✓.
+- n: 3
+  text: 'Přepočet: 6 × 131½ = 789 ✓. Řádek je v rukopisu psán větší frakturou.'

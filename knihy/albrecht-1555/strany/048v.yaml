@@ -1,0 +1,42 @@
+id: 048v
+list: '48'
+strana: verso
+sken: 142
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Volget der vbrig vnkosten
+  cs: Následují ostatní náklady
+- typ: odstavec
+  de: |-
+    So hirinnen nit verzeichnet / als das gelt / darumb die geschossenen kugel gelost werden / Mer der kosten so auff die buchsenmeister / vnd ire helffer / als handlanger vnd ander in der schantz gat / so man anfacht zuschiessen gantz stadtlich / so sollen die buchsenmeister / vnd ire helffer dem geschutz nit mer entweichen / bis die mauren zu dem sturm geschossen / vnd ligen / Darumb sollen inen die herschafft auff iren kosten / kuchen / vnd keller halten / speisen vnd trencken mit iren helffern / damit furderlich vnd stets geschossen werde / vnd der ander vnkosten / als post vnd ander potschafft / kuntschaffter / oder dergleichen geen mocht / das sich hirin mit keiner zall oder mass begreiffen lest / Mocht ein monat lang bey sechs tausent gulden erfordern /
+  cs: |-
+    [Náklady], které zde nejsou zapsány: jako peníze, za něž se vykupují vystřelené koule {kugel};[^1] dále náklady, které jdou na puškaře {buchsenmeister} a jejich pomocníky v šanci {schantz}, jako jsou pomocníci u děla {handlanger} a jiní. Když se totiž začne opravdu střílet, nemají už puškaři a jejich pomocníci od děl {geschutz} odejít, dokud nejsou hradby rozstříleny k útoku {sturm} a neleží. Proto jim má vrchnost {herschafft} na své náklady vést kuchyni a sklep a stravovat je i s jejich pomocníky, aby se střílelo rychle a bez ustání. A ostatní náklady, které by mohly jít na poštu a jiné posly, zvědy {kuntschaffter} a podobně, takže se to zde nedá zachytit žádným číslem ani mírou, by si mohly vyžádat asi šest tisíc zlatých na měsíc.
+- typ: nadpis
+  uroven: 2
+  de: Volgen die wagenburgk wagen /
+  cs: Následují vozy vozové hradby {wagenburgk}
+- typ: odstavec
+  de: |-
+    Derselben seindt 1500 / auff 500 sollen allezeit auff einem iden drey doppelhacken mit enckeln gefurt werden / sollen auch auff denselbigen wagen gebraucht vnd geschossen werden / die soll man allezeit an die geferlichsten ort stellen / Darzu gehoren 6000 pferdt / allemal 4 pferdt vor einem wagen / zu solchen pferden vnd wagen gehoren 2250 wagenknecht / auff solche wagenknecht gibt man einem des tags ein ort / Desgleichen auff iztlich pferdt des tags auch ein ort / vnd stet niemant fur schaden / Thut irer besoldung ein monat lang 61875 gulden /
+  cs: |-
+    Těch je 1500. Na 500 z nich se mají vždy vézt na každém tři dvojité hákovnice {doppelhacken} s „enckeln“[^2] a z týchž vozů se mají také používat a střílet; ty se mají stavět vždy na nejnebezpečnější místa. K tomu patří 6000 koní {pferdt}, vždy 4 koně před jedním vozem. K těmto koním a vozům patří 2250 vozových pacholků; takovému vozovému pacholkovi se dává denně jeden ort {ort} a stejně tak na každého koně denně také jeden ort, a nikdo neručí za škodu. Jejich žold {besoldung} činí na jeden měsíc 61 875 zlatých.[^3]
+- typ: odstavec
+  de: |-
+    Solche wagen vnd pferdt mussen haben raum auff einem rechten geuierten platz welcher 4 Sel an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    Tyto vozy a koně musejí mít místo na řádném čtvercovém prostranství, které je na jedné straně dlouhé 4 provazce {Sel}[^4] a stejně tak široké.
+poznamky:
+- n: 1
+  text: |-
+    Vystřelené koule se po palbě sbíraly a vojákům se za ně platilo výkupné (gelost = gelöst, vykoupeny).
+- n: 2
+  text: |-
+    mit enckeln – čtení i význam nejisté; snad „Angeln“ (čepy, otočné vidlice), na nichž dvojitá hákovnice spočívala na voze.
+- n: 3
+  text: |-
+    Přepočet: denně 2250 × ¼ zl. = 562½ zl. za pacholky a 6000 × ¼ zl. = 1500 zl. za koně, celkem 2062½ zl.; za 30 dní 61 875 zl. – souhlasí (měsíc počítán po 30 dnech). 1500 vozů × 4 koně = 6000 koní – souhlasí.
+- n: 4
+  text: Strana 40 prutů, plocha 1600 čtverečních prutů.

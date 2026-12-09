@@ -1,0 +1,44 @@
+# Knižní specifika a přepisy glosáře pro albrecht-1555 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/de.yaml.
+
+bez_odkazu:
+  - malstadt          # u Albrechta bojiště (Walstatt), ne soudní místo
+  - Malstatt
+  - quadraten         # čtverce šiku, ne měřicí kvadrant
+  - Quadraten
+  - kriegsrüstung     # válečný materiál, ne zbroj
+  - Kriegsrüstung
+
+hesla:
+# --- Významy, které platí jen v této knize
+- id: vojevudce
+  tvary: [Feldherr, Feldherrn, Feldherren, Feldtherr, Feldtherrn, Feldtherren, Herfurer]
+  pozn: Feldherr – velitel vojska v poli (vojevůdce), odlišný od válečného pána, který vojsko najímá.
+- id: hrad
+  tvary: [Schloss, Schlos, schloss, Schlösser, Schlossen, Schlosser, schlosser]
+  pozn: Schloss – opevněný hrad s posádkou; Albrecht v prvním oddílu popisuje řád posádky hradů.
+- id: hlavni-houf
+  tvary: [gewaltig hauff, gewaltige Reisig hauff, gewaltig Reisig hauff]
+  pozn: gewaltig hauff – u Albrechta hlavní houf (jízdy, pěchoty nebo celého vojska), ne obecně šik.
+- id: roh-siku
+  tvary: [horn, hörner, horner, hornern, Hörner, Horn]
+
+# --- Hesla jen této knihy
+- id: houf
+  cs: houf
+  kategorie: jednotky
+  hledat: ['\bhouf(|u|em|y|ů|ech|ům|ce|ců)\b']
+  tvary: [Hauffen, hauffen, Hauff, hauff, Haufen, haufen, Hauffens]
+  pozn: Haufen – u Albrechta Pruského obecně oddíl (houf) jízdy nebo pěchoty, jak je v šicích kreslen jako jeden čtverec či obdélník; celé sestavení houfů je šik (Schlachtordnung).
+- id: provazec
+  cs: provazec
+  kategorie: miry
+  hledat: ['\bprovaz(ec|ce|ci|cem|ců|cích|cům)\b']
+  tvary: [Sel, Sell, Seel, Seil, sel, sell, seil]
+  pozn: Seil (u Albrechta „Sel“) – pruská zeměměřická délková míra; 1 provazec = 10 prutů = 140 stop, 180 provazců = německá míle (fol. 69 r). Čtvereční míry ploch se počítají v provazcích a prutech.
+- id: last
+  cs: last
+  kategorie: miry
+  hledat: ['\blast(|u|y|ů|ech|ům)\b']
+  tvary: [Last, last, lest]
+  pozn: Last – dutá míra obilí; v Královci 1 last = 60 korců (fol. 82 v).

@@ -1,0 +1,51 @@
+id: 060v
+list: '60'
+strana: verso
+sken: 166
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Im soll auch gehalten werden ein Leutenampt / Der in seinem abwesen allen beuelich hat / Der soll auch ein tapferer vnd kriegsverstendiger man sein / Im werden auch gehalten zwen trabanten / Vnd im wirt gegeben auff das aller wenigst eines Heuptmans besoldung / Die trabanten mag er auch aus den gemeinen knechten nemen / So gibt man einem itzlichen noch einen soldt zu dem / den er vnter dem fendlein hat / thut 8 gulden /
+  cs: |-
+    Má se mu také držet poručík {Leutenampt}, který v jeho nepřítomnosti má veškeré velení. I on má být statečný a ve válečnictví zkušený muž. Také jemu se drží dva drabanti {trabanten} a dává se mu přinejmenším služné hejtmana {Heuptmans}.[^1] Drabanty si i on může vzít z obyčejných knechtů {knechten}; každému se pak dává ještě jeden žold {soldt} navíc k tomu, který má u praporce {fendlein}; to činí 8 zlatých {gulden}.
+- typ: seznam
+  de:
+  - Seinem schreiber werden gegeben 3 Soldt /
+  - Seinem Tolmetschen 2 soldt /
+  - Seinem spiel 4 soldt /
+  - Seinem kaplan 2 soldt /
+  - |-
+    Seinem wundtartzt sampt seinem knecht vnd artzney werden gegeben 30 gulden den monat /
+  - |-
+    Im wirt auch versoldt ein kamerwagen / auch ein kuchwagen / thut den monat 82½ gulden /
+  - |-
+    Einen soldt auff seinen Jungen der stets bey im ist / was er sunst fur gerüste pferdt helt / werden bey den Reysigen versoldet /
+  cs:
+  - Jeho písaři {schreiber} se dávají 3 žoldy.
+  - Jeho tlumočníkovi {Tolmetschen} 2 žoldy.
+  - Jeho hudbě {spiel} 4 žoldy.
+  - Jeho kaplanovi 2 žoldy.
+  - |-
+    Jeho ranhojiči {wundtartzt} i s jeho pacholkem a léky se dává 30 zlatých měsíčně.
+  - |-
+    Platí se mu také komorní vůz a kuchyňský vůz; to činí měsíčně 82½ zlatého.
+  - |-
+    Jeden žold na jeho pachole {Jungen}, které je stále u něho. Zbrojné koně {gerüste pferdt}, které jinak drží, platí se u jízdy {Reysigen}.
+- typ: odstavec
+  de: |-
+    Thut in Suma auff seine beyhabenden personen einen monat lang angefehr 256½ gulden / one die sölde welche sie zuuor vnter den fendlein haben /
+  cs: |-
+    Úhrnem to činí na osoby, které má u sebe, za jeden měsíc přibližně 256½ zlatého, kromě žoldů, které mají již u praporců.[^2]
+- typ: odstavec
+  de: |-
+    Weiter mus man noch haben 6 obersten / Dieweil in meinem anschlag 60000 fusknecht seindt / so wirdt allemal auff 10000 noch ein oberster geordnet / Den solche anzal knecht nicht allemal auf einen hauffen gebraucht mögen werden / So mag man auch einen obersten mit seinen zehen tausent dahin / den andern mit seinem Regiment dorthin schicken / alles nach notturfft vnd gelegenheit des kriegslauff / Was disen einem ietzlichen ein monat lang gegeben wirt / stell ich abermal in des kriegsherren gelegenheit vnd gefallen / Den sich solche besoldung alhie nicht wol melden wil lassen / Vnd wirt gemeiniglich einem itzlichen nach seiner geschicklichkeit gegeben /
+  cs: |-
+    Dále je třeba mít ještě 6 plukovníků {obersten}. Protože je v mém rozpočtu 60000 pěšáků {fusknecht}, ustanovuje se vždy na 10000 ještě jeden plukovník. Takový počet knechtů totiž nelze vždy použít v jednom houfu; lze tedy poslat jednoho plukovníka s jeho deseti tisíci sem a druhého s jeho plukem {Regiment} tam, vše podle potřeby a podle toho, jak se válka vyvíjí. Co se každému z nich dává na měsíc, ponechávám opět na uvážení a libosti válečného pána {kriegsherren}, neboť takové služné se zde nedá dobře uvést; obvykle se dává každému podle jeho schopností.
+poznamky:
+- n: 1
+  text: Služné hejtmana činí 40 zlatých měsíčně ([[063r|fol. 63 r]]).
+- n: 2
+  text: |-
+    Přepočet: 12 drabantů plukovníka 48; poručík 40 (služné hejtmana); jeho 2 drabanti 8; písař 3 žoldy = 12; tlumočník 2 = 8; hudba 4 = 16; kaplan 2 = 8; ranhojič 30; dva vozy 82½; pachole 1 žold = 4 – celkem 256½ zl. ✓ (žold po 4 zlatých). Dva vozy za 82½ zl., tj. 41¼ zl. na vůz, stejně jako u přehlídkových komisařů ([[064r|fol. 64 r]]). Řádek „Thut in Suma …“ je v rukopisu psán větší frakturou.

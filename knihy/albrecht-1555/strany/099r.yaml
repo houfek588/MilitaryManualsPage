@@ -1,0 +1,25 @@
+id: 099r
+list: '99'
+strana: recto
+sken: 235
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Volget die sibende figur der Schlachtordnung
+  cs: Následuje 7. obrazec šiku {Schlachtordnung}
+- typ: odstavec
+  de: |-
+    Welche ohne gefahr 60000 starck ist / Nemlich 32000 Reutter vnd 28000 fußknecht / vnd seindt geordenet in 18 hauffen / die müssen haben raum 24 Sel fürsich in die leng / vnd 21 Sel in die breit / Vnd ist geordenet mit 4 thurner auff die vier orth zu gleichem angriff / in einem raumen feldt / der feindt kum von welcher seitten er wöll / So hat man sein zugewarten mit gleicher sterck vnd angriff / Es ist auch das gros geschutz mit vleis auff alle vier orth geordnet / Wie in solcher figur augenscheinlich zusehen ist / vnd angezeigt wirt etc.
+  cs: |-
+    Ten je silný přibližně[^1] 60 000 mužů, totiž 32 000 jezdců {Reutter} a 28 000 pěšáků {fußknecht}, a je rozestaven v 18 houfech {hauffen}; ty potřebují prostor 24 provazců {Sel} na délku dopředu a 21 provazců na šířku.[^2] Je uspořádán se 4 „věžemi“[^3] do všech čtyř stran, aby mohl na prostorném poli stejně útočit, ať nepřítel přijde z kterékoli strany: lze ho pak očekávat se stejnou silou a útokem. Také těžká děla {gros geschutz} jsou pečlivě rozestavena do všech čtyř stran, jak je na tomto obrazci zřetelně vidět a ukázáno atd.
+poznamky:
+- n: 1
+  text: ohne gefahr – ungefähr, přibližně (jinde v rukopisu „angeuar“, „angefahr“).
+- n: 2
+  text: |-
+    32 000 + 28 000 = 60 000 ✓. 24 × 21 provazců = 3360 × 2940 stop (provazec = 10 prutů po 14 stopách, viz [[069r|fol. 69 r]]). „Fürsich in die leng“ = hloubka šiku ve směru čela, „in die breit“ = šířka.
+- n: 3
+  text: |-
+    thurner – čtení ověřeno ve výřezu ×4 (t s příčkou, „thurner“), snad „Türme“ = věže; „hörner“ (rohy) písmo nepodporuje. Na kresbě ([[099v|fol. 99 v – 100 r]]) jim odpovídají čtyři dvojice houfů vysunuté šikmo do rohů jako nárožní věže.

@@ -1,0 +1,35 @@
+id: 081v
+list: '81'
+strana: verso
+sken: 206
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    was im gebürt / vnd zuuoraus dem kriegsherren / obersten veldtheuptman / obersten feldtmarschalch / auch was dem zeugmeister vnd andern obersten gehört / Dem kriegsherren gehören zuuoraus alle gefangene zuvberantworten / vnd das gross geschutz / Iedoch soll er dasselbig von dem zeugmeister vmb den dritten pfening so es wert ist lösen / vnd also fortan einem izlichen herrn vnd obersten das sein / was im voraus gehört / hernach einem doppelsoldner doppelt / einem einfachen knecht einfach / desgleichen sole auch ein monat soldt durch das gantze leger gegeben werden allen kriegsleuthen / fur iren monat / der in der schlacht aus vnd an gehet /
+  cs: |-
+    co mu náleží, a především to, co náleží válečnému pánu {kriegsherren}, nejvyššímu polnímu hejtmanovi, nejvyššímu polnímu maršálkovi, také zbrojmistrovi {zeugmeister} a ostatním velitelům {obersten}. Válečnému pánu se mají především odevzdat všichni zajatci a velká děla {geschutz}; ta však má od zbrojmistra vykoupit za třetí peníz jejich ceny.[^1] A tak dále každému pánu a veliteli jeho [díl], co mu předem náleží; potom dvojžoldnéři {doppelsoldner} dvojnásobně, prostému knechtovi {knecht} jednoduše. Stejně tak má být v celém ležení {leger} všem válečníkům {kriegsleuthen} dán měsíční žold {monat soldt} za jejich měsíc, který v bitvě končí a začíná.[^2]
+- typ: odstavec
+  de: |-
+    Vnd so es in der feindt landt ist / also das man sich teglich vor der feindt vberfal / es sey bey tag oder nacht besorgen mus / so soll der wagenburgkmeister / als vil als er wagen hat die wagenburgk mit vleis beschliessen / vnd die thor vnd geng mit dem groben geschutz mit vleis verwaren vnd besetzen / Er soll auch dergleichen in die wagenburg geringsvmbher das klein veldt geschutz vnd doppelhacken mit iren böcken eintheilen /
+  cs: |-
+    A je-li to v nepřátelské zemi, takže se člověk musí denně obávat přepadení nepřítelem, ať ve dne či v noci, má mistr vozové hradby {wagenburgkmeister} tolika vozy, kolik jich má, pečlivě uzavřít vozovou hradbu {wagenburgk} a brány a uličky pilně opatřit a osadit těžkými děly {groben geschutz}. Stejně tak má do vozové hradby dokola rozdělit malá polní děla {veldt geschutz} a dvojité hákovnice {doppelhacken} s jejich kozlíky.
+- typ: odstavec
+  de: |-
+    Es soll auch durch die schantzpauren ausserhalb der wagenburgk ein guter graben geringsvmbher auffgeworffen werden / damit man sich vor des feindes vberfall desto stadlicher mug erhalten / vnd also wol geordenet in dem leger ein tag etzlich vorziehen / vnd die geringen pferdt geringsvmbher streiffen lassen / mit vleis acht zuhaben vnd zubesichtigen / wo der feindt den kopff hinaus wil strecken / bleibt der feindt in seinem weichen / dermassen / das er keine hauffen oder gegentzug versamlet / so soll man mit dem leger all gemach auffbrechen / vnd in der feindt land von einem flecken oder stadt / desgleichen schlösser zum andern ziehen / dieselbigen einnemen / Auch zum theil wo es von nöthen ist / besetzen / vnd sich das volck schweren vnd die vrkund geben lassen / So krieget der kriegsherr das gelt zu vnterhalt seiner kriegsleuth
+  cs: |-
+    Šancíři mají také vně vozové hradby vyhodit dokola dobrý příkop, aby se člověk tím vydatněji ubránil přepadení nepřítelem; a tak, dobře seřazen, několik dní v ležení vyčkat[^3] a nechat lehké koně objíždět okolí, s pílí dávat pozor a zjišťovat, kde chce nepřítel vystrčit hlavu. Setrvá-li nepřítel ve svém ústupu tak, že neshromažďuje žádné houfy {hauffen} a nechystá protitah, má se s ležením pozvolna vytáhnout a v nepřátelské zemi táhnout od jednoho městečka či města, stejně tak hradu, k druhému, ty dobývat a zčásti, je-li třeba, také osadit [posádkou], a dát si od lidu přísahat a vydat listinu.[^4] Tak získá válečný pán peníze na vydržování svých válečníků.
+poznamky:
+- n: 1
+  text: |-
+    Tj. za třetinu jejich ceny. Ukořistěná děla podle obyčeje připadala dělostřelectvu (zbrojmistrovi), proto si je válečný pán od něj vykupuje.
+- n: 2
+  text: |-
+    Tj. bitva uzavírá běžící měsíc služby a začíná nový, takže se všem vyplácí nový měsíční žold.
+- n: 3
+  text: vorziehen – zde ve smyslu „verziehen“, setrvat, vyčkat.
+- n: 4
+  text: |-
+    vrkund – listina, písemné potvrzení (Urkunde), patrně o holdu a poddanství dobytého místa; čtení i výklad nejisté.

@@ -1,0 +1,43 @@
+id: 066r
+list: '66'
+strana: recto
+sken: 177
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    platz / welcher 28 Sel an einer seitten lang ist / vnd auch so breit / wie den bey einem iczlichen leger gnugsam gemeldet ist /
+  cs: |-
+    prostranství, které je na jedné straně dlouhé 28 provazců {Sel}[^1] a stejně tak široké, jak je ostatně u každého ležení {leger} dostatečně uvedeno.
+- typ: nadpis
+  uroven: 2
+  de: Artickelbrief der Fußknecht
+  cs: Artikulní list {Artickelbrief} pěchoty {Fußknecht}
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Die nachvolgenden artickel sollen ir N. vnd N. als irem Obersten vnd verordenten heuptman schweren /
+  cs: |-
+    Následující články máte odpřisáhnout N. a N. jako svému plukovníkovi {Obersten} a ustanovenému hejtmanovi {heuptman}
+- typ: odstavec
+  de: |-
+    Nemlich das ir des kriegsherren schaden warnen vnd frummen furdern / vnd dem obersten heuptman / oder wer an seiner stadt verordenet wirt / auch den fendrichen vnd weibeln / so euch von gemeinem man / nach laut seiner bestellung / gesezt werden / in allen iren zimlichen geschefften vnd gebothen / als frummen kriegsleuthen geburt zuthun / gevolgig vnd gehorsam sein wöllen /
+  cs: |-
+    Totiž že budete před škodou válečného pána {kriegsherren} varovat a jeho prospěch podporovat a že chcete být nejvyššímu hejtmanovi {obersten heuptman} nebo tomu, kdo bude ustanoven na jeho místě, a také praporečníkům {fendrichen} a šikovatelům {weibeln}, kteří vám budou od obce podle jeho služebního listu ustanoveni,[^2] povolní a poslušní ve všech jejich přiměřených úkolech a rozkazech, jak se sluší na řádné válečníky {kriegsleuthen}.
+- typ: odstavec
+  de: |-
+    Was euch der Oberst heuptman / der andern heuptleuthen / fendrich / weibel / Spilleuth / vnd knecht gebieten oder schaffen wurde / den sollen ir gevolgig vnd gehorsam sein /
+  cs: |-
+    Co vám přikáže nebo uloží nejvyšší hejtman nad ostatními hejtmany, praporečníky, šikovateli, hudebníky {Spilleuth} a knechty {knecht}, v tom mu máte být povolní a poslušní.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Čtverec o straně 28 provazců (3920 stop) pro všechny tři pluky proti 8 provazcům ½ prutu pro samotnou pěchotu ([[065v|fol. 65 v]]).
+- n: 2
+  text: |-
+    „so euch von gemeinem man / nach laut seiner bestellung / gesezt werden“ – rukopis zřetelně píše „gemeinem man“ (obec), a tak je to přeloženo. Obvyklá formule artikulních listů však zní „so euch von gemeltem … nach laut seiner bestallung gesetzt werden“ (které vám zmíněný [nejvyšší hejtman] podle svého služebního listu ustanoví) a podle posledního článku ([[068v|fol. 68 v]]) volí obec jen obecní šikovatele a furýry, ostatní úřady obsazuje nejvyšší hejtman. „gemeinem“ je proto patrně písařská chyba za „gemeltem“.
+- n: 3
+  text: |-
+    „der andern heuptleuthen / fendrich / weibel / Spilleuth / vnd knecht“ chápu jako genitiv k „Oberst heuptman“ (nejvyšší hejtman nad ostatními hejtmany … a knechty); následující „den“ (= dem, jemu) míří k jedné osobě. Méně pravděpodobné je čtení jako dativ (vám i ostatním hejtmanům …).

@@ -1,0 +1,43 @@
+id: 031r
+list: '31'
+strana: recto
+sken: 107
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Nun volgen die Tafeln des grossen geschutzes / was das fur Raum mus haben in einem leger auff einem gefierten platz etc.
+  cs: |-
+    Nyní následují tabulky těžkých děl {geschutzes} – jaké místo musí mít v ležení {leger} na čtvercovém prostranství atd.
+- typ: odstavec
+  de: |-
+    Volgende erste tafel wirt gebraucht / zu den ersten acht grösten geschlecht der Buchsen / als nemlich / Scharffe metzen / Basilischken / Nachtigallen / Singerin / Cartaunen / Grosse feuerbuchsen / Grosse martir / oder Böller / Notschlangen / Solche acht geschlecht / mussen haben gleich grossen raum / Nemlich / eins drey Rutten in die leng vnd ein Rut in die breit / welches in nachuolgender Tafel klerlich wirt angezeigt /
+  cs: |-
+    Následující první tabulka se užívá pro prvních osm největších druhů děl {Buchsen}, totiž šarfmece {Scharffe metzen}, bazilišky {Basilischken}, slavíky {Nachtigallen}, zpěvačky {Singerin}[^1], kartouny {Cartaunen}, velké ohnivé moždíře {feuerbuchsen}, velké moždíře {martir} neboli bölery [a] těžké kulveriny {Notschlangen}. Těchto osm druhů musí mít stejně velké místo, totiž každé [dělo] tři pruty na délku a jeden prut na šířku, což je jasně ukázáno v následující tabulce.
+- typ: nadpis
+  uroven: 3
+  de: Volget die erklerung der ersten tafel.
+  cs: Následuje vysvětlení první tabulky
+- typ: odstavec
+  de: |-
+    Zum ersten seindt gerissen 6 Rote linien vntersich / welche beschliessen funff Columnen / Vber der ersten Columen bey der lincken handt steht geschriben Suma der stuck / Vber der andern Columen steht geschriben / stuck nebeneinander / Vber der dritten Columen gegen der rechten handt stet geschriben / stuck hindereinander / Vber der vierten vnd funfften Columen bey der rechten handt stet geschriben / lenge des platzs an einer seitten / auch Sel vnd Rutten / Darnach seindt schwartze linien vber zwerch getzogen vnd seint angefangen bey der ersten roten linien bey der lincken handt / durch alle rote linien bis zu der rechten handt / Also volget von anfang bis zu ende der tafel /
+  cs: |-
+    Nejprve je narýsováno 6 červených svislých čar, které uzavírají pět sloupců. Nad prvním sloupcem vlevo stojí napsáno „Suma der stuck“ (součet děl). Nad druhým sloupcem stojí napsáno „stuck nebeneinander“ (děla vedle sebe). Nad třetím sloupcem směrem vpravo stojí napsáno „stuck hindereinander“ (děla za sebou). Nad čtvrtým a pátým sloupcem vpravo stojí napsáno „lenge des platzs an einer seitten“ (délka prostranství na jedné straně) a také „Sel“ a „Rutten“ (provazce a pruty).[^2] Potom jsou napříč vedeny černé čáry, které začínají u první červené čáry vlevo a jdou přes všechny červené čáry až vpravo. Tak to pokračuje od začátku až do konce tabulky.
+- typ: nadpis
+  uroven: 3
+  de: Volget der gebrauch der ersten Tafel der acht geschlecht /
+  cs: Následuje užití první tabulky osmi druhů
+- typ: odstavec
+  de: |-
+    Es ist oben in der ersten Columen bey der lincken handt zwischen den obersten zweien zwerchlinien gesetzt 3 / bedeut das der stuck 3 sein / In der andern Columen gegen der rechten handt / zwischen obgemelten zwerchlinien stet auch 3 / Bedeut das die gemelten 3 stuck alle neben einander stehen / wie daruber geschriben stet / In der dritten Columen gegen der rechten handt stet 1 / bedeut das vorgemelte 3 stuck alle nebeneinander
+  cs: |-
+    V prvním sloupci vlevo je nahoře mezi dvěma nejhořejšími příčnými čarami zapsáno 3, což znamená, že jsou to 3 děla {stuck}. Ve druhém sloupci směrem vpravo mezi zmíněnými příčnými čarami stojí také 3; to znamená, že uvedená 3 děla stojí všechna vedle sebe, jak je nad tím napsáno. Ve třetím sloupci směrem vpravo stojí 1, což znamená, že zmíněná 3 děla [stojí] všechna vedle sebe
+poznamky:
+- n: 1
+  text: |-
+    Slavík (Nachtigall) a zpěvačka (Singerin) jsou dobová jména druhů těžkých obléhacích děl (zpěvačka zhruba odpovídá velké kartouně).
+- n: 2
+  text: |-
+    Tabulka samotná stojí na [[032r|fol. 32 r]]. „Sel“ (Seil, provazec) je míra o 10 prutech (viz [[031v|fol. 31 v]]).

@@ -1,0 +1,47 @@
+id: 045v
+list: '45'
+strana: verso
+sken: 136
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    bis auff des zeugmeisters weitern bevelch / vnd was im der zeugmeister sunst weiter in dergleichen / allein bevilcht / zustraffen / gegen den vngehorsamen /
+  cs: |-
+    až do dalšího rozkazu zbrojmistra {zeugmeisters}; a [má vykonat], cokoli mu zbrojmistr jinak v podobných věcech uloží potrestat na neposlušných.
+- typ: odstavec
+  de: |-
+    Er soll sunst auch warten dem zeugkmeister / als ein trabant / solchem profosen helt man kein steckenknecht / vnd ist sein monat soldt / zu sandern fellen drey soldt / thut zwelff gulden / vnd seinem Jungen ein soldt /
+  cs: |-
+    Jinak má také posluhovat zbrojmistrovi jako drabant {trabant}. Takovému profousovi {profosen} se nedrží žádný profousův pacholek {steckenknecht}. Jeho měsíční žold {soldt} činí i s jinými poplatky[^1] tři žoldy, to je dvanáct zlatých {gulden}, a na jeho pachole {Jungen} jeden žold.
+- typ: odstavec
+  de: |-
+    Wan ein person in der arclarey sturb / die keinen richtigen herrn hette / vnd sein name in den kriegs Registern nit gefunden wurde / das er in disem veldtleger / als ein besoldter nit wer / den erbt der profos / was bey im gefunden wirt / Es were dan das desselben gestorbenen vatter / Mutter / schwester / oder bruder / oder sein ehefraw / vor augen vnd entgegen wer / auch das sie solch mit dem eydt erstadten möchten / sunst hilfft kein sipt / Desgleichen so ein fraw sturb / wirt es auch dermassen gehalten /
+  cs: |-
+    Kdyby u dělostřelectva {arclarey} zemřela osoba, která neměla řádného pána a jejíž jméno by se nenašlo ve válečných rejstřících, takže by v tomto polním ležení {veldtleger} nebyla žoldnéřem, dědí profous, co se u ní najde. Ledaže by byl přítomen a na místě otec, matka, sestra nebo bratr zemřelého nebo jeho manželka a mohli by to doložit přísahou {eydt}; jinak žádné příbuzenství nepomůže. Stejně se postupuje, když zemře žena.
+- typ: odstavec
+  de: |-
+    Ist es aber sach / das ein dinstman / oder besoldter schaden neme / oder sunst aus gottes ordnung sturbe / der gar keinen gesipten freundt bey sich hat / derselbigen vermugen sampt seinem verdienten soldt / soll dem obersten zeugkmeister gegeben vnd bevolhen werden / seinen landts leuthen / solchs daheim antzuzeigen / damit den erben / seinem weib oder kindern / oder wer die seindt / das ir werde / also soll es in den andern zweien Regimenten auch gehalten werden /
+  cs: |-
+    Stane-li se však, že by služebník nebo žoldnéř utrpěl úraz nebo jinak z Božího řízení zemřel a neměl u sebe vůbec žádného pokrevního příbuzného, má se jeho jmění spolu s jeho zaslouženým žoldem odevzdat a svěřit nejvyššímu zbrojmistrovi, [aby to předal] jeho krajanům a ti to oznámili doma, aby se dědicům – jeho ženě či dětem, nebo kdo jimi jsou – dostalo, co jim patří. Stejně se má postupovat i v ostatních dvou plucích {Regimenten}.[^2]
+- typ: nadpis
+  uroven: 2
+  de: Nun volgen hernach die pulverhüetter
+  cs: Nyní následují strážci prachu {pulverhüetter}
+- typ: odstavec
+  de: |-
+    Es soll auch der oberst zeugkmeister zu dem wenigsten sechs pulverhutter haben / die tag vnd nacht bey dem pulver hutten vnd wachen / dem sollen sie sechs nimmer entweichen / es soll alweggen einer oder mer darbey bleiben / sie sollen auch ir losament bey der nacht / vnder den pulver wagen haben / damit sie dester merern vleiss für wenden zuhutten / vnd auffsehens haben / dan solt das pulver angezunt werden durch vntreu / weren die hüetter mit zeitlichem feur verdorben /
+  cs: |-
+    Nejvyšší zbrojmistr má mít také nejméně šest strážců prachu, kteří mají ve dne v noci u prachu {pulver} hlídat a bdít. Od něho se těch šest nemá nikdy vzdálit; vždy má u něho zůstat jeden nebo více. V noci mají mít také své ubytování {losament} pod vozy s prachem, aby vynaložili tím větší píli na hlídání a dozor. Neboť kdyby byl prach z nevěrnosti zapálen, zahynuli by strážci sami v pozemském ohni.[^3]
+poznamky:
+- n: 1
+  text: |-
+    zu sandern fellen – rukopis zřetelně „zu|sandern fellen“, smysl nejistý: snad „samt andern Gefällen“ (i s jinými příjmy), nebo „zu sondern Fällen“ (ve zvláštních případech). Součet sedí: 3 žoldy po 4 zl. = 12 zl.
+- n: 2
+  text: |-
+    in den andern zweien Regimenten – v ostatních dvou složkách vojska, tj. u jízdy a pěchoty, jejichž řády následují dále v rukopisu ([[053r|fol. 53 r]], [[060r|fol. 60 r]]).
+- n: 3
+  text: |-
+    mit zeitlichem feur verdorben – doslova „zahynuli by časným (pozemským) ohněm“, tj. výbuch by zabil i strážce spících pod vozy.

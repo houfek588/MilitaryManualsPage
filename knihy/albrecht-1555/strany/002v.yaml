@@ -1,0 +1,60 @@
+id: 002v
+list: '2'
+strana: verso
+sken: 50
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    hochgebew zu ziehen / vnd wo es sein kan ettlich Esel / welche allerley tragen mogen / gehalten werden /
+  cs: |-
+    vysoké stavby. A kde to jde, mají se chovat nějací osli, kteří mohou nosit všelijaké [náklady].
+- typ: odstavec
+  de: |-
+    Fur vberlast der pferdt / soll man sich hutten in den besatzungen / vnd alle ander vnnutz viehe / die pferdt bedorffen vil kosten vnd arbeit / nemen vil platz ein / Da sich die menschen wol behelffen mugen / vbrig hew vnd stro / Ist ausserhalb der belegerten schlosser gut / vrsach / des feurs mus man gewarten in drey wege.
+  cs: |-
+    V posádkách {besatzungen} je třeba vyvarovat se přílišného počtu koní {pferdt} a veškerého jiného zbytečného dobytka. Koně vyžadují mnoho nákladů a práce a zabírají mnoho místa, kde by se dobře mohli uchýlit lidé. Přebytečné seno a sláma jsou lépe mimo obležené hrady {schlosser}, neboť ohně je třeba se obávat trojím způsobem.
+- typ: odstavec
+  de: |-
+    Nemlich des wetters / hagels / donners / vnd plitz / Ist eins / Eigne verwarlosung des feurs / seint zwey / Der feindt einwerffung / vnd schissung mit feur / das seint drey dingk damit man mag verderben /
+  cs: |-
+    Totiž od nečasu, krupobití, hromu a blesku – to je jedno; vlastní nedbalost s ohněm – to jsou dvě; nepřátelské vhazování a vstřelování ohně – to jsou tři věci, jimiž lze přijít do zkázy.
+- typ: odstavec
+  de: |-
+    Alles vbrig hew vnd Stro soll man fur das schloss furen vnd verprennen / das es den feinden nicht zu nutz komme.
+  cs: |-
+    Všechno přebytečné seno a slámu je třeba vyvézt před hrad a spálit, aby nepřátelům nepřišly k užitku.
+- typ: odstavec
+  de: |-
+    Man soll auch alle hohe thurnen im schloss abheben / souil der vberhocht sein / es werden gewonlich die prunnen / Cistern / kuchen vnd keller / auch ander notturfftig wandel oder geng zu den wehren / Inen verfelt von der feindt schiessen /
+  cs: |-
+    Také se mají na hradě snést všechny vysoké věže, pokud jsou příliš vysoké; obvykle se totiž stává, že nepřátelská střelba [jejich troskami] obráncům zasype[^1] studny, cisterny, kuchyně a sklepy i jiné nezbytné průchody neboli chodby k obranným stanovištím.
+- typ: odstavec
+  de: |-
+    Auch soll man alle hohe kamin vnd gebew abdecken / Die ziegel vnd schifer thun den leuthen vil schaden / mit irem gefell / so man darein scheust
+  cs: |-
+    Také se mají odkrýt všechny vysoké komíny a stavby; když se do nich střílí, tašky a břidlice svým padáním lidem velmi škodí.
+- typ: odstavec
+  de: |-
+    Es ist gut das man auch die zimmer oder holtzwerck der hochsten gebew abprech / es kumbt oft das die sprissel schedlich vmb sich schlagen / so darein geschossen wirt /
+  cs: |-
+    Je také dobré strhnout tesařské konstrukce neboli dřevěné části nejvyšších staveb; často se stává, že když se do nich střílí, třísky škodlivě létají kolem.
+- typ: odstavec
+  de: |-
+    Desgleichen sol man auch dieselben zimmerholtzer legen an die ort / das sie vor eignem feur verwart werden / auch vor der feindt feur / so man wirfft oder scheust /
+  cs: |-
+    Rovněž se má toto stavební dříví uložit na taková místa, aby bylo chráněno před vlastním ohněm i před ohněm nepřátel, který se vhazuje nebo vstřeluje.
+- typ: odstavec
+  de: Es ist auch gut zukochen / vnd anderm prennen /
+  cs: '[Takové dříví] je také dobré na vaření a jiné topení.'
+- typ: odstavec
+  de: |-
+    Man soll auch alle inwendige decher im schloss / die nider seind / mit Rinnen verfassen / damit die regenwasser aufgefangen werden / vnd alle gemech / keins ausgenomen / mit kuffen / fessern / vnd andern wassergeschir / mit wasser gefult / vnd zu allen zeiten voll halten / von feurs
+  cs: |-
+    Také se mají všechny nízké vnitřní střechy na hradě opatřit žlaby, aby se zachycovala dešťová voda; a všechny místnosti bez výjimky [mají mít] kádě, sudy a jiné nádoby naplněné vodou a za všech okolností je mít plné kvůli
+poznamky:
+- n: 1
+  text: |-
+    Inen verfelt – „zasypou se jim“ (Inen = jim, obráncům; verfelt = verfällt, zavalí): trosky vysokých věží rozstřílených nepřítelem zasypou studny, kuchyně, sklepy a chodby k obranným stanovištím (wehren).

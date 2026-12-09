@@ -1,0 +1,49 @@
+id: 012v
+list: '12'
+strana: verso
+sken: 70
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Man soll auch alles pulver dahin setzen / vnd anlauff machen / wan man hinaus kumbt / das es darnach in einer stundt oder zwo von im selbs anzundt / vnd die sterckesten wehren oder gebew zerreissen / so zundt die buchsen (So man anlauff vnd zuntstrick / kurz oder lang darzu legt) auch von inen selbst ab vnd zerprechen /
+  cs: |-
+    Také se má všechen prach {pulver} rozmístit a nasypat k němu stopiny[^1], aby se po odchodu za hodinu nebo dvě sám od sebe vznítil a roztrhal nejsilnější obranná místa nebo stavby. Tak i děla {buchsen} (když se k nim přiloží kratší nebo delší stopiny a doutnáky {zuntstrick}) sama od sebe vystřelí a roztrhnou se.
+- typ: odstavec
+  de: |-
+    Man soll auch alle vbrige guther / so man nit hinweg bringen mag / aus den gewolben vber ein hauffen ziehen / die mit holz / hew vnd stro spicken / vnd wol pulvern / mit zuntstricken vnd anleuffen bereitten / das zund sich auch selber an /
+  cs: |-
+    Také se mají všechny ostatní statky, které se nedají odnést, vytáhnout ze sklepení na hromadu, prošpikovat dřevem, senem a slámou, dobře posypat prachem a opatřit doutnáky a stopinami {anleuffen}; i to se pak samo zapálí.
+- typ: odstavec
+  de: |-
+    Man soll auch alle buchsen vmbwenden gegen dem gang oder weg im schloss / wie man darzu gehet / so die feindt hinein komen / mochten sie den feinden fur sich selbs schaden thun / So hetten sie auch ir peuth gewunnen / vnd also buchsen / pulver / Vogel vnd nest mit einander hinweg /
+  cs: |-
+    Také se mají všechna děla otočit proti chodbě nebo cestě na hradě {schloss}, kudy se k nim jde; až nepřátelé vejdou dovnitř, mohla by nepřátelům sama od sebe uškodit. Tak by [nepřátelé] také získali svou kořist {peuth} – a tím pádem by děla, prach, pták i hnízdo[^2] byli pryč všichni najednou.
+- typ: odstavec
+  de: |-
+    Man mag auch in etlichen stuben vnd gemachen / liechter prennen lassen / das man im felt nit gedencken mug / das das schloss one leuth sey / als dan sollen sie zeichen vnd loss machen wens hinaus komen / vnd die schiltwacht treffen / das sie einander bey zeichen vnd heimlichen losen erkennen mugen /
+  cs: |-
+    V některých světnicích a komnatách lze také nechat hořet světla, aby si [nepřítel] v poli nemohl pomyslet, že je hrad bez lidí. Potom mají [obránci] smluvit znamení a heslo {loss}, až vyjdou ven a narazí na hlídku {schiltwacht}, aby se navzájem poznali podle znamení a tajných hesel.
+- typ: odstavec
+  de: |-
+    Sie sollen in einer grossen still / hinaus ziehen / vnd kundtschaffter mit sundern zeichen verordenen / die steg vnd weg wissen / von feinden zufuren / darauff soll trumenschlager vnd fendrich ein auffsehen haben / den fendrich mag man mit seinem zeichen bey der nacht sehen / vnd den trumenschlager horen /
+  cs: |-
+    Mají vytáhnout ven ve velkém tichu a ustanovit zvědy {kundtschaffter} se zvláštními znameními, kteří znají stezky a cesty, aby je odvedli od nepřátel. Na ty mají dávat pozor bubeník {trumenschlager} a praporečník {fendrich}; praporečníka lze v noci vidět podle jeho praporu[^3] a bubeníka slyšet.
+- typ: odstavec
+  de: |-
+    Vnd sollen keinen lerman machen / es begebe sich dan / das die schiltwach laut wurdt / als dan soll der tromenschlager tröstlich einen lermen schlagen / vnd mit einhelligem geschrey / herr / herr / herr / stich todt / stich todt / so felt die wach dem leger zu / mit irem geschrey vnd lerman / dem sollen sie nit nachuolgen / vnd bald wider ein still machen / vnd den negsten baldt wider hinweg trachten / Vnd der tromenschlager / soll ie bey der weil
+  cs: |-
+    A nemají dělat žádný poplach {lerman}, leda by se stalo, že by se hlídka ozvala. Pak má bubeník směle bubnovat poplach a [všichni] mají jednohlasně křičet: „Sem, sem, sem! Bodni, zabij! Bodni, zabij!“[^4] Tak se [nepřátelská] stráž se svým křikem a poplachem stáhne k ležení {leger}. Za ní nemají [obránci] jít, nýbrž mají zase brzy utichnout a nejkratší cestou se brzy znovu snažit dostat pryč. A bubeník má vždy po chvíli
+poznamky:
+- n: 1
+  text: |-
+    anlauff – stopina, pruh prachu, po němž oheň doběhne k náloži; srov. „anlauffendes feur“ na [[010r|fol. 10 r]].
+- n: 2
+  text: |-
+    Vogel vnd nest mit einander – přísloví „pták i hnízdo“, tj. všechno dohromady.
+- n: 3
+  text: zeichen – zde praporec (Feldzeichen) praporečníka.
+- n: 4
+  text: |-
+    herr, herr, herr, stich todt – válečný pokřik; „herr“ chápu jako „her“ = sem, vpřed (ne „pane“), „stich todt“ = bodni [ho] mrtvého.

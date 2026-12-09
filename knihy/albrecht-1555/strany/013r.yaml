@@ -1,0 +1,54 @@
+id: 013r
+list: '13'
+strana: recto
+sken: 71
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    mit kleinen streichlen die trumel ruren / so mugen die verlauffen knecht sich denselben widerumb nachrichten / hinweck zukomen /
+  cs: |-
+    drobnými údery vířit na buben; podle toho se pak mohou rozběhlí knechti {knecht} zase řídit, aby se dostali pryč.
+- typ: odstavec
+  de: |-
+    Als dan gibt es dem ganzen veldtleger ein grossen lerman / vnd machen bey der nacht schlachtordnung / etwan verkriechen sie sich in die hecken / oder nemen sie vnder inen selbst ein spotliche flucht / wie geschehen ist / die nacht macht weis leuth toll vnd irre
+  cs: |-
+    Pak vznikne v celém polním ležení {veldtleger} velký poplach {lerman}; v noci se staví do šiku {schlachtordnung}, někdy se schovávají do křoví nebo se mezi sebou dají na potupný útěk, jak se už stalo – noc dělá i z moudrých lidí blázny a pomatence.
+- typ: odstavec
+  de: |-
+    So solchs geschicht / noch wissent dannocht die feindt nit / ob die im schloss seindt ausgefallen / vnd wider hinein gewichen / oder ob das schloss Rettung vberkumen hab / also bleibens die ganze nacht in irer ordnung halten vnd stan / also mugen die guten gesellen ruwig hinweck komen / vnd funden hernach die feindt nichts dan trumer vnd stuck /
+  cs: |-
+    Když se to stane, nepřátelé přesto nevědí, zda ti na hradě {schloss} vyrazili ven a zase ustoupili dovnitř, nebo zda hrad dostal pomoc. Proto zůstanou celou noc stát ve svém šiku {ordnung}, a tak se dobří druzi {gesellen} mohou v klidu dostat pryč a nepřátelé pak nenajdou nic než trosky a střepy.
+- typ: nadpis
+  uroven: 2
+  de: Volget hernach der kriegsleuth prouit vnd freiheit
+  cs: Následují požitky[^1] a svobody válečníků
+- typ: odstavec
+  de: |-
+    Wir haben nun geredt von dem sauren / So mussen wir auch horen das suss / vnd heb hiemit das kriegsrecht widerumb an / dardurch der arm kriegsknecht ein ergezligkeit gewertig sey / ein ieder arbeiter ist seines lons wirdig /
+  cs: |-
+    Mluvili jsme nyní o kyselém, musíme tedy slyšet také o sladkém. A tímto začínám opět s válečným právem[^2], podle něhož může chudý knecht {kriegsknecht} očekávat nějaké odškodnění; každý dělník je hoden své mzdy[^3].
+- typ: odstavec
+  de: |-
+    Es ist in gewonlichem brauch / vnd seindt die kriegsrecht / es werde dan austrucklich im articelbrieff abgeredt oder ausgedingt / den kriegsleuth schworen vber ir bestellung /
+  cs: |-
+    Je to v obvyklém obyčeji a jsou to válečná práva – leda by to bylo výslovně jinak ujednáno nebo vyhrazeno v artikulním listu {articelbrieff} –, na něž válečníci {kriegsleuth} přísahají nad rámec svého služebního listu {bestellung}:
+- typ: odstavec
+  de: |-
+    So man ein veldtschlacht thut / Schloss oder stedt sturmet / das der monat desselbigen tags aus vnd ahn gehet / darzu einen monat soldt durch das ganz veldtleger gegeben wirt / auch alle farende hab / an die gemeine peuth (ausgenomen etlich proviandt / die zu derselben besazung gehörig vnd notturfftig werden mocht) darzu alle wehre gehörendt dem kriegsherren vnd seinem zeugmeister / vnd sunderlich buchsen / pulver / vnd kugeln / gehört alles dem zeugmeister / das soll der herr von im lösen / vngeuerlich was das wert ist / vmb die zwey theil / so der zeugmeister dem herren den dritten theil nach lest / ist gnueg /
+  cs: |-
+    Když se svede polní bitva nebo se útočí na hrad či města, končí a začíná měsíc téhož dne[^4] a k tomu se celému polnímu ležení vydá měsíční žold {soldt}; také všechna movitá věc připadne do společné kořisti {peuth} (kromě nějakého proviantu {proviandt}, který by mohl náležet k téže posádce {besazung} a být jí potřebný). Dále všechny zbraně náležejí válečnému pánovi {kriegsherren} a jeho zbrojmistrovi {zeugmeister}, a zvláště děla {buchsen}, prach {pulver} a koule {kugeln} patří všechny zbrojmistrovi. Pán to má od něho vykoupit, přibližně podle toho, co to má cenu, za dvě třetiny; když zbrojmistr pánovi třetinu sleví, je to dost.
+poznamky:
+- n: 1
+  text: |-
+    prouit – v rukopisu tvarem spíše „proint“ (minimy bez znaménka u), rejstřík ([[rejstrik-1|předsádka]]) však tutéž kapitolu uvádí jako „prouit“; čteno tedy prouit = Profit, požitky, tj. výnosy a podíly na kořisti, o nichž oddíl jedná. Výklad jako zkomolené „privilegia“ (výsady, srov. [[011v|fol. 11 v]]) nelze vyloučit.
+- n: 2
+  text: |-
+    kriegsrecht – zde souhrn obvyklých práv a nároků válečníků (válečný obyčej), nikoli válečný soud.
+- n: 3
+  text: Lk 10,7 („hoden jest dělník mzdy své“).
+- n: 4
+  text: |-
+    Tzv. útočný (bitevní) měsíc: dnem bitvy nebo útoku se běžný žoldový měsíc uzavírá a začíná nový, takže válečníci dostanou nový měsíční žold bez ohledu na to, kolik dní starého měsíce uplynulo.

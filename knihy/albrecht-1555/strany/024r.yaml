@@ -1,0 +1,63 @@
+id: 024r
+list: '24'
+strana: recto
+sken: 93
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    man einem schutzen den monat 10 gulden / dem handtlanger des tags ein ort eines guldens / thut dem schutzen sampt dem handtlanger den Monat 17½ gulden /
+  cs: |-
+    měsíčně 10 zlatých {gulden}, pomocníkovi u děla {handtlanger} denně jeden ort {ort} zlatého; to činí na střelce {schutzen} i s pomocníkem za měsíc 17½ zlatého.
+- typ: odstavec
+  de: |-
+    Kosten auf ein monat solche personen mit sampt den pferden auf ein stuck 197½ gulden
+  cs: |-
+    Tyto osoby i s koňmi stojí na jedno dělo {stuck} za měsíc 197½ zlatého.[^1]
+- typ: odstavec
+  de: |-
+    Ein solich stuck sampt seinem gefes auch kugel vnd puluer wagen / vnd allen den pferden so darvor ziehen / mussen haben raum auf einem rechten geuierdten platz / welcher 3 Rutten an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    Takové dělo s lafetou {gefes}, s vozy s koulemi {kugel} a prachem {puluer} a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně 3 pruty {Rutten} dlouhé a stejně tak široké.
+- typ: odstavec
+  de: |-
+    Thun die 20 Feltschlangen zufuren sampt Jren fassungen 120 pferdt / zu welchen 20 stucken gehoren auf 8 tag 6400 kugel / darzu 32 wagen / auch 32 wagen zum puluer / fur soliche wagen gehoren 256 pferdt / thut mit sampt den stucken 376 pferdt / vnd man gibt auf ein pferdt des tags 1 ort / vnd auf 8 pferdt 3 knecht / thut zu den 20 stucken 141 knecht / Jedem des tags 1 ort / zu solchen 20 stucken gehoren 20 schutzen / Jedem ein monat 10 gulden / vnd 20 handtlanger / Jedem des tags 1 ort / kosten die 20 stuck mit sampt Buchsenmeistern / handtlangern vnd pferden auf ein monat 4227½ gulden / Solche 20 stuck sampt iren gefessen / auch kugel vnd puluer wagen / vnd allen den pferden so darvor ziehen / mussen haben raum auf einem rechten geuierdten platz / welcher 1 Seel 2 Rutten an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    K dopravě 20 polních kulverin {Feltschlangen} i s jejich lafetami[^2] je třeba 120 koní. K těmto 20 dělům patří na 8 dní 6400 koulí, k tomu 32 vozů a dalších 32 vozů na prach; pro tyto vozy je třeba 256 koní, takže i s děly to činí 376 koní. Na koně se dává denně 1 ort a na 8 koní připadají 3 pacholci; to činí k 20 dělům 141 pacholků, každému denně 1 ort. K těmto 20 dělům patří 20 střelců, každý za 10 zlatých měsíčně, a 20 pomocníků, každý za 1 ort denně. Dvacet děl i s puškaři {Buchsenmeistern},[^3] pomocníky a koňmi stojí za měsíc 4227½ zlatého.[^4] Těchto 20 děl s lafetami {gefessen}, s vozy s koulemi a prachem a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně 1 provazec {Seel} a 2 pruty dlouhé a stejně tak široké.[^5]
+- typ: nadpis
+  uroven: 3
+  de: Volget das zehende Geschlecht
+  cs: Následuje desátý druh
+- typ: odstavec
+  de: |-
+    16 Halbe Cartaunen. Wigt eine an irem Ror 25 C. scheust 12 lb eisen / wirdt in Jrer fassung gefurt / ziehen fur einem stuck 6 pferdt /
+  cs: |-
+    16 polovičních kartoun {Halbe Cartaunen}.[^6] Hlaveň {Ror} každé z nich váží 25 centů a střílí 12 liber železa. Veze se na své lafetě a jedno dělo táhne 6 koní.
+- typ: odstavec
+  de: |-
+    Beschehen aus einem stuck des tags 40 schus / 8 tag zu schiessen aus einem stuck thut 320 kugel / zu solchen kugeln mus man haben 2½ wagen / kumpt auf einen wagen 134 kugel / wegen 16 C.
+  cs: |-
+    Vystřelí-li se z jednoho děla denně 40 ran a střílí-li se 8 dní, činí to na jedno dělo 320 koulí. Na takové koule je třeba mít 2½ vozu; na jeden vůz připadá 134 koulí, které váží 16 centů.[^7]
+poznamky:
+- n: 1
+  text: |-
+    Součet souhlasí: koně 135 + pacholci 45 ([[023v|fol. 23 v]]) + střelec a pomocník 17½ (10 + 7½) = 197½ zl.
+- n: 2
+  text: |-
+    fassungen – lafety, na nichž se polní děla vezou (srov. fol. 23 v); v témže odstavci dále „gefessen“.
+- n: 3
+  text: |-
+    Předloha tu ze zvyku píše „Buchsenmeistern“ (puškaři), ačkoli u polních kulverin jmenuje střelce (schutzen); částka počítá se střelci po 10 zlatých.
+- n: 4
+  text: |-
+    Součet souhlasí: 376 koní × 7½ zl. = 2820 zl.; 141 pacholků × 7½ = 1057½ zl.; 20 střelců × 10 = 200 zl.; 20 pomocníků × 7½ = 150 zl.; celkem 4227½ zl. Ostatní údaje: 20 × 6 = 120 koní; 20 × 320 = 6400 koulí; 6400 : 200 = 32 vozů; 64 vozů × 4 = 256 koní; 376 : 8 × 3 = 141 pacholků – souhlasí.
+- n: 5
+  text: |-
+    Dvacet děl po 9 čtverečních prutech = 180 čtverečních prutů, tj. čtverec o straně asi 13,4 prutu; předloha uvádí 1 provazec a 2 pruty = 12 prutů.
+- n: 6
+  text: Číslo 16 na levém okraji udává počet kusů tohoto druhu.
+- n: 7
+  text: |-
+    Výpočet: 2½ vozu × 134 = 335 koulí (pro 320 koulí by stačilo 128 na vůz); 134 koulí po 12 librách = 1608 liber ≈ 16 centů.

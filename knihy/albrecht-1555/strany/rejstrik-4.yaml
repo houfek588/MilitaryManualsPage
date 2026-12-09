@@ -1,0 +1,65 @@
+id: rejstrik-4
+list: '[18] v'
+strana: verso
+sken: 42
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - Wie man das geschütz in ordnung füren soll 49
+  - Die freiheit der arclarey 51
+  - Des Zeugmeisters freiheit vnd prouit 51
+  - Büchsenmeister freiheit vnd prouit 52
+  - Schantzmeisters prouit 52
+  - |-
+    Summa aller vnkosten auf die arclarey auch wagenburg wagen vnd aller irer zubehorung 52
+  - Summa alles raums vnd platz der arclarei mit aller irer zubehorung 52
+  - Der Ritterschaft Regiment 53
+  - Die empter sampt iren namen in der Ritterschaft Regiment 53
+  - Summa des gantzen vnkostens auf der Ritterschafft Regiment 55
+  - Der Reisigen wagen vnd irem vnkosten 55
+  - |-
+    Summa des vnkostens sampt den wagen auff einen monat der Reisigen Regiment 55
+  - Raum vnd platz der Reisigen sampt iren wagen 55
+  - Die taffel der Reisigen 56
+  - Mass dardurch alle figuren vnd hauffen verjunget seindt 59
+  - Der fusknecht Regiment 60
+  - Artickel darauf die obersten bestelt sollen werden 61
+  - Aller vnterheuptleut bestallung 61
+  - Der vnterheuptleuth besoldung 63
+  cs:
+  - '[[049r|Jak se mají děla vézt v pořádku]] {geschütz}, fol. 49'
+  - '[[051r|Výsady dělostřelectva]] {freiheit} {arclarey}, fol. 51'
+  - '[[051v|Výsady a požitky zbrojmistra]] {Zeugmeisters}, fol. 51[^1]'
+  - '[[052r|Výsady a požitky puškařů]] {Büchsenmeister}, fol. 52'
+  - '[[052v|Požitky šancmistra]] {Schantzmeisters}, fol. 52'
+  - |-
+    [[052v|Souhrn všech nákladů na dělostřelectvo, též na vozy vozové hradby a na všechno jejich příslušenství]] {wagenburg}, fol. 52
+  - |-
+    [[052v|Souhrn veškerého prostoru a místa dělostřelectva se vším jeho příslušenstvím]], fol. 52
+  - '[[053r|Pluk rytířstva]] {Ritterschaft} {Regiment}, fol. 53[^2]'
+  - '[[053v|Úřady s jejich názvy v pluku rytířstva]], fol. 53'
+  - '[[055r|Souhrn celkových nákladů na pluk rytířstva]], fol. 55'
+  - '[[055r|Vozy jízdy a jejich náklady]] {Reisigen}, fol. 55'
+  - '[[055v|Souhrn nákladů pluku jízdy i s vozy na jeden měsíc]], fol. 55'
+  - '[[055v|Prostor a místo jízdy i s jejími vozy]], fol. 55'
+  - '[[056r|Tabulka jízdy]], fol. 56'
+  - |-
+    [[059v|Měřítko, podle něhož jsou všechny obrazce a houfy zmenšeny]] {hauffen}, fol. 59
+  - '[[060r|Pluk pěchoty]] {fusknecht}, fol. 60'
+  - |-
+    [[061v|Artikuly, na něž mají být přijímáni plukovníci]] {obersten}, fol. 61
+  - |-
+    [[062r|Služební listy všech podřízených hejtmanů]] {bestallung}, fol. 61[^3]
+  - '[[063r|Žold podřízených hejtmanů]] {besoldung}, fol. 63'
+poznamky:
+- n: 1
+  text: |-
+    „prouit“ = Profit, tj. požitky (v textu na fol. 51 v „freyheit / vnd profit“), nikoli proviant.
+- n: 2
+  text: |-
+    „Regiment“ zde označuje jeden ze tří útvarů vojska (dělostřelectvo, rytířstvo a jízda, pěchota), proto „pluk“. Kapitola na fol. 53 r má nadpis „Stav a zřízení rytířstva a jízdy“.
+- n: 3
+  text: |-
+    Rejstřík uvádí list 61, nadpis „Volget aller vnterheuptleuth bestallung“ však stojí v čele fol. 62 r, kam vede odkaz.

@@ -1,0 +1,33 @@
+id: 041v
+list: '41'
+strana: verso
+sken: 128
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Tax was für die kugeln gegeben werden soll /
+  cs: Sazba {Tax}, co se má dávat za koule
+- typ: odstavec
+  de: |-
+    Nemlich für ein Metzen Basilischken / Nachtigal / Singerin vnd Kartaunen / das seindt mauerbrecherin / darfür sol geben werden zwen groschen / für Tracken / Schlangen kugeln / für eine ein groschen / für ein falckonet kugel ein halben groschen /
+  cs: |-
+    Totiž za [kouli] do šarfmece[^1], baziliška {Basilischken}, slavíka {Nachtigal}, zpěvačky {Singerin} a kartouny {Kartaunen} – to jsou bořiči hradeb {mauerbrecherin} – se mají dávat dva groše; za koule do draků {Tracken} a kulverin {Schlangen} jeden groš za každou; za kouli do falkonetu {falckonet} půl groše.
+- typ: odstavec
+  de: |-
+    Das ist darfür gut / das die kugeln wider gebracht werden / wan man nichts darfür get / wurden sie selten wider komen / vnd wen der leutenampt der kugel vil oder wenig hat / so soll sie der zeugwart von im in die arclarey nemen / vnd dem zeug leutenampt des ein zetlein geben / vnder seinem handtzeichen oder petschafft / wieuil der oder Jener kugeln empfangen hab / darnach nimpt der zeug zalschreiber / oder pfenningmeister / denselben zettel / vnd betzalt dem leutenampten die kugeln darauff / also mag dem kriegsherren abermals nichts abgetragen werden / es werden dan zwen oder drey poswicht darob /
+  cs: |-
+    To je dobré k tomu, aby se koule {kugeln} vracely; kdyby se za ně nic nedávalo, zřídka by se vrátily. A když má poručík {leutenampt} koulí mnoho nebo málo, má je od něho zbrojní správce {zeugwart} převzít do dělostřelectva {arclarey} a dát o tom zbrojnímu poručíkovi lístek pod svým vlastnoručním znamením nebo pečetí, kolik koulí ten či onen přijal. Potom vezme ten lístek zbrojní platebník {zeug zalschreiber} nebo pokladník {pfenningmeister} a zaplatí podle něho poručíkovi za koule. Tak nemůže být válečnému pánu {kriegsherren} opět nic odcizeno, leda by se na tom spolčili dva nebo tři darebáci.
+- typ: odstavec
+  de: |-
+    Darnach nimpts der zeugwart / vnd treibt dieselben kugeln durch die leer seiner kugeln / so zu den buchssen gehören / das er hat / was er gerecht findet / das thut er zu denselben seinen kugeln / vnd sie wider hinein schiessen / was nit gerecht ist / das thut er besonder / behelt sie bis er die buchssen auch dartzu vberkumbt / Also ist gehört von des zeugwarten bevelch vnd ampt /
+  cs: |-
+    Potom je zbrojní správce vezme a protáhne tyto koule kalibrovou měrkou[^2] svých koulí, které patří k dělům {buchssen}, jež má. Co najde správné, přidá k těm svým koulím, aby se jimi zase střílelo; co správné není, uloží zvlášť a ponechá si to, dokud nezíská i děla, do kterých se hodí. Tolik o povinnosti a úřadu zbrojního správce.
+poznamky:
+- n: 1
+  text: |-
+    Metzen – zkrácené jméno šarfmece (Scharfe Metze), těžkého obléhacího děla; bez odkazu do glosáře, kde tvar Metzen znamená měřici.
+- n: 2
+  text: |-
+    leer – měrka (Lehre) na koule, kalibrový kruh či prkno s otvory, kterým se zjišťuje, zda koule odpovídá ráži děla.

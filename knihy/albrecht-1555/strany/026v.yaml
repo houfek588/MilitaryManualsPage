@@ -1,0 +1,51 @@
+id: 026v
+list: '26'
+strana: verso
+sken: 98
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Zu solchem stuck mus man haben / zu zweien ein Buchsenmeister vnd ein handtlanger / gibt man einem Buchsenmeister den monat 12 gulden / thut auff ein stuck 6 gulden / dem handtlanger des tags ein ort eines guldens / thut auff ein stuck 3 gulden 3 ort / Thut dem Buchsenmeister / sampt seinem handtlanger den monat auff ein stuck 9 gulden 3 ort /
+  cs: |-
+    K takovým dělům {stuck} je třeba mít na každá dvě jednoho puškaře {Buchsenmeister} a jednoho pomocníka u děla {handtlanger}. Puškaři se dává měsíčně 12 zlatých {gulden}, to činí na jedno dělo 6 zlatých; pomocníkovi denně jeden ort {ort} zlatého, to činí na jedno dělo 3 zlaté a 3 orty. Na puškaře i s jeho pomocníkem to činí za měsíc na jedno dělo 9 zlatých a 3 orty.[^1]
+- typ: odstavec
+  de: |-
+    Kosten auff ein monat solche personen mit sampt den pferden auff ein stuck 274 gulden vnd 3 ort /
+  cs: |-
+    Tyto osoby i s koňmi stojí na jedno dělo za měsíc 274 zlatých a 3 orty.[^2]
+- typ: odstavec
+  de: |-
+    Ein solch stuck sampt seinem gefes / auch kugel vnd puluer wagen / vnd allen den pferden so darvor ziehen / mussen haben Raum / auff einem rechten geuierten platz / welcher 3 Rutten an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    Takové dělo s lafetou {gefes}, s vozy s koulemi {kugel} a prachem {puluer} a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně 3 pruty {Rutten} dlouhé a stejně tak široké.
+- typ: odstavec
+  de: |-
+    Thun die 20 feurbuchsen zufuren 60 pferdt / zu welchen 20 stucken gehören auff 8 tag 3200 kugel / darzu 50 wagen / auch 50 wagen zum puluer / fur solche wagen gehoren 400 pferdt / thut mit sampt den stucken 460 pferdt / vnd man gibt auff ein pferdt des tags ein ort / vnd auff 8 pferdt 3 knecht / thut zu den 20 stucken 172 knecht / Jedem des tags ein ort / zu solchen 20 stucken gehoren 10 Buchsenmeister / Jedem ein monat 12 gulden / vnd 10 handtlanger / Jedem des tags ein ort / Kosten die 20 stuck mit sampt Buchsenmeistern / handtlangern vnd pferden auff ein monat 4935 gulden / Solche 20 stuck sampt kugel vnd puluer wagen / vnd allen den pferden so darvor ziehen / mussen haben raum auff einem rechten geuierten platz / welcher 1 Sel 3 Rutten an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    K dopravě 20 [malých] ohnivých moždířů {feurbuchsen} je třeba 60 koní. K těmto 20 dělům patří na 8 dní 3200 koulí, k tomu 50 vozů a dalších 50 vozů na prach; pro tyto vozy je třeba 400 koní, takže i s děly to činí 460 koní. Na koně se dává denně jeden ort a na 8 koní připadají 3 pacholci; to činí k 20 dělům 172 pacholků, každému denně jeden ort. K těmto 20 dělům patří 10 puškařů, každý za 12 zlatých měsíčně, a 10 pomocníků, každý za jeden ort denně. Dvacet děl i s puškaři, pomocníky a koňmi stojí za měsíc 4935 zlatých.[^3] Těchto 20 děl s vozy s koulemi a prachem a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně 1 provazec {Sel} a 3 pruty dlouhé a stejně tak široké.[^4]
+- typ: nadpis
+  uroven: 3
+  de: Volget das viertzehende geschlecht
+  cs: Následuje čtrnáctý druh
+- typ: odstavec
+  de: 24 Kleine Mortir / Wigt eins an seinem Ror 2 C. scheust 6 lb
+  cs: |-
+    24 malých mortýrů {Mortir}.[^5] Hlaveň {Ror} každého z nich váží 2 centy a střílí 6 liber
+poznamky:
+- n: 1
+  text: |-
+    Výpočet souhlasí: puškař 12 zl. na dvě děla = 6 zl. na dělo; pomocník 30 × ¼ = 7½ zl. na dvě děla = 3¾ zl. (3 zlaté a 3 orty) na dělo; celkem 9¾ zl. (9 zlatých a 3 orty).
+- n: 2
+  text: |-
+    Součet navazuje na chybnou částku za koně z [[026r|fol. 26 r]]: 197½ + 67½ + 9¾ = 274¾ zl. Se správnou částkou za koně (23 × 7½ = 172½ zl.) by vyšlo 249¾ zl.
+- n: 3
+  text: |-
+    Součet souhlasí: 460 koní × 7½ zl. = 3450 zl.; 172 pacholků (460 : 8 × 3 = 172,5) × 7½ = 1290 zl.; 10 puškařů × 12 = 120 zl.; 10 pomocníků × 7½ = 75 zl.; celkem 4935 zl. Dále 20 × 3 = 60 koní; 20 × 160 = 3200 koulí; 3200 : 64 = 50 vozů; 100 vozů × 4 = 400 koní – souhlasí. Souhrn tedy počítá se správnými 23 koňmi na dělo (20 × 23 = 460), nikoli s částkou 197½ zl.
+- n: 4
+  text: |-
+    Dvacet děl po 9 čtverečních prutech = 180 čtverečních prutů, tj. čtverec o straně asi 13,4 prutu; předloha uvádí 1 provazec a 3 pruty = 13 prutů.
+- n: 5
+  text: |-
+    Číslo 24 na levém okraji udává počet kusů tohoto druhu. Malé mortýře (moždíře) se nevezou jednotlivě, ale po dvanácti na voze (viz [[027r|fol. 27 r]]).

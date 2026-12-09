@@ -1,0 +1,47 @@
+id: 040v
+list: '40'
+strana: verso
+sken: 126
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    zeugkschreiber denselben zettel in ein Register oder buch abschreiben lassen / vnd dem zeugwarten bevelhen / wieuil denselben heuptman auff ein schutzen pulvers oder pley zugeben / darzu soll der zeugkmeister dem zeugwarten den verpetschirten zettel vom heuptman ausgangen / vbergeben / darmit der zeugwart sein rechnung thun mug /
+  cs: |-
+    zbrojnímu písaři dát ten lístek opsat do rejstříku {Register} nebo knihy a nařídit zbrojnímu správci {zeugwarten}, kolik prachu {pulvers} nebo olova má tomu kterému hejtmanovi {heuptman} vydat na jednoho střelce {schutzen}. K tomu má zbrojmistr předat zbrojnímu správci zapečetěný lístek vydaný hejtmanem, aby zbrojní správce mohl složit své vyúčtování.
+- typ: odstavec
+  de: |-
+    Also gibt man gewonlich auff einen schutzen ein vierling pulvers / vnd ein halb ℔ pley daruon mag er mer schiss machen / dan indert ein reutter pfeyl in seinem kocher fürt / dan wan man vil gibt so ist vil verloren / vnd vergebens verschossen / bedorffen sie dan zuntstrick / oder zuntpulver / soll es in mit der mas auff tag vnd nacht / auch gegeben / vnd durch den gegenschreiber mit vleiss beschriben werden /
+  cs: |-
+    Obvykle se tedy dává na jednoho střelce čtvrt [libry][^1] prachu a půl libry olova; z toho může vystřelit více ran, než kolik šípů nosí kterýkoli jezdec {reutter} v toulci. Neboť když se dá mnoho, mnoho se ztratí a nadarmo vystřílí. Budou-li pak potřebovat doutnák {zuntstrick} nebo zápalný prach {zuntpulver}, má se jim také dát v míře na den a noc a protipísař {gegenschreiber} to má pečlivě zapsat.
+- typ: odstavec
+  de: |-
+    So ist gewonlich im brauch / wan man sich sturm oder schlachten versicht / so lest man vmbschlagen welcher harnisch bedarff / der zeig sich seinem heuptman an / dem wil man harnisch verschaffen zugeben / vmb ein zimlich gelt / vnd welcher den nit zubetzalen hat / dem wille man alle musterung ein gulden daran abziehen / bis er solchen harnisch betzalt /
+  cs: |-
+    Obvykle je také zvykem, že když se očekává útok nebo bitva, dá se vybubnovat: kdo potřebuje zbroj {harnisch}, ať se ohlásí svému hejtmanovi; tomu se postará, aby dostal zbroj za přiměřené peníze. A kdo ji nemá čím zaplatit, tomu se při každé přehlídce {musterung} srazí jeden zlatý {gulden}, dokud takovou zbroj nesplatí.
+- typ: odstavec
+  de: |-
+    Darnach soll der zeugmeister dem zeugwarten bevelchen den heuptleuthen selbst das harnisch zugeben / Es soll auch derselb heuptman dem zeugwarten vnter seinem petschafft vnd handtzeichen ein schriftlich bekentnus geben / wieuil er harnisch hinweg hab / da soll dieselb handtschrifft / oder heuptmans zettel / von dem zeugkschreiber in des zeugmeisters Register / wie vorlaut / Copirt vnd eingelegt werden /
+  cs: |-
+    Potom má zbrojmistr {zeugmeister} nařídit zbrojnímu správci, aby zbroj vydal přímo hejtmanům. Hejtman má také zbrojnímu správci dát pod svou pečetí a vlastnoručním znamením písemné potvrzení, kolik zbrojí odebral. Tento úpis neboli hejtmanův lístek má zbrojní písař, jak bylo řečeno výše, opsat do zbrojmistrova rejstříku a přiložit.
+- typ: odstavec
+  de: |-
+    Darnach soll der heuptman das harnisch seinen knechten vmb das gelt geben / wie im das der zeugkmeister tapirt hat / vnd in sein zal Register schreiben / so zeucht er zu seiner zeit / auff alle musterung den gulden herab / bis er solches betzalt /
+  cs: |-
+    Potom má hejtman dát zbroj svým knechtům {knechten} za peníze, jak mu ji zbrojmistr ocenil, a zapsat to do svého platebního rejstříku {zal Register}. Tak jim v svůj čas při každé přehlídce srazí ten zlatý, dokud to nesplatí.
+- typ: odstavec
+  de: |-
+    Als baldt gibt der zeugwart von iedes heuptmans bekantnus ein abschrifft / wieuil er harnisch hinweg hab / dem zalschreiber oder pfeningmeister / der die fusknecht betzalt / der gibt alle musterung den heuptleuthen das gelt / den fusknechten auff dieselben zettel /
+  cs: |-
+    Hned nato dá zbrojní správce opis potvrzení každého hejtmana o tom, kolik zbrojí odebral, platebníkovi {zalschreiber} nebo pokladníkovi {pfeningmeister}, který vyplácí pěchotu {fusknecht}. Ten pak při každé přehlídce vydává hejtmanům peníze pro pěšáky podle těchto lístků.
+- typ: odstavec
+  de: |-
+    Also bleibt dem kriegsherren das gelt für das harnisch in seinem gewalt / vnd thut der zeugwart sein rechenschafft für das harnisch auff der heuptleuth bekantnus /
+  cs: |-
+    Tak zůstanou válečnému pánu {kriegsherren} peníze za zbroj v jeho moci a zbrojní správce složí účet ze zbroje podle potvrzení hejtmanů.
+poznamky:
+- n: 1
+  text: |-
+    vierling – čtvrtina (zde zřejmě čtvrt libry); ℔ – libra. Čtení „indert“ (iendert = kterýkoli, kdekoli) nejisté.

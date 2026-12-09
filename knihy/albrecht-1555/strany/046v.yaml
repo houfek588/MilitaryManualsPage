@@ -1,0 +1,38 @@
+id: 046v
+list: '46'
+strana: verso
+sken: 138
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Tax der zeugkdiener soldt / welcher vom adel / des monats vier soldt / auff ein Ross vnd seinem Jungen / den anderen ausserhalb des adels / den monat auff ein pferdt drey soldt vnd Jrer zweien auff ein Jungen ein soldt / das macht den Edleuten eins monats sechtzehen gulden mit dem Jungen / vnd anderen des monats viertzehen gulden mit den Jungen / so sie halb Edleuth weren / vnd der ander halbtheil nit vom adel / so machen die viervndzweintzig zeugdiener 360 gulden
+  cs: |-
+    Sazba {Tax} žoldu zbrojních služebníků {zeugkdiener}: kdo je šlechtic, [dostane] měsíčně čtyři žoldy {soldt} na koně a na své pachole {Jungen}; ostatní, kteří nejsou šlechtici, měsíčně tři žoldy na koně a dva z nich [dohromady] jeden žold na pachole. To činí šlechticům měsíčně šestnáct zlatých i s pacholetem a ostatním měsíčně čtrnáct zlatých i s pacholetem. Kdyby polovina byli šlechtici a druhá polovina nešlechtici, činí [žold] dvaceti čtyř zbrojních služebníků 360 zlatých.[^1]
+- typ: nadpis
+  uroven: 2
+  de: Volget hernach der schneller beuelich vnd arbeit /
+  cs: Následuje povinnost a práce zvedačů {schneller}
+- typ: odstavec
+  de: |-
+    Der zeugmeister soll auch haben vier vnd zweintzigk schneller / die da die grossen stuckbuchsen von einem wagen auff den andern heben / vnd die buchsen so offt es not ist helffen schmirn / die zeugk / vnd ander munition auff vnd ab helffen laden / vnd wan man im ziehen ist / sollen sie auff die grossen stuck vnd buchsen warten / wans not geschicht / das sie helffen handt anlegen / damit man baldt wider von stadt kummen mug / vnd was inen zuuil / vnd nit in irem vermugen zutragen / zulegen vnd heben / darzu sollen inen die schantzpauren hulfflich sein / durch beuelich ires heuptmans / oder geschefft des schantzmeisters / zeugmeisters / oder seines leutenampts / mit einer Roth / dreytzehen oder souil in ir Roth ist / vnd derselben schneller soldt geburt einem ein monat sechs gulden / thut in seiner Suma ein hundert / vnd viervndviertzig gulden /
+  cs: |-
+    Zbrojmistr {zeugmeister} má mít také dvacet čtyři zvedače, kteří zvedají velká děla {stuckbuchsen} z jednoho vozu na druhý, pomáhají děla {buchsen} mazat, kdykoli je toho třeba, a pomáhají nakládat a skládat výzbroj a jinou munici {munition}. A když se táhne, mají dohlížet na velká děla, a když je toho třeba, mají přiložit ruku k dílu, aby se mohlo zase brzy pohnout z místa. A co by pro ně bylo příliš mnoho a co by nebyli s to unést, položit a zvednout, s tím jim mají pomáhat šancíři {schantzpauren} na rozkaz svého hejtmana {heuptmans} nebo na příkaz šancmistra {schantzmeisters}, zbrojmistra nebo jeho poručíka {leutenampts}, a to s jednou rotou {Roth}, třinácti [muži] nebo kolik jich v jejich rotě je. Těmto zvedačům náleží žold šest zlatých na jednoho měsíčně; to činí v sumě sto čtyřicet čtyři zlatých.[^2]
+- typ: odstavec
+  de: |-
+    Zu solchem veldtzugk gehoren zehen zimmerleuth / die sich brauchen lassen bey dem geschutz vnd der arclarey / worzu man dan ir notturfftig ist / in der schantz / vnd anderen orten / zu pauen / abzubrechen / gestreb vnd setz Rost zumachen / gefass / Brucken / vnd was man bedarff / auch im ziehen / etwan im vorzug sich brauchen lassen / zu steg vnd weg machen / wie vorgemelt / sunst sollen sie auch auff das gros geschutz warten / bedarff man ir aller bast / Die tax irer soldt / einem den monat sechs gulden / Thut in Suma Sechtzigk gulden /
+  cs: |-
+    K takovému polnímu tažení {veldtzugk} patří deset tesařů, kteří se dají použít u děl {geschutz} a dělostřelectva {arclarey}, kdekoli je jich zapotřebí: v šanci {schantz} a na jiných místech stavět a bourat, dělat vzpěry a podkladové rošty,[^3] lafety {gefass}, mosty {Brucken} a cokoli je potřeba. Také při tažení se mají dát použít, případně v předvoji {vorzug}, k zřizování lávek a cest, jak bylo řečeno výše. Jinak mají také dohlížet na velká děla, u nichž jsou ze všeho nejvíc zapotřebí. Sazba jejich žoldu: jednomu měsíčně šest zlatých; činí v sumě šedesát zlatých.[^4]
+poznamky:
+- n: 1
+  text: |-
+    Žold (soldt) je zde početní jednotka 4 zl.: šlechtic 4 žoldy = 16 zl. měsíčně za koně i s pacholetem; nešlechtic 3 žoldy = 12 zl. za koně a půl žoldu na pachole (jeden žold na dva) = 2 zl., celkem 14 zl. Přepočet: 12 × 16 + 12 × 14 = 192 + 168 = 360 zl. – souhlasí.
+- n: 2
+  text: 'Přepočet: 24 × 6 zl. = 144 zl. – souhlasí.'
+- n: 3
+  text: |-
+    gestreb vnd setz Rost – vzpěry (Gestrebe) a dřevěné rošty či podlahy, na něž se v baterii postavila děla (Setzrost).
+- n: 4
+  text: |-
+    Přepočet: 10 × 6 zl. = 60 zl. – souhlasí. bedarff man ir aller bast – doslova „tam jich všech nejlépe (nejvíce) potřebují“.

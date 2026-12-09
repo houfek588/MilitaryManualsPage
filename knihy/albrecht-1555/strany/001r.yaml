@@ -1,0 +1,27 @@
+id: 001r
+list: '1'
+strana: recto
+sken: 47
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Stadt Regiment vnd ordnung einer besazung der Schloss.
+  cs: Stav, zřízení a řád posádky {besazung} hradů {Schloss}[^1]
+- typ: odstavec
+  de: |-
+    Zum ersten / ein iede besatzung / do man sich vorsicht daruor zulegern / Die soll haben funf wesentlicher stuck / vnd wan es deren eins / oder mer nicht hat / So soll der herr kein vertröstung oder kosten darauff legen / vnd sunst in ander weg vnd mittel / sich vorsuchen / wie er mit seinem feindt / kirchweich oder frid mach etc.
+  cs: |-
+    Zaprvé: každá posádka, o níž se lze nadít, že ji [nepřítel] oblehne, má mít pět podstatných věcí. A chybí-li jí jedna nebo více z nich, nemá na ni pán skládat žádnou naději ani na ni vynakládat náklady, nýbrž má se jinými cestami a prostředky pokusit se svým nepřítelem buď svést „posvícení“[^2], nebo uzavřít mír atd.
+- typ: nadpis
+  uroven: 2
+  de: Was aber die funf wesentlichen stuck sein / Volget hernach.
+  cs: Co je oněch pět podstatných věcí, následuje dále.
+poznamky:
+- n: 1
+  text: |-
+    Stadt – zde ve významu Staat, „stav, sestava, zřízení“ (personální a věcné vybavení), nikoli „město“; Regiment = správa, zřízení (ne pluk). Nadpis má v rukopisu „der Schloss“ bez přehlásky; katalog SBB uvádí oddíl jako „… der Schlösser“.
+- n: 2
+  text: |-
+    kirchweich (Kirchweih) – doslova posvícení; v dobové vojenské řeči přeneseně rvačka, bitva („jemandem eine Kirchweih machen“). Smysl: pán se má s nepřítelem buď utkat v poli, nebo uzavřít mír, nikoli spoléhat na neudržitelný hrad.

@@ -1,0 +1,62 @@
+id: 054r
+list: '54'
+strana: recto
+sken: 153
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Volget der feldtmarschalch mit seinem schreiber vnd acht Trabanten / auch einem trometer / seinem wundtartzt / vnd zweien wagen / einem kamerwagen vnd einem gezelt wagen /
+  cs: |-
+    Následuje polní maršálek {feldtmarschalch} se svým písařem {schreiber} a osmi drabanty {Trabanten}, také s jedním trubačem {trometer}, se svým ranhojičem {wundtartzt} a se dvěma vozy, jedním komorním vozem a jedním vozem se stany
+- typ: seznam
+  de:
+  - Dem schreiber den monat 4 soldt thut 16 gulden /
+  - Den Trabanten iztlichem den monat 2 soldt / thut 64 gulden /
+  - Dem Trumeter den monat 3 Soldt / thut 12 gulden /
+  - Dem wundtartzt 4 Soldt thut 16 gulden /
+  - Die zwen wagen den monat 75 gulden
+  cs:
+  - Písaři měsíčně 4 žoldy {soldt}, činí 16 zl.
+  - Drabantům každému měsíčně 2 žoldy, činí 64 zl.
+  - Trubači měsíčně 3 žoldy, činí 12 zl.
+  - Ranhojiči 4 žoldy, činí 16 zl.
+  - Dva vozy měsíčně 75 zl.
+- typ: odstavec
+  de: |-
+    Thut in Suma des feldtmarschalchs beihabende personen ein monat 183 gulden /
+  cs: |-
+    Osoby, které má polní maršálek při sobě, činí v sumě za jeden měsíc 183 zlatých.[^1]
+- typ: odstavec
+  de: |-
+    Was die grossen herrn mer personen / diener vnd einspeniger bey sich bedurffen / werden alle vnter der antzal der Reisigen besoldet / vnd von denselbigen genumen /
+  cs: |-
+    Kolik dalších osob, služebníků a jednokoních jezdců {einspeniger} potřebují velcí páni mít při sobě, ti všichni se platí v počtu jízdy {Reisigen} a berou se z ní.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Der musterherr sampt seinem schreiber vnd vier trabanten / auch 2 wagen /
+  cs: |-
+    Přehlídkový komisař {musterherr} spolu se svým písařem a čtyřmi drabanty, také 2 vozy
+- typ: seznam
+  de:
+  - Dem schreiber des monats 4 soldt thut 16 gulden /
+  - Den trabanten iztlichem 2 soldt / thut den monat 32 gulden /
+  - Die zwen wagen thun den monat 75 gulden
+  cs:
+  - Písaři měsíčně 4 žoldy, činí 16 zl.
+  - Drabantům každému 2 žoldy, činí měsíčně 32 zl.
+  - Dva vozy činí měsíčně 75 zl.
+- typ: odstavec
+  de: Thut den monat auf der musterherren beyhabende personen 123 gulden
+  cs: |-
+    Na osoby, které mají přehlídkoví komisaři při sobě, to činí měsíčně 123 zlatých.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Přepočet (žold = 4 zl.): písař 16 zl. + drabanti 8 × 2 × 4 = 64 zl. + trubač 3 × 4 = 12 zl. + ranhojič 16 zl. + vozy 75 zl. = 183 zl. – souhlasí.
+- n: 2
+  text: |-
+    Přepočet: písař 16 zl. + drabanti 4 × 2 × 4 = 32 zl. + vozy 75 zl. = 123 zl. – souhlasí.

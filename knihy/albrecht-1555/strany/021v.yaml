@@ -1,0 +1,48 @@
+id: 021v
+list: '21'
+strana: verso
+sken: 88
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Thut zu den 10 stucken 260 knecht / Jedem des tags 1 ort / zu solchen zehen stucken gehoren 20 Buchsenmeister / Jedem ein monat 12 gulden / vnd 20 Handtlanger / Jedem des tags 1 ort / kosten die 10 stuck mit sampt Buchsenmeister / handtlanger vnd pferden / auf ein monat 7545 gulden / Solche 10 stuck sampt iren gefessen / auch kugel vnd puluer wagen / vnd allen den pferden so darvor ziehen / mussen haben raum auf einem rechten geuierten platz welcher 1 Seel 9 Rutten lang ist / vnd auch so breitt /
+  cs: |-
+    to činí k 10 dělům {stucken} 260 pacholků, každému denně 1 ort {ort}. K těmto deseti dělům patří 20 puškařů {Buchsenmeister}, každý za 12 zlatých {gulden} měsíčně, a 20 pomocníků u děla {Handtlanger}, každý za 1 ort denně. Deset děl i s puškaři, pomocníky a koňmi stojí za měsíc 7545 zlatých.[^1] Těchto 10 děl s lafetami {gefessen}, s vozy s koulemi {kugel} a prachem {puluer} a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je 1 provazec {Seel} a 9 prutů {Rutten} dlouhé a stejně tak široké.[^2]
+- typ: nadpis
+  uroven: 3
+  de: Volget das sechste Geschlecht
+  cs: Následuje šestý druh
+- typ: odstavec
+  de: |-
+    4 Grosse feur buchsen / Daraus man feur scheust / wigt eine an irem Ror 25 C. scheust 50 lb stein oder feur kugel / wirdt das Ror auf einem besundern wagen gefurt / vnd ziehen fur einem Ror 8 pferdt / das gefes mus auch einen besundern wagen haben / darvor ziehen 4 pferdt / thut vor dem Ror vnd gefes 12 pferdt /
+  cs: |-
+    4 velké ohnivé moždíře {feur buchsen},[^3] z nichž se střílí oheň. Hlaveň {Ror} každého z nich váží 25 centů a střílí 50 liber kamene nebo ohnivou kouli {feur kugel}. Hlaveň se veze na zvláštním voze a táhne ji 8 koní; lafeta {gefes} musí mít také zvláštní vůz, který táhnou 4 koně. Na hlaveň a lafetu to činí 12 koní.
+- typ: odstavec
+  de: |-
+    Beschehen aus einem stuck des tags 20 schus / 8 tag zuschiessen thut 160 kugel / zu solchen kugeln mus man haben 5 wagen / auff einen wagen 32 kugel / wegen 16 C.
+  cs: |-
+    Vystřelí-li se z jednoho děla denně 20 ran a střílí-li se 8 dní, činí to 160 koulí. Na takové koule je třeba mít 5 vozů, na jeden vůz 32 koule, které váží 16 centů.[^4]
+- typ: odstavec
+  de: |-
+    Nun mus man auch 5 wagen zum puluer haben / thut zu puluer vnd kugel 10 wagen / ziehen vor einem wagen 4 pferdt thun die 10 wagen 40 pferdt / thut zu einem stuck mit sampt ror vnd gefes / kugel vnd puluer wagen zufuren 52 pferdt / vnd man gibt auf ein pferd des tags ein ort / vnd stet niemant fur schaden / thut auf die pferdt / zu einem stuck den monat 390 gulden / gehoret almal auf 8 pferdt 3 knecht / thut zu den pferden zu einem stuck 20 knecht / einem des tags ein ort / thut den monat 150 gulden /
+  cs: |-
+    Nyní je třeba mít také 5 vozů na prach; to činí na prach a koule 10 vozů. Před každý vůz se zapřahají 4 koně, takže 10 vozů potřebuje 40 koní. K dopravě jednoho děla i s hlavní a lafetou a s vozy s koulemi a prachem to činí 52 koní. Na koně se dává denně jeden ort a nikdo neručí za škodu; to činí na koně jednoho děla za měsíc 390 zlatých. Na každých 8 koní patří vždy 3 pacholci; to činí ke koním jednoho děla 20 pacholků, každému denně jeden ort, za měsíc 150 zlatých.[^5]
+poznamky:
+- n: 1
+  text: |-
+    Součet souhlasí: 694 koní × 7½ zl. = 5205 zl.; 694 : 8 × 3 = 260,25, tedy 260 pacholků × 7½ = 1950 zl.; 20 puškařů × 12 = 240 zl.; 20 pomocníků × 7½ = 150 zl.; celkem 7545 zl.
+- n: 2
+  text: |-
+    Nesoulad předlohy: deset děl po 25 čtverečních prutech (strana 5 prutů) zabírá 250 čtverečních prutů, tj. čtverec o straně asi 16 prutů (1 provazec a 6 prutů); předloha uvádí 1 provazec a 9 prutů (= 19 prutů). Číslice 9 je ve skenu zřetelná. Na rozdíl od ostatních souhrnů tu chybí „an einer seitten“.
+- n: 3
+  text: |-
+    Číslo 4 na levém okraji udává počet kusů tohoto druhu. Velké ohnivé moždíře vrhaly ohnivé koule (zápalné střely) i kameny; jsou šestým z osmi druhů „bořičů hradeb“.
+- n: 4
+  text: |-
+    Výpočet souhlasí: 20 ran × 8 dní = 160 koulí; 5 vozů × 32 = 160; 32 koulí po 50 librách = 1600 liber = 16 centů.
+- n: 5
+  text: |-
+    Přepočet souhlasí: 12 + 40 = 52 koní × 7½ zl. = 390 zl.; 52 : 8 × 3 = 19,5, tedy 20 pacholků × 7½ = 150 zl.

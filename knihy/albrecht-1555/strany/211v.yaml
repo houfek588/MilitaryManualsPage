@@ -1,0 +1,97 @@
+id: 211v
+list: '211'
+strana: verso
+sken: 411
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Jn der mitten aber zwischen allen hauffen / vnd der figur der gantzen feldtschlacht / stet der keyser mit eigner person / der das haupt / des gantzen gewalts ist / Vnd ist derselbig hauffen allein von fues volck / auff der rechten seitten / hat er die spachos / oder wie sie es nennen / spacholanos / die gar Rittermessige leuth sindt / von der lincken seiten gleichmessig /
+  cs: |-
+    Uprostřed mezi všemi houfy {hauffen} a [uprostřed] obrazce celé polní bitvy však stojí císař[^1] osobně, který je hlavou celé moci. Tento houf je jen z pěšího lidu; na pravé straně má spahie neboli, jak tomu říkají, spahioglany, kteří jsou lidé zcela rytířského stavu, a na levé straně stejně tak.[^2]
+- typ: odstavec
+  de: |-
+    Zu ruck aber im Rücken sein hoffgesindt / von Reuttern / vnd hat darnach den nachzug mit 24000 pferdt / welche auch von zweien waschen geregirt werden / vnd hat ein ieder 12000 man /
+  cs: |-
+    Vzadu v týlu je však jeho dvorská čeleď z jezdců {Reuttern} a za ní má zadní voj {nachzug} o 24000 koních {pferdt}, kterému také velí dva pašové; každý má 12000 mužů.[^3]
+- typ: odstavec
+  de: |-
+    Zwischen dem nachzug vnd dem gantzen hauffen / wirt der hauffen geziret vnd befestigt mit den Camelen / vnsern pferden die solcher vngeheuer nicht gewohnet zu einem erschrecken /
+  cs: |-
+    Mezi zadním vojem a celým houfem je houf ozdoben a opevněn velbloudy, k postrachu našich koní, kteří na taková monstra nejsou zvyklí.
+- typ: odstavec
+  de: |-
+    Vor dem gewaltigen hauffen aber ziehen zwischen den beden hörnern die achanzi / der leichten pferdt rüstung / welche einen eylenden angrif thun / vnd sich baldt zu rück / wie in einer flucht geben / welche 100000 starck sein / Dise greiffen an / vnd füren vns Cristen mit Jrer flucht auff das gantze here vnd geschütz / vnd theilen sich auf die seitten /
+  cs: |-
+    Před hlavním houfem {gewaltigen hauffen} však mezi oběma rohy táhnou akindžiové,[^4] lehce vyzbrojená jízda {leichten pferdt}, kteří provedou rychlý útok a hned se zase dají zpět jakoby na útěk; je jich 100000. Ti zaútočí a svým útěkem nás křesťany přivedou na celé vojsko a děla {geschütz} a rozdělí se do stran.
+- typ: odstavec
+  de: |-
+    Die ordnung aber / vnd fürer aller hauffen vnd zuges oder heres / wie es die lateiner nennen phalangem /
+  cs: |-
+    Šik {ordnung} a vůdcové všech houfů a tažení {zuges} neboli vojska, kterému Latiníci říkají falanga:
+- typ: odstavec
+  de: |-
+    Seindt 12 einlitzige theil / zu latein simplares partes oder hauffen / das ist 6 duplares ins haupt / das ist in fronte – 4 füren – 4 vsiri wasche / Jn rucken – 4 /
+  cs: |-
+    Je to 12 jednoduchých částí, latinsky simplares partes neboli houfy, to jest 6 dvojitých;[^5] v čele, to jest in fronte – 4, vedou je 4 vezírští pašové;[^6] v týlu – 4.
+- typ: odstavec
+  de: |-
+    Auff der rechten seitten / vnd auff der lincken seitten – 2 in einem ieden /
+  cs: Na pravé straně a na levé straně – na každé 2.[^7]
+- typ: odstavec
+  de: Die drey hauffen füren die aus den fürnembsten waschen /
+  cs: Tyto tři houfy vedou ti z nejpřednějších pašů.[^8]
+- typ: seznam
+  de:
+  - |-
+    Der legionar oder phalangitte sein auff der rechten seitten des horns des gewaltigen hauffens 5000
+  - Auff der lincken seitten oder horn 5000
+  - Auff dem Rücken 60000
+  cs:
+  - Legionářů neboli falangitů je na pravé straně rohu hlavního houfu 5000
+  - na levé straně neboli rohu {horn} 5000
+  - v týlu 60000[^9]
+- typ: odstavec
+  de: |-
+    Wollen wir nun vberschlagen ein Simplar / auff das man so leichter zu vberschlagen /
+  cs: |-
+    Spočítejme nyní jeden simplar [jednoduchou část], aby se [celek] snáze spočítal.
+- typ: odstavec
+  de: So hat im Simplar ein ieder hauff einen obersten waschen /
+  cs: V simplaru má každý houf jednoho nejvyššího pašu.
+- typ: tabulka
+  de:
+  - - Cohortes milenarias
+    - 4 füren
+    - 4 Sanziachi
+  cs:
+  - - kohorty po tisíci
+    - 4 vůdcové
+    - 4 sandžakbegové
+poznamky:
+- n: 1
+  text: Turecký císař, tj. osmanský sultán.
+- n: 2
+  text: |-
+    „spachos“ – sipáhíové (spahiové), turecká jízda; „spacholanos“ – sipahioğlanları, jízdní garda sultánova dvora. Rukopis však současně uvádí, že tento houf je „allein von fues volck“ (jen z pěchoty) a spahie staví po jeho stranách.
+- n: 3
+  text: 2 × 12000 = 24000 ✓.
+- n: 4
+  text: |-
+    „achanzi“ – akindžiové (tur. akıncı), lehká nepravidelná jízda určená k nájezdům.
+- n: 5
+  text: |-
+    12 jednoduchých částí = 6 dvojitých (6 × 2 = 12 ✓). Rozmístění: vpředu 4 + vzadu 4 + vpravo 2 + vlevo 2 = 12 ✓ (srov. dvanáct houfů hlavního houfu na [[211r|fol. 211 r]]).
+- n: 6
+  text: |-
+    „vsiri wasche“ – vezírští pašové (tur. vezir), srov. „vsirowaschan“ na [[211r|fol. 211 r]].
+- n: 7
+  text: |-
+    V rukopisu stojí „Auff der rechten seitten“ a „vnd auff der lincken seitten“ na dvou řádcích spojených svorkou s údajem „2 in einem ieden“.
+- n: 8
+  text: |-
+    „Die drey hauffen“ – čtení pravděpodobné; které tři houfy se myslí, text neupřesňuje.
+- n: 9
+  text: |-
+    Součet legionářů: 5000 + 5000 + 60000 = 70000 (rukopis součet neuvádí).

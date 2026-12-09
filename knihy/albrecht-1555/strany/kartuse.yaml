@@ -1,0 +1,32 @@
+id: kartuse
+list: '[1] r'
+strana: recto
+sken: 7
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: verse
+  de:
+  - ME BELLI VOLVCREM VIRTVS GENEROSA CREAVIT,
+  - LÆTA QVOD INTREPIDOS HORTOR AD ARMA DVCES.
+  cs:
+  - Mne, ptáka války, zrodila šlechetná zmužilost,[^1]
+  - ráda, že nebojácné vůdce burcuji do zbraně.
+- typ: verse
+  de:
+  - HINC OPERI FAVEO TIBI REX AVGVSTE DICATO,
+  - ILLVD, SI QVANDO SVMPSERIS ARMA, COLE.
+  cs:
+  - Proto přeji tomuto dílu, jež je věnováno tobě, králi Auguste;
+  - a chopíš-li se kdy zbraní, věnuj se mu.[^2]
+- typ: obrazek
+  soubor: sken-0007.jpg
+  popis: |-
+    Kolorovaná perokresba věnovací kartuše na celou stranu. Uprostřed je architektonický rám v renesančním a manýristickém slohu (růžově, fialově a okrově lavírovaný), v jehož obloukem zakončeném poli stojí latinský nápis kapitálou ve dvou dvojverších (viz výše). Rám nese nahoře přilbu s chocholem pštrosích per, pod ní dva putti a mezi nimi lví maska, nad obloukem nápisového pole další lví maska v mušli; po stranách sedí dva vousatí satyrové s kozíma nohama a v přilbách, pod nimi dva putti s mečem a štítem. Na bočních pilířích jsou lví masky a v medailonech ptáci, nahoře po stranách vázy s palmovými ratolestmi, na nichž sedí exotičtí ptáci. Po obou okrajích visí na stužkách trofeje a zbraně: přilby, štíty, halapartny a sekery, buben a trubky, toulec se šípy a luk, hořící pochodně, antikizující svalové kyrysy (levý s lví hlavou) a ostnatý palcát. Dole uprostřed je v kartuši s ženskou maskou polský erb – v červeném štítě korunovaná bílá orlice se zlatým monogramem SA (Sigismundus Augustus) na prsou. V horním okraji je pozdější knihovní signatura „ms. boruss. Fol. 441“.
+poznamky:
+- n: 1
+  text: |-
+    Latinské elegické dvojverší (hexametr a pentametr), v rukopisu kapitálou s V místo U a s ligaturou Æ, rozepsané do čtyř řádků na sloku (SVMP-|SERIS rozděleno); v edici po verších. Mluví „pták války“ – bílá orlice polského erbu vyobrazená pod nápisem. „Laeta“ je nominativ a gramaticky patří k „virtus“ (zmužilost se raduje, že orlice burcuje vůdce); lze to číst i volněji jako radost orlice samé.
+- n: 2
+  text: |-
+    Rex Auguste – polský král Zikmund II. August (1520–1572, vládl 1548–1572), jemuž vévoda Albrecht Pruský rukopis věnoval.

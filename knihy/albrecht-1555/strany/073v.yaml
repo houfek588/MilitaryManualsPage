@@ -1,0 +1,55 @@
+id: 073v
+list: '73'
+strana: verso
+sken: 192
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - Zweintzig lest erbsen /
+  - Zehen lest grutz
+  - Treug fleisch vnd treug fisch / souil als man der bekumen mag /
+  - |-
+    Auch gesaltzen fisch / ist alles gut an den orten da man nichts bekumen mag /
+  cs:
+  - Dvacet lastů[^1] hrachu
+  - Deset lastů krup
+  - Sušené maso a sušené ryby, kolik se jich dá sehnat
+  - Také solené ryby; to vše se hodí v místech, kde se nedá nic sehnat
+- typ: odstavec
+  de: Der Futtermarschalch soll ein gute Suma lest habern lassen nachfuren /
+  cs: Pícní maršálek {Futtermarschalch} má dát vézt za vojskem pořádné množství lastů ovsa.
+- typ: odstavec
+  de: |-
+    Der schenck soll auff wenigst ein hundert fuder wein lassen nachfuren / Auch tausent fass bier / von solchem getrenck mag man zu zeiten dem volck ein trunck geben / zu ergetzung irer mudigkeit / doch solch vitali vnd getrenck einem iedem vmb sein gelt / auch das der kriegsherr ein zimlichen gewin daran hab / damit man furleuth die solch vitali vnd getrenck furen / dauon entrichten kan /
+  cs: |-
+    Šenk má dát vézt za vojskem nejméně sto fudrů {fuder} vína a také tisíc sudů piva. Z takového nápoje lze lidu občas dát napít pro osvěžení po únavě. Takové potraviny[^2] a nápoje však [se mají dávat] každému za jeho peníze, a to tak, aby na nich válečný pán {kriegsherr} měl přiměřený zisk, z něhož by mohl zaplatit vozky {furleuth}, kteří takové potraviny a nápoje vezou.
+- typ: odstavec
+  de: |-
+    Der Backmeister soll mit sich furen lassen ein gute antzal mel / im vorrat / zu backen / ist besser dan das korn / so bedarff man der molen nicht im feldt /
+  cs: |-
+    Pekařský mistr má dát s sebou vézt pořádné množství mouky do zásoby k pečení; to je lepší než obilí, protože pak není v poli třeba mlýna.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Volget wie reutter vnd knecht in der zugordnung ordentlich ziehen sollen /
+  cs: |-
+    Následuje, jak mají jezdci {reutter} a knechti {knecht} řádně táhnout v pochodovém šiku {zugordnung}
+- typ: odstavec
+  de: |-
+    Erstlich ein vortraben mit vierhundert pferden / dauon das vorderste vordraben soll geordenet werden funfftzig pferdt / darnach von denselbigen vbrigen pferden vff izlicher seitten dreissig pferdt in das nebendraben / sich allenthalben wol vmb zusehen / vnd der feinde warzunemen / damit sie keinen hauffen in dem zug etwan vbereilen / die ander vbrigen pferdt ordene in einen geuierten hauffen / vnd das fenlein in die mitte /
+  cs: |-
+    Nejprve předvoj {vortraben} se čtyřmi sty koňmi {pferden}. Z nich se má do nejpřednějšího předvoje určit padesát koní, potom ze zbývajících koní na každou stranu třicet koní do postranní hlídky,[^3] aby se všude dobře rozhlíželi a dávali pozor na nepřítele, aby snad nepřepadl některý houf {hauffen} na pochodu. Ostatní koně seřaď do čtverhranného houfu a korouhev doprostřed.[^4]
+poznamky:
+- n: 1
+  text: |-
+    Last – velká dutá míra; podle [[082v|fol. 82 v]] činí jeden last 60 korců.
+- n: 2
+  text: vitali (vitalie) – potraviny, zásoby jídla (z lat. victualia).
+- n: 3
+  text: nebendraben – postranní hlídka, jezdci, kteří kryjí boky pochodu.
+- n: 4
+  text: |-
+    Rozdělení 400 koní: 50 v čele, 2 × 30 po stranách, zbylých 290 ve čtverhranném houfu kolem korouhve (rukopis zde píše „fenlein“).

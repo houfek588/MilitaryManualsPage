@@ -1,0 +1,52 @@
+id: 063r
+list: '63'
+strana: recto
+sken: 171
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Volget ire besoldung /
+  cs: Následuje jejich žold {besoldung}
+- typ: odstavec
+  de: |-
+    Es wirt gemeiniglich einem ietzlichen Heuptman vber ein fendlein knecht des monats 40 gulden gegeben / auch ein einfachen soldt auff sein Jungen / Auch zwen vbersoldt auff seine beyde trabanten / die soll er aus den gemeinen knechten nemen / Die andern zwen söldt werden in gegeben vnther dem fendlein /
+  cs: |-
+    Každému hejtmanovi {Heuptman} nad jedním praporcem {fendlein} knechtů se obvykle dává měsíčně 40 zlatých {gulden}, také jeden prostý žold {soldt} na jeho pachole {Jungen} a dva přeplatky {vbersoldt} na jeho oba drabanty {trabanten}; ty si má vzít z obyčejných knechtů. Ostatní dva žoldy jim dávají u praporce.
+- typ: seznam
+  de:
+  - Seinem schreiber 2 söldt / thun 8 gulden /
+  - |-
+    Im wirt auch gemeiniglich gehalten ein Leutenampt / welchem sollen gegeben werden 4 söldt / thut 16 gulden /
+  - |-
+    Im wirt auch gemeinlich gehalten ein kaplan / dem gibt man zwen soldt / thut 8 gulden /
+  - |-
+    Im wirt auch gehalten ein Balbierer vnd wundtartzt / dem gibt man 2 soldt thun 8 gulden /
+  - Seinem spiel 4 soldt thun 16 gulden
+  cs:
+  - Jeho písaři {schreiber} 2 žoldy, to činí 8 zlatých.
+  - |-
+    Obvykle se mu drží také poručík {Leutenampt}, kterému se mají dávat 4 žoldy, to činí 16 zlatých.
+  - |-
+    Obvykle se mu drží také kaplan, kterému se dávají dva žoldy, to činí 8 zlatých.
+  - |-
+    Drží se mu také lazebník a ranhojič {Balbierer}, kterému se dávají 2 žoldy, to činí 8 zlatých.
+  - Jeho hudbě {spiel} 4 žoldy, to činí 16 zlatých.
+- typ: odstavec
+  de: |-
+    Es ist auch einem ietzlichen kriegsherren wol zurathen / das er einem gemeinen Heuptman / ein soldt oder zwen des monats mer gebe / damit alle obgemelte finantzen abgeschnitten werden / Es ist auch einem ietzlichen ehrliebenden Heuptman wol zuthun / Den solches mag er mit ehren haben / do man sich des andern nicht rumen darf /
+  cs: |-
+    Každému válečnému pánovi {kriegsherren} se také dobře radí, aby obyčejnému hejtmanovi dával měsíčně o jeden nebo dva žoldy více, a tak se zamezilo všem výše zmíněným fintám {finantzen}.[^1] Pro každého čestného hejtmana je to také dobré, neboť tohle může mít se ctí, kdežto tím druhým se nikdo chlubit nesmí.
+- typ: odstavec
+  de: |-
+    Thut die Suma einem heuptman vber ein fendlein / sampt seinen beyhabenden personen in der besoldung einen monat 108 gulden /
+  cs: |-
+    Úhrnem to činí na jednoho hejtmana nad praporcem i s osobami, které má u sebe, na žoldu za jeden měsíc 108 zlatých.[^2]
+poznamky:
+- n: 1
+  text: |-
+    finantzen – podvody, lsti při počítání žoldu (zmíněné v článcích na [[062v|fol. 62 v]]: udávání více žoldů a knechtů, než je skutečně ve službě).
+- n: 2
+  text: |-
+    Přepočet: hejtman 40; pachole 4; přeplatky 2 drabantů 8; písař 8; poručík 16; kaplan 8; lazebník a ranhojič 8; hudba 16 – celkem 108 zl. ✓ (1 žold = 4 zl.). Těchto 108 zl. je obsaženo v 560 zl. přeplatků praporce na [[064r|fol. 64 r]], v celkové částce 2468 zl. však autor připočítává ještě jednou (viz [[063v|fol. 63 v]], pozn. 5). Řádek „Thut die Suma …“ je v rukopisu psán větší frakturou.

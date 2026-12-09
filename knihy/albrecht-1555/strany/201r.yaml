@@ -1,0 +1,28 @@
+id: 201r
+list: '201'
+strana: recto
+sken: 393
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Bericht vnd gebrauch der tafel zu der wagenburgk
+  cs: Výklad a užití tabulky k vozové hradbě
+- typ: odstavec
+  de: |-
+    Volgende tafel gehort zu der wagenburgk zu schliessen / vnd wirt in wunderbarlicher eyl / Ja im ersten ansehen also baldt gesehen (die der tafel ein vorstandt haben) was für einen vierkantigen platz einer beschliessen wil / der platz sey gros oder klein / so findet er zu einem izlichen platz sein anzal wagen zu einem einfachen beschlus / darnach auch zu dem doppelden beschlus / Darnach auch zu dem dreifachen beschlus / Letzlich die Summa aller wagen eines izlichen platz vnd dreifachen beschlusses / Vnd soll volgende tafel diser gestalt verstanden vnd gelernet werden
+  cs: |-
+    Následující tabulka slouží k uzavírání vozové hradby {wagenburgk}. Kdo tabulce rozumí, uvidí s podivuhodnou rychlostí, ba hned na první pohled: ať chce uzavřít jakékoli čtyřhranné prostranství, velké nebo malé, najde ke každému prostranství jeho počet vozů pro jednoduchý uzávěr,[^1] potom také pro dvojitý uzávěr, potom i pro trojitý uzávěr a nakonec součet všech vozů každého prostranství a trojitého uzávěru. Následující tabulku je třeba chápat a naučit se takto.
+- typ: odstavec
+  de: |-
+    Es seint erstmals siben rote linien vntersich gezogen / welche beschliessen 6 Columnen / vber der ersten Columnn bey der lincken handt stet oben geschriben / leng des platz an einer seitten / vber der andern Columnn steht geschriben / gros des platz in die vierung / vber der dritten Columnen steht geschriben wagen des einfachen beschlusses / vber der vierten stet geschriben / wagen des doppelten beschlusses / vber der fünften Columnn stet geschriben wagen des dreifachen beschlusses / vber der sechsten Columnn stet geschriben Gantz Suma aller wagen aller drey beschlus / Also hat man die sechs Columnen vntersich zwischen den siben Roten linien / Vnd volgen nun die schwartzen zwerchlinien / welche anfahen bey der ersten Roten linien bey der lincken handt / vnd werden gezogen durch alle rote linien gegen der rechten handt / also volget von anfang vnd lini zu lini bis zu ende der tafel / Vnd so die tafel vnten an der einen seitten aufhört / So hebet sie sich an der andern seitten oben wider an / bis zu gnugsamer erstreckung ires gebrauchs / da wirt gesetzt / ende der Tafel
+  cs: |-
+    Nejprve je shora dolů nataženo sedm červených čar, které uzavírají 6 sloupců. Nad prvním sloupcem po levé ruce je nahoře napsáno „délka prostranství na jedné straně“, nad druhým sloupcem je napsáno „velikost prostranství ve čtverci“, nad třetím sloupcem „vozy jednoduchého uzávěru“, nad čtvrtým „vozy dvojitého uzávěru“, nad pátým sloupcem „vozy trojitého uzávěru“ a nad šestým sloupcem „celkový součet všech vozů všech tří uzávěrů“. Tak máme šest sloupců shora dolů mezi sedmi červenými čarami. Dále následují černé příčné čáry, které začínají u první červené čáry po levé ruce a vedou se přes všechny červené čáry k pravé ruce; tak to jde od začátku čára za čarou až do konce tabulky. A když tabulka na jedné straně dole skončí, začíná na druhé straně nahoře znovu, dokud nepokryje vše, co je k jejímu užití třeba; tam je napsáno „konec tabulky“.[^2]
+poznamky:
+- n: 1
+  text: |-
+    beschlus – uzávěr, jeden uzavřený okruh vozů; dvojitý a trojitý uzávěr = dva nebo tři okruhy (viz [[193r|fol. 193 r]]).
+- n: 2
+  text: |-
+    Tabulka je na [[202r|fol. 202 r]] a [[202v|202 v]], výklad jejího užití na [[201v|fol. 201 v]]. Záhlaví sloupců v tabulce se od zde uvedeného znění mírně liší („Gros des gantzen gevierten platz“).

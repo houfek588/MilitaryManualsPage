@@ -1,0 +1,51 @@
+id: 009v
+list: '9'
+strana: verso
+sken: 64
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vil schwebel ring hab / die man zu nachtliechtern / braucht / die zeit so man vorligt / oder lerman wirt / von schwebel / bech / vnd hartz gemacht / vnd von alten zerfesten seilern / oder alten thuchern oder hadern / welche man auf dem hof im Regen / schne / vnd andern vngewittern brauchen mag in den schwebenden feur pfannen / zugesehen /
+  cs: |-
+    měl mnoho sirných věnců[^1], jichž se užívá jako nočních světel v době, kdy [nepřítel] leží před hradem nebo kdy nastane poplach {lerman}. Jsou vyrobeny ze síry {schwebel}, smoly a pryskyřice a ze starých roztřepených provazů nebo starých suken či hadrů a lze jich užívat na nádvoří za deště, sněhu a jiného nečasu v zavěšených ohňových pánvích, aby bylo vidět.
+- typ: odstavec
+  de: |-
+    Es wil auch in einer ieden besatzung / ein notturfft vnslit haben / daraus man liechter macht / wo man das nit het / brecht ein grossen mangel / dartzu gehort ein feslein mit ol / das man in einer lampen brent bey der nacht / an einem gemeinen orth vnd platz / da iederman licht bey holen kan /
+  cs: |-
+    V každé posádce {besatzung} je také třeba mít potřebnou zásobu loje, z něhož se dělají svíčky; kdyby ho nebylo, způsobilo by to velký nedostatek. K tomu patří soudek oleje, který se v noci pálí v lampě na nějakém společném místě, kde si každý může vzít světlo.
+- typ: odstavec
+  de: |-
+    Es soll auch der zeugwart / etwan vil lattern haben im zeughauss / die glesern sindt / auff die wehr / das man bey der nacht die hacken / vnd ander geschutz laden kundt / Glesern sindt sie fast gut / man gesicht hinden vnd fornen dabey /
+  cs: |-
+    Také zbrojní správce {zeugwart} má mít ve zbrojnici {zeughauss} hodně skleněných luceren na obranná stanoviště, aby se v noci mohly nabíjet hákovnice {hacken} a jiná děla. Skleněné jsou velmi dobré, je při nich vidět dozadu i dopředu.
+- typ: odstavec
+  de: |-
+    Man mus hangendt lattern haben im zeughauss die glesern sindt / in die gemach do der handel vnd wandel am grosten ist / vnd sonderlich an den stiegen vnd windelstein / sonst gilts vil fallens / vnd leufft einer dem andern in die wehr /
+  cs: |-
+    Ve zbrojnici je třeba mít závěsné skleněné lucerny [a také] v místnostech, kde je největší ruch a chůze, a zvláště na schodech a točitých schodištích; jinak se tam mnoho padá a jeden naráží druhému do zbraně.
+- typ: odstavec
+  de: |-
+    Dem zeugwart sollen alle buchssen / gross vnd klein / kugeln / pulver / auch alle munition vnd zugehorung der arclarey / von stuck zu stuck / kleins vnd gross / inventieret vnd verzeichnet sein / was er aus dem buchssenhauss gibt / wem / vnd zu welcher zeit / das alles soll er ordentlich mit vleis beschreiben / vnd zu geburlichen zeiten / den herren darumb rechnung thun / laut seines inuentary / den nit wenig dem herren an seinem zeughauss gelegen ist / Es soll auch der zeugwart / so er einicherley mangels an der munition hette / dasselbige dem kriegs Rath nicht verhalten / sich ferner darnach haben zurichten /
+  cs: |-
+    Zbrojnímu správci mají být všechna děla {buchssen}, velká i malá, koule {kugeln}, prach {pulver} a také veškerá munice {munition} a příslušenství dělostřelectva {arclarey}, kus po kuse, malé i velké, sepsána do inventáře a zapsána. Co ze zbrojnice[^2] vydá, komu a kdy, to všechno má řádně a pečlivě zapisovat a v náležitých časech z toho pánům skládat účet podle svého inventáře; neboť pánovi nemálo záleží na jeho zbrojnici. Také má zbrojní správce, kdyby měl jakýkoli nedostatek munice, nezamlčet to válečné radě, aby se podle toho mohla dále zařídit.
+- typ: odstavec
+  de: |-
+    Er soll auch gut acht haben / das er alle mal von bley ein tapfern vorrath habe
+  cs: Má také dobře dbát, aby měl vždy pořádnou zásobu olova.
+- typ: odstavec
+  de: |-
+    Man soll auch zu letzt so ein schloss zum sturm geschossen wirdt / mit dem vbrigen volck an ein gelegenen platz vnd walstadt in guter ordnung stehen / vor inen als stein / vnd Camer buchssen / mit strew vnd hagel geladen / so bald man eindringt im sturm / soll man den ersten theil abgehen lassen / geschehe das nicht ablassens wer / so soll man den andern theil auch / desgleichen den dritten abgehen lassen /
+  cs: |-
+    Nakonec, když je hrad {schloss} rozstřílen k útoku, má se se zbylým lidem stát v dobrém šiku {ordnung} na vhodném místě a bojišti a před sebou mít kamenná děla a komorová děla[^3] nabitá sekaným olovem a kartáčem {hagel}. Jakmile [nepřítel] při útoku vnikne dovnitř, má se nechat vypálit první díl; kdyby to [nepřítele] nezastavilo, má se nechat vypálit i druhý díl a rovněž třetí.
+poznamky:
+- n: 1
+  text: |-
+    schwebel ring – věnce či obruče ovinuté provazy a hadry napuštěnými sírou, smolou a pryskyřicí (srov. obruče na [[010r|fol. 10 r]]); zde slouží k nočnímu osvětlení v zavěšených pánvích.
+- n: 2
+  text: buchssenhauss – dělová zbrojnice, totéž co zeughauss v téže větě.
+- n: 3
+  text: |-
+    stein vnd Camer buchssen – kamenná děla (střílející kamennými koulemi) a komorová děla (nabíjená zezadu výměnnými komorami); strew vnd hagel = sekané olovo, kamínky a železné střepy, tj. kartáčová náplň.

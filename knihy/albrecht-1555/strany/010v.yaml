@@ -1,0 +1,38 @@
+id: 010v
+list: '10'
+strana: verso
+sken: 66
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    so die noth voraugen / auff verbesserung der kriegs verstendigen / vnd gelegenheit der sach / auch mus man sich richten / dem gegenwurff nach / der feindt kumpt zu zeiten in der gestalt / das hirinnen nit begriffen werden mag /
+  cs: |-
+    když je nouze na očích, s výhradou zlepšení od znalců válečnictví {kriegs verstendigen} a podle okolností věci. Také se je třeba řídit podle protitahů nepřítele[^1]; nepřítel totiž přichází někdy v takové podobě, kterou zde nelze postihnout.
+- typ: odstavec
+  de: |-
+    Es seindt auch noch vilerley sachen / die der noth zu der wehr dinstlich seindt / an sturmen / das sich hirinnen nit alles melden lest / oder in die feder zu bringen ist /
+  cs: |-
+    Je také ještě mnoho dalších věcí, které jsou v nouzi užitečné k obraně při útocích {sturmen}, takže se zde nedá všechno uvést ani zachytit perem.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Wo man aus getrangter noth auff geben must / wie das mit ehren geschehen mög oder nit /
+  cs: |-
+    Když se musí [místo] vzdát z tísnivé nouze, jak se to může stát se ctí, nebo ne
+- typ: odstavec
+  de: |-
+    Wenn es sich begebe in der noth vnd handlung / das der Herr / oder Stadthalter befundt mangel / an profiandt / an pulver / kugel / oder anderer wehr / an gelt / oder rettung / oder mangel an leuthen / das der schelm oder pestilenz vnter sie keme / als offt beschicht / vnd befunde das haus vnmuglich zuerhalten / So mag man aus noth ein thugent machen / vnd mit einhelligem Rath oder wissen der ganzen besatzung / einen gemeinen abzugk zuthun / es geschehe bey tag oder nacht / aber aller best bey der nacht / so man vorligt / da wirt gefenckmis vnd vil vnrath erspart / wo man heimlich auskomen mag /
+  cs: |-
+    Kdyby se v nouzi a v boji přihodilo, že pán nebo místodržící {Stadthalter} shledá nedostatek proviantu {profiandt}, prachu {pulver}, koulí {kugel} nebo jiné zbraně, peněz nebo pomoci zvenčí, anebo nedostatek lidí, protože mezi ně přišel mor nebo jiná nákaza[^2], jak se často stává, a shledal by, že dům[^3] nelze udržet, pak lze z nouze udělat ctnost a se svornou radou nebo s vědomím celé posádky {besatzung} společně odtáhnout, ať se to stane ve dne nebo v noci – ale nejlépe v noci, je-li [místo] obleženo. Tak se ušetří zajetí a mnoho škody, jestliže se lze dostat ven tajně.
+poznamky:
+- n: 1
+  text: |-
+    dem gegenwurff nach – doslova „podle protivrhu“, tj. podle toho, co proti obráncům podnikne nepřítel.
+- n: 2
+  text: |-
+    schelm oder pestilenz – Schelm je v raně nové horní němčině nakažlivá nemoc, mor (zejména dobytčí), pestilenz morová rána; obě slova tu stojí jako dvojice synonym.
+- n: 3
+  text: haus – opevněné sídlo, hrad (srov. Schloss).

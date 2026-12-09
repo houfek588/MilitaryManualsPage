@@ -1,0 +1,43 @@
+id: 180r
+list: '180'
+strana: recto
+sken: 361
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sig / nirgent anderst mit zuwegen bracht / den durch gute ordnung / vnd vielfeltige verenderung derselben / auch sunst auff allerley gelegenheit / als zeit / bletz / wasser / windt / sturm / staub / gebirg / weldt oder strauch in sunderheit gross achtung gehabt / deren haben sye keins veracht / es sey als gering es immer sein mag / darmit haben sy schlachten gewunnen da sie kaum einen man an zehen haben gehabt / Wie Jre histori allenthalben gnugsam bezeugen /
+  cs: |-
+    vítězství ničím jiným než dobrým šikem {ordnung} a jeho rozmanitou změnou; také jinak brali zvláštní ohled na všelijaké okolnosti, jako je čas, místa, voda, vítr, bouře, prach, hory, lesy nebo křoví. Žádnou z nich nepodceňovali, ať byla sebenepatrnější; tím vyhrávali bitvy, i když sotva měli jednoho muže proti deseti, jak jejich dějiny všude dostatečně dosvědčují.
+- typ: odstavec
+  de: |-
+    Jch wil noch ein klein exempel vmb merers verstandts vnd vielfeltiger nutzbarkeit willen hierbey setzen / vber vorgemelte drey figuren Nemlich die ander vnd drit auch die viert / Dieweil sie in iren gebreuchen so mancherley guter forthel haben / Das sie auch kaum all zu irem gebrauch betracht mögen werden / in ab brechung vnd irmachung der feindt mit geschütz vnd anderm / Zum theil aber kurtz bey den figuren gemeldet /
+  cs: |-
+    Kvůli lepšímu porozumění a rozmanité užitečnosti chci sem ještě připojit malý příklad k výše uvedeným třem obrazcům, totiž ke druhému, třetímu a také čtvrtému. Při užití mají totiž tolik rozličných dobrých výhod, že je sotva lze všechny domyslet – jak nepříteli škodit a jak ho mást děly {geschütz} i jinak;[^1] zčásti to však bylo stručně řečeno u obrazců.
+- typ: odstavec
+  de: |-
+    Sye werden auch angesehen als weren sie ser schwerlich zu ordnen vnd verordnen / es gehet aber ser leichtlich zu / das auch kaum ein ordnung vnder allen so gerecht / vnd gut zu endern ist /
+  cs: |-
+    Vypadají sice, jako by bylo velmi obtížné je seřadit a rozestavit, jde to však velmi snadno, takže sotva který šik mezi všemi lze tak správně a dobře měnit.
+- typ: odstavec
+  de: |-
+    Vnd geschicht also / es wirt von erst geordnet ein geuierter hauff / er sey gross oder klein / nach eins iedern gelegenheit / solchen hauffen wil ich inwendig / auff die helfft holl machen / Dem thue ich also / ich sprech ich hab 12000 knecht in meinem geuierten hauffen / so wil ich die 6000 in der mitten in irer rechten ordnung heraus furen / Also das der hauff auswendig in seiner gröss vnd vnuerruckt bleib / Dem thue ich also / ich gehe in die taffel der knecht / vnd besich wieuil knecht in ein glidt werden gestelt / auch wieuil glider hindereinander bey den 6000 knechten / als da finde ich 119 knecht in ein glidt / vnd findt 51 glider hindereinander / souil glider las ich in der mit / aus obgemeltem hauffen welcher 12000 starck ist / in guter ordnung forn heraus ziehen / so bleiben mir an ieder seitten 22 glidt sten / vnd hinden 21 glidt / so nim ich die eilff glidt von hinden / vnd las mit den andern hinfur rucken / vnd zu forderst mussen sie sten bleiben / so bleibt der erst hauff in seiner gros / vnd der ander auch in seiner ordnung / vnd hat der gros / inwendig einen raumen blatz / der gleich so gros ist / als der kleiner hauffen / vnd helt ieder hauff 6000 knecht in der suma vnd ist gantz gerecht / man mags auch an als gefar heraus lassen ziehen / allein befelchen wieuil man auff ieder seitten vnd hinden sten soll lassen .
+  cs: |-
+    A děje se to takto: nejprve se seřadí čtverhranný houf {hauff}, ať velký nebo malý, podle okolností každého. Takový houf chci udělat uvnitř z poloviny dutý. Udělám to takto: řekněme, že mám ve svém čtverhranném houfu 12000 knechtů {knecht}; z nich chci 6000 uprostřed v jejich správném šiku vyvést ven, takže houf zvenčí zůstane ve své velikosti a neporušen. Udělám to takto: nahlédnu do tabulky knechtů[^2] a podívám se, kolik knechtů se staví do jedné řady {glidt} a kolik řad za sebou u 6000 knechtů. Tu najdu 119 knechtů v jedné řadě a 51 řad za sebou. Tolik řad nechám uprostřed z výše zmíněného houfu, který je 12000 silný, v dobrém pořádku vytáhnout dopředu ven. Tak mi zůstane na každé straně stát 22 řad a vzadu 21 řad.[^3] Pak vezmu jedenáct řad zezadu a nechám je s ostatními postoupit dopředu, a úplně vpředu musí zůstat stát.[^4] Tak zůstane první houf ve své velikosti a druhý také ve svém šiku; velký houf má uvnitř volné prostranství, které je právě tak velké jako menší houf, a každý houf čítá v součtu 6000 knechtů, a je to zcela správné. Lze je také nechat vytáhnout ven zhruba, bez přesného počítání,[^5] jen se nařídí, kolik se má nechat stát na každé straně a vzadu.
+poznamky:
+- n: 1
+  text: |-
+    ab brechung vnd irmachung – škození (Abbruch) a mýlení, uvádění v omyl (Irremachung) nepřítele.
+- n: 2
+  text: |-
+    Tabulka pěchoty na [[071r|fol. 71 r]] – [[072v|72 v]]; řádek „6069 – 119 – 51“ (119 × 51 = 6069) je na [[071v|fol. 71 v]].
+- n: 3
+  text: |-
+    Přepočet podle tabulky: 12000 mužů odpovídá řádku 12096 = 168 v řadě × 72 řad. Po vytažení středního bloku 119 × 51 zůstane vzadu 72 − 51 = 21 řad (souhlasí), na bocích však (168 − 119) : 2 = 24½ muže, ne 22, jak píše rukopis (čtení „22“ je ve skenu zřetelné). Číslo 22 by odpovídalo šíři 163 mužů, tj. řádku 11410 = 163 × 70; snad autor šíři omylem vzal z něj. V dutém houfu zůstane 12096 − 6069 = 6027 mužů, tj. asi 6000. „glidt“ zde u boků znamená zástup (řadu do hloubky).
+- n: 4
+  text: |-
+    Z 21 zadních řad se tedy 11 přesune dopředu a uzavře čelo dutého houfu; vzadu zůstane 10 řad.
+- n: 5
+  text: an als gefar (ohne alle Gefährde) – zhruba, bez přesného odpočítávání.

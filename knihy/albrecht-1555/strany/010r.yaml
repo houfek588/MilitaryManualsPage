@@ -1,0 +1,60 @@
+id: 010r
+list: '10'
+strana: recto
+sken: 65
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    So sich die feindt vermessen zusturmen vber die gefutterten greben / so mag es doch nicht sein / sie heben den mit dem volck an die greben zufullen mit welholz / vnd so man solchs einwerfen oder ausfullen weren wil. So soll man vmb die greben Stacket machen so kan man auch daruber nit einwerffen /
+  cs: |-
+    Kdyby se nepřátelé odvážili útočit přes obezděné[^1] příkopy {greben}, nemohou uspět, leda by s lidmi začali příkopy zasypávat otýpkami[^2]. A chce-li se jim zabránit v jejich vhazování či zasypávání, má se kolem příkopů postavit kůlový plot {Stacket}; přes ten je pak také nevhodí.
+- typ: odstavec
+  de: |-
+    Wo es aber geschech / das man mit dem anlauff / wellholz oder anders einwurff / so soll man gefast sein / mit Reiffen gross vnd klein / wie man vngeuerlich vmb die bier / wein / oder andere vesser macht / die sollen mit stro / hauff / vnd allerley gestriffelten seilern / oder alten hadern vnd thuchern vmb wunden sein / die durch hartz / vnd bech gezogen / das da in einem grossen kessel zerlassen ist / darnach dieweil es noch warm / in zerstossen oder gemalen schwebel vmb gekert / so hengt sich der schwebel vnd hartz aneinander / darnach soll man das erkalten lassen / vnd in ein gewelb auf einen hauffen werffen / so mans anzundt / so prent das holz aus / vnd mussen die feindt durch das feur sturmen / oder mit schaden vnd schanden wider zu ruck weichen /
+  cs: |-
+    Kdyby se však stalo, že by [nepřítel] při útoku naházel otýpky nebo něco jiného, má se být připraven s obručemi velkými i malými, jaké se obvykle dělají na pivní, vinné nebo jiné sudy. Ty mají být ovinuty slámou, koudelí a všelijakými rozcuchanými[^3] provazy nebo starými hadry a cáry sukna, protaženy pryskyřicí a smůlou {bech} rozpuštěnou ve velkém kotli a potom, dokud jsou ještě teplé, obaleny v roztlučené nebo semleté síře {schwebel}; tak se síra s pryskyřicí spojí. Poté se mají nechat vychladnout a složit na hromadu do klenby[^4]. Když se [obruče] zapálí [a vhodí na otýpky], dřevo vyhoří a nepřátelé musejí útočit skrz oheň, nebo se se škodou a hanbou zase stáhnout.
+- typ: odstavec
+  de: |-
+    Wo man ein scheust / vnd vermut sich / es werdt daselbst hinein gesturmbt / mag man inwendig im schloss / ein oder zwen blindt graben machen / fur ein ander / negst bey dem loch / da man hinein geschossen hat / dieselben auch mit feur bereitten / vnd die vorgemelten Ring / mag man mit pulver vnd einem anlauffenden feur / anzunden / so es in vollem sturm ist / mussen die feind verderben /
+  cs: |-
+    Kde [nepřítel] prostřílí průlom a je třeba očekávat, že tudy bude útočit dovnitř, může se uvnitř na hradě {schloss} hned u díry, kterou prostřílel, vykopat jeden nebo dva slepé příkopy[^5] jeden za druhým. I ty se mají připravit s ohněm a výše zmíněné obruče lze zapálit prachem {pulver} a ohněm běžícím po prachové stopě; když je útok {sturm} v plném proudu, musejí nepřátelé zahynout.
+- typ: odstavec
+  de: |-
+    Vor dem platz da man mit der ordnung gefast ist / mag man auch ein blinden graben werffen / mit feur / oder one feur / mit einem Igel vnd spitzigen pfalen /
+  cs: |-
+    Také před místem, kde stojí [obránci] připraveni v šiku {ordnung}, lze vyhodit slepý příkop, s ohněm nebo bez ohně, s ježkem {Igel}[^6] a ostrými kůly.
+- typ: odstavec
+  de: |-
+    Man mag auch vor iedem thor / aus dem hofe / ein plindt loch / oder gruben machen mit einem igel / vnd des schloss verwanten / mugen sich wol vor solchen gruben verhutten / vnd den wandel oder gang inwendig / von einem gemach vnd wehren zu der andern / wol nemen oder haben /
+  cs: |-
+    Před každou branou z nádvoří lze také udělat slepou díru neboli jámu s ježkem; příslušníci hradu se takových jam mohou dobře vystříhat a chodit či procházet vnitřkem od jedné místnosti a obranného stanoviště k druhému.
+- typ: odstavec
+  de: |-
+    Man mag auch an etlichen notturfftigen orten / durch die wend vnd mauren brechen / darmit man mag von einem zimmer oder gemach in das ander lauffen / vnd den feinden mit handt roren (vnd steinen werffen) vber die laden oder fenster hinaus begegnen / das sie die herberg mit willen zuverlassen begeren /
+  cs: |-
+    Na některých potřebných místech lze také prorazit stěny a zdi, aby bylo možno přebíhat z jedné světnice či komnaty do druhé a čelit nepřátelům z okenic a oken ručnicemi {handt roren} (a házením kamenů), takže budou rádi, když budou moci [dobytý] příbytek opustit.
+- typ: odstavec
+  de: Also hat man zuuernemen / wie man sich halten soll in ider besatzung /
+  cs: |-
+    Takto je tedy třeba rozumět tomu, jak se má počínat v každé posádce {besatzung},
+poznamky:
+- n: 1
+  text: |-
+    gefutterte greben – příkopy „vyložené“, tj. se zděnými nebo dřevěnými stěnami (eskarpou a kontreskarpou), které nelze snadno sesypat.
+- n: 2
+  text: |-
+    welholz (wellholz) – otýpky, svazky klestí (Wellen, fašiny), jimiž útočník zasypával příkop.
+- n: 3
+  text: |-
+    gestriffelten seilern – čtení i význam nejisté; patrně rozcuchané, roztřepené staré provazy, které dobře nasáknou smůlu.
+- n: 4
+  text: |-
+    in ein gewelb auf einen hauffen werffen – smolné obruče se zřejmě mají uložit do zásoby v klenutém sklepě; při útoku se zapálí a vhodí na otýpky v příkopu. Pořadí kroků je v rukopisu stažené.
+- n: 5
+  text: |-
+    blindt graben – slepý (skrytý) příkop za průlomem, zakrytý nebo nečekaný pro útočníka, případně naplněný hořlavinou.
+- n: 6
+  text: |-
+    Igel – ježek, překážka z prken nebo trámů s vyčnívajícími hroty a hřeby.

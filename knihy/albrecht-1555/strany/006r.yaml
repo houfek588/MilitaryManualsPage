@@ -1,0 +1,53 @@
+id: 006r
+list: '6'
+strana: recto
+sken: 57
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Wischer / ansetzkolben / vnd ladtschauffeln / sollen alweg bey den buchssen bleiben / die buchssen sollen auch hinten vnd fornen bey dem maul vnd zuntloch beschlossen sein / das die nit abgeschossen werden / an des buchssenmeisters wissen /
+  cs: |-
+    Vytěráky {Wischer}, nabijáky {ansetzkolben} a nabíjecí lopatky {ladtschauffeln} mají vždy zůstávat u děl {buchssen}. Děla mají být také vzadu i vpředu, u ústí a u zátravky {zuntloch}, uzavřena, aby z nich nemohlo být vystřeleno bez vědomí puškaře {buchssenmeisters}.
+- typ: odstavec
+  de: |-
+    Es soll auch der buchssenmeister sein zunt ruth alweg bey handen vnd seinem losament haben / dabey sein feurzeug / wen ein lerman wirdt / sollen ir zuuerordente helffer vnd handreicher / auff ire buchssenmeister / vnd derselbigen wehr gewertig sein / bey iren eyden
+  cs: |-
+    Puškař má mít také svou zapalovací hůl {zunt ruth} vždy po ruce a ve svém ubytování {losament}, a u ní své křesadlo. Když nastane poplach {lerman}, mají být jim přidělení pomocníci a přisluhovači pohotově u svých puškařů a u jejich obranného stanoviště, při svých přísahách {eyden}.
+- typ: odstavec
+  de: |-
+    Es soll auch der zeugwart sein gewonlich losament im zeughauss haben / oder aufs negst darbey / damit er den hackenschutzen / vnd andern / die laden / so auf die wehren gehorig zu weg herfurter setz / In welchen laden / pulver / kugel / ladungen / vnd darbey ir zuntrutten / mit iren stricken sein sollen /
+  cs: |-
+    Také zbrojní správce {zeugwart} má mít své obvyklé ubytování ve zbrojnici {zeughauss} nebo co nejblíže u ní, aby mohl střelcům z hákovnic {hackenschutzen} a jiným pohotově vydávat truhly, které patří na obranná stanoviště. V těchto truhlách mají být prach, koule, náboje[^1] a k tomu jejich zapalovací hole s doutnáky {stricken}.
+- typ: odstavec
+  de: |-
+    Es sollen auch alle wehren ire sondere namen vnd zeichen haben / dieselbigen zeichen sollen auch die hacken haben / dartzu sollen die laden darin kugel / pulver / vnd anders dartzu gehorig / auch das zeichen haben / damit man alwegen weis / wohin ein iede ladt vnd hacken gehorig ist /
+  cs: |-
+    Také všechna obranná stanoviště mají mít svá zvláštní jména a znamení; tatáž znamení mají mít i hákovnice {hacken}, a k tomu i truhly, v nichž jsou koule, prach {pulver} a jiné příslušenství, aby se vždy vědělo, kam která truhla a hákovnice patří.
+- typ: odstavec
+  de: |-
+    Desgleichen soll auch ein iede wehr / iren Rotmeister mit irer Roth haben / der do heist schiessen vnd aufhoren / dohin oder dorthin / damit nit vergebens der zeug verschossen wurde / das oder ienes heissen holen / da oder dorthin / zu den heuptleuthen / oder im zeughauss / das oder ieness zusagen / vnd potschafft wider zu bringen / domit nit ein ieder von der wehr lauff / vmb ein liederlich ding oder sach /
+  cs: |-
+    Rovněž má mít každé obranné stanoviště svého rotmistra {Rotmeister} s jeho rotou {Roth}, který velí střílet a přestat, sem nebo tam, aby se střelivo nevystřílelo nadarmo; který dává přinést to či ono odtud nebo odjinud, od hejtmanů nebo ze zbrojnice, vyřídit to či ono a přinést zpět zprávu – aby od obranného stanoviště neodbíhal kdekdo kvůli nějaké nepatrné věci či záležitosti.
+- typ: odstavec
+  de: |-
+    Wen man wider abgehet nach ergangenem lerman / so soll man all buchssen zuuor wider laden / vnd versorgen vor feuchtigkeit / die zuntlocher an hacken mit wachs verkleiben / vnd die zuntlocher auff den bocken all vndersich wenden / ob das wetter darauff ging / so schat es dester weniger /
+  cs: |-
+    Když se po skončeném poplachu zase odchází, mají se předtím všechna děla znovu nabít a ochránit před vlhkostí: zátravky na hákovnicích zalepit voskem a zátravky [děl] na kozách[^2] všechny obrátit dolů, aby, kdyby na ně přišel nečas, škodil méně.
+- typ: odstavec
+  de: |-
+    Darnach sollen dem zeugwart all laden vnd puluerseck wider zugestelt werden / von stundan / der soll sie alle besehen / was er dan an kugeln / schiess vnd zundt pulver weniger findt darin gewest / soll er wider darein thun / Desgleichen / was er mangel an zundtstricken findt soll er mer dartzu thun / damit man allweg schnel bereit sey
+  cs: |-
+    Potom se mají zbrojnímu správci ihned vrátit všechny truhly a pytle na prach; on je má všechny prohlédnout, a co najde koulí, střelného a zápalného prachu méně, než v nich bylo, má do nich zase doplnit. Rovněž co najde nedostatku na doutnácích, má přidat, aby se bylo vždy rychle připraveno.
+- typ: odstavec
+  de: |-
+    Es sollen auch die buchssenmeister vnd hackenschutzen / oft zu iren buchssen
+  cs: Také puškaři a střelci z hákovnic mají na své zbraně často
+poznamky:
+- n: 1
+  text: |-
+    ladungen – připravené náboje (odměřené dávky prachu, případně s koulí) pro hákovnice.
+- n: 2
+  text: |-
+    auff den bocken – děla uložená na kozlících či podstavcích (Bock); jejich zátravky se mají otočit dolů, aby do nich nepršelo.

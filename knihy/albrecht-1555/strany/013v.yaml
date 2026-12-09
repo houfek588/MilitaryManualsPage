@@ -1,0 +1,47 @@
+id: 013v
+list: '13'
+strana: verso
+sken: 72
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Also hat der zeugmeister sein priuilegium / darzu der herr auch was im als dem kriegsherren zustehet /
+  cs: |-
+    Tak má zbrojmistr {zeugmeister} své privilegium a k tomu i pán to, co mu jako válečnému pánovi {kriegsherren} náleží.
+- typ: odstavec
+  de: |-
+    So das fendlein gewunnen wurdt / soll der oberst heuptman von dem Ienigen / der es erstlich zu seinen handen bringt / zum wenigsten vmb einen monat soldt / so er vngeuerlich vnter seinem heuptman hat / er sey doppelt oder dreyfacht / lösen / sunst soll der oberst das fendlein von dem kriegsman nit nemen /
+  cs: |-
+    Když se ukořistí praporec {fendlein}, má ho nejvyšší hejtman {oberst heuptman} od toho, kdo se ho první zmocnil, vykoupit nejméně za měsíční žold {soldt}, jaký zhruba bere pod svým hejtmanem, ať je dvojitý nebo trojitý; jinak nemá nejvyšší [hejtman] praporec válečníkovi brát.
+- typ: odstavec
+  de: |-
+    Es hat auch derselbig so das fenlein gewunnen gute macht / neben andern fendrich / so man in ordnung zeugt zu gan vnd stan / sein fendlein in der handt zutragen / offen vnd fliegendt / doch das er es bey dem eysen in der faust / vnd den schafft vbersich gegen dem himel gekert / als ein vberwunden vnd gewunnen fendlein / das bringt dem kriegsman sunderlich ehr / dan es wird darbey erkant / das er sich ritterlich zu den feinden gethan hat /
+  cs: |-
+    Ten, kdo praporec ukořistil, má také plné právo, když se v šiku {ordnung} táhne nebo stojí, nést vedle ostatních praporečníků {fendrich} svůj praporec v ruce, rozvinutý a vlající, ovšem tak, že ho drží za železný hrot v pěsti a žerď je obrácená vzhůru k nebi[^1], jako přemožený a ukořistěný praporec. To přináší válečníkovi zvláštní čest, neboť se tím uznává, že si proti nepřátelům počínal rytířsky.
+- typ: odstavec
+  de: |-
+    Hergegen widerumb soll es auch gehalten werden / in den besatzungen / es sein schloss oder stedt / So die belegert vnd beschossen werden / vnd stehen darvor ab vnuberwunden / der gestalt / das die feindt widerumb abziehen mussen vngeschafft / vom schloss / ob gleich nit mer dan drey schuss hinein geschehen / Das auch durch die ganz besatzung / ein monat soldt gegeben werde / darzu zeugwarten vnd buchsenmeister / ein sondere verehrung vnd schanck fur die priuilegien / vnd gerechtigkeit / dan wo sie vor der besatzung legen vnd vberwunden / oder siegten / so wer die grost Sturmglock / darzu auch das pulver vnd kugeln alles ir / mit sampt den angebrochenen fesslein / darin das pulver in der schanz stehet /
+  cs: |-
+    Naproti tomu se má také v posádkách {besatzungen}, ať jsou to hrady {schloss} nebo města, zachovávat toto: jsou-li obléhány a ostřelovány a [nepřítel] od nich nepřemožen upustí, takže nepřátelé musejí od hradu zase odtáhnout s nepořízenou, i kdyby do něj padly jen tři výstřely, má se také celé posádce vydat měsíční žold a k tomu zbrojním správcům {zeugwarten} a puškařům {buchsenmeister} zvláštní odměna a dar za jejich privilegia a nárok. Neboť kdyby [oni] leželi před posádkou a přemohli ji neboli zvítězili, byl by jejich největší poplachový zvon {Sturmglock}[^2], k tomu i všechen prach {pulver} a koule {kugeln} spolu s načatými soudky, v nichž stojí prach v šanci.
+- typ: odstavec
+  de: |-
+    Der oberst der besatzung soll in sonderheit von dem kriegsherren mit ehrlichen vnd ritterlichen kleinotern begabet werden / als etwan den veldtheuptleuthen so vorligen vnd vberwinden / auch geschicht von den kriegsherren /
+  cs: |-
+    Plukovník {oberst} posádky má být od válečného pána zvlášť obdarován čestnými a rytířskými klenoty, jak se to od válečných pánů děje i polním hejtmanům, kteří [místo] oblehnou a přemohou.
+- typ: odstavec
+  de: |-
+    Die priuilegien vnd freyheit des kriegsherren soll man auch vernemen / alle geflöchnete hab vnd guter / so zu dem hauss geflöchnet / sollen die Ienigen so es zugehört / vmb den dritten theil ires werts / widerumb lösen / es were dan einer oder mer / der sein leib vnd gut im Schloss het / dem soll der herr / sein hab vnd gut vmb den funfften theil seines werts / widerumb zustellen / vrsach wie hernach volgt /
+  cs: |-
+    Je třeba vyslechnout také privilegia a výsady {freyheit} válečného pána: všechno uschované jmění a statky, které byly ukryty na hradě, si mají ti, jimž náležejí, zase vykoupit za třetinu jejich hodnoty. Leda by tu byl jeden nebo více takových, kdo na hradě měli svůj život i statek[^3]; těm má pán jejich jmění a statky vrátit za pětinu jejich hodnoty, z příčiny, jak následuje.
+poznamky:
+- n: 1
+  text: |-
+    Ukořistěný praporec se nesl obráceně – za hrot, s žerdí vzhůru – na znamení, že jde o trofej přemoženého nepřítele.
+- n: 2
+  text: |-
+    Tzv. zvonové právo: dělostřelcům (zbrojmistrovi a puškařům) náležely podle válečného obyčeje zvony dobytého místa (nebo výkupné za ně), protože místo dobyli hlavně jejich děla.
+- n: 3
+  text: |-
+    der sein leib vnd gut im Schloss het – patrně ten, kdo byl na hradě sám osobně a pomáhal ho bránit, nejen tam uložil majetek.

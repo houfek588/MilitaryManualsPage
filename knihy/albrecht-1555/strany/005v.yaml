@@ -1,0 +1,39 @@
+id: 005v
+list: '5'
+strana: verso
+sken: 56
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    kein teil an dem gemeinen gut / oder itzgemelten frauen haben / bey leib straff / Man soll auch keiner ehefrauen vnbillichs zumutten / bey vorgedachter straff.
+  cs: |-
+    nemají mít žádný podíl na společném statku neboli na právě zmíněných ženách, pod tělesným trestem. Také se nemá žádné manželce činit nepatřičné návrhy, pod týmž trestem.
+- typ: odstavec
+  de: |-
+    Man soll auch ein priester besolden / mit seinem Caplan / die gottes wort verkunden / vnd dem volck die Sacrament reichen / dartzu soll man auch ein wundt artzt halten / mit seinem knecht / dartzu all wund artzney / das den wunden geholffen werden mag / das sie hoch vnd nideren stenden zu zeiten helffen mogen / mit schrepfen vnd aderlassen /
+  cs: |-
+    Také se má platit kněz s jeho kaplanem {Caplan}, kteří mají hlásat Boží slovo a podávat lidu svátosti. K tomu se má také držet ranhojič se svým tovaryšem a k tomu všechny léky na rány, aby se raněným mohlo pomoci a aby [ranhojiči] mohli občas pomoci vysokým i nízkým stavům baňkováním a pouštěním žilou.
+- typ: odstavec
+  de: |-
+    So man zu samen geschworen hat / vnd alle empter ordentlich besetzt / mit irer mass beuolhen sindt / als dan soll in der speise vnd tranck ein gleichheit gehalten werden / aus einem kessel speisen / einerley brot packen / durch aus vnd aus / dartzu aus einem fas trincken / so lang es wert / gleich anrichten macht nicht schelent bruder /
+  cs: |-
+    Když se všichni společně zapřisáhli a všechny úřady jsou řádně obsazeny a svěřeny v náležité míře, má se v jídle a pití zachovávat rovnost: jíst z jednoho kotle, péci jeden druh chleba skrz naskrz a k tomu pít z jednoho sudu, dokud vydrží. Stejné podávání nedělá svárlivé bratry.
+- typ: nadpis
+  uroven: 2
+  de: Ordnung wie es mit dem geschutz gehalten werden soll
+  cs: Řád, jak se má zacházet s děly
+- typ: odstavec
+  de: |-
+    Man soll haben ein zeugmeister oder zeugwart / der do hat in seinem gewalt alles geschutz / zeug / vnd gantze munition / vast wol versorget / das ist alle zu gehorung des gantzen geschutz / das nit iederman daruber kan lauffen / den ein vngetrewer mensch mag wol mercklichen schaden thun / der der herschafft vnd gantzen besatzung vnuberwindtlichen last bringt / derselbig zeugwart / soll den buchssenmeistern / der man auch ein antzal nach gelegenheit vnd follen der wehren besolden soll / herfurer geben all notturfft / er soll auch solch widerumb von einem ieden entpfangen / vnd voraus das pulver soll man nit am weg sten oder ligen lassen / aber ein antzal kugel mag man wol bey ieder buchssen ligen lassen / welche man auf der achs schiest /
+  cs: |-
+    Má se mít zbrojmistr {zeugmeister} neboli zbrojní správce {zeugwart}, který má ve své moci všechna děla {geschutz}, výzbroj {zeug} a veškerou munici {munition}, velmi dobře opatřené, to jest veškeré příslušenství všech děl, aby se k tomu nemohl dostat kdokoli; neboť nevěrný člověk může způsobit značnou škodu, která panstvu i celé posádce přinese nepřekonatelnou tíhu. Tento zbrojní správce má puškařům {buchssenmeistern}, jichž se má také platit určitý počet podle povahy a počtu[^1] obranných stanovišť, vydávat vše potřebné a má to od každého zase přijímat zpět. A především prach {pulver} se nemá nechávat stát nebo ležet v cestě; avšak u každého děla, z něhož se střílí na lafetě[^2], lze nechat ležet určitý počet koulí.
+poznamky:
+- n: 1
+  text: |-
+    follen der wehren – čtení „follen“ nejisté; patrně Vollen, „plnost, počet“ (obranných stanovišť).
+- n: 2
+  text: |-
+    auf der achs schiest – „střílí na ose“, tj. z děla uloženého na kolové lafetě; poslední slovo je v rukopisu opravováno, čtení nejisté.

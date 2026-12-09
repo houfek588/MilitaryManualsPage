@@ -1,0 +1,56 @@
+id: 055r
+list: '55'
+strana: recto
+sken: 155
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Was aber mer amptstragende personen vnter disem Regiment sein / die sich alhie nit alle melden lassen / wirt ein itzlicher kriegs herr / sampt seinen kriegsverstendigen wol wissen zu ordenen /
+  cs: |-
+    Další osoby zastávající úřady v tomto pluku {Regiment}, které zde nelze všechny uvést, bude každý válečný pán {kriegs herr} se svými znalci válečnictví {kriegsverstendigen} dobře umět ustanovit.
+- typ: odstavec
+  de: |-
+    Das ich auch keinem beuelichshaber kein besoldung gesetzt hab / ist die vrsach vorgemeldet / Was aber solche herren vnd ampts tragende personen fur gerüster pferdt vnd diener halten wollen / werden alle vnter der anzal der reutter besoldet / doch das sie alle ir gut harnisch vnd rüstung haben / Vnd man gibt gewonlich im deutschen landt auff ein itzlich pferdt vnd man / den monat 10 gulden / Nun ist mein anschlag 20000 pferdt / Thut einen monat lang 200000 gulden /
+  cs: |-
+    Proč jsem žádnému veliteli {beuelichshaber} nestanovil žold {besoldung}, bylo již řečeno.[^1] Zbrojné koně {gerüster pferdt} a služebníky, které takoví páni a úředníci chtějí držet, však všechny platí v rámci počtu jezdců {reutter}, ovšem tak, aby všichni měli dobrou zbroj {harnisch} a výstroj. V německé zemi se obvykle dává na každého koně a muže 10 zlatých {gulden} měsíčně. Můj rozpočet činí 20000 koní; to dělá za jeden měsíc 200000 zlatých.[^2]
+- typ: odstavec
+  de: Thun die beyhabenden personen den monat 1618½ gulden /
+  cs: |-
+    Osoby, které [velitelé jízdy] mají u sebe, činí měsíčně 1618½ zlatého.[^3]
+- typ: odstavec
+  de: |-
+    Thut Suma Sumarum ein monat lang auff die 20000 pferdt vnd vbrigen personen 201618½ gulden /
+  cs: |-
+    Úhrnem to činí za jeden měsíc na 20000 koní a ostatní osoby 201618½ zlatého.[^4]
+- typ: nadpis
+  uroven: 2
+  de: Volgen die wagen /
+  cs: Následují vozy
+- typ: odstavec
+  de: |-
+    Es werden gemeinlich in der deutschen rüstung alle mal gegeben auff 10 pferdt ein wagen / Thun die 20000 pferdt 2000 wagen / fur solchen wagen ziehen fur izlichem wagen 4 pferdt / Thun die 2000 wagen 8000 pferdt / darzu mus man haben 2000 furknecht / gibt man des tags auff ein knecht ein ort / auff ein pferdt auch ein ort / vnd stet niemant fur schaden / Thut den monat auff die 2000 wagen sampt iren pferden vnd knechten / 75000 gulden
+  cs: |-
+    Při německé výpravě[^5] se obvykle vždy dává na 10 koní jeden vůz. To činí na 20000 koní 2000 vozů. Každý takový vůz táhnou 4 koně; to činí na 2000 vozů 8000 koní. K tomu je třeba mít 2000 vozků. Na pacholka se dává denně jeden ort {ort} a na koně také jeden ort a nikdo neručí za škodu.[^6] Na 2000 vozů i s jejich koňmi a pacholky to činí měsíčně 75000 zlatých.[^7]
+poznamky:
+- n: 1
+  text: |-
+    vorgemeldet – autor odkazuje na zdůvodnění uvedené již dříve: služné vysokých velitelů se sjednává individuálně s válečným pánem (srov. obdobně u plukovníků pěchoty na [[060r|fol. 60 r]] a [[060v|fol. 60 v]]).
+- n: 2
+  text: 'Přepočet: 20000 × 10 = 200000 ✓.'
+- n: 3
+  text: |-
+    Součet doprovodu velitelů jízdy z [[053v|fol. 53 v]] – [[054v|fol. 54 v]]: drabanti a hákovníci válečného pána 992 + poručík 155 + polní maršálek 183 + přehlídkoví komisaři 123 + profous 117½ + poručík profousa 16 + písař proviantmistra 16 + písař pícního maršálka 16 = 1618½ ✓.
+- n: 4
+  text: |-
+    Přepočet: 200000 + 1618½ = 201618½ ✓. V rukopisu je řádek „Thut Suma Sumarum …“ psán větší frakturou.
+- n: 5
+  text: |-
+    in der deutschen rüstung – při německém vypravování vojska, v německém válečnictví; „Rüstung“ zde neznamená zbroj, ale vojenskou přípravu, výpravu.
+- n: 6
+  text: |-
+    stet niemant fur schaden – nikdo (tj. válečný pán) neručí za škodu na vozech a koních; riziko nese majitel povozu. Stejná formule na [[048v|fol. 48 v]].
+- n: 7
+  text: |-
+    Přepočet: na vůz denně 5 ortů (1 pacholek a 4 koně) = 1¼ zlatého, za měsíc o 30 dnech 37½ zlatého (srov. „Ein wagen 37½ gulden“ na [[054v|fol. 54 v]]); 2000 × 37½ = 75000 ✓. Ort = čtvrt zlatého.

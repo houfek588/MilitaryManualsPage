@@ -1,0 +1,56 @@
+id: 021r
+list: '21'
+strana: recto
+sken: 87
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Volget das funfte Geschlecht
+  cs: Následuje pátý druh
+- typ: odstavec
+  de: |-
+    10 Cartaunen / Wigt eine an Jrem ror 45 C. vnd scheust 45 lb eysen / vnd wirdt das Ror auf einem besundern wagen gefurt / vnd ziehen fur einem Ror 11 pferdt / das gefes mus auch einen besundern wagen haben / darvor ziehen 4 pferdt / thut vor dem Ror vnd gefes 15 pferdt / geschehen aus einem stuck des tags 30 schuss / 8 tag zu schiessen aus einem stuck thut 240 kugel / zu solchen kugeln mus man haben 7 wagen / auf einen wagen 35 kugel / wegen angeuer 16 C.
+  cs: |-
+    10 kartoun {Cartaunen}.[^1] Hlaveň {ror} každé z nich váží 45 centů a střílí 45 liber železa. Hlaveň se veze na zvláštním voze a táhne ji 11 koní; lafeta {gefes} musí mít také zvláštní vůz, který táhnou 4 koně. Na hlaveň a lafetu to činí 15 koní. Vystřelí-li se z jednoho děla {stuck} denně 30 ran a střílí-li se 8 dní, činí to na jedno dělo 240 koulí {kugel}. Na takové koule je třeba mít 7 vozů, na jeden vůz 35 koulí, které váží přibližně 16 centů.[^2]
+- typ: odstavec
+  de: |-
+    Nun mus man auch 7 wagen zum puluer haben / thut zu puluer vnd kugel 14 wagen / ziehen vor einem wagen 4 pferdt / thun die 14 wagen 56 pferdt / thut zu einem stuck mit sampt Ror vnd gefes / kugel vnd puluer wagen zufuren 71 pferdt / vnd man Gibt auf ein pferdt des tags 1 ort vnd stet niemant fur schaden / Thut auf die pferdt zu einem stuck den monat 532½ gulden / gehort almal auf 8 pferdt 3 knecht / thut zu den pferden zu einem stuck 28 knecht / einem des tags 1 ort thut den monat 210 gulden /
+  cs: |-
+    Nyní je třeba mít také 7 vozů na prach {puluer}; to činí na prach a koule 14 vozů. Před každý vůz se zapřahají 4 koně, takže 14 vozů potřebuje 56 koní. K dopravě jednoho děla i s hlavní a lafetou a s vozy s koulemi a prachem to činí 71 koní. Na koně se dává denně 1 ort {ort} a nikdo neručí za škodu; to činí na koně jednoho děla za měsíc 532½ zlatého {gulden}. Na každých 8 koní patří vždy 3 pacholci; to činí ke koním jednoho děla 28 pacholků, každému denně 1 ort, za měsíc 210 zlatých.[^3]
+- typ: odstavec
+  de: |-
+    Zu solchem stuck mus man haben 2 Buchsenmeister / vnd 2 Hantlanger / Gibt man einem Buchsenmeister den monat 12 gulden / dem handtlanger des tags ein ort / eines guldens / thut den Buchsenmeistern sampt Jren handtlangern 39 gulden /
+  cs: |-
+    K takovému dělu je třeba mít 2 puškaře {Buchsenmeister} a 2 pomocníky u děla {Hantlanger}. Puškaři se dává měsíčně 12 zlatých, pomocníkovi denně jeden ort zlatého; to činí na puškaře i s jejich pomocníky 39 zlatých.
+- typ: odstavec
+  de: |-
+    Kosten auf ein monat solche obgemelte personen mit sampt den pferden auf ein stuck 781½ gulden /
+  cs: |-
+    Výše uvedené osoby i s koňmi stojí na jedno dělo za měsíc 781½ zlatého.[^4]
+- typ: odstavec
+  de: |-
+    Ein solch stuck sampt seinem gefes auch kugel vnd puluer wagen / vnd allen den pferden so darvor ziehen / mussen haben raum auf einem rechten geuierten platz welcher 5 rutten an einer seitten lang ist vnd auch so breit /
+  cs: |-
+    Takové dělo s lafetou, s vozy s koulemi a prachem a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně 5 prutů {rutten} dlouhé a stejně tak široké.
+- typ: odstavec
+  de: |-
+    Thun die 10 Cartaunen zufuren sampt Jren gefessen 150 pferdt / zu welchen 10 stucken gehoren auf 8 Tag 2400 kugel / darzu 68 wagen / auch 68 wagen zum puluer / fur solche wagen gehoren 544 pferdt / thut mit sampt den stucken 694 pferdt / vnd man gibt auf ein pferdt des tags ein ort vnd auf 8 pferdt 3 knecht /
+  cs: |-
+    K dopravě 10 kartoun i s jejich lafetami {gefessen} je třeba 150 koní. K těmto 10 dělům patří na 8 dní 2400 koulí, k tomu 68 vozů a dalších 68 vozů na prach; pro tyto vozy je třeba 544 koní, takže i s děly to činí 694 koní.[^5] Na koně se dává denně jeden ort a na 8 koní připadají 3 pacholci;
+poznamky:
+- n: 1
+  text: |-
+    Číslo 10 na levém okraji udává počet kusů tohoto druhu. Kartouny jsou pátý z osmi druhů „bořičů hradeb“; jako jediných je jich 10, ne 8.
+- n: 2
+  text: |-
+    angeuer = ungefähr, přibližně: 35 koulí po 45 librách = 1575 liber ≈ 16 centů. 7 vozů × 35 = 245 koulí (≥ 240).
+- n: 3
+  text: |-
+    Přepočet: 15 + 56 = 71 koní × 7½ zl. = 532½ zl. souhlasí. Pacholků by podle pravidla „na 8 koní 3“ mělo být asi 27 (71 : 8 × 3 = 26,6), předloha počítá 28; 28 × 7½ = 210 zl. souhlasí.
+- n: 4
+  text: 'Součet souhlasí: 532½ + 210 + 39 = 781½ zl.'
+- n: 5
+  text: |-
+    10 × 15 = 150 koní; 10 × 240 = 2400 koulí; 2400 : 35 = 68,6 vozu (68 vozů po 35 koulích pojme jen 2380 koulí); 136 vozů × 4 = 544 koní; 150 + 544 = 694 koní – souhlasí.

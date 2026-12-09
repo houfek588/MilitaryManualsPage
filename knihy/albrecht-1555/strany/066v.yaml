@@ -1,0 +1,42 @@
+id: 066v
+list: '66'
+strana: verso
+sken: 178
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Jr sollen auch dem kriegsherren / von dem ir bestelt seindt / nit mer anheischen vnd fordern / dan des monats fur einen einfachen soldt vier gulden / Je 30 groschen fur ein gulden zubezalen / Vnd sollen Jr dreissig tag fur ein monat zudienen schuldig sein / Desgleichen sollen sich die fendrich vnd andere empter / irer versprochenen besoldung auch benugen lassen / alles nach laut vnd inhalt Ires heuptmans / der einen iden angenummen hat / bestel vnd revers brieff /
+  cs: |-
+    Také nemáte po válečném pánu {kriegsherren}, od něhož jste najati, žádat a požadovat víc než čtyři zlaté {gulden} měsíčně za jeden prostý žold {soldt}, přičemž se za zlatý platí po 30 groších. A jste povinni sloužit za jeden měsíc třicet dní. Stejně tak se mají praporečníci {fendrich} a jiní úředníci spokojit se svým slíbeným žoldem, vše podle znění a obsahu služebního a reverzního listu jejich hejtmana {heuptmans}, který každého z nich přijal.[^1]
+- typ: odstavec
+  de: |-
+    Es soll sich in der musterung ein ieder mit seinem rechten vnd zunamen / auch die stadt darinnen oder darbey er am negsten geboren ist / nennen / vnd einschreiben lassen / auch in der musterung keiner auff des andern namen durch gehn / oder ander vortheil gebrauchen / noch iemandt darzu helffen / rathen / oder furdern / damit N. von des wegen ir bestelt / mit vnbilligen vnd vnzulessigen solden nit betrogen / oder beschweret werde / wie das geschehen mag oder kundt / in kein weis / welcher das vberfur / der soll nit allein treulos / sonder auch meineidig sein / vnd fur ein schelm gehalten werden / darzu mit dem hencker an seinem leib peinlich gestrafft werden /
+  cs: |-
+    Při přehlídce {musterung} se má každý udat a dát zapsat svým pravým jménem a příjmením a také městem, v němž nebo nejblíže u něhož se narodil. Také nikdo nemá při přehlídce procházet na jméno jiného[^2] ani užívat jiných úskoků, ani nikomu k tomu pomáhat, radit nebo napomáhat, a to nijakým způsobem, jak by se to jen mohlo stát, aby N., kvůli němuž jste najati, nebyl nespravedlivými a nedovolenými žoldy podváděn nebo zatěžován. Kdo by to přestoupil, má být pokládán nejen za věrolomného, ale i za křivopřísežníka a za šelmu a kromě toho potrestán katem {hencker} na svém těle útrpným {peinlich} trestem.
+- typ: odstavec
+  de: |-
+    Welcher gelt empfecht / darumb er noch zudienen schuldig ist vnd darvber an kundliche erlaubnus des obersten heuptmans hinweg zöge / soll auch treuloss meineidig vnd ein schelm sein / dartzu von einem iden an leib vnd gut gestrafft werden mugen / vnd der allenthalben im reich nindert kein freyheit / gleidt / vnd sicherheit haben /
+  cs: |-
+    Kdo přijme peníze, za které je ještě povinen sloužit, a potom bez zjevného svolení nejvyššího hejtmana {obersten heuptmans} odejde, má být rovněž věrolomný, křivopřísežník a šelma; kromě toho ho smí kdokoli potrestat na těle i na statku a nikde v říši nemá mít žádné útočiště, glejt ani bezpečí.
+- typ: odstavec
+  de: |-
+    So Stedt vnd andere besazung / mit thäding auffgenomen wurden / derhalb soll euch die obrigkeit nichts schuldig sein /
+  cs: |-
+    Budou-li města a jiná obsazená místa získána úmluvou, nemá vám za to vrchnost {obrigkeit} nic dlužit.[^3]
+- typ: odstavec
+  de: |-
+    So schlösser / Stedt vnd ander besazung oder flecken / mit dem sturm gewunnen wurden / So soll der obrigkeit geschuz / pulver vnd was darzu gehort / auch proviant zu notturfftiger besazung desselben gewunnen fleckens vorbehalten sein / was aber sunst ein ieder von anderer farenden hab / oder gefangen gewint / das soll im nach kriegs ordnung bleiben / oder an gemeine beuth komen / vnd wo einer dem andern sein geburendt gewinnung mit gewalt abtrieg oder neme / der oder dieselben sollen darumb / nach erkentnus des obersten feldt heuptmans / gestrafft werden /
+  cs: |-
+    Budou-li hrady, města a jiná obsazená místa nebo městečka {flecken} dobyta útokem {sturm}, mají být vrchnosti vyhrazena děla, střelný prach {pulver} a co k tomu patří, a také proviant {proviant} potřebný pro posádku téhož dobytého místa. Co však jinak kdo získá z jiného movitého jmění nebo na zajatcích, to mu má podle válečného řádu {kriegs ordnung} zůstat, nebo připadnout do společné kořisti {beuth}. A kdyby někdo druhému jeho náležitý zisk násilím odňal nebo vzal, ten nebo ti mají být za to potrestáni podle rozhodnutí nejvyššího polního hejtmana.
+poznamky:
+- n: 1
+  text: |-
+    Prostý žold 4 zlaté měsíčně, zlatý po 30 groších (zde jako početní jednotka; kurz uvádí sám text). Měsíc = 30 dní služby. Služební a reverzní list (bestel vnd revers brieff) – listina, kterou hejtman knechta přijal, a jeho protilist (revers), jímž se zavazoval.
+- n: 2
+  text: |-
+    Při přehlídce procházeli knechti jednotlivě „branou“ před přehlídkovými komisaři; projít za jiného (tzv. slepá přehlídka) znamenalo vylákat žold na neexistujícího muže.
+- n: 3
+  text: |-
+    thäding (Teiding) – smlouva, úmluva o vzdání. Smysl patrně je, že při vzdání na smlouvu nevzniká nárok na útočný žold ani kořist, na rozdíl od místa dobytého útokem (následující článek).

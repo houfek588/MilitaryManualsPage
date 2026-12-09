@@ -1,0 +1,70 @@
+id: 073r
+list: '73'
+strana: recto
+sken: 191
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Nun volgen Reisig vnd fusknecht mit sampt iren emptern vnd beuelichen / wie dieselbigen in ordnung vnd bey der gantzen arclarey im feldtzug ziehen sollen etc.
+  cs: |-
+    Nyní následují jezdci {Reisig} a pěšáci {fusknecht} spolu se svými úřady {emptern} a veleními, jak mají v pořádku a spolu s celým dělostřelectvem {arclarey} táhnout na tažení {feldtzug} atd.
+- typ: odstavec
+  de: Zum ersten wil ich melden die empter wie auch vor gemeldet ist /
+  cs: Nejprve chci uvést úřady, jak již bylo také dříve řečeno.
+- typ: seznam
+  de:
+  - Oberster Feldtheuptman /
+  - Oberster Feldtmarschalch /
+  - Oberster Zeugmeister /
+  - |-
+    Oberster aller fusknecht sampt iren heuptleuthen vnd fendrich / auch Quartirmeister /
+  - Schffartmeister /
+  - Wachmeister /
+  - Prouiantmeister /
+  - Schantzmeister /
+  - Wagenburgkmeister /
+  - |-
+    Oberster Kuchmeister / sampt seinen schreibern / schlachtern vnd köchen /
+  - Oberster schenck sampt seinen dienern vnd kellerknechten /
+  - Backmeister sampt seinen beckerknechten /
+  - Oberster Futtermarschalch sampt seinem helffern /
+  cs:
+  - Nejvyšší polní hejtman {Oberster Feldtheuptman}
+  - Nejvyšší polní maršálek {Feldtmarschalch}
+  - Nejvyšší zbrojmistr {Oberster Zeugmeister}
+  - |-
+    Plukovník {Oberster} všech pěšáků se svými hejtmany {heuptleuthen} a praporečníky {fendrich}, také kvartýrmistr {Quartirmeister}
+  - Mistr lodní dopravy[^1]
+  - Vachmistr {Wachmeister}
+  - Proviantmistr {Prouiantmeister}
+  - Šancmistr {Schantzmeister}
+  - Mistr vozové hradby {Wagenburgkmeister}
+  - Nejvyšší kuchmistr se svými písaři {schreibern}, řezníky a kuchaři
+  - Nejvyšší šenk[^2] se svými služebníky a sklepními pacholky
+  - Pekařský mistr se svými pekařskými pacholky
+  - Nejvyšší pícní maršálek {Futtermarschalch} se svými pomocníky
+- typ: odstavec
+  de: |-
+    Der Kuchenmeister soll ein guten hauffen ochsen haben die man mittreibt /
+  cs: Kuchmistr má mít pořádné stádo volů, které se ženou s vojskem.
+- typ: seznam
+  de:
+  - Vier hundert thunen Saltz /
+  - Funff oder sechs hundert thune putter /
+  - Zwey tausent seitten speck /
+  cs:
+  - Čtyři sta soudků {thunen} soli[^3]
+  - Pět nebo šest set soudků másla
+  - Dva tisíce boků slaniny
+poznamky:
+- n: 1
+  text: |-
+    Schffartmeister – tak v rukopisu i na [[074v|fol. 74 v]], bez znaménka nad i; patrně „Schiffartmeister“, správce lodí a lodního mostu (srov. „Schiffbrucken“ na fol. 74 v). Čtení i výklad nejisté.
+- n: 2
+  text: Schenck – šenk, dvorský úřad, který má na starosti víno a pivo (viz [[073v|fol. 73 v]]).
+- n: 3
+  text: |-
+    Množství potravin odpovídá rozpočtu vozů na [[082v|fol. 82 v]] (400 soudků soli, 600 soudků másla, 2000 boků slaniny).

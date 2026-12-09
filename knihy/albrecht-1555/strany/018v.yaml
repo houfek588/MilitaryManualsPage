@@ -1,0 +1,59 @@
+id: 018v
+list: '18'
+strana: verso
+sken: 82
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    pferdt des tags ein ort vnd stehet niemant fur schaden / thut auff die pferdt zu einem stuck den monat 1192½ gulden / gehoren allemal auff 8 pferdt 3 knecht / thut zu den pferden zu einem stuck 60 knecht einem des tags ein ort / thut den monat 450 gulden /
+  cs: |-
+    koně {pferdt} na den jeden ort {ort}[^1] a nikdo neručí za škodu[^2]; to dělá na koně k jednomu dělu {stuck} za měsíc 1192½ zlatého {gulden}. Na každých 8 koní patří 3 pacholci[^3]; to dělá ke koním jednoho děla 60 pacholků, každému na den jeden ort, což dělá za měsíc 450 zlatých.[^4]
+- typ: odstavec
+  de: |-
+    Zu solchem stuck muss man haben 2 Buchsenmeister vnd 3 handtlanger / gibt man einem Buchsenmeister den monat 16 gulden / dem handtlanger des tags ein ort eines guldens / thut den Buchsenmeistern sampt den handtlangern den monat 54½ gulden /
+  cs: |-
+    K takovému dělu je třeba mít 2 puškaře {Buchsenmeister} a 3 pomocníky {handtlanger}. Puškaři se dává za měsíc 16 zlatých, pomocníkovi na den jeden ort zlatého; to dělá na puškaře i s pomocníky za měsíc 54½ zlatého.[^5]
+- typ: odstavec
+  de: |-
+    Kosten auff ein monat solche obgemelte personen mit sampt den pferden auff ein stuck 1697 gulden /
+  cs: |-
+    Výše uvedené osoby i s koňmi stojí na jedno dělo za měsíc 1697 zlatých.[^6]
+- typ: odstavec
+  de: |-
+    Ein solch stuck sampt seinem gefess / auch kugel vnd pulver wagen / vnd allen den pferden so daruor ziehen / mussen haben raum auff einem rechten geuierten platz / welcher 7 Rutten an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    Takové dělo se svou lafetou {gefess}, s vozy s koulemi a prachem a se všemi koňmi, kteří je táhnou, potřebuje místo na pravém čtvercovém prostranství, které je na jedné straně 7 prutů {Rutten}[^7] dlouhé a stejně tak široké.
+- typ: odstavec
+  de: |-
+    Thun die 8 scharffe metzen zufuren / sampt iren gefessen 312 pferdt / zu welchen 8 stucken / gehoren auff 8 tag 1920 kugel / darzu 120 wagen / auch 120 wagen zum pulver / fur solche wagen gehoren 960 pferdt / thut mit sampt den stucken / 1272 pferdt / vnd man gibt auff ein pferdt des tags 1 ort / vnd auff 8 pferdt 3 knecht / Iedem des tags ein ort / zu solchen 8 stucken gehoren / 16 Buchsenmeister / Iedem ein monat 16 gulden / vnd 24 handtlanger / Iedem des tags ein ort / Kosten die 8 stuck / mit sampt Buchsenmeistern / handtlangern vnd pferden / auff ein monat 13576 gulden / Vnd mussen solche 8 stuck sampt iren gefessen / auch kugel vnd pulver wegen / vnd allen den pferden so daruor ziehen / raum haben auff einem rechten geuierten platz / welcher 2 Sel an einer seitten lang ist / vnd auch so breit
+  cs: |-
+    Dopravit 8 šarfmecí {scharffe metzen} s jejich lafetami vyžaduje 312 koní. K těmto 8 dělům patří na 8 dní 1920 koulí {kugel}, k tomu 120 vozů a také 120 vozů na prach {pulver}; pro tyto vozy je třeba 960 koní, což i s děly dělá 1272 koní. Na koně se dává na den 1 ort a na 8 koní 3 pacholci, každému na den jeden ort. K těmto 8 dělům patří 16 puškařů, každému za měsíc 16 zlatých, a 24 pomocníků, každému na den jeden ort. 8 děl i s puškaři, pomocníky a koňmi stojí za měsíc 13576 zlatých.[^8] A těchto 8 děl se svými lafetami, s vozy s koulemi a prachem a se všemi koňmi, kteří je táhnou, potřebuje místo na pravém čtvercovém prostranství, které je na jedné straně 2 provazce {Sel}[^9] dlouhé a stejně tak široké.
+poznamky:
+- n: 1
+  text: |-
+    ort – čtvrtina zlatého; v rozpočtu se počítá měsíc o 30 dnech (1 ort denně = 7½ zlatého měsíčně).
+- n: 2
+  text: |-
+    stehet niemant fur schaden – za ztrátu nebo poškození koní nikdo (tj. válečný pán) neručí; riziko nese majitel koně.
+- n: 3
+  text: |-
+    knecht – zde vozatajský pacholek, čeledín u koní, nikoli knecht jako pěší voják.
+- n: 4
+  text: |-
+    Ověřeno: 159 koní × ¼ zl. × 30 dní = 1192½ zl.; 159 : 8 × 3 = 59,6, zaokrouhleno na 60 pacholků; 60 × ¼ zl. × 30 = 450 zl.
+- n: 5
+  text: 'Ověřeno: 2 × 16 = 32 zl.; 3 × ¼ zl. × 30 = 22½ zl.; celkem 54½ zl.'
+- n: 6
+  text: 'Ověřeno: 1192½ + 450 + 54½ = 1697 zl.'
+- n: 7
+  text: |-
+    Rutte (Rute) – prut; podle [[069r|fol. 69 r]] má 1 prut 14 stop a 10 prutů tvoří 1 provazec (Sel).
+- n: 8
+  text: |-
+    Ověřeno: 8 × 39 = 312 koní; 8 × 240 = 1920 koulí; 8 × 15 = 120 vozů s koulemi a 120 s prachem; 240 vozů × 4 = 960 koní; 312 + 960 = 1272 koní; 8 × 2 = 16 puškařů, 8 × 3 = 24 pomocníků; 8 × 1697 = 13 576 zl.
+- n: 9
+  text: |-
+    Čtverec o straně 2 provazců (20 prutů, tj. 400 čtverečních prutů) zhruba odpovídá osmi čtvercům po 7 × 7 prutech (392 čtverečních prutů) pro jednotlivá děla.

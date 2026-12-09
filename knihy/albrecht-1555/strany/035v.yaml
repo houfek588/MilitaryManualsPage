@@ -1,0 +1,63 @@
+id: 035v
+list: '35'
+strana: verso
+sken: 116
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Von des obersten zeugmeisters bestellung
+  cs: O služebním platu nejvyššího zbrojmistra {obersten zeugmeisters}
+- typ: odstavec
+  de: |-
+    Dem zeugmeister auff sein leib soll gegeben werden / ein monat hundert gulden /
+  cs: Zbrojmistrovi se má na jeho osobu dávat měsíčně sto zlatých {gulden}.
+- typ: odstavec
+  de: |-
+    Auff sechs gerusster pferdt / einem ein monat zehen gulden / vnd auf sein trospferdt funff gulden /
+  cs: |-
+    Na šest zbrojných koní {gerusster pferdt} na každého měsíčně deset zlatých a na jeho trénního koně {trospferdt} pět zlatých.
+- typ: odstavec
+  de: |-
+    Darzu soll im versoldt werden / ein kamerwagen / ein kuchwagen / wie vorgemelt mit acht pferden vnd drey personen / darzu gehorig / ist verrechnet in der arclarey /
+  cs: |-
+    K tomu se mu má platit komorní vůz a kuchyňský vůz, jak bylo řečeno výše, s osmi koňmi a třemi osobami, které k nim patří; to je započteno [v rozpočtu] dělostřelectva.[^1]
+- typ: seznam
+  de:
+  - Man soll im halten sechs trabanten / auff jeden zwen soldt /
+  - Mer ein Capplan darauff zwen Soldt /
+  - Mer ein dulmetschen / darauff zwen soldt /
+  - |-
+    Auff ein Jungen den er braucht zu der fusrustung / ein einfachen soldt / sie haben gewonlich beidt rustung im veldt /
+  - Mer seinem spiel vier soldt /
+  - Seinem zeugschreiber vier soldt /
+  - Seinem gegenschreiber drey soldt /
+  - Dem pfeningmeister oder zeugk zalschreiber vier soldt /
+  cs:
+  - |-
+    Má se mu držet šest drabantů {trabanten}, na každého dva žoldy {soldt}.[^2]
+  - Dále kaplan {Capplan}, na něj dva žoldy.
+  - Dále tlumočník {dulmetschen}, na něj dva žoldy.
+  - |-
+    Na pachole {Jungen}, které potřebuje k pěší zbroji, jeden prostý žold; v poli totiž obvykle mají obojí zbroj.[^3]
+  - Dále jeho hudbě {spiel} čtyři žoldy.
+  - Jeho zbrojnímu písaři {zeugschreiber} čtyři žoldy.
+  - Jeho protipísaři {gegenschreiber} tři žoldy.
+  - |-
+    Pokladníkovi {pfeningmeister} neboli zbrojnímu platebníkovi {zeugk zalschreiber} čtyři žoldy.
+- typ: odstavec
+  de: |-
+    Seinem wundtartzt der arclarey / soll ein wagen gehalten werden / wie vorgemelt / mit vier Rossen / darauff er sein wundt artzney / vnd andern werckzeug / zur notturfft furen mag / darzu soll man im vnd seinem knecht geben / alle monat dreissig gulden / darumb soll er heilen alle arclarey personen / die von den feinden oder von den freundten gewundt oder geschedigt werden / was aber ein ander selbst beschedigt / das mag er im / in sonderheit wol betzalen lassen / nach gestalt der sachen / bis an sein genugen / was er aber sunst im veldtlager ausserhalb der arclarey zu artzneien hat / mag er im auch nach gestalt vnd gros der sachen / vnd vermugen der personen / betzalen
+  cs: |-
+    Jeho ranhojiči {wundtartzt} dělostřelectva se má držet vůz se čtyřmi koňmi {Rossen}, jak bylo řečeno výše, na němž může vézt své léky na rány a jiné nářadí podle potřeby. K tomu se má jemu a jeho pacholkovi dávat každý měsíc třicet zlatých. Za to má léčit všechny osoby dělostřelectva, které jsou zraněny nebo poškozeny od nepřátel nebo od přátel. Co si však někdo poškodí sám, to si od něho může dát zvlášť dobře zaplatit podle povahy věci, až k své spokojenosti. A co jinak léčí v polním ležení {veldtlager} mimo dělostřelectvo, to si také může podle povahy a velikosti věci a podle majetku osoby dát
+poznamky:
+- n: 1
+  text: |-
+    Komorní a kuchyňský vůz zbrojmistra jsou uvedeny ve výčtu vozů na [[030v|fol. 30 v]].
+- n: 2
+  text: |-
+    Žold (Sold) je zde jednotka platu – jednoduchý měsíční žold prostého pěšáka; „zwen soldt“ = dvojnásobný, „vier soldt“ = čtyřnásobný žold.
+- n: 3
+  text: |-
+    Míněna pěší zbroj vedle jezdecké: zbrojmistr má v poli obvykle obojí zbroj a pachole mu ošetřuje pěší.

@@ -1,0 +1,53 @@
+id: rejstrik-1
+list: '[17] r'
+strana: recto
+sken: 39
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Volget ein kurtzer inhalt vnd bericht Aller fürnembsten stück darauff diss buch gefundiret ist / wie man dieselbigen in eyl an einem itzlichen blat finden soll etc.
+  cs: |-
+    Následuje krátký obsah a přehled všech nejpřednějších částí, na nichž je tato kniha založena, a jak je lze rychle vyhledat, každou na jejím listu atd.[^1]
+- typ: seznam
+  de:
+  - 'Stadt vnd Regiment einer gantzen besatzung der schlösser fol: 1'
+  - 'Was die funff wesentlichen stück einer ieden besatzung sein fol: 1'
+  - Was in der besatzung die trostlichste zuuersicht sey 1
+  - Artickelbrief vnd eid aller personen in der besatzung. 3
+  - Wieuil notwendiger personen in ein besatzung gehoren 4
+  - Weibs personen so in einer besatzung vonnothen sein 5
+  - Wie es in der besatzung mit dem geschütz gehalten wirdt 5
+  - Wie man den Krigsrath besetzen soll 7
+  - Wie man die wach besetzen soll 7
+  - Wo man aus gedrangter noth aufgeben mus 10
+  - Wie man mit ehren abziehen soll 11
+  - Der kriegsleuth prouit 13
+  - Stadt vnd Regiment der arclarey 15
+  - Wie der Krigsrath besetzt sol werden 17
+  cs:
+  - |-
+    [[001r|Stav a zřízení celé posádky hradů]] {Stadt} {besatzung} {schlösser}, fol. 1
+  - '[[001r|Jakých pět podstatných součástí má každá posádka]], fol. 1'
+  - '[[001v|Co je v posádce nejspolehlivější oporou]], fol. 1'
+  - |-
+    [[003v|Artikulní list a přísaha všech osob v posádce]] {Artickelbrief} {eid}, fol. 3
+  - '[[004v|Kolik nezbytných osob patří do posádky]], fol. 4'
+  - '[[005r|Ženy, jichž je v posádce zapotřebí]], fol. 5'
+  - '[[005v|Jak se v posádce zachází s děly]] {geschütz}, fol. 5'
+  - '[[007r|Jak se má obsadit válečná rada]], fol. 7'
+  - '[[007v|Jak se má obsadit stráž]] {wach}, fol. 7'
+  - '[[010v|Když je třeba se z tísnivé nouze vzdát]], fol. 10'
+  - '[[011r|Jak se má se ctí odtáhnout]], fol. 11'
+  - '[[013r|Požitky válečníků]] {kriegsleuth}, fol. 13[^2]'
+  - '[[015r|Stav a zřízení dělostřelectva]] {arclarey}, fol. 15'
+  - '[[017r|Jak má být obsazena válečná rada]], fol. 17'
+poznamky:
+- n: 1
+  text: |-
+    Rejstřík je psán kaligrafickou frakturou v jednom sloupci; tečkové vodítko mezi položkou a číslem listu nepřepisujeme. Čísla jsou původní inkoustovou foliací rukopisu (fol. 1 = první list vlastního textu) a označují celý list; odkaz vede na tu stranu listu (líc nebo rub), kde kapitola skutečně začíná. Rejstřík pokračuje na [[rejstrik-2|další straně]].
+- n: 2
+  text: |-
+    „prouit“ = Profit, tj. požitky (vedlejší příjmy k žoldu), nikoli proviant; stejně v položkách na [[rejstrik-4|čtvrté straně rejstříku]] („freiheit vnd prouit“).

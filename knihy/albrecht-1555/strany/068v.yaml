@@ -1,0 +1,50 @@
+id: 068v
+list: '68'
+strana: verso
+sken: 182
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Wan ein lerman wirt im veldt oder leger / so soll ein ieder auff den platz / dahin sein fendlein bescheiden ist / lauffen / vnd sunst on erlaubnus des heuptmans nindert hin lauffen /
+  cs: |-
+    Když nastane poplach {lerman} v poli nebo v ležení {leger}, má každý běžet na místo, kam je jeho praporec {fendlein} určen, a jinak bez svolení hejtmana {heuptmans} nikam neběhat.
+- typ: odstavec
+  de: |-
+    Wo einer oder mer / on ein paspharten / die allein der oberst heuptman zugeben hat / aus dem veldtleger zögen / den soll man nemen was sie haben / Vnd darzu von dem obersten im veldt weiter gestrafft werden / oder wo sie hinwegkomen / inen nachschriben / vnd ferner zu irer straff getrengt werden /
+  cs: |-
+    Kdyby jeden nebo více [lidí] odtáhli z polního ležení bez průvodního listu,[^1] který smí vydávat jedině nejvyšší hejtman, má se jim vzít, co mají, a kromě toho mají být plukovníkem {obersten} v poli dále potrestáni; anebo, kdyby utekli, má se za nimi psát [zatykač] a mají být dále přidrženi k trestu.
+- typ: odstavec
+  de: |-
+    So ein fendlein auff die wacht beschieden wirt / So soll der heuptman / fendrich / weybel / Edel vnd vnedel / eins iden fendleins / auff die wacht ziehen / vnd wie sich gebürt / wachen / welcher aber nit auff die wacht zeucht / oder von der wacht vor der zeit abgieng / der soll sunder alle gnadt von seinen Rotgesellen / mit willen seines heuptmans / bey einem halben gulden / oder nach gelegenheit der zeit / vnd nach erkentnus des heuptmans gestrafft werden
+  cs: |-
+    Když je praporec určen na stráž {wacht}, má hejtman, praporečník {fendrich}, šikovatel {weybel}, urozený i neurozený každého praporce táhnout na stráž a, jak se sluší, strážit. Kdo by však na stráž nešel nebo ze stráže odešel před časem, má být bez jakékoli milosti potrestán od svých rotních druhů {Rotgesellen} s vůlí svého hejtmana půl zlatým {gulden}, nebo podle okolností a podle rozhodnutí hejtmana.
+- typ: odstavec
+  de: |-
+    Es soll auch keiner kein andern wechter an sein stadt zuwachen bestellen / on erlaubnus seines heuptmans /
+  cs: |-
+    Také nikdo nemá bez svolení svého hejtmana najmout jiného strážného, aby strážil místo něho.
+- typ: odstavec
+  de: |-
+    Auffs lezt / wo einer oder mer / so die vorgeschribenen artickel einen oder mer nit hielten / verbrechen theten / soll derselbig oder dieselben peinlich als eydtbruchig gestrafft werden / nach erkantnus des obersten / vnd ob etwas in vorgemelten artickeln vergessen vnd nit gemelt were / das kriegsleuth zuhalten schuldig seindt / dieselben mishandler alle / sollen nach bescheidt des obersten heuptmans gestrafft werden /
+  cs: |-
+    Nakonec: kdyby jeden nebo více [lidí] nedodrželi jeden nebo více z výše zapsaných článků [a] dopustili se přečinu, má být ten nebo ti potrestáni útrpně {peinlich} jako křivopřísežníci podle rozhodnutí plukovníka. A kdyby bylo ve výše uvedených článcích něco zapomenuto a neuvedeno, co jsou válečníci {kriegsleuth} povinni dodržovat, mají být všichni takoví provinilci potrestáni podle rozhodnutí nejvyššího hejtmana.
+- typ: odstavec
+  de: |-
+    Vnd ob einer oder mer dise artickel / nicht recht gemerckt oder vergessen hette / der findet disen artickelbrieff bey dem obersten heuptman / vnd dem schultheisen / bey der einem er deshalben weiter vnderrichtung suchen soll vnd mag /
+  cs: |-
+    A kdyby si jeden nebo více [lidí] tyto články dobře nezapamatovali nebo je zapomněli, najde tento artikulní list {artickelbrieff} u nejvyššího hejtmana a u rychtáře {schultheisen}; u jednoho z nich má a smí hledat další poučení.
+- typ: odstavec
+  de: |-
+    Diser artickelbrieff soll aus beuelich vnd gegenwertigkeit des obersten heuptmans / oder seinem schreiber / den knechten im ring verstendlich vorgelesen / vnd inen darnach der schulthes geburende eydts pflicht darauff geben /
+  cs: |-
+    Tento artikulní list má být z rozkazu a v přítomnosti nejvyššího hejtmana, [ať jím samým], nebo jeho písařem, srozumitelně přečten knechtům {knechten} v kruhu {ring}; rychtář jim potom má na něj dát složit náležitou přísahu {eydts pflicht}.
+- typ: odstavec
+  de: |-
+    Der gemein man hat die gemeinen weybel vnd furirer zuerwelen / aber alle andere empter / soll der oberst heuptman von des kriegsherren wegen zubestellen haben / etc.
+  cs: |-
+    Obec {gemein man} má volit obecní šikovatele {gemeinen weybel} a furýry {furirer}, ale všechny ostatní úřady má obsazovat nejvyšší hejtman jménem válečného pána {kriegsherren} atd.
+poznamky:
+- n: 1
+  text: paspharten – Passport, průvodní list (propustka) k opuštění ležení.

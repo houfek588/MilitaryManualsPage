@@ -1,0 +1,35 @@
+id: 069v
+list: '69'
+strana: verso
+sken: 184
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    pferdt / wagen / gezelt / leger / Zu Suma alle pletz vnd stette / wie iczliche tafel mit iren Sumen vermeldet / wie mans aber vber lengt oder vber breit haben / wird hernach exempels weis vermeldet /
+  cs: |-
+    koně, vozy, stany {gezelt}, ležení {leger}, zkrátka všechna prostranství a místa, jak každá tabulka uvádí se svými součty. Jak je však mít do podélného nebo do příčného obdélníku,[^1] bude dále ukázáno na příkladech.
+- typ: nadpis
+  uroven: 3
+  de: Volget die erklerung vber die Tafel der knecht /
+  cs: Následuje výklad k tabulce knechtů {knecht}
+- typ: odstavec
+  de: |-
+    Zum ersten seindt gerissen 6 Rote linien vntersich / welche beschliessen funff Colummen / Vber der ersten Colunn bey der lincken handt stet geschriben / Suma der knecht / Vber der andern Colunn gegen der rechten handt stet geschriben wieuil knecht in ein glidt nebeneinander / Vber der dritten Colunn gegen der rechten handt stet geschriben / Glider hindereinander / Vber der vierten Colunn gegen der rechten hand stet geschriben Sel / Vber der funfften Colunn bey der rechten handt stet geschriben Rutten / Darnach seindt schwartze linien vber zwerch gezogen / fangen an / an der ersten roten linien bey der lincken handt / vnd strecken sich durch alle Rote linien / bis zu der rechten handt / Also volget von anfang bis zu ende der tafel /
+  cs: |-
+    Zaprvé je svisle dolů narýsováno 6 červených čar, které uzavírají pět sloupců. Nad prvním sloupcem po levé ruce je napsáno „součet knechtů“. Nad druhým sloupcem směrem doprava je napsáno „kolik knechtů v jedné řadě {glidt} vedle sebe“. Nad třetím sloupcem směrem doprava je napsáno „řady za sebou“. Nad čtvrtým sloupcem směrem doprava je napsáno „provazce“ {Sel} a nad pátým sloupcem po pravé ruce je napsáno „pruty“ {Rutten}. Potom jsou napříč vytaženy černé čáry; začínají u první červené čáry po levé ruce a táhnou se přes všechny červené čáry až k pravé ruce. Tak to pokračuje od začátku až do konce tabulky.
+- typ: nadpis
+  uroven: 3
+  de: Volget der gebrauch volgender Tafel der knecht
+  cs: Následuje užití následující tabulky knechtů
+- typ: odstavec
+  de: |-
+    Es ist anfenglich in der ersten Colunn zwischen den ersten zweien schwartzen zwerchlinien bey der lincken handt / durch ziffer gesezt 448 / bedeut mein erste Suma der knecht / wie daruber geschriben stet / Jn der andern Colunn gegen der rechten handt / vnd zwischen obgemelten zwerchlinien stet 32 bedeut das man 32 knecht in ein glidt nebeneinander soll stellen / wie daruber geschriben stet / Jn der dritten
+  cs: |-
+    Na začátku je v prvním sloupci po levé ruce mezi prvními dvěma černými příčnými čarami zapsáno číslicemi 448; to znamená můj první součet knechtů, jak je nad tím napsáno. Ve druhém sloupci směrem doprava a mezi výše zmíněnými příčnými čarami stojí 32; to znamená, že se má postavit 32 knechtů vedle sebe do jedné řady, jak je nad tím napsáno. Ve třetím
+poznamky:
+- n: 1
+  text: |-
+    vber lengt oder vber breit – prostranství delší než širší (podélné), nebo širší než delší, na rozdíl od „pravého čtyřhranného“ čtverce, pro který je tabulka spočtena.

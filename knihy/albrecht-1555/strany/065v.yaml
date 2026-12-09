@@ -1,0 +1,65 @@
+id: 065v
+list: '65'
+strana: verso
+sken: 176
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Dem profosen 6 Soldt thut 24 gulden /
+  cs: Profousovi {profosen} 6 žoldů {Soldt}, což činí 24 zlatých {gulden}.
+- typ: odstavec
+  de: Seinen 4 trabanten 8 Soldt thut 32 gulden /
+  cs: Jeho 4 drabantům {trabanten} 8 žoldů, což činí 32 zlatých.
+- typ: odstavec
+  de: Vier steckenknechten 8 Soldt thut 32 gulden /
+  cs: |-
+    Čtyřem profousovým pacholkům {steckenknechten} 8 žoldů, což činí 32 zlatých.
+- typ: odstavec
+  de: Dem nachrichter vnd seinem knecht 4 soldt / thut 16 gulden /
+  cs: Katovi {nachrichter} a jeho pacholkovi 4 žoldy, což činí 16 zlatých.
+- typ: odstavec
+  de: |-
+    Thut einen monat auff den profosen vnd seine beyhabende personen 104 gulden /
+  cs: |-
+    Na profousa a osoby, které má u sebe, to činí za měsíc 104 zlatých.[^1]
+- typ: odstavec
+  de: |-
+    Thut in suma eim monat lang auff die Regiments personen in irer besolldung 836 gulden /
+  cs: |-
+    Celkem to činí za jeden měsíc na osoby pluku {Regiments} na jejich žoldu {besolldung} 836 zlatých.[^2]
+- typ: odstavec
+  de: |-
+    Thut Suma sumarum auff der fußknecht Regiment besoldung / auff einen monat angefahr / 298124 gulden /
+  cs: |-
+    Celkový součet na žold pluku pěchoty {fußknecht} činí na jeden měsíc přibližně 298124 zlatých.[^3]
+- typ: odstavec
+  de: |-
+    Solche obgemelte fußknecht / mussen haben raum auff einem rechten gevierten platz / welcher 8 Sel ½ Rutten lang ist / vnd auch so breit / etc.
+  cs: |-
+    Tito výše uvedení pěšáci musí mít místo na pravém čtvercovém prostranství, které je dlouhé 8 provazců {Sel} [a] ½ prutu {Rutten} a stejně tak široké atd.[^4]
+- typ: odstavec
+  de: |-
+    Suma Sumarum der gantze vnkost der dreyer Regiment auff ein monat lang / In disem meinem vberschlag / ausbescheiden das furlon / So auf die profiant get / thut 768282 gulden /
+  cs: |-
+    Celkový součet veškerých nákladů tří pluků na jeden měsíc podle tohoto mého rozpočtu, kromě vozného, které jde na proviant {profiant}, činí 768282 zlatých.[^5]
+- typ: odstavec
+  de: |-
+    Suma Sumarum die drei Regiment Nemlich / Reisige / Fußknecht / Die gantz arclarey / sampt aller munition / schanzpaurn / wagenburgk wagen / vnd alles / was in meinem vberschlag gemeldet ist / mussen haben einen Raumen gevierten
+  cs: |-
+    Celkem: tři pluky, totiž jízda {Reisige}, pěchota a celé dělostřelectvo {arclarey} se vší municí {munition}, šancíři, vozy vozové hradby {wagenburgk} a vše, co je v mém rozpočtu uvedeno, musí mít prostorné čtvercové
+poznamky:
+- n: 1
+  text: Přepočet 24 + 32 + 32 + 16 = 104 zl. ✓.
+- n: 2
+  text: |-
+    Přepočet: šikovatelé 480 + rychtář se soudem 76 + vachmistr 16 + kvartýrmistr 12 + proviantmistři 32 + profous 104 = 720 zl.; s přehlídkovými komisaři (198½ zl., [[064v|fol. 64 v]]) by to bylo 918½ zl. Součet 836 zl. vyjde přesně tehdy, když se u komisařů vynechají oba vozy (198½ − 82½ = 116; 720 + 116 = 836) – vozy autor patrně počítá jinde.
+- n: 3
+  text: |-
+    Přepočet: 120 praporců 296160 + osoby pluku 836 = 296996 zl.; s osobami nejvyššího hejtmana (256½ zl., [[060v|fol. 60 v]]) 297252½ zl. Do uvedených 298124 zl. chybí 871½ zl., které text výslovně nerozepisuje (žold nejvyššího hejtmana a šesti plukovníků autor nechává na vůli válečného pána, [[060r|fol. 60 r]] a [[060v|60 v]]); součet proto nelze ověřit. Slovo angefahr = přibližně.
+- n: 4
+  text: |-
+    „8 Sel ½ Rutten“ = 80½ prutu = 1127 stop (1 prut = 14 stop, [[069r|fol. 69 r]]). Ověření: 60000 mužů × 21 čtverečních stop (7 × 3 stopy na muže) = 1260000 čtv. stop, odmocnina ≈ 1122,5 stopy ≈ 80,2 prutu ✓; stejný údaj má poslední řádek tabulky pěchoty (60375 mužů, [[072v|fol. 72 v]]).
+- n: 5
+  text: |-
+    Celkové náklady tří pluků (jízda, dělostřelectvo, pěchota) bez vozného za proviant; na jízdu a dělostřelectvo z toho připadá 768282 − 298124 = 470158 zl. Rozpočty jízdy a dělostřelectva stojí v jiných oddílech rukopisu, v této dávce součet ověřit nelze.

@@ -1,0 +1,39 @@
+id: 039v
+list: '39'
+strana: verso
+sken: 124
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Wan sie gemustert seint / so soll inen gelt gegeben werden / von stundan / wie andern kriegsleuthen / Es soll auch ir monat an vnd aus gan / wie andern arclarey personen / vnd ir soldt sollen al gleich sein / einem wie dem andern / alle monat vier gulden / Fendrich / Rotmeister / vnd Trumenschlager / gilt alles des orts einerley soldt / das ist vier gulden / Summa der tausent funffhundert schantzpauren / mit sampt irem heuptman / sechs tausent vnd sechtzehen gulden /
+  cs: |-
+    Když jsou přehlédnuti {gemustert}, mají jim být ihned vyplaceny peníze jako jiným válečníkům {kriegsleuthen}. Jejich měsíc má také začínat a končit jako u jiných osob dělostřelectva {arclarey} a jejich žold {soldt} má být pro všechny stejný, jednomu jako druhému, každý měsíc čtyři zlaté {gulden}. Praporečník {Fendrich}, rotmistr {Rotmeister} i bubeník – ti všichni tu mají jednaký žold, totiž čtyři zlaté. Úhrnem na tisíc pět set šancířů {schantzpauren} spolu s jejich hejtmanem {heuptman} šest tisíc šestnáct zlatých.[^1]
+- typ: nadpis
+  uroven: 2
+  de: Zeugwart bevelch /
+  cs: Povinnosti zbrojního správce {Zeugwart}
+- typ: odstavec
+  de: |-
+    Der zeugwart soll allen zeugk vnd die gantz munition in seinem bevelch haben / alles das er ins felt furt / soll im mit einem Inventari inuentiret vberantwort werden / darmit der zeugmeister dem kriegsherrn anzeigen kunde / was an der stadt / oder schloss / an zeug auffgangen sey vnd andern etc. oder was im vorrath da ist / oder was der gantz veldtzugk an kugeln / pulver vnd andern vnkosten genomen hab / sich ferner darnach haben zurichten /
+  cs: |-
+    Zbrojní správce má mít ve své správě všechnu výzbroj {zeugk} a veškerou munici {munition}. Všechno, co veze do pole, se mu má předat sepsané v inventáři, aby zbrojmistr {zeugmeister} mohl válečnému pánu {kriegsherrn} oznámit, co se u toho kterého města nebo hradu spotřebovalo výzbroje a jiného atd., nebo co je v zásobě, nebo co celé tažení spotřebovalo koulí {kugeln}, prachu {pulver} a jiných nákladů, a aby se podle toho mohl dále zařídit.
+- typ: odstavec
+  de: |-
+    Es soll im mit vleis verzeichnet werden / Souil kugeln / souil pulvers vnd also durchaus alle munition beschriben / auch alle nacht / was denselben tag auff gangen ist / vnd was in gedunckt / das zuwenig werden wil / soll er dem zeugmeister in geheim sagen / vnd sunst niemant eroffnen / Da kan der zeugmeister im kriegsrath wol meldung thun / das solcher mangel erstadt werdt / oder in ander weg sich die kriegsreth wissen zuhalten /
+  cs: |-
+    Má se mu to pečlivě zapsat: tolik koulí, tolik prachu, a tak veskrze všechna munice. Také každou noc [má zapsat], co se toho dne spotřebovalo; a čeho, jak se mu zdá, začíná být málo, to má tajně říci zbrojmistrovi a jinak to nikomu nesdělovat. Zbrojmistr to pak může ohlásit ve válečné radě, aby se takový nedostatek nahradil nebo aby se váleční radové {kriegsreth} věděli zařídit jinak.
+- typ: odstavec
+  de: |-
+    Vnd wo er der zeugwart von andern gefragt wirt / ob nit mangel an disem oder dem / soll er sich alweg mit gutem trost horen lassen / er hab sein noch gnug da sey noch kein mangel / damit dester weniger weiche vnder das kriegsvolck kumen muge /
+  cs: |-
+    A když se zbrojního správce jiní ptají, zda není nedostatek toho či onoho, má vždy dobře povzbudit: má toho ještě dost a ještě není žádný nedostatek, aby se mezi válečný lid {kriegsvolck} tím méně mohla dostat malomyslnost.[^2]
+- typ: odstavec
+  de: Der zeugwart / soll auch im ziehen / alle nacht die pulver wagen
+  cs: Zbrojní správce má také na pochodu každou noc vozy s prachem
+poznamky:
+- n: 1
+  text: 'Součet sedí: 1500 × 4 zl. = 6000 zl. + 16 zl. žold hejtmana = 6016 zl.'
+- n: 2
+  text: weiche – doslova „měkkost“, tj. ochablost, strach.

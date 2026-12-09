@@ -1,0 +1,81 @@
+id: 028v
+list: '28'
+strana: verso
+sken: 102
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Nun volgen hernach alle ander Munition wagen
+  cs: Nyní následují všechny ostatní vozy s municí {Munition}
+- typ: nadpis
+  uroven: 3
+  de: Zum ersten
+  cs: Zaprvé
+- typ: tabulka
+  de:
+  - - '6'
+    - |-
+      Bruckwagen / die sollen vor dem gantzen zeugk hinweg gen / mit dem Renfenlein / vor dem verlornen oder lauffenden hauffen / wen man an die graben kumpt / Die sich nicht wol Reiten oder waten lassen / sol man dieselben brucken vberwerffen / das Reutter vnd fusknecht folgen mugen / Darbey sollen sein etzliche Zimmerleuth vnd schantzpauren / die solche brucken vnd zimmerholtzer kunnen regiren vnd zu werck bringen /
+  - - '6'
+    - |-
+      Wagen die da furen drey im vorziehen / vnd drey im nachziehen / puluer / kugel / zindtpuluer / Zintstrick / Raumer / zu allerley feldtgeschutz / darzu gehoren 2 zeugdiener zu Ross / die den schlussel zu den puluer kasten haben / Dergleichen soll im nachzug 3 zeugwagen gehalten werden / auch mit zwen zeugdienern /
+  - - '3'
+    - wagen mit holtzaxen vnd Beiheln /
+  - - '3'
+    - wagen mit stein waffen / das ist maurer oder steinmetzen zeug etc.
+  - - '3'
+    - wagen mit pickeln /
+  - - '3'
+    - wagen mit hauen /
+  - - '6'
+    - wagen mit schauffeln vnd spaten /
+  - - '6'
+    - |-
+      wagen mit hebgezeugen / zu grossen vnd kleinen stucken / darbey / Esel Bock vnd ander setz klötzer / auch setzbaum / gestrobholtzer / Radtwinden vnd anders darzu gehorig / so man Buchsen schmiren wil / oder die buchsen von einem wag auff den andern heben sole /
+  - - '3'
+    - |-
+      wagen mit schmier / speck vnd öl vnd dergleichen was zum schmirben gehorig ist /
+  - - '3'
+    - wagen zu den eysern hebstangen /
+  - - '3'
+    - wagen mit hebbeumen /
+  cs:
+  - - '6'
+    - |-
+      mostních vozů {Bruckwagen}; ty mají jet před celým dělostřeleckým vlakem spolu s předvojovou korouhví před ztraceným neboli běžícím houfem {verlornen … hauffen}. Když se přijde k příkopům, které nelze dobře přejet na koni ani přebrodit, mají se přes ně položit tyto mosty, aby jízda {Reutter} a pěchota {fusknecht} mohly následovat. Při nich má být několik tesařů a šancířů, kteří umějí s takovými mosty a tesaným dřevem zacházet a uvést je do díla.
+  - - '6'
+    - |-
+      vozů, které vezou – tři v předním a tři v zadním voji – prach {puluer}, koule {kugel}, zápalný prach {zindtpuluer}, doutnák {Zintstrick} a škrabky[^1] ke všem druhům polních děl {feldtgeschutz}. K nim patří 2 zbrojní služebníci {zeugdiener} na koni, kteří mají klíče od truhel s prachem. Stejně tak se mají v zadním voji držet 3 zbrojní vozy, rovněž se dvěma zbrojními služebníky.
+  - - '3'
+    - vozy se sekerami na dřevo a sekyrkami[^2]
+  - - '3'
+    - |-
+      vozy s „kamennými zbraněmi“, to jest se zednickým nebo kamenickým nářadím atd.
+  - - '3'
+    - vozy s krumpáči
+  - - '3'
+    - vozy s motykami
+  - - '6'
+    - vozů s lopatami a rýči
+  - - '6'
+    - |-
+      vozů s kladkostroji k velkým i malým dělům {stucken}, k tomu zvedací kozy, tzv. osly a kozly {Bock}, a jiné podkládací špalky, také podkládací trámy, vzpěry[^3], kolové zvedáky a jiné k tomu patřící [věci] pro případ, že se mají děla mazat nebo překládat z jednoho vozu na druhý.
+  - - '3'
+    - |-
+      vozy s kolomazí, sádlem a olejem a podobnými věcmi, které patří k mazání
+  - - '3'
+    - vozy na železné sochory
+  - - '3'
+    - vozy s dřevěnými pákami (zdvihacími trámy)
+poznamky:
+- n: 1
+  text: |-
+    Rukopis „Raumer“ (Räumer) – nástroj k čištění hlavně nebo zápalného otvoru; přesný význam nejistý.
+- n: 2
+  text: |-
+    Rukopis „holtzaxen vnd Beiheln“ (Beihel = Beil, sekyrka); čtení „Beiheln“ nejisté.
+- n: 3
+  text: |-
+    Rukopis „gestrobholtzer“ – čtení nejisté; nejspíše Strebhölzer (vzpěry, opěrná dřeva). Stejné slovo stojí na fol. 29 r.

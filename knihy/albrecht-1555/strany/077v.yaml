@@ -1,0 +1,35 @@
+id: 077v
+list: '77'
+strana: verso
+sken: 198
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Dieweil man nun den feldtzug ins gemein hat wie vor nach leng ertzelt / Stet nun zubedencken wie man sich mit vortheil legern / vnd wie man sich in denselbigen leger halten soll etc.
+  cs: |-
+    Protože tedy máme tažení {feldtzug} obecně popsané, jak bylo výše obšírně vyloženo, je nyní třeba uvážit, jak se s výhodou utábořit a jak se v takovém ležení {leger} chovat atd.
+- typ: odstavec
+  de: |-
+    Zum ersten soll man durch verstendige vnd geschickte kriegsleuth / einen rechtschaffenen vnd gelegenen platz zu solchem leger aussehen / da man sich vor vberfall des feindes verwaren kan / auch da man frisch wasser / futterung vnd holtz bekumen kan / auch sich vleissig vmbsehen / ob nicht ein ander platz nahendt dabey lige da der feindt möcht grosseren vortheil haben / Auch soll derselbig platz zuuor mit vleis abgemessen sein / ob man mit dem gantzen zeug darauff raum habe / Solchen raum findet man allezeit hie in meinem vberschlag in allen tafeln wie gross der sein soll / es sein Reutter / knecht / wagen / oder pferdt / den es ist gar vil daran gelegen / wen man sich auff ein platz wil legern / da man nicht volkompnen vnd genugsamen raum hat / es gibt auch dem feindt ein grossen trost / so er weis das man in einem leger nicht rechtschaffene pletz / vnd zu einer rechtschaffenen ordnung kumen kan /
+  cs: |-
+    Zaprvé mají rozumní a zkušení válečníci {kriegsleuth} vyhledat pro takové ležení pořádné a vhodně položené místo, kde se lze uchránit před přepadením nepřítelem a kde lze dostat čerstvou vodu, píci {futterung} a dříví. Také se mají pilně rozhlédnout, zda poblíž neleží jiné místo, kde by nepřítel mohl mít větší výhodu. Také má být to místo předem pečlivě vyměřeno, zda je na něm dost místa pro celé vojsko. Jak velké takové místo má být, najde se vždy zde v mém rozpočtu ve všech tabulkách, ať jde o jezdce {Reutter}, knechty {knecht}, vozy či koně {pferdt}.[^1] Neboť velmi mnoho záleží na tom, chce-li se člověk utábořit na místě, kde nemá plný a dostatečný prostor. Dodává to také nepříteli velké povzbuzení, když ví, že v ležení nelze mít pořádná prostranství ani se dostat do pořádného šiku {ordnung}.
+- typ: odstavec
+  de: |-
+    So man nun ins leger kumbt soll man aller erst die schart bestellen von Reisigen vnd fusknechten / damit dieselbige bey tag vnd nacht ordentlich bestelt / das das gantze veldtleger versichert sey /
+  cs: |-
+    Když se pak přijde do ležení, má se nejprve obstarat obchůzka[^2] z jízdy {Reisigen} a pěchoty {fusknechten}, aby byla ve dne i v noci řádně obsazena a celé polní ležení {veldtleger} bylo zabezpečeno.
+- typ: odstavec
+  de: |-
+    Man soll auch das leger / so vor den feindten ist mit einem guten graben vmbher beschantzen vnd die wagenburgk inwendig darhinder schliessen / vnd die thor vnd pletz mit gutem geschutz versehen vnd versorgen / wie sich in einem izlichen leger geburt darnach die pletz vnd geng inwendig austeilen vnd in izlich regiment
+  cs: |-
+    Ležení, které stojí před nepřítelem, se má také dokola opevnit {beschantzen} dobrým příkopem a za ním uvnitř uzavřít vozovou hradbou {wagenburgk}; brány a prostranství se mají opatřit a zajistit dobrými děly {geschutz}, jak se v každém ležení sluší. Potom se mají uvnitř rozdělit prostranství a uličky a každý pluk {regiment}
+poznamky:
+- n: 1
+  text: |-
+    Tabulky jízdy ([[057v|fol. 57 v]] – [[059r|59 r]]) a knechtů ([[071r|fol. 71 r]] – [[072v|72 v]]) uvádějí u každého počtu i délku strany čtverce v provazcích a prutech.
+- n: 2
+  text: |-
+    schart – v rukopisu tak i na [[078r|fol. 78 r]] („die schart vnd alle andere wachen“); patrně zkrácené „Scharwacht“, obchůzková stráž.

@@ -1,0 +1,47 @@
+id: verse-1
+list: '[11] r'
+strana: recto
+sken: 27
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Hernach volget fast der gantze Jnhalt dises buchs Jn einer vorrede Reim weis gesetzt etc.
+  cs: |-
+    Následuje téměř celý obsah této knihy, sepsaný v předmluvě ve verších atd.[^1]
+- typ: verse
+  de:
+  - Was ein ieder herr mit frid haben kan
+  - darumb soll er kein krieg nicht fangen an
+  - Den kriegen ist grosse müh vnd arbeit /
+  - vnd gebürt dartzu grosse sorgfeltigkeit /
+  - Mit lauffen wachen reiten fru vnd spat /
+  - vnd weis doch niemant wie es zu letzt gerat /
+  - Mancher meint zugewinnen eine beut /
+  - der zu letzt landt vnd leuth darüber verleurt /
+  - Man sicht ser wol was kriegen vnd reisen /
+  - machen arme leuth witwen vnd weisen /
+  - Es kost auch vil leuth gut vnd gelt /
+  - on das es Gott gröslich missfelt /
+  cs:
+  - Čeho může kterýkoli pán dosáhnout v míru,
+  - kvůli tomu ať nezačíná žádnou válku.
+  - Neboť válčení je veliká námaha a práce
+  - 'a vyžaduje k tomu velikou péči:'
+  - běhání, bdění a ježdění časně i pozdě,
+  - a přece nikdo neví, jak to nakonec dopadne.
+  - Leckdo se domnívá, že získá kořist {beut},
+  - a nakonec přitom přijde o zemi i lid.
+  - Dobře je vidět, kolik válčení a vojenské výpravy[^2]
+  - nadělají chudých lidí, vdov a sirotků.
+  - Stojí to také mnoho lidí, statků a peněz,
+  - a nadto se to Bohu velice nelíbí.
+poznamky:
+- n: 1
+  text: |-
+    Nadpis rýmované předmluvy je psán kaligrafickou frakturou se zdobnou iniciálou; „Reim weis“ = rýmovaně, ve verších. Verše jsou v rukopisu psány po dvojverších (první verš s velkým písmenem vystrčen, druhý odsazen) bez oddělených slok; čárky (virgule) na koncích veršů jsou přepsány jako „/“. Znaménko nad u přepisujeme jako „ü“ jen tam, kde jde o přehlásku (müh, gebürt, darüber), jinak jako „u“ (zu, gut, thut).
+- n: 2
+  text: |-
+    „reisen“ – vojenské výpravy, tažení (Reise = válečná výprava), nikoli cestování.

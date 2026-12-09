@@ -1,0 +1,47 @@
+id: 016r
+list: '16'
+strana: recto
+sken: 77
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    So ich den Stadt vnd Regiment der arclarey / anregen wil / so muss ich das ganz Regiment melden / damit die vnderscheidt aller Regiment verstanden werden / wie eins aus dem andern fleust / vnd wie eins dem andern die handt peuth / vnd das eins on das ander nitt vil frucht wircken mag / sie sein gut beieinander /
+  cs: |-
+    Chci-li pojednat o stavu {Stadt} a zřízení dělostřelectva {arclarey}, musím uvést celé zřízení [vojska], aby se porozumělo rozdílům mezi všemi zřízeními: jak jedno vyplývá z druhého, jak jedno podává ruku druhému a že jedno bez druhého nemůže přinést mnoho užitku; dobře jsou jen pohromadě.
+- typ: odstavec
+  de: |-
+    Der oberst Veldtzeugmeister hat auch sein eigen Regiment / darzu sein eigen profosen /
+  cs: |-
+    Nejvyšší polní zbrojmistr {oberst Veldtzeugmeister} má také své vlastní zřízení a k tomu svého vlastního profousa {profosen}.
+- typ: odstavec
+  de: |-
+    Der oberst der fussknecht / hat auch seinen profosen / vnd ein Regiment / was aber der ietzgemelten profosen / empter sein / daruon wil ich ein kleine meldung thun / in besserer vnderricht vnd verstandt der arclarey zuuernemen /
+  cs: |-
+    Plukovník pěšáků {oberst der fussknecht} má také svého profousa a zřízení. Jaké jsou však úřady právě zmíněných profousů, o tom chci krátce pojednat, aby se lépe poučilo o dělostřelectvu a porozumělo mu.
+- typ: odstavec
+  de: |-
+    Der oberst veldtheuptman / hat auch seinen profosen / sampt seinen stecken knechten / der wirt genent der oberst veldt profoss / das ist als vil als ein veldtrichter / Der hat das malafiz zustraffen / etwan aus beuelich der obersten heuptleuth / Das ist in offenbarlichen sachen / da richt er aus beuelich on vrtheil / vnd sunderlich in sachen / die offenbarlich durch den Ernholt / den man herolt nent / vnd Trumeter verkundt / sein gebotten vnd verboten / aber in etlichen fellen / Richt er mit recht / desselben rechts ist er profoss Richter vber das bluet vnd fleisch / sampt seinen zuuerordenten schöpfen /
+  cs: |-
+    Nejvyšší polní hejtman {veldtheuptman} má také svého profousa i s jeho pacholky {stecken knechten}; ten se nazývá nejvyšší polní profous a je tolik co polní soudce. Ten má trestat hrdelní věci {malafiz}, někdy z rozkazu nejvyšších hejtmanů {heuptleuth}. To se týká zjevných věcí: v nich soudí z rozkazu bez rozsudku {vrtheil}, a zvláště ve věcech, které byly veřejně přikázány a zakázány skrze herolda {Ernholt} neboli herolta a trubače {Trumeter}. V některých případech však soudí právem; při tomto soudu je profous soudcem nad krví a masem[^1] spolu se svými přidělenými přísedícími {schöpfen}.
+- typ: odstavec
+  de: |-
+    So sich malafitz vnd ander strefflich sachen verlauffen oder begeben / die soll der strauss [?] der Ritterschafft / So er solchs gewar wurdt / augenscheinlich annemen / in die bandt / zuuerhafft / bis auff den feldtmarschalch / er hat darnach macht mit im vnd seiner thadt weiter zu handeln /
+  cs: |-
+    Když se přihodí nebo stanou hrdelní a jiné trestné věci, má [profous] rytířstva {Ritterschafft}[^2], jakmile se o tom dozví, [pachatele] zjevně dopadeného zatknout, dát do pout a držet ve vazbě až do [rozhodnutí] polního maršálka {feldtmarschalch}; ten má pak moc s ním a s jeho činem dále naložit.
+- typ: odstavec
+  de: |-
+    Darzu sollen sich die andern zwey Regiment der arclarey / vnd fussknecht profosen auch halten / vnd keiner dem andern eingreiffen / in die personen / so im nit zugehorig seindt / geschehe es aber das ein profos gefencklich iemants anneme / der nit in sein regiment gehörig / (Das doch ein ieder profos in etlichen fellen anzunemen gut macht het / sonderlich in offenbaren sachen / so soll doch er in darnach / so baldt er gewar wurdt wem der zugehorig / demselben Regiment obersten vberantworten /
+  cs: |-
+    Tak se mají chovat i profousové druhých dvou zřízení, dělostřelectva a pěšáků {fussknecht}, a žádný nemá zasahovat druhému do osob, které mu nepříslušejí. Stalo-li by se však, že by některý profous zatkl někoho, kdo nepatří k jeho zřízení – k čemuž má ovšem každý profous v některých případech plné právo, zvláště ve zjevných věcech –, má ho pak, jakmile se dozví, komu náleží, vydat veliteli téhož zřízení[^3].
+poznamky:
+- n: 1
+  text: |-
+    vber das bluet vnd fleisch – soudce „nad krví a masem“, tj. s pravomocí ukládat tresty na hrdle a na těle (hrdelní soud).
+- n: 2
+  text: |-
+    der strauss [?] der Ritterschafft – čtení nejisté, rukopis má zřetelně „strauss“ (či „frauss“), což nedává smysl; podle předchozí strany ([[015v|fol. 15 v]]: „den nent man der Ritterschafft profoss“) jde patrně o profousa rytířstva (jízdy). Snad písařská chyba.
+- n: 3
+  text: |-
+    Kulatá závorka otevřená v rukopisu před „Das doch“ není uzavřena; vsuvka končí patrně slovy „in offenbaren sachen“.

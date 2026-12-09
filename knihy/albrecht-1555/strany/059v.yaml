@@ -1,0 +1,44 @@
+id: 059v
+list: '59'
+strana: verso
+sken: 164
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Bericht vnd erklerung der mas / Nemlich Sel vnd rutten in welche mass die gantze werck figuren vnd tafeln / auch alle hauffen Reisigen vnd knecht geschutz wagen vnd pferdt veriunget ist /
+  cs: |-
+    Zpráva a výklad o míře, totiž o provazcích {Sel} a prutech {rutten}, v jaké míře je zmenšeno celé dílo – obrazce a tabulky, také všechny houfy {hauffen} jízdy {Reisigen} a pěchoty, děla {geschutz}, vozy a koně[^1]
+- typ: nadpis
+  uroven: 3
+  de: Volget die erclerung der mas
+  cs: Následuje výklad míry
+- typ: odstavec
+  de: |-
+    Ich hab hierunten gesetzt zwo rote linien welche gleich lang seindt / vnd dieselbigen mit schwartzen zwerchlinien vnderschieden / vnd bedeut allemal derselbigen vnterschid ein itzlichs ein sel / welchs mit ziffern von 1 bis 10 verzeichnet ist / Das seindt 10 sell / vnd seindt die ersten zwen vntterschidt wider mit kleinen zwerchlinien vntterzogen / In dem ersten vntterschidt bedeut itzlichs kleine spatium 1 Rut / wie mit kleinen ziffern vermeldet ist / In dem andern vntterschid bedeut itzlichs spatium 2 Rutten / wie das auch mit kleinen ziffern angezeigt ist
+  cs: |-
+    Zde dole jsem umístil dvě červené čáry, které jsou stejně dlouhé, a rozdělil je černými příčnými čarami. Každý z těch dílů znamená vždy jeden provazec; jsou označeny číslicemi od 1 do 10. To je 10 provazců. První dva díly jsou ještě rozděleny malými příčnými čarami. V prvním dílu znamená každé malé políčko (spatium) 1 prut, jak je naznačeno malými číslicemi. Ve druhém dílu znamená každé políčko 2 pruty, jak je také ukázáno malými číslicemi.[^2]
+- typ: nadpis
+  uroven: 3
+  de: Nun wil ich anzeigen wie solche mas gebraucht wirt /
+  cs: Nyní chci ukázat, jak se taková míra užívá
+- typ: odstavec
+  de: |-
+    Es seindt in disem buch vilerley figuren angezeigt / Als leger wagenburg / zugordnung / gros geschutz / schlachtordnung der reutter vnd knecht / Vnd ist bey keinem nicht geschriben wie gros solcher platz oder hauffen ist / das findet man alles in nachgesetzter mass / Nemlich so ich wissen wil / wie gros ein gevierter hauffen Reutter oder knecht sey / so nim ich einen zirckel / vnd span in von einander so weit als der hauffen am grosten ist / so ich nu die gros des hauffens mit dem zirckel genummen hab / So behalt ich denselbigen vnuerruckt / vnd setz in auff mein beygesetzte mass / dieselbige zeigt mir an wieuil sel vnd rutten derselbig platz gros ist / So ich die anzal hab so behalte ich die / Vnd gehe mit der in die Taffel / hab ich ein hauffen Reutter genummen so gehe ich in die Reutter Taffel / hab ich knecht / so gehe ich in die knecht taffel / such in den letzten zweien Columnen / vber welchen Sel vnd Rutten geschriben stet / wo ich dieselbig mein vorige anzal finde so zeigt mir dasselbig spatium gegen der lincken handt an wieuil ich reutter oder knecht in vorgemeltem hauffen hab / auch wieuil in ein glidt / auch wieuil glider hindereinander / Desgleichen geschicht mit allen pletzen dises gantzen buchs / sie sein gros oder klein
+  cs: |-
+    V této knize je ukázáno mnoho obrazců, jako ležení {leger}, vozová hradba {wagenburg}, pochodový šik {zugordnung}, velká děla, šiky {schlachtordnung} jezdců a pěchoty. U žádného však není napsáno, jak velké je takové prostranství nebo houf; to vše se najde podle níže umístěné míry. Chci-li totiž vědět, jak velký je čtvercový houf jezdců nebo pěšáků, vezmu kružidlo {zirckel} a roztáhnu je tak daleko, jak je houf v nejširším místě. Když jsem tedy velikost houfu kružidlem odměřil, podržím je beze změny a přiložím je na svou připojenou míru; ta mi ukáže, kolik provazců a prutů to prostranství měří. Když mám ten počet, zapamatuji si ho a jdu s ním do tabulky: vzal-li jsem houf jezdců, jdu do tabulky jezdců, mám-li pěšáky, jdu do tabulky pěchoty. Hledám v posledních dvou sloupcích, nad nimiž je napsáno „provazce“ a „pruty“; kde najdu ten svůj předchozí počet, tam mi tentýž řádek[^3] na levé straně ukáže, kolik jezdců nebo pěšáků mám ve zmíněném houfu, také kolik jich je v jedné řadě {glidt} a kolik řad za sebou. Stejně se postupuje se všemi prostranstvími v celé této knize, ať jsou velká nebo malá.
+- typ: obrazek
+  soubor: obrazec-164.jpg
+  popis: |-
+    Měřítko pod textem: dvě souběžné červené čáry rozdělené černými příčkami na 10 stejných dílů označených číslicemi 1–10; každý díl je 1 provazec. První díl je nahoře rozdělen na 10 malých políček s drobnými číslicemi 1–10 (po 1 prutu), druhý díl na 5 políček s číslicemi 2, 4, 6, 8, 10 (po 2 prutech). Celé měřítko tedy představuje 10 provazců = 100 prutů. Patří k výkladu na této straně; podle něho se kružidlem měří houfy, ležení a vozové hradby na obrazcích knihy a výsledek se vyhledá v tabulce jízdy ([[057v|fol. 57 v]]) nebo pěchoty ([[070v|fol. 70 v]]).
+poznamky:
+- n: 1
+  text: |-
+    veriunget – verjüngt, zmenšeno v měřítku („verjüngter Maßstab“ = zmenšené měřítko).
+- n: 2
+  text: |-
+    spatium (lat.) – mezera, políčko mezi dvěma příčkami. Délku prutu (14 stop) a stopy uvádí autor u tabulky pěchoty ([[069r|fol. 69 r]]).
+- n: 3
+  text: spatium – zde řádek tabulky mezi dvěma příčnými čarami.

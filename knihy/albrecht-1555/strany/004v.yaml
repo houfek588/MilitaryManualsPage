@@ -1,0 +1,64 @@
+id: 004v
+list: '4'
+strana: verso
+sken: 54
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Volgen hernach wieuil der notturfftigen personen in ein besatzung gehorig /
+  cs: Následuje, kolik potřebných osob patří do posádky
+- typ: odstavec
+  de: |-
+    Man soll die notturfftigen personen in einer besatzung / treffentlich bedencken / vnd melden / der man nit wol geraten mag / nach gross vnd gelegenheit der besatzung /
+  cs: |-
+    Potřebné osoby v posádce {besatzung}, bez nichž se nelze dobře obejít, je třeba důkladně promyslet a uvést, podle velikosti a povahy posádky.
+- typ: odstavec
+  de: |-
+    Zwen oder drey koch / doch das einer oder mer schlachten konnen / mit iren kuchenmeistern / welche kuchenmeister sampt dem kriegsherrn / die rechnungen vnd anschleg sollen helffen machen / auff souil / oder souil personen / musse man ein iar lang / der vnd iener profiant souil hundert haben /
+  cs: |-
+    Dva nebo tři kuchaři, z nichž však jeden nebo více musí umět porážet dobytek, s jejich kuchmistry; tito kuchmistři mají spolu s válečným pánem {kriegsherrn} pomáhat sestavovat účty a rozpočty: na tolik a tolik osob je třeba mít na rok toho a onoho proviantu {profiant} tolik a tolik set.
+- typ: odstavec
+  de: |-
+    Dartzu soll man ein oder zwen kelner haben / alles nach gelegenheit der grosse vnd klein des volcks / doch das sie fassbinder seindt /
+  cs: |-
+    K tomu je třeba mít jednoho nebo dva sklepníky, vše podle toho, jak velký či malý je počet lidu; ale mají to být bednáři.
+- typ: odstavec
+  de: |-
+    Ein oder zwen pecker / doch das sie dartzu das mulwerck kunen / oder ein mule wissen anzurichten oder zustellen /
+  cs: |-
+    Jeden nebo dva pekaři, kteří však k tomu musejí rozumět mlynářskému dílu, totiž umět zřídit nebo seřídit mlýn.
+- typ: odstavec
+  de: |-
+    Ein zwen oder mer schneider / darbey ein antzal gewandt / das soll mit barem gelt von einem ieden kriegsman / doch mit zimlicher mass / was es sonst bey den nachparn gelten mag / vngeuerlich / oder solch thuch an iren solden abziehen /
+  cs: |-
+    Jeden, dva nebo více krejčích a k tomu zásoba sukna; to má [zaplatit] každý válečník {kriegsman} hotovými penězi, avšak v přiměřené míře, zhruba za tolik, kolik stojí jinak u sousedů; nebo se takové sukno má strhnout z jejich žoldu {solden}.
+- typ: odstavec
+  de: |-
+    Einen oder mer schuchmacher / dartzu wil auch von notten sein / Im schloss ein antzal bereit leder / den kriegsleuthen solchs vmb ir gelt zugeben /
+  cs: |-
+    Jednoho nebo více ševců; k tomu bude také zapotřebí mít na hradě {schloss} zásobu vydělané kůže, aby se válečníkům prodávala za jejich peníze.
+- typ: odstavec
+  de: |-
+    Ein schmidt mit seinem knecht / vnd ein schlosser / die drey sollen einander helffen / zu dem schmiden vnd schlosserwerck / Jeder nach seinem vermugen /
+  cs: |-
+    Jednoho kováře s jeho tovaryšem a jednoho zámečníka; ti tři si mají navzájem pomáhat při kovářské a zámečnické práci, každý podle svých sil.
+- typ: odstavec
+  de: |-
+    Desgleichen ein dischler mit seinem knecht / dartzu zwen oder drey zimmerleuth / vnd auch souil steinmetzen vnd meurer dartzu / Jedes handtwerck mit seinem werckzeug / vnd anders dartzu gehorig / als dem schmidt eysen / stahel / vnd dergleichen
+  cs: |-
+    Rovněž jednoho truhláře s jeho tovaryšem, k tomu dva nebo tři tesaře a také stejný počet kameníků a zedníků; každé řemeslo s jeho nářadím a jiným, co k tomu patří, jako kováři železo, ocel a podobně.
+- typ: odstavec
+  de: |-
+    Es soll auch bey der besatzung ein vberlauff der handtwaffen / als pickel / hauen / schauffeln vnd anders zu der arbeit gehalten werden / Es begibt sich offt / das vil ander mussen handt anlegen zu der arbeit / vnd sonderlich so die feindt anfahen zu schiessen / so die zimer vnd ander gebew fallen werden / widerumb zu reumen / darumb bedarf man ein antzal axen / vnd handtbeyhel / des alles nach klein vnd grosse / der sach vnd platz / vnd menge des volcks / dartzu gehorendt / auch hebeisen vnd handt dremel /
+  cs: |-
+    Také se má v posádce držet nadbytek ručního nářadí[^1], jako krumpáčů, motyk, lopat a jiného k práci. Často se totiž stává, že k práci musí přiložit ruku mnoho dalších lidí, zvláště když nepřátelé začnou střílet a tesařské konstrukce a jiné stavby se zřítí a je třeba je opět odklidit. Proto je potřeba řada seker a ručních sekyrek, to vše podle toho, jak malá či velká je věc, místo a množství lidu, a k tomu také páčidla a ruční sochory[^2].
+poznamky:
+- n: 1
+  text: |-
+    handtwaffen – zde ne zbraně, nýbrž ruční pracovní nářadí (výčet: krumpáče, motyky, lopaty).
+- n: 2
+  text: |-
+    handt dremel – ruční sochor, páka (Drämel, Trämel = trámek, sochor), spolu s hebeisen (páčidlem) k odklízení trosek.

@@ -1,0 +1,52 @@
+id: 068r
+list: '68'
+strana: recto
+sken: 181
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    kumpt / soll keiner daruber fallen oder eingreiffen / ehe die zuuor gesezt wurdt / Vnd wo ir in des kriegsherren / oder andern der freundt landt ziehendt / soll ein ieder schon bezalen / vnd niemants beschedigen / Es soll auch niemants vor dem leger verkauffen oder profiant nemen bey leib straff /
+  cs: |-
+    přichází, nemá se na něj nikdo vrhat ani po něm sahat, dokud na něj nebude nejprve stanovena cena.[^1] A kde potáhnete zemí válečného pána {kriegsherren} nebo jiných přátel, má každý řádně platit a nikomu neškodit. Také nemá nikdo před ležením {leger} prodávat ani brát proviant {profiant}, pod tělesným trestem.
+- typ: odstavec
+  de: |-
+    Ob der profoss oder seine knecht einen oder mer / so vngehorsam seindt / vnd mishandelt / annemen wolten / so soll sie niemant daran hindern oder darwider rathen / oder sich des annemen / bey leib straff / Vnd so einer oder mer / den profosen oder seinen knechten / ein gefangenen verhinderten / vnd der mishandler dardurch hinweg keme / so soll derselb oder dieselben so darzu geholffen haben / an des mishandlers stadt gestrafft vnd durch den profosen angenummen werden /
+  cs: |-
+    Kdyby profous {profoss} nebo jeho pacholci chtěli zatknout jednoho nebo více [lidí], kteří jsou neposlušní a provinili se, nemá jim v tom nikdo bránit ani od toho zrazovat ani se [provinilce] zastávat, pod tělesným trestem. A kdyby jeden nebo více [lidí] profousovi nebo jeho pacholkům překazili [zatčení] zajatce a provinilec tím unikl, má být ten nebo ti, kdo mu k tomu pomohli, potrestán místo provinilce a profous ho má zatknout.
+- typ: odstavec
+  de: |-
+    Das zutrincken soll dermassen verbothen sein / wo einer in der vollen weis etwas mishandelt / so soll er gleich als wol gestrafft werden als were er nuchtern / auch keiner den andern zu solchem trincken nötten /
+  cs: |-
+    Připíjení {zutrincken} má být zakázáno tak, že kdo by se v opilosti něčeho dopustil, má být potrestán stejně, jako kdyby byl střízlivý; a také nikdo nemá druhého k takovému pití nutit.
+- typ: odstavec
+  de: |-
+    Wo ein zug beschicht soll keiner aus der ordnung ziehen / on geburliche vrsach / wo aber einer in solchem vngehorsam vnd verechtlich wer / so sollen die heuptleuth oder weybel / mit hulff vnd handthabung gemeiner knecht / die vngehorsamen mit gemeinem gewalt in die ordnung triben / sie berauben / vnd inen nemen was sie haben /
+  cs: |-
+    Když se táhne, nemá nikdo bez náležité příčiny vystupovat ze šiku {ordnung}. Kdyby však byl někdo v tom neposlušný a pohrdavý, mají hejtmani nebo šikovatelé {weybel} s pomocí a přičiněním obyčejných knechtů {knecht} zahnat neposlušné společnou mocí do šiku, oloupit je a vzít jim, co mají.
+- typ: odstavec
+  de: |-
+    Wo man schlachten / Sturme / oder eroberung thete / wie das were / so soll sich niemants vmb das gut annemen noch plundern / oder aus der ordnung noch vom hauffen thun / es sey dan die walstadt vnd platz zuuor erobert / sunder in guter ordnung bleiben /
+  cs: |-
+    Kdyby se sváděly bitvy, útoky {Sturme} nebo dobývání, ať by to bylo jakkoli, nemá se nikdo starat o statky ani plenit ani vystupovat ze šiku nebo z houfu, dokud nebude bojiště a místo nejprve dobyto, nýbrž [má] zůstat v dobrém pořádku.
+- typ: odstavec
+  de: |-
+    Es soll keiner auff dem spilplatz oder am spil / an des andern guten willen / nichts auffheben / vnd kein teutscher mit ein andern von einer andern nation spilen / damit dester minder vnwillen entstehe / bey schwerer straff /
+  cs: |-
+    Nikdo nemá na místě ke hře ani při hře bez dobré vůle druhého nic brát[^2] a žádný Němec nemá hrát s někým jiným z jiného národa, aby vznikalo tím méně nevole, pod těžkým trestem.
+- typ: odstavec
+  de: |-
+    Es soll auch ein ieder den nachrichter / bey seiner freyheit bleiben lassen /
+  cs: |-
+    Také má každý nechat kata {nachrichter} při jeho výsadě {freyheit}.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Tj. dokud proviantmistr nestanoví na přivezené zboží cenu (Satz, „setzen“); teprve pak se smí kupovat.
+- n: 2
+  text: auffheben – vzít (zvednout) peníze ze hry, sázku nebo výhru.
+- n: 3
+  text: |-
+    Kat byl ve vojsku nedotknutelný; kdo by mu ublížil nebo mu bránil ve výkonu úřadu, propadal trestu.

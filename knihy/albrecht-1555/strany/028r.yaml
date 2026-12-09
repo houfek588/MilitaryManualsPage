@@ -1,0 +1,28 @@
+id: 028r
+list: '28'
+strana: recto
+sken: 101
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    des tags ein ort / vnd auff 8 pferdt 3 knecht / Thut zu den 50 stucken 158 knecht / Jedem des tags ein ort / Zu solchen 50 stucken gehoren 25 schutzen / jedem ein monat 8 gulden / vnd 25 handtlanger / jedem des tags ein ort / kosten die 50 stuck / mit sampt schutzen handtlangern vnd pferden / auff ein monat 4722½ gulden / Solche 50 stuck / sampt kugel / puluerwagen / vnd allen den pferden / so darvor ziehen / mussen haben raum auff einem rechten geuierten platz / welcher 1 Sel 3 Rutten an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    denně jeden ort {ort} a na každých 8 koní {pferdt} [připadají] 3 pacholci. To činí k 50 dělům {stucken} 158 pacholků, každému denně jeden ort. K těmto 50 dělům patří 25 střelců {schutzen}, každému měsíčně 8 zlatých {gulden}, a 25 pomocníků u děla {handtlanger}, každému denně jeden ort. Těch 50 děl i se střelci, pomocníky a koňmi stojí na měsíc 4722½ zlatého.[^1] Těchto 50 děl spolu s vozy na koule {kugel} a prach {puluerwagen} a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně dlouhé 1 provazec {Sel} a 3 pruty {Rutten}[^2] a právě tak široké.
+- typ: odstavec
+  de: |-
+    Suma aller stuck / gros vnd klein / in meinem anschlag / sein 232. Darzu gehoren 1660 wagen / die kugel vnd puluer furen / auch die grosten Ror vnd gefes / Zu solchen stucken vnd wagen / gehören 8058 pferdt / fur allen stucken vnd wagen zuziehen / Zu solchem geschutz / wagen vnd pferden / gehören 3546 person / alle wie vor in einem Jetzlichen geschlecht gemeldet ist / Vff solche personen pferdt vnd wagen / gehört ein monat lang besoldung 87586 gulden
+  cs: |-
+    Součet všech děl, velkých i malých, činí v mém rozpočtu 232. K nim patří 1660 vozů, které vezou koule a prach a také největší hlavně {Ror} a lafety {gefes}. K těmto dělům a vozům patří 8058 koní, aby táhli všechna děla a vozy. K tomuto dělostřelectvu {geschutz}, vozům a koním patří 3546 osob, vše tak, jak bylo výše uvedeno u každého jednotlivého druhu. Na tyto osoby, koně a vozy připadá na jeden měsíc žold 87 586 zlatých.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Přepočet (měsíc = 30 dní, ort = ¼ zlatého, tedy 7½ zlatého měsíčně): 420 koní (podle předchozí strany) × 7½ = 3150 zl.; 158 pacholků (420 : 8 × 3 = 157½, zaokrouhleno nahoru) × 7½ = 1185 zl.; 25 střelců × 8 = 200 zl.; 25 pomocníků × 7½ = 187½ zl.; celkem 4722½ zl. – souhlasí s rukopisem.
+- n: 2
+  text: |-
+    Provazec (Seil) = 10 prutů (srov. [[031v|fol. 31 v]]: „welchs Sel 10 Rutten lang ist“); strana prostranství tedy měří 13 prutů.
+- n: 3
+  text: |-
+    Souhrn za všech 15 druhů děl ([[018r|fol. 18 r]] – 28 r) souhlasí se souhrny jednotlivých druhů: 232 kusů = 8 + 8 + 8 + 8 + 10 + 4 + 8 + 12 + 20 + 16 + 20 + 16 + 20 + 24 + 50; 1660 vozů = 1526 vozů na koule a prach + 66 těžkých kusů (druhy 1–8) × 2 vozy na hlaveň a lafetu + 2 vozy malých mortýrů; 8058 koní a 87 586 zl. = součty koní a měsíčních nákladů všech 15 druhů (včetně chybných dílčích částek na fol. 20 r, 22 r, 22 v a 26 r); 3546 osob = 3040 pacholků + 243 puškařů a střelců + 263 pomocníků.

@@ -1,0 +1,65 @@
+id: 082r
+list: '82'
+strana: recto
+sken: 207
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Nun volget hernach alle prouiant
+  cs: Nyní následuje veškerý proviant {prouiant}
+- typ: odstavec
+  de: |-
+    Zum ersten Der vberschlag des Brots auff alle personen so in meinem vberschlag gemeldet sein / wie volget etc.
+  cs: |-
+    Zaprvé rozpočet chleba na všechny osoby, které jsou uvedeny v mém rozpočtu, jak následuje atd.
+- typ: seznam
+  de:
+  - 20000. Gereisiger personen
+  - 60000. Fusknecht
+  - 2000. Wagenknecht zu der Reisigen wägen /
+  - |-
+    3546 Personen zu allem geschutz so man auff der achsen furet / Buchsenmeister / handtlanger / wagenknecht /
+  - |-
+    196 Beampte personen in der arclarey Zeugmeister / Zeugwart / sein schreiber / Trabanten / Schantzmeister / Wagenburgmeister / sein spil / profoss / handtwercksleuthe / wie zuuor im zug nach leng gemeldet etc.
+  - |-
+    774. Wagenknecht zu den gemeinen arclarey wagen / vnd schif bruck wagen etc.
+  - |-
+    561. Wagenknecht zu den ledigen pferden die bey dem grossen geschutz werden gefurt etc.
+  - 1501 personen Der heuptman mit seinen schantzpauren etc.
+  - 2250 Wagenknecht zu den wagenburg wagen
+  cs:
+  - 20000 osob jízdy
+  - 60000 pěšáků {Fusknecht}
+  - 2000 vozových pacholků k vozům jízdy {Reisigen}
+  - |-
+    3546 osob ke všem dělům {geschutz}, která se vezou na osách:[^1] puškaři {Buchsenmeister}, pomocníci a vozoví pacholci
+  - |-
+    196 úředních osob v dělostřelectvu {arclarey}: zbrojmistr {Zeugmeister}, zbrojní správce {Zeugwart}, jeho písař {schreiber}, drabanti {Trabanten}, šancmistr {Schantzmeister}, mistr vozové hradby {Wagenburgmeister}, jeho hudba {spil}, profous {profoss} a řemeslníci, jak bylo dříve obšírně řečeno u tažení atd.
+  - |-
+    774 vozových pacholků k obyčejným vozům dělostřelectva a k vozům lodního mostu atd.
+  - |-
+    561 vozových pacholků k volným koním, kteří se vedou u velkých děl atd.
+  - '1501 osob: hejtman {heuptman} se svými šancíři atd.'
+  - 2250 vozových pacholků k vozům vozové hradby {wagenburg}
+- typ: odstavec
+  de: Thut in Summa 90801 person.
+  cs: Činí celkem 90801 osob.[^2]
+- typ: odstavec
+  de: |-
+    Auff solche Suma personen / wie obgemelt zuvberschlahen wieuil man Brot auff einen tag mus haben / Darnach auff einen gantzen monat / kan ich nicht besser vnd gewisser machen / den durch die gewicht / vnd wigt mir ein scheffel Rocken alhie zu Konigsperg an preüscher gewicht 94 ℔ / derselbigen ℔ 128 gehn auff einen zentner / so mir nun solcher scheffel korn zu mel gemacht wirdt vnd nichts dauon kumpt / so lass ich in redenen / vnd befinde so er gereden ist / das die kleien 14 ℔ wegen / die komen von den 94 pfunden / Solich mel lass ich durch den becker zu Brot backen / vnd lass gerad 40 brot aus vorgemeltem scheffel mel backen / welcher Brot eines geradt 2 ℔ wigt / den so das Brot gebacken ist / so vergleicht es sich an der gewicht mit dem mel / vnd wirt gefunden / das die vorgemelten 40 brot geradt 80 ℔ wegen / gleich dem mel / so sie recht gebacken seindt / Solcher brot eines gibt man des tags auff ein person / damit kan einer des tags reichlich vnd wol zukomen /
+  cs: |-
+    Rozpočítat na takový počet osob, jak je výše uveden, kolik chleba je třeba na jeden den a potom na celý měsíc, to nedokážu lépe a jistěji než podle váhy. Korec {scheffel} žita mi zde v Královci váží pruskou váhou 94 liber; těch liber jde 128 na jeden cent {zentner}. Když mi pak takový korec obilí semelou na mouku a nic z něho neubude, nechám jej prosít,[^3] a když je prosetý, zjistím, že otruby váží 14 liber; ty ubudou z 94 liber {pfunden}. Tu mouku nechám pekařem upéct na chléb, a to přesně 40 chlebů z uvedeného korce mouky, z nichž každý váží přesně 2 libry. Neboť když je chléb upečen, vyrovná se váhou mouce, a zjistí se, že zmíněných 40 chlebů váží přesně 80 liber, stejně jako mouka, jsou-li správně upečeny. Jeden takový chléb se dává na osobu na den; tím si člověk na den hojně a dobře vystačí.[^4]
+poznamky:
+- n: 1
+  text: auff der achsen furet – vezou se na kolech, tj. na lafetách a vozech.
+- n: 2
+  text: |-
+    Přepočet: 20000 + 60000 + 2000 + 3546 + 196 + 774 + 561 + 1501 + 2250 = 90828, rukopis uvádí 90801 (o 27 méně); s 90801 počítá i rozpočet chleba na [[082v|fol. 82 v]]. Rozdíl pochází ze souhrnu dělostřelectva na [[048r|fol. 48 r]], který pro úředníky, vozové pacholky, pacholky u volných koní a šancíře uvádí 3005 osob, kdežto položky zde dávají 196 + 774 + 561 + 1501 = 3032. S 3005 vychází součet 90801 přesně. Číslo 774 odpovídá 516 vozům dělostřelectva po 4 koních při 3 pacholcích na 8 koní (2064 × 3/8 = 774), nejde tedy patrně o přehozené číslice.
+- n: 3
+  text: |-
+    in redenen / gereden – „ihn räden“, prosít sítem (räden, reden = prosévat); čtení slova „redenen“ nejisté.
+- n: 4
+  text: |-
+    Přepočet: 94 − 14 = 80 liber mouky = 40 chlebů × 2 libry ✓. Cent má podle textu 128 pruských liber.

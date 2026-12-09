@@ -1,0 +1,71 @@
+id: 050v
+list: '50'
+strana: verso
+sken: 146
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Darnach die wagen mit den harnischen / platnern / vnd iren gezeugen /
+  cs: Potom vozy se zbrojí {harnischen}, s platnéři[^1] a jejich nářadím.
+- typ: odstavec
+  de: Darnach die wagen mit den Satlern / vbrigen kommeten vnd setteln /
+  cs: Potom vozy se sedláři, s ostatními chomouty a sedly.
+- typ: odstavec
+  de: Darnach alle wagen mit den vbrigen Redern /
+  cs: Potom všechny vozy s náhradními koly.
+- typ: odstavec
+  de: Darnach die wagen mit den lonstangen vnd silscheitern /
+  cs: Potom vozy s tyčemi a vahadly.[^2]
+- typ: odstavec
+  de: Darnach die wagen mit den seilern vnd irem hanff /
+  cs: Potom vozy s provazníky a jejich konopím.
+- typ: odstavec
+  de: |-
+    Darnach die wagen mit den seufften / darin man die verwundten herren furt /
+  cs: Potom vozy s nosítky,[^3] v nichž se vezou ranění páni.
+- typ: odstavec
+  de: |-
+    Darnach die wagen mit den muldern / schubkarren vnd tragkorben / die schantzkorb damit zufullen /
+  cs: |-
+    Potom vozy s necky, trakaři a nosnými koši, jimiž se plní šancovní koše {schantzkorb}.
+- typ: odstavec
+  de: Darnach die wagen mit vbrigen achssen vnd halben gefessen /
+  cs: Potom vozy s náhradními osami a polovinami lafet {gefessen}.[^4]
+- typ: odstavec
+  de: Darnach die wagen mit zeltstangen vnd baumen /
+  cs: Potom vozy se stanovými tyčemi a kůly.
+- typ: odstavec
+  de: Darnach die wagen mit den zimmerholtzern /
+  cs: Potom vozy s trámy.
+- typ: odstavec
+  de: Darnach die wagen mit den sturmleittern / vnd was darzu gehorig /
+  cs: Potom vozy s útočnými žebříky {sturmleittern} a s tím, co k nim patří.
+- typ: odstavec
+  de: Darnach des zeugwarten wagen /
+  cs: Potom vůz zbrojního správce {zeugwarten}.
+- typ: odstavec
+  de: |-
+    Darnach des zeugmeisters vnd ander obersten wagen / volgen ordentlich hernach /
+  cs: |-
+    Potom vozy zbrojmistra {zeugmeisters} a jiných vyšších velitelů; ty následují spořádaně za sebou.
+- typ: odstavec
+  de: |-
+    Darnach zehen gezelt wagen / die dem feldtherren seine gezelt mit irer zugehorung furen /
+  cs: |-
+    Potom deset vozů se stany, které vezou vojevůdci {feldtherren} jeho stany s jejich příslušenstvím.
+- typ: odstavec
+  de: Darnach volgen aller Reisigen wagen /
+  cs: Potom následují vozy veškeré jízdy {Reisigen}.
+poznamky:
+- n: 1
+  text: |-
+    platnern – platnéři (Plattner), zbrojíři zhotovující a opravující plátovou zbroj.
+- n: 2
+  text: |-
+    lonstangen vnd silscheitern – silscheiter (Sielscheit) = vahadla (orčíky), k nimž se zapřahají postraňky, srov. „Silscheitern“ na [[029r|fol. 29 r]]; lonstangen snad tyče se zákolníky (Lohn, Lünse) nebo náhradní ojnice – význam nejistý.
+- n: 3
+  text: seufften – nosítka (Sänften), zavěšená lůžka pro raněné.
+- n: 4
+  text: |-
+    halben gefessen – nejspíše poloviny (boční stěny) lafet jako náhradní díly, srov. [[029r|fol. 29 r]] („wagen mit halben gefessen … zu jedem ein par“).

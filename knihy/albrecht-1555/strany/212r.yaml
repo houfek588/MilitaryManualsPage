@@ -1,0 +1,87 @@
+id: 212r
+list: '212'
+strana: recto
+sken: 412
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - - Cohortes quingentarias
+    - 8 füren
+    - 8 wasche
+  - - Centurias
+    - 40 füren
+    - 40 Agae
+  - - Decurias
+    - 400 füren
+    - decuriones 400
+  cs:
+  - - kohorty po pěti stech
+    - 8 vůdců
+    - 8 pašů
+  - - centurie
+    - 40 vůdců
+    - 40 agů
+  - - dekurie
+    - 400 vůdců
+    - 400 dekurionů
+- typ: odstavec
+  de: |-
+    Suma aller fürer in einer einlitzigen das die lateiner Simplar nennen seindt 453.
+  cs: |-
+    Součet všech vůdců v jedné jednoduché [části], kterou Latiníci nazývají simplar, je 453.[^1]
+- typ: nadpis
+  uroven: 2
+  de: Nun volgen etlich stuck welche nötig zuberat schlagen vnd zubedencken
+  cs: Nyní následují některé body, které je nutné uvážit a promyslet[^2]
+- typ: odstavec
+  de: |-
+    1. Ob es vertreglicher dergestalt wie bisher in vnsern ordnungen / gebreuchen zu kriegen gepfleget / wider vnd kegen solche ordnung des Türcken zu kriegen sey /
+  cs: |-
+    1. Zda je výhodnější válčit proti takovému šiku {ordnung} Turka tak, jak jsme dosud byli zvyklí válčit v našich šicích a podle našich zvyklostí.
+- typ: odstavec
+  de: |-
+    2. Ob die viereckicht ordnung / so gemeinlich von vns gebraucht / wider des Türcken ordnung bequem sey /
+  cs: |-
+    2. Zda je čtverhranný šik, kterého obvykle užíváme, vhodný proti šiku Turka.
+- typ: odstavec
+  de: |-
+    3. Ob wider alle seine getheilte hauffen / vnser ordnung zustellen / oder aber ob ein theil seiner ordnung vnd hauffen anzugreiffen / vnd in waser mas / gestalt vnd figur /
+  cs: |-
+    3. Zda postavit náš šik proti všem jeho rozděleným houfům {hauffen}, anebo zda napadnout jen část jeho šiku a houfů, a v jaké míře, podobě a obrazci.
+- typ: odstavec
+  de: |-
+    4. Weil auch bey den alten Romern die legiones gehalten / dieselb auch vngeuerlich 6000 starck gewesen / ob nicht besser sey / solche legiones von newem wider anzurichten / vnd die ordnung nach weise der alten Romer zuhalten /
+  cs: |-
+    4. Protože i staří Římané drželi legie, které čítaly přibližně 6000 mužů, zda by nebylo lepší takové legie znovu zřídit a držet šik po způsobu starých Římanů.
+- typ: odstavec
+  de: |-
+    5. Ob nützer sey / Jnen mit gerüster ordnung anzugreiffen / vnd im weichen gleicher gewalt zuumbziehen / oder aber allein zu stehn sey / vnd von im den angriff zuleiden /
+  cs: |-
+    5. Zda je užitečnější napadnout je připraveným šikem a při jeho ústupu [ho] stejnou silou obklíčit, anebo jen stát a snášet jeho útok.
+- typ: odstavec
+  de: |-
+    6. Ob vertreglicher sey Jnen an zugen vnd engen wegen / sunder ordnung / das ist / do er nit geordenet / anzugreiffen / den in offnem felde wol geordent vnd geschickt /
+  cs: |-
+    6. Zda je výhodnější napadnout ho na pochodu a na úzkých cestách bez šiku, to jest tam, kde není seřazen, než v otevřeném poli, [kde je] dobře seřazen a připraven.
+- typ: odstavec
+  de: |-
+    7. Wie die leger mögen zum forderlichsten / oder vertreglichsten geschlagen werden / vnd ob es zurathen sey / dieselb sampt der ordnung mit wagenburgk / oder anderer befestigung vnsere seitten zuschutzen oder nicht /
+  cs: |-
+    7. Jak se mohou ležení {leger} rozbít co nejpříhodněji neboli nejvýhodněji a zda je radno je i se šikem chránit po našich stranách vozovou hradbou {wagenburgk} nebo jiným opevněním, či nikoli.
+- typ: odstavec
+  de: |-
+    8. Item wie die besatzung hinter sich zulassen sey / vnd die wege vnd stege zubefestigen / auf das die türckische reisigen vns den pass nicht nemen / vnd wie die schiffreichen fliesser durch befestigung der Castel oder plockheuser zubewahren / auf das kein gewalt durch seine nassaden / denen so fitalien füren zubefahren /
+  cs: |-
+    8. Dále jak zanechat za sebou posádku {besatzung} a opevnit cesty a stezky, aby nám turecká jízda {reisigen} nezabrala průsmyk {pass}; a jak opevněním kastelů nebo srubů chránit splavné řeky, aby se ti, kdo vezou potraviny, nemuseli obávat žádného násilí od jeho nasád.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Přehled simplaru (začíná na [[211v|fol. 211 v]]): 1 nejvyšší paša + 4 vůdci kohort po tisíci (sandžakbegové) + 8 vůdců kohort po pěti stech (pašové) + 40 agů + 400 dekurionů = 453 ✓. Síla jednoho simplaru tedy vychází na 4000 mužů (4 × 1000 = 8 × 500 = 40 × 100 = 400 × 10 = 4000); celkový počet mužů rukopis neuvádí.
+- n: 2
+  text: |-
+    Nadpis: „Nun volgen etlich stuck“ kaligrafickou frakturou, pokračování „welche nötig zuberat schlagen vnd zubedencken“ kurzívou. Body 1–15 jsou číslovány na levém okraji (číslice zde předsazeny textu bodu); body 9–15 a závěrečný nečíslovaný bod jsou na [[212v|fol. 212 v]].
+- n: 3
+  text: |-
+    „schiffreichen fliesser“ – splavné řeky (Fluss, pl. Flüsse); „nassaden“ – nasády, říční válečné lodě užívané zvláště na Dunaji; „fitalien“ – vitálie, potraviny; „zubefahren“ – obávat se (befahren = befürchten).

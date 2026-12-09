@@ -1,0 +1,55 @@
+id: 060r
+list: '60'
+strana: recto
+sken: 165
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Stadt vnd Regiment eines gewaltigen hauffen fusknecht / sampt iren sölden / Ampt vnd artickelsbrieff /
+  cs: |-
+    Stav a zřízení hlavního houfu {gewaltigen hauffen} pěchoty {fusknecht} s jejich žoldy {sölden}, úřady a artikulním listem {artickelsbrieff}[^1]
+- typ: odstavec
+  de: |-
+    Ein ietzlicher gewaltiger kriegs herr / Der einen gewaltigen feldt zug fur hat / mus haben drey Regiment / Als nemlich / Reysige / Arclarey vnd fusknecht / Der dreien Regiment / kan keines one das ander sunderlichen frummen schaffen / Oder bestehen / wie zuuor von anfang der arclarey gemeldet ist /
+  cs: |-
+    Každý mocný válečný pán {kriegs herr}, který zamýšlí velké tažení {feldt zug}, musí mít tři pluky {Regiment}, totiž jízdu {Reysige}, dělostřelectvo {Arclarey} a pěchotu. Z těchto tří pluků nemůže žádný bez druhého přinést zvláštní užitek ani obstát, jak bylo řečeno již na začátku [oddílu o] dělostřelectvu.[^2]
+- typ: odstavec
+  de: |-
+    Zum ersten hab ich in meinem anschlag der dreien Regiment 20000 Reisiger mit aller irer notturfft vnd Rustung vermeldet / Zu dem andern Regiment der arclarey hab ich vermeldet 232 stuck buchsen gros vnd klein / mit sampt aller irer zubehörung kugel / puluer etc. Aller munition wie zuuor nach leng vnd notturfft gemeldet ist
+  cs: |-
+    Zaprvé jsem ve svém rozpočtu tří pluků uvedl 20000 jezdců se vší jejich potřebou a výzbrojí. Pro druhý pluk, dělostřelectvo, jsem uvedl 232 kusů děl {buchsen}[^3] velkých i malých se vším jejich příslušenstvím, koulemi {kugel}, prachem {puluer} atd. a vší municí {munition}, jak bylo dříve obšírně a podle potřeby řečeno.
+- typ: odstavec
+  de: |-
+    In das dritte regiment setze ich 60000 fusknecht / mit allen iren Empteren vnd beuelich / wie volgendt nach leng angezeigt wirt
+  cs: |-
+    Do třetího pluku kladu 60000 pěšáků se všemi jejich úřady {Empteren} a velitelskými místy, jak bude dále obšírně ukázáno.
+- typ: odstavec
+  de: |-
+    Zum ersten mus ein solcher hauffen fusknecht einen gewaltigen man haben zu einem obersten / vber den gantzen hellen hauffen / der mag wol ein graf oder sunst ein grosser herr sein / der dem kriegs herren etwas verwant / oder sunst in einem grossen vertrauen bey im stet / Dessen besoldung oder bestallung kan ich hie nicht melden / Die stet an mittel bey dem kriegs herren vnd im / der mag im geben nach seinem beuelich vnd verdinst / Gelt / Schloss / Stedt oder landtguther nach irer beyden wolgefallen
+  cs: |-
+    Zaprvé musí mít takový houf {hauffen} pěšáků za plukovníka {obersten} nad celým houfem {hellen hauffen}[^4] mocného muže; může to být hrabě nebo jiný velký pán, který je s válečným pánem nějak spřízněn nebo u něho jinak požívá velké důvěry. Jeho žold {besoldung} nebo služební list {bestallung} zde uvést nemohu; to je věcí přímo mezi válečným pánem a jím.[^5] [Válečný pán] mu může podle jeho velení a zásluh dát peníze, hrad, města nebo pozemkové statky, jak se oba shodnou.
+- typ: odstavec
+  de: |-
+    Vorgemeltem obersten werden auch gehalten vnd versoldet 12 Trabanten / die auff seinen leib warten / Mag er wol nemen seines gefallens aus den gemeinen knechten / wirt einem ietzlichen gegeben noch ein soldt / zu dem soldt den er vnter dem fendlein hat / Thun die 12 vbersoldt 48 gulden /
+  cs: |-
+    Zmíněnému plukovníkovi se také drží a platí 12 drabantů {Trabanten}, kteří střeží jeho osobu. Může si je vybrat podle své libosti z obyčejných knechtů {knechten}; každému se dává ještě jeden žold {soldt} navíc k žoldu, který má u praporce {fendlein}. 12 přeplatků {vbersoldt} činí 48 zlatých {gulden}.[^6]
+poznamky:
+- n: 1
+  text: |-
+    Stadt = Staat, stav, sestava; Regiment = zřízení (srov. [[001r|fol. 1 r]]). Čtení „Ampt“: počáteční písmeno se podobá T („Tapt“), smysl „úřady“ je však zřejmý.
+- n: 2
+  text: Srov. úvod řádu dělostřelectva na [[015r|fol. 15 r]].
+- n: 3
+  text: |-
+    Číslo 232 – poslední číslice je psána drobněji; souhlasí se souhrnem „Suma aller stuck“ (232 kusů) v rozpočtu dělostřelectva na [[028r|fol. 28 r]].
+- n: 4
+  text: |-
+    Tento „oberster“ stojí nad celým hlavním houfem, tedy nad šesti plukovníky po 10000 mužích ([[060v|fol. 60 v]]); dále je nazýván „oberster Feldtheuptman“ a „oberster Heuptman“ ([[061v|fol. 61 v]], [[062r|fol. 62 r]]).
+- n: 5
+  text: |-
+    an mittel – bez prostředníka, přímo (mezi válečným pánem a plukovníkem).
+- n: 6
+  text: Jeden žold = 4 zlaté měsíčně; 12 × 4 = 48 ✓.

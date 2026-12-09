@@ -1,0 +1,47 @@
+id: 079r
+list: '79'
+strana: recto
+sken: 201
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Auff die zwey tausent knecht lass fort rucken dem Renfanen die zwelffhundert pferdt / das vordraben vnd den verlornen hauffen damit zustercken /
+  cs: |-
+    Za těmi dvěma tisíci knechtů {knecht} nech postoupit předvojovou korouhev {Renfanen}, [totiž] dvanáct set koní, aby se tím posílil předvoj a ztracený houf {verlornen hauffen}.
+- typ: odstavec
+  de: |-
+    Nach dem Renfanen sollen ziehen die zwen hauffen fusknecht / welcher iztlicher drey tausent starck ist / sampt irem feldtgeschutz vnd aller irer zugehörung / wie in dem feldtzug in den vorzug verordnet ist / Bruckwagen / kugel vnd puluer wagen / vnd iren bey habenden personen vnd schantzpauren /
+  cs: |-
+    Za předvojovou korouhví mají táhnout ty dva houfy {hauffen} pěšáků {fusknecht}, z nichž každý má tři tisíce mužů, s jejich polními děly {feldtgeschutz} a veškerým jejich příslušenstvím, jak je to při tažení {feldtzug} určeno do předvoje {vorzug}: mostní vozy {Bruckwagen}, vozy s koulemi {kugel} a prachem {puluer} a jejich přidělené osoby a šancíři.
+- typ: odstavec
+  de: |-
+    Nach solchen zwen hauffen fusknechten vnd feldt geschutz / sollen vier tausent schwerer pferdt geordenet werden / die sollen auch vortrucken /
+  cs: |-
+    Za těmi dvěma houfy pěšáků a polními děly se mají seřadit čtyři tisíce těžkých koní; i ti mají postoupit dopředu.
+- typ: odstavec
+  de: |-
+    Folgendt werden geordenet zehen tausent fusknecht / also hat man eine zimliche antzal in dem vorzug / Allein hirbey stehet zuuermercken / das man bey allen hauffen nach gelegenheit vnd vilheit der schutzen / hirbey soll anhengen bey dem vordraben / auch bey dem verlornen hauffen / vnd bey den andern hauffen /
+  cs: |-
+    Potom se seřadí deset tisíc pěšáků; tak je v předvoji slušný počet [lidí]. Jen je přitom třeba poznamenat, že se ke všem houfům mají podle příležitosti a počtu střelců {schutzen} [střelci] připojit – k předvoji, ke ztracenému houfu i k ostatním houfům.[^1]
+- typ: odstavec
+  de: |-
+    Folgendt wirt geordnet alles gewaltige vnd grosse geschutz / mit sampt aller seiner munition / aller kugel vnd puluer wagen / sampt allen andern zugehörigen wagen vnd reitschafft / auch alle Buchsenmeister vnd notwendige personen / ausgenumen was in vor vnd nachzug geordenet ist / die vbrigen schantzpauren gehören auch hirbey / die vbrigen vnd ledigen pferdt mit irem geschirren / in tieffen wegen vnd gebirgen vorzuspannen / alle zeit nach rath des Zeugmeisters vnd Zeugwarts /
+  cs: |-
+    Potom se seřadí všechna těžká a velká děla {geschutz} s veškerou jejich municí {munition}, se všemi vozy s koulemi a prachem, se všemi ostatními příslušnými vozy a nářadím,[^2] také všichni puškaři {Buchsenmeister} a potřebné osoby, kromě toho, co je zařazeno do předvoje a zadního voje {nachzug}. Patří sem také zbývající šancíři a zbývající volné koně s postroji k přípřeži na hlubokých cestách a v horách, vždy podle rady zbrojmistra {Zeugmeisters} a zbrojního správce {Zeugwarts}.
+- typ: odstavec
+  de: |-
+    Nach solchem gewaltigen geschutz / wirt verordenet der gewaltige Reisig hauff / darneben auch der gewaltige fusknecht hauffen / soll alles geordnet werden in rechte geuierte ordnung / vnd nach Rath vnd beuelich des obersten Heuptmans
+  cs: |-
+    Za těmi těžkými děly se určí hlavní houf jízdy {gewaltige Reisig hauff} a vedle něj také hlavní houf pěchoty; vše se má seřadit do pravého čtverhranného šiku {ordnung}, a to podle rady a rozkazu nejvyššího hejtmana {obersten Heuptmans}.
+- typ: odstavec
+  de: Man soll auch gut acht haben so die fordersten hauffen mit den
+  cs: 'Je také třeba dobře dbát: když se přední houfy chtějí s'
+poznamky:
+- n: 1
+  text: |-
+    Věta v rukopisu není mluvnicky úplná („das man bey allen hauffen … der schutzen / hirbey soll anhengen“); smysl je, že ke každému houfu se mají připojit střelci podle okolností a podle toho, kolik jich je.
+- n: 2
+  text: |-
+    reitschafft – nářadí, výstroj (Gerätschaft); srov. „rettschafft“ na [[061r|fol. 61 r]].

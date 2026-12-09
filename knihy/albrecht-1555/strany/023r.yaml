@@ -1,0 +1,53 @@
+id: 023r
+list: '23'
+strana: recto
+sken: 91
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Volget das acht geschlecht
+  cs: Následuje osmý druh
+- typ: odstavec
+  de: |-
+    12 Notschlangen. Wigt eine an irem Ror 50 C. scheust 16 lb eysen / wirdt das ror auf einem besundern wagen gefurt / vnd ziehen vor einem Ror 16 pferdt / das gefes mus einen besundern wagen haben darvor ziehen 4 pferdt thut vor dem ror vnd gefes 20 pferdt /
+  cs: |-
+    12 těžkých kulverin {Notschlangen}.[^1] Hlaveň {Ror} každé z nich váží 50 centů a střílí 16 liber železa. Hlaveň se veze na zvláštním voze a táhne ji 16 koní; lafeta {gefes} musí mít zvláštní vůz, který táhnou 4 koně. Na hlaveň a lafetu to činí 20 koní.
+- typ: odstavec
+  de: |-
+    Beschehen aus einem stuck des tags 30 schuss / 8 tag zuschiessen / aus einem stuck thut 240 kugel / zu solchen stucken mus man haben 2½ wagen / auf einen wagen 100 kugel wegen 16 C.
+  cs: |-
+    Vystřelí-li se z jednoho děla {stuck} denně 30 ran a střílí-li se 8 dní, činí to na jedno dělo 240 koulí {kugel}. Na takové kusy[^2] je třeba mít 2½ vozu, na jeden vůz 100 koulí, které váží 16 centů.[^3]
+- typ: odstavec
+  de: |-
+    Nun mus man auch 2½ wagen zum puluer haben / thut zu puluer vnd kugel 5 wagen / ziehen fur einem wagen 4 pferdt / thun die 5 wagen 20 pferdt / Thut zu einem stuck mit sampt Ror vnd gefes / kugel vnd puluer wagen zufuren 40 pferdt / vnd man gibt auf ein pferdt des tags 1 ort vnd stet niemant fur schaden / Thut auf die pferd zu einem stuck den monat 300 gulden / gehort allmal auf 8 pferd 3 knecht / thut zu den pferden zu einem stuck 15 knecht / einem des tags 1 ort / thut den monat 112½ gulden /
+  cs: |-
+    Nyní je třeba mít také 2½ vozu na prach {puluer}; to činí na prach a koule 5 vozů. Před každý vůz se zapřahají 4 koně, takže 5 vozů potřebuje 20 koní. K dopravě jednoho děla i s hlavní a lafetou a s vozy s koulemi a prachem to činí 40 koní. Na koně se dává denně 1 ort {ort} a nikdo neručí za škodu; to činí na koně jednoho děla za měsíc 300 zlatých {gulden}. Na každých 8 koní patří vždy 3 pacholci; to činí ke koním jednoho děla 15 pacholků, každému denně 1 ort, za měsíc 112½ zlatého.
+- typ: odstavec
+  de: |-
+    Zu solchem stuck mus man haben 2 Buchsenmeister vnd 2 handtlanger / gibt man einem Buchsenmeister den monat 12 gulden / dem handtlanger des tags ein ort eines guldens / thut den Buchsenmeistern / sampt Jren handtlangern den Monat 39 gulden /
+  cs: |-
+    K takovému dělu je třeba mít 2 puškaře {Buchsenmeister} a 2 pomocníky u děla {handtlanger}. Puškaři se dává měsíčně 12 zlatých, pomocníkovi denně jeden ort zlatého; to činí na puškaře i s jejich pomocníky za měsíc 39 zlatých.
+- typ: odstavec
+  de: |-
+    Kosten auf einen monat solche personen mit sampt den pferden auf ein stuck 451½ gulden /
+  cs: Tyto osoby i s koňmi stojí na jedno dělo za měsíc 451½ zlatého.[^4]
+- typ: odstavec
+  de: |-
+    Ein solich stuck sampt seinem gefes / auch kugel vnd puluer wagen / vnd allen den pferden so darvor ziehen / mussen haben raum auf einem rechten geuirten platz welcher 4 Rutten an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    Takové dělo s lafetou, s vozy s koulemi a prachem a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně 4 pruty {Rutten} dlouhé a stejně tak široké.
+poznamky:
+- n: 1
+  text: |-
+    Číslo 12 na levém okraji udává počet kusů tohoto druhu. Těžká kulverina – dlouhé dělo menší ráže s velkým dostřelem; osmý a poslední z druhů „bořičů hradeb“.
+- n: 2
+  text: |-
+    zu solchen stucken – písařská chyba místo „zu solchen kugeln“ (na takové koule), jak stojí u ostatních druhů.
+- n: 3
+  text: |-
+    Výpočet souhlasí: 2½ vozu × 100 = 250 koulí (≥ 240); 100 koulí po 16 librách = 1600 liber = 16 centů.
+- n: 4
+  text: |-
+    Přepočet souhlasí: 20 + 20 = 40 koní × 7½ zl. = 300 zl.; 40 : 8 × 3 = 15 pacholků × 7½ = 112½ zl.; puškaři 2 × 12 + pomocníci 2 × 7½ = 39 zl.; celkem 300 + 112½ + 39 = 451½ zl.

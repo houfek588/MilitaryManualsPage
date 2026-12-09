@@ -1,0 +1,51 @@
+id: 015r
+list: '15'
+strana: recto
+sken: 75
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Stadt vnd Regiment der arclarey / Wie das Regiret vnd gehalten werden soll /
+  cs: |-
+    Stav a zřízení dělostřelectva {arclarey}, jak se má spravovat a udržovat
+- typ: odstavec
+  de: |-
+    Wie dem obersten veldtzeugmeister sein Stadt vnd Regiment / beuolhen werden soll / was sein eydt vnd besoldung sey
+  cs: |-
+    Jak se má nejvyššímu polnímu zbrojmistrovi {obersten veldtzeugmeister} svěřit jeho stav {Stadt} a správa, jaká je jeho přísaha {eydt} a služné {besoldung}.
+- typ: odstavec
+  de: Was des zeugmeisters / leutenampt beuelich / Eydt vnd soldt sey /
+  cs: |-
+    Jaký je úřad[^1], přísaha a žold {soldt} zbrojmistrova {zeugmeisters} poručíka {leutenampt}.
+- typ: odstavec
+  de: |-
+    Was des pfennigmeisters / oder zal zeugkschreibers beuelich / Eydt vnd soldt sey
+  cs: |-
+    Jaký je úřad, přísaha a žold pokladníka {pfennigmeisters} neboli platebního zbrojního písaře {zeugkschreibers}[^2].
+- typ: odstavec
+  de: |-
+    Wie alle empter beuolhen vnd besetzt werden sollen / als die zeug diener / Nemlich Schanzmeister / zeugwart / Veldtwundtarzt / Der schanzpauren heuptman / Die geschirmeister /
+  cs: |-
+    Jak se mají svěřit a obsadit všechny úřady, jako zbrojní služebníci {zeug diener}, totiž šancmistr {Schanzmeister}, zbrojní správce {zeugwart}, polní ranhojič {Veldtwundtarzt}, hejtman šancířů {schanzpauren} a vozmistři {geschirmeister}.
+- typ: odstavec
+  de: Des zeugmeisters profoss
+  cs: Zbrojmistrův profous {profoss}.
+- typ: odstavec
+  de: |-
+    Buchsenmeister mit irem beuelich vnd solden / auch irem eydt / vnd vnderscheidt der namen / Buchsenmeister oder schutzen /
+  cs: |-
+    Puškaři {Buchsenmeister} s jejich úřadem a žoldem, také s jejich přísahou, a rozdíl názvů puškař a střelec {schutzen}.
+- typ: odstavec
+  de: |-
+    Also aus vnd aus / was alle arclarey personen gestehen / in kosten / einen monat lang / sampt allen pferden so an den buchsen vnd ander munition wagen ziehen / wirt besonder in der tax / vnd summa gefunden /
+  cs: |-
+    A tak docela, kolik stojí na nákladech všechny osoby dělostřelectva po jeden měsíc spolu se všemi koňmi {pferden}, kteří táhnou děla {buchsen} a jiné vozy s municí {munition}, se najde zvlášť v sazbě {tax} a součtu.
+poznamky:
+- n: 1
+  text: beuelich (Befehl) – zde svěřený úřad, služební povinnosti.
+- n: 2
+  text: |-
+    zal zeugkschreiber (Zahlzeugschreiber) – zbrojní písař pověřený výplatou, tj. pokladník dělostřelectva.

@@ -1,0 +1,51 @@
+id: 074r
+list: '74'
+strana: recto
+sken: 193
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Darnach ordene den verlornen hauffen / zu denselbigen mag ein izlicher Feldtherr oder oberster vil oder wenig fusknecht ordenen / nach gelegenheit vnd vile seiner knecht / Ich hab ir zwey Tausent in meinem anschlag vermeinet / Solche zwey tausent sollen geordnet werden in eine rechte geuierte ordnung vnd die fendlein in die mitte / wieuil in ein glidt / vnd wieuil glider hindereinander / findet man in der Tafel der knecht / Zu solchem verlornen hauffen gehoren auch vierhundert hackenschutzen an bede seitten zu flugeln anzuhencken / auch darzu acht falckonetlein vnd ein wagen mit doppelhacken vnd iren böcken / sampt iren personen die darzu gehören /
+  cs: |-
+    Potom seřaď ztracený houf {verlornen hauffen}. Do něj může každý vojevůdce {Feldtherr} nebo plukovník {oberster} určit více či méně pěšáků {fusknecht} podle příležitosti a počtu svých knechtů {knecht}. Já jsem jich ve svém rozpočtu počítal dva tisíce. Tyto dva tisíce se mají seřadit do pravého čtverhranného šiku {ordnung} a praporce {fendlein} doprostřed; kolik [mužů] do jedné řady {glidt} a kolik řad za sebou, najde se v tabulce knechtů.[^1] K tomuto ztracenému houfu patří také čtyři sta střelců z hákovnic {hackenschutzen}, kteří se mají připojit po obou stranách jako křídla {flugeln}, a k tomu osm malých falkonetů a jeden vůz s dvojitými hákovnicemi {doppelhacken} a jejich kozlíky[^2] spolu s osobami, které k nim patří.
+- typ: odstavec
+  de: |-
+    Darnach wirdt geordnet der Renfanen / mit seinem hauffen / der sollen gemeiniglich Tausent oder zwelffhundert sein / doch setz ich dasselb in eins iden gefallen / darnach einer vil oder wenig des Reisigen Zeugs hat / Er soll auch seinen Trumeter bey sich haben / dem soll man etzliche schutzen vnd leichte pferdt zugeben / vmb her zu streiffen / landt weg vnd steg zubesichtigen / ob sich der feindt nicht irgendt versteckt oder einhalt gestossen hett /
+  cs: |-
+    Potom se seřadí předvojová korouhev {Renfanen} se svým houfem {hauffen}; těch má být obvykle tisíc nebo dvanáct set, ale to ponechávám na vůli každého podle toho, kolik kdo má jízdy {Reisigen Zeugs}. Má mít u sebe také svého trubače {Trumeter}; k ní se má přidat několik střelců {schutzen} a lehkých koní, aby objížděli okolí a prohlíželi kraj, cesty i stezky, zda se nepřítel někde neskryl nebo nenastražil zálohu.[^3]
+- typ: odstavec
+  de: |-
+    Darnach soll man sechs tausent knecht verordenen in zwen hauffen die nechst hinder dem renhauffen ziehen / darzu auch etzliche hackenschutzen zu flugeln / Auch das feldt geschutz mit kugel / pulver vnd pruckwagen auch beihabenden personen / welche in den vorzug verordnet seindt / darzu die schantzpauren souil ir in vorzug verordnet seindt / vnd alles was geordenet ist in der arclarey / auch etzliche doppelhacken mit iren böcken ob es irgent zum angriff kem / das man dieselbigen zugebrauchen het /
+  cs: |-
+    Potom se má určit šest tisíc knechtů ve dvou houfech, které potáhnou hned za předvojovým houfem {renhauffen}, k tomu také několik střelců z hákovnic jako křídla. Také polní děla {feldt geschutz} s koulemi {kugel}, prachem {pulver} a mostními vozy {pruckwagen} a s příslušnými osobami, které jsou určeny do předvoje {vorzug}; k tomu šancíři, kolik jich je do předvoje určeno, a všechno, co je zařazeno v dělostřelectvu {arclarey}; také několik dvojitých hákovnic s jejich kozlíky, aby se jich dalo použít, kdyby snad došlo k útoku.
+- typ: odstavec
+  de: |-
+    Hernachmals soll ziehen der feldtmarschalch / vnd zeugmeister / den geburt auch zubesichtigen weg / steg vnd pletz / vnd ander nottürfftige sachen zu ordnen / so der feindt vnder augen zeucht / auch den andern personen / Reisigen / fusknecht / arclarey personen / zuzusprechen / zu ordnen vnd zu brauchen /
+  cs: |-
+    Potom má táhnout polní maršálek a zbrojmistr {zeugmeister}. Těm přísluší také prohlížet cesty, stezky a prostranství a zařizovat jiné potřebné věci, když nepřítel táhne proti nám, a také k ostatním osobám – jízdě {Reisigen}, pěchotě a osobám dělostřelectva – promlouvat, rozvrhovat je a používat.
+- typ: odstavec
+  de: |-
+    Sie sollen auch bey sich haben Dreyhundert schantzpauren mit sampt etzlichen werckmeistern / zimerleuthen / Schmiden / Radmachern / Schirmachern / etc.
+  cs: |-
+    Mají mít u sebe také tři sta šancířů spolu s několika mistry díla {werckmeistern}, tesaři, kováři, koláři a výrobci postrojů[^4] atd.
+- typ: odstavec
+  de: Es sollen auch mit dem Feldtmarschalch vnd zeugmeister ziehen /
+  cs: 'S polním maršálkem a zbrojmistrem mají táhnout také:'
+- typ: seznam
+  de:
+  - Quartirmeister /
+  cs:
+  - kvartýrmistr {Quartirmeister}
+poznamky:
+- n: 1
+  text: |-
+    Tabulka knechtů je na [[071r|fol. 71 r]] – [[072v|72 v]]; počet 2000 leží mezi řádky 1943 (67 × 29) a 2100 (70 × 30).
+- n: 2
+  text: böcke – kozlíky, podpěry, z nichž se střílí z dvojitých hákovnic.
+- n: 3
+  text: |-
+    einhalt gestossen – rukopis píše dohromady; čteno „ein halt“, „Halt“ ve smyslu skrytý oddíl, záloha (srov. „kein halt von den feindten versteckt“ na [[080v|fol. 80 v]]).
+- n: 4
+  text: Schirmacher – výrobce postrojů (Geschirrmacher).

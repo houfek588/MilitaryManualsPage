@@ -1,0 +1,36 @@
+id: 089r
+list: '89'
+strana: recto
+sken: 220
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Volget die ander Figur der Schlachtordnung
+  cs: Následuje 2. obrazec šiku {Schlachtordnung}
+- typ: odstavec
+  de: |-
+    Welche in die leng / inwendig hol / vnd forn spitzig vnd in 16 hauffen geordnet ist / Vnd ist solche gantze Schlachtordnung angenahr 59000 starck / Nemlich 27000 Reutter / 32000 fusknecht / vnd mussen haben raum zu irem rechten angriff vnd gebrauch einen platz welcher 24 Sel lang ist / vnd 14 Sel breit / Vnd ist derhalben solche schlachtordnung in die leng gestreckt / wo es sich der gelegenheit nach betrifft / das man dem feinde begegenen soll in der enge / da man die rechten raumen felder nicht haben mag / Als nemlich an einem wasser / oder vnter einem gebierge / wie sich den solchs weiter zutragen mag / das man den feindt nirgent mag angreiffen / allein gericht vnter augen mus ziehen / So soll man abermal gut acht haben / auff das gros geschütz / Dan solche schlachtordnung / allein darumb hol / vnd forn spitzig vermeint ist / das man solch gros geschütz inwendig verborgen mag füren / Vnd des nechste bey die feinde verborgen mag bringen /
+  cs: |-
+    Ten je uspořádán do délky, uvnitř dutý a vpředu špičatý, v 16 houfech {hauffen}. Celý tento šik je silný asi 59 000 [mužů], totiž 27 000 jezdců {Reutter} a 32 000 pěšáků {fusknecht}, a ke svému pravému útoku a užití musí mít prostor, [totiž] prostranství, které je 24 provazců {Sel} dlouhé a 14 provazců široké.[^1] Tento šik je protažen do délky pro případ, kdy se podle okolností stane, že se má nepříteli čelit v úžině, kde nelze mít pravá prostorná pole, totiž u nějaké vody nebo pod horami, jak se to ostatně může přihodit, takže nepřítele nelze nikde napadnout [jinak], než že se musí táhnout přímo proti němu. Opět je tedy třeba dobře dbát na těžká děla {gros geschütz}, neboť tento šik je myšlen dutý a vpředu špičatý jen proto, aby se taková těžká děla mohla vézt skrytá uvnitř a skrytě přivést co nejblíže k nepříteli.
+- typ: odstavec
+  de: |-
+    Vnd so man mit der spitzen forn im angrif ist / so soll man mit dem grossen geschütz auff der einen seitten heraus rucken / auff welcher seitten man dem feinde am besten / mit vortheil / kan schrotz in sein ordnung arbeiten /
+  cs: |-
+    A když se špičkou vpředu útočí, má se s těžkými děly vyjet ven na té straně, na které lze nejlépe a s výhodou pracovat [palbou] šikmo do nepřítelova šiku {ordnung}.[^2]
+- typ: odstavec
+  de: |-
+    Also hat man die spitzige schlachtordnung / wie volgende figur klerlich ausweiset / Es mags aber ein ietzlicher kriegsherr vnd heuptman / verminnern vnd vermehren / verendern / oder verkeren / alzeit nach des angrifs vnd platzes gelegenheit etc.
+  cs: |-
+    Tak máme špičatý šik, jak jasně ukazuje následující obrazec.[^3] Každý válečný pán {kriegsherr} a hejtman {heuptman} ho však může zmenšit i zvětšit, pozměnit nebo obrátit, vždy podle povahy útoku a místa atd.
+poznamky:
+- n: 1
+  text: |-
+    Přepočet: 27 000 + 32 000 = 59 000 ✓. 24 × 14 provazců = 3360 × 1960 stop (1 provazec = 10 prutů po 14 stopách, [[069r|fol. 69 r]]).
+- n: 2
+  text: |-
+    schrotz – čtení nejisté, smysl patrně „šikmo“ (schräg); srov. [[087r|fol. 87 r]] („schrotz vnd kreutzweis“).
+- n: 3
+  text: |-
+    Kresba je na [[089v|fol. 89 v – 90 r]]. Odstavec začíná v rukopisu zdobným tahem na začátku řádku.

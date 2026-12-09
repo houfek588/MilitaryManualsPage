@@ -1,0 +1,24 @@
+id: 177r
+list: '177'
+strana: recto
+sken: 355
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Volget die sibende figur
+  cs: Následuje sedmý obrazec
+- typ: odstavec
+  de: |-
+    Jn welcher wirt angezeigt / wie man in eil / aus einer rechten geuierten ordnung ein rechte vberbreitte ordnung soll machen / die noch so breit ist / als die vierung / wirt in nachuolgender figur klerlich angezeigt / nemlich in der vierung welche mit roten linien ist gezogen / vnd helt gleich so viel inen an knechten vnd raum / Als vorgemelte vierung die auch mit roten linien seindt vmbzogen / vnd wen man solche ordnung vberbreiten wil / mus man gleich die helffte der glider von hinden zu abnemen / vnd dieselbigen abermal in die helffte von einander theilen / Vnd A. auff A. furen / vnd B. auff B. wie die schwartzen linien in dem roten quatrat klerlich anzeigen / vnd wirdt als den ein vberbreitter hauff der zwo mal so breit ist als die vierung inhelt .
+  cs: |-
+    V něm se ukazuje, jak se má ve spěchu ze správného čtverhranného šiku {ordnung} udělat správný široký šik, který je dvakrát tak široký jako čtverec.[^1] V následujícím obrazci je to názorně ukázáno, totiž na čtverci, který je narýsován červenými čarami a obsahuje právě tolik knechtů {knechten} a místa jako výše zmíněné čtverce, které jsou rovněž obtaženy červenými čarami. Chce-li člověk takový šik rozšířit, musí zezadu odebrat právě polovinu řad {glider}, tu znovu rozdělit napůl a vést A na A a B na B, jak názorně ukazují černé čáry v červeném čtverci {quatrat}. Pak vznikne široký houf {hauff}, který je dvakrát tak široký jako čtverec.
+- typ: obrazek
+  soubor: obrazec-355.jpg
+  popis: |-
+    Nákres sedmého obrazce: nahoře lineární schéma – čtverec obtažený červenou čarou; jeho dolní polovina je černou čarou rozdělena na dvě čtvrtiny A a B, které se přesunou vlevo a vpravo vedle horní poloviny do černě orámovaných polí A a B. Vznikne pás dvakrát tak široký a poloviční hloubky. Dole tentýž šik kolorovaně: široký šedý obdélník hustě pokrytý čárkami (pěchota) s devíti skupinami praporců ve třech řadách, vlevo písmeno A, vpravo B, podél dolního okraje pás drobných kolorovaných postaviček.
+poznamky:
+- n: 1
+  text: |-
+    vberbreitte ordnung – šik širší než hlubší (příčný obdélník). Geometricky: čtverec o straně s → obdélník 2s × s/2 se stejnou plochou.

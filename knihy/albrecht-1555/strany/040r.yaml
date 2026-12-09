@@ -1,0 +1,56 @@
+id: 040r
+list: '40'
+strana: recto
+sken: 125
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    stellen oder beuelhen zustellen / vff iren verordenten platz / wie dan das durch die quartir vnd zeugmeister anzeigt wirt / darnach die andern arclarey wagen / als ein wagenburgk / darumb schliessen / darzu sollen im ander zeugdiener hulfflich sein / darmit niemants zu dem pulver mug komen / mit feur / weder freundt noch feyndt / in lerman oder sunst /
+  cs: |-
+    postavit nebo dát postavit na jejich určené místo, jak to ukážou kvartýrmistr a zbrojmistr {zeugmeister}[^1], a potom kolem nich uzavřít ostatní vozy dělostřelectva {arclarey} jako vozovou hradbu {wagenburgk}. K tomu mu mají pomáhat ostatní zbrojní služebníci {zeugdiener}, aby se k prachu {pulver} nemohl nikdo dostat s ohněm, ani přítel, ani nepřítel, při poplachu {lerman} ani jindy.
+- typ: odstavec
+  de: |-
+    Er soll auch alle morgen / so die fürleut angespannen haben / widerumb iden fürman erfordern / vnd im bevelhen wie er faren soll / damit er die wagen in ordnung behalt / es wil sein mas haben / wie ieder wagen geen soll / damit man kund einem iden zeugkdiener sagen / da findestu den wagen / da den andern / es weis mancher fürman selbst nit was er furt / auch der negst darhinder / was der forder oder ander furt / es wer auch nicht gut das man es alle mal wissen solt /
+  cs: |-
+    Má také každé ráno, když vozkové {fürleut} zapřáhli, opět povolat každého vozku a nařídit mu, jak má jet, aby udržel vozy v pořádku. Musí mít svůj řád, jak má který vůz jet, aby se mohlo každému zbrojnímu služebníku říci: tam najdeš ten vůz, tam onen. Leckterý vozka sám neví, co veze, a ani ten, kdo jede hned za ním, neví, co veze přední nebo jiný; a také by nebylo dobré, aby to každý vždy věděl.
+- typ: odstavec
+  de: Des zeugwarten soldt auff sein leib / alle monat sechtzehen gulden /
+  cs: |-
+    Žold {soldt} zbrojního správce {zeugwarten} na jeho osobu každý měsíc šestnáct zlatých {gulden}.
+- typ: odstavec
+  de: Des zeugwarten schreiber / soll man all monat geben acht gulden /
+  cs: |-
+    Písaři {schreiber} zbrojního správce se má každý měsíc dávat osm zlatých.
+- typ: odstavec
+  de: Auff des zeugwarten Jungen / gehordt ein soldt / ist vier gulden /
+  cs: |-
+    Na pachole {Jungen} zbrojního správce náleží jeden žold, to jest čtyři zlaté.
+- typ: odstavec
+  de: |-
+    Wie dan der zeugwart noch ein gerust pferdt halten zu dem seinen / das an aller muster der Reisigen bestet / so mag er es halten / darauff soll im der zeugmeister schaffen ein monat / zehen gulden /
+  cs: |-
+    Chce-li zbrojní správce chovat k svému [koni] ještě jednoho zbrojného koně {gerust pferdt}, který obstojí při každé přehlídce {muster} jízdy {Reisigen}, smí ho chovat, a zbrojmistr mu na něj má zjednat za měsíc deset zlatých.
+- typ: odstavec
+  de: |-
+    So man huffeysen / huffnegel / vnd dergleichen in der arclarey bedarf / soll es der zeugwart denen so ir notturfftig seindt / vmb das gelt geben / wie dan das vom leutenampt tapirt wird / darumb soll er zu seiner zeit rechenschafft geben / vnd betzalung thun / desgleichen soll er denen / die sein bedorffen / Spiess geben vmb gelt / sie seien reisig / oder fusknecht /
+  cs: |-
+    Potřebuje-li se u dělostřelectva podkov, podkovářských hřebíků a podobně, má je zbrojní správce dávat těm, kdo je potřebují, za peníze, jak je poručík {leutenampt} ocení[^2]; z toho má v svůj čas složit účet a odvést platbu. Stejně tak má za peníze dávat píky {Spiess} těm, kdo je potřebují, ať jsou to jezdci, nebo pěšáci {fusknecht}.
+- typ: odstavec
+  de: |-
+    Desgleichen harnisch vnd buchsen / auch den handt schutzen / zuntstrick Schiess vnd zuntpulver geben vmb das gelt /
+  cs: |-
+    Rovněž zbroj {harnisch} a ručnice, a také střelcům {handt schutzen} doutnák {zuntstrick}, střelný a zápalný prach {zuntpulver} má dávat za peníze.
+- typ: odstavec
+  de: |-
+    So es sich zutruge das man ein sturm oder schlacht furneme / oder sich des versehe / so wirt gewonlich im leger vmbgeschlagen / allen handtschutzen bey der arclarey / pulver vnd pley zuholen / als dan sollen die heuptleuth ire schutzen mustern / vnd abzelen wieuil der vnder im / oder seinem fenlein hat / der soll bey seinem eydt vnter seinem petschafft die zal der schutzen dem zeugmeister bey zweien Rotmeistern / oder seinem trabanten zuschicken / als dan soll der zeugkmeister seinem
+  cs: |-
+    Kdyby se přihodilo, že by se podnikal útok nebo bitva nebo že by se jich očekávalo, obvykle se v ležení {leger} vybubnuje, aby si všichni střelci přišli k dělostřelectvu pro prach a olovo. Tehdy mají hejtmani přehlédnout své střelce a spočítat, kolik jich kdo pod sebou nebo ve svém praporci {fenlein} má. Každý pak má pod svou přísahou {eydt} poslat počet střelců pod svou pečetí zbrojmistrovi po dvou rotmistrech {Rotmeistern} nebo po svém drabantovi {trabanten}. Potom má zbrojmistr svému
+poznamky:
+- n: 1
+  text: |-
+    die quartir vnd zeugmeister – zkráceně za „quartirmeister vnd zeugmeister“ (společná druhá část složeniny), tj. kvartýrmistr a zbrojmistr.
+- n: 2
+  text: tapirt – oceněno, stanovena cena (taxiert).

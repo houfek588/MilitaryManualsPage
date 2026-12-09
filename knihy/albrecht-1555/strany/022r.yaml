@@ -1,0 +1,48 @@
+id: 022r
+list: '22'
+strana: recto
+sken: 89
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Zu solchem stuck mus man haben 2 Buchsenmeister vnd 2 Handtlanger / gibt man einem Buchsenmeister den monat 16 gulden / dem handtlanger des tags 1 ort eines guldens / Thut den Buchsenmeistern sampt Jren handtlangern den monat 47 gulden /
+  cs: |-
+    K takovému dělu {stuck} je třeba mít 2 puškaře {Buchsenmeister} a 2 pomocníky u děla {Handtlanger}. Puškaři se dává měsíčně 16 zlatých {gulden}, pomocníkovi denně 1 ort {ort} zlatého; to činí na puškaře i s jejich pomocníky za měsíc 47 zlatých.
+- typ: odstavec
+  de: |-
+    Kosten auf ein monat solche personen mit sampt den pferden 587 gulden /
+  cs: Tyto osoby i s koňmi stojí za měsíc 587 zlatých.[^1]
+- typ: odstavec
+  de: |-
+    Ein solch stuck sampt seinem gefes / auch kugel vnd puluer wagen / vnd allen den pferden so darvor ziehen / mussen haben raum auf einem rechten geuierdten platz welcher 4 Rutten lang ist / vnd auch so breit /
+  cs: |-
+    Takové dělo s lafetou {gefes}, s vozy s koulemi {kugel} a prachem {puluer} a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je 4 pruty {Rutten} dlouhé a stejně tak široké.
+- typ: odstavec
+  de: |-
+    Thun die 4 feur Buchsen zufuren sampt Jren gefessen 48 pferdt / zu welchen 4 stucken gehoren auf 8 tag 640 kugel / darzu 20 wagen / auch 20 wagen zum puluer / fur solche wagen gehoren 160 pferdt / thut mit sampt den stucken 208 pferdt / vnd man gibt auf ein pferdt des tags 1 ort vnd auf 8 pferdt 3 knecht / thut zu den 4 stucken 78 knecht / Jedem des tags ein ort / zu solchen 4 stucken gehoren 8 Buchsenmeister / Jedem ein monat 16 gulden / vnd 8 handlanger / Jedem des tags 1 ort / kosten die 4 stuck mit sampt Buchsenmeistern handlangern vnd pferden auf ein monat 2433 gulden / Soliche 4 stuck sampt den gefessen / auch kugel vnd puluer wagen / vnd alle den pferden so darvor ziehen / mussen haben raum auf einem rechten geuierten platz welcher 9 Rutten an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    K dopravě 4 ohnivých moždířů {feur Buchsen} i s jejich lafetami {gefessen} je třeba 48 koní. K těmto 4 dělům patří na 8 dní 640 koulí, k tomu 20 vozů a dalších 20 vozů na prach; pro tyto vozy je třeba 160 koní, takže i s děly to činí 208 koní. Na koně se dává denně 1 ort a na 8 koní připadají 3 pacholci; to činí ke 4 dělům 78 pacholků, každému denně jeden ort. K těmto 4 dělům patří 8 puškařů, každý za 16 zlatých měsíčně, a 8 pomocníků, každý za 1 ort denně. Čtyři děla i s puškaři, pomocníky a koňmi stojí za měsíc 2433 zlatých.[^2] Tato 4 děla s lafetami, s vozy s koulemi a prachem a se všemi koňmi, kteří je táhnou, potřebují místo na řádném čtvercovém prostranství, které je na jedné straně 9 prutů dlouhé a stejně tak široké.[^3]
+- typ: nadpis
+  uroven: 3
+  de: Volget das sibende geschlecht
+  cs: Následuje sedmý druh
+- typ: odstavec
+  de: |-
+    8 Grosse Mörser oder Mortir. Wigt einer an seinem Ror 30 C. scheust 100 lb stein oder feurkugel / wirt das ror auf einem besundern wagen gefurt / vnd ziehen fur einem Ror 8 pferdt / das gefes mus auch einen besundern wagen haben / darvor ziehen 4 pferdt / thut vor dem Ror vnd gefes 12 pferdt /
+  cs: |-
+    8 velkých moždířů {Mörser} neboli mortýrů.[^4] Hlaveň {Ror} každého z nich váží 30 centů a střílí 100 liber kamene nebo ohnivou kouli {feurkugel}. Hlaveň se veze na zvláštním voze a táhne ji 8 koní; lafeta musí mít také zvláštní vůz, který táhnou 4 koně. Na hlaveň a lafetu to činí 12 koní.
+poznamky:
+- n: 1
+  text: |-
+    Rozumí se na jeden ohnivý moždíř. Součet souhlasí: koně 390 + pacholci 150 ([[021v|fol. 21 v]]) + puškaři a pomocníci 47 (2 × 16 + 2 × 7½) = 587 zl.
+- n: 2
+  text: |-
+    Početní nesoulad předlohy: 208 koní × 7½ zl. = 1560 zl.; 78 pacholků × 7½ = 585 zl.; 8 puškařů × 16 = 128 zl.; 8 pomocníků × 7½ = 60 zl.; součet 2333 zl., předloha má 2433 zl. (o 100 více; číslice 4 je ve skenu zřetelná, i 4 × 587 = 2348 zl.). Ostatní údaje souhlasí: 4 × 12 = 48 koní; 4 × 160 = 640 koulí; 640 : 32 = 20 vozů; 40 vozů × 4 = 160 koní; 208 : 8 × 3 = 78 pacholků. Celkový souhrn na [[028r|fol. 28 r]] počítá s 2433 zl.
+- n: 3
+  text: |-
+    Čtyři děla po 16 čtverečních prutech = 64 čtverečních prutů, tj. čtverec o straně 8 prutů; předloha uvádí 9 prutů.
+- n: 4
+  text: |-
+    Číslo 8 na levém okraji udává počet kusů tohoto druhu. Mortir (mortýř) je románský název moždíře; velký moždíř je sedmý z osmi druhů „bořičů hradeb“.

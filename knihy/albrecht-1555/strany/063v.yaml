@@ -1,0 +1,51 @@
+id: 063v
+list: '63'
+strana: verso
+sken: 172
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Volgen die gemeinen vber vnd doppel soldt auff ein fendlein /
+  cs: |-
+    Následují obvyklé přeplatky a dvojité žoldy na jeden praporec {fendlein}
+- typ: seznam
+  de:
+  - |-
+    Zum ersten der Fendrich / dem sollen gegeben werden 4 soldt thun 16 gulden /
+  - Seinem Jungen ein soldt thut 4 gulden /
+  - Zwen webel einem itzlichen 2 Soldt thun 16 gulden /
+  - Einem Furer 2 soldt thun 8 gulden /
+  - Ein Furirer 2 soldt thun 8 gulden /
+  cs:
+  - |-
+    Zaprvé praporečník {Fendrich}, kterému se mají dávat 4 žoldy {soldt}, to činí 16 zlatých {gulden}.
+  - Jeho pacholeti {Jungen} jeden žold, to činí 4 zlaté.
+  - Dva šikovatelé {webel}, každému 2 žoldy, to činí 16 zlatých.
+  - Jednomu vůdci {Furer} 2 žoldy, to činí 8 zlatých.
+  - Jeden furýr {Furirer} 2 žoldy, to činí 8 zlatých.
+- typ: odstavec
+  de: |-
+    Die andern doppelsoldner vnter einem ietzlichen fendlein / stet alhie nit wol zumelden / den vnter einem fendlein seindt ir mer / vnter dem andern weniger / Ich wil ir aber alhie one alles geuar 50 setzen / gute erliche gesellen / vom adel / Doch das ein itzlicher seine gute rustung vnd harnisch hab / Auch etzlich gut erliche gesellen / die nicht vom adel / sunder alte kriegsleuth / die bey vilen kriegen vnd anschlegen sein gewest / vnd auch selbst haben gebraucht / doch das sie auch ire gute rustung vnd harnisch haben / aus denselben werden ins gemein genummen die gerichtspersonen / Als schulthes vnd andere seine beysitzer / damit desto mer vbersöldt erspart werden /
+  cs: |-
+    Ostatní dvojžoldnéře {doppelsoldner} u každého praporce zde nelze dobře uvést, neboť u jednoho praporce je jich více, u druhého méně. Chci jich však zde položit přibližně[^1] 50: dobré a čestné druhy[^2] ze šlechty, ovšem tak, aby každý měl svou dobrou výzbroj {rustung} a zbroj; také několik dobrých a čestných druhů, kteří nejsou ze šlechty, nýbrž jsou to staří válečníci {kriegsleuth}, kteří byli při mnoha válkách a podnicích a sami se jich účastnili[^3], ovšem tak, aby i oni měli svou dobrou výzbroj a zbroj. Z nich se obvykle berou soudní osoby, jako rychtář {schulthes}[^4] a ostatní jeho přísedící, aby se tím více ušetřilo na přeplatcích {vbersöldt}.
+- typ: odstavec
+  de: Thun die 50 doppelsoldner den monat 400 gulden /
+  cs: Padesát dvojžoldnéřů činí měsíčně 400 zlatých.[^5]
+poznamky:
+- n: 1
+  text: |-
+    one alles geuar – ohne alle Gefährde, bez záruky přesnosti, přibližně. Na [[064r|fol. 64 r]] stojí ve stejném smyslu „angeuar“ (písmeno u tam vypadá jako n; srov. „geuerdt“ na [[062v|fol. 62 v]]).
+- n: 2
+  text: |-
+    gute erliche gesellen – dobří a čestní druzi; dobový výraz pro zkušené a spolehlivé vojáky.
+- n: 3
+  text: |-
+    vnd auch selbst haben gebraucht – doslova „a sami se [k tomu] dali použít“, tj. sami se bojů účastnili.
+- n: 4
+  text: |-
+    Rychtář předsedá plukovnímu soudu; přísedící se volí z dvojžoldnéřů, aby jim nebylo třeba platit zvláštní přeplatky.
+- n: 5
+  text: |-
+    Přepočet: 50 × 2 žoldy × 4 zl. = 400 ✓. Přeplatky praporečníka, jeho pacholete, šikovatelů, vůdce a furýra na této straně činí 52 zl.; s hejtmanem a jeho lidmi (108 zl., [[063r|fol. 63 r]]) a dvojžoldnéři (400 zl.) dávají 560 zl. uvedených na [[064r|fol. 64 r]]. Celková částka praporce 2468 zl. tamtéž (560 + 1800 + 108) však hejtmana s jeho lidmi počítá podruhé; správně 560 + 1800 = 2360 zl. Řádek „Thun die 50 doppelsoldner …“ je v rukopisu psán větší frakturou.

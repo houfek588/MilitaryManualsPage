@@ -1,0 +1,44 @@
+id: 037v
+list: '37'
+strana: verso
+sken: 120
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Mer gehort im auff ein Jungen ein soldt / wie er dan zu seinem eigen pferdt / eins oder zwey gerüster pferdt halten / die an der muster bestandt / so soll man ims halten wie vorlaut / das ist zwo pferdt zweintzig gulden / auff die anderen so er ferner helt / gehoren in sein eigen kosten / doch so sollen sie die gerusten knecht gewertig sein / vnd gebraucht werden bey der arclarey / als ander zeugdiener / was in der zeugmeister / oder ir herr der leutenampt bevilcht zuthun /
+  cs: |-
+    Kromě toho mu náleží jeden žold {soldt} na pachole {Jungen}. A bude-li vedle svého vlastního koně chovat jednoho nebo dva zbrojné koně {gerüster pferdt}, kteří obstojí při přehlídce {muster}, má se mu na ně platit, jak bylo řečeno výše, totiž na dva koně dvacet zlatých {gulden}; ostatní, které by choval navíc, jdou na jeho vlastní útraty. Ti zbrojní pacholci však mají být k službám a mají se u dělostřelectva {arclarey} používat jako ostatní zbrojní služebníci {zeugdiener} k tomu, co jim zbrojmistr {zeugmeister} nebo jejich pán poručík {leutenampt} nařídí.
+- typ: nadpis
+  uroven: 2
+  de: Schantzmeisters bevelch /
+  cs: Povinnosti šancmistra {Schantzmeisters}
+- typ: odstavec
+  de: |-
+    Bevelch des Schantzmeisters / der soll mit dem zeugmeister / vnd seinem leutenampt / auch den andern / so von den kriegs räthen darzu verordent werden / der schloss vnd stedt (darfür man sich vermeint zulegern) platz vnd malstadt besehen vnd helffen anschlagen / wie man am basten mit dem zeug furkomen mug bey tag oder nacht / ob der poden die grossen stuck / als die metzen Basilischken vnd ander schwere Büchsen / tragen kan / oder nit / ob es greben / flos / oder ander wasser / zu holen wegen / wasserfell oder anders nit hindere / wo der feindt wehren hin drawen / oder nit /
+  cs: |-
+    Povinnost šancmistra: má se zbrojmistrem a jeho poručíkem, jakož i s ostatními, které k tomu ustanoví váleční radové {kriegs räthen}, prohlédnout prostor a bojiště u hradů a měst (před nimiž se hodlá položit ležením) a pomáhat navrhnout, jak se tam s výzbrojí a děly {zeug} nejlépe dostat ve dne nebo v noci; zda půda unese velká děla, jako jsou šarfmece[^1], bazilišky {Basilischken} a jiná těžká děla, či nikoli; zda tomu nebrání příkopy, řeka nebo jiná voda, úvozy[^2], vodopády nebo něco jiného; a kam míří obrana nepřítele, či nikoli.[^3]
+- typ: odstavec
+  de: |-
+    Der schantzmeister / soll auch alwegen mit etlichen geschirmeistern vnd schantzpaurn / auch zimerleuthen / vnd andern / mit axten / holtz zufellen / brucken vnd weg zumachen / bey dem Rennenden hauffen / vorhin ziehen / mit iren kundtschafften die landtkundig seien / die weg vnd steg wissen / die besehen ob man mit dem geschütz furkumen mug oder nit / die prucken steg vnd weg zu pessern darmit der gantz zeugk dester bas hernach komen moge / Darzu wissen die schirmeister wol zurathen / vnd anschleg zumachen / vnd sonderlich an den encken / in den gebirgen / sunst thuns die langen zug an den buchsen nit / als ander gemein wagen / die nit lange zug haben / dartzu muss man oft fremde / vnd vngewonliche weg suchen /
+  cs: |-
+    Šancmistr má také vždy táhnout napřed s předvojem[^4] spolu s několika vozmistry {geschirmeistern}, šancíři {schantzpaurn}, tesaři a jinými se sekerami, aby káceli dříví a stavěli mosty a cesty, a s jejich zvědy, kteří znají kraj a vědí o cestách a stezkách. Ti mají prohlédnout, zda se lze s děly {geschütz} dostat dál, či nikoli, a opravit mosty, stezky a cesty, aby za nimi mohla celá výzbroj tím snáze přijít. K tomu umějí vozmistři dobře poradit a podat návrhy, zvláště v úžinách a v horách; neboť dlouhá spřežení u děl to jinak nezvládnou tak jako jiné obyčejné vozy, které dlouhá spřežení nemají. Proto se často musí hledat neznámé a neobvyklé cesty.
+- typ: odstavec
+  de: |-
+    Des schantzmeisters besoldung / ist eins hauptmans soldt / ein monat viertzig gulden / auff ein Jungen ein soldt / zwen trabanten / darauff vier soldt / wil er eins oder zwey gerüster pferdt zu dem seinen halten / das stet
+  cs: |-
+    Služné {besoldung} šancmistra je žold hejtmana {hauptmans}, za měsíc čtyřicet zlatých, na pachole jeden žold, dva drabanty {trabanten} a na ně čtyři žoldy. Bude-li chtít k svému [koni] chovat jednoho nebo dva zbrojné koně, to
+poznamky:
+- n: 1
+  text: |-
+    metzen – zkrácené jméno šarfmece (Scharfe Metze), těžkého obléhacího děla z rodu bořičů hradeb (srov. [[041v|fol. 41 v]]). Bez odkazu do glosáře, kde tvar Metzen znamená měřici.
+- n: 2
+  text: |-
+    zu holen wegen – čtení nejisté; pravděpodobně „hohle Wege“, úvozy (zahloubené cesty).
+- n: 3
+  text: |-
+    wo der feindt wehren hin drawen – smysl nejistý; drawen asi = drohen (hrozit): kam nepřítel svými zbraněmi (dostřelem) ohrožuje přístup.
+- n: 4
+  text: |-
+    Rennender hauffen – jízdní předvoj (Rennhaufen), který táhne před vojskem.

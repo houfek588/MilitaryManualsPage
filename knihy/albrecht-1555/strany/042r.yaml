@@ -1,0 +1,45 @@
+id: 042r
+list: '42'
+strana: recto
+sken: 129
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Von der geschirmeister bevelch vnd ampt volget hernach /
+  cs: Následuje o povinnosti a úřadu vozmistrů {geschirmeister}
+- typ: odstavec
+  de: |-
+    Die geschirmeister / nimpt man gewonlich von fürleuthen / die / welche die strass von einem landt in das ander gebraucht / vnd ir tag vil gefaren / auch iederman / sonderlich andern fürleuthen wol bekandt / die wissen am besten / welche fürleuth wol gemant oder gerost seindt / gute pferdt vnd geschir haben / Solcher geschirmeister hab ich in meinem anschlag acht geordnet /
+  cs: |-
+    Vozmistři se obvykle berou z vozků {fürleuthen}, totiž z těch, kteří jezdili po silnicích z jedné země do druhé, za svůj život mnoho najezdili a jsou všem, zvláště jiným vozkům, dobře známi. Ti nejlépe vědí, kteří vozkové jsou dobře opatřeni lidmi a koňmi a mají dobré koně {pferdt} a postroje. Takových vozmistrů jsem ve svém rozpočtu ustanovil osm.
+- typ: odstavec
+  de: |-
+    Sie werden gewonlich von dem zeugmeister ausgesandt / die wagen pferdt vnd fürleuth zuwerben / vnd bestellen / man muss sie oft zusamen treiben / es thuts nit iederman gern / die fürleuth sein nit alle kriegs leuth / aber eins theils schweins heut /
+  cs: |-
+    Zbrojmistr {zeugmeister} je obvykle vysílá, aby najímali a objednávali vozy, koně a vozky. Často je musí shánět dohromady, neboť ne každý to dělá rád; vozkové nejsou všichni válečníci {kriegs leuth}, nýbrž zčásti lenoši.[^1]
+- typ: odstavec
+  de: |-
+    Die geschirmeister sollen alle abent den zeugmeister in seinem losament suchen / nach bescheidt fragen / das sie den fürleuthen kunden ansagen / zu welcher zeit sie anspannen sollen / vnd warten wen man antziehen wöl / vnd wo sie die teichssel hinwenden sollen / zufaren / Es soll auch der zeugmeister im zuerkennen geben / wo man hinfaren wöll / aber nit weiter den dieselbe tagreis / das soll der geschirmeister bey seinem eydt in geheim behalten /
+  cs: |-
+    Vozmistři mají každý večer vyhledat zbrojmistra v jeho ubytování {losament} a ptát se na pokyny, aby mohli vozkům oznámit, v kolik hodin mají zapřahat a čekat, kdy se vyrazí, a kam mají obrátit oj, aby jeli. Zbrojmistr mu má také dát na vědomí, kam se pojede, ale ne dál než na ten den cesty; to má vozmistr pod svou přísahou {eydt} zachovat v tajnosti.
+- typ: odstavec
+  de: |-
+    Aber not ist es / das der geschirmeister des ein wissen hab / er muss ie mit dem schantzmeister helffen die weg bereitten vnd besehen / im vorziehen dartzu Rathen vnd reden / die prucken vnd weg zumachen / Es ist deshalb nit wenig an eim Geschirmeister gelegen / sie verstands auch gewonlich bas / was die langen zug an den encken oder keren vermögen / oder nit vermögen / dan ander leuth /
+  cs: |-
+    Je však nutné, aby o tom vozmistr věděl, neboť musí se šancmistrem {schantzmeister} pomáhat upravovat a prohlížet cesty a při postupu vpřed k tomu radit a mluvit do toho, jak dělat mosty a cesty. Proto na vozmistrovi nemálo záleží; vozmistři také obvykle lépe než jiní lidé rozumějí tomu, co dlouhá spřežení zvládnou nebo nezvládnou v úžinách a zatáčkách.
+- typ: odstavec
+  de: |-
+    Sie wissen auch bas / was die brucken tragen mugen / oder nit tragen mugen / den ander / dartzu so sie den bodem sehen / kunden sie in auch vor andern kennen / ob die buchssen versincken oder nit /
+  cs: |-
+    Také lépe než jiní vědí, co mosty unesou nebo neunesou, a když vidí půdu, poznají ji také lépe než jiní – zda se v ní děla {buchssen} zaboří, nebo ne.
+- typ: odstavec
+  de: |-
+    So man an die gebirg kombt / muss man acht nemen / ob die holen weg weit gnug seien den achsen der grossen buchssen /
+  cs: |-
+    Když se přijde do hor, je třeba dávat pozor, zda jsou úvozy dost široké pro nápravy velkých děl.
+poznamky:
+- n: 1
+  text: |-
+    schweins heut – doslova „vepřové kůže“; hanlivé označení pro lenochy či nespolehlivé lidi.

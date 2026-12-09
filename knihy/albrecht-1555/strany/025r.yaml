@@ -1,0 +1,59 @@
+id: 025r
+list: '25'
+strana: recto
+sken: 95
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Volget das eilfte geschlecht
+  cs: Následuje jedenáctý druh
+- typ: odstavec
+  de: |-
+    20 Halbe Schlangen. wigt eine an irem Ror 12 C. scheust 4 lb eisen / wirt in irem gefes gefurt / ziehen fur einem stuck 4 pferdt /
+  cs: |-
+    20 polovičních kulverin {Halbe Schlangen}.[^1] Hlaveň {Ror} každé z nich váží 12 centů a střílí 4 libry železa. Veze se na své lafetě {gefes} a jedno dělo táhnou 4 koně.
+- typ: odstavec
+  de: |-
+    Beschehen aus einem stuck des tags 60 schus / 8 tag zu schiessen aus einem stuck / thut 480 kugel / zu solchen kugeln mus man haben 1 wagen / auf den wagen 400 kugel / wegen 16 C. bleiben 80 kugel vber / mus man zutragen auff ander wagen /
+  cs: |-
+    Vystřelí-li se z jednoho děla {stuck} denně 60 ran a střílí-li se 8 dní, činí to na jedno dělo 480 koulí {kugel}. Na takové koule je třeba mít 1 vůz; na ten vůz 400 koulí, které váží 16 centů. Zbývá 80 koulí, ty je třeba naložit na jiné vozy.[^2]
+- typ: odstavec
+  de: |-
+    Nun mus man 1 wagen zum puluer haben / thut zu puluer vnd kugel 2 wagen / ziehen fur einem wagen 4 pferdt / thun die 2 wagen acht pferdt / thut zu einem stuck / mit sampt Ror vnd gefes / kugel vnd puluer wagen zufuren 12 pferdt / vnd man gibt auff ein pferdt des tags ein ort / vnd stet niemant fur schaden / thut auff die pferdt zu einem stuck den monat 90 gulden / gehört allemal auff 8 pferdt 3 knecht / thut den pferden zu einem stuck 4 knecht / einem des tags ein ort / thut den monat 30 gulden /
+  cs: |-
+    Nyní je třeba mít 1 vůz na prach {puluer}; to činí na prach a koule 2 vozy. Před každý vůz se zapřahají 4 koně, takže 2 vozy potřebují osm koní. K dopravě jednoho děla i s hlavní a lafetou a s vozy s koulemi a prachem to činí 12 koní. Na koně se dává denně jeden ort {ort} a nikdo neručí za škodu; to činí na koně jednoho děla za měsíc 90 zlatých {gulden}. Na každých 8 koní patří vždy 3 pacholci; to činí ke koním jednoho děla 4 pacholky, každému denně jeden ort, za měsíc 30 zlatých.[^3]
+- typ: odstavec
+  de: |-
+    Zu solchem stuck mus man haben ein schutzen vnd ein handtlanger / gibt man einem schutzen den monat 8 gulden / dem handtlanger des tags ein ort eines guldens / thut dem schutzen mit sampt dem handtlanger / den monat 15½ gulden /
+  cs: |-
+    K takovému dělu je třeba mít jednoho střelce {schutzen} a jednoho pomocníka u děla {handtlanger}. Střelci se dává měsíčně 8 zlatých, pomocníkovi denně jeden ort zlatého; to činí na střelce i s pomocníkem za měsíc 15½ zlatého.
+- typ: odstavec
+  de: |-
+    Kosten auff ein monat solche personen mit sampt den pferden / auff ein stuck 135½ gulden /
+  cs: Tyto osoby i s koňmi stojí na jedno dělo za měsíc 135½ zlatého.[^4]
+- typ: odstavec
+  de: |-
+    Ein solch stuck sampt seinem gefes / auch kugel vnd puluer wagen / vnd allen den pferden so darvor ziehen / mussen haben raum auff einem rechten geuierten platz / welcher 3 Rutten an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    Takové dělo s lafetou, s vozy s koulemi a prachem a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně 3 pruty {Rutten} dlouhé a stejně tak široké.
+- typ: odstavec
+  de: |-
+    Thun die 20 halben schlangen zufuren 80 pferdt / zu welchen 20 stucken gehoren auff 8 tag 9600 kugel / darzu 24 wagen / auch 24 wagen zum puluer / fur solche wagen gehoren 192 pferdt / thut mit sampt den stucken 272 pferdt / vnd man gibt auff ein pferdt des tags ein ort / vnd auff 8 pferdt 3 knecht / thun zu den 8 stucken 120 knecht / iedem des tags ein
+  cs: |-
+    K dopravě 20 polovičních kulverin je třeba 80 koní. K těmto 20 dělům patří na 8 dní 9600 koulí, k tomu 24 vozů a dalších 24 vozů na prach; pro tyto vozy je třeba 192 koní, takže i s děly to činí 272 koní. Na koně se dává denně jeden ort a na 8 koní připadají 3 pacholci; to činí k 8 dělům 120 pacholků,[^5] každému denně jeden
+poznamky:
+- n: 1
+  text: Číslo 20 na levém okraji udává počet kusů tohoto druhu.
+- n: 2
+  text: |-
+    480 koulí po 4 librách = 1920 liber; na jeden vůz se vejde 400 koulí = 1600 liber = 16 centů. Souhrn pro 20 děl níže počítá s 24 vozy, tj. 9600 : 400.
+- n: 3
+  text: |-
+    Přepočet: 4 + 8 = 12 koní × 7½ zl. = 90 zl. souhlasí. Pacholků vychází podle pravidla 12 : 8 × 3 = 4½, předloha počítá 4; 4 × 7½ = 30 zl. souhlasí.
+- n: 4
+  text: 'Součet souhlasí: 90 + 30 + 15½ (8 + 7½) = 135½ zl.'
+- n: 5
+  text: |-
+    Chyba předlohy: má stát „k 20 dělům“; pacholků vychází podle pravidla 272 : 8 × 3 = 102, ne 120. Slova „8 stucken 120 knecht“ jsou v rukopisu podtržena tužkou a na pravém okraji je pozdější tužková značka „!?“. Celková částka na [[025v|fol. 25 v]] (3115 zl.) odpovídá správnému počtu 102 pacholků.

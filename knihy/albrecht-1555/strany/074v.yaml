@@ -1,0 +1,62 @@
+id: 074v
+list: '74'
+strana: verso
+sken: 194
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - Schffartmeister /
+  - Prouiantmeister /
+  - Reisiger vnd fusknecht furiren /
+  - Wagenburgmeister /
+  - |-
+    Schantzmeister / vnd alle die zum geschutz gehörig sein / damit die weg allenthalben gemacht / vnd die pletz darauff die leger geschlagen / besichtiget werden / ob man raum vnd platz darauff hab /
+  cs:
+  - mistr lodní dopravy[^1]
+  - proviantmistr {Prouiantmeister}
+  - furýři jízdy {Reisiger} a pěchoty {fusknecht}
+  - mistr vozové hradby {Wagenburgmeister}
+  - |-
+    šancmistr {Schantzmeister} a všichni, kdo patří k dělům {geschutz}, aby byly všude upraveny cesty a prohlédnuta prostranství, na nichž se mají rozbít ležení {leger}, zda je na nich dost místa a prostoru
+- typ: odstavec
+  de: |-
+    Itzt volgen alle munition wagen welche in der arclarey in den vorzug verordenet sein / Schiffbrucken / auch der obersten spiswagen / getzelt wagen mit sampt den wagenburgk wagen /
+  cs: |-
+    Nyní následují všechny vozy s municí {munition}, které jsou v dělostřelectvu {arclarey} určeny do předvoje {vorzug}, lodní mosty {Schiffbrucken}, také vozy s jídlem nejvyšších velitelů, vozy se stany a k tomu vozy vozové hradby {wagenburgk}.
+- typ: odstavec
+  de: |-
+    Folgendt wirdt geordenet / viertausent Reisiger schwere pferdt mit sampt irer fanen vnd trometer / wo der raum ist sollen sie in eine geuierte ordenung geordnet werden / wieuil in ein glidt / vnd wieuil glider hindereinander findet man in der Reutter Tafel /
+  cs: |-
+    Potom se seřadí čtyři tisíce těžkých jízdních koní spolu s jejich korouhví {fanen} a trubačem {trometer}. Kde je místo, mají se seřadit do čtverhranného šiku {ordenung}; kolik do jedné řady {glidt} a kolik řad za sebou, najde se v tabulce jízdy.[^2]
+- typ: odstavec
+  de: |-
+    Folgendt werden geordnet zehentausent fusknecht / in irer geuierten ordnung so man raum hat / wieuil in ein glidt vnd wieuil glider hinder einander findt man in der knecht tafel / sie sollen auch etzlich feldt geschutz mit sampt irer zugehörung bey inen haben /
+  cs: |-
+    Potom se seřadí deset tisíc pěšáků v jejich čtverhranném šiku, je-li místo; kolik do jedné řady a kolik řad za sebou, najde se v tabulce knechtů.[^3] Mají mít u sebe také několik polních děl {feldt geschutz} s jejich příslušenstvím.
+- typ: odstavec
+  de: |-
+    Nun soll volgen das gewaltig geschutz mit sampt seiner zugehörung / kugel / puluer vnd aller munition wagen / darbey sollen sein alle arclarey personen / auch die schantzpauren / welche nicht voraus sein / auch die vbrigen pferdt / mit iren geschirren vorzuspannen /
+  cs: |-
+    Nyní mají následovat těžká děla {gewaltig geschutz} s jejich příslušenstvím, koulemi {kugel}, prachem {puluer} a všemi vozy s municí. Při nich mají být všechny osoby dělostřelectva, také šancíři, kteří nejsou vpředu, a také zbývající koně s jejich postroji k přípřeži.
+- typ: odstavec
+  de: |-
+    Volget der gewaltig Reisig hauff / auch in einer geuierten ordnung / so man den Raum hat / wieuil in ein glidt / vnd wieuil glider hindereinander / findet man in irer taffel / doch das die panir vnd fanen allezeit in der mitte vnd wol verwaret sein / Wo aber der raum nit ist / da mus man sich allezeit nach dem lande richten /
+  cs: |-
+    Následuje hlavní houf {hauff} jízdy, rovněž ve čtverhranném šiku, je-li místo; kolik do jedné řady a kolik řad za sebou, najde se v jeho tabulce. Hlavní korouhve {panir} a korouhve však mají být vždy uprostřed a dobře opatrovány. Kde však místo není, tam se člověk musí vždy řídit terénem.
+- typ: odstavec
+  de: |-
+    Hernachmals wirdt geordnet der gantze gewaltige hauffen fusknecht / als vil der sein / die nicht in vorzug vnd nachzug verordnet seindt / auch in einer rechten geuierten ordnung / so ferr sie den raum haben / wieuil in ein glidt / vnd wieuil glider hinder einander / findet man abermal in irer Tafel /
+  cs: |-
+    Potom se seřadí celý hlavní houf {gewaltige hauffen} pěšáků, tolik, kolik jich není určeno do předvoje a do zadního voje {nachzug}, rovněž v pravém čtverhranném šiku, pokud mají místo; kolik do jedné řady a kolik řad za sebou, najde se opět v jeho tabulce.
+poznamky:
+- n: 1
+  text: |-
+    Schffartmeister – viz pozn. na [[073r|fol. 73 r]]; čtení i výklad nejisté.
+- n: 2
+  text: Tabulka jízdy je na [[057v|fol. 57 v]] – [[059r|59 r]].
+- n: 3
+  text: |-
+    „zehentausent“ – 10 000 pěšáků (čteno ve výřezu; stejný počet uvádí i [[079r|fol. 79 r]]). Tabulka knechtů je na [[071r|fol. 71 r]] – [[072v|72 v]].

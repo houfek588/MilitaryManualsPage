@@ -1,0 +1,77 @@
+id: 002r
+list: '2'
+strana: recto
+sken: 49
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    So mag sich der principal oder selbsacher bewerben / So er daussen ist / leib / ehr vnd gut zu retten / die seinen vnd ander ehrlich kriegsleuth zu erhalten / vnd das hauss nimmermer als gar ohn angesipt leuth lassen / Das ist gantz trostlich / vnd bringet der gantzen besatzung ein hertz /
+  cs: |-
+    Tak se může hlavní pán neboli ten, o jehož věc jde[^1], dokud je venku, přičinit o záchranu života, cti a statku a o udržení svých lidí i jiných poctivých válečníků {kriegsleuth}, a hrad nemá nikdy nechávat docela bez pokrevních příbuzných. To je velmi útěšné a dodává to celé posádce {besatzung} srdce.
+- typ: odstavec
+  de: |-
+    Wo dan einer oder mer / von des kriegsherren freundtschafft im hauss seind / So sein alle die / so in der besatzung / dester mer geflissen das aller best zu thun /
+  cs: |-
+    Jsou-li pak na hradě jeden nebo více z příbuzenstva válečného pána {kriegsherren}, všichni, kdo jsou v posádce, se tím více přičiňují, aby vykonali to nejlepší.
+- typ: odstavec
+  de: |-
+    Es ist auch zubedencken / wie lang das hauss mit profiandt versehen sey / ob es der zeit / darin man sich rettung vorsicht / vergleichen muge /
+  cs: |-
+    Je také třeba uvážit, na jak dlouho je hrad zásoben proviantem {profiandt} a zda to vystačí na dobu, během níž se očekává vysvobození.
+- typ: odstavec
+  de: |-
+    Ob auch das haus / koch vnd trinck wasser hab / wasser zu der brunst / bachen / schlachten / waschen / vnd anderer notturfft da sey / Dartzu brenholtz oder kolen / etc.
+  cs: |-
+    [Dále] zda má hrad vodu na vaření a k pití a zda je tu voda pro případ požáru, na pečení, porážku, praní a jiné potřeby; k tomu palivové dříví nebo uhlí atd.
+- typ: odstavec
+  de: |-
+    Auch Korn / Mel / Brodt / Mulen / vnd anders das man Brodt bachen magk / wein / bier / hopfen / gersten / oder ander getzeugk / darmit man Bier machen magk /
+  cs: |-
+    Také žito[^2], mouku, chléb, mlýny a jiné věci, s nimiž lze péci chléb; víno, pivo, chmel, ječmen nebo jiné potřeby, z nichž lze vařit pivo.
+- typ: odstavec
+  de: |-
+    Desgleichen fleisch / treug vnd grun / auch allerley treuge vnd gesaltzene fisch / wo man anders solchs haben mag / alles nach des landes gelegenheit /
+  cs: |-
+    Rovněž maso sušené i čerstvé, také všelijaké sušené a solené ryby, pokud je lze vůbec mít, to vše podle povahy země.
+- typ: odstavec
+  de: |-
+    Vnd auch saltz / Butter oder schmaltz / zugemuss / Korn / Gersten / haber mel zu brey / erbes / vnd ander kochet zu muss /
+  cs: |-
+    A také sůl, máslo nebo sádlo, zeleninu, žito, ječmen, ovesnou mouku na kaši, hrách a jiné věci k vaření na kaši.
+- typ: odstavec
+  de: |-
+    Auch kraut / Ruben / vnd so mans gehaben mag / opfel vnd piren / zwifel / kumel / katigberen oder wacholter /
+  cs: |-
+    Také zelí, řepu a, lze-li je mít, jablka a hrušky, cibuli, kmín, jalovčinky neboli jalovec[^3].
+- typ: odstavec
+  de: |-
+    Dartzu Ingwer / Negelein / pfeffer / zimmet / Muscaten vnd ander dergleichen gewurtz / von wegen der krancken / zu ergetzungk /
+  cs: |-
+    K tomu zázvor, hřebíček, pepř, skořici, muškátové oříšky a jiné podobné koření, aby se jím občerstvovali nemocní.
+- typ: odstavec
+  de: |-
+    Desgleichen so mans am platz vnd futter vermagk / so sollen da gehalten werden / zwu kuh / zwo oder drey zigen / von der krancken vnd schwachen wegen / wo die nit sein / ist den gesunden auch gut /
+  cs: |-
+    Rovněž, dovolí-li to místo a krmivo, mají se tam chovat dvě krávy a dvě nebo tři kozy kvůli nemocným a slabým; nejsou-li [nemocní], je to dobré i pro zdravé.
+- typ: odstavec
+  de: |-
+    Auch drey oder vier post pferdt / die bey tag vnd bey nacht gewertig sein / so es der feindt halb gesein mag / zur notturfft botschafft darmit auszurichten / alles nach gelegenheit des futters / hew vnd stro /
+  cs: |-
+    Také tři nebo čtyři poštovní koně {pferdt}, kteří jsou ve dne i v noci pohotově, aby se s nimi, pokud to nepřítel dovolí, mohla v nutném případě vyřizovat poselství; to vše podle toho, jaká je zásoba krmiva, sena a slámy.
+- typ: odstavec
+  de: |-
+    Mussen auch pferdt zu den mulen / vnd wasser zu schopffen / Stein vnd zimmerholtz / buchssen vnd anders / Etwan auf die wehr / Basteien / vnd
+  cs: |-
+    Koně jsou potřeba také k mlýnům, k čerpání vody a k vytahování kamení, stavebního dříví, děl {buchssen} a jiných věcí, někdy na hradby, bašty {Basteien} a
+poznamky:
+- n: 1
+  text: |-
+    selbsacher – doslova „ten, jehož vlastní věc to je“, tj. sám hlavní účastník, pán hradu (srov. principal na [[001v|fol. 1 v]]).
+- n: 2
+  text: |-
+    Korn – v Prusku a severním Německu obvykle žito; ve výčtu na téže straně stojí vedle ječmene.
+- n: 3
+  text: |-
+    katigberen – kadikové bobule, od dolnoněm. a pruského Kaddig „jalovec“; rukopis to vysvětluje dvojicí „oder wacholter“.

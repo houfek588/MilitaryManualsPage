@@ -1,0 +1,54 @@
+id: 008r
+list: '8'
+strana: recto
+sken: 61
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Darnach so man das nachtmal ist / kumbt der wachmeister mit seinen dreien laden / vnd lest aus der edelleuth laden ein zetel nemen / den verlesen / vnd verkundt hiemit demselben die vorwach /
+  cs: |-
+    Potom, když se povečeří, přijde vachmistr {wachmeister} se svými třemi truhlicemi, dá z truhlice šlechticů vytáhnout jeden lístek, přečte ho a tím tomu [vylosovanému] oznámí první noční stráž {vorwach}[^1].
+- typ: odstavec
+  de: |-
+    Darnach lest er ein vngeuerliche person die nit lesen kan / aus der landtsknecht laden auch ein zetel nemen / vnd den verlesen / verkundt im dabey die vorwach / also geschicht mit der letzten vnd pauren laden auch / bis die antzal der vorwach erstadt wurdt / vnd wirt allemal der verlesen zetel in das ander fach vnd laden gelegt / bis die erste gar ausgelert wirt / als dan nimbt mans wider aus der vollen laden / vnd legts in die lehren / Also gehet wach vnd hut stettigs vmb wie ein Radt / vnd wacht keiner mer oder minder den der ander /
+  cs: |-
+    Potom dá nestranné osobě, která neumí číst[^2], vytáhnout také jeden lístek z truhlice lancknechtů {landtsknecht}, přečte ho a zároveň tomu [vylosovanému] oznámí první noční stráž. Tak se děje i s poslední truhlicí, sedláků, dokud se nenaplní počet první noční stráže. A přečtený lístek se pokaždé vloží do druhé přihrádky truhlice, dokud se první docela nevyprázdní; potom se [lístky] zase vyjmou z plné truhlice a vloží do prázdné. Tak se stráž a hlídka neustále otáčí dokola jako kolo a nikdo nestráží víc ani méně než druhý.
+- typ: odstavec
+  de: |-
+    Also pflegt man auch zuthun mit der taghut / so baldt die wach besetzt ist / so nimbt man alsbaldt die taghut vnd wach auch heraus / in massen wie vor / vnd verkundt denselben bey den thoren zu sein / des morgens frue ehe die nacht wach abgehet /
+  cs: |-
+    Stejně se obvykle postupuje i s denní hlídkou {taghut}: jakmile je stráž obsazena, vylosuje se hned také denní hlídka a stráž, stejným způsobem jako předtím, a oznámí se jim, aby byli u bran ráno časně, než noční stráž odejde.
+- typ: odstavec
+  de: |-
+    Als dan soll der wachmeister den schiltwachtern / der auch souil sollen sein / als des wachenden teils / beuelhen die wach vor vnd nach zu zeiten besichtigen / vnd vber die wechter zeugen / das sie recht wachen / derselbig schiltwachter / soll das heimlich loss von dem obersten holen oder nemen / darnach soll sie der wachmeister anstellen / an ire wehren / Itzt ein edelman / dan ein landtsknecht oder ein althofgesindt / dan ein pauren / vnd handtwercker /
+  cs: |-
+    Potom má vachmistr přikázat hlídkovým[^3] – a těch má být tolik, kolik je strážícího dílu –, aby stráž před půlnocí i po ní občas prohlíželi a dosvědčovali o strážných, že řádně strážili. Tito hlídkoví mají heslo {heimlich loss} vyzvednout nebo převzít od plukovníka {obersten}. Potom je má vachmistr rozestavit na jejich obranná stanoviště: nyní šlechtice, pak lancknechta nebo [člena] staré dvorské čeledi, pak sedláka a řemeslníka.
+- typ: odstavec
+  de: |-
+    Also wirdt das gesindt alle mal vnter einander vermengt / das keiner nit weis / wen oder wo er hut oder wacht / es kan auch keiner vor dem andern / einicherley gefar oder meiterey treiben / gebrauchen oder machen / Den es weis keiner vor dem andern weder stundt noch zeit / wen wach oder hut an in kumbt /
+  cs: |-
+    Tak se lid pokaždé navzájem promíchá, takže nikdo neví, s kým nebo kde bude hlídkovat či strážit; a nikdo také nemůže před druhým provádět, užít nebo nastrojit jakoukoli zradu[^4] nebo vzpouru {meiterey}. Neboť nikdo dřív než druhý nezná ani hodinu, ani čas, kdy na něho přijde stráž nebo hlídka.
+- typ: odstavec
+  de: |-
+    Es soll auch alwegen der wachmeister zwen bey der taghut auf dem thurn beim thurmer haben / auch zwen auff dem thorhauss / vber dem thor / die in die ferr vmb sich sehen mugen / wen reutter oder sunst leut komen / die da warnung thun / das die verordenten / zu rechter zeit zum geschutz / oder ander ort kumen mugen /
+  cs: |-
+    Také má vachmistr při denní hlídce vždy mít dva [muže] na věži u věžného a také dva na branské věži nad branou, kteří mohou daleko kolem sebe dohlédnout; když přijedou jezdci {reutter} nebo jiní lidé, mají varovat, aby se ustanovení mohli včas dostavit k dělům {geschutz} nebo na jiná místa.
+- typ: odstavec
+  de: |-
+    Der wachmeister soll die wechter kein nacht stellen / der ort / da ers zum nechsten mal gestelt hat / oder gewacht / Es sollen alle nacht die personen verwechselt werden / die wach vnd wehr sollen bleiben mit irer antzal alwegen besetzt /
+  cs: |-
+    Vachmistr nemá žádnou noc stavět strážné na místo, kam je postavil posledně nebo kde strážili. Každou noc se mají osoby vyměnit; stráž a obranná stanoviště však mají vždy zůstat obsazena v plném počtu.
+poznamky:
+- n: 1
+  text: |-
+    vorwach – první noční stráž, „předstráž“ do půlnoci; stráž byla stanovena „na půl noci“ ([[007v|fol. 7 v]]), takže se střídala vorwach a nachwach (srov. „vor vnd nach“ níže).
+- n: 2
+  text: |-
+    vngeuerliche person die nit lesen kan – nestranná osoba, která neumí číst, aby nemohla lístky vybírat úmyslně.
+- n: 3
+  text: |-
+    schiltwachter – zde patrně dozorci hlídek, kteří stráž obcházejí a dosvědčují její řádný výkon; přebírají heslo od plukovníka. Rukopis jinak užívá wechter (strážní) pro samotné strážné.
+- n: 4
+  text: gefar – zde zlý úmysl, úklad (Gefährde), nikoli „nebezpečí“.

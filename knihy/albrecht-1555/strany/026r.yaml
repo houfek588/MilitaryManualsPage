@@ -1,0 +1,56 @@
+id: 026r
+list: '26'
+strana: recto
+sken: 97
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    so darvor ziehen / mussen haben raum auff einem rechten geuierten platz / welcher vier Rutten an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně čtyři pruty {Rutten} dlouhé a stejně tak široké.
+- typ: odstavec
+  de: |-
+    Thun die 16 halbe Mortir zufuren 64 pferdt / zu welchen 16 stucken gehoren auff 8 tag 2760 stein oder feur kugel / darzu 80 wagen / auch 80 wagen zum puluer / fur solche wagen gehören 640 pferdt / thut mit sampt den stucken 704 pferdt / vnd man gibt auff ein pferdt des tags ein ort / vnd auff 8 pferdt 3 knecht / thun zu den 16 stucken 264 knecht / Jedem des tags ein ort / zu solchen 16 stucken gehören 16 Buchsenmeister / iedem ein monat 12 gulden / vnd 16 handtlanger / Jedem des tags ein ort / kosten die 16 stuck mit sampt Buchsenmeistern / handtlangern vnd pferden / auff ein monat 7572 gulden / solche 16 stuck sampt kugel vnd puluer wagen / vnd allen den pferden so darvor ziehen / mussen haben raum auff einem rechten geuierten platz / welcher 1 Sel 6 Rutten an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    K dopravě 16 polovičních mortýrů {Mortir} je třeba 64 koní. K těmto 16 dělům {stucken} patří na 8 dní 2760 kamenů nebo ohnivých koulí {feur kugel},[^1] k tomu 80 vozů a dalších 80 vozů na prach {puluer}; pro tyto vozy je třeba 640 koní, takže i s děly to činí 704 koní. Na koně se dává denně jeden ort {ort} a na 8 koní připadají 3 pacholci; to činí k 16 dělům 264 pacholků, každému denně jeden ort. K těmto 16 dělům patří 16 puškařů {Buchsenmeister}, každý za 12 zlatých {gulden} měsíčně, a 16 pomocníků u děla {handtlanger}, každý za jeden ort denně. Šestnáct děl i s puškaři, pomocníky a koňmi stojí za měsíc 7572 zlatých.[^2] Těchto 16 děl s vozy s koulemi {kugel} a prachem a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně 1 provazec {Sel} a 6 prutů dlouhé a stejně tak široké.[^3]
+- typ: nadpis
+  uroven: 3
+  de: Volget das dreitzehende geschlecht
+  cs: Následuje třináctý druh
+- typ: odstavec
+  de: |-
+    20 Kleine feuerbuchsen / Wigt eine an irem Ror 12 C. scheust 25 lb stein oder feur kugel / werden in irem gefes gefurt / vnd ziehen fur einem stuck 3 pferdt /
+  cs: |-
+    20 malých ohnivých moždířů {feuerbuchsen}.[^4] Hlaveň {Ror} každého z nich váží 12 centů a střílí 25 liber kamene nebo ohnivou kouli. Vezou se na své lafetě {gefes} a jedno dělo táhnou 3 koně.
+- typ: odstavec
+  de: |-
+    Beschehen aus einem stuck des tags 20 schuss / 8 tag zuschiessen aus einem stuck / thut 160 kugel / zu solchen kugeln mus man haben 2½ wagen / auff einen wagen 64 kugel / wegen 16 C.
+  cs: |-
+    Vystřelí-li se z jednoho děla denně 20 ran a střílí-li se 8 dní, činí to na jedno dělo 160 koulí. Na takové koule je třeba mít 2½ vozu, na jeden vůz 64 koule, které váží 16 centů.[^5]
+- typ: odstavec
+  de: |-
+    Nun mus man auch 2½ wagen zum puluer haben / thut zu puluer vnd kugel 5 wagen / ziehen fur einem wagen 4 pferdt / thun die 5 wagen 20 pferdt / thut zu einem stuck / mit sampt kugel vnd puluer wagen zufuren 23 pferdt / vnd man gibt auff ein pferdt des tags ein ort / vnd stet niemant fur schaden / thut auff die pferdt zu einem stuck 197½ gulden / gehört allemal auff 8 pferdt 3 knecht / thut zu den pferden zu einem stuck 9 knecht / einem des tags ein ort / thut den monat 67½ gulden /
+  cs: |-
+    Nyní je třeba mít také 2½ vozu na prach; to činí na prach a koule 5 vozů. Před každý vůz se zapřahají 4 koně, takže 5 vozů potřebuje 20 koní. K dopravě jednoho děla i s vozy s koulemi a prachem to činí 23 koní. Na koně se dává denně jeden ort a nikdo neručí za škodu; to činí na koně jednoho děla 197½ zlatého.[^6] Na každých 8 koní patří vždy 3 pacholci; to činí ke koním jednoho děla 9 pacholků, každému denně jeden ort, za měsíc 67½ zlatého.
+poznamky:
+- n: 1
+  text: |-
+    Početní chyba předlohy: 16 děl × 160 koulí = 2560, ne 2760 (číslice 7 je ve skenu zřetelná). Počet vozů (2560 : 32 = 80) odpovídá správnému číslu 2560.
+- n: 2
+  text: |-
+    Součet souhlasí: 704 koní × 7½ zl. = 5280 zl.; 264 pacholků × 7½ = 1980 zl.; 16 puškařů × 12 = 192 zl.; 16 pomocníků × 7½ = 120 zl.; celkem 7572 zl. Dále 16 × 4 = 64 koní; 160 vozů × 4 = 640 koní; 704 : 8 × 3 = 264 pacholků – souhlasí.
+- n: 3
+  text: |-
+    16 děl po 16 čtverečních prutech = 256 čtverečních prutů = čtverec o straně 16 prutů (1 provazec a 6 prutů) – souhlasí.
+- n: 4
+  text: |-
+    Číslo 20 stojí na levém okraji před jménem děla a udává počet kusů tohoto druhu. Malé ohnivé moždíře jsou protějškem velkých ohnivých moždířů šestého druhu ([[021v|fol. 21 v]]).
+- n: 5
+  text: |-
+    Výpočet souhlasí: 2½ vozu × 64 = 160 koulí; 64 koulí po 25 librách = 1600 liber = 16 centů.
+- n: 6
+  text: |-
+    Rozumí se za měsíc. Početní nesoulad předlohy: 3 + 20 = 23 koní × 7½ zl. = 172½ zl., ne 197½ zl. (obě čísla jsou ve skenu zřetelná; 197½ zl. je přesně měsíční náklad na jednu polní kulverinu, [[024r|fol. 24 r]], snad jde o přenesení odtud). Pacholků 23 : 8 × 3 = 8,6, tedy 9 × 7½ = 67½ zl. souhlasí.

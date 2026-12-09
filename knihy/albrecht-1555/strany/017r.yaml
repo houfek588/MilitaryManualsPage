@@ -1,0 +1,44 @@
+id: 017r
+list: '17'
+strana: recto
+sken: 79
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    principal / der vber die drey Regiment von dem kriegsherren / (So er nit selbst im feldt) darzu verordent ist / das macht in Summa ein Regiment /
+  cs: |-
+    principála, který je k tomu nad třemi zřízeními ustanoven válečným pánem {kriegsherren} (není-li sám v poli); to v souhrnu tvoří jedno zřízení.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Wie der Kriegsrath besetzt werden soll / Ehe ich zu der arclarey greiffe /
+  cs: |-
+    Jak se má obsadit válečná rada, dříve než přistoupím k dělostřelectvu {arclarey}
+- typ: odstavec
+  de: |-
+    Erstlich gehören zu dem obersten als kriegsrethe / der veldt marschalch / darnach der oberst veldtzeugmeister / der drit aller fussknecht oberster /
+  cs: |-
+    Nejprve patří k nejvyššímu [polnímu hejtmanovi] jako váleční radové {kriegsrethe} polní maršálek {veldt marschalch}, potom nejvyšší polní zbrojmistr {oberst veldtzeugmeister} a za třetí plukovník všech pěšáků {aller fussknecht oberster}.
+- typ: odstavec
+  de: |-
+    Darnach mag der oberst veldtheuptman / mit den itzt gemelten dreien kriegs Räthen / aus den vndern heuptleuthen der Reisigen / die berumbtesten vnd achtparsten / oder kriegs verstendigsten in etlichen fellen / auch zu inen furdern als kriegreth / vil oder wenig / alles nach gelegenheit vnd gestalt der sachen / Desgleichen soll aus der fussknecht vnderheuptleuthen auch geschehen / doch mit gleicher mass oder anzal / das die Reisigen nit gedencken / die anschleg werden gemacht nach gefallen der fussknecht /
+  cs: |-
+    Potom může nejvyšší polní hejtman {veldtheuptman} s právě zmíněnými třemi válečnými rady v některých případech přibrat k sobě jako válečné rady z podřízených hejtmanů {heuptleuthen} jízdy {Reisigen} ty nejproslulejší a nejváženější neboli nejzkušenější ve válečnictví, více nebo méně, vše podle okolností a povahy věcí. Totéž se má stát i z podřízených hejtmanů pěšáků {fussknecht}, ovšem ve stejné míře neboli počtu, aby si jezdci nemysleli, že se plány dělají podle libosti pěšáků.
+- typ: odstavec
+  de: |-
+    Auch widerumb das die heuptleuth der fussknecht nit gedencken / die anschleg werden gemacht nach gefallen der Reisigen / vnd etwas vortheils in einem oder andern gebraucht werde / darumb soll vnwil alwegen verhut werden vnder dem kriegs volck /
+  cs: |-
+    A naopak také, aby si hejtmani {heuptleuth} pěšáků nemysleli, že se plány dělají podle libosti jezdců a že se v tom či onom někomu nadržuje. Proto se má mezi válečným lidem {kriegs volck} vždy předcházet nevoli.
+- typ: odstavec
+  de: |-
+    Also wirt itzt vernomen wie die Regiment vber einen hauffen komen / vnd ein Regiment daraus wirt / so man wider die feindt handeln soll / vnd anschleg machen den feinden zuwider /
+  cs: |-
+    Tak se tedy nyní rozumí, jak se zřízení sejdou dohromady a stane se z nich jedno zřízení, když se má jednat proti nepřátelům a činit plány nepřátelům navzdory.
+- typ: odstavec
+  de: |-
+    Nun mussen alle ding so auff erden seindt / sein zal / mass / vnd form /
+  cs: |-
+    Nuže, všechny věci, které jsou na zemi, musejí mít svůj počet, míru a tvar;

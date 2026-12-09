@@ -1,0 +1,31 @@
+id: 201v
+list: '201'
+strana: verso
+sken: 394
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Volget der gebrauch der tafel
+  cs: Následuje užití tabulky
+- typ: odstavec
+  de: |-
+    Also soll man volgende tafel verstehen / Es stet oben in der ersten Columnn mit ziffern gesetzt 1½ Sel welchs bedeut das der gevierte platz welcher beschlossen sol werden an einer seitten 1½ Sel lang ist / In der andern Columnn zwischen denselbigen zweien schwartzen linien gegen der rechten stet mit ziffern 22½ Sel bedeut das der vorgemelt platz souil Sel in sich beschleust / In der dritten Columnn gegen der rechten handt in vorgemelten linien stet mit ziffern 68 bedeut wen man vorgemelten platz einfach beschliessen wil / auff allen vier seitten mus man haben 68 wagen dis ist der einfach beschlus / In der vierten Columnn vnd zwischen obgemelten linien stet mit ziffern 76 Bedeut wen man vorgemelten platz doppelt beschliessen wil / so mus man zum andern beschlus 76 wagen haben / In der fünften Columnn gegen der rechten handt vnd zwischen obgemelten linien stet mit ziffern 84 Bedeut wen man vorgemelten platz dreyfach beschliessen wil / So mus man haben zum dritten beschlus 84 wagen vnd ist also vorgemelter platz dreifach ins geviert mit der wagenburgk beschlossen / Vnd thut die Summa der wagen aller dreier beschlus 228 wagen welche zall stehet in der 6 Columnn gegen der rechten handt zwischen obgemelten linien / Also hat man den gebrauch der gantzen Tafel / Vnd wie sich der anfang zwischen den ersten zwerchlinien helt / also helt es sich bis zu ausgang der tafel / vnd soll allemal mit vleis gemerckt werden / wie gros der platz an einer seitten sey / den man beschliessen wil / desselbigen grös soll man allezeit suchen in der ersten Columnn bey der lincken handt / wie daruber geschriben stet / So wirt alle zeit auf derselbigen seiner vorgemelten stel mit ziffern gesetzt / wie gros der platz ins geviert sey / Auch wieuil wagen man zum ersten / zum andern / vnd zum dritten beschlus mus haben / vnd zu letzt die gantze Summa der wagen des gantzen dreifachen beschlusses / vnd bedarff solches keiner andern rechenschafft nicht / den es ist alles mit vleis abgerechnet / Allein das der anfang sich anhebet bey der lincken handt / vnd endet sich zwischen denselbigen linien bey der rechten handt /
+  cs: |-
+    Následující tabulku je třeba chápat takto: nahoře v prvním sloupci je číslicemi napsáno 1½ provazce {Sel}, což znamená, že čtyřhranné prostranství, které se má uzavřít, je na jedné straně 1½ provazce dlouhé. Ve druhém sloupci směrem doprava, mezi týmiž dvěma černými čarami, stojí číslicemi 22½ provazce; to znamená, že zmíněné prostranství v sobě uzavírá tolik provazců.[^1] Ve třetím sloupci směrem doprava, mezi zmíněnými čarami, stojí číslicemi 68; to znamená: chce-li se zmíněné prostranství uzavřít jednoduše, je třeba mít na všech čtyřech stranách 68 vozů – to je jednoduchý uzávěr. Ve čtvrtém sloupci mezi výše zmíněnými čarami stojí číslicemi 76; to znamená: chce-li se zmíněné prostranství uzavřít dvojitě, je třeba mít na druhý uzávěr 76 vozů. V pátém sloupci směrem doprava, mezi výše zmíněnými čarami, stojí číslicemi 84; to znamená: chce-li se zmíněné prostranství uzavřít trojitě, je třeba mít na třetí uzávěr 84 vozů, a tak je zmíněné prostranství vozovou hradbou {wagenburgk} trojitě uzavřeno do čtverce. Součet vozů všech tří uzávěrů činí 228 vozů; tento počet stojí v 6. sloupci směrem doprava mezi výše zmíněnými čarami.[^2] Tak máme užití celé tabulky. A jak je tomu na začátku mezi prvními příčnými čarami, tak je tomu až do konce tabulky. Vždy je třeba pozorně si všimnout, jak velké je na jedné straně prostranství, které chceme uzavřít; tuto velikost je třeba vždy hledat v prvním sloupci po levé ruce, jak je nad ním napsáno. Pak je vždy na témž místě číslicemi uvedeno, jak velké je prostranství ve čtverci, také kolik vozů je třeba na první, druhý a třetí uzávěr, a nakonec celkový součet vozů celého trojitého uzávěru. Nepotřebuje to žádný jiný výpočet, neboť je vše pečlivě spočteno; jen [je třeba dbát], že začátek [řádku] je po levé ruce a konec mezi týmiž čarami po pravé ruce.
+- typ: odstavec
+  de: |-
+    Vnd ist alhie bey zumercken / das almal ein wagen ein Rut in die leng schleust vnd ein halbe rut in die breit zu seinem standt
+  cs: |-
+    A zde je třeba si zapamatovat, že jeden vůz zabírá ke svému stání vždy jeden prut {Rut} do délky a půl prutu do šířky.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Číslo ve druhém sloupci tabulky je vždy 10 × s², kde s je délka strany v provazcích (1,5² × 10 = 22,5). Ve čtverečních provazcích by plocha činila jen 2,25; hodnota tabulky tedy odpovídá ploše v pásech 1 provazec × 1 prut (= 1/10 čtverečního provazce), ačkoli ji text i záhlaví sloupce označují „Sel“.
+- n: 2
+  text: |-
+    Ověřeno: 68 + 76 + 84 = 228. Tabulka počítá jednoduchý uzávěr jako 40 × s + 8 vozů (obvod čtverce 4 × s provazců = 40 × s prutů, na každý prut jeden vůz; 8 vozů navíc text nevysvětluje), dvojitý o 8 a trojitý o 16 vozů více; součet = 120 × s + 48.
+- n: 3
+  text: |-
+    1 prut = 14 stop ([[069r|fol. 69 r]]); vůz tedy zabírá asi 14 × 7 stop.

@@ -1,0 +1,55 @@
+id: 020r
+list: '20'
+strana: recto
+sken: 85
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Kosten auf ein monat soliche obgemelte personen mit sampt den pferden auf ein stuck 864 gulden /
+  cs: |-
+    Výše uvedené osoby i s koňmi stojí na jedno dělo {stuck} za měsíc 864 zlatých {gulden}.[^1]
+- typ: odstavec
+  de: |-
+    Ein solich stuck sampt seinem gefes / auch kugel vnd puluer wagen vnd allen den pferden so darvor ziehen / mussen haben raum / auf einem rechten geuierten platz / welcher 5 Rutten an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    Takové dělo s lafetou {gefes}, s vozy s koulemi {kugel} a prachem {puluer} a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně 5 prutů {Rutten} dlouhé a stejně tak široké.
+- typ: odstavec
+  de: |-
+    Thun die 8 Nachtigallen zufuren / sampt Jren gefessen 192 pferdt / zu welchen acht stucken gehoren auf 8 tag 1920 kugel / zu solchen kugeln mus man haben 60 wagen / auch 60 wagen zum puluer / fur solche wägen gehoren 480 pferdt / thut mit sampt den stucken 672 pferdt / vnd man gibt auf ein pferdt des tags 1 ort / vnd auf 8 pferdt 3 knecht / Jedem des tags 1 ort / zu solchen 8 stucken gehoren 16 Buchsenmeister / iedem ein monat 12 gulden / vnd 24 Handtlanger / iedem des tags ein ort / kosten die 8 stuck / mit sampt Buchsenmeistern / Handlangern / vnd pferden auf ein monat 7137 gulden / Vnd mussen solche 8 stuck sampt Jren gefessern / auch kugel vnd puluer wegen / vnd allen den pferden so darvor ziehen raum haben / auf einem rechten geuierten platz / welcher 1 Seel 5 Rutten an einer seitten lang ist / vnd auch so breith /
+  cs: |-
+    K dopravě 8 slavíků {Nachtigallen} i s jejich lafetami je třeba 192 koní. K těmto osmi dělům patří na 8 dní 1920 koulí; na takové koule je třeba mít 60 vozů a dalších 60 vozů na prach. Pro tyto vozy je třeba 480 koní, takže i s děly to činí 672 koní. Na koně se dává denně 1 ort {ort} a na 8 koní připadají 3 pacholci, každému denně 1 ort. K těmto 8 dělům patří 16 puškařů {Buchsenmeister}, každý za 12 zlatých měsíčně, a 24 pomocníků u děla {Handtlanger},[^2] každý za ort denně. Osm děl i s puškaři, pomocníky a koňmi stojí za měsíc 7137 zlatých.[^3] A těchto 8 děl s lafetami, s vozy s koulemi a prachem a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně 1 provazec {Seel} a 5 prutů dlouhé a stejně tak široké.[^4]
+- typ: nadpis
+  uroven: 3
+  de: Volget das vierte Geschlecht
+  cs: Následuje čtvrtý druh
+- typ: odstavec
+  de: |-
+    8 Singerin. Wigt eine an Jrem Ror 40 C. vnd scheust 20 lb eysen / wirdt das Ror auf einem besundern wagen gefurt / vnd ziehen fur einem Ror 13 pferdt / das gefes mus auch einen besundern wagen haben / darvor ziehen 4 pferdt / thut vor dem ror vnd gefess 17 pferdt
+  cs: |-
+    8 zpěvaček {Singerin}.[^5] Hlaveň {Ror} každé z nich váží 40 centů a střílí 20 liber železa. Hlaveň se veze na zvláštním voze a táhne ji 13 koní; lafeta musí mít také zvláštní vůz, který táhnou 4 koně. Na hlaveň a lafetu to činí 17 koní.
+- typ: odstavec
+  de: |-
+    Beschehen aus einem stuck des tags 30 schus 8 tag zuschiessen / aus einem stuck thut 240 kugel / zu solchen kugeln mus man haben 3 wagen / auf einem wagen 81 kugeln wegen 16 C.
+  cs: |-
+    Vystřelí-li se z jednoho děla denně 30 ran a střílí-li se 8 dní, činí to na jedno dělo 240 koulí. Na takové koule je třeba mít 3 vozy, na jednom voze 81 koulí, které váží 16 centů.[^6]
+poznamky:
+- n: 1
+  text: |-
+    Součet souhlasí: koně 600 + pacholci 225 + puškaři a pomocníci 39 = 864 zl. (viz [[019v|fol. 19 v]]).
+- n: 2
+  text: |-
+    Na jedno dělo připadají 2 pomocníci, na 8 děl by jich tedy mělo být 16, ne 24 (srov. 16 puškařů).
+- n: 3
+  text: |-
+    Početní nesoulad předlohy: 672 koní × 7½ zl. = 5040 zl.; 672 : 8 × 3 = 252 pacholků × 7½ = 1890 zl.; 16 puškařů × 12 = 192 zl.; 24 pomocníků × 7½ = 180 zl.; součet tedy 7302 zl., ne 7137 zl. (ani s 16 pomocníky – 7242 zl. – částka nesedí). Číslo 7137 je ve skenu zřetelné. Celkový souhrn děl na [[028r|fol. 28 r]] počítá s 7137 zl.
+- n: 4
+  text: |-
+    Jedno dělo potřebuje čtverec o straně 5 prutů (25 čtverečních prutů), osm děl 200, tj. čtverec o straně asi 14,1 prutu; předloha uvádí 1 provazec a 5 prutů = 15 prutů.
+- n: 5
+  text: |-
+    Číslo 8 na levém okraji udává počet kusů tohoto druhu. Zpěvačka – obléhací dělo, čtvrtý z osmi druhů „bořičů hradeb“.
+- n: 6
+  text: |-
+    Výpočet souhlasí: 3 vozy × 81 = 243 koulí (≥ 240); 81 koulí po 20 librách = 1620 liber ≈ 16 centů.

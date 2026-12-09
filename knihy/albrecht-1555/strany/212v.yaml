@@ -1,0 +1,62 @@
+id: 212v
+list: '212'
+strana: verso
+sken: 413
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    9. Item wie profiant zubestellen / zu diser zeit / mit grosser gewalt / weil vngerland vnd Osterreich durch des Türcken streiffen fast verwust / Die wallachey so ochsen vorhin hat zugehn lassen / der Türck Jnnen hat / Sibenbürgen / so auch zum theil fil proviant zugeschickt / gantz verarmet vnd beschweret / Ob die Cron zu polen / Schlesien / Behem / Beyerlandt / genugsam vnd notturfftiglich versehen mögen / Wo auch villeicht der zu so paldt durch die Chron polen genomen / als an andere orthe / wie als dan zu profiant zukomen /
+  cs: |-
+    9. Dále jak v této době zajistit proviant {profiant} pro velkou moc [vojska], když jsou Uhry a Rakousy tureckými nájezdy {streiffen} téměř zpustošeny; Valašsko, odkud dříve přicházeli voli, drží Turek; Sedmihradsko, odkud také zčásti přicházelo mnoho proviantu, je zcela zchudlé a zatížené. Zda Koruna polská, Slezsko, Čechy a Bavorsko mohou [vojsko] zásobit dostatečně a podle potřeby. A kdyby se snad tažení[^1] vedlo přes Korunu polskou stejně jako jinam, jak potom přijít k proviantu.[^2]
+- typ: odstavec
+  de: |-
+    10. Item wie der Crawaten vnd Steiermarcker greintzen zubewahren / auf das die Türkischen Reisigen / vns so wir in vngern weren / vnter des nit Osterreich plunderten / Dardurch mangel vnd hunger zubefahren / auch so die besatzung hin vnd wider solt gelassen werden / ob nicht der hauffen dardurch geschwecht würde /
+  cs: |-
+    10. Dále jak chránit chorvatskou a štýrskou hranici, aby nám turecká jízda {Reisigen}, zatímco bychom byli v Uhrách, nevyplenila Rakousy, čímž by hrozil nedostatek a hlad; a kdyby se tu a tam měly ponechávat posádky {besatzung}, zda by tím nebyl houf oslaben.
+- typ: odstavec
+  de: |-
+    11. Item wie man sich im leger legern sol / ob der gestalt wie an Stedten / die wir zubeschutzen angenumen / oder aber dergestalt / wie wir Jn der ordnung anzuziehen gedechten /
+  cs: |-
+    11. Dále jak se má v ležení {leger} utábořit: zda tak, jako u měst, která jsme vzali pod ochranu, anebo tak, jak bychom zamýšleli táhnout v šiku {ordnung}.
+- typ: odstavec
+  de: |-
+    12. Item das die disciplin desterleichter sey / ob nicht vertreglicher sey / der stendt vnd heuptleuth vnterschidt zumachen vnd zu ordenen / wie vor alters die Romer gehalten / auch vnser feindt der Türck thut /
+  cs: |-
+    12. Dále, aby byla kázeň snazší, zda by nebylo výhodnější učinit a zařídit rozdíl mezi stavy a hejtmany {heuptleuth}, jak to za starých časů zachovávali Římané a jak to činí i náš nepřítel Turek.
+- typ: odstavec
+  de: |-
+    13. Item ob nützer were das die landesknecht gerüstet weren / vnd nit also zurschnitten / vmbkerens vnd wendens willen / das in einem gesteckten hauffen durch solche zurschnittene kleider / vnd der degen hochgürtung seltzam verhindert /
+  cs: |-
+    13. Dále zda by nebylo užitečnější, aby lancknechti {landesknecht} byli [řádně] vyzbrojeni a ne tak rozstřiháni,[^3] kvůli obracení a otáčení, které v sevřeném houfu takové rozstřihané šaty a vysoko připásané kordy {degen} podivně překážejí.
+- typ: odstavec
+  de: |-
+    14. Ob auch nit besser were / durch alle Stedte die legiones / als Regiment zuerhalten / vnd sie in Stedter vbung / vnd mit gewisser vnd sunderlicher speise gewehnet / als in anligenden nöthen / einem ietzlichen anzunehmen /
+  cs: |-
+    14. Zda by také nebylo lepší vydržovat ve všech městech legie jako pluky {Regiment} a [mít] je zvyklé na výcvik ve městech a na jistou a zvláštní stravu, aby je bylo možné v naléhavé nouzi každému přijmout.[^4]
+- typ: odstavec
+  de: |-
+    15. Ob nit ratsamer sey / der feindt leger nechtlicher zeit anzugreiffen / den leichtlich ein kleiner hauff zu der zeit einen gewaltigen zurstreuen pfleget / zuuorderst / so der gröste theil des hauffens von Reuttern ist /
+  cs: |-
+    15. Zda by nebylo radno napadnout ležení nepřátel v noci, neboť v tu dobu malý houf snadno rozptýlí velký, zvláště když největší část [nepřátelského] houfu tvoří jezdci {Reuttern}.
+- typ: odstavec
+  de: |-
+    Zu welcher zeit die schlacht anzufahen / zur frue zeit / oder kegen dem abent etc.
+  cs: 'V kterou dobu začít bitvu: časně ráno, nebo k večeru atd.[^5]'
+poznamky:
+- n: 1
+  text: |-
+    Rukopis má „der zu so paldt“ – patrně chyba písaře místo „der zug“ (tažení); překládáno podle smyslu. Tamtéž „Chron polen“, výše v témž bodě „Cron zu polen“.
+- n: 2
+  text: |-
+    Výčet zemí odpovídá situaci poloviny 16. století, kdy byly Uhry z velké části v tureckých rukou a Valašsko bylo tureckým vazalem. „Behem“ = Čechy (Böhmen), „Beyerlandt“ = Bavorsko.
+- n: 3
+  text: |-
+    „zurschnitten“ – narážka na rozstřihaný (šlicovaný) oděv lancknechtů; „der degen hochgürtung“ – vysoko připásané kordy. „gesteckter hauff“ – hustě sevřený houf.
+- n: 4
+  text: |-
+    Smysl konce věty („als in anligenden nöthen / einem ietzlichen anzunehmen“) je nejistý; patrně: aby je v naléhavé potřebě mohl kdokoli [z válečných pánů či měst] převzít.
+- n: 5
+  text: |-
+    Tento poslední bod už není na okraji číslován. Za „etc.“ pokračuje zdobný tah pera do smyčky; text na této straně tím končí. Závěr rukopisu je na [[213r|fol. 213 r]].

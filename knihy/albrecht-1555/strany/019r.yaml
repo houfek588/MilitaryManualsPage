@@ -1,0 +1,68 @@
+id: 019r
+list: '19'
+strana: recto
+sken: 83
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Volget das ander geschlecht
+  cs: Následuje druhý druh
+- typ: odstavec
+  de: |-
+    8 Basilisckus. wigt eine an Jrem ror 75 C. vnd scheust 70 lb eysen / wird das Ror auf einem besundern wagen gefurt / vnd ziehen vor einem Ror 25 pferdt / das gefes mus auch einen besundern wagen haben / darvor ziehen 6 pferdt thut vor dem Ror vnd gefes 31 pferdt /
+  cs: |-
+    8 bazilišků {Basilisckus}.[^1] Hlaveň {ror} každého z nich váží 75 centů a střílí 70 liber železa.[^2] Hlaveň se veze na zvláštním voze a táhne ji 25 koní; lafeta {gefes} musí mít také zvláštní vůz, který táhne 6 koní. Na hlaveň a lafetu to činí 31 koní.
+- typ: odstavec
+  de: |-
+    Beschehen aus einem stuck des tags 30 schus / 8 tage zuschiessen / aus einem stuck thut 240 kugel / zu solchen kugeln mus man haben 10 wagen / auf einen wagen 23 kugel / wegen 16 C.
+  cs: |-
+    Vystřelí-li se z jednoho děla {stuck} denně 30 ran a střílí-li se 8 dní, činí to na jedno dělo 240 koulí {kugel}. Na takové koule je třeba mít 10 vozů, na jeden vůz 23 koule, které váží 16 centů.[^3]
+- typ: odstavec
+  de: |-
+    Nun mus man auch 10 wagen zum puluer haben / Thut zu puluer vnd kugel 20 wagen / ziehen fur einem wagen 4 pferdt / thun die 20 wagen 80 pferdt / thut zu einem stuck mit sampt Ror vnd gefes / kugel vnd puluer wagen zufuren 111 pferdt / vnd man gibt auf ein pferdt des tags 1 ort / vnd stet niemandt fur schaden / thut auf die pferd zu einem stuck den monat 832½ gulden / gehorn almal auf 8 pferdt 3 knecht / thun zu den pferden / zu einem stuck 42 knecht einem des tags ein ort / thut den monat 315 gulden /
+  cs: |-
+    Nyní je třeba mít také 10 vozů na prach {puluer}; to činí na prach a koule 20 vozů. Před každý vůz se zapřahají 4 koně, takže 20 vozů potřebuje 80 koní. K dopravě jednoho děla i s hlavní a lafetou a s vozy s koulemi a prachem to činí 111 koní. Na koně se dává denně 1 ort {ort} a nikdo neručí za škodu;[^4] to činí na koně jednoho děla za měsíc 832½ zlatého {gulden}. Na každých 8 koní patří vždy 3 pacholci; to činí ke koním jednoho děla 42 pacholků, každému denně jeden ort, za měsíc 315 zlatých.[^5]
+- typ: odstavec
+  de: |-
+    Zu solchem stuck mus man haben 2 Buchsenmeister vnd 2 Handtlanger / gibt man einem Buchsenmeister den monat 14 gulden / dem handlanger des tags ein ort eines guldens / Thut den Buchsenmeistern sampt den Handtlangern den monat 43 gulden /
+  cs: |-
+    K takovému dělu je třeba mít 2 puškaře {Buchsenmeister} a 2 pomocníky u děla {Handtlanger}. Puškaři se dává měsíčně 14 zlatých, pomocníkovi denně jeden ort zlatého; to činí na puškaře i s pomocníky za měsíc 43 zlatých.
+- typ: odstavec
+  de: |-
+    Kosten auf ein monat solche obgemelte personen mit sampt den pferden auf ein stuck 1190½ gulden /
+  cs: |-
+    Výše uvedené osoby i s koňmi stojí na jedno dělo za měsíc 1190½ zlatého.
+- typ: odstavec
+  de: |-
+    Ein solch stuck sampt seinem gefes / auch kugel vnd puluer wagen / vnd allen den pferden / so darvor ziehen / mussen haben raum auf einem rechten geuierdten platz / welcher 6 Rutten an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    Takové dělo s lafetou, s vozy s koulemi a prachem a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně 6 prutů {Rutten}[^6] dlouhé a stejně tak široké.
+- typ: odstavec
+  de: |-
+    Thun die 8 Basilischkus zufuren sampt Jren gefessen 248 pferdt / zu welchen acht stucken gehoren auff 8 tag 1920 kugel / darzu 84 wagen / Auch 84 wagen zum puluer / fur solche wagen gehoren 672 pferdt / thut mit sampt den stucken 920 pferdt / vnd man gibt auf ein pferdt des tags 1 ort vnd auf 8 pferdt 3 knecht Jedem
+  cs: |-
+    K dopravě 8 bazilišků i s jejich lafetami je třeba 248 koní. K těmto osmi dělům patří na 8 dní 1920 koulí, k tomu 84 vozů a dalších 84 vozů na prach; pro tyto vozy je třeba 672 koní, takže i s děly to činí 920 koní.[^7] Na koně se dává denně 1 ort a na 8 koní připadají 3 pacholci, každému
+poznamky:
+- n: 1
+  text: |-
+    Číslo 8 stojí na levém okraji před jménem děla psaným frakturou a udává počet kusů tohoto druhu. Bazilišek je druhý z osmi druhů „bořičů hradeb“ (mauerbrecherin, [[018r|fol. 18 r]]); jméno je v souhrnu níže psáno „Basilischkus“.
+- n: 2
+  text: |-
+    C. = cent (Centner), lb = libra (Pfund). Že 1 cent = 100 liber, plyne z dalšího odstavce: 23 koulí po 70 librách = 1610 liber ≈ 16 centů.
+- n: 3
+  text: |-
+    Nesoulad předlohy: 10 vozů po 23 koulích pojme jen 230 koulí, ne 240. Souhrn pro 8 děl níže počítá s 84 vozy (1920 : 23 = 83,5, zaokrouhleno nahoru).
+- n: 4
+  text: |-
+    stet niemandt fur schaden – formule se opakuje u všech druhů děl: za škodu na najatých koních (úhyn, ztrátu) nikdo neručí, riziko je zahrnuto v sazbě. Výklad není zcela jistý.
+- n: 5
+  text: |-
+    Přepočet (měsíc = 30 dní, ort = ¼ zlatého, tj. 7½ zlatého měsíčně) souhlasí: 31 + 80 = 111 koní × 7½ = 832½ zl.; 111 : 8 × 3 = 41,6, tedy 42 pacholků × 7½ = 315 zl.; puškaři 2 × 14 + pomocníci 2 × 7½ = 43 zl.; celkem 832½ + 315 + 43 = 1190½ zl.
+- n: 6
+  text: |-
+    Rutte – prut; podle autorovy soustavy měr ([[069r|fol. 69 r]]) má 1 prut 14 stop a 10 prutů činí 1 provazec (Seil, Sel).
+- n: 7
+  text: |-
+    Souhrn souhlasí: 8 × 31 = 248 koní; 8 × 240 = 1920 koulí; (84 + 84) vozů × 4 = 672 koní; 248 + 672 = 920 koní. Na jedno dělo připadá 10 vozů s koulemi, na osm děl však 84, ne 80 (viz pozn. 3).

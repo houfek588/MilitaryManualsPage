@@ -1,0 +1,64 @@
+id: 027v
+list: '27'
+strana: verso
+sken: 100
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Volget das funftzehende geschlecht
+  cs: Následuje patnáctý druh
+- typ: odstavec
+  de: |-
+    50 Fackenetlein / Wigt eins an seinem Ror 6 C. scheust 2 lb bley oder eysen / wirt in seinem gefes gefurt / ziehen fur einem stuck 2 pferdt /
+  cs: |-
+    50 falkonetů {Fackenetlein}.[^1] Hlaveň {Ror} každého z nich váží 6 centů a střílí 2 libry olova nebo železa. Veze se na své lafetě {gefes} a jedno dělo táhnou 2 koně.
+- typ: odstavec
+  de: |-
+    Beschehen aus einem stuck des tags 80 schus / 8 tag zu schiessen / aus einem stuck thut 640 kugel / zu solchen kugeln mus man haben ein wagen / wirt aber nit vol beladen /
+  cs: |-
+    Vystřelí-li se z jednoho děla {stuck} denně 80 ran a střílí-li se 8 dní, činí to na jedno dělo 640 koulí {kugel}. Na takové koule je třeba mít jeden vůz, nebude však plně naložen.[^2]
+- typ: odstavec
+  de: |-
+    Nun mus man auch einen wagen zum puluer haben / thut zu kugel vnd puluer 2 wagen / aber nit voll beladen / ziehen fur einem wagen 4 pferdt / thun die 2 wagen 8 pferdt / thut zu einem stuck sampt kugel vnd puluer wagen 10 pferdt / vnd man gibt auff ein pferdt des tags ein ort / vnd stet niemant fur schaden / thut auff die pferdt zu einem stuck den monat 75 gulden / gehört allemal auff 8 pferdt 3 knecht / Thut zu den pferden zu einem stuck 4 knecht / einem des tags ein ort / thut den monat 30 gulden /
+  cs: |-
+    Nyní je třeba mít také jeden vůz na prach {puluer}; to činí na koule a prach 2 vozy, ale ne plně naložené. Před každý vůz se zapřahají 4 koně, takže 2 vozy potřebují 8 koní. Na jedno dělo i s vozy s koulemi a prachem to činí 10 koní. Na koně se dává denně jeden ort {ort} a nikdo neručí za škodu; to činí na koně jednoho děla za měsíc 75 zlatých {gulden}. Na každých 8 koní patří vždy 3 pacholci; to činí ke koním jednoho děla 4 pacholky, každému denně jeden ort, za měsíc 30 zlatých.[^3]
+- typ: odstavec
+  de: |-
+    Zu solchem stuck mus man haben zu zweien einen schutzen / vnd ein handtlanger / gibt man einem schutzen den monat 8 gulden / dem handtlanger des tags ein ort eines guldens / thut dem schutzen / sampt seinem handtlanger / den monat auff ein stuck 7 gulden 3 ort /
+  cs: |-
+    K takovým dělům je třeba mít na každá dvě jednoho střelce {schutzen} a jednoho pomocníka u děla {handtlanger}. Střelci se dává měsíčně 8 zlatých, pomocníkovi denně jeden ort zlatého; na střelce i s jeho pomocníkem to činí za měsíc na jedno dělo 7 zlatých a 3 orty.[^4]
+- typ: odstavec
+  de: |-
+    Kosten auff ein monat solche personen / mit sampt den pferden auf ein stuck 112 gulden 3 ort /
+  cs: |-
+    Tyto osoby i s koňmi stojí na jedno dělo za měsíc 112 zlatých a 3 orty.[^5]
+- typ: odstavec
+  de: |-
+    Ein solch stuck auch kugel vnd puluer wagen / vnd allen den pferden so darvor ziehen / mussen haben raum / auff einem rechten geuierten platz / welcher 2 Rutten an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    Takové dělo, také vozy s koulemi a prachem a všichni koně, kteří je táhnou, potřebují místo na řádném čtvercovém prostranství, které je na jedné straně 2 pruty {Rutten} dlouhé a stejně tak široké.
+- typ: odstavec
+  de: |-
+    Thun die 50 Falckenetlein zufuren 100 pferdt / zu welchen 50 stucken gehören auff 8 tag zuschiessen 32000 kugel / darzu 40 wagen / auch 40 wagen zum puluer / fur solche wagen gehoren 320 pferdt / thut mit sampt den Stucken 420 pferdt / vnd man gibt auff ein pferdt
+  cs: |-
+    K dopravě 50 falkonetů je třeba 100 koní. K těmto 50 dělům patří na 8 dní střelby 32 000 koulí, k tomu 40 vozů a dalších 40 vozů na prach; pro tyto vozy je třeba 320 koní, takže i s děly to činí 420 koní.[^6] Na koně se dává
+poznamky:
+- n: 1
+  text: |-
+    Číslo 50 na levém okraji udává počet kusů tohoto druhu. Jméno děla je v nadpisovém písmu psáno „Fackenetlein“ (zřejmě písařská chyba bez „l“), v souhrnu níže „Falckenetlein“ – falkonet, lehké polní dělo malé ráže.
+- n: 2
+  text: |-
+    640 koulí po 2 librách = 1280 liber, tj. méně než obvyklý náklad 16 centů (1600 liber) na vůz.
+- n: 3
+  text: |-
+    Přepočet souhlasí: 2 + 8 = 10 koní × 7½ zl. = 75 zl.; 10 : 8 × 3 = 3,75, tedy 4 pacholci × 7½ = 30 zl.
+- n: 4
+  text: |-
+    Výpočet souhlasí: střelec 8 zl. na dvě děla = 4 zl. na dělo; pomocník 7½ zl. na dvě děla = 3¾ zl.; celkem 7¾ zl., tj. 7 zlatých a 3 orty.
+- n: 5
+  text: 'Součet souhlasí: 75 + 30 + 7¾ = 112¾ zl. (112 zlatých a 3 orty).'
+- n: 6
+  text: |-
+    Přepočet souhlasí: 50 × 2 = 100 koní; 50 × 640 = 32 000 koulí; 32 000 koulí po 2 librách = 64 000 liber : 1600 liber na vůz = 40 vozů; 80 vozů × 4 = 320 koní; 100 + 320 = 420 koní.

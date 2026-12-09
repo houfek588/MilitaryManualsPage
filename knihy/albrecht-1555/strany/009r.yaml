@@ -1,0 +1,54 @@
+id: 009r
+list: '9'
+strana: recto
+sken: 63
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    in dan allein zwischen die thor / vnd niemant mit im / so bey im sein mocht /
+  cs: |-
+    ho [hejtman] pustil samotného mezi brány, a nikoho z těch, kdo by snad byli s ním.
+- typ: odstavec
+  de: |-
+    Man soll bey den wasser heusern kein schwanen / alstern / oder wilt antvogel / auch bey den bergheusern kein pfauen vertreiben / oder thun lassen / es sindt ser gut wechter / sie verschweigen nichts / es seindt auch die frosch sumerzeit gut wechter / wan sie ir geschrey haben / vnd iemant zu in gehet / so schweigen sie stil / darauff mag ein ieder wechter wol acht nemen / Sitzen dan die frosch am gestadt / so iemant zu in gehet springen sie wider mit hauffen in das wasser / darbey mogen die wechter abermals abnemen ir zeichen / dise Creatur wecken / vnd machen ander leuth munder /
+  cs: |-
+    U vodních hradů[^1] se nemají vyhánět labutě, straky ani divoké kachny a u hradů na horách pávi, ani se to nemá dovolit; jsou to velmi dobří strážci, nic nezamlčí. Také žáby jsou v létě dobrými strážci: když kvákají a někdo k nim přijde, zmlknou; na to může každý strážný dobře dávat pozor. Sedí-li pak žáby na břehu a někdo k nim přijde, skáčou houfně zpět do vody; i z toho mohou strážní opět poznat znamení. Tito tvorové budí [strážné] a dělají i jiné lidi bdělejšími.
+- typ: odstavec
+  de: |-
+    Desgleichen sein die hund auch gut wechter / wo man sie an den bergen zwischen den stacketen lauffen lest bey der nacht / vnd bey dem tag soll mans auf fangen /
+  cs: |-
+    Rovněž psi jsou dobří strážci, nechají-li se v noci volně pobíhat na svazích mezi kůlovými ploty {stacketen}; ve dne se mají zase pochytat.
+- typ: odstavec
+  de: |-
+    So man vor gelegert hat / soll man kein glock oder stundt schlagen lassen / den zeiger vnd vhr mag man wol gehen lassen / dabey in einer lattern ein liecht brennen / das die im schloss sehen mogen / tag vnd nacht / obs frue oder spat sey /
+  cs: |-
+    Když se [nepřítel] před hradem položil ležením, nemá se dát zvonit ani odbíjet hodiny; ručičku a hodiny lze však nechat jít a vedle nich má v lucerně hořet světlo, aby lidé na hradě {schloss} ve dne i v noci viděli, je-li brzy, nebo pozdě.
+- typ: odstavec
+  de: |-
+    So man vorligt vnd ander lerman sich begeben / soll der oberst sein leutenampt oder ein andern redlichen vom adel auff die wach oder wehren schicken / dieselbigen zubesichtigen / wie sich iederman halt / vnd ob ieder wie er bescheiden auff seiner wehr sey /
+  cs: |-
+    Když [nepřítel] leží před hradem a nastane nějaký poplach {lerman}, má plukovník {oberst} poslat svého poručíka {leutenampt} nebo jiného poctivého šlechtice na stráž neboli na obranná stanoviště, aby je prohlédl, jak se kdo chová a zda je každý na svém stanovišti, kam byl určen.
+- typ: odstavec
+  de: |-
+    Der oberst soll sich in lerman oder handlung alwegen auff den platz / darauff der fendrich vnd das spill / vnd mertheil des volcks in der ordnung / gewertig sindt / finden lassen /
+  cs: |-
+    Plukovník se má při poplachu nebo boji[^2] vždy nacházet na místě, kde jsou v pohotovosti praporečník {fendrich}, hudba {spill} a větší část lidu v šiku {ordnung}.
+- typ: odstavec
+  de: |-
+    Der fendrich / Tromenschlager vnd pfeiffer mit ime / sollen sich ie zu zeiten auff den hochsten vnd eussersten wehren / mit aufgerechtem fliegenden fenlein sehen vnd horen lassen / vnd sunst soll man alweg auff dem hochsten thurn ein ausgestossen fendlein fliegen lassen /
+  cs: |-
+    Praporečník a s ním bubeník {Tromenschlager} a píšťalník se mají občas ukázat a dát slyšet na nejvyšších a nejzazších obranných stanovištích se vztyčeným vlajícím praporcem {fenlein}; a jinak se má na nejvyšší věži vždy nechat vlát vyvěšený praporec.
+- typ: odstavec
+  de: |-
+    Es wil auch vonnothen sein / das der zeugwart oder der zeugmeister / etwan
+  cs: |-
+    Bude také zapotřebí, aby zbrojní správce {zeugwart} nebo zbrojmistr {zeugmeister} někdy
+poznamky:
+- n: 1
+  text: |-
+    wasser heuser / bergheuser – vodní hrady (obklopené vodou) a hrady na horách; ptáci a žáby slouží jako přirozená výstraha před blížícím se nepřítelem.
+- n: 2
+  text: handlung – zde boj, střetnutí (dobově Handlung = akce, šarvátka).

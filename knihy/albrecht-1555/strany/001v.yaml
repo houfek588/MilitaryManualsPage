@@ -1,0 +1,70 @@
+id: 001v
+list: '1'
+strana: verso
+sken: 48
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Das erste stuck ist / das dasselb haus ann im selbs ein wehrlichen guten platz hab / vnd fest sey /
+  cs: |-
+    První věc je, aby ten hrad[^1] sám o sobě měl dobré, hájitelné místo a byl pevný.
+- typ: odstavec
+  de: |-
+    Zum andern / das solches hauss mit geschutz vnd aller munition dartzu gehorigk / nach seiner gelegenheit vorsehen sey /
+  cs: |-
+    Zadruhé, aby byl takový hrad podle své povahy opatřen děly {geschutz} a veškerou municí {munition}, která k nim patří.
+- typ: odstavec
+  de: |-
+    Zum dritten / Das das gemelt hauss mit notturfftiger profiandt nach seiner gelegenheit / gespeiset vnd vorsehen sey /
+  cs: |-
+    Zatřetí, aby byl zmíněný hrad podle své povahy zásoben a opatřen potřebným proviantem {profiandt}.
+- typ: odstavec
+  de: |-
+    Zum vierten / Das das hauss / zu seiner zimlichen zeit / vnd zuuor / ehe das profiandt gebricht / gerettet werden muge /
+  cs: |-
+    Začtvrté, aby hrad mohl být v náležitý čas vysvobozen[^2], a to dříve, než se začne nedostávat proviantu.
+- typ: odstavec
+  de: |-
+    Zum funfften / Das solch gemelt hauss / mit frumen vnd notfesten leuthen besetzt sey / daran ist nit wenig gelegen / Dan wo das nit / So wer Crisam vnd tauff aller verloren / Da hilfft kein sterck / wens nit bider leuth hat /
+  cs: |-
+    Zapáté, aby byl zmíněný hrad osazen řádnými lidmi, kteří v nouzi pevně obstojí; na tom nemálo záleží. Neboť kde tomu tak není, bylo by všechno křižmo i křest ztraceno[^3]. Tu nepomůže žádná síla, nemá-li [hrad] poctivé lidi.
+- typ: odstavec
+  de: |-
+    Es seint gewonlich in allen besatzungen / dreyerley geschlecht der menschen / vnd haben doch sechs namen / Das seindt / adel vnd Reutter / Fusknecht / vnd des hauss gewonliches dinst gesindt / handtwercker vnd pauren / etc.
+  cs: |-
+    Ve všech posádkách {besatzungen} bývá obvykle trojí druh lidí, a ti mají přece šest jmen: totiž šlechta a jezdci {Reutter}, pěšáci {Fusknecht} a obvyklá služebná čeleď hradu, řemeslníci a sedláci atd.
+- typ: odstavec
+  de: |-
+    Mussen auch solch heuser vertrost sein zu retten / Wen sie nit rettung haben / So ist es nit muglich solch heuser zu behalten.
+  cs: |-
+    Takové hrady také musejí mít jistý příslib, že budou vysvobozeny; nemají-li vysvobození, není možné je udržet.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Was aber der besatzung die trostlichste zuuersicht ist / Volget hernach.
+  cs: Co je však pro posádku nejútěšnější nadějí, následuje dále.
+- typ: odstavec
+  de: |-
+    Der principal oder kriegsherr der besatzung / soll selbst eigner person im schloss nicht bleiben / Vrsach wie hernach volgen wirt / Es ist gifft /
+  cs: |-
+    Hlavní pán[^4] neboli válečný pán {kriegsherr} posádky nemá sám osobně zůstávat na hradě {schloss}, a to z příčin, které budou uvedeny dále; je to jed.
+- typ: odstavec
+  de: |-
+    Aber seiner liebsten / vnd negst gesipten freundt / einer oder mer / als der vatter den Sun / oder der Sun den vatter / oder ein Bruder den andern / Der herr die fraw / oder vnerzogene kind / vnd dergleichen / das macht der besatzung ein hertz vnd trost.
+  cs: |-
+    Ale [ponechá-li tam] jednoho nebo více ze svých nejmilejších a nejbližších pokrevních příbuzných – jako otec syna nebo syn otce, bratr bratra, manžel manželku nebo nedospělé děti a podobně –, to dodává posádce srdce a útěchu.
+poznamky:
+- n: 1
+  text: |-
+    haus / hauss – dům, v dobové a zvláště řádové pruské řeči běžně hrad, sídlo (srov. Ordenshaus); v překladu „hrad“ v souladu s nadpisem oddílu.
+- n: 2
+  text: |-
+    gerettet – zachráněn, tj. vysvobozen z obležení vojskem zvenčí (Entsatz).
+- n: 3
+  text: |-
+    Crisam vnd tauff … verloren – úsloví „ztratit křižmo i křest“, tj. veškerá vynaložená práce a péče by přišla nazmar.
+- n: 4
+  text: |-
+    principal – hlavní pán, majitel hradu, jemuž posádka slouží (latinismus).

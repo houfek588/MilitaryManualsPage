@@ -1,0 +1,45 @@
+id: 007r
+list: '7'
+strana: recto
+sken: 59
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Wie man den kriegs Rath besetzen soll.
+  cs: Jak se má obsadit válečná rada
+- typ: odstavec
+  de: |-
+    Der oberst soll zu im fordern / Erstlich drey kriegs Reth / Nemlich einen von dem adel / als seinen leuttenampt vnd verwalter des obersten / doch das derselb leuttenampt / des kriegsherren lehenman / landtsas / oder langwiriger diener / vnd hofgesindt gewest / Darnach soll er erfordern den zeugmeister / oder zeugwart / als kriegs Rath / zum dritten den fendrich als kriegs Rath / die drey hat der oberst macht zu sich selbst zunemen /
+  cs: |-
+    Plukovník {oberst} si má nejprve přibrat tři válečné rady {kriegs Reth}: totiž jednoho ze šlechty jako svého poručíka {leuttenampt} a zástupce plukovníka – avšak tak, aby tento poručík byl leníkem válečného pána {kriegsherren}, jeho zemským usedlíkem[^1] nebo dlouholetým služebníkem a dvořanem. Potom má povolat zbrojmistra {zeugmeister} neboli zbrojního správce {zeugwart} jako válečného radu; zatřetí praporečníka {fendrich} jako válečného radu. Tyto tři má plukovník právo přibrat si sám.
+- typ: odstavec
+  de: |-
+    Darnach soll der oberst / dem gemeinen adel zusprechen / aus in zuerwelen einen kriegs verstendigen erfarnen man / Es soll auch einer der gemeinen landtsknecht erwelet werden / Desgleichen einer aus dem gewonlichen hausgesindt / so vor der besatzung des schloss diener gewest / Dartzu sollen auch einen erwelen / die so aus den burgern oder handtwercksleuthen / so in die besatzung geschworen haben / Desgleichen soll auch einer aus den pauren erwelt werden /
+  cs: |-
+    Potom má plukovník vyzvat obecnou šlechtu, aby ze sebe zvolila jednoho muže znalého a zkušeného ve válce. Také má být zvolen jeden z obecných lancknechtů {landtsknecht}; rovněž jeden z obvyklé hradní čeledi, která byla na hradě ve službě už před posádkou {besatzung}. K tomu si mají jednoho zvolit i ti z měšťanů nebo řemeslníků, kteří přísahali do posádky. Rovněž má být jeden zvolen ze sedláků.
+- typ: odstavec
+  de: |-
+    Vnd soll ein iede parthey ire kriegs reth erwelen bey dem eydt / so er zu dem hauss vnd kriegsherrn geschworen hat / der dem kriegs herren vnd gantzer besatzung / am erlichsten vnd nutzlichsten sein mag / der allen sachen am basten vor vnd ob sein mag / nichts angesehen /
+  cs: |-
+    A každá strana má svého válečného radu volit při přísaze {eydt}, kterou [každý] přísahal hradu a válečnému pánovi: [takového], který může být válečnému pánovi a celé posádce nejčestnější a nejužitečnější a který dokáže všechny věci nejlépe řídit a nad nimi bdít, bez ohledu na cokoli [jiného].
+- typ: odstavec
+  de: |-
+    Was der oberst mit seinen zuuerordenten Rethen thut vnd lest / darein soll in der gemein man / geferlicher sach oder weis nicht tragen oder einreden / Sonder sie fur ir recht ordinarien vnd obrikeit / halten vnd achten / bey verlierung leibs vnd guts /
+  cs: |-
+    Do toho, co plukovník se svými přidělenými rady činí a nechává [činit], jim obecný lid {gemein man} nemá zlovolně zasahovat ani mluvit; nýbrž je má mít a ctít jako svou pravou řádnou představenou a vrchnost {obrikeit}, pod ztrátou hrdla i statku.
+- typ: odstavec
+  de: |-
+    Der oberst heuptman mit seinen kriegs rethen / sollen auch gut macht haben / entlichen vnd alle irrung / so sich begeben mochten / vnter solcher besatzung / es wer vmb streich / scheltwort / oder geltschuldt / so das in der gut nicht vertragen werden mocht / Entlich rechtlich darumb zuerkennen / Dabey sollen auch alle partheien vnuerwegert bleiben bey iren eiden
+  cs: |-
+    Nejvyšší hejtman {oberst heuptman} se svými válečnými rady má mít také plnou moc všechny spory, které by v takové posádce mohly vzniknout – ať jde o rány, nadávky nebo peněžní dluhy – a které by se nedaly urovnat po dobrém, s konečnou platností právně rozhodnout. Při takovém rozhodnutí mají všechny strany bez zdráhání zůstat, jak je zavazují jejich přísahy.
+- typ: odstavec
+  de: |-
+    Es soll auch der oberst zu dem wenigsten mit seinem kriegs rath alle morgen eine stundt oder mer / nachdem die sach erfordert / beyeinander im Rath sein / von allen notturfftigen sachen ratschlagen vnd reden / von kriegs sachen vnd des hauss notturfft /
+  cs: |-
+    Také má plukovník se svou válečnou radou zasedat společně každé ráno nejméně hodinu nebo déle, jak toho věc vyžaduje, a radit se a jednat o všech potřebných věcech, o válečných záležitostech i o potřebách hradu.
+poznamky:
+- n: 1
+  text: |-
+    lehenman / landtsas – leník (držitel léna od válečného pána) a zemský usedlík (Landsasse, šlechtic usedlý v pánově zemi); poručík má být vázán k pánovi lénem, usedlostí nebo dlouhou službou.

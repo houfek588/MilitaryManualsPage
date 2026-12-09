@@ -1,0 +1,50 @@
+id: 062r
+list: '62'
+strana: recto
+sken: 169
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Volget aller vnterheuptleuth bestallung /
+  cs: |-
+    Následuje služební list {bestallung} všech podřízených hejtmanů[^1]
+- typ: odstavec
+  de: |-
+    Es ist fur gut angesehen / das ein ieder Heuptman nicht mer dan ein fendlein knecht furen soll / vnd soll vnter demselbigen fendlein 500 knecht haben /
+  cs: |-
+    Za dobré se pokládá, aby každý hejtman {Heuptman} vedl jen jeden praporec {fendlein} knechtů {knecht} a měl pod tím praporcem 500 knechtů.
+- typ: odstavec
+  de: |-
+    Es wirt auch fur nutz vnd gut angesehen / welcher Heuptman ein fendlein knecht von dem kriegs herren zufuren angenummen hat / das mit demselben ein bestallung gemacht werdt / auff nachuolgende mass vnd artickel / Nemlich das einem ieden ein abschrifft des artickelbriefs darauff die knecht schweren sollen / zugestelt werde / Auch darbey was die herschafft oder der gemein man von emptern zubestellen hab / Auch welchen tag des monats ir dinst angehen soll / vnd wieuil tag fur ein monat sie dienen sollen / Vnd wieuil denen so mit des obersten bassart abscheiden / tag fur iren abzug gerechnet werden sollen / Damit sich die Heuptleuth mit auffbringung der knecht zurichten wissen /
+  cs: |-
+    Také se pokládá za užitečné a dobré, aby se s každým hejtmanem, který přijal od válečného pána {kriegs herren} vedení praporce knechtů, sepsal služební list v této podobě a s těmito články: totiž aby se každému doručil opis artikulního listu {artickelbriefs}, na nějž mají knechti přísahat; k tomu, které úřady má obsadit vrchnost a které obecní muž[^2]; také kterým dnem v měsíci má jejich služba začít a kolik dní mají sloužit za jeden měsíc; a kolik dní se má započítat na cestu těm, kdo odcházejí s průvodním listem {bassart}[^3] plukovníka – aby hejtmani věděli, jak se zařídit při najímání knechtů.
+- typ: odstavec
+  de: |-
+    Zum andern / soll in der vnderheuptleuth bestallung angezeigt werden / ob im der kriegs herr etlich gelt zu auffbringung derselbigen knecht het gethan / Das im der kriegsherr fur dasselbig gelt weiter nichts / dan was solich knecht nachmals verdienen wurden schuldig sein soll /
+  cs: |-
+    Zadruhé se má ve služebním listu podřízených hejtmanů uvést, zda mu válečný pán dal nějaké peníze na najmutí těchto knechtů, a že mu válečný pán za tyto peníze nemá být dlužen nic dalšího než to, co si takoví knechti potom odslouží.
+- typ: odstavec
+  de: |-
+    Zum dritten so nachmals zwischen der musterung knecht abgiengen / Vnd sie ander an derselben stadt annemen / sollen sie als baldt dieselben fur den obersten vnd musterherren bringen / vnd anzeigen / vnd one desselbigen verwilligung nicht einschreiben /
+  cs: |-
+    Zatřetí: kdyby potom v době mezi přehlídkami {musterung} knechti ubyli a oni [hejtmani] přijali na jejich místo jiné, mají je ihned přivést před plukovníka {obersten} a přehlídkového komisaře {musterherren}, ohlásit je a bez jeho svolení je nezapisovat.
+- typ: odstavec
+  de: |-
+    Es soll auch kein vnterheuptman seinen knechten oder andern / bassarten zugeben / oder zuerlauben haben / Sonder solchs allein dem obersten Heuptman zusten /
+  cs: |-
+    Žádný podřízený hejtman také nemá právo dávat svým knechtům ani jiným průvodní listy nebo jim udělovat dovolenou[^4]; to má příslušet jedině nejvyššímu hejtmanovi {obersten Heuptman}.
+poznamky:
+- n: 1
+  text: |-
+    vnterheuptleuth – podřízení hejtmani, tj. hejtmani jednotlivých praporců pod plukovníkem (srov. „vnterheuptman“ na [[064r|fol. 64 r]]).
+- n: 2
+  text: |-
+    der gemein man – obecní muž, zástupce prostých knechtů; smysl: které úřady u praporce obsazuje vrchnost a které volí sami knechti.
+- n: 3
+  text: |-
+    Průvodní list, který plukovník vydá knechtovi odcházejícímu ze služby; za cestu domů se mu počítá určitý počet dní žoldu.
+- n: 4
+  text: |-
+    bassarten zugeben / oder zuerlauben – slovo „bassarten“ je v rukopisu rozděleno na konci řádku („bas-|sarten“); „zuerlauben“ = udělit dovolenou (Urlaub), propustit.

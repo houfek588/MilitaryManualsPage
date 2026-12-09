@@ -2706,6 +2706,11 @@ hesla:
   kategorie: zold
   hledat: [\bpíc(e|i|í)\b]
   pozn: Krmivo (seno, oves, tráva) pro jezdecké i tažné koně vojska.
+- id: picni-marsalek
+  cs: pícní maršálek
+  kategorie: sluzba
+  hledat: ['\bpícní\w* maršál\w*']
+  pozn: 'Futtermarschalk – úředník, který na tažení řídí opatřování a rozdělování píce pro koně.'
 - id: pid
   cs: píď
   kategorie: miry
@@ -2920,6 +2925,11 @@ hesla:
   cs: poměr (dělení)
   kategorie: delostrelectvo
   pozn: Teilung – poměr rozměrů děla (délky, vývrtu, síly stěn) vyjádřený v dílech průměru koule.
+- id: pomocnik-u-dela
+  cs: pomocník u děla
+  kategorie: delostrelectvo
+  hledat: ['\bpomocní\w* u děl']
+  pozn: 'Handlanger – nádeník při obsluze děla, pomáhá puškaři při nabíjení a přesunu; placen denní mzdou (u Albrechta Pruského 1 ort denně).'
 - id: pompeius
   cs: Gnaeus Pompeius
   kategorie: osoby
@@ -3500,6 +3510,11 @@ hesla:
   kategorie: pravo
   hledat: [\brytí\w*]
   pozn: Cavaliero – rytíř, urozený voják; Kniha IV je psána pro souboje rytířů.
+- id: rytirstvo
+  cs: rytířstvo
+  kategorie: jednotky
+  hledat: ['\brytířstv\w*']
+  pozn: 'Ritterschaft – šlechtická (těžká) jízda, rytíři s jejich jízdními družinami; u Albrechta Pruského (1555) jeden ze tří „regimentů“ vojska vedle pěchoty a dělostřelectva.'
 - id: rytmistr
   cs: rytmistr
   kategorie: velitele
@@ -4543,6 +4558,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [vozmist]
   pozn: Úředník nad vozy, koňmi a postroji (Geschirr) dělostřelectva či trénu.
+- id: vozne
+  cs: vozné
+  kategorie: zold
+  hledat: ['\bvozné\w*']
+  pozn: 'Fuhrlohn – plat za povoz, tj. za vůz s koňmi a vozkou najatý pro vojsko.'
 - id: vozova-hradba
   cs: vozová hradba
   kategorie: opevneni

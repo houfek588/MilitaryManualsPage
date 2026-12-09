@@ -1,0 +1,43 @@
+id: 039r
+list: '39'
+strana: recto
+sken: 123
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    zufordern / wan man ir bedarff / itzt ein Roth dan zwo oder drey / Itzt im vorzug / dan im nachzug / itzt da dan dort / also gehet es vmb / das ein Roth souil gebraucht wirt / als die ander / dieweil sie alweg nit al gleich mit einander gebraucht werden /
+  cs: |-
+    povolávat, když je jich zapotřebí – teď jednu rotu {Roth}, pak dvě nebo tři, teď v předvoji {vorzug}, pak v zadním voji {nachzug}, teď tu, pak tam. Tak se to střídá, aby se jedna rota používala stejně jako druhá, protože se všechny nepoužívají vždy pohromadě.
+- typ: odstavec
+  de: |-
+    Wen man die pauren mustert / so soll ein Roth nach der andern durchzugan gefordert werden /
+  cs: |-
+    Když se šancíři přehlížejí {mustert}, mají se vyvolávat k průchodu[^1] jedna rota po druhé.
+- typ: odstavec
+  de: Des heuptmans soldt ein monat sechtzehen gulden /
+  cs: Žold {soldt} hejtmana {heuptmans} za měsíc šestnáct zlatých {gulden}.
+- typ: odstavec
+  de: |-
+    Die schantzpauren sollen ein fendlein haben / darff nit kostlich sein / als ein fusknecht fenlein / mit seinem zeichen / hauen vnd schauffeln daran gemalt / dartzu einen trumelschlager / on ein pfeiffer / den braucht man allein zu dem vmbschlagen / wan man die schantzpauren brauchen will / allzumal / die oder Jene Roth / das soll der heuptman bevelhen / vnd wen man sie all brauchen wil / so soll der fendrich das fenlein fliegen lassen / vnd auff dem platz / da der pauren gewonlich am meisten bey einander seindt /
+  cs: |-
+    Šancíři {schantzpauren} mají mít praporec {fendlein}; nemusí být tak nákladný jako praporec pěchoty {fusknecht}, se svým znamením[^2] – jsou na něm namalovány motyky a lopaty. K tomu bubeníka bez pištce; toho je třeba jen k vybubnování, když se mají šancíři použít – zda všichni najednou, nebo ta či ona rota, to má nařídit hejtman. A když se mají použít všichni, má praporečník {fendrich} dát praporec vlát, a to na tom místě, kde jsou šancíři obvykle nejvíce pohromadě.
+- typ: odstavec
+  de: |-
+    Vnd der trumenschlager soll vmb die quartir vnd arclarey vmbschlagen / allen schantzpauren zu irem fendlein / da werden sie bescheidt finden / bey dem eydt soll es geboten werden / vnd welcher solchs sicht vnd hört / der soll bey seinem eydt / von stundan / zu dem fendlein komen / mit seinem waffen / Es sey hauen pickel oder schauffeln da wirt den im bescheidt geben / Es sol auch ein ieder paur sein hauen pickel oder schauffeln für sich selbst haben auf sein kosten / er prech oder verlier sie / soll im der zeugwart ein ander vmb das gelt geben / Die vbrigen hauen pickel / oder schauffeln / bey seinen handen behalten / ob es sich begebe / das man vber die pauren / noch mer arbeiter musst haben / vnd vnder den knechten vmbgeschlagen wurdt / als dan offt geschicht / das dieselbigen werckzeugk darauff gewertig sein sollen /
+  cs: |-
+    A bubeník má bubnovat po kvartýrech {quartir} a kolem dělostřelectva {arclarey}, aby se všichni šancíři dostavili ke svému praporci; tam dostanou pokyny. Má se to přikázat pod přísahou {eydt}, a kdo to uvidí a uslyší, má pod svou přísahou ihned přijít k praporci se svou zbraní, ať jsou to motyky, krumpáče nebo lopaty; tam se mu dostane pokynů. Každý šancíř má také mít svou motyku, krumpáč nebo lopatu na vlastní útraty. Zlomí-li ji nebo ztratí, má mu zbrojní správce {zeugwart} dát jinou za peníze. Ostatní motyky, krumpáče nebo lopaty má [zbrojní správce] držet po ruce pro případ, že by bylo kromě šancířů zapotřebí ještě více dělníků a mezi knechty {knechten} by se bubnovalo [o pracovníky], jak se často stává, aby pro ně bylo nářadí připraveno.
+- typ: odstavec
+  de: |-
+    Es soll auch kein paur ausser dem leger ziehen / ohne des heuptmans erlaubnus / es sey gleich fer oder nahendt /
+  cs: |-
+    Žádný šancíř také nemá odcházet z ležení {leger} bez hejtmanova svolení, ať daleko, nebo blízko.
+poznamky:
+- n: 1
+  text: |-
+    durchzugan – projít (při přehlídce se vojáci po jednom procházeli mezi přehlížejícími, kteří je zapisovali).
+- n: 2
+  text: |-
+    zeichen – čtení nejisté, v rukopisu spíše „zirchen“; podle smyslu znamení (znak) praporce.

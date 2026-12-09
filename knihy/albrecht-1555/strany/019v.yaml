@@ -1,0 +1,53 @@
+id: 019v
+list: '19'
+strana: verso
+sken: 84
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    des tags 1 ort / zu solchen 8 stucken gehoren 16 Buchsenmeister Jedem ein monat 14 gulden vnd 16 Handlanger Jedem des tags 1 ort / kosten die 8 stuck / mit sampt den Buchsenmeistern vnd Handtlangern vnd pferden / auf ein monat 9831½ gulden / vnd mussen solche 8 stuck sampt Jren gefessen / auch kugel vnd puluer wägen vnd allen den pferden so darvor ziehen / raum haben auf einem rechten geuierten platz / welcher 1 Seel 7 Rutten an einer seitten lang ist / vnd auch so breit etc.
+  cs: |-
+    denně 1 ort {ort}. K těmto 8 dělům {stucken} patří 16 puškařů {Buchsenmeister}, každý za 14 zlatých {gulden} měsíčně, a 16 pomocníků u děla {Handlanger}, každý za 1 ort denně. Osm děl i s puškaři, pomocníky a koňmi stojí za měsíc 9831½ zlatého.[^1] A těchto 8 děl s lafetami {gefessen}, s vozy s koulemi {kugel} a prachem {puluer} a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně 1 provazec {Seel} a 7 prutů {Rutten} dlouhé a stejně tak široké atd.[^2]
+- typ: nadpis
+  uroven: 3
+  de: Volget das drit Geschlecht
+  cs: Následuje třetí druh
+- typ: odstavec
+  de: |-
+    8 Nachtigallen. wigt eine an Jrem Ror 60 C. scheust 50 lb eisen / wird das Ror auf einem besundern wagen gefurt / vnd ziehen fur einem stuck 20 pferdt / das gefes mus auch einen besundern wagen haben / darvor ziehen 4 pferdt thut vor dem ror vnd gefes 24 pferdt /
+  cs: |-
+    8 slavíků {Nachtigallen}.[^3] Hlaveň {Ror} každého z nich váží 60 centů a střílí 50 liber železa. Hlaveň se veze na zvláštním voze a jedno dělo táhne 20 koní; lafeta {gefes} musí mít také zvláštní vůz, který táhnou 4 koně. Na hlaveň a lafetu to činí 24 koní.
+- typ: odstavec
+  de: |-
+    Beschehen aus einem stuck des tags 30 schus / 8 tag zuschissen aus einem stuck thut 240 kugel / zu solchen kugeln mus man haben 7 wagen / auf einem wagen 32 kugel wegen 16 C.
+  cs: |-
+    Vystřelí-li se z jednoho děla denně 30 ran a střílí-li se 8 dní, činí to na jedno dělo 240 koulí. Na takové koule je třeba mít 7 vozů, na jednom voze 32 koule, které váží 16 centů.[^4]
+- typ: odstavec
+  de: |-
+    Nun mus man auch 7 wagen zum puluer haben / thut zu puluer vnd kugel 14 wagen / ziehen fur einem wagen 4 pferdt / thun die 14 wagen 56 pferdt / thut zu einem stuck mit sampt ror vnd gefes / kugel vnd puluer wagen zufuren 80 pferd / vnd man gibt auf ein pferdt des tags ein ort vnd stet niemant fur schaden / Thut auf die pferdt zu einem stuck den Monat 600 gulden / gehoren almal auff 8 pferdt 3 knecht thut zu den pferden 30 knecht / einem des tags 1 ort / thut den monat 225 gulden /
+  cs: |-
+    Nyní je třeba mít také 7 vozů na prach; to činí na prach a koule 14 vozů. Před každý vůz se zapřahají 4 koně, takže 14 vozů potřebuje 56 koní. K dopravě jednoho děla i s hlavní a lafetou a s vozy s koulemi a prachem to činí 80 koní. Na koně se dává denně jeden ort a nikdo neručí za škodu; to činí na koně jednoho děla za měsíc 600 zlatých. Na každých 8 koní patří vždy 3 pacholci; to činí ke koním 30 pacholků, každému denně 1 ort, za měsíc 225 zlatých.[^5]
+- typ: odstavec
+  de: |-
+    Zu solchem stuck mus man haben 2 Buchsenmeister vnd 2 Handtlanger / Gibt man einem Buchsenmeister den monat 12 gulden / dem Handtlanger des tags 1 ort eins guldens / thut den Buchsenmeistern sampt den Handtlangern den monat 39 gulden /
+  cs: |-
+    K takovému dělu je třeba mít 2 puškaře a 2 pomocníky. Puškaři se dává měsíčně 12 zlatých, pomocníkovi denně 1 ort zlatého; to činí na puškaře i s pomocníky za měsíc 39 zlatých.
+poznamky:
+- n: 1
+  text: |-
+    Součet souhlasí: 920 koní × 7½ zl. = 6900 zl.; 920 : 8 × 3 = 345 pacholků × 7½ = 2587½ zl.; 16 puškařů × 14 = 224 zl.; 16 pomocníků × 7½ = 120 zl.; celkem 9831½ zl.
+- n: 2
+  text: |-
+    1 provazec = 10 prutů ([[069r|fol. 69 r]]). Strana prostranství pro osm děl tedy měří 17 prutů, což odpovídá ploše: jedno dělo zabírá čtverec 6 × 6 = 36 čtverečních prutů, osm děl 288 ≈ 17² = 289.
+- n: 3
+  text: |-
+    Číslo 8 na levém okraji udává počet kusů tohoto druhu. Slavík – těžké obléhací dělo, třetí z osmi druhů „bořičů hradeb“.
+- n: 4
+  text: |-
+    Nesoulad předlohy: 7 vozů po 32 koulích pojme jen 224 koulí, ne 240 (240 : 32 = 7½ vozu). Váha souhlasí: 32 koulí po 50 librách = 1600 liber = 16 centů.
+- n: 5
+  text: |-
+    Přepočet souhlasí: 24 + 56 = 80 koní × 7½ zl. = 600 zl.; 80 : 8 × 3 = 30 pacholků × 7½ = 225 zl.; puškaři 2 × 12 + pomocníci 2 × 7½ = 39 zl.

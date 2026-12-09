@@ -1,0 +1,72 @@
+id: 054v
+list: '54'
+strana: verso
+sken: 154
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Der Reutter profos sampt seinem schreiber vnd vier Trabanten auch vier steckenknecht / auch einen wagen /
+  cs: |-
+    Profous {profos} jízdy {Reutter} spolu se svým písařem {schreiber} a čtyřmi drabanty {Trabanten}, také se čtyřmi profousovými pacholky {steckenknecht} a jedním vozem
+- typ: seznam
+  de:
+  - Seinem schreiber den monat 4 soldt thut 16 gulden /
+  - Den trabanten iztlichem 2 soldt thut 32 gulden /
+  - Ein wagen 37½ gulden
+  - Den steckenknechten iztlichem 2 soldt thut 32 gulden /
+  cs:
+  - Jeho písaři měsíčně 4 žoldy {soldt}, činí 16 zl.
+  - Drabantům každému 2 žoldy, činí 32 zl.
+  - Jeden vůz 37½ zl.
+  - Profousovým pacholkům každému 2 žoldy, činí 32 zl.
+- typ: odstavec
+  de: Thun den monat des profosen beyhabende persone 117½ gulden
+  cs: Osoby, které má profous při sobě, činí měsíčně 117½ zlatých.[^1]
+- typ: odstavec
+  de: |-
+    Profosen Leutenampt sampt 2 trabanten einem den monat 2 soldt thut 16 gulden /
+  cs: |-
+    Profousův poručík {Leutenampt} spolu se 2 drabanty, jednomu měsíčně 2 žoldy, činí 16 zlatých.[^2]
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Darnach volgen alle Rittmeister / sampt iren fanefurern oder fendrichen / iztlich vber ein geschwader reutter / vnd gehoren gemeiniglich 2½ hundert in ein geschwader /
+  cs: |-
+    Potom následují všichni rytmistři {Rittmeister} spolu se svými korouhevníky {fendrichen}, každý nad jednou švadronou {geschwader} jezdců; do jedné švadrony patří obvykle 2½ sta [jezdců]
+- typ: seznam
+  de:
+  - Darnach der wachmeister /
+  - Darnach der quartirmeister /
+  - Darnach der rumormeister /
+  - Brantmeister /
+  - Proviantmeister sampt seinem schreiber /
+  - Dem schreiber den monat 4 soldt thut 16 gulden /
+  - Futtermarschalch sampt seinem schreiber /
+  - Dem schreiber den monat 4 soldt thut 16 gulden /
+  - Schlachtmeister /
+  cs:
+  - Potom vachmistr {wachmeister}.
+  - Potom kvartýrmistr {quartirmeister}.
+  - Potom rumormistr {rumormeister}.[^3]
+  - Výpalný mistr {Brantmeister}.
+  - Proviantmistr {Proviantmeister} spolu se svým písařem.
+  - Písaři měsíčně 4 žoldy, činí 16 zl.
+  - Pícní maršálek {Futtermarschalch} spolu se svým písařem.
+  - Písaři měsíčně 4 žoldy, činí 16 zl.
+  - Bitevní mistr.[^4]
+poznamky:
+- n: 1
+  text: |-
+    Přepočet (žold = 4 zl.): písař 16 zl. + drabanti 4 × 2 × 4 = 32 zl. + vůz 37½ zl. + pacholci 4 × 2 × 4 = 32 zl. = 117½ zl. – souhlasí. Vůz je počítán polovinou částky za dva vozy (75 zl.) u maršálka a komisaře.
+- n: 2
+  text: |-
+    Přepočet: 2 drabanti × 2 žoldy × 4 zl. = 16 zl. – souhlasí; plat samotného poručíka uveden není.
+- n: 3
+  text: |-
+    rumormeister – čtení nejisté (písmo připomíná „rinnermeister“); čteno podle dobových seznamů úřadů jízdy.
+- n: 4
+  text: |-
+    Schlachtmeister – čtení nejisté (rukopis spíše „Schlactmeister“); důstojník, který rozvrhuje bitevní šik.

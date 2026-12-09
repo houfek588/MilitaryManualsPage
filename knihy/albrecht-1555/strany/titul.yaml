@@ -1,0 +1,28 @@
+id: titul
+list: '[2] r'
+strana: recto
+sken: 9
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Kriegsordenung bin ich genant,
+  cs: Válečný řád {Kriegsordenung} se nazývám.[^1]
+- typ: verse
+  de:
+  - Wer kriegt vnd ist in mir bekant,
+  - Der kan nach der zeit vnd gestalt,
+  - all sein schlacht ordnung machen balt,
+  - Auch brauchen manchen vorteil gut,,
+  - dem feindt zu stilln sein vbermut
+  cs:
+  - Kdo válčí a je se mnou obeznámen,
+  - ten může podle času a okolností
+  - rychle sestavit všechny své šiky {schlacht ordnung}
+  - a také využít leckterou dobrou výhodu,
+  - aby nepříteli zkrotil jeho zpupnost.
+poznamky:
+- n: 1
+  text: |-
+    Titulní list je psán velkou kaligrafickou frakturou; první slovo „Kriegsorde-|nung“ je rozděleno a zdobeno ozdobnými tahy pera, pod veršem je kaligrafický propletený uzel. Rýmovaný titul mluví hlasem knihy samé (prosopopoie).

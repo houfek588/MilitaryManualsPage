@@ -155,6 +155,13 @@ Obrazový server SBB automatické dotazy odmítá, proto jsou skeny stran ulože
 z PDF knihovny) a `url_obrazek` je relativní cesta; `url_strana` vede do prohlížeče SBB (`PHYS_{sken4}`; zástupné
 `{sken4}`/`{sken5}` umí `url_obrazek` i `url_strana`).
 
+Kniha `albrecht-1555` (Albrecht Pruský, Kriegsordnung, rukopis, Královec 1555; SBB Ms. boruss. fol. 441, PPN77302557X)
+je přepsána přímo ze skenu (bez OCR). Má dvojí foliaci: tužkovou předsádku (`kartuse`, `exlibris`, `titul`,
+`venovani-1…15`, `verse-1…12`, `rejstrik-1…6`) a inkoustovou `001r`–`213r` (fol. 1 r = sken 47; list 76 ve foliaci
+chybí; dvojstrany mají id levého listu). Skeny jsou jako u Hohenspacha uloženy v knize (`obrazky/sken-NNNN.jpg`),
+kresby na smíšených stranách jako výřezy `obrazky/obrazec-<sken>.jpg`. Pracovní zadání a zprávy překladu a revize
+jsou v `knihy/albrecht-1555/zdroje/`.
+
 ## Web
 - čtení po **kapitolách** (`#/kap/<id>`) i po **stranách tisku** (`#/strana/018r`), šipky ← → listují,
 - předěl strany uvnitř kapitoly: folio, číslo skenu, levá/pravá strana, odkaz na samostatnou stranu a na sken,

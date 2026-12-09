@@ -1,0 +1,41 @@
+id: 056r
+list: '56'
+strana: recto
+sken: 157
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Nun volget hernach die tafel zu dem gerisigen Zeug mit sampt irer erclerung vnd rechtem gebrauch / vnd erstreckt sich von anfang bis aufs ander blat / der gestalt / wen sie vnten an der einen seitten sich endet / so hebt sie sich an der andern seitten wider oben des blats an / vnd erstreckt sich also bis zu ende der tafel / da wirt gesetzt ende der tafel der gerisigen /
+  cs: |-
+    Nyní dále následuje tabulka k jízdnímu vojsku spolu s jejím výkladem a správným užitím; táhne se od začátku až na další list, a to tak, že když dole na jedné straně skončí, začne znovu nahoře na druhé straně listu, a tak pokračuje až do konce tabulky, kde je napsáno „Konec tabulky jízdy“.[^1]
+- typ: odstavec
+  de: |-
+    Zum ersten soll man mit vleis mercken / Das volgende Tafel allein gestelt ist auff rechte vierkantige ordnung vnd pletz / vnd wirt almal einem pferdt zu seinem stande verordnet vnd gegeben acht werckschuch in die leng vnd vier in die breit / Vnd ist die alte Romische mas / die vor vilen Jaren gebraucht ist worden / vnd also im gebrauch ist bliben / bis auff dise zeit / kan auch noch nicht anders gebraucht werden
+  cs: |-
+    Zaprvé je třeba pečlivě si povšimnout, že následující tabulka je sestavena jen pro pravé čtyřhranné šiky {ordnung} a prostranství. Jednomu koni {pferdt} se pro jeho stanoviště vždy vyměřuje a dává osm stop {werckschuch} do délky a čtyři do šířky. To je stará římská míra, která se užívala před mnoha lety a zůstala v užívání až do této doby; ani dnes ji nelze užívat jinak.
+- typ: odstavec
+  de: |-
+    Es stehet auch alhie mit vleis zuuermercken das volgende tafel allein auff rechte vierkantige pletz ist gerechnet vnd verordenet / wie alle zeit vber iren Columnen geschriben stet / vber der ersten Suma der pferdt / vber der andern Columnen wieuil pferdt in ein glidt / Vber der dritten Columnen / wieuil glider hindereinander / Vber der vierten Columnen wirt geschriben Sel / Vber der funfften Columnen wirt geschriben Rutten / Bedeut allemal das derselbig platz souil Sel vnd Rutten an einer seitten lang vnd auch so breit ist / Was aber werckschuch Rutten vnd Sel fur eine mas ist / findet man in der erclerung bey der knecht Tafel / auch dabey die leng eines werckschuchs / ist derwegen hie nicht notig vil wort dauon zumachen
+  cs: |-
+    Také je zde třeba pečlivě si povšimnout, že následující tabulka je počítána a sestavena jen pro pravá čtyřhranná prostranství, jak je vždy napsáno nad jejími sloupci: nad prvním „Počet koní“, nad druhým sloupcem, kolik koní [jde] do jedné řady {glidt}, nad třetím sloupcem, kolik řad za sebou, nad čtvrtým sloupcem je napsáno „provazce“ {Sel} a nad pátým sloupcem „pruty“ {Rutten}. To vždy znamená, že totéž prostranství je na jedné straně dlouhé tolik provazců a prutů a stejně tak široké. Jaká míra je stopa, prut a provazec, se najde ve výkladu u tabulky pěchoty[^2] a tam také délka jedné stopy; není proto třeba o tom zde mnoho mluvit.
+- typ: odstavec
+  de: |-
+    Es wird auch bey der knecht Tafel gemeldet / wan man wil ein ordnung in der eyl vberlengt oder vber breit machen / ist derwegen auch nicht not alhie zuuermelden oder vil wort zumachen / den es helt sich in einer tafel wie in der andern / so verhoffe ich mich auch ich wil ein eigne figur dauon setzen / vnd nit einleiben /
+  cs: |-
+    U tabulky pěchoty je také uvedeno, jak se má ve spěchu udělat šik protáhlý do délky nebo do šířky[^3]; proto ani zde není třeba o tom psát nebo mnoho mluvit, neboť s jednou tabulkou je to stejné jako s druhou. Také doufám, že o tom připojím zvláštní obrazec a nebudu to vkládat sem.[^4]
+poznamky:
+- n: 1
+  text: |-
+    Nadpis i následující text jsou v rukopisu zapsány jako jeden celek do tvaru obráceného trojúhelníku. Tabulka zabírá [[057v|fol. 57 v]] – [[059r|fol. 59 r]]; na jejím konci však stojí „Ende der Ritterschaft tafel“ (konec tabulky rytířstva). „gerisiger Zeug“ = jízdní vojsko (reisiger Zeug).
+- n: 2
+  text: |-
+    knecht Tafel – tabulka pěchoty; výklad měr (1 prut = 14 stop, 1 provazec = 10 prutů) i vyznačenou délku stopy podává autor na [[069r|fol. 69 r]].
+- n: 3
+  text: |-
+    vberlengt oder vber breit – šik protažený do hloubky, nebo do šířky, tedy obdélníkový místo čtvercového (srov. [[069v|fol. 69 v]]).
+- n: 4
+  text: |-
+    vnd nit einleiben – čtení „nit“ (nikoli „mit“) není zcela jisté, n a m jsou v této ruce na začátku slova obtížně rozlišitelné; smysl: obrazec bude samostatný a nebude vložen do tohoto výkladu.

@@ -1,0 +1,51 @@
+id: 022v
+list: '22'
+strana: verso
+sken: 90
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Beschehen aus einem stuck des tags 20 schus / 8 tag zuschiessen aus einem stuck thut 160 kugel / zu solchen kugeln mus man haben 10 wagen / auf einen wagen 16 kugel wegen 16 C.
+  cs: |-
+    Vystřelí-li se z jednoho děla {stuck} denně 20 ran a střílí-li se 8 dní, činí to na jedno dělo 160 koulí {kugel}. Na takové koule je třeba mít 10 vozů, na jeden vůz 16 koulí, které váží 16 centů.[^1]
+- typ: odstavec
+  de: |-
+    Nun mus man auch 10 wagen zum puluer haben / thut zu puluer vnd kugel 20 wagen / ziehen fur einem wagen 4 pferdt / thun die 20 wagen 80 pferdt / thut zu einem stuck mit sampt ror vnd gefes / kugel vnd puluer wagen zufuren 92 pferdt / vnd man gibt auf ein pferdt des tags ein ort / vnd steht niemant fur schaden / thut auf die pferdt zu einem stuck 690 gulden / gehoret almal auf 8 pferdt 3 knecht / thut zu dem pferden zu einem stuck 35 knecht / einem des tags ein ort / thut den monat 262½ gulden /
+  cs: |-
+    Nyní je třeba mít také 10 vozů na prach {puluer}; to činí na prach a koule 20 vozů. Před každý vůz se zapřahají 4 koně, takže 20 vozů potřebuje 80 koní. K dopravě jednoho děla i s hlavní {ror} a lafetou {gefes} a s vozy s koulemi a prachem to činí 92 koní. Na koně se dává denně jeden ort {ort} a nikdo neručí za škodu; to činí na koně jednoho děla 690 zlatých {gulden}.[^2] Na každých 8 koní patří vždy 3 pacholci; to činí ke koním jednoho děla 35 pacholků, každému denně jeden ort, za měsíc 262½ zlatého.
+- typ: odstavec
+  de: |-
+    Zu solchem stuck mus man haben 2 Buchsenmeister vnd 2 handtlanger / gibt man einem Buchsenmeister den monat 16 gulden / dem handtlanger des tags ein ort eines guldens / thut den Buchsenmeistern sampt den handtlangern / den monat 47 gulden /
+  cs: |-
+    K takovému dělu je třeba mít 2 puškaře {Buchsenmeister} a 2 pomocníky u děla {handtlanger}. Puškaři se dává měsíčně 16 zlatých, pomocníkovi denně jeden ort zlatého; to činí na puškaře i s pomocníky za měsíc 47 zlatých.
+- typ: odstavec
+  de: |-
+    Kosten auf ein Monat solche personen mit sampt den pferden auf ein stuck 999½ gulden.
+  cs: Tyto osoby i s koňmi stojí na jedno dělo za měsíc 999½ zlatého.[^3]
+- typ: odstavec
+  de: |-
+    Ein solch stuck sampt seinem gefes / auch kugel vnd puluer wagen / vnd allen den pferden / so darvor ziehen / mussen haben / raum auf einem rechten geuirten platz / welcher 6 Rutten an einer seitten lang ist / vnd auch so breit /
+  cs: |-
+    Takové dělo s lafetou, s vozy s koulemi a prachem a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně 6 prutů {Rutten} dlouhé a stejně tak široké.
+- typ: odstavec
+  de: |-
+    Thun die 8 Mörser zufuren sampt Jren gefessen 96 pferdt / zu welchen 8 stucken gehoren auf 8 tag 1280 kugel / darzu 80 wagen / auch 80 wagen zum puluer / fur solche wagen gehoren 640 pferdt / thut mit sampt den stucken 736 pferdt / vnd man gibt auf ein pferdt des tags 1 ort / vnd auf 8 pferdt 3 knecht / thut zu den 8 stucken 276 knecht / Jedem des tags 1 ort / zu solchen 8 stucken gehoren 16 Buchsenmeister / Jedem ein monat 16 gulden / vnd 16 handlanger Jedem des tags ein ort / Kosten die 8 stuck mit sampt Buchsenmeistern / handtlangern vnd pferden / auf ein monat 7666 gulden / solche 8 stuck sampt Jren gefessen / auch kugel vnd puluer wagen / vnd allen den pferden / so darvor ziehen / mussen haben raum auf einem rechten geuierten platz / welcher 1 Seel 6 Rutten an einer seitten lang ist / vnd auch so breit etc.
+  cs: |-
+    K dopravě 8 moždířů {Mörser} i s jejich lafetami {gefessen} je třeba 96 koní. K těmto 8 dělům patří na 8 dní 1280 koulí, k tomu 80 vozů a dalších 80 vozů na prach; pro tyto vozy je třeba 640 koní, takže i s děly to činí 736 koní. Na koně se dává denně 1 ort a na 8 koní připadají 3 pacholci; to činí k 8 dělům 276 pacholků, každému denně 1 ort. K těmto 8 dělům patří 16 puškařů, každý za 16 zlatých měsíčně, a 16 pomocníků, každý za ort denně. Osm děl i s puškaři, pomocníky a koňmi stojí za měsíc 7666 zlatých.[^4] Těchto 8 děl s lafetami, s vozy s koulemi a prachem a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně 1 provazec {Seel} a 6 prutů dlouhé a stejně tak široké atd.[^5]
+poznamky:
+- n: 1
+  text: |-
+    Výpočet souhlasí: 20 ran × 8 dní = 160 koulí; 10 vozů × 16 = 160; 16 koulí po 100 librách = 1600 liber = 16 centů.
+- n: 2
+  text: |-
+    Rozumí se za měsíc („den monat“ tu předloha vynechává). Přepočet souhlasí: 12 + 80 = 92 koní × 7½ zl. = 690 zl.; 92 : 8 × 3 = 34,5, tedy 35 pacholků × 7½ = 262½ zl.
+- n: 3
+  text: 'Součet souhlasí: 690 + 262½ + 47 (2 × 16 + 2 × 7½) = 999½ zl.'
+- n: 4
+  text: |-
+    Početní nesoulad předlohy: 736 koní × 7½ zl. = 5520 zl.; 276 pacholků × 7½ = 2070 zl.; 16 puškařů × 16 = 256 zl.; 16 pomocníků × 7½ = 120 zl.; součet 7966 zl., předloha má 7666 zl. (o 300 méně; číslo je ve skenu zřetelné). Ostatní údaje souhlasí: 8 × 12 = 96 koní; 8 × 160 = 1280 koulí; 1280 : 16 = 80 vozů; 160 vozů × 4 = 640 koní; 736 : 8 × 3 = 276 pacholků. Celkový souhrn na [[028r|fol. 28 r]] počítá se 7666 zl.
+- n: 5
+  text: |-
+    Osm děl po 36 čtverečních prutech = 288 čtverečních prutů, tj. čtverec o straně asi 17 prutů (tak počítá předloha u bazilišků se stejnou plochou na dělo, [[019v|fol. 19 v]]); zde je uvedeno jen 1 provazec a 6 prutů = 16 prutů.

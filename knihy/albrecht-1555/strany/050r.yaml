@@ -1,0 +1,72 @@
+id: 050r
+list: '50'
+strana: recto
+sken: 145
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Darnach alle wagen zu den feurkugeln / stein vnd hagelgeschos / zu den feurbuchsen vnd martiren /
+  cs: |-
+    Potom všechny vozy s ohnivými koulemi {feurkugeln}, kameny a kartáčovou střelou {hagelgeschos} k ohnivým moždířům {feurbuchsen} a moždířům {martiren}.
+- typ: odstavec
+  de: |-
+    Darnach alle wagen mit schauffeln / spaten / hauen / bicken vnd holzaxen /
+  cs: |-
+    Potom všechny vozy s lopatami, rýči, motykami, krumpáči a sekerami na dřevo.
+- typ: odstavec
+  de: |-
+    Hirbey sollen auch die vbrigen ledigen pferdt gefurt werden / mit iren geschirren vnd kommeten / den grossen stucken vorzuspannen / in bergen vnd bosen wegen /
+  cs: |-
+    Zde se mají vést také ostatní volní koně {pferdt} s postroji a chomouty, aby se v horách a na špatných cestách přepřáhli před velká děla {stucken}.
+- typ: odstavec
+  de: Nun volgen die wagen mit den hufeisen vnd huffnegeln /
+  cs: Nyní následují vozy s podkovami a podkováky.
+- typ: odstavec
+  de: Darnach die wagen mit den hackenbuchsen vnd iren bocken /
+  cs: Potom vozy s hákovnicemi {hackenbuchsen} a jejich kozlíky.[^1]
+- typ: odstavec
+  de: Darnach die wagen mit den handtrorn /
+  cs: Potom vozy s ručnicemi {handtrorn}.
+- typ: odstavec
+  de: Darnach die wagen mit den hellebarten /
+  cs: Potom vozy s halapartnami {hellebarten}.
+- typ: odstavec
+  de: Darnach die wagen mit den langen spiessen /
+  cs: Potom vozy s dlouhými píkami {spiessen}.
+- typ: odstavec
+  de: Darnach die wagen mit dem tischler vnd seinem gezeug /
+  cs: Potom vozy s truhlářem a jeho nářadím.
+- typ: odstavec
+  de: |-
+    Darnach die wagen mit salitter / schwefel / kolen / hartz etc. vnd anders zum feurwerck gehorig /
+  cs: |-
+    Potom vozy se sanytrem, sírou, uhlím, pryskyřicí atd. a s jinými věcmi, které patří k ohňostroji {feurwerck}.
+- typ: odstavec
+  de: Darnach die wagen mit dem bley /
+  cs: Potom vozy s olovem.
+- typ: odstavec
+  de: |-
+    Darnach die wagen mit den buchssenmodeln / furmen zu kugel / zangen kolen etc.
+  cs: |-
+    Potom vozy s dělovými šablonami,[^2] formami na koule, kleštěmi, uhlím[^3] atd.
+- typ: odstavec
+  de: |-
+    Darnach die wagen mit den vbrigen ladschauffeln / stangen / ansetzkolben etc.
+  cs: |-
+    Potom vozy s ostatními nabíjecími lopatkami {ladschauffeln}, tyčemi, nabijáky {ansetzkolben} atd.
+- typ: odstavec
+  de: Darnach die wagen mit den feurpfannen vnd feurkrentzen /
+  cs: Potom vozy s ohnivými pánvemi a ohnivými věnci.[^4]
+poznamky:
+- n: 1
+  text: bocken – kozlíky, dřevěné podstavce, z nichž se střílelo z hákovnic.
+- n: 2
+  text: buchssenmodeln – šablony (Model) k měření ráže děl a velikosti koulí.
+- n: 3
+  text: |-
+    zangen kolen – rukopis „zangenko-|len“ bez oddělení; kleště a uhlí, srov. soupis vozů na [[030r|fol. 30 r]] („zangen … kolen vnd giesloffel“).
+- n: 4
+  text: |-
+    feurpfannen vnd feurkrentzen – pánve na oheň k osvětlení a zapalování a zápalné věnce (dehtované obruče) vrhané na nepřítele nebo užívané k osvětlení.

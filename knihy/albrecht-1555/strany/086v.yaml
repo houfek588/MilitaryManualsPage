@@ -1,0 +1,31 @@
+id: 086v
+list: '86'
+strana: verso
+sken: 216
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Vollget die erste Figur der Schlachtordnung
+  cs: Následuje 1. obrazec šiku {Schlachtordnung}
+- typ: odstavec
+  de: |-
+    welche dreyfach vnd in drey theil geordnet ist / Vnd allemal in ein theil 9 hauffen thut 27 hauffen / Vnd ist dise gantze schlachtordnung ohngefer 53000 starck / Nemlich 27000 Reutter vnd 26000 fusknecht / vnd mussen haben zu irem standt ein rechten gevierten platz welcher an einer seitten 22 Sel lang ist / vnd auch so breit / Vnd ist derhalben solche schlachtordnung in die breit vnd dreyfach geordnet / wo man zu dem angriff ein recht raum feldt hat / das einen der feindt desto weniger vmbziehen / vnd auff allen seitten angreiffen kan / Vnd ist auch hiemit in solcher schlachtordnung sunderlich guth acht zugeben / auff das gros geschütz / das man dasselbig / zwischen den hauffen füre / vnd ins gemein fürwerts schleff / So es zum treffen geht / Vnd souil Immer muglich ist dem feindt das geschütz nicht sehen lassen / damit er sich dester weniger dauor zuhutten weis / Dan so solchs geschütz fürwerts gefurt wirt / kunnen die pferdt in geschwinder eil abgenumen werden / vnd die Büchsenmeister ein schus oder etzlich thun / Bis den die pferdt wider fürlegen / vnd Immer fort rucken / Den an solchem grossen geschütz vnd an seinem treffen / fast die gröste macht leit / Den wo solchs Geschütz im rechten angriff zu rechtem gebrauch vnd treffen gebracht wirdt / Darff man des Sigs mit Gotteshulff keinen zweifel haben etc.
+  cs: |-
+    Ten je uspořádán trojnásobně, ve třech dílech, vždy po 9 houfech {hauffen} v jednom dílu, což činí 27 houfů. Celý tento šik je silný asi 53 000 [mužů], totiž 27 000 jezdců {Reutter} a 26 000 pěšáků {fusknecht}, a ke svému postavení musí mít pravé čtverhranné prostranství, které je na jedné straně 22 provazců {Sel} dlouhé a stejně tak široké.[^1] Tento šik je uspořádán do šířky a trojnásobně proto, [aby se ho užilo tam,] kde je k útoku pravé prostorné pole, aby ho nepřítel mohl tím méně obklíčit a napadnout ze všech stran. V takovém šiku je také třeba obzvlášť dobře dbát na těžká děla {gros geschütz}: aby se vezla mezi houfy a vesměs táhla vpřed, když se jde ke střetnutí {treffen}, a aby je nepřítel pokud možno vůbec neviděl, takže by se před nimi tím méně uměl chránit. Neboť když se taková děla vezou vpřed, mohou se koně v rychlém spěchu odpřáhnout a puškaři {Büchsenmeister} vystřelí jednu nebo několik ran, dokud se koně opět nezapřáhnou a nepostupuje se dál.[^2] Na takových těžkých dělech a na jejich zásahu totiž spočívá téměř největší síla. Kde jsou tato děla při pravém útoku přivedena ke správnému užití a zásahu, nemusí se s Boží pomocí o vítězství nikterak pochybovat atd.
+- typ: odstavec
+  de: |-
+    Es ist auch dise Figur der Schlachtordnung derwegen dreyfach geordnet / dieweil ins gemein der feindt / es seindt gleich Türcken oder andere / Ire ordnung gemeiniglich in die breit strecken / vnd damit vermeinen sein gegenpart zuvmbziehen / auch gemeiniglich zuuoraus strecken hörner wie es die alten genent haben / So mag man in vorgemelter Schlacht ordnung / die zwen theil zu ietzlicher seitten / stracks lassen vortrucken / auff des feindes beide hörner / vnd den dritten theil in der mit fortrucken lassen mit seinem treffen / nach des feindes rechten stirn / Vnd darneben vleissig zusehen zu dem grossen geschütz / welchs zwischen den dreien ordnungen
+  cs: |-
+    Tento obrazec šiku je také proto uspořádán trojnásobně, že nepřítel – ať jsou to Turci {Türcken}, nebo jiní – obvykle roztahuje svůj šik {ordnung} do šířky a míní tím obklíčit svého protivníka; obvykle také vysunuje napřed „rohy“ {hörner}, jak to nazývali staří.[^3] Proto lze v uvedeném šiku nechat dva díly na obou stranách rovnou postoupit proti oběma nepřátelským rohům a třetí díl uprostřed nechat postupovat se svým nárazem na vlastní čelo nepřítele. A přitom je třeba pečlivě dbát na těžká děla, která se mezi třemi šiky
+poznamky:
+- n: 1
+  text: |-
+    Přepočet: 27 000 + 26 000 = 53 000 ✓. Provazec = 10 prutů po 14 stopách ([[069r|fol. 69 r]]); 22 provazců = 3080 stop. Kresba šiku je na [[087v|fol. 87 v – 88 r]].
+- n: 2
+  text: |-
+    schleff – vlekla, táhla (schleppe); fürlegen – zapřáhnout (koně „předložit“ před dělo).
+- n: 3
+  text: |-
+    hörner – rohy, tj. vysunutá křídla šiku do půlměsíce (latinsky cornua); turecký šik do půlměsíce s rohy je nakreslen u čtvrtého obrazce na [[093v|fol. 93 v – 94 r]].

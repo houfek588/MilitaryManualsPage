@@ -1,0 +1,66 @@
+id: 025v
+list: '25'
+strana: verso
+sken: 96
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ort / zu solchen 20 stucken gehoren 20 schutzen / Jedem ein monat 8 gulden / vnd 20 handtlanger / Jedem des tags ein ort / kosten die 20 stuck mit sampt schutzen / handlanger vnd pferden auff ein monat 3115 gulden / Solche 20 stuck / sampt kugel vnd puluer wegen / vnd allen den pferden so darvor ziehen / mussen haben Raum auff einem rechten geuierten platz / welcher 1 Sel an einer seitten lang ist / vnd auch so breit etc.
+  cs: |-
+    ort {ort}. K těmto 20 dělům {stucken} patří 20 střelců {schutzen}, každý za 8 zlatých {gulden} měsíčně, a 20 pomocníků u děla {handtlanger}, každý za jeden ort denně. Dvacet děl i se střelci, pomocníky a koňmi stojí za měsíc 3115 zlatých.[^1] Těchto 20 děl s vozy s koulemi {kugel} a prachem {puluer} a se všemi koňmi, kteří je táhnou, potřebuje místo na řádném čtvercovém prostranství, které je na jedné straně 1 provazec {Sel} dlouhé a stejně tak široké atd.[^2]
+- typ: nadpis
+  uroven: 3
+  de: Volget das zwelfte geschlecht
+  cs: Následuje dvanáctý druh
+- typ: odstavec
+  de: |-
+    16 Halbe Mortir / Wigt eins an seinem Ror 15 C. vnd scheust 50 lb stein oder feur kugel / wirt in seinem gefes gefurt / auff einem besundern wagen / vnd ziehen fur einem stuck 4 pferdt /
+  cs: |-
+    16 polovičních mortýrů {Mortir}.[^3] Hlaveň {Ror} každého z nich váží 15 centů a střílí 50 liber kamene nebo ohnivou kouli {feur kugel}. Veze se na své lafetě {gefes} na zvláštním voze a jedno dělo táhnou 4 koně.
+- typ: odstavec
+  de: |-
+    Beschehen aus einem stuck des tags 20 schus / 8 tag zu schiessen aus einem stuck / thut 160 kugel / zu solchen kugeln mus man haben 5 wagen / auff einem wagen 32 kugel wegen 16 C.
+  cs: |-
+    Vystřelí-li se z jednoho děla denně 20 ran a střílí-li se 8 dní, činí to na jedno dělo 160 koulí. Na takové koule je třeba mít 5 vozů, na jednom voze 32 koule, které váží 16 centů.[^4]
+- typ: odstavec
+  de: |-
+    Nun mus man auch 5 wagen zum puluer haben / thut zu puluer vnd kugel 10 wagen / ziehen fur einem wagen 4 pferdt / thun die 10 wagen 40 pferdt / Thut zu einem stuck mit sampt kugel vnd puluer wagen zufuren 44 pferdt / vnd man gibt auff ein pferdt des tags ein ort / vnd stet niemant fur schaden / Thut auff die pferdt / zu einem stuck den monat 330 gulden / gehört almal auff 8 pferdt 3 knecht / thut zu den pferden zu einem stuck 16 knecht / einem des tags ein ort / thut dem monat 120 gulden /
+  cs: |-
+    Nyní je třeba mít také 5 vozů na prach; to činí na prach a koule 10 vozů. Před každý vůz se zapřahají 4 koně, takže 10 vozů potřebuje 40 koní. K dopravě jednoho děla i s vozy s koulemi a prachem to činí 44 koní. Na koně se dává denně jeden ort a nikdo neručí za škodu; to činí na koně jednoho děla za měsíc 330 zlatých. Na každých 8 koní patří vždy 3 pacholci; to činí ke koním jednoho děla 16 pacholků, každému denně jeden ort, za měsíc 120 zlatých.[^5]
+- typ: odstavec
+  de: |-
+    Zu solchem stuck mus man haben 1 Buchsenmeister vnd ein handtlanger / gibt man dem Buchsenmeister sampt dem handtlanger den monat 19½ gulden /
+  cs: |-
+    K takovému dělu je třeba mít 1 puškaře {Buchsenmeister} a jednoho pomocníka. Puškaři i s pomocníkem se dává za měsíc 19½ zlatého.[^6]
+- typ: odstavec
+  de: |-
+    Kosten auff ein monat solche obgemelte personen mit sampt den pferden auff ein stuck 469½ gulden /
+  cs: |-
+    Výše uvedené osoby i s koňmi stojí na jedno dělo za měsíc 469½ zlatého.[^7]
+- typ: odstavec
+  de: Ein solch stuck sampt kugel vnd puluer wagen / vnd allen den pferden
+  cs: Takové dělo s vozy s koulemi a prachem a se všemi koňmi,
+poznamky:
+- n: 1
+  text: |-
+    Součet odpovídá správnému počtu pacholků: 272 koní × 7½ zl. = 2040 zl.; 102 pacholků (272 : 8 × 3) × 7½ = 765 zl.; 20 střelců × 8 = 160 zl.; 20 pomocníků × 7½ = 150 zl.; celkem 3115 zl. Údaj „120 pacholků“ na [[025r|fol. 25 r]] je tedy písařská chyba (se 120 pacholky by vyšlo 3250 zl.).
+- n: 2
+  text: |-
+    Nesoulad předlohy: dvacet děl po 9 čtverečních prutech = 180 čtverečních prutů, tj. čtverec o straně asi 13,4 prutu; předloha uvádí jen 1 provazec (= 10 prutů). V tomto souhrnu chybí i zmínka o lafetách.
+- n: 3
+  text: |-
+    Číslo 16 na levém okraji udává počet kusů tohoto druhu. Poloviční mortýř – menší moždíř pro vrhání kamenů a ohnivých koulí.
+- n: 4
+  text: |-
+    Výpočet souhlasí: 20 ran × 8 dní = 160 koulí; 5 vozů × 32 = 160; 32 koulí po 50 librách = 1600 liber = 16 centů.
+- n: 5
+  text: |-
+    Přepočet: 4 + 40 = 44 koní (předloha tu hlaveň a lafetu zvlášť nejmenuje); 44 × 7½ zl. = 330 zl. souhlasí; 44 : 8 × 3 = 16,5, předloha 16 pacholků; 16 × 7½ = 120 zl. souhlasí.
+- n: 6
+  text: |-
+    Mzda puškaře tu není uvedena zvlášť; z částky vyplývá 12 zl. měsíčně (19½ − 7½ za pomocníka), jak uvádí i souhrn na [[026r|fol. 26 r]].
+- n: 7
+  text: 'Součet souhlasí: 330 + 120 + 19½ = 469½ zl.'

@@ -1,0 +1,40 @@
+id: 069r
+list: '69'
+strana: recto
+sken: 183
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Nun volget hernach die tafel der knecht mit sampt irer Erclerung vnd rechtem gebrauch / vnd erstreckt sich von anfang bis auff das dritte plat / der gestalt wen sie vnten an der einen seitten sich endet / so hebet sie sich an der andern seitten oben wider an / vnd erstreckt sich also bis zu endt der tafel / Da wirt gesezt endt der tafel der knecht / etc.
+  cs: |-
+    Nyní následuje tabulka knechtů {knecht} spolu s jejím výkladem a správným užitím; sahá od začátku až na třetí list, a to tak, že když na jedné straně dole končí, na druhé straně nahoře opět začíná, a tak pokračuje až do konce tabulky, kde je napsáno „konec tabulky knechtů“ atd.[^1]
+- typ: odstavec
+  de: |-
+    Zum ersten soll man mit vleis mercken / das volgende tafel allein gestelt ist / auf rechte vierkantige ordnung vnd pletz / vnd wirt alemal einem knecht zu seinem stand verordnet vnd gegeben 7 werckschuch in die leng / einen darauff er stehet / drey vor im / 3 hinder im / damit er alemal ein tridt hindersich mag haben / auch ein trit fursich / zu seinem rechten gebrauch vnd voller arbeit / Auch wirt im gegeben drey werckschuch in die breit / wirdt gerechnet von achsel zu achsel / vnd ist die rechte alte Römische mas die wol vor tausent Jaren ist gebraucht worden / vnd also in der mas bis an dise zeit erhalten /
+  cs: |-
+    Zaprvé je třeba pozorně si zapamatovat, že následující tabulka je sestavena jen pro pravé čtyřhranné šiky {ordnung} a prostranství. Každému knechtovi se na jeho stanoviště vždy vymezuje a dává 7 stop {werckschuch} do délky – jedna, na které stojí, tři před ním a tři za ním –, aby měl vždy krok za sebou i krok před sebou pro svou náležitou potřebu a plnou práci. Také se mu dávají tři stopy do šířky, počítáno od ramene k rameni. To je pravá stará římská míra, která se užívala snad již před tisíci lety a v této míře se zachovala až do dnešní doby.[^2]
+- typ: odstavec
+  de: |-
+    Es stehet auch alhie mit vleis zumercken / das volgende Tafel allein auff rechte vierkantige pletz ist abgerechnet vnd verordenet / Wie alle zeit daruber geschriben stet / vber der ersten Colunn Suma der knecht / Vber der andern Colunn / wieuil knecht in ein glidt / Vber dritten Colunn wieuil glider hindereinander / Vber der vierten Colunn wirt geschriben Sel / Vber der funfften wirt geschriben Rutten / Bedeut alemal das derselb platz souil Rutten oder Sel an einer seitten lang vnd auch so breit ist / Was aber sel vnd Rutten fur ein mas ist / stet hie zumercken / zum ersten brauch ich mich meines werckschuchs / welchs leng ich hiebey hab gesezt / derselbigen werckschuch thun 14 ein Rutten / vnd derselbigen rutten 10 thun ein Sel / vnd derselbigen Sel thun 45 ein viertel einer deutschen meil / 90 thun ein halbe meil / 180 Sel thun ein gantze teutsche meil recht in die leng gemessen / Misset man sie auch vber breit / so heisset es eine gevierte meil / also seindt alle meine pletz gerechnet vnd vermeinet in solch schuch / Rutten / vnd Sel / knecht / Reutter / geschuzs /
+  cs: |-
+    Zde je také třeba pozorně si zapamatovat, že následující tabulka je propočtena a sestavena jen pro pravá čtyřhranná prostranství, jak je vždy nad ní napsáno: nad prvním sloupcem „součet knechtů“, nad druhým sloupcem „kolik knechtů v jedné řadě {glidt}“, nad třetím sloupcem „kolik řad za sebou“, nad čtvrtým sloupcem je napsáno „provazce“ {Sel} a nad pátým „pruty“ {Rutten}. To vždy znamená, že totéž prostranství je na jedné straně tolik prutů nebo provazců dlouhé a stejně tak široké. Jaká míra je však provazec a prut, je třeba si zapamatovat zde: zaprvé užívám své stopy, jejíž délku jsem zde připojil;[^3] 14 takových stop činí jeden prut a 10 takových prutů činí jeden provazec; 45 takových provazců činí čtvrt německé míle {meil}, 90 půl míle a 180 provazců celou německou míli, měřeno přímo do délky. Měří-li se také do šířky, nazývá se to čtvercová míle. Tak jsou všechna má prostranství propočtena a míněna v takových stopách, prutech a provazcích: knechti, jezdci {Reutter}, děla,[^4]
+- typ: obrazek
+  soubor: obrazec-183.jpg
+  popis: |-
+    Svislá čára s krátkými příčkami na obou koncích, tažená na pravém okraji listu od výšky nadpisu až pod poslední řádek textu (asi tři čtvrtiny výšky strany). Patrně jde o autorem vyznačenou délku jeho stopy, o které text říká „welchs leng ich hiebey hab gesezt“ (jejíž délku jsem zde připojil); z ní se odvozují prut (14 stop) a provazec (140 stop) v tabulce pěchoty na [[071r|fol. 71 r]] – [[072v|72 v]].
+poznamky:
+- n: 1
+  text: |-
+    Tabulka stojí na listech [[071r|71 r]] – [[072v|72 v]]; nadpis je v rukopisu psán do tvaru trojúhelníku (klínu).
+- n: 2
+  text: |-
+    Na jednoho muže tedy připadá plocha 7 × 3 = 21 čtverečních stop. „Achsel“ = rameno.
+- n: 3
+  text: |-
+    Na pravém okraji listu je svislá čára s příčkami na koncích (viz výřez níže) – patrně právě vyznačená délka autorovy stopy. Skutečnou délku nelze ze skenu bez měřítka určit.
+- n: 4
+  text: |-
+    Soustava měr: 1 prut (Rute) = 14 stop; 1 provazec (Seil, Sel) = 10 prutů = 140 stop; 45 provazců = ¼ míle, 180 provazců = 1 německá míle = 25200 stop. Při stopě kolem 0,3 m je provazec asi 42 m a míle přes 7,5 km (údaj o skutečné délce stopy text neudává).

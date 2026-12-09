@@ -1,0 +1,54 @@
+id: 018r
+list: '18'
+strana: recto
+sken: 81
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Nun volget hernach alles geschutz / mit sampt iren namen vnd zugehorungen / wie / vnd wie vil ichs in meinem zug vnd vberschlag verordnet hab /
+  cs: |-
+    Nyní následují všechna děla s jejich jmény a příslušenstvím: jak a kolik jsem jich ve svém tažení a rozpočtu ustanovil
+- typ: odstavec
+  de: |-
+    Es ist aber nit gleich darumb gesetzt das ein itzlicher herr / disem vberschlag soll folgen / Sunder ein ieder herr mag es nach der menge vnd anzal seines geschutzes wie obgemelt / auch nach gelegenheit seines zugs / solchen anschlag meren oder mindern etc.
+  cs: |-
+    Není to však stanoveno proto, aby se každý pán musel tímto rozpočtem řídit; každý pán může takový rozpočet podle množství a počtu svých děl {geschutzes}, jak bylo výše uvedeno, i podle okolností svého tažení {zugs} zvětšit nebo zmenšit atd.[^1]
+- typ: nadpis
+  uroven: 2
+  de: Folgen die ersten acht geschlecht der mauerbrecherin /
+  cs: Následuje prvních osm druhů bořičů hradeb {mauerbrecherin}
+- typ: nadpis
+  uroven: 3
+  de: Das erste geschlecht /
+  cs: První druh
+- typ: odstavec
+  de: |-
+    8 Scharffe metzen / wigt eine an irem Ror 100 c. / scheust 100 lb. eisen / wirt das Ror auff einem besundern wagen gefurt / vnd ziehen fur einem Ror 33 pferdt / das gefes mus auch einen besundern starcken wagen haben / dauor ziehen 6 pferdt / thut vor dem Ror vnd gefes 39 pferdt /
+  cs: |-
+    8 šarfmecí {Scharffe metzen}: jedna váží na své hlavni {Ror} 100 centů[^2] a střílí 100 liber železa. Hlaveň se veze na zvláštním voze a táhne ji 33 koní {pferdt}; také lafeta {gefes} musí mít zvláštní silný vůz, před nímž táhne 6 koní; to dělá na hlaveň a lafetu 39 koní.
+- typ: odstavec
+  de: |-
+    Beschehen aus einem stuck des tags 30 schus / 8 tag zuschiessen aus einem stuck thut 240 kugel / zu solchen kugeln mus man haben 15 wagen / auff einen wagen 16 kugel / wegen 16 c.
+  cs: |-
+    Z jednoho děla {stuck} se vystřelí za den 30 ran; střílet 8 dní z jednoho děla dělá 240 koulí {kugel}. Na takové koule je třeba mít 15 vozů, na jeden vůz 16 koulí, které váží 16 centů.[^3]
+- typ: odstavec
+  de: |-
+    Nun mus man auch 15 wagen zum pulver haben / thut zu kugel vnd pulver 30 wagen / ziehen fur einem wagen 4 pferdt / thun die 30 wagen 120 pferdt / thut zu einem stuck mit sampt Ror vnd gefes / kugel vnd pulver wagen zufuren 159 pferdt / vnd man gibt auff ein
+  cs: |-
+    Dále je třeba mít také 15 vozů na prach {pulver}; to dělá na koule a prach 30 vozů. Před jedním vozem táhnou 4 koně, takže 30 vozů dělá 120 koní. Na jedno dělo i s hlavní a lafetou a s vozy s koulemi a prachem je tedy třeba 159 koní.[^4] A dává se na jednoho
+poznamky:
+- n: 1
+  text: |-
+    Text pod nadpisem je v rukopisu psán do tvaru obráceného trojúhelníku (kaligrafické zakončení) a končí znakem pro „etc.“.
+- n: 2
+  text: |-
+    c. = cent (Centner, 100 liber), lb. = libra (Pfund); obě zkratky jsou v rukopisu psány značkami.
+- n: 3
+  text: |-
+    Ověřeno: 30 ran × 8 dní = 240 koulí; 240 : 16 = 15 vozů; 16 koulí po 100 librách = 1600 liber = 16 centů.
+- n: 4
+  text: |-
+    Ověřeno: 15 + 15 = 30 vozů × 4 koně = 120 koní; 33 (hlaveň) + 6 (lafeta) + 120 = 159 koní.

@@ -1,0 +1,48 @@
+id: 011v
+list: '11'
+strana: verso
+sken: 68
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Wo aber dem herren seine guther / auch den Ienigen so das ir zu dem haus vertreulichen geflöchnet / nit verdeidingen mugen / Da wil sich auch nit gebüren / das die kriegsleuth ire selbs hab verdeidingen sollen / vnd ist besser sie ziehen ohne ir hab / als ander gefangen / auff ein zimliche zeit (dem kriegs brauch nach) mit weissen steblein daruon / so mugen sie nit als vil geuerlich verdacht werden /
+  cs: |-
+    Kde však nemohou vyjednat[^1] [vydání] statků pánovi ani těm, kdo své jmění důvěřivě uschovali na hradě, tam se také nesluší, aby válečníci {kriegsleuth} vyjednávali o svém vlastním majetku. Je lepší, aby jako jiní zajatci odtáhli bez svého majetku, na přiměřenou dobu (podle válečného obyčeje), s bílými hůlkami[^2]; tak je nebude možné tolik podezírat z nekalého jednání.
+- typ: odstavec
+  de: |-
+    Wo aber der kriegsherr / heuptleuth vnd ander / obgemelten last nit auff sich nemen wollen / so ist hirin ein mittel zusuchen / vnd das gluck zuuersuchen / dardurch vil vnrath / verhafft der gefengknus / verhutt werden / wie hernach volget /
+  cs: |-
+    Pokud by však válečný pán {kriegsherr}, hejtmané {heuptleuth} a jiní nechtěli vzít na sebe výše zmíněné břemeno, je v tom třeba hledat [jiný] prostředek a zkusit štěstí, jímž by se předešlo mnoha škodám a uvěznění v zajetí, jak následuje.
+- typ: odstavec
+  de: |-
+    Hergegen soll auch der gefangen / er sey herr oder knecht / sein trew vnd eydt / als ein erlich biderman halten / stet vnd vest / wie sich einem gefangen gebürt /
+  cs: |-
+    Naproti tomu má i zajatec, ať je pán nebo pacholek, dodržet svou věrnost a přísahu {eydt} jako čestný a poctivý muž, pevně a neochvějně, jak se na zajatce sluší.
+- typ: odstavec
+  de: |-
+    Wurdt aber der vberwinder an dem gefangenen bruchig / vnd trib seinen mutwillen an ime / strenger gefengknus oder frage / als den ist der gefangen / (dem kriegsrecht nach) seiner pflicht vnd eydt ledig / wo er dem vberwinder aus den banden vnd verhafft empfhiel / als dan mocht er mit ehren dem kriege vnd vhed in aller massen anhangen / vnd auswarten / wie vor / vnd wurdt darauff der vberwinder seiner ehren billich gescholten /
+  cs: |-
+    Kdyby však přemožitel vůči zajatci porušil slovo a dopouštěl se na něm svévole tuhým vězením nebo útrpným výslechem[^3], pak je zajatec (podle válečného práva) zbaven svého závazku a přísahy. Kdyby přemožiteli unikl z pout a vazby, mohl by se pak se ctí ve všem znovu účastnit války a rozepře[^4] a sloužit v ní jako předtím a přemožitel by pak byl právem haněn na své cti.
+- typ: odstavec
+  de: |-
+    Wer es aber sach das der gefangen / bey Ritterlicher gefengknus fluchtig wurde / oder in ander weg sein trew vnd eydt vergess / als dan mag der vberwinder / mit gestrenger gefengknus / vnd frag / der ehren vnuerletzlich / gegen ime wol handeln lassen / also wirdt es vernomen wie es mit den gefangen gehandelt vnd gehalten werden soll / Vnd volgen hernach die priuilegien vnd freiheit etc.
+  cs: |-
+    Kdyby však zajatec z rytířského zajetí uprchl nebo jinak zapomněl na svou věrnost a přísahu, pak smí přemožitel proti němu bez úhony na své cti zakročit tuhým vězením a útrpným výslechem. Tak se tedy rozumí, jak se má se zajatci jednat a zacházet. A následují dále privilegia a výsady {freiheit} atd.
+- typ: odstavec
+  de: |-
+    So ein feindt den andern in der gefengknus schetzen wil / soll keiner den andern (dem kriegs recht vnd brauch nach) hoher schetzen den vmb den dritten theil seines vermugens / Soll also verstanden werden / wo einer drey tausent gulden vermagk / Soll derselbig vber tausent gulden
+  cs: |-
+    Chce-li jeden nepřítel druhému v zajetí vyměřit výkupné {schetzen}, nemá nikdo nikoho (podle válečného práva a obyčeje) odhadnout výše než na třetinu jeho jmění. Má se to rozumět tak, že má-li někdo jmění tři tisíce zlatých {gulden}, nemá být týž nad tisíc zlatých
+poznamky:
+- n: 1
+  text: |-
+    verdeidingen (verteidingen, vertädingen) – vyjednat, zahrnout do smluvních podmínek kapitulace; čtení „verdeidingen“ i předchozího „nit“ (možné též „mit“) je nejisté; „nit“ odpovídá souběžnému „auch nit“ v následující větě.
+- n: 2
+  text: |-
+    mit weissen steblein – dobový obyčej: posádka, která se vzdala bez čestných podmínek, odcházela beze zbraní jen s bílými hůlkami v rukou na znamení, že je bezbranná a pod ochranou úmluvy. „Auff ein zimliche zeit“ se patrně vztahuje k závazku zajatců po určitou dobu nesloužit proti vítězi.
+- n: 3
+  text: frage – útrpné právo, mučení při výslechu (peinliche Frage).
+- n: 4
+  text: vhed – Fehde, rozepře, soukromá válka.

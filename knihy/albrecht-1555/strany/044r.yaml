@@ -1,0 +1,43 @@
+id: 044r
+list: '44'
+strana: recto
+sken: 133
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Schantzmeister / Geschirmeister / zeugschreiber vnd ander zeug diener dartzu alle wagen ross gemustert werden / Was kranck / krumb / zu klein / oder sunst vntauglich were / vnd den pferden nit gleich het / wie er bestelt worden ist / soll man ausmustern / vnd kein gelt darauff geben / bis der fürman ein ander starck vnd tauglich pferdt an die stadt hat / sie treiben offt betrug / kauffen beut pferdt / schwach vnd klein / vmb wenig gelts / darmit sie nit von landt kumen mugen / daraus dem kriegsherren / vnd gantzem veldtleger mercklich nachteil eruolgt /
+  cs: |-
+    šancmistr {Schantzmeister}, vozmistr {Geschirmeister}, zbrojní písař {zeugschreiber} a jiní zbrojní služebníci {zeug diener} k tomu přehlédli všechny tažné koně {wagen ross}. Co by bylo nemocné, chromé, příliš malé nebo jinak nezpůsobilé a neodpovídalo by koním, na které byl [vozka] najat, to se má vyřadit a nic se na to nemá platit, dokud vozka nepostaví na jeho místo jiného silného a způsobilého koně. Často totiž provádějí podvody: kupují za málo peněz kořistné koně[^1], slabé a malé, s nimiž se nemohou hnout z místa, z čehož válečnému pánu {kriegsherren} a celému polnímu ležení {veldtleger} vzniká značná škoda.
+- typ: odstavec
+  de: |-
+    So geben sie etwan die besten pferdt darauff sie bestelt seindt den reisigen / vnd stellen nichtige vnd vntaugliche pferdt an die stadt / deshalben sie iren geburenden last nit füren mugen / Darumb wil vonnöthen sein / das der zeugmeister ein blinde musterung thue / vngewarneter sach / wen man im ziehen ist / das er den zeugkschreiber mit dem muster zetel bey im hab / dartzu die geschirmeister / so findt er itzt im faren vnd einspannen der geschirren / welcher sein antzal pferdt hat oder nit /
+  cs: |-
+    Někdy také dají nejlepší koně {pferdt}, na které jsou najati, jezdcům {reisigen} a na jejich místo postaví koně bezcenné a nezpůsobilé, takže nemohou vézt náležitý náklad. Proto bude nutné, aby zbrojmistr {zeugmeister} na pochodu bez předchozího ohlášení vykonal slepou přehlídku {blinde musterung}[^2] a měl při sobě zbrojního písaře s přehlídkovým lístkem {muster zetel} a k tomu vozmistry; tak hned při jízdě a zapřahání postrojů zjistí, kdo má svůj počet koní a kdo ne.
+- typ: odstavec
+  de: |-
+    Es wil auch zuuil zeiten vonnöthen sein / das der zeugmeister mit den verordenten / die wagen auch muster / so wol als die pferdt / dan die fürleuth aus irem betrug vnd eigen nutzwillen / von den kriegsleuthen beuth guther annemen / vnd besonder gelt dauon haben / das oder Jenes do oder dorthin zufuren / das dan gar nit sein soll / die arclarey wagen zubeschweren /
+  cs: |-
+    Mnohokrát bude také nutné, aby zbrojmistr s ustanovenými [osobami] přehlížel i vozy, stejně jako koně. Vozkové {fürleuth} totiž ze své podvodnosti a vlastní zištnosti přijímají od válečníků {kriegsleuthen} kořistné zboží a mají za to zvláštní peníze, aby to či ono dovezli sem nebo tam – což se vůbec nemá dít, totiž zatěžovat vozy dělostřelectva {arclarey}.
+- typ: odstavec
+  de: |-
+    Zu solcher muster der wagen / soll der zeugwart Musterherr sein / mit den zuuerordenten / der weis am basten / was er iedem auff hat laden lassen / zufüren / wer es aber sach / das einer oder mer auff lude / anders dan seinem eigen leib / als kleider / harnisch / wehre / so hat der Musterherr der zeugwart / vnd ander zuuerordente / gut macht dieselben gutter zu iren eigen handen nemen / die zuuerpeuthen / oder dem gemeinen pöfel ein gemeinen lerman daruber zumachen / Darnach soll der zeugmeister gegen demselben fürman / der vbertreten hat / sein straff fürnemen /
+  cs: |-
+    Při takové přehlídce vozů má být přehlídkovým komisařem {Musterherr} zbrojní správce {zeugwart} spolu s přidělenými [osobami]; ten nejlépe ví, co kterému dal naložit k vezení. Kdyby se však stalo, že by jeden nebo více [vozků] naložili něco jiného než pro svou vlastní osobu, totiž šaty, zbroj {harnisch} a zbraně, má přehlídkový komisař, zbrojní správce, a ostatní přidělení plnou moc vzít takové zboží do svých rukou a rozdělit je jako kořist, nebo je nechat obecné chase k všeobecnému rozchvácení.[^3] Potom má zbrojmistr proti vozkovi, který se provinil, zakročit trestem.
+- typ: odstavec
+  de: |-
+    Doch so soll der zeugmeister / zuuor durch den trummenschlager offentlich beruffen lassen / in der arclarey vnder den fürleuthen / solche warnung thun / damit keiner einicherley entschuldigung wiss zuhaben /
+  cs: |-
+    Zbrojmistr však má předem dát bubeníkem veřejně vyhlásit a takto varovat vozky u dělostřelectva, aby se nikdo nemohl na nic vymlouvat.
+poznamky:
+- n: 1
+  text: |-
+    beut pferdt – koně z kořisti (Beutpferde), levně skupovaní; srov. „beuth guther“ (kořistné zboží) v dalším odstavci.
+- n: 2
+  text: |-
+    blinde musterung – nečekaná přehlídka bez ohlášení, k odhalení podvodů s počty koní nebo mužů.
+- n: 3
+  text: |-
+    die zuuerpeuthen / oder dem gemeinen pöfel ein gemeinen lerman daruber zumachen – doslova „rozkořistit je, nebo nad nimi obecné chase udělat obecný povyk“, tj. vydat je k rozebrání.

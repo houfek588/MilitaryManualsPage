@@ -1,0 +1,62 @@
+id: 005r
+list: '5'
+strana: recto
+sken: 55
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Also soll man auch versehen sein / mit kuchen geschir / vnd steudner oder wasser geschir / mit schusseln / Teller / trinckgeschir aus kupfer oder plech gemacht /
+  cs: |-
+    Rovněž je třeba být zásoben kuchyňským nádobím a káděmi[^1] neboli nádobami na vodu, mísami, talíři a nádobami na pití z mědi nebo z plechu.
+- typ: odstavec
+  de: |-
+    Es soll auch in einer ieden besatzung zu einem vorrath / etlich leittern gewertig sein / wo etwan der wandel zerschossen wurdt / schnecken / windelstein / oder ander stiegen zu grundt vnd poden gen / das man dannocht zusamen komen mag / von einer wer zur andern /
+  cs: |-
+    Také má být v každé posádce {besatzung} pro zásobu pohotově několik žebříků: kdyby snad byly rozstříleny průchody, točitá schodiště[^2] nebo jiné schody a zřítily se k zemi, aby se lidé přesto mohli dostat k sobě, od jednoho obranného stanoviště k druhému.
+- typ: nadpis
+  uroven: 2
+  de: Nun volgen die weibs personen / So in ein besatzung vonnothen sein /
+  cs: Nyní následují ženské osoby, které jsou v posádce zapotřebí
+- typ: odstavec
+  de: |-
+    Ein Neterin mit irer helfferin / die dem volck hemder vnd anders machen kunen / auch der bet gewant / vnd ander leinwat im schloss gewertig mit bessern / Dartzu gehort dem amptman ein antzal leinwat / das derselbig amptman oder kasten vogt auch herfurer gebe / vmbs gelt / In massen wie von dem thuch vnd leder gehoret ist /
+  cs: |-
+    Jedna švadlena s pomocnicí, které umějí lidu šít košile a jiné věci a jsou také pohotově spravovat ložní prádlo a jiné plátno na hradě {schloss}. K tomu má mít úředník {amptman} zásobu plátna, kterou tentýž úředník neboli správce sýpky[^3] má také vydávat za peníze, tak jak bylo řečeno o suknu a kůži.
+- typ: odstavec
+  de: Auch zwo starcke frauen die der krancken warten konnen /
+  cs: Také dvě silné ženy, které umějí ošetřovat nemocné.
+- typ: odstavec
+  de: |-
+    Mer zwo frauen die zu zeiten den kochen / in der kuchen mit spulen / holtz vnd wasser tragen / handtreichung thun / vnd den peckern / zu zeiten zu dem backen / Desgleichen den schlachtern / auch zugreiffen sollen / vnd wan sie nit notig zuthun haben / so sollen sie alle stein auff die wehren / in alle geng vnd fenster tragen / wo dan sie das der heuptman weiset / oder ander von seinet wegen /
+  cs: |-
+    Dále dvě ženy, které mají občas pomáhat kuchařům v kuchyni mytím nádobí, nošením dříví a vody, a občas pekařům při pečení; rovněž mají přiložit ruku k dílu u řezníků. A když nemají nic nutného na práci, mají nosit kamení na obranná stanoviště, do všech chodeb a k oknům, kam je pak vykáže hejtman {heuptman} nebo jiný jeho jménem.
+- typ: odstavec
+  de: |-
+    Man soll auch noch zwo oder mehr frauen besolden die iedermans weib sindt / derhalben soll man kein eiferung haben / Es soll auch der heuptman denselbigen armen weiben gleichen vertrag / schutz vnd schirm halten / vnd keiner gedencken das er sie allein haben wolt / es ist vnrecht welcher ein gemein einziehen wil /
+  cs: |-
+    Má se také platit ještě dvě nebo více žen, které jsou ženami pro každého[^4]; kvůli nim nemá nikdo žárlit. Hejtman má těmto ubohým ženám zajistit stejné zacházení, ochranu a záštitu, a nikdo ať nepomýšlí na to, že by je chtěl mít sám pro sebe; je nespravedlivé, chce-li si někdo přivlastnit, co je společné.
+- typ: odstavec
+  de: |-
+    Darumb sollen sie ein zimlich frauen gelt nehmen / zwen kreitzer / dartzu sol ir vber das alles der amptman alle monat zu der liuerung ein gulden geben / Also sollen alle frauen in der besatzung von der herschafft besoldt werden / zu sampt der liuerung / Es sollen auch alle die so eheweiber haben /
+  cs: |-
+    Proto mají brát přiměřený „ženský peníz“, dva krejcary {kreitzer}[^5]; a k tomu všemu jim má úředník dávat každý měsíc kromě deputátu[^6] jeden zlatý {gulden}. Tak mají být všechny ženy v posádce placeny panstvem, spolu s deputátem. Také všichni, kdo mají manželky,
+poznamky:
+- n: 1
+  text: |-
+    steudner – čtení nejisté (n/u); patrně Ständer, Stande „káď, stojatá nádoba“ – rukopis to vysvětluje „oder wasser geschir“.
+- n: 2
+  text: schnecken / windelstein – obojí znamená točité (šnekové) schodiště.
+- n: 3
+  text: |-
+    kasten vogt (Kastenvogt) – správce sýpky (Kasten = sýpka, zásobárna), zde totožný s úředníkem (amptman), který spravuje zásoby hradu.
+- n: 4
+  text: |-
+    iedermans weib – ženy „pro každého“, tj. nevěstky placené pro posádku; rukopis o nich mluví otevřeně a ukládá hejtmanovi je chránit.
+- n: 5
+  text: |-
+    zwen kreitzer – výše „ženského peníze“ (frauen gelt), patrně za jednu návštěvu; rukopis to blíže neurčuje.
+- n: 6
+  text: |-
+    liuerung (Lieferung) – deputát, naturální příděl stravy a potřeb od panstva; zlatý se platí navíc k němu.

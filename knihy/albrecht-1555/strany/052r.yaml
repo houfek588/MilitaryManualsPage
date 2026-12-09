@@ -1,0 +1,38 @@
+id: 052r
+list: '52'
+strana: recto
+sken: 149
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    So aber der kriegsherr solches notturfftig were / oder solches zu seinen handen ziehen wolt / so soll der zeugkmeister solchs zulosen geben / des dritten theils neher dan es vngeuerlich wert ist /
+  cs: |-
+    Kdyby to však válečný pán {kriegsherr} potřeboval nebo to chtěl vzít do svých rukou, má mu to zbrojmistr {zeugkmeister} dát k vykoupení o třetinu levněji, než kolik to přibližně stojí.
+- typ: odstavec
+  de: |-
+    Vnd soll sich der kriegsherr gnugen lassen / an den fiscalischen gutern / dieselben gehoren dem vberwinder zu / als dem kriegsherren / das seint freisch vnd zweng / als hoche oberkeiten / zwingbann / wiltfur gleidt / zoll gross vnd klein / schiffreiche Sehe / vnd ander fliessende wasser / die von einem landt bis zum andern reichen / wie dan das die Regalia vermugen / darzu derselben vberwunden herschafft oder stadt / gewonlich guldt / Rent / zins / fron vnd ander zugehorung /
+  cs: |-
+    A válečný pán se má spokojit s fiskálními statky; ty náležejí vítězi jakožto válečnému pánovi. Jsou to hrdelní a nižší soudní pravomoc,[^1] tedy vysoká vrchnostenská práva, právo donucovací a zákazové, právo lovu, glejtu {gleidt}, cla velká i malá, splavná jezera a jiné tekoucí vody, které sahají z jedné země do druhé, jak to obnášejí regálie; k tomu obvyklé dávky, renty, úroky, roboty a jiné příslušenství podmaněného panství nebo města.
+- typ: nadpis
+  uroven: 2
+  de: Der Buchsenmeister prouit / volgt hernach /
+  cs: Následují požitky puškařů {Buchsenmeister}
+- typ: odstavec
+  de: |-
+    Den Buchsenmeistern stet vor / vnd ist ire prouitt / So ein Stadt oder schloss benotigt / zu dem auffgeben / oder mit sturm erobert wirdt / so seindt die kugeln vnd pulver / so in den Buchsen bleibt / ir /
+  cs: |-
+    Puškařům přísluší a jejich požitkem je toto: když je město nebo hrad {schloss} donucen ke vzdání nebo dobyt útokem {sturm}, patří jim koule {kugeln} a prach {pulver}, které zůstaly v dělech {Buchsen}.
+- typ: odstavec
+  de: |-
+    Darzu die angebrochene / vnd eroffnete pulver fesslein / die soll der herr von in losen / vngeuerlich was das wert / darzu gehort inen desselbigen Schloss oder stadt groste sturm glocken / die werde dan von inen gelost / bis an der buchssenmeister guten willen / darzu soll man inen den amptleuthen der arclarey mit sampt den buchssenmeistern ein verehrung thun / zum wenigsten ein monat soldt / Es ist etwan gewesen das man durch die gantz arclarey allen personen gegeben hat ein monat soldt / so es mit dem geschutz zum auffgeben getrengt ist worden / an den sturm / es ist aber itzt nit mer / wiewol es nit nutz ist / dem kriegsherren abzubrechen /
+  cs: |-
+    K tomu [jim patří] načaté a otevřené soudky s prachem; ty má od nich pán vykoupit přibližně za to, co stojí. Dále jim patří největší poplachový zvon {sturm glocken}[^2] téhož hradu nebo města, ledaže by ho od nich vykoupili, a to podle dobré vůle puškařů. Kromě toho se má úředníkům {amptleuthen} dělostřelectva {arclarey} spolu s puškaři dát čestný dar {verehrung}, nejméně měsíční žold {monat soldt}. Kdysi se dával měsíční žold všem osobám v celém dělostřelectvu, když bylo [město] děly donuceno ke vzdání bez útoku; nyní už to tak není, ačkoli válečnému pánovi není k užitku to odbourávat.
+poznamky:
+- n: 1
+  text: |-
+    freisch vnd zweng – Fraisch (hrdelní, vrchní soudní pravomoc) a Zwing (nižší soudní a donucovací pravomoc); zwingbann – právo vynucovat a zakazovat (Zwing und Bann); wiltfur – právo honu (Wildfuhr).
+- n: 2
+  text: |-
+    Podle dobového válečného obyčeje připadaly zvony dobytého města dělostřelectvu (puškařům); město je zpravidla vykupovalo.

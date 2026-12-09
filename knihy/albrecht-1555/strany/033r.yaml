@@ -1,0 +1,172 @@
+id: 033r
+list: '33'
+strana: recto
+sken: 111
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - - Gantz summa der stuck
+    - Stuck nebeneinander
+    - Stuck hindereinander
+    - Lenge des platz an einer seitten
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sel
+    - Rutten
+  - - '2'
+    - '2'
+    - '1'
+    - ''
+    - '2'
+  - - '8'
+    - '4'
+    - '2'
+    - ''
+    - '4'
+  - - '18'
+    - '6'
+    - '3'
+    - ''
+    - '6'
+  - - '32'
+    - '8'
+    - '4'
+    - ''
+    - '8'
+  - - '50'
+    - '10'
+    - '5'
+    - '1'
+    - ''
+  - - '72'
+    - '12'
+    - '6'
+    - '1'
+    - '2'
+  - - '98'
+    - '14'
+    - '7'
+    - '1'
+    - '4'
+  - - '128'
+    - '16'
+    - '8'
+    - '1'
+    - '6'
+  - - '162'
+    - '18'
+    - '9'
+    - '1'
+    - '8'
+  - - '200'
+    - '20'
+    - '10'
+    - '2'
+    - '0'
+  - - '242'
+    - '22'
+    - '11'
+    - '2'
+    - '2'
+  - - '288'
+    - '24'
+    - '12'
+    - '2'
+    - '4'
+  - - '338'
+    - '26'
+    - '13'
+    - '2'
+    - '6'
+  cs:
+  - - Celkový součet děl
+    - Děl vedle sebe
+    - Děl za sebou
+    - Délka prostranství na jedné straně[^1]
+    - ''
+  - - ''
+    - ''
+    - ''
+    - provazce
+    - pruty
+  - - '2'
+    - '2'
+    - '1'
+    - ''
+    - '2'
+  - - '8'
+    - '4'
+    - '2'
+    - ''
+    - '4'
+  - - '18'
+    - '6'
+    - '3'
+    - ''
+    - '6'
+  - - '32'
+    - '8'
+    - '4'
+    - ''
+    - '8'
+  - - '50'
+    - '10'
+    - '5'
+    - '1'
+    - ''
+  - - '72'
+    - '12'
+    - '6'
+    - '1'
+    - '2'
+  - - '98'
+    - '14'
+    - '7'
+    - '1'
+    - '4'
+  - - '128'
+    - '16'
+    - '8'
+    - '1'
+    - '6'
+  - - '162'
+    - '18'
+    - '9'
+    - '1'
+    - '8'
+  - - '200'
+    - '20'
+    - '10'
+    - '2'
+    - '0'
+  - - '242'
+    - '22'
+    - '11'
+    - '2'
+    - '2'
+  - - '288'
+    - '24'
+    - '12'
+    - '2'
+    - '4'
+  - - '338'
+    - '26'
+    - '13'
+    - '2'
+    - '6'
+- typ: odstavec
+  de: |-
+    Also ist meins erachtens die ander Tafel mit Irem gebrauch genugsamlich erclerett / allein das man darauff gut achtung hab / so einer seine antzal oder Suma der stuck in der ersten Columen nicht fundt / das er die nechst suma darunter oder daruber nem / welche seiner suma am nechsten ist / nimpt er die darunter so bleibt im ein stell oder drey vbrig / nimpt er die daruber so hat er ein oder 3 zuwenig / vnd hat derwegen kein mangel nicht / den der platz ist nicht so genau genomen /
+  cs: |-
+    Tak je podle mého mínění druhá tabulka i s jejím užitím dostatečně vysvětlena. Jen je třeba dobře dbát na to, aby ten, kdo nenajde v prvním sloupci svůj počet neboli součet děl {stuck}, vzal nejbližší součet pod ním nebo nad ním, podle toho, který je jeho součtu nejbližší. Vezme-li ten pod ním, zbude mu jedno nebo tři místa; vezme-li ten nad ním, má o jedno nebo 3 [místa] méně[^2], a ani tak nebude mít nedostatek, neboť prostranství není vyměřeno tak přesně.
+poznamky:
+- n: 1
+  text: |-
+    Tabulka pro 4 střední druhy děl (každé dělo 2 pruty na délku, 1 prut na šířku). Ověření: v řádku k je 2k děl vedle sebe a k řad za sebou, součet 2k × k = 2k², strana čtverce 2k prutů (1 provazec = 10 prutů). Všech 13 řádků (2, 8, 18, 32, 50, 72, 98, 128, 162, 200, 242, 288, 338; strany 2 až 26 prutů) souhlasí; v řádku 50 je kolonka prutů prázdná, v řádku 200 stojí 0.
+- n: 2
+  text: |-
+    Řádky níže v tabulce mají větší součty; „pod ním“ tedy znamená vyšší číslo (zbydou volná místa), „nad ním“ nižší číslo (míst je méně).

@@ -1,0 +1,47 @@
+id: 006v
+list: '6'
+strana: verso
+sken: 58
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sehen / das alles so dartzu gehorig / bey einander sey / wo etwas dauon kumbt / das man solchs widerumb bey dem zeugmeister hol oder machen lass / es soll auch ein ieder oberster / bey leib straff verbieten / von den buchssen nichts zu tragen / oder zuuerbrechen /
+  cs: |-
+    dohlížet, aby všechno, co k nim patří, bylo pohromadě; a kde se něco ztratí, aby se to znovu vyzvedlo u zbrojmistra {zeugmeister} nebo dalo zhotovit. Také má každý plukovník {oberster} pod tělesným trestem zakázat, aby se od děl {buchssen} něco odnášelo nebo se [na nich] něco lámalo.
+- typ: odstavec
+  de: |-
+    Es soll auch das pulver so man in einer besatzung hat / nit an einem ende behalten werden / vrsach wen gluck zu schlug / das eigen feur / donner oder plitz aus kem / oder darein geschossen wurde / so wer man verdorben / darumb soll man im pulver beheltnus drey oder vier haben / wen gluck an ein endt zu schlug / das man dannocht an den andern noch ein vorrath haben mocht /
+  cs: |-
+    Také prach {pulver}, který se v posádce {besatzung} má, se nemá uchovávat na jednom místě. Neboť kdyby se přihodila nehoda[^1] – že by vypukl vlastní oheň, udeřil hrom nebo blesk, nebo by do něho bylo vstřeleno –, byl by člověk ztracen. Proto se mají mít tři nebo čtyři skladiště prachu, aby, kdyby nehoda postihla jedno místo, se přece mohla mít ještě zásoba na ostatních.
+- typ: odstavec
+  de: |-
+    Es ist in solchem noch wol ein weg vnrath zuuerhutten / Also wen man den salpeter gereiniget vnd den schwebel bereit hat / als dan mag man den salpeter / desgleichen den schwebel vnd kolen / Jedes besunder zu staub vnd pulver malen / auch iedes besunder in fesser fassen / vnd sauber einschlagen / eines dahin / das ander dorthin / in verschlossene kamern setzen / ist nit sorglich / es gibt nit gern feur / iedes besunder / als wen es gemischt ist
+  cs: |-
+    Je ještě jiný způsob, jak v tom předejít neštěstí: když se ledek {salpeter} vyčistí a síra {schwebel} připraví, lze ledek, rovněž síru a uhlí semlít každé zvlášť na prach a prášek, také každé zvlášť uložit do sudů, čistě je zabednit a postavit jedno sem, druhé tam do zamčených komor. To není nebezpečné; každá složka zvlášť tak snadno nevzplane, jako když je smíšena.
+- typ: odstavec
+  de: |-
+    Beschehe es dan not in einer besatzung / so kan man wol die theilungen iedes mit seinem gewicht machen / dartzu ein instrument ein stampfmul die hat mit wenig leuthen bald vil pulvers gemacht /
+  cs: |-
+    Nastane-li pak v posádce nouze, lze dobře udělat díly, každý podle jeho váhy[^2]; k tomu [slouží] nástroj, stoupa[^3], která s málo lidmi rychle udělá mnoho prachu.
+- typ: odstavec
+  de: |-
+    Es soll auch bey leib straff kein handtschutz / oder ander / kein angezunte strick oder feur in das zeughaus bringen /
+  cs: |-
+    Také žádný střelec z ruční zbraně ani nikdo jiný nemá pod tělesným trestem přinášet do zbrojnice {zeughaus} zapálený doutnák {strick} nebo oheň.
+- typ: odstavec
+  de: |-
+    Es soll auch weder bey tag noch nacht / kein buchssenmeister oder hackenschutz / vnd ander kein buchs nit abschiessen / one des obersten wissen oder beuelich / es macht lerman / gibt meiterey vnd zeichen den feinden / Es macht die buchssen ler so sie geladen sein sollen
+  cs: |-
+    Také žádný puškař {buchssenmeister} ani střelec z hákovnice {hackenschutz} ani nikdo jiný nemá ve dne ani v noci vystřelit z žádné zbraně bez vědomí nebo rozkazu plukovníka: působí to poplach {lerman}, vyvolává vzpouru {meiterey} a dává znamení nepřátelům; a vyprazdňuje to zbraně, které mají být nabité.
+poznamky:
+- n: 1
+  text: |-
+    gluck – zde ve významu „náhoda, nehoda“ (Unglück), srov. „wen gluck an ein endt zu schlug“ v téže větě.
+- n: 2
+  text: |-
+    theilungen … mit seinem gewicht – smísení prachu z odděleně uložených složek (ledku, síry, uhlí) v odvážených dílech; poměr rukopis neuvádí.
+- n: 3
+  text: stampfmul – stoupa, mlýn s tlouky na drcení a míchání prachu.

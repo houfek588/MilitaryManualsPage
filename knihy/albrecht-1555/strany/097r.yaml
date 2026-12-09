@@ -1,0 +1,30 @@
+id: 097r
+list: '97'
+strana: recto
+sken: 232
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Volget die sechste figur der Schlachtordnung
+  cs: Následuje 6. obrazec šiku {Schlachtordnung}
+- typ: odstavec
+  de: |-
+    Welche ser klein / vnd aufs engest zuhauff ist geordenet / vnd ist angenahr 37000 starck / Nemlich 14000 Reutter / vnd 23000 fusknecht / vnd seindt abermal geordenet in 17 hauffen / die mussen haben raum zu irem rechten angriff / vnd gebrauch / einen platz welcher 20 Sel in die leng vnd 12 Sel in die breit hat / Vnd ist solche schlachtordnung / derwegen in die leng gestreckt / ob man dem feindt mit einer andern ordnung welche breit gnug wer vnter augen zig / vnd etwan auff der seitten solch volck durch ein enge brecht / das man den feindt von der seitten zugleich auch neben der vorigen mit solcher ordnung möcht angreiffen /
+  cs: |-
+    Ten je uspořádán jako velmi malý a co nejtěsněji sevřený; je silný asi 37 000 [mužů], totiž 14 000 jezdců {Reutter} a 23 000 pěšáků {fusknecht}, a je opět uspořádán v 17 houfech {hauffen}. Ty musí mít ke svému pravému útoku a užití prostor, [totiž] prostranství, které má 20 provazců {Sel} do délky a 12 provazců do šířky.[^1] Tento šik je protažen do délky proto, aby – kdyby se táhlo proti nepříteli zpříma s jiným šikem {ordnung}, který by byl dost široký, a tento lid by se snad dostal po straně nějakou úžinou – bylo možné tímto šikem napadnout nepřítele zboku zároveň vedle předchozího [šiku].[^2]
+- typ: odstavec
+  de: |-
+    Vnd ist abermal solche Figur nicht derwegen geordenet / das man ir alzeit gleich volgen soll / Sunder ein ietzlicher Kriegsherr nach seiner gelegenheit des feindes vnd der pletz / auch darneben gut acht zugaben / das das Gros feldtgeschütz / souil Immer muglich zu rechtem treffen gebracht werdt etc.
+  cs: |-
+    Ani tento obrazec není uspořádán proto, aby se jím mělo vždy přesně řídit, nýbrž [ho upraví] každý válečný pán {Kriegsherr} podle situace nepřítele a místa. Vedle toho [je třeba] dbát, aby těžká polní děla {feldtgeschütz} byla pokud možno přivedena ke správnému zásahu atd.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Přepočet: 14 000 + 23 000 = 37 000 ✓. 20 × 12 provazců = 2800 × 1680 stop (1 provazec = 140 stop, [[069r|fol. 69 r]]). „ser klein“ – míněno patrně sevřené, těsné postavení, ne malý počet.
+- n: 2
+  text: |-
+    vnter augen zig – táhl (zöge) přímo proti nepříteli, čelně. Šik má tedy sloužit jako druhé vojsko, které současně s hlavním šikem udeří nepříteli do boku. Kresba je na [[097v|fol. 97 v – 98 r]].
+- n: 3
+  text: „zugaben“ – v rukopisu takto (zuga-|ben), za „zugeben“.

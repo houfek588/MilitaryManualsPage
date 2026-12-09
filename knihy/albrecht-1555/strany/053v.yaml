@@ -1,0 +1,53 @@
+id: 053v
+list: '53'
+strana: verso
+sken: 152
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Volgen die empter sampt iren namen /
+  cs: Následují úřady spolu s jejich názvy
+- typ: odstavec
+  de: |-
+    Zum ersten Der kriegsherr mit sampt seinen beyhabenden kriegsrethen / vnd seiner gantzen Cantzley / Herolt / Trometern vnd herbanckern / sampt seinem Renfanen / Vnd aufs wenigst 24 trabanten / vnd 100 guter hacken schutzen / die allein auff seinen leib warten / auch sunst sein gantzes hoffgesindt / welches teglich vmb in vnd bey im ist /
+  cs: |-
+    Nejprve válečný pán {kriegsherr} spolu s válečnými rady {kriegsrethen}, které má při sobě, a s celou svou kanceláří, heroldem {Herolt}, trubači {Trometern} a hráči na tympány,[^1] spolu se svou předvojovou korouhví {Renfanen}; a nejméně 24 drabantů {trabanten} a 100 dobrých střelců z hákovnic {hacken schutzen}, kteří střeží jen jeho osobu; a vedle toho celá jeho dvorská čeleď, která je denně kolem něho a při něm.
+- typ: odstavec
+  de: |-
+    Den trabanten vnd hackenschutzen / wirt einem den monat gegeben 8 gulden / thun die 24 trabanten vnd 100 hackenschutzen den monat 992 gulden /
+  cs: |-
+    Drabantům a střelcům z hákovnic se dává na jednoho měsíčně 8 zlatých; to činí za 24 drabantů a 100 střelců z hákovnic měsíčně 992 zlatých.[^2]
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Volget des kriegsherren Leutenampt / der im abwesen des kriegsherren allen beuelich hat / sampt seinem schreiber vnd acht trabanten /
+  cs: |-
+    Následuje poručík {Leutenampt} válečného pána, který v nepřítomnosti válečného pána má veškeré velení, spolu se svým písařem {schreiber} a osmi drabanty
+- typ: odstavec
+  de: |-
+    Im werden auch besoldet 2 wagen / ein kamerwagen vnd ein gezelt wagen /
+  cs: 'Platí se mu také 2 vozy: jeden komorní vůz a jeden vůz se stany.'
+- typ: seznam
+  de:
+  - Seinem schreiber des monats 4 soldt thut 16 gulden /
+  - Die acht Trabanten iztlichem des monats 2 soldt thut 64 gulden /
+  - Thun die beyden wagen auff einen monat 75 gulden /
+  cs:
+  - Jeho písaři měsíčně 4 žoldy {soldt}, činí 16 zl.
+  - Osmi drabantům každému měsíčně 2 žoldy, činí 64 zl.
+  - Oba vozy činí na jeden měsíc 75 zl.
+- typ: odstavec
+  de: |-
+    Thut in Suma der vnkost des Leutenampts auff seine beyhabende diener ein monat 155 gulden /
+  cs: |-
+    Náklad poručíka na služebníky, které má při sobě, činí v sumě za jeden měsíc 155 zlatých.[^3]
+poznamky:
+- n: 1
+  text: herbanckern – hráči na válečné tympány (Heerpauker).
+- n: 2
+  text: 'Přepočet: (24 + 100) × 8 zl. = 992 zl. – souhlasí.'
+- n: 3
+  text: |-
+    Přepočet: žold (soldt) = 4 zl.; písař 4 × 4 = 16 zl., drabanti 8 × 2 × 4 = 64 zl., vozy 75 zl.; 16 + 64 + 75 = 155 zl. – souhlasí.

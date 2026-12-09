@@ -1,0 +1,49 @@
+id: 042v
+list: '42'
+strana: verso
+sken: 130
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Dieweil sie etwan weiter geaxt seien den die gewonlichen wagen / ist es in den hollwegen / felsen vnd steinen / so muss man die grösten gefess zerlegen / da gehören die schneller / schmidt / zimerleuth / vnd Radtmacher zu / die auff ander geringer wagen legen / die das gleist haben / vnd in stuckweis hindurch füren lassen / darnach sollen die wider abgeladen vnd zusamen geschlagen werden /
+  cs: |-
+    Protože mají [děla] někdy širší rozchod náprav než obyčejné vozy, je-li to v úvozech, skalách a kamení, musí se největší lafety {gefess} rozebrat. K tomu patří zámečníci[^1], kováři, tesaři a koláři, kteří je naloží na jiné menší vozy, jež mají [obvyklý] rozchod, a dají je převézt po kusech. Potom se mají zase složit a stlouct dohromady.
+- typ: odstavec
+  de: |-
+    Seindt dan die holen weg sandt / oder erden / so mag man die mit den schantzpauren wol raumen lassen / doch sollen alweg die obersten dem schantzmeister / vnd andern / die in vorzug verordnet werden / landtkundig vnd wissenhafft leuth / die der steg / furt vnd weg wissen haben / zugeben / dan wo das vortziehen falsch vnd vngerecht ist / so get der gantz veldtzugk ir / darumb ist vil an kundtschafften gelegen / doch so sollen die obersten dem kundtschaffter ires ziehens nit weiter zuerkennen geben / dan ein tagreis / vnd das er dieselben in geheim behalt / vnd niemant eroffne / bis die beyeinander seindt / die er füren sole / damit meiterey verhut bleib /
+  cs: |-
+    Jsou-li pak úvozy písčité nebo hliněné, lze je dát dobře vyklidit šancíři {schantzpauren}. Vrchní velitelé[^2] však mají vždy šancmistrovi {schantzmeister} a ostatním, kteří jsou určeni do předvoje {vorzug}, přidělit lidi znalé kraje a zběhlé, kteří vědí o stezkách, brodech a cestách. Neboť kde je postup vpřed chybný a nesprávný, celé tažení zabloudí; proto na zvědech mnoho záleží. Velitelé však nemají zvědovi {kundtschaffter} prozradit svůj pochod dál než na jeden den cesty, a [má se dbát], aby to zachoval v tajnosti a nikomu to nesdělil, dokud nejsou pohromadě ti, které má vést, aby se předešlo vzpouře.[^3]
+- typ: odstavec
+  de: |-
+    Dis bringt zwo frucht / erstlich / das die feindt nit wissen / wo sich der veldtzug am negsten hinwenden werdt / vnd dester weniger vor schaden gewarnet sein /
+  cs: |-
+    To přináší dvojí užitek: zaprvé, že nepřátelé nevědí, kam se tažení nejbližší [den] obrátí, a tím méně jsou před škodou varováni.
+- typ: odstavec
+  de: |-
+    Zum andern das die feindt dester weniger das veldtleger an irem fürnemen verhindern mugen / die päs zuuerhutten / prucken abzuwerffen / die gebirg vnd holweg zuuerschrancken / die weldt vnd holtzer zuuerhauen / etwan die demb vnd deich zueroffnen / die engen thaler mit wasser zuerfullen / dardurch etwan die püchsen vnd pulver sich ertrencken / bis man durch die furt kumbt /
+  cs: |-
+    Zadruhé, že nepřátelé mohou polnímu ležení {veldtleger} tím méně překážet v jeho záměru: střežit průsmyky, strhávat mosty, zahrazovat hory a úvozy, zarážet lesy a háje záseky, případně protrhnout hráze a rybniční náspy a zaplavit úzká údolí vodou, takže se pak děla a prach {pulver} utopí dřív, než se projede brodem.
+- typ: odstavec
+  de: |-
+    Darumb ist nit gut / das die feindt wissen haben wo das leger den kopff hinaus wenden wil / wiewol sie nit almal dem leger sein fürnemen wenden mugen / so bringt es doch gross verhinderung / bis man auffbricht / bauth oder wider prucken macht / dardurch dem leger langer vertzugk / mercklicher vnkosten eruolgt / vnd den feinden sonders frucht / vnd hertz bringt / Darumb soll man das pulver in guten vermachten fassen füren / die wol verspundt seindt / darmit vom wasser nichts hinein mug / wo man durch die geschwolten wasser faren mus /
+  cs: |-
+    Proto není dobré, aby nepřátelé věděli, kam chce ležení {leger} obrátit hlavu. Ačkoli nemohou ležení jeho záměr vždy zmařit, přece to způsobí velkou překážku, než se [cesta] prorazí, postaví nebo znovu udělají mosty; tím ležení vznikne delší zdržení a značné náklady a nepřátelům to přinese zvláštní užitek a dodá odvahy. Proto se má prach vézt v dobrých, uzavřených sudech, které jsou dobře zazátkované, aby do nich nemohla vniknout voda, když se musí jet přes rozvodněné vody.
+- typ: odstavec
+  de: |-
+    Es sollen auch die buchssenmeister / das geladen geschütz bey dem ansatz auf
+  cs: |-
+    Puškaři {buchssenmeister} mají také nabitá děla {geschütz} u nástavce[^4]
+poznamky:
+- n: 1
+  text: schneller – čtení i význam nejisté; snad Schlosser, zámečníci.
+- n: 2
+  text: |-
+    die obersten – zde vrchní velitelé vojska obecně (nejvyšší velitelé), ne plukovníci jednotlivých pluků.
+- n: 3
+  text: |-
+    meiterey – Meuterei, vzpoura, vzbouření; smyslem je zřejmě zabránit spiknutí nebo vyzrazení.
+- n: 4
+  text: |-
+    bey dem ansatz – smysl nejistý; patrně zadní část (kořen) hlavně: ta se má zvednout co nejvýše, aby voda vniklá ústím při brodění nepronikla přes kouli k prachu (srov. pokračování na [[043r|fol. 43 r]]).

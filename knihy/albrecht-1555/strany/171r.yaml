@@ -1,0 +1,54 @@
+id: 171r
+list: '171'
+strana: recto
+sken: 343
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Volgen die figuren dardurch alle andere geuierte ordnung vnd hauffen / verordnet / auch geduplirt / vermindert oder vermehret / Desgleichen vberlengt oder vberbreit / auch in die rundung / oder in die halbe rundung / desgleichen in einen driangel / oder in ein rautten / Auch inwendig holl / vnd sunst in allerley furm vnd spitzen gebracht mag werden / vnd geschicht alles aus einem rechten grundt / Nemlich aus einem rechten geuierten quadrat / der mit rotten linien in disen nachfolgenden figuren allemal verzeichnet ist .
+  cs: |-
+    Následují obrazce, jimiž lze všechny ostatní čtverhranné šiky {geuierte ordnung} a houfy {hauffen} rozestavit, také zdvojit, zmenšit nebo zvětšit, rovněž protáhnout do délky nebo do šířky,[^1] také převést do kruhu nebo do půlkruhu, stejně tak do trojúhelníku {driangel} nebo do kosočtverce, také [udělat] uvnitř duté a jinak uvést do všelijakých tvarů a hrotů. A to vše se děje z jednoho správného základu, totiž ze správného čtverce {quadrat}, který je v těchto následujících obrazcích vždy vyznačen červenými čarami.[^2]
+- typ: nadpis
+  uroven: 2
+  de: Volget die erste figur
+  cs: Následuje první obrazec
+- typ: odstavec
+  de: |-
+    in welcher 6 gerechter vierung in einander seint gerissen / vnd helt sich allemal eine gegen der andern gedopelt in irer gröss vnd proportion / Vnd will anfangen an der aller innersten vnd kleinesten / dieselbigen eine nach der andern zuerkleren / vnd helt sich dergestalt /
+  cs: |-
+    v němž je do sebe narýsováno šest správných čtverců; každý je vůči druhému vždy dvojnásobný co do velikosti a poměru. Začnu od toho nejvnitřnějšího a nejmenšího a vyložím je jeden po druhém. Má se to takto:[^3]
+- typ: odstavec
+  de: |-
+    Auff der kleinesten vnd innersten vierung / haben raum in einer rechten geuierten ordnung zusten 3000 knecht /
+  cs: |-
+    Na nejmenším a nejvnitřnějším čtverci má místo 3000 knechtů {knecht}, aby stáli ve správném čtverhranném šiku.
+- typ: odstavec
+  de: |-
+    Auff der andern vierung oder geuiertem platz / welcher gleich noch so gross ist / als der erste / haben raum 6000 fusknecht / in einer rechten geuierten ordnung zustehen /
+  cs: |-
+    Na druhém čtverci neboli čtverhranném prostranství, které je právě ještě jednou tak velké jako první, má místo 6000 pěšáků {fusknecht}, aby stáli ve správném čtverhranném šiku.
+- typ: odstavec
+  de: |-
+    Auff der dritten vierung oder geuiertem platz / welcher gleich noch so gross ists / als die vorgemelten alle bede / Auff solchem platz haben raum 12000 knecht in einer rechten geuierten ordnung zustehn /
+  cs: |-
+    Třetí čtverec neboli čtverhranné prostranství je právě ještě jednou tak velký jako oba předešlé;[^4] na takovém prostranství má místo 12000 knechtů, aby stáli ve správném čtverhranném šiku.
+- typ: odstavec
+  de: |-
+    Auff der vierten vierung oder geuiertem platz / welcher gleich noch so gross ist / als die vorgemelten alle drey / Auff solchem platz haben raum 24000 knecht / in einer rechten geuierten ordnung zusten /
+  cs: |-
+    Čtvrtý čtverec neboli čtverhranné prostranství je právě ještě jednou tak velký jako všechny tři předešlé; na takovém prostranství má místo 24000 knechtů, aby stáli ve správném čtverhranném šiku.
+poznamky:
+- n: 1
+  text: |-
+    vberlengt oder vberbreit – šik delší než širší (podélný obdélník), nebo širší než delší (příčný obdélník); srov. [[069v|fol. 69 v]].
+- n: 2
+  text: |-
+    Nadpis oddílu je v rukopisu napsán ve tvaru obráceného trojúhelníku: první řádek velkou kaligrafickou frakturou, další řádky se směrem dolů zužují. Červeně vyznačený základní čtverec je čtverec pro 48000 pěšáků (viz [[171v|fol. 171 v]]). Oddíl obsahuje 11 obrazců; v rejstříku je uveden jako „11 figuren dardurch alle geuierte ordnung vnd hauffen verendert mögen werden in andere formen“.
+- n: 3
+  text: Nákres k prvnímu obrazci je na [[172r|fol. 172 r]].
+- n: 4
+  text: |-
+    „gleich noch so gross … als die vorgemelten alle bede“ (rukopis slitě „vorgemelthallebede“) – doslova „ještě jednou tak velký jako oba předešlé“. Počty se však od nejmenšího čtverce vždy jen zdvojují (3000, 6000, 12000, 24000 …), takže výraz nelze brát doslova jako součet: 3000 + 6000 = 9000, ne 12000. Geometricky je každý čtverec opsán předchozímu, otočenému o 45°, a má tedy dvojnásobnou plochu (viz nákres na [[172r|fol. 172 r]]).

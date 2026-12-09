@@ -1,0 +1,60 @@
+id: 210v
+list: '210'
+strana: verso
+sken: 409
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Wie aber solche vrsachen vnd merckung mit des feindes ordnung vbereintrifft / befare ich werde wenig bedacht / den wir deutschen verwandlen gar wenig an vnsern gebreuchen vnd ordnungen / sunder halten fest einen gebrauch / wider alle vnsere veinde / sie sein auch wie sie wöllen /
+  cs: |-
+    Jak se však takové příčiny a postřehy shodují se šikem nepřítele, na to se, jak se obávám, málo pamatuje, neboť my Němci na svých zvyklostech a šicích {ordnungen} měníme velmi málo a pevně se držíme jedné zvyklosti proti všem svým nepřátelům, ať jsou jacíkoli.
+- typ: nadpis
+  uroven: 2
+  de: Nun wollen wir Reden von des Türcken schlachtordnung etc.
+  cs: Nyní budeme mluvit o šiku {schlachtordnung} Turka atd.[^1]
+- typ: odstavec
+  de: |-
+    Die Türkische schlachtordnung wirt nach der alten gebrauch in drey theil getheilet / in das recht vnd das linck horen / Vnd zum dritten in den gewaltigen hauffen /
+  cs: |-
+    Turecký šik se podle zvyklosti starých dělí na tři části: na pravý a levý roh[^2] a za třetí na hlavní houf {gewaltigen hauffen}.
+- typ: odstavec
+  de: |-
+    Das recht wie auch das linck horen / wirt iders in funff theil das ist hauffen getheilet / welche funff theil ein ieder theil haben 20000 pferdt / das man aber die theile verstehe / so sindt die theil / hauffen / oder geschwader / aus disem volget / das in einem ieden horen sein 100000 Reisige /
+  cs: |-
+    Pravý i levý roh se každý dělí na pět částí, to jest houfů {hauffen}; z těchto pěti částí má každá část 20000 koní {pferdt}. Aby se však rozumělo, [co jsou] části: části jsou houfy neboli eskadrony. Z toho plyne, že v každém rohu je 100000 jezdců {Reisige}.[^3]
+- typ: odstavec
+  de: Das recht horn Regiret vnd füret beliarbeius / natolie / oder klein Asie
+  cs: Pravému rohu {horn} velí a vede ho beglerbeg Anatolie neboli Malé Asie.[^4]
+- typ: odstavec
+  de: |-
+    Das linck horn Regiret / vnd füret / beliarbeius Romanie Also das ein ieder horen / von einem wascha geregiret / welcher wascha ein ieder vnter im hat 20 Sanziachos /
+  cs: |-
+    Levému rohu velí a vede ho beglerbeg Rumélie, takže každému rohu velí paša, z nichž každý má pod sebou 20 sandžakbegů.[^5]
+- typ: odstavec
+  de: |-
+    So seindt vnter einem ieden Sanziacho zwen vnterwasche / die wir deutschen nennen leutenampten / vnter einem Jeden leutenampt funff agae / welche die alten Romer centuriones oder turmorum ductores genant / hernachmals hat ein ieder versus seinen decurionem /
+  cs: |-
+    Pod každým sandžakbegem jsou dva podpašové, které my Němci nazýváme poručíky {leutenampten}; pod každým poručíkem pět agů, které staří Římané nazývali centuriones neboli turmorum ductores.[^6] Dále má každá řada svého dekuriona.[^7]
+poznamky:
+- n: 1
+  text: |-
+    Nadpis: „Nun wollen wir“ kaligrafickou frakturou, pokračování „Reden von des Türcken schlachtordnung etc.“ kurzívou pod ním. „Der Türck“ = Turek, tj. turecký (osmanský) sultán a jeho vojsko.
+- n: 2
+  text: „horen / horn“ – roh, tj. křídlo šiku (lat. cornu).
+- n: 3
+  text: |-
+    5 × 20000 = 100000 ✓. „Reisige“ zde znamená jezdce (turecká křídla tvoří jízda).
+- n: 4
+  text: |-
+    „beliarbeius“ – latinizovaný tvar tur. beylerbeyi (beglerbeg), místodržitel velké provincie (ejáletu) a velitel jejích vojsk; „Natolia“ = Anatolie, „Romania“ = Rumélie, evropská část Osmanské říše.
+- n: 5
+  text: |-
+    „wascha“ = paša (něm. Bassa); „Sanziachos“ (lat. tvar) = sandžakbegové, správci a vojenští velitelé sandžaku (okresu). Údaj, že „každému rohu“ velí jeden paša s 20 sandžakbegy, nesouhlasí s přehledem na [[211r|fol. 211 r]] (pod každým rohem 5 pašů a 100 sandžakbegů); smysluplný je jen pro každou z pěti částí rohu: paša s 20 sandžakbegy po 1000 koních = 20000 koní, 5 × 20 = 100 sandžakbegů. Text rukopisu ponechán.
+- n: 6
+  text: |-
+    „vnterwasche“ – podpaša (na [[211r|fol. 211 r]] „Subbasse“), patrně tur. subaşı. „agae“ – agové (tur. ağa). „centuriones“ – setníci; „turmorum ductores“ – velitelé jezdeckých oddílů (turma); rukopis má chybně „turmorum“ místo lat. turmarum.
+- n: 7
+  text: |-
+    „versus“ (lat.) – řada; „decurio“ – desátník, velitel deseti jezdců. Přepočet podle hierarchie: 20 sandžakbegů × 2 podpašové × 5 agů = 200 agů na jednu pětinu rohu (20000 koní), tj. 100 koní na agu; srov. přehled na [[211r|fol. 211 r]].

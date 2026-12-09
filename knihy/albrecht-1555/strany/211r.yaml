@@ -1,0 +1,96 @@
+id: 211r
+list: '211'
+strana: recto
+sken: 410
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Nun findet sich das vnter einem ieden horn sein /
+  cs: 'Nyní se ukazuje, že pod každým rohem {horn} jsou:'
+- typ: tabulka
+  de:
+  - - Beliarbeius
+    - einer
+    - ein leutenampt des keysers /
+  - - Basse
+    - '5'
+    - Die die Romer pretores nenten /
+  - - Sanziachi
+    - '100'
+    - die Romer tribunos maiores /
+  - - Subbasse
+    - '200'
+    - Tribuni minores /
+  - - Agae
+    - '1000'
+    - Romer centuriones /
+  - - Decuriones
+    - '10000'
+    - ''
+  cs:
+  - - beglerbeg
+    - jeden
+    - místodržitel císaře[^1]
+  - - pašové
+    - '5'
+    - které Římané nazývali praetores
+  - - sandžakbegové
+    - '100'
+    - u Římanů tribuni maiores (vyšší tribunové)
+  - - podpašové
+    - '200'
+    - tribuni minores (nižší tribunové)
+  - - agové
+    - '1000'
+    - římští centuriones (setníci)
+  - - dekurioni
+    - '10000'
+    - ''
+- typ: odstavec
+  de: |-
+    Sanziachus / wan er nit zu felde leit / ist er wie ein verweser einer pfuntz / der hat der Türck Jn europa 31 / Beliarbecke aber / ist vnter dem Sanziacho / So hat im kriege ein Sanziachus / wie die Romer vor alter gehabt haben / das ampt des grossen tribuni / vnd hat vnter im 1000 pferdt / die fürer vnd heuptleuth sein sye /
+  cs: |-
+    Sandžakbeg, když neleží v poli, je jako správce provincie;[^2] takových má Turek v Evropě 31. Beglerbeg však je pod sandžakbegem.[^3] Ve válce má sandžakbeg úřad velkého tribuna, jaký měli Římané za starých časů, a má pod sebou 1000 koní {pferdt}; jejich vůdci a hejtmany {heuptleuth} jsou oni.[^4]
+- typ: odstavec
+  de: |-
+    Des Türcken phalanx / die ich deutsche gewaltiger hauff / stet in der mitten der andern hauffen / oder heres / oder beder hörner vnd flügel / der hauffen ist nit von vier hauffen noch vierkantich / wie der Macedonier phalanx / sunder zwelffachtig / in zwolff theil getheilet / welchs ich nicht achte / das bey den alten in einer historien schwerlich erfunden wirt werden /
+  cs: |-
+    Turkova falanga, kterou já po německu [nazývám] hlavní houf, stojí uprostřed ostatních houfů {hauffen} neboli vojska neboli obou rohů a křídel {flügel}. Tento houf není [složen] ze čtyř houfů ani není čtverhranný jako falanga Makedonců, nýbrž je dvanáctinásobný, rozdělený na dvanáct částí, a soudím, že něco takového se u starých sotva v které historii najde.
+- typ: odstavec
+  de: |-
+    Hat auch gerings vmb sich herumb wol geharnischte / vnd gerüste leuth in zwolff hauffen getheilet / in der mitten aber die vortreflichsten schützen / einen theil mit handtrorn / den andern theil mit pögen / vnd handtgeschütz / vnd heissen die mit dem handtgeschütz / solachi / Die mit den püchsen / als halbe hacken / vnd handtrorn / heissen Janitzeri /
+  cs: |-
+    Kolem dokola má také dobře obrněné a vyzbrojené muže, rozdělené do dvanácti houfů, uprostřed však nejvýtečnější střelce {schützen}: jednu část s ručnicemi {handtrorn}, druhou část s luky a ruční střelnou zbraní; ti s ruční střelnou zbraní se nazývají solaci. Ti s puškami, jako jsou poloviční hákovnice {halbe hacken} a ručnice, se nazývají janičáři.[^5]
+- typ: odstavec
+  de: |-
+    Vnd ist des Türcken gewaltiger hauff oder phalanx gestalt / vnd geformiret wie ein zigelstein / das ist vberlengt / So hat er vor Jm sten vier hauffen getheilet / vnd hat ein ieder hauff einen fürer / vsirowaschan / wie die Romer einen Consiliarium als ein leutenampt / welcher vier sein /
+  cs: |-
+    Turkův hlavní houf neboli falanga má podobu a tvar jako cihla, to jest je podlouhlý. Před sebou má postaveny čtyři oddělené houfy a každý houf má vůdce, „vsirowaschan“,[^6] jako měli Římané consiliaria, tedy poručíka {leutenampt}; ti jsou čtyři.
+- typ: odstavec
+  de: |-
+    Hernachmals hat er auff einer ieden seitten 2 hauffen / vnd gleich wie vornen / auch im rücken die waschen / vnd 4 leutenampt vnter
+  cs: |-
+    Dále má na každé straně 2 houfy a stejně jako vpředu, tak i v týlu, paše a 4 poručíky pod[^7]
+poznamky:
+- n: 1
+  text: |-
+    Ve sloupci počtu stojí u beglerbega slovo „einer“ (jeden). „leutenampt des keysers“ – zástupce, místodržitel císaře (sultána). Přepočet: 5 pašů × 20 sandžakbegů = 100 ✓; 100 × 2 podpašové = 200 ✓; 200 × 5 agů = 1000 ✓; 1000 agů × 10 dekurionů = 10000 ✓; 10000 dekurionů × 10 jezdců = 100000 jezdců v rohu ✓ (srov. [[210v|fol. 210 v]]). Na jednoho sandžakbega připadá 1000 koní, na agu 100, na dekuriona 10.
+- n: 2
+  text: |-
+    „pfuntz“ – čtení nejisté, patrně zkomolené „Provinz“ (provincie, sandžak).
+- n: 3
+  text: |-
+    Tak rukopis („Beliarbecke aber / ist vn-|ter dem Sanziacho“); věcně je naopak sandžakbeg podřízen beglerbegovi, jak ukazuje i přehled výše. Snad chyba písaře místo „vber“ (nad).
+- n: 4
+  text: |-
+    „die fürer vnd heuptleuth sein sye“ – doslova „vůdci a hejtmani jsou oni“, tj. sandžakbegové velí těmto tisíci koním.
+- n: 5
+  text: |-
+    Solaci (tur. solak) – janičářští lučištníci tělesné stráže sultána; „handtgeschütz“ zde podle souvislosti znamená ruční střelnou zbraň, tj. luk, nikoli palnou zbraň. Janičáři (tur. yeniçeri) – osmanská stálá pěchota.
+- n: 6
+  text: |-
+    „vsirowaschan“ – slovo je rozděleno na konci řádku („vsi-|rowaschan“), čtení „ro“ nejisté; na [[211v|fol. 211 v]] stejné velitele uvádí rukopis jako „vsiri wasche“. Patrně jde o vezíry-paši (tur. vezir paşa). „Consiliarium“ – čtení pravděpodobné.
+- n: 7
+  text: |-
+    Věta končí na konci strany slovem „vnter“ nedokončená; následující strana ([[211v|fol. 211 v]]) začíná novým odstavcem („Jn der mitten aber …“). Část textu zde patrně chybí (písařovo vynechání); překlad ponechává větu neúplnou.

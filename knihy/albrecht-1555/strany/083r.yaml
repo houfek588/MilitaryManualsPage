@@ -1,0 +1,75 @@
+id: 083r
+list: '83'
+strana: recto
+sken: 209
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Volget die fütterung auff alle die pferdt / Wie hernach folget / Erstlich auff ein tag / darnach auff ein gantzen monat vberschlagen etc.
+  cs: |-
+    Následuje píce {fütterung} pro všechny koně, jak dále uvedeno: nejprve propočtená na jeden den, potom na celý měsíc atd.
+- typ: tabulka
+  de:
+  - - '20000'
+    - Reisiger pferdt
+  - - '8000'
+    - |-
+      Wagenpferdt vor der Reisigen wagen / allemal auff 10 Reisige ein wagen / vnd vor izlichem wagen 4 pferdt /
+  - - '8058'
+    - wagenpferdt die vor allem geschütz / kugel vnd puluer wagen ziehen /
+  - - '42'
+    - pferdt die die zeugdiener Reiten /
+  - - '2064'
+    - |-
+      pferdt die vor den gemeinen munition wagen ziehen vnd auch sunst allerley zubehorung zum feldtzug mitfüren /
+  - - '1500'
+    - |-
+      Ledige pferdt mit iren geschirren vor das grosse geschütz in gebiergen vnd bosen wegen vorzuspannen /
+  - - '6000'
+    - Wagenpferdt die vor den wagenburg wagen ziehen /
+  cs:
+  - - '20000'
+    - koní jízdy {Reisiger}
+  - - '8000'
+    - |-
+      vozních koní {Wagenpferdt} do vozů jízdy, vždy jeden vůz na 10 jezdců a do každého vozu 4 koně
+  - - '8058'
+    - |-
+      vozních koní, kteří táhnou všechna děla {geschütz} a vozy s koulemi a prachem {puluer}
+  - - '42'
+    - koní, na nichž jezdí zbrojní služebníci {zeugdiener}
+  - - '2064'
+    - |-
+      koní, kteří táhnou obecné vozy s municí {munition} a vezou s sebou i jiné všelijaké příslušenství k tažení {feldtzug}
+  - - '1500'
+    - |-
+      volných koní s postroji k přípřeži před těžká děla v horách a na špatných cestách
+  - - '6000'
+    - vozních koní, kteří táhnou vozy vozové hradby {wagenburg}
+- typ: odstavec
+  de: Thun in suma alle die pferdt .45664.
+  cs: Činí to úhrnem všech koní 45 664.[^1]
+- typ: odstavec
+  de: |-
+    Auff solche Suma pferdt mus man haben 190 lest haber auff einen tag zu füttern / vnd wirdt gegeben auff ein pferdt ¼ eins scheffels des tags / Vnd thut auff den gantzen monat 5700 lest haber / vnd werden allemal 60 scheffel vor ein last gerechnet / Die seindt nicht muglich auff einen gantzen monat mit zufüren auf ein mal / Den man muste darzu haben 6458 wagen / welche wagen ein vnbilliche suma wurden tragen / Man mag aber auff die wagenburg wagen auff izlichen ein halbe last werffen / der seindt 1500 Thut 750 lest haber / mag man allezeit im vorrath behalten / bis zu der hochsten noth / Weiter zu den obgemelten wagenburg wagen / soll man noch halten 286 wagen / die teglich fütterung zufüren / den sie kunen allemal auff 2 tag vnd 2 nacht fütterung laden / Zu solchen 286 wagen gehören 1144 pferdt / auch 286 wagenknecht / gibt man auff ein izlich pferdt des tags ein ort / auch auff einen izlichen knecht des tags ein ort / thut auff einen tag 357½ gulden / Vnd ist solch fürlon allein gerechnet so man solche fütterung nur ein tagreis weit füren wil / Hat mans aber 3 · 4 · 5 Tagreisen oder mer zufüren / so laufft solichs fürlon alles den tagen nach doppelt auff / wie man wol zuerachten hat etc.
+  cs: |-
+    Na takový počet koní je třeba mít ke krmení na jeden den 190 lastů {lest} ovsa; na koně se dává ¼ korce {scheffels} denně. Na celý měsíc to činí 5700 lastů ovsa, přičemž se vždy počítá 60 korců na jeden last.[^2] Ty není možné vézt s sebou najednou na celý měsíc, neboť by k tomu bylo třeba 6458 vozů a ty by vynesly nepřiměřenou sumu.[^3] Na vozy vozové hradby, kterých je 1500, lze však naložit na každý půl lastu; to činí 750 lastů ovsa, které lze mít stále v zásobě až do nejvyšší nouze. Dále je třeba mít kromě výše uvedených vozů vozové hradby ještě 286 vozů, které budou denně přivážet píci, neboť mohou vždy naložit píci na 2 dny a 2 noci. K těmto 286 vozům patří 1144 koní a také 286 vozových pacholků; na každého koně se dává denně jeden ort {ort} a také na každého pacholka denně jeden ort, což činí na jeden den 357½ zlatého {gulden}.[^4] Toto vozné {fürlon} je ovšem počítáno jen pro případ, že se taková píce veze jen na jeden den cesty.[^5] Má-li se však vézt na 3, 4, 5 dní cesty nebo dále, vzroste celé vozné podle počtu dní dvojnásobně, jak lze dobře usoudit atd.
+poznamky:
+- n: 1
+  text: |-
+    Přepočet: 20 000 + 8000 + 8058 + 42 + 2064 + 1500 + 6000 = 45 664 ✓. Číslice 4 je v rukopisu psána podobně jako „+“ (tak i 2064 a 42). 8000 vozních koní odpovídá 2000 vozům jízdy po 4 koních (20 000 : 10 = 2000).
+- n: 2
+  text: |-
+    Přepočet (1 last = 60 korců): 45 664 × ¼ = 11 416 korců = 190,3 lastu denně ✓; 190 × 30 dní = 5700 lastů za měsíc ✓.
+- n: 3
+  text: |-
+    Počet 6458 vozů (ověřeno ve výřezu) se z uvedených čísel odvodit nedá – na vůz by připadalo necelých 0,9 lastu, kdežto u 286 vozů s píci na 2 dny vychází asi 1,3 lastu na vůz (380 : 286). Dále 1500 × ½ = 750 lastů ✓.
+- n: 4
+  text: |-
+    Ort = čtvrt zlatého. Přepočet: 286 × 4 = 1144 koní ✓; (1144 + 286) ortů = 1430 ortů = 357½ zl. denně ✓.
+- n: 5
+  text: |-
+    „wil“ je v rukopisu psáno s nízkým „l“ s kličkou, podobným „e“ („wie“); čteno „wil“ podle smyslu i podle stejné věty na [[082v|fol. 82 v]].

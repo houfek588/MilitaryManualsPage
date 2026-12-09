@@ -1,0 +1,38 @@
+id: 007v
+list: '7'
+strana: verso
+sken: 60
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Nach erwelung solcher kriegs Reth / mag der oberst nider sitzen vnd alle empter besetzen / als wachmeister / heuptleuth vber wach vnd hut auf tag vnd nacht / viertelmeister / Rotmeister / heuptleuth auf die wehren / vnd alles anders das dan die notturfft erheischt an solchem ort / nach dem aller besten versehen /
+  cs: |-
+    Po zvolení takových válečných radů {kriegs Reth} může plukovník {oberst} zasednout a obsadit všechny úřady: vachmistra {wachmeister}, hejtmany {heuptleuth} nad stráží a hlídkou ve dne i v noci, čtvrtmistry {viertelmeister}, rotmistry {Rotmeister}, hejtmany na obranných stanovištích, a vším ostatním, čeho si na takovém místě žádá potřeba, [hrad] co nejlépe opatřit.
+- typ: nadpis
+  uroven: 2
+  de: Wie man die wach besetzen soll /
+  cs: Jak se má obsazovat stráž
+- typ: odstavec
+  de: |-
+    Die wach soll durch den obersten vnd kriegs Rath verordenth vnd gemacht werden / auf die gantz summa der person oder muster zetel / zu acht / zu siben / zu Sechs / zu funff teilen / oder wo es vonnothen wer / das der viert theil des volcks wachen must / alles nach gelegenheit oder notturfft der ort / die billich verwacht werden sollen / doch so soll die wach auf die halbe nacht gesetzt werden / das ein ietzlicher kan zukomen / vnd den tag darnach etwas ausrichten /
+  cs: |-
+    Stráž {wach} má ustanovit a sestavit plukovník s válečnou radou podle celkového počtu osob neboli podle přehlídkového seznamu {muster zetel}: [lid se rozdělí] na osm, sedm, šest nebo pět dílů, anebo, bude-li toho potřeba, tak, aby strážila čtvrtina lidu – vše podle povahy a potřeby míst, která mají být náležitě střežena. Stráž však má být stanovena na půl noci, aby to každý mohl zvládnout a druhý den ještě něco vykonat.
+- typ: odstavec
+  de: |-
+    Der wach soll niemant gefreihet sein / weder gross noch klein / das mag man mit des obersten Rath vnd wissen thun / Etlicher person so ehaft not vnd vrsach vorhanden weren / so soll man denselben ein wechter zulassen / der im vmb das gelt wacht / derselbig taxt sol gemacht sein / einem wie dem andern / vmb der wach willen soll niemant den andern beschweren / das auch keiner dem andern sein verdinst vorhalten / es soll auch keiner vber den taxt mer geben / auch keiner mer nemen /
+  cs: |-
+    Od stráže nemá být nikdo osvobozen, ani velký, ani malý; to lze učinit jen s radou a vědomím plukovníka. Měly-li by některé osoby oprávněnou nouzi a příčinu[^1], má se jim povolit strážný, který za ně za peníze stráží; sazba za to má být stanovena pro jednoho jako pro druhého. Kvůli stráži nemá nikdo druhého obtěžovat, aby také nikdo druhému nezadržoval jeho výdělek; a nikdo nemá dávat víc, než je sazba, ani víc brát.
+- typ: odstavec
+  de: |-
+    Die wachzetel sollen aus dem musterbuch genomen werden / zu dreien hauffen / die herren vnd edelleuth / sollen haben ein vntermachte / oder zwifache lade / zu iren namen vnd zeteln / Desgleichen sollen landtsknecht sampt dem gewonlichen hoffgesindt / auch ein zwifache lade zu iren namen vnd zeteln haben / Dartzu die Bauren vnd handtwercker auch ein zwifache lade zu iren namen vnd zeteln haben / Vnd welche partey am meisten leuth vermag / der soll man nemen / vnd den andern laden zutragen / bis das sie sich mit den personen in der zal oder summa vergleichen /
+  cs: |-
+    Strážní lístky {wachzetel} se mají vzít z přehlídkové knihy, [rozdělené] do tří skupin. Páni a šlechtici mají mít přepaženou neboli dvojitou truhlici[^2] na svá jména a lístky; rovněž lancknechti {landtsknecht} spolu s obvyklou dvorskou čeledí mají mít dvojitou truhlici na svá jména a lístky; k tomu i sedláci a řemeslníci mají mít dvojitou truhlici na svá jména a lístky. A té straně, která má nejvíce lidí, se mají [lístky] vzít a přenést do ostatních truhlic, dokud se [skupiny] počtem neboli součtem osob nevyrovnají.
+poznamky:
+- n: 1
+  text: |-
+    ehaft not – oprávněná, zákonem uznaná překážka (ehafte Not), např. nemoc.
+- n: 2
+  text: |-
+    vntermachte oder zwifache lade – truhlice rozdělená přepážkou na dvě přihrádky; patrně pro losování stráží (v jedné části lístky čekající, ve druhé již vylosované), rukopis postup blíže nepopisuje.

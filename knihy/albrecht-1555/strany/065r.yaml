@@ -1,0 +1,66 @@
+id: 065r
+list: '65'
+strana: recto
+sken: 175
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    gegeben / auch gesezt werden / darmit sie demselbigen / als vil sich der geburt / volg thun / vnd als vil die musterherren in solcher musterung gut gemachter knecht finden / sollen sie dem pfeningmeister vnd seinem gegenschreiber / die zal irer gut gemachten knecht / vnd derselben geburender soldt mit irer handt verzeichnet / vnd darzu mit irem petschir verpetschafft vbergeben / nach welchen verzeichnussen / als dan der pfeningmeister eins iden fendleinknecht heuptman gelt geben / von einem iden solchen heuptman ein schrifftliche verpetschaffte quittanzen empfahen solle / was er der heuptman von sein vnd seiner knecht geburende bezalung wegen / gelts von im entpfangen hat /
+  cs: |-
+    vydal, aby se jím, pokud se to sluší, řídili. A kolik uznaných[^1] knechtů {knecht} přehlídkoví komisaři {musterherren} při takové přehlídce {musterung} najdou, tolik mají pokladníkovi a jeho protipísaři {gegenschreiber} předat: počet svých uznaných knechtů a žold {soldt}, který jim náleží, zapsaný vlastní rukou a k tomu zapečetěný jejich pečetidlem. Podle těchto soupisů má pak pokladník dát peníze hejtmanovi {heuptman} každého praporce {fendlein} knechtů a od každého takového hejtmana přijmout písemnou zapečetěnou kvitanci na to, co od něho hejtman přijal peněz na náležitou výplatu pro sebe a své knechty.
+- typ: odstavec
+  de: |-
+    Was dan gedachter pfeningmeister dem obersten vber solche knecht verordent / an seiner besoldung gibt / Darumb soll er iedes mal ein geburende verpetschirte quittanz nemen /
+  cs: |-
+    Co pak zmíněný pokladník dá plukovníkovi {obersten} ustanovenému nad těmito knechty na jeho žold {besoldung}, na to si má pokaždé vzít náležitou zapečetěnou kvitanci.
+- typ: nadpis
+  uroven: 2
+  de: Volgen die andern Regiments personen
+  cs: Následují ostatní osoby pluku {Regiments}
+- typ: odstavec
+  de: |-
+    Mer mus man haben zu den 60000 knechten 30 feldwebel / allemal vber 2000 knecht einen feldtwebel / Der einem wirt gegeben 3 Söldt / einen soldt auf ein Jungen / Thut den monat auf einen 16 gulden /
+  cs: |-
+    Dále je třeba mít k 60000 knechtům 30 šikovatelů {feldwebel}, vždy jednoho šikovatele na 2000 knechtů. Každému z nich se dávají 3 žoldy a jeden žold na pachole {Jungen}; to činí na jednoho 16 zlatých {gulden} měsíčně.[^2]
+- typ: odstavec
+  de: Thun die 30 weibel in irer besoldung einen monat lang 480 gulden
+  cs: Třicet šikovatelů činí na svém žoldu za jeden měsíc 480 zlatých.
+- typ: odstavec
+  de: |-
+    Dem Schultheis 4 soldt / Seinem Jungen ein soldt / Thut 20 gulden ein monat /
+  cs: |-
+    Rychtáři {Schultheis} 4 žoldy, jeho pacholeti jeden žold; to činí 20 zlatých měsíčně.
+- typ: odstavec
+  de: Sechs gerichts personen 12 soldt thut 48 gulden /
+  cs: Šesti soudním osobám[^3] 12 žoldů, což činí 48 zlatých.
+- typ: odstavec
+  de: Dem gerichtschreiber 2 soldt / thut 8 gulden /
+  cs: Soudnímu písaři {gerichtschreiber} 2 žoldy, což činí 8 zlatých.
+- typ: odstavec
+  de: Thut dem schulthes mit seinen gerichts personen ein monat 76 gulden /
+  cs: Na rychtáře s jeho soudními osobami to činí měsíčně 76 zlatých.[^4]
+- typ: odstavec
+  de: Dem wachmeister 4 soldt thut 16 gulden /
+  cs: Vachmistrovi {wachmeister} 4 žoldy, což činí 16 zlatých.
+- typ: odstavec
+  de: Quartirmeister 3 soldt thut 12 gulden /
+  cs: Kvartýrmistrovi {Quartirmeister} 3 žoldy, což činí 12 zlatých.
+- typ: odstavec
+  de: Zwen proviantmeister / iczlichem 4 soldt thun 32 gulden /
+  cs: |-
+    Dvěma proviantmistrům {proviantmeister}, každému 4 žoldy, což činí 32 zlatých.
+poznamky:
+- n: 1
+  text: |-
+    gut gemacht – při přehlídce uznaný (přijatý) knecht, na kterého se vyplácí žold.
+- n: 2
+  text: |-
+    Jeden žold (Sold) = 4 zlaté měsíčně. Přepočet: (3 + 1) × 4 = 16 zl. ✓; 60000 : 2000 = 30 šikovatelů ✓; 30 × 16 = 480 zl. ✓.
+- n: 3
+  text: |-
+    gerichts personen – přísedící plukovního soudu, kteří s rychtářem soudí.
+- n: 4
+  text: Přepočet 20 + 48 + 8 = 76 zl. ✓.

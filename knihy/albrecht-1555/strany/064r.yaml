@@ -1,0 +1,47 @@
+id: 064r
+list: '64'
+strana: recto
+sken: 173
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Thun die vbersoldt mit sampt den doppel soldnern vnter einem fendlein des monats 560 gulden / Thun die einfachen knecht / welcher noch angeuar funffthalbhundert vnder dem fendlein sollen sein / 1800 gulden / ein monat / Thut in Suma das gantze fendlein mit sampt den doppel soldnern auff einen monat 2468 gulden /
+  cs: |-
+    Přeplatky {vbersoldt} spolu s dvojžoldnéři {doppel soldnern} u jednoho praporce {fendlein} činí měsíčně 560 zlatých {gulden}. Prostí knechti {knecht}, kterých má být u praporce ještě přibližně[^1] čtyři sta padesát, činí 1800 zlatých za měsíc. Celkem tedy celý praporec i s dvojžoldnéři činí na jeden měsíc 2468 zlatých.[^2]
+- typ: odstavec
+  de: |-
+    Nun habe ich in meinem anschlag 60000 Fußknecht / die geben mir 120 fendlein / Allemal 500 vnter ein fendlein / wie vorgemeldet /
+  cs: |-
+    Ve svém rozpočtu mám 60000 pěšáků {Fußknecht}; ti mi dávají 120 praporců, vždy po 500 na jeden praporec, jak bylo řečeno výše.
+- typ: odstavec
+  de: |-
+    Thuen in Suma die 120 fendlein Auff einen monat in irer besoldung 296160 gulden /
+  cs: |-
+    Celkem činí 120 praporců na jeden měsíc na žoldu {besoldung} 296160 zlatých.[^3]
+- typ: nadpis
+  uroven: 2
+  de: Volgen des gantzen Regiments vbersöldt /
+  cs: Následují přeplatky celého pluku {Regiments}
+- typ: odstavec
+  de: |-
+    Zum ersten 2 muster herren wirt iczlichem auff sein person gegeben souil als einem vnterheuptman 40 gulden / werden einem iczlichen zwen Trabanten gehalten / werden aus den gemeinen knechten genummen / Gibt man iczlichem noch einen soldt zu dem den er vnter dem fendlein hat / thun die 4 vbersoldt 16 gulden /
+  cs: |-
+    Zaprvé dva přehlídkoví komisaři {muster herren}: každému se dává na jeho osobu tolik jako podřízenému hejtmanovi, [totiž] 40 zlatých. Každý z nich má dva drabanty {Trabanten}, kteří se berou z obyčejných knechtů; každému [z nich] se dává ještě jeden žold {soldt} navíc k tomu, který má u praporce. Čtyři přeplatky činí 16 zlatých.
+- typ: odstavec
+  de: Jn werden auch 2 wagen besoldet thut 82½ gulden /
+  cs: Také se jim platí 2 vozy, což činí 82½ zlatého.[^4]
+poznamky:
+- n: 1
+  text: |-
+    angeuar – „ane geväre“, ungefähr, přibližně. Písmeno za „ange-“ nemá v rukopisu obloučkové znaménko u, takže tvarem vypadá jako „n“ („angenar“); čtení „angeuar“ dává smysl a odpovídá zápisu „one alles geuar“ (s nadepsaným znaménkem) na [[063v|fol. 63 v]].
+- n: 2
+  text: |-
+    Přepočet: 450 prostých knechtů × 4 zlaté (jednoduchý žold) = 1800 zl. ✓. Přeplatky praporce na [[063v|fol. 63 v]] (praporečník 16, pachole 4, dva šikovatelé 16, vůdce 8, furýr 8 = 52 zl.) a 50 dvojžoldnéřů (400 zl.) dávají 452 zl.; 560 zl. vyjde jen tehdy, když se k nim připočte i hejtman s jeho lidmi (108 zl., [[063r|fol. 63 r]]). Součet 2468 = 560 + 1800 + 108 pak hejtmana počítá dvakrát; bez dvojího započtení by praporec stál 2360 zl. měsíčně.
+- n: 3
+  text: |-
+    Přepočet 120 × 2468 = 296160 ✓ (správně podle předchozího součtu; viz pozn. 2).
+- n: 4
+  text: |-
+    Tj. 41¼ zlatého na vůz; částku potvrzuje součet na [[064v|fol. 64 v]] (198½ zl.).

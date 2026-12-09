@@ -1,0 +1,44 @@
+id: 052v
+list: '52'
+strana: verso
+sken: 150
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Volget hernach des schantzmeisters prouit
+  cs: Následují požitky šancmistra {schantzmeisters}
+- typ: odstavec
+  de: |-
+    Des Schantzmeisters prouit / voraus gehoren nach eroberung der Schloss oder Stedt / alle schantzwoll / korb / gestreb / ansetz / vnd all ander holtzwerck / das man nit mitfurt / das mag er nach seinem nutz verkauffen / wem er wil / Es seien hurt oder brucken darauff man scheust / ist alles sein /
+  cs: |-
+    Jako požitky náležejí šancmistrovi napřed po dobytí hradů {Schloss} nebo měst všechna šancovní vlna,[^1] koše {korb}, vzpěry, podpěry a všechno ostatní dřevěné dílo, které se neveze s sebou; to smí prodat ke svému užitku, komu chce. Ať jsou to lísy {hurt} nebo můstky, z nichž se střílí, je to všechno jeho.
+- typ: odstavec
+  de: |-
+    Thut suma sumarum alles vnkostens so auf die gantze arclarey / sampt den wagenburgkwagen vnd aller irer zugehorung ein monat lang geth / 193539½ gulden /
+  cs: |-
+    Celkový úhrn všech nákladů, které jdou za jeden měsíc na celé dělostřelectvo {arclarey} spolu s vozy vozové hradby a se vším jejich příslušenstvím, činí 193 539½ zlatých.[^2]
+- typ: odstavec
+  de: |-
+    Summa die gantze arclarey mit aller irer zugehorung / geschutz / kugel vnd pulver wagen / gemeine arclarey wagen / schiffbrucken wagen / der verampten pferdt / Die ledigen pferd / Auch die schantzpauren / Mussen haben raum auff einem rechten geuierten platz / welcher 6 Sel 2 Rutten an einer seitten lang ist / vnd auch so breit etc.
+  cs: |-
+    Suma: celé dělostřelectvo se vším svým příslušenstvím, děly {geschutz}, vozy s koulemi a prachem, obecnými vozy dělostřelectva, vozy s lodními mosty {schiffbrucken}, koňmi osob v úřadech, volnými koňmi a také šancíři {schantzpauren} musí mít místo na řádném čtvercovém prostranství, které je na jedné straně dlouhé 6 provazců {Sel} a 2 pruty {Rutten}[^3] a stejně tak široké atd.
+- typ: odstavec
+  de: |-
+    Suma sumarum des gantzen raums vnd platz zu der arclarey sampt den wagenburgwagen vnd aller irer zugehorung wie obgemeldet / mus 7 Sel vnd 2 Rutten an einer seitten lang vnd auch so breit sein /
+  cs: |-
+    Celkový úhrn veškerého místa a prostranství pro dělostřelectvo spolu s vozy vozové hradby a se vším jejich příslušenstvím, jak bylo uvedeno výše: musí být na jedné straně dlouhé 7 provazců a 2 pruty a stejně tak široké.[^4]
+poznamky:
+- n: 1
+  text: |-
+    schantzwoll – čtení nejisté; buď vlna (vlněné žoky užívané jako kryt v šanci), nebo „schantzwell“ (Schanzwellen, otýpky chrastí, fašiny).
+- n: 2
+  text: |-
+    Přepočet: celkový úhrn dělostřelectva 131 664½ zl. ([[048r|fol. 48 r]]) + žold vozů vozové hradby 61 875 zl. ([[048v|fol. 48 v]]) = 193 539½ zl. – souhlasí. Odhad ostatních nákladů (asi 6000 zl. měsíčně, fol. 48 v) v úhrnu zahrnut není.
+- n: 3
+  text: |-
+    Strana 62 prutů, plocha 3844 čtverečních prutů. Z dílčích ploch se tento údaj sestavit nedá: čtverce jednotlivých druhů děl s jejich vozy (fol. 18 v – 28 r) dávají dohromady 2933 čtverečních prutů a prostranství osob, vozů a koní ([[048r|fol. 48 r]], 39 prutů) 1521 čtverečních prutů, celkem 4454 čtverečních prutů, tj. strana asi 66,7 prutu (6 provazců 7 prutů). Autor zřejmě plochy jen odhadl.
+- n: 4
+  text: |-
+    Kontrola (1 provazec = 10 prutů): dělostřelectvo 6 provazců 2 pruty = 62 prutů (3844 čtverečních prutů) a vozová hradba 4 provazce = 40 prutů ([[048v|fol. 48 v]], 1600 čtverečních prutů) dávají 5444 čtverečních prutů, tj. čtverec o straně asi 73,8 prutu (7 provazců 4 pruty). Rukopis uvádí 7 provazců 2 pruty = 72 prutů (5184 čtverečních prutů), tedy asi o 260 čtverečních prutů (5 %) méně; strana je zaokrouhlena dolů.

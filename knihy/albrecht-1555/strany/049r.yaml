@@ -1,0 +1,53 @@
+id: 049r
+list: '49'
+strana: recto
+sken: 143
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Nun volget hernach wie man das geschutz sampt aller munition in ordnung wesentlich furen soll /
+  cs: |-
+    Nyní následuje, jak se mají děla {geschutz} spolu s veškerou municí {munition} vézt v náležitém pořádku
+- typ: odstavec
+  de: |-
+    Zum ersten soll im vorziehen bey dem Renfanen oder lauffenden hauffen ein wagen mit holzaxen gefurt werden /
+  cs: |-
+    Nejprve se má při postupu vpředu u předvojové korouhve {Renfanen} neboli běžícího houfu {lauffenden hauffen} vézt jeden vůz se sekerami na dřevo.
+- typ: odstavec
+  de: Zwen wagen mit spaten vnd schauffeln /
+  cs: Dva vozy s rýči a lopatami.
+- typ: odstavec
+  de: |-
+    Ein wagen mit hauen / darbey sollen sein die helffte der schantzpauren / die da strassen steg vnd weg bessern vnd machen / damit das grosse geschutz one verhindernus folgen mug /
+  cs: |-
+    Jeden vůz s motykami; při něm má být polovina šancířů {schantzpauren}, kteří opravují a zřizují silnice, lávky a cesty, aby mohla velká děla následovat bez překážek.
+- typ: odstavec
+  de: Darnach die Bruckwagen /
+  cs: Potom mostní vozy {Bruckwagen}.
+- typ: odstavec
+  de: |-
+    Auch einen wagen mit zimmerholtzern / das man vber fliesser vnd greben brucken werffen mag /
+  cs: |-
+    Také jeden vůz s trámy, aby bylo možno přes řeky a příkopy hodit mosty.
+- typ: odstavec
+  de: |-
+    Darnach drey zeugwagen die da furen pulver / zunt pulver / kugel / zintstrick / raumer zu allerley feldtgeschutz / bey denen mussen zwen zeugdiener sein / die andern drey wagen mussen im nachzug sein / sampt iren zeug dienern /
+  cs: |-
+    Potom tři zbrojní vozy {zeugwagen}, které vezou prach {pulver}, zápalný prach, koule {kugel}, doutnák {zintstrick} a čistidla[^1] ke všem druhům polních děl {feldtgeschutz}; u nich musejí být dva zbrojní služebníci {zeugdiener}. Ostatní tři vozy musejí být v zadním voji {nachzug} spolu se svými zbrojními služebníky.
+- typ: odstavec
+  de: |-
+    Darnach soll das feldtgeschutz die helffte im vorzug die ander helffte im nachzug / sampt irer zugehorung / vertheilet werden /
+  cs: |-
+    Potom se mají polní děla i s jejich příslušenstvím rozdělit: polovina do předvoje {vorzug}, druhá polovina do zadního voje.
+- typ: odstavec
+  de: |-
+    So das feldt geschutz nun verordnet ist / die helffte in vorzug / die ander helffte in nachzug / Sollen zum ersten die helffte von den falkoneten gefurt werden / darnach die helffte von den kleinen martiren / darnach die helffte von den kleinen feurbuchsen / darnach die helffte von den halben schlangen / darnach die helffte von den halben Cartaunen / die helffte von den halben martiren / Die helffte von den feldtschlangen / Solch geschutz gehort alles in vorzug / Die ander helffte gehort alles hinhinder in den nachzug / vnd bey den gewaltigen hauffen / vnd daselbst wol zusehen das nichts dahinden bleib /
+  cs: |-
+    Když jsou tedy polní děla takto rozvržena, polovina do předvoje a druhá polovina do zadního voje, má se vézt nejprve polovina falkonetů {falkoneten}, potom polovina malých moždířů {martiren}, potom polovina malých ohnivých moždířů {feurbuchsen}, potom polovina polovičních kulverin, potom polovina polovičních kartoun, polovina polovičních moždířů a polovina kulverin {feldtschlangen}. Všechna tato děla patří do předvoje. Druhá polovina patří celá dozadu do zadního voje a k hlavnímu houfu {gewaltigen hauffen}, a tam se má dobře dohlédnout, aby nic nezůstalo pozadu.
+poznamky:
+- n: 1
+  text: |-
+    raumer (Räumer) – nástroje k čištění hlavně nebo zápalného otvoru (vytěráky, škrabky, jehly).

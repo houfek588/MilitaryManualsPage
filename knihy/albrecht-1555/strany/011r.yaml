@@ -1,0 +1,59 @@
+id: 011r
+list: '11'
+strana: recto
+sken: 67
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Wie man mit ehren abziehen soll / das der kriegsherr seine kriegsleuth der ehren nit schelten mag /
+  cs: |-
+    Jak se má odtáhnout se ctí, aby válečný pán nemohl své válečníky hanět na cti
+- typ: odstavec
+  de: |-
+    So es die obgemelten vrsach het / vnd die zeit der Rettung / darauf der kriegsherr vertröst / verruckt wer / vnd keiner hoffnung mer zugewarten / So mugen als dan die kriegsleuth wol ein gesprech halten / wie hernach volgt /
+  cs: |-
+    Pokud by k tomu byly výše uvedené příčiny a uplynula by doba pomoci, kterou válečný pán {kriegsherr} slíbil, a nebylo by už na co doufat, mohou pak válečníci {kriegsleuth} dobře vyjednávat[^1], jak následuje:
+- typ: odstavec
+  de: |-
+    Das die kriegsleuth der besatzung / vnd andere bey inen / mit sampt irer wehr vnd harnisch / vnd anders des iren / so sie mit dem Eydt fur ir eigen gut behalten mugen / frey vnbeleidiget passiren / darzu dem kriegsherren / alle seine farende habe / volgen lassen / mit sampt dem geschutz vnd aller zugehörung /
+  cs: |-
+    Aby válečníci posádky {besatzung} a ostatní, kdo jsou s nimi, mohli svobodně a bez úhony odejít se svými zbraněmi a zbrojí {harnisch} a s jiným svým majetkem, který mohou přísahou {Eydt} doložit jako svůj vlastní; a k tomu aby válečnému pánovi vydali všechnu jeho movitou věc[^2] i s děly {geschutz} a se vším příslušenstvím.
+- typ: odstavec
+  de: |-
+    Das die Ienigen / so ir hab vnd guter / treulich zum schloss geflöhnet haben / dieselbige hab vnd guter auch vngeschwecht / zu iren handen widerumb nemen mögen / vnd sich die feindt benugen lassen / am stein vnd viscalischen gutern / was derselben herschafft zugehörig ist /
+  cs: |-
+    Aby ti, kdo v důvěře uschovali svůj majetek a statky na hradě {schloss}, mohli tentýž majetek a statky také nezmenšené opět převzít do svých rukou a aby se nepřátelé spokojili s kamenem[^3] a s komorními statky[^4], které náležejí k tomuto panství.
+- typ: odstavec
+  de: |-
+    Wollen aber die feindt / gemelt schloss vnd kriegsleuth / der gestalt wie oblaut / nit aufnemen / so mag noch ein anders versucht werden / Die weil vnder zweien bösen das ein zuerwelen ist /
+  cs: |-
+    Nechtějí-li však nepřátelé přijmout zmíněný hrad a válečníky v takové podobě, jak je řečeno výše, lze zkusit ještě něco jiného, protože ze dvou zel je třeba zvolit jedno.
+- typ: odstavec
+  de: |-
+    Ob die feindt vermeinten den kriegsherren / oder heuptman / oder ander sunderliche personen / zuuberantworten auff gnade vnd vngnade / vnd die andern ziehen zulassen / mit iren hab vnd gutern / das sollen sie in keinen weg nit annemen / ehe leib vnd gut bey dem herren vnd hauss lassen / Es ist vil besser mit ehren (als biderleuth) gestorben / dan ohne ehr (als pöswicht) gelebt /
+  cs: |-
+    Kdyby nepřátelé chtěli, aby jim byl vydán válečný pán nebo hejtman {heuptman} či jiné zvláštní osoby na milost a nemilost a ostatní aby odešli se svým majetkem a statky, to [válečníci] nemají v žádném případě přijmout; spíše ať nechají život i statky u pána a domu. Je mnohem lepší zemřít se ctí (jako poctiví lidé) než bez cti (jako lotři) žít.
+- typ: odstavec
+  de: |-
+    Es begebe sich dan das solchs geschech mit gutem gunst / vnd willen des herren / zu schirm vnd rettung im selbs / vnd andern irer leib vnd leben zuuerbesserung / in ander weg der sach zu gut / das er sich selbs bewilliget / zu Ritterlicher gefengknus / als dan gehet es hin /
+  cs: |-
+    Leda by se stalo, že by se to dělo s dobrou přízní a vůlí pána – k ochraně a záchraně jeho samého a k zlepšení údělu ostatních na těle i životě, nebo jinak ve prospěch věci – tak, že by sám svolil k rytířskému zajetí[^5]; pak to lze připustit.
+poznamky:
+- n: 1
+  text: |-
+    ein gesprech halten – vést rozhovor s nepřítelem, tj. jednat o podmínkách vydání (kapitulace).
+- n: 2
+  text: |-
+    farende habe – movitý majetek (fahrende Habe), na rozdíl od nemovitostí.
+- n: 3
+  text: |-
+    am stein – „kamenem“, tj. samotnou stavbou hradu, pevností bez movitého majetku obyvatel.
+- n: 4
+  text: |-
+    viscalische guter – fiskální, komorní statky, majetek vrchnosti (panovníka) náležející k panství, na rozdíl od soukromého majetku uprchlíků.
+- n: 5
+  text: |-
+    Ritterliche gefengknus – čestné (rytířské) zajetí na slovo, zpravidla s propuštěním za výkupné, na rozdíl od vydání „na milost a nemilost“.

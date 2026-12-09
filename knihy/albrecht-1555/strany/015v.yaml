@@ -1,0 +1,47 @@
+id: 015v
+list: '15'
+strana: verso
+sken: 76
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Es haben gewonlich die gewaltigen herren / Als keyser / Konig / oder vil fursten so sich zusamen verbunden haben / desgleichen vil stendt oder stedt sich zusamen verbunden haben / die ziehen nit zu feldt / sie haben den in iren veldtzugen / Sechzig / sibenzigk oder bis in die hundert tausent kriegsleuth zu feldt / Die mussen haben volgende drey Regiment /
+  cs: |-
+    Mocní páni, jako císař, král nebo mnoho knížat, kteří se spolu spojili, a rovněž mnoho stavů nebo měst, které se spolu spojily, obvykle netáhnou do pole, leda by na svých taženích {veldtzugen} měli v poli šedesát, sedmdesát nebo až sto tisíc válečníků {kriegsleuth}. Ti musejí mít následující tři zřízení[^1]:
+- typ: odstavec
+  de: |-
+    Nemlich / die fursten / herren / vnd Ritterschafft / sampt allem Reisigen kriegsvolck / haben ir eigen Regiment /
+  cs: |-
+    Totiž knížata, páni a rytířstvo {Ritterschafft} spolu s veškerým jízdním válečným lidem {Reisigen kriegsvolck} mají své vlastní zřízení.
+- typ: odstavec
+  de: |-
+    Der oberst veldtzeugmeister / sampt aller arclarey / hat sein eigen Regiment /
+  cs: |-
+    Nejvyšší polní zbrojmistr {oberst veldtzeugmeister} spolu s veškerým dělostřelectvem {arclarey} má své vlastní zřízení.
+- typ: odstavec
+  de: Aller fussknecht oberster hat sein eigen Regiment /
+  cs: Plukovník všech pěšáků {fussknecht oberster} má své vlastní zřízení.
+- typ: odstavec
+  de: |-
+    Die ietztgemelten drey Regiment / haben ein obersten Veldtheuptman / der ist oberster vber das ganz Veldtleger / wo der recht principal oder kriegsherr eigner person selbst nit entgegen ist /
+  cs: |-
+    Tato právě zmíněná tři zřízení mají nejvyššího polního hejtmana {obersten Veldtheuptman}; ten je nejvyšším nad celým polním ležením {Veldtleger}, pokud tam není osobně přítomen sám pravý principál neboli válečný pán {kriegsherr}.
+- typ: odstavec
+  de: |-
+    Wo aber der kriegsherr selbst im veldt / So soll der oberst des kriegsherren leutenampt sein / darmit im in seinem ampt kein verkleinung geschech /
+  cs: |-
+    Je-li však válečný pán sám v poli, má být [nejvyšší polní hejtman] poručíkem {leutenampt} válečného pána, aby se mu v jeho úřadu nestala žádná újma.
+- typ: odstavec
+  de: |-
+    Es haben gewonlich alle Reisigen iren obersten / der wirdt genent ein Veldt marschalch / an dem ist nit wenig gelegen / er hat ein treffentlich ampt / auch sein eigen profosen den nent man der Ritterschafft profoss / Er hat auch vnter im aller Reisigen heuptleuth / welche heuptleuth / vnder im dem Veldtmarschalch / einer souil Reitter / der ander souil / der drit ein geschwader / der vierdt zwey geschwader der reutter / dieselben vnder heuptleuth / suchen vnd finden alwegen beuelich vnd bescheidt bey dem marschalch / zuthun vnd zulassen / dan er ist erblich einer der vordersten kriegs Reth / was aber derselben Reisiger Regiment sey in allen sachen / las ich hirin beruhen / Den Stat der arclarey / wird ich in die hendt nemen /
+  cs: |-
+    Všichni jezdci {Reisigen} mají obvykle svého velitele, jemuž se říká polní maršálek {Veldt marschalch}; na něm nemálo záleží, má významný úřad a také svého vlastního profousa {profosen}, jemuž se říká profous rytířstva. Pod sebou má také hejtmany {heuptleuth} veškeré jízdy; z těchto hejtmanů pod polním maršálkem má jeden tolik jezdců {Reitter}, druhý tolik, třetí jednu švadronu {geschwader}, čtvrtý dvě švadrony jezdců. Tito podřízení hejtmani hledají a nalézají vždy u maršálka rozkaz a pokyn, co činit a čeho se zdržet, neboť on je dědičně[^2] jedním z předních válečných radů {kriegs Reth}. Jaké je však zřízení této jízdy ve všech věcech, to zde nechávám stranou; vezmu do rukou stav {Stat} dělostřelectva.
+poznamky:
+- n: 1
+  text: |-
+    Regiment – zde samostatná velitelská a správní složka vojska (jízda, dělostřelectvo, pěchota) s vlastním velitelem, úřady a soudem, nikoli pluk jako útvar.
+- n: 2
+  text: |-
+    erblich – čtení pravděpodobné; maršálský úřad býval v německých zemích dědičný (dědičný maršálek, Erbmarschall). Možné je i čtení „ordenlich“ (řádně).

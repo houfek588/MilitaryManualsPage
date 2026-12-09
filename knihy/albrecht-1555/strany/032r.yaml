@@ -1,0 +1,142 @@
+id: 032r
+list: '32'
+strana: recto
+sken: 109
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - - Gantz Suma der stuck
+    - Stuck nebeneinander
+    - Stuck hindereinander
+    - Lenge des platz an einer seitten
+    - ''
+  - - ''
+    - ''
+    - ''
+    - Sel
+    - Rutten
+  - - '3'
+    - '3'
+    - '1'
+    - ''
+    - '3'
+  - - '12'
+    - '6'
+    - '2'
+    - ''
+    - '6'
+  - - '27'
+    - '9'
+    - '3'
+    - ''
+    - '9'
+  - - '48'
+    - '12'
+    - '4'
+    - '1'
+    - '2'
+  - - '75'
+    - '15'
+    - '5'
+    - '1'
+    - '5'
+  - - '108'
+    - '18'
+    - '6'
+    - '1'
+    - '8'
+  - - '147'
+    - '21'
+    - '7'
+    - '2'
+    - '1'
+  - - '192'
+    - '24'
+    - '8'
+    - '2'
+    - '4'
+  - - '243'
+    - '27'
+    - '9'
+    - '2'
+    - '7'
+  - - '300'
+    - '30'
+    - '10'
+    - '3'
+    - ''
+  cs:
+  - - Celkový součet děl
+    - Děl vedle sebe
+    - Děl za sebou
+    - Délka prostranství na jedné straně[^1]
+    - ''
+  - - ''
+    - ''
+    - ''
+    - provazce
+    - pruty
+  - - '3'
+    - '3'
+    - '1'
+    - ''
+    - '3'
+  - - '12'
+    - '6'
+    - '2'
+    - ''
+    - '6'
+  - - '27'
+    - '9'
+    - '3'
+    - ''
+    - '9'
+  - - '48'
+    - '12'
+    - '4'
+    - '1'
+    - '2'
+  - - '75'
+    - '15'
+    - '5'
+    - '1'
+    - '5'
+  - - '108'
+    - '18'
+    - '6'
+    - '1'
+    - '8'
+  - - '147'
+    - '21'
+    - '7'
+    - '2'
+    - '1'
+  - - '192'
+    - '24'
+    - '8'
+    - '2'
+    - '4'
+  - - '243'
+    - '27'
+    - '9'
+    - '2'
+    - '7'
+  - - '300'
+    - '30'
+    - '10'
+    - '3'
+    - ''
+- typ: odstavec
+  de: |-
+    Ich wil noch ein erklerung geben vff meinen vberschlag / damit obgemelte tafel deste bas mag verstanden werden / Ich hab in meinem vberschlag 8 scharffe metzen / 8 basilischken / 8 Nachtigal / 8 Singerin / 10 Cartaunen / 4 Grosse feurbuchsen / 8 grosse mörser oder böller / 12 Notschlangen / welche thun in einer Suma 66 stuck / welche stuck alle gleichen grossen raum mugen haben wie vorgemelt / eins 3 Rutten in die lenge vnd ein Rut in die breit / mit solcher Suma gehe ich in meine Tafel / vnd in die Columen / daruber geschriben stet / Suma der stuck / vnd such meine Suma / welche ich nicht finde / so nim ich die nechst darunter welche 75 ist / da sihe ich in denselbigen zwerchlinien gegen der rechten handt / In der andern Columen wieuil stuck neben einander / in der dritten wieuil hindereinander / In der vierten vnd funfften wie gros der platz an einer seitten sein soll / vnd wie gros er ins geuierte ist / wie obgemelt / vnd bleibt mir zu 9 stucken / platz vbrig / welcher mir auch wol nutz wirt bey denselbigen stucken etc.
+  cs: |-
+    Chci ještě podat výklad ke svému rozpočtu, aby se uvedené tabulce tím lépe porozumělo. Mám ve svém rozpočtu 8 šarfmecí {scharffe metzen}, 8 bazilišků {basilischken}, 8 slavíků {Nachtigal}, 8 zpěvaček {Singerin}, 10 kartoun {Cartaunen}, 4 velké ohnivé moždíře {feurbuchsen}, 8 velkých moždířů {mörser} neboli bölerů a 12 těžkých kulverin {Notschlangen}, což činí v součtu 66 děl {stuck}.[^2] Všechna tato děla mohou mít stejně velké místo, jak bylo řečeno, každé 3 pruty {Rutten} na délku a jeden prut na šířku. S tímto součtem jdu do své tabulky, do sloupce, nad nímž stojí napsáno „Suma der stuck“, a hledám svůj součet. Ten nenajdu, vezmu tedy nejbližší pod ním, což je 75. Pak se podívám na týchž příčných čarách směrem vpravo: ve druhém sloupci, kolik děl [stojí] vedle sebe, ve třetím, kolik za sebou, ve čtvrtém a pátém, jak velké má být prostranství na jedné straně a jak velké je ve čtverci, jak bylo řečeno. A zbude mi místo pro 9 děl, které se mi u týchž děl také dobře hodí atd.
+poznamky:
+- n: 1
+  text: |-
+    Tabulka pro 8 nejtěžších druhů děl (každé dělo 3 pruty na délku, 1 prut na šířku). Ověření: v každém řádku je děl vedle sebe třikrát víc než řad za sebou (3k vedle sebe, k za sebou), součet = 3k × k = 3k²; strana čtverce = 3k prutů (k řad × 3 pruty = 3k děl × 1 prut); 1 provazec = 10 prutů. Všech deset řádků (3, 12, 27, 48, 75, 108, 147, 192, 243, 300; strany 3, 6, 9, 12, 15, 18, 21, 24, 27, 30 prutů) souhlasí.
+- n: 2
+  text: |-
+    Ověření: 8 + 8 + 8 + 8 + 10 + 4 + 8 + 12 = 66; nejbližší vyšší řádek tabulky je 75 (15 děl vedle sebe, 5 za sebou, strana 1 provazec 5 prutů = 15 prutů); 75 − 66 = 9 volných míst – souhlasí s textem.

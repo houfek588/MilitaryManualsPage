@@ -1,0 +1,51 @@
+id: 012r
+list: '12'
+strana: recto
+sken: 69
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    nit geschetzt werden / also auch / So er drey hundert gulden wert vermag / soll derselbig vber hundert gulden nicht geschetzt werden / darzu ist das Ienig auch verloren das man bey im gefunden hat /
+  cs: |-
+    odhadnut; a stejně tak, má-li jmění v hodnotě tří set zlatých {gulden}, nemá být týž odhadnut nad sto zlatých. Kromě toho propadá i to, co se u něho našlo.
+- typ: odstavec
+  de: |-
+    Es begibt sich offt in kriegsleufften / das einer so vier tausent gulden vermag / an seinen gutern ein tausent nit zuwegen bringen mag / vnd solt er gleich darumb sterben / oder ander gross noth leiden /
+  cs: |-
+    Za válečných časů se často stává, že ten, kdo má jmění čtyři tisíce zlatých, nedokáže ze svých statků sehnat ani tisíc, i kdyby kvůli tomu měl zemřít nebo trpět jinou velkou nouzi.
+- typ: odstavec
+  de: |-
+    Darumb sol ein ieder kriegsherr / oder anderer / wol bedacht sein / sich mit gutem Rath fursehen ehe er ein krieg oder veldtzug vornimpt / vnd ob im gleich seines erachtens vnrecht vnd vbel beschehen wer / so soll er seinen widerwertigen dannocht aus dem weg treten / vnd entweichen / bis zu der zeit seines widergeltens / vnd sonderlich in sachen darob weder ehr noch nutz zuerlangen ist /
+  cs: |-
+    Proto má každý válečný pán {kriegsherr} či kdokoli jiný dobře uvážit a opatřit se dobrou radou dříve, než podnikne válku nebo tažení {veldtzug}. A i kdyby se mu podle jeho mínění stalo bezpráví a zlo, má se svému protivníkovi přesto vyhnout a ustoupit z cesty až do doby, kdy mu bude moci odplatit, a zvláště ve věcech, v nichž nelze dosáhnout ani cti, ani užitku.
+- typ: odstavec
+  de: |-
+    Nun ist noch ein ander weg bey den genottigten der besatzung / so die thäding von den feynden nit anzunemen ist / dermassen wie vor oben gehort / so mag man dan das gluck ferner versuchen / dermassen wie hernach volget /
+  cs: |-
+    Nyní je ještě jiná cesta pro posádku {besatzung} v tísni: nelze-li od nepřátel přijmout smluvní podmínky[^1] tak, jak bylo slyšet výše, může se pak dále zkusit štěstí takto, jak následuje.
+- typ: odstavec
+  de: |-
+    Wan man mit ehren vnd nutz abziehen wil / so sollen die besten guter / als Silber / Golt / gelt / vnd ander kleinoter was kostlich ist / souil muglich zutreiben vnd tragen (doch das es an der wehre / oder hinkomen / nit zuuerhinderung reich) Es sey von der herren oder den geflochneten gutern / alles dem kriegsherrn zugestelt werden / bey verlierung der ehren /
+  cs: |-
+    Chce-li se odtáhnout se ctí a s užitkem, mají se nejlepší statky, jako stříbro, zlato, peníze a jiné klenoty a cokoli drahocenného, pokud možno odvézt a odnést (ovšem tak, aby to nebylo na překážku obraně nebo úniku). Ať jde o statky pánů, nebo o statky uschované [uprchlíky], všechno se má pod ztrátou cti odevzdat válečnému pánovi.
+- typ: odstavec
+  de: |-
+    Wer es aber sach das man damit hinweck kam / vnd fundt sich augenscheinlich / das einer etwas abgetragen het / Soll in ein ieder vnd meniglich fur ein schelmen schelten / vnd halten / auch zu erlichen geschefften vnd sachen nimer mer brauchen / auch kein gleith im ganzen reich / als ein meineidiger dieb an seinem herrn gerechtfertiget werden /
+  cs: |-
+    Kdyby se však stalo, že se s tím dostanou pryč a zjevně by se ukázalo, že si někdo něco odnesl [pro sebe], má ho každý a všichni hanět a mít za lotra[^2] a nikdy více ho nepoužívat k čestným úkolům a věcem; nemá mít ani glejt {gleith} v celé říši a má být popraven[^3] jako křivopřísežný zloděj na svém pánovi.
+- typ: odstavec
+  de: |-
+    Man soll auch alle buchsen laden / wen man sie abscheust das sie zerspringen / vnd keine ganz bleib /
+  cs: |-
+    Také se mají všechna děla {buchsen} nabít tak, aby se při výstřelu roztrhla a žádné nezůstalo celé.
+poznamky:
+- n: 1
+  text: |-
+    thäding (Teiding) – smluvní ujednání, podmínky vyjednané s nepřítelem (kapitulace).
+- n: 2
+  text: 'schelm – nadávka: lotr, padouch, bezectný člověk.'
+- n: 3
+  text: gerechtfertiget – „spravedlivě odsouzen“, v dobovém úzu popraven.
