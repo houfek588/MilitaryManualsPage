@@ -66,7 +66,7 @@ bloky:
   - - Summa Wagen.
     - 1½
   cs:
-  - - každého koně na každý den, počítáno po 6 bacenech {batzen}
+  - - každého koně {pferd} na každý den, počítáno po 6 bacenech {batzen}
     - 102 zl.
   - - Jeden vůz
     - 17 zl.
@@ -74,7 +74,7 @@ bloky:
     - ''
   - - Conradt Brede
     - ''
-  - - 'Dále: vytáhl 18. května z Reuern s 11 koňmi a měl do Landavy 50 mil; do 5. června to činí 18 dní jízdy a stání, na každého koně na každý den po 6 bacenech'
+  - - 'Dále vytáhl 18. května z Reuern s 11 koňmi a měl do Landavy 50 mil {meiln}; do 5. června to činí 18 dní jízdy a stání, na každého koně na každý den po 6 bacenech'
     - 79 zl. 3 bac.
   - - Jeden vůz
     - 14 zl. 6 bac.
@@ -82,21 +82,21 @@ bloky:
     - ''
   - - Raue von Thers
     - ''
-  - - 'Dále: vytáhl 19. května a měl na přehlídkové místo {Musterplatz} 46 mil; to činí 17 dní, na každého koně každý den 6 bacenů, a to za 11 koní'
+  - - 'Dále vytáhl 19. května a měl na přehlídkové místo {Musterplatz} 46 mil; to činí 17 dní, na každého koně každý den 6 bacenů, a to za 11 koní'
     - 74 zl. 12 bac.
-  - - Podíl na voze, na 1 noc 12 bacenů; to činí
+  - - Podíl na voze, na 1 noc 12 bacenů; to činí[^2]
     - 12 zl. 7 bac.
   - - Úhrnem 87 zl. 4 bac.
     - ''
   - - 'úhrnem: peníze'
     - 299 zl. 13 bac.
-  - - 'úhrnem: koně[^2]'
+  - - 'úhrnem: koně[^3]'
     - '73'
   - - 'úhrnem: vozy'
     - 2½
   - - Eckhart vom Rein
     - ''
-  - - 'Dále: vytáhl 19. května; do 5. června to činí 17 dní jízdy a stání, na každého koně každý den 6 bacenů, a to za 11 koní'
+  - - 'Dále vytáhl 19. května; do 5. června to činí 17 dní jízdy a stání, na každého koně každý den 6 bacenů, a to za 11 koní'
     - 74 zl. 12 bac.
   - - Podíl na voze, na 1 noc 12 bacenů; to činí
     - 12 zl. 7 bac.
@@ -104,19 +104,19 @@ bloky:
     - ''
   - - Johan von Lauter a Heinrich von Gilse
     - ''
-  - - 'Dále: vytáhli 18. května a měli na přehlídkové místo 50 mil; to činí za 11 koní'
+  - - 'Dále vytáhli 18. května a měli na přehlídkové místo 50 mil; to činí za 11 koní'
     - 79 zl. 3 bac.
   - - Podíl na voze po 12 bacenech na 1 noc; to činí
     - 13 zl. 3 bac.
-  - - Úhrnem 82 zl. 6 bac.[^3]
+  - - Úhrnem 82 zl. 6 bac.[^4]
     - ''
   - - Thobias von Bidenfeldt
     - ''
-  - - 'Dále: vytáhl 19. května a měl na přehlídkové místo 46 mil; to činí 17 dní, na každého koně každý den 6 bacenů, a to za 5 koní'
+  - - 'Dále vytáhl 19. května a měl na přehlídkové místo 46 mil; to činí 17 dní, na každého koně každý den 6 bacenů, a to za 5 koní'
     - 34 zl.
   - - Gunterman Winter
     - ''
-  - - 'Dále: vytáhl 19. května a měl na přehlídkové místo 46 mil; to činí 17 dní, na každého koně každý den 6 bacenů, a to za 7 koní'
+  - - 'Dále vytáhl 19. května a měl na přehlídkové místo 46 mil; to činí 17 dní, na každého koně každý den 6 bacenů, a to za 7 koní'
     - 47 zl. 9 bac.
   - - 'úhrnem: peníze'
     - 261 zl. 4 bac.
@@ -131,7 +131,10 @@ poznamky:
     Tisková chyba za 119 zl. (102 + 17); s touto částkou počítá i úhrn 299 zl. 13 bac. níže. Sama položka za vůz (17 zl.) je vyšší, než by dávalo 17 nocí po 12 bacenech (13 zl. 9 bac.).
 - n: 2
   text: |-
-    Přesmyčka číslic: oddíl má 15 + 11 + 11 = 37 koní (srov. přehlídkový rejstřík na [[6-020v|s. 6-020v]]).
+    Podíl na společném voze se počítá podle počtu koní: plná sazba vozu (12 bacenů na noc) připadá na 12 koní, tj. 1 bacen na koně a noc. Zde 11 koní × 17 nocí = 187 bac. = 12 zl. 7 bac.
 - n: 3
+  text: |-
+    Přesmyčka číslic: oddíl má 15 + 11 + 11 = 37 koní (srov. přehlídkový rejstřík na [[6-020v|s. 6-020v]]).
+- n: 4
   text: |-
     Tisková chyba za 92 zl. 6 bac. (79 zl. 3 bac. + 13 zl. 3 bac.); s touto částkou počítá i úhrn 261 zl. 4 bac.

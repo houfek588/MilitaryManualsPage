@@ -33,7 +33,7 @@ hesla:
 - id: achtel
   cs: achtel
   kategorie: miry
-  pozn: Dutá obilná míra (u Solmse vážící přibližně 163 liber žita a dělená na 8 měřic).
+  pozn: Dutá obilná míra; u Solmse achtel žita váží přibližně 163 liber a dělí se na 8 měřic (037r), achtel (korec) ovsa 144 liber a 12 měřic (041v).
 - id: admiral
   cs: admirál
   kategorie: velitele
@@ -128,6 +128,11 @@ hesla:
   kategorie: mista
   hledat: [\bArzenál\w*]
   pozn: Benátská státní loděnice a zbrojnice.
+- id: arzenik
+  cs: arzenik
+  kategorie: delostrelectvo
+  hledat: ['\barzenik\w*']
+  pozn: Arsenicum – arzenik (oxid arsenitý), přísada do trhacích a zápalných směsí (Solms, 3. kniha).
 - id: aspid
   cs: aspid
   kategorie: delostrelectvo
@@ -157,6 +162,11 @@ hesla:
   kategorie: osoby
   hledat: [aureli]
   pozn: Římský císař (vládl 270–275); tisk ho nazývá „Aurelius“.
+- id: auripigment
+  cs: auripigment
+  kategorie: delostrelectvo
+  hledat: ['\bauripigment\w*']
+  pozn: Auripigmentum (Opriment) – žlutý sulfid arsenitý, přísada do trhacího prachu (Solms, 3. kniha).
 - id: babylon
   cs: Babylón
   kategorie: mista
@@ -177,6 +187,11 @@ hesla:
   kategorie: zbrane
   hledat: [\balist\w*]
   pozn: Antický vrhací stroj; Tartaglia počítá podle Vitruvia jeho rozměry.
+- id: banda
+  cs: banda (ordonanční rota)
+  kategorie: jednotky
+  hledat: ['\bband(a|y|u|ou|ách|ami)\b']
+  pozn: Bende – ordonanční rota těžké jízdy (franc. bande d’ordonnance) nizozemských a burgundských pánů v císařských službách (Solms, 7. kniha).
 - id: bandalir
   cs: bandalír
   kategorie: zbrane
@@ -274,7 +289,7 @@ hesla:
   hledat: [\bblid]
   pozn: Protizávažový vrhací stroj (trebuchet), v 16. století už zastaralý.
 - id: bocni-obrana
-  cs: boční obranná stavba
+  cs: boční obrana
   kategorie: opevneni
   hledat: [boční\w* obran]
   pozn: Streichwehr – kasemata či bašta, z níž se střílí podél hradby a příkopu (flankování).
@@ -349,11 +364,16 @@ hesla:
 - id: brenfanen
   cs: paličský praporec
   kategorie: jednotky
-  pozn: Zvláštní praporec či oddíl jezdců určený výpalnému mistrovi k vymáhání výpalného a provádění žhářských trestů.
+  pozn: Zvláštní praporec či oddíl (u Solmse 022v „gewonlich nichts dann Schützen“ – obvykle samí střelci) určený výpalnému mistrovi k vymáhání výpalného a provádění žhářských trestů.
 - id: buben
   cs: buben
   kategorie: jednotky
   hledat: [\bbub(en|nu|nem|ny|nů)\b]
+- id: bubenik
+  cs: bubeník
+  kategorie: velitele
+  hledat: ['\bbubení(k|ka|kovi|kem|ci|ků|kům|ky)\b']
+  pozn: Trommenschlager – bubeník, který s pištcem dává signály a udává krok (srov. heslo hudba). U Solmse vede tvar na toto heslo; jinde na heslo hudba.
 - id: budicek
   cs: budíček
   kategorie: sluzba
@@ -398,6 +418,11 @@ hesla:
   cs: čeledín (sakoman)
   kategorie: jednotky
   hledat: [\bčeledín\w*, \bsakoman\w*]
+- id: celni-plat
+  cs: čelní plát
+  kategorie: zbrane
+  hledat: ['čeln\w* plát']
+  pozn: Stirn – plát koňské zbroje kryjící koni čelo (chanfron); u Solmse vedle krčního plátu a hrudního štítu (078r, 6-002r, 6-002v).
 - id: celo
   cs: čelo (šiku)
   kategorie: jednotky
@@ -445,6 +470,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [\bcíl\w*]
   pozn: Segno – terč, cíl střelby; „tirar di mira al segno“ = mířit na cíl.
+- id: clanek
+  cs: článek
+  kategorie: pravo
+  hledat: ['\bčlán(ek|k\w*|c\w*)']
+  pozn: Artickel – jednotlivý článek (bod) řádu, služebního listu, bestalunku či instrukce; celý vojenský řád, na který se přísahá, viz artikulní list.
 - id: clona
   cs: clona
   kategorie: opevneni
@@ -467,7 +497,7 @@ hesla:
 - id: ctvrt
   cs: čtvrť
   kategorie: miry
-  pozn: Obilná míra – čtvrtina ingolstadtského korce (Schaff), u Solmse o váze 2 centů žita.
+  pozn: Obilná míra – čtvrtina ingolstadtského korce (Schaff), u Solmse o váze 2 centů žita. U Solmse (8-005v) viertheil též čtvrtina posádky – tam se neodkazuje.
 - id: ctvrtecni-kulverina
   cs: čtvrteční kulverina
   kategorie: delostrelectvo
@@ -530,6 +560,11 @@ hesla:
   kategorie: velitele
   hledat: [\bdělostřelc\w*, \bdělostřelec\b]
   pozn: Bombardiero – dělostřelec, mistr děla (něm. Büchsenmeister); s Tartagliou vede většinu rozhovorů první knihy.
+- id: delostrelecky-vuz
+  cs: dělostřelecký vůz
+  kategorie: delostrelectvo
+  hledat: ['dělostřeleck\w* v[ůo]z']
+  pozn: Artoloreiwagen – vůz dělostřeleckého trénu s náčiním, prachem a koulemi (Solms, 7. kniha – karetní hra).
 - id: delostrelectvo
   cs: dělostřelectvo
   kategorie: delostrelectvo
@@ -539,7 +574,7 @@ hesla:
   cs: dělová podlaha
   kategorie: opevneni
   hledat: [dělov\w* (podlah|plošin)]
-  pozn: Dřevěná nebo kamenná plošina pod dělem na valu či v baterii.
+  pozn: Dřevěná nebo kamenná plošina pod dělem na valu či v baterii. U Solmse (3-014v, 5-016v) Brücken = rozebíratelné podlahy pod děla; tvar Brücken vede na heslo most.
 - id: delovy-kladkostroj
   cs: dělostřelecký kladkostroj
   kategorie: delostrelectvo
@@ -672,6 +707,11 @@ hesla:
   hledat: [dvojžold, dvojit\w* žold]
   nepouzivat: [dvojnásobný žoldnéř]
   pozn: Doppelsöldner – zkušený nebo lépe vyzbrojený knecht (plná zbroj, dlouhá píka, obouruční meč, hákovnice), který bral dvojnásobný žold a stál v prvních řadách.
+- id: dvorska-celed
+  cs: dvorská čeleď
+  kategorie: jednotky
+  hledat: ['dvorsk\w* čele']
+  pozn: Hofgesinde – dvořané a služebníci knížete či vojevůdce, kteří s ním táhnou do pole jako jeho vlastní oddíl.
 - id: dyka
   cs: dýka
   kategorie: zbrane
@@ -759,7 +799,7 @@ hesla:
   cs: finta
   kategorie: zold
   hledat: [\bfint]
-  pozn: Finanz – lest, podvod, lichva, zvláště podvody při přehlídce (nahrazování mužů, falešná jména).
+  pozn: Finanz – lest, podvod, lichva, zvláště podvody při přehlídce (nahrazování mužů, falešná jména). V 1. knize Solmse peněžní finty – lichvářské machinace velitelů a zásobovatelů.
 - id: fiskal
   cs: fiskál
   kategorie: pravo
@@ -871,7 +911,7 @@ hesla:
 - id: glejt
   cs: glejt / průvodní list
   kategorie: sluzba
-  pozn: Ochranný průvodní list (Geleit) vydávaný markytánům, trhovcům nebo poslům k bezpečnému příchodu a odchodu z ležení.
+  pozn: Ochranný průvodní list (Geleit) vydávaný markytánům, trhovcům nebo poslům k bezpečnému příchodu a odchodu z ležení. Geleit též ozbrojený doprovod transportu (Solms 043v) – tam se neodkazuje.
 - id: gloriat
   cs: benátský terpentýn
   kategorie: delostrelectvo
@@ -907,6 +947,11 @@ hesla:
   cs: halapartna
   kategorie: zbrane
   hledat: [halapart]
+- id: hannibal
+  cs: Hannibal
+  kategorie: osoby
+  hledat: ['\bhannibal']
+  pozn: Kartáginský vojevůdce (247–183 př. n. l.); v Solmsově válečné karetní hře (7. kniha) velí kartáginské straně proti Scipionovi.
 - id: harcovnik
   cs: harcovník
   kategorie: jednotky
@@ -938,6 +983,11 @@ hesla:
   kategorie: velitele
   hledat: ['\bhejtmansk\w* písař']
   pozn: 'Hauptmans schreiber – písař praporce, který pro hejtmana vede přehlídkový a rotní rejstřík a počítá výplatu (Hohenspach 1577).'
+- id: hejtmansky-zlaty
+  cs: hejtmanský zlatý
+  kategorie: zold
+  hledat: ['hejtmansk\w* zlat', 'rytmistrovsk\w* zlat']
+  pozn: Hauptmannsgulden – měsíčně jeden zlatý z každého uznaného koně, který náleží plukovníkovi či rytmistrovi (Solms, 6. kniha).
 - id: herodes
   cs: Herodes Veliký
   kategorie: osoby
@@ -966,6 +1016,7 @@ hesla:
   cs: hlaveň
   kategorie: delostrelectvo
   hledat: [\bhlaveň\b, \bhlavněmi\b]   # hlavně / hlavní / hlavních bývá i příslovce a přídavné jméno
+  pozn: Rohr – hlaveň děla či ručnice; u Solmse Rohr / Rorn u střelců (Schützen mit langen rohrn) = ručnice a Rör / Rörn v ohňostrojích = zápalná trubička – v těchto smyslech se neodkazuje.
 - id: hlavni-delo
   cs: hlavní dělo
   kategorie: delostrelectvo
@@ -980,7 +1031,7 @@ hesla:
   cs: hlavní houf
   kategorie: jednotky
   hledat: [\bhlavní\w* hou]
-  pozn: Hlavní voj pěchoty (Gewalthaufen), na rozdíl od ztraceného houfu.
+  pozn: Hlavní voj (Gewalthaufen) pěchoty, u Solmse i jízdy; na rozdíl od ztraceného houfu.
 - id: hlavni-linie
   cs: hlavní linie
   kategorie: opevneni
@@ -1030,6 +1081,11 @@ hesla:
   kategorie: mista
   hledat: [holand]
   pozn: Nizozemí; Lavater uvádí holandský prut o 12 stopách (s. 14).
+- id: hold
+  cs: hold
+  kategorie: pravo
+  hledat: ['\bhold(u|em)?\b', '\bhold\w*']
+  pozn: Huldigung – přísaha věrnosti, kterou obyvatelé dobytého či podrobeného místa skládají novému pánu.
 - id: holenice
   cs: holenice
   kategorie: zbrane
@@ -1128,7 +1184,7 @@ hesla:
   cs: hřídel
   kategorie: delostrelectvo
   hledat: [\bhřídel]
-  pozn: Navíjecí válec či hřídel kladkostroje nebo moždířové stolice poháněný pákami či klikou.
+  pozn: Navíjecí válec či hřídel kladkostroje nebo moždířové stolice poháněný pákami či klikou. Wel u Solmse 5-001r = val – tam se neodkazuje.
 - id: hrot
   cs: hrot (šiku)
   kategorie: jednotky
@@ -1144,6 +1200,11 @@ hesla:
   hledat: [šikovatel\w* trénu, hurenv]
   nepouzivat: [hurnvejbl, hurenvejb, pobočný sluha pro markytánky]
   pozn: Hurenweibel – dozorce nad trénem (Tross), tj. nad ženami, chlapci, sluhy, markytány a vozy; udržoval v něm pořádek na pochodu i v ležení.
+- id: husar
+  cs: husar
+  kategorie: jednotky
+  hledat: ['\bhusar\w*']
+  pozn: Uherský lehký jezdec; u Solmse (054r) ve výčtu národů lehké jízdy.
 - id: huter
   cs: Simon Hüter
   kategorie: osoby
@@ -1163,7 +1224,7 @@ hesla:
   cs: instrukce
   kategorie: sluzba
   hledat: [\binstrukc\w*]
-  pozn: Písemný pokyn válečného pána komisaři (zde k přehlídce).
+  pozn: Písemný pokyn válečného pána jeho úředníkům – komisaři k přehlídce, u Solmse i zbrojmistrovi a šlechticům u dělostřelectva (3-006v–3-008r).
 - id: inzenyr
   cs: inženýr
   kategorie: velitele
@@ -1178,7 +1239,7 @@ hesla:
   cs: jádrová dráha
   kategorie: delostrelectvo
   hledat: [jádrov\w* dráh]
-  pozn: Přímá dráha střely navazující na osu hlavně (Kernschuss), než střela začne klesat v oblouku.
+  pozn: Přímá dráha střely navazující na osu hlavně (Kernschuss), než střela začne klesat v oblouku. U Solmse (4. kniha) Kern též vývrt hlavně – viz vývrt; tam se neodkazuje.
 - id: jan-krtitel
   cs: Jan Křtitel
   kategorie: osoby
@@ -1198,6 +1259,11 @@ hesla:
   kategorie: mista
   hledat: [jeruzal]
   pozn: Hlavní město Judska.
+- id: jezdec-o-jednom-koni
+  cs: jezdec o jednom koni
+  kategorie: jednotky
+  hledat: ['jezd\w* o jednom koni']
+  pozn: Einrosser – jezdec s jediným koněm; u Solmse (6. kniha) uváděn vedle jednokoních jezdců (Einspännige) jako zvláštní skupina.
 - id: jezdecky-soud
   cs: jezdecký soud
   kategorie: pravo
@@ -1207,7 +1273,12 @@ hesla:
   cs: ježek
   kategorie: jednotky
   hledat: [\bjež(ek|ka|kem|ku)\b]
-  pozn: Igel – obranná sestava šiku, v níž knechti nastaví zkřížené píky na všechny strany, zvl. proti jízdě.
+  pozn: Igel – obranná sestava šiku, v níž knechti nastaví zkřížené píky na všechny strany, zvl. proti jízdě. Igel u Solmse (3-050r) = kartáčová nálož, viz ježek (kartáčová nálož).
+- id: jezek-naboj
+  cs: ježek (kartáčová nálož)
+  kategorie: delostrelectvo
+  hledat: ['kartáčov\w* nálo']
+  pozn: Igel – kartáčová nálož ze stovek nasekaných kousků železa před železnou miskou, střílená do lidí (Solms 3-050r); nezaměňovat s šikem ježek.
 - id: jizda
   cs: jízda
   kategorie: jednotky
@@ -1287,6 +1358,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: ['\bkalibrov\w* měrk\w*']
   pozn: 'Visierstab – dřevěná měrka se stupnicemi, podle níž puškař z průměru hlavně nebo koule určí váhu koule z železa, olova či kamene (podle G. Hartmanna).'
+- id: kamenec
+  cs: kamenec
+  kategorie: delostrelectvo
+  hledat: ['\bkamen(ec|ce|ci|cem)\b']
+  pozn: Alaun – kamenec (podvojný síran), nečistota i čisticí přísada při rafinaci ledku (Solms, 3. kniha).
 - id: kamenna-koule
   cs: dělový kámen
   kategorie: delostrelectvo
@@ -1313,7 +1389,7 @@ hesla:
 - id: kapitan-justice
   cs: kapitán justice
   kategorie: pravo
-  pozn: Představený vojenské spravedlnosti (Capitän der Justitien), nadřízený profousům a soudní službě v celém ležení.
+  pozn: Představený vojenské spravedlnosti (Capitän der Justitien), nadřízený profousům a soudní službě v celém ležení. Název ze špan. capitán de justicia.
 - id: kapitulace
   cs: kapitulace
   kategorie: pravo
@@ -1395,7 +1471,7 @@ hesla:
   cs: kladkostroj
   kategorie: delostrelectvo
   hledat: [kladkostroj]
-  pozn: Zvedací zařízení s kladnicemi a lany pro manipulaci s těžkými děly.
+  pozn: Zvedací zařízení s kladnicemi a lany pro manipulaci s těžkými děly. U Solmse Hebzeug = zvedák (viz zvedák).
 - id: kladnice
   cs: kladnice
   kategorie: delostrelectvo
@@ -1489,6 +1565,11 @@ hesla:
   cs: komora miny
   kategorie: opevneni
   hledat: [\bkomor\w* min\w*]
+- id: komornik
+  cs: komorník
+  kategorie: velitele
+  hledat: ['\bkomorní[kc]']
+  pozn: Kammermeister / Kämmerling – správce komory (pokladny a pokojů) knížete či vojevůdce; u Solmse jeden ze „šesti vysokých úřadů“ jízdního pluku (6. kniha), v 9. knize nejvyšší komorník chystá panovníkovy komnaty na lodi.
 - id: komorove-delo
   cs: komorové dělo
   kategorie: delostrelectvo
@@ -1713,7 +1794,7 @@ hesla:
   cs: kružidlo
   kategorie: delostrelectvo
   hledat: [\bkružidl]
-  pozn: Dělostřelecké odpichovadlo či měřické kružidlo k vyměřování ráže a síly stěn hlavně.
+  pozn: Dělostřelecké odpichovadlo či měřické kružidlo k vyměřování ráže a síly stěn hlavně. Zirckel des Legers (Solms 9-012r) = obvod ležení – tam se neodkazuje.
 - id: kruzitko
   cs: kružítko
   kategorie: mereni
@@ -1933,7 +2014,7 @@ hesla:
   cs: lodní mistr
   kategorie: velitele
   hledat: [\blodní\w* mist]
-  pozn: Velitel lodi; s hejtmanem trestá rouhání a rvačky na palubě.
+  pozn: Velitel lodi; s hejtmanem trestá rouhání a rvačky na palubě. Patron u Solmse 7-011r = vzor, šablona – tam se neodkazuje.
 - id: lodni-rad
   cs: lodní řád
   kategorie: pravo
@@ -2013,6 +2094,11 @@ hesla:
   kategorie: zold
   hledat: [markytán]
   pozn: Vojenský obchodník a šenkýř, který doprovází vojsko v poli a v ležení prodává potraviny a nápoje pod dohledem profouse.
+- id: markytansky-vuz
+  cs: markytánský vůz
+  kategorie: zold
+  hledat: ['markytánsk\w* v[ůo]z']
+  pozn: Marketenderwagen – vůz markytánů v tažném řádu vojska (Solms, 7. kniha).
 - id: marolois
   cs: Samuel Marolois
   kategorie: osoby
@@ -2042,6 +2128,11 @@ hesla:
   cs: měch
   kategorie: opevneni
   hledat: [\bměch\w*]
+- id: medenka
+  cs: měděnka
+  kategorie: delostrelectvo
+  hledat: ['\bměděnk']
+  pozn: Grünspan – octan měďnatý („španělská zeleň“, viride hispanicum), přísada při čištění ledku (Solms, 3. kniha).
 - id: medirytina
   cs: mědirytina
   kategorie: zbrane
@@ -2097,6 +2188,16 @@ hesla:
   kategorie: miry
   hledat: [\bmíl(e|í|ích|i)\b, \bmíl(e|í|ích|ím)\b]
   pozn: Německá míle, asi 7–7,5 km.
+- id: milir
+  cs: milíř
+  kategorie: delostrelectvo
+  hledat: ['\bmilíř']
+  pozn: Kohlhaufen – hranice dřeva přikrytá hlínou, v níž se pálí dřevěné uhlí na prach (Solms 3-067r).
+- id: mimochodnik
+  cs: mimochodník
+  kategorie: sluzba
+  hledat: ['\bmimochodní']
+  pozn: Zelter – klidný kůň chodící mimochodem, vhodný k jízdě po ležení (Solms 9-009v, 9-011r); nezaměňovat se stanem (Zelt).
 - id: mina
   cs: mina
   kategorie: opevneni
@@ -2178,7 +2279,7 @@ hesla:
   cs: moždíř
   kategorie: delostrelectvo
   hledat: ['(?<!h)moždíř', \bmoždíř\w*]
-  pozn: Krátké dělo s velkou ráží pro střelbu vrchem (kameny, ohnivé koule) přes hradby. Mörschel (hmoždíř) je naproti tomu nádoba na drcení.
+  pozn: Krátké dělo s velkou ráží pro střelbu vrchem (kameny, ohnivé koule) přes hradby. Mörschel (hmoždíř) je naproti tomu nádoba na drcení. U Solmse (3. kniha) Mörser též lékárnický hmoždíř – tam se neodkazuje.
 - id: mudrcovska-hlina
   cs: mudrcovská hlína
   kategorie: delostrelectvo
@@ -2303,7 +2404,7 @@ hesla:
   kategorie: velitele
   hledat: [nejvyšší\w* poln\w* hejtman, generál\w* poln\w* (kapitán|hejtman), generáln\w* velitel, nejvyšš\w* hejtman]
   nepouzivat: [generální polní kapitán, generální polní hejtman, generální velitel, vrchní velitel, válečný plukovník]
-  pozn: Vrchní velitel celého vojska (General Oberst), kterého jmenuje válečný pán, nevede-li vojsko sám. Podléhají mu všechny tři „pluky“ – jízda, pěchota i dělostřelectvo.
+  pozn: Vrchní velitel celého vojska (General Oberst), kterého jmenuje válečný pán, nevede-li vojsko sám. Podléhají mu všechny tři „pluky“ – jízda, pěchota i dělostřelectvo. V Sedmé knize Solmse General Obersten = velitel vozové hradby (7-015r) – tam se neodkazuje.
 - id: nejvyssi-porucik
   cs: nejvyšší poručík
   kategorie: velitele
@@ -2359,7 +2460,7 @@ hesla:
   cs: obchůzka
   kategorie: sluzba
   hledat: [obchůzk, obchůzkov, \bobchůz\w*, \bvrchní\w* stráž\w*, \bobchůz]
-  pozn: Sopra guardia – obchůzka, která kontroluje stráže a ptá se jich na heslo.
+  pozn: Sopra guardia – obchůzka, která kontroluje stráže a ptá se jich na heslo. U Solmse (9. kniha) Scharwacht = noční obchůzka konaná po dvojicích.
 - id: obchuzkova-cesta
   cs: obchůzková cesta
   kategorie: opevneni
@@ -2369,7 +2470,7 @@ hesla:
   cs: obec
   kategorie: jednotky
   hledat: [\bobec\b, \bobce\b, obecn\w* shromáž]
-  pozn: Gemeine – celé mužstvo praporce či pluku jako samosprávné společenství, které se schází v kruhu.
+  pozn: Gemeine – celé mužstvo praporce či pluku jako samosprávné společenství, které se schází v kruhu. Neodkazuje se „gemein Man“ ve smyslu prostý člověk (Solms 3-001v, 3-003r) ani biblická „Gemein“ = obec Izraele (Solms 1-018v).
 - id: obecni-sikovatel
   cs: obecní šikovatel
   kategorie: velitele
@@ -2513,7 +2614,7 @@ hesla:
   cs: ohnivý moždíř
   kategorie: delostrelectvo
   hledat: [ohniv\w* moždíř, ohňov\w* děl]
-  pozn: Feuerbüchse – krátké dělo velké ráže k vrhání ohnivých koulí a zápalných prostředků; v textu odlišeno od moždíře (Böller), na 013r nazváno „ohňové dělo“.
+  pozn: Feuerbüchse – krátké dělo velké ráže k vrhání ohnivých koulí a zápalných prostředků; v textu odlišeno od moždíře (Böller), na 013r nazváno „ohňové dělo“. Feuerbüchsen u Solmse (6-005r, 6-017r) = ruční palné zbraně jízdních střelců – tam se neodkazuje.
 - id: ohnivy-stit
   cs: ohnivý štít
   kategorie: delostrelectvo
@@ -2552,6 +2653,11 @@ hesla:
   cs: olovnice
   kategorie: mereni
   hledat: [\bolovnic\w*]
+- id: olovny-klejt
+  cs: olověný klejt
+  kategorie: delostrelectvo
+  hledat: ['\bklejt']
+  pozn: Lithargyrum (Silberschaum) – oxid olovnatý z čištění stříbra (Solms, 3. kniha).
 - id: operny-pilir
   cs: opěrný pilíř
   kategorie: opevneni
@@ -2603,6 +2709,11 @@ hesla:
   kategorie: miry
   hledat: [\bpal(ec|ce|ců|cích|cem|ci)\b]
   pozn: 1/12 stopy, asi 2,5 cm.
+- id: palene-vino
+  cs: pálené víno
+  kategorie: delostrelectvo
+  hledat: ['pálen\w* vín']
+  pozn: Gebrannter Wein – destilát (pálenka), jímž se prach vlhčí a hněte (Solms, 3. kniha).
 - id: palenka
   cs: pálenka
   kategorie: delostrelectvo
@@ -2720,7 +2831,7 @@ hesla:
   cs: píka
   kategorie: zbrane
   hledat: [\bpík, '\bpík(a|y|u|ou|ami|ách)?\b']
-  pozn: Spieß (Langspieß) – asi 5 m dlouhá píka (dlouhé kopí), hlavní zbraň lancknechtského šiku.
+  pozn: Spieß (Langspieß) – asi 5 m dlouhá píka (dlouhé kopí), hlavní zbraň lancknechtského šiku. U jízdy (Solms 6-002v) Spieß = jezdecké kopí – tam se neodkazuje.
 - id: pikenyr
   cs: pikenýr
   kategorie: jednotky
@@ -2777,7 +2888,7 @@ hesla:
   cs: plukovník
   kategorie: velitele
   hledat: ['plukovní[kc]', \bplukovní\w*]
-  pozn: 'Velitel pluku (Regiment) – v dobové češtině též „obrist“. Samostatné Oberst / Oberster / Obersten se v této edici překládá vždy „plukovník“, i tam, kde Solms míní vrchního velitele celého vojska (Oberster vber alle Reutter = plukovník nade vší jízdou), a stejně u Otta (1530), kde der Oberst označuje velitele posádky, velitele nad třemi pluky i nejvyššího hejtmana v artikulním listu. Složeniny jako Oberster Feldhauptman (nejvyšší polní hejtman) nebo Oberster Zeugmeister (nejvyšší zbrojmistr) mají vlastní hesla. Výjimka: v Deváté knize (Burgundský řád Filipa Klévského) se Oberst ve smyslu vrchního velitele celého vojska překládá „vrchní velitel“.'
+  pozn: 'Velitel pluku (Regiment) – v dobové češtině též „obrist“. Samostatné Oberst / Oberster / Obersten se v této edici překládá vždy „plukovník“, i tam, kde Solms míní vrchního velitele celého vojska (Oberster vber alle Reutter = plukovník nade vší jízdou; místa, kde jde o nejvyššího polního hejtmana, mají poznámku), a stejně u Otta (1530), kde der Oberst označuje velitele posádky, velitele nad třemi pluky i nejvyššího hejtmana v artikulním listu. Složeniny jako Oberster Feldhauptman (nejvyšší polní hejtman) nebo Oberster Zeugmeister (nejvyšší zbrojmistr) mají vlastní hesla. Výjimka: v Deváté knize (Burgundský řád Filipa Klévského) se Oberst ve smyslu vrchního velitele celého vojska překládá „vrchní velitel“.'
 - id: pobocnik
   cs: pobočník
   kategorie: velitele
@@ -2797,11 +2908,21 @@ hesla:
   hledat: [pochodov\w* šik, šik\w* pochodov]
   nepouzivat: [pochodový řád, tažný řád]
   pozn: Šik roztažený do délky k pochodu, jednoduchý nebo dvojitý.
+- id: pocta
+  cs: pocta
+  kategorie: sluzba
+  hledat: ['\bpoct(a|y|u|ou|ami)\b']
+  pozn: Reverenz – večerní a ranní pozdrav, který lodě vzdávají admirálské lodi (Solms, 9. kniha).
 - id: podhejtman
   cs: podřízený hejtman
   kategorie: velitele
   hledat: [podhejtman, podřízen\w* hejtman]
   pozn: Hejtman praporce podřízený plukovníkovi, na rozdíl od nejvyšších velitelů.
+- id: podil-na-voze
+  cs: podíl na voze
+  kategorie: zold
+  hledat: ['podíl\w* na voz']
+  pozn: Anzahl des Wagens – příspěvek na vůz počítaný na koně a noc (Solms, 6. kniha – účty anrittgeldu).
 - id: podkopavani
   cs: podkopávání
   kategorie: opevneni
@@ -2945,7 +3066,7 @@ hesla:
   cs: poplach
   kategorie: sluzba
   hledat: ['\bpoplach(u|em|ů|y|ech)?\b']
-  pozn: Lermen (z ital. all’arme, „do zbraně“) – vyhlášení pohotovosti při ohrožení; troubí se nebo bubnuje.
+  pozn: Lermen (z ital. all’arme, „do zbraně“) – vyhlášení pohotovosti při ohrožení; troubí se nebo bubnuje. U Solmse „Lermen vnd auffruhr“ = rozbroje, rozruch (1-020v, 1-021r, 036v) – tam se neodkazuje.
 - id: poplachove-shromazdiste
   cs: poplachové shromaždiště
   kategorie: sluzba
@@ -2961,7 +3082,7 @@ hesla:
   kategorie: velitele
   hledat: ['poručí[kc]']
   nepouzivat: [lajtnant]
-  pozn: Zástupce (místodržící) velitele, z franc. lieutenant; v dobové češtině „lajtnant“. Ne hodnost v dnešním smyslu.
+  pozn: Zástupce (místodržící) velitele, z franc. lieutenant; v dobové češtině „lajtnant“. Ne hodnost v dnešním smyslu. V Deváté knize Solmse (Filip Klevský) Leutenant = zástupce knížete ve velení vojska, překládá se „místodržitel“ (franc. lieutenant général).
 - id: posadka
   cs: posádka
   kategorie: opevneni
@@ -3010,6 +3131,11 @@ hesla:
   cs: střelný prach
   kategorie: delostrelectvo
   hledat: ['\bprach(u|em|y|ů)?\b', \bstřeln\w* prach\w*]
+- id: prachar
+  cs: prachař
+  kategorie: delostrelectvo
+  hledat: ['\bprachař']
+  pozn: Pulvermacher – výrobce střelného prachu a zápalných směsí.
 - id: prachova-patrona
   cs: prachová patrona
   kategorie: delostrelectvo
@@ -3025,6 +3151,11 @@ hesla:
   kategorie: zbrane
   hledat: [prachovnič, '\bprachovnic']
   pozn: Malá prachovnice zavěšená na bandalíru – na jemný zápalný prach (Zündfläschlein) k podsypání pánvičky nebo na prach pro hlavní nálož (Ladfleschlein).
+- id: prachovy-mlyn
+  cs: prachový mlýn
+  kategorie: delostrelectvo
+  hledat: ['prachov\w* mlýn']
+  pozn: Pulvermühle – mlýn na tlučení a míchání střelného prachu (Solms 8-010r).
 - id: prak
   cs: prak
   kategorie: delostrelectvo
@@ -3043,7 +3174,7 @@ hesla:
   cs: praporečník
   kategorie: velitele
   hledat: [\bpraporečník\w*, 'prapore[čc]ní']
-  pozn: Nositel praporce (dobově „fendrych“); ručil za korouhev životem a byl třetím mužem praporce po hejtmanovi a poručíkovi. U jízdy (Šestá kniha Solmse) se Fendrich překládá „korouhevník“.
+  pozn: Nositel praporce (dobově „fendrych“); ručil za korouhev životem a byl třetím mužem praporce po hejtmanovi a poručíkovi. U jízdy se Fendrich v celém Solmsovi překládá „korouhevník“ (stejně jako Fendlin u jízdy = korouhev).
 - id: pravo-dlouhych-kopi
   cs: právo dlouhých pík
   kategorie: pravo
@@ -3054,6 +3185,11 @@ hesla:
   kategorie: zold
   hledat: [předkup]
   pozn: Skupování zboží (zvl. proviantu) před trhem k dražšímu prodeji; v ležení zakázáno.
+- id: predni-hlidka
+  cs: přední hlídka
+  kategorie: sluzba
+  hledat: ['předn\w* hlídk']
+  pozn: Vorwart – malá jízdní hlídka vysunutá před předvoj (Vorzug), která mu podává zprávy o nepříteli (Solms 5-013r, 7-001v).
 - id: predpoli
   cs: předpolí
   kategorie: opevneni
@@ -3084,6 +3220,11 @@ hesla:
   kategorie: zold
   hledat: ['\bpřehlíd(ka|ky|ce|ku|kou|ek|kám|kách|kami)\b', '\bmustr(u|em|y|ů)?\b']
   pozn: Musterung – soupis a prohlídka naverbovaných mužů a jejich zbraní; teprve po ní začínal běžet žold.
+- id: prehlidkova-cedule
+  cs: přehlídková cedule
+  kategorie: zold
+  hledat: ['přehlídkov\w* cedul']
+  pozn: Musterzettel – soupis koní, trénních koní a vozů jednoho houfu jízdy pořízený při přehlídce (Solms, 6. kniha).
 - id: prehlidkovy-komisar
   cs: přehlídkový komisař
   kategorie: zold
@@ -3104,6 +3245,21 @@ hesla:
   kategorie: zold
   hledat: ['\bpřehlídkov\w* rejstřík']
   pozn: 'Muster Register – soupis knechtů praporce sepsaný při přehlídce (jméno, původ, zbraň, přeplatky); podle něj se vyplácí žold.'
+- id: pricna-sance
+  cs: příčná šance
+  kategorie: opevneni
+  hledat: ['příčn\w* šanc']
+  pozn: Zwerchschanze – šance vedená napříč příkopem nebo za průlomem k jeho obraně (Solms, 5. kniha).
+- id: pricna-zed
+  cs: příčná zeď
+  kategorie: opevneni
+  hledat: ['příčn\w* zd']
+  pozn: Zwerchmauer – zeď vedená napříč suchým příkopem (Solms 8-012r).
+- id: pridavac
+  cs: přidavač
+  kategorie: jednotky
+  hledat: ['\bpřidavač']
+  pozn: Zuffer – pomocný horník, který vyváží a přidává materiál (Solms 5-010r).
 - id: prijezdne
   cs: příjezdné
   kategorie: zold
@@ -3380,6 +3536,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [řemesln\w* kus]
   pozn: Werckstück – běžný řemeslný výrobek, na rozdíl od mistrovského kusu.
+- id: rentmistr
+  cs: rentmistr
+  kategorie: zold
+  hledat: ['\brentmist']
+  pozn: Rentmeister – správce panovníkových důchodů a pokladny (Solms, 9. kniha).
 - id: retransement
   cs: retranšement
   kategorie: opevneni
@@ -3540,6 +3701,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [\bsakr(|u|em|y|ů|ech)\b]
   pozn: Sacro – lehčí kulverina (asi 6–12 liber).
+- id: salmiak
+  cs: salmiak
+  kategorie: delostrelectvo
+  hledat: ['\bsalmiak']
+  pozn: Sal ammoniacum – chlorid amonný, přísada posilující prach a čisticí přísada při rafinaci ledku (Solms, 3. kniha).
 - id: sance
   cs: šance
   kategorie: opevneni
@@ -3650,6 +3816,11 @@ hesla:
   kategorie: jednotky
   hledat: [\bširok\w* šik]
   pozn: Šik třikrát širší než hluboký, který Wintzenberger doporučuje místo čtvercového.
+- id: skalice
+  cs: skalice
+  kategorie: delostrelectvo
+  hledat: ['\bskalic']
+  pozn: Vitriol (Galitzenstein, Kupferwasser, Atrament) – bílá (zinečnatá), zelená (železnatá) či modrá (měďnatá) skalice; Atrament konzervuje uhlí (Solms, 3. kniha).
 - id: slavik
   cs: slavík
   kategorie: delostrelectvo
@@ -3664,6 +3835,11 @@ hesla:
   cs: šlechtictví
   kategorie: pravo
   hledat: [\bšlechtic\w*]
+- id: slepy-prikop
+  cs: slepý příkop
+  kategorie: opevneni
+  hledat: ['slep\w* příkop']
+  pozn: Blinder Graben – skrytý příkop za průlomem či před ním, do něhož mají útočníci padnout (Solms 8-012r, 8-013r).
 - id: slevac
   cs: slévač děl
   kategorie: velitele
@@ -3726,7 +3902,7 @@ hesla:
   cs: soud
   kategorie: pravo
   hledat: ['\bsoud(u|em|y|ů|ům|ech)?\b']
-  pozn: Vojenský soud pluku pod rychtářem (Schultheiß); „hrdelní soud“ (peinliches Gericht) soudil zločiny trestané na hrdle.
+  pozn: Vojenský soud pluku pod rychtářem (Schultheiß); „hrdelní soud“ (peinliches Gericht) soudil zločiny trestané na hrdle. Kriegsrecht u Solmse též válečné právo (nach Kriegsrecht, 6-006v, 6-019r) – tam se neodkazuje.
 - id: soudek
   cs: soudek
   kategorie: miry
@@ -3757,6 +3933,11 @@ hesla:
   kategorie: pravo
   hledat: [soudn\w* šikovatel]
   pozn: Soudní sluha rychtáře – předvolává strany, svědky a přísedící, ohlašuje soudní dny a při soudu vyzývá strany k odstoupení; bral dvojitý žold.
+- id: soumarsky-osel
+  cs: soumarský osel
+  kategorie: zold
+  hledat: ['soumarsk\w* osl']
+  pozn: Tragesel – osel nesoucí náklad (Solms 7-018r).
 - id: spanele
   cs: Španělé
   kategorie: mista
@@ -3827,7 +4008,7 @@ hesla:
   cs: srub
   kategorie: opevneni
   hledat: [\bsrub]
-  pozn: Blockhaus – rozebíratelná srubová stavba z trámů, stavěná za ohroženým úsekem hradby nebo v šanci.
+  pozn: Blockhaus – rozebíratelná srubová stavba z trámů, stavěná za ohroženým úsekem hradby nebo v šanci. U Solmse (5. kniha) též zemní srub-pevnůstka u průsmyku nebo před obleženým místem.
 - id: staketa
   cs: kůlový plot
   kategorie: opevneni
@@ -3853,11 +4034,21 @@ hesla:
   kategorie: velitele
   hledat: ['\bstavebník\w*']
   pozn: 'Bawherr – pán stavby, který ji objednává a platí.'
+- id: stavidlo
+  cs: stavidlo
+  kategorie: opevneni
+  hledat: ['\bstavid']
+  pozn: Schleuse – stavidlo u srubu nebo šance k vzdutí vody (Solms, 5. kniha).
 - id: stavitel
   cs: stavitel
   kategorie: velitele
   hledat: ['\bstavitel\w*']
   pozn: 'Bawmeister – správce stavby, u Ryffa druhý mluvčí rozhovoru o opevňování (vedle architekta).'
+- id: stetit
+  cs: štetit
+  kategorie: miry
+  hledat: ['\bštetit']
+  pozn: Stettit – podle tisku (Solms 3-058r) čtvrtina lotu, tj. kvintlík.
 - id: stir
   cs: štír (šik)
   kategorie: jednotky
@@ -3878,7 +4069,7 @@ hesla:
   kategorie: opevneni
   pozn: Speciální tříspřežní vůz vozové hradby s podélnou dřevěnou zástěnou a bočními stupátky pro rychlou přepravu a palebné krytí střelců.
 - id: stocket
-  cs: palisádové koše (Stocket)
+  cs: palisáda (Stocket)
   kategorie: opevneni
   hledat: [\bStocket\b]
   pozn: Pevná ochranná řada kůlů a hlínou plněných proutěných košů lemující předprseň polní pevnůstky či rondelu.
@@ -3938,6 +4129,11 @@ hesla:
   cs: střed (cíle)
   kategorie: delostrelectvo
   pozn: Brocca – střed terče („dar in brocca“ = trefit přesně).
+- id: stredni-dela
+  cs: střední děla
+  kategorie: delostrelectvo
+  hledat: ['středn\w* děl']
+  pozn: Mittelstücke – děla střední ráže mezi kartounami a falkonety (Solms, 9. kniha).
 - id: strelec
   cs: střelec
   kategorie: jednotky
@@ -4001,6 +4197,11 @@ hesla:
   kategorie: miry
   hledat: [stüver]
   pozn: Nizozemská drobná stříbrná mince; podle textu 25 stüverů = 15 bacenů = 1 zlatý.
+- id: sublimat
+  cs: sublimát
+  kategorie: delostrelectvo
+  hledat: ['\bsublimát']
+  pozn: Mercurius sublimatus – chlorid rtuťnatý, přísada „posilující“ prach (Solms, 3. kniha).
 - id: suknice-pres-zbroj
   cs: suknice přes zbroj
   kategorie: zbrane
@@ -4069,6 +4270,7 @@ hesla:
   cs: tažení
   kategorie: sluzba
   hledat: [\btažen]
+  pozn: Zug – válečné tažení (Feldzug); u Solmse často i pochod a pochodový šik (im zug, am zug, auff dem Zug), v 8. knize střídání stráží (wachten oder Zügen), ve 3. knize züg = kladkostroj – v těchto smyslech se neodkazuje.
 - id: tazne-naradi
   cs: tažné nářadí
   kategorie: delostrelectvo
@@ -4153,6 +4355,11 @@ hesla:
   kategorie: osoby
   hledat: [traian]
   pozn: Římský císař (vládl 98–117), dobyvatel Dácie.
+- id: tram-zaver
+  cs: trám (k zahrazení nálože)
+  kategorie: opevneni
+  hledat: ['\btrám']
+  pozn: Drem (Tram) – trám, jímž se v podkopu zapírá nálož, aby výbuch šel do zdi a ne zpět štolou (Solms 5-003r–5-005r).
 - id: traskavy-ohen
   cs: třaskavý oheň
   kategorie: delostrelectvo
@@ -4172,7 +4379,7 @@ hesla:
   cs: trénní kůň
   kategorie: sluzba
   hledat: [trénn\w* (kon|koň|kůň), (kůň|koňmi) pro trén]
-  pozn: Kůň pro trén a zavazadla; nepočítá se mezi zbrojné koně, u jízdy připadal jeden na 12 zbrojných koní.
+  pozn: Kůň pro trén a zavazadla; nepočítá se mezi zbrojné koně, u jízdy připadal jeden na 12 zbrojných koní. V Šesté knize Solmse Droß / Drosser v tabulkách přehlídek = trénní kůň (počet) a na 078r Trosser = trénní kůň; tvary Droß a Trosser vedou na trén, proto se tam neodkazují.
 - id: treti-odmocnina
   cs: třetí odmocnina
   kategorie: mereni
@@ -4182,6 +4389,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [trhací\w* prach]
   pozn: Silný prach posílený kafrem, čpavkem či sublimátem pro výbušné nálože a koule.
+- id: trhaci-soudek
+  cs: trhací soudek
+  kategorie: delostrelectvo
+  hledat: ['trhac\w* soud']
+  pozn: Sprengfass / Sprengtonne – soudek s prachem (i s vápnem pro dým), který obránci při útoku valí či shazují do příkopu (Solms, 8. kniha).
 - id: triar
   cs: triár
   kategorie: jednotky
@@ -4285,7 +4497,7 @@ hesla:
   cs: úřad (služební)
   kategorie: pravo
   hledat: ['\búřad[uy]?\b']
-  pozn: Svěřená vojenská či řemeslná hodnost a působnost v táboře, do níž nemá jiný úřad zasahovat.
+  pozn: Svěřená vojenská či řemeslná hodnost a působnost v táboře, do níž nemá jiný úřad zasahovat. U Solmse (3. kniha) Ampt též územní správní okrsek (úřad, panství) – tam se neodkazuje.
 - id: uradnici
   cs: úředníci
   kategorie: velitele
@@ -4432,11 +4644,16 @@ hesla:
   kategorie: zold
   hledat: [přeplat, příplat]
   pozn: Übersold – částka nad prosté žoldy mužstva, kterou dostával hejtman praporce a z níž se platily vyšší žoldy úřadů, dvojžoldnéřů a šlechticů; v textu též „příplatek k žoldu“.
+- id: ve-valce-zkuseni
+  cs: ve válce zkušení muži
+  kategorie: velitele
+  hledat: [ve válce zkušen]
+  pozn: Kriegserfahrene – zkušení vojáci a velitelé, s nimiž se plukovník či hejtman radí; srov. znalec válečnictví (Kriegsverständige).
 - id: vedro
   cs: vědro
   kategorie: miry
   hledat: [\d věd(ra|er|ro)\b]
-  pozn: Eimer – větší míra na víno o několika imi.
+  pozn: 'Eimer – větší míra na víno o několika imi. Eimer též vědro jako nádoba (Solms 8-014r: kožená hasičská vědra) – tam se neodkazuje.'
 - id: vegetius
   cs: Vegetius
   kategorie: osoby
@@ -4451,6 +4668,11 @@ hesla:
   cs: velitelé
   kategorie: velitele
   pozn: Doslova „lidé rozkazu“ – souhrnně všichni, kdo ve vojsku velí, od plukovníka po rotmistra.
+- id: velka-lod
+  cs: velká loď
+  kategorie: zbrane
+  hledat: ['velk\w* lo[dď]']
+  pozn: Nachen – u Solmse (9. kniha, podle francouzské předlohy) vysoká plachetní loď (franc. nef), ne člun.
 - id: ventidius
   cs: Ventidius Bassus
   kategorie: osoby
@@ -4568,6 +4790,11 @@ hesla:
   kategorie: opevneni
   hledat: [vozov\w* hradb]
   pozn: Kruh nebo čtverec vozů spojených řetězy jako opevnění ležení nebo dělostřelectva.
+- id: vozovy-pacholek
+  cs: vozový pacholek
+  kategorie: sluzba
+  hledat: ['vozov\w* pachol']
+  pozn: Wagenknecht – vozka obsluhující vůz a koně dělostřeleckého či zásobovacího trénu (Solms 3-005r).
 - id: vrchnost
   cs: vrchnost
   kategorie: osoby
@@ -4577,7 +4804,7 @@ hesla:
   cs: vrhací stroj
   kategorie: delostrelectvo
   hledat: [vrhac\w* stroj]
-  pozn: Váhový vrhací stroj s protizávažím (trebuchet) k metání těžkých břemen, kamenů či mršin do obleženého města.
+  pozn: Váhový vrhací stroj s protizávažím (trebuchet) k metání těžkých břemen, kamenů či mršin do obleženého města. U Solmse (4-023r) werffzeug = zápalná směs k vrhání – tam se neodkazuje.
 - id: vrubovka
   cs: vrubovka
   kategorie: zold
@@ -4665,6 +4892,11 @@ hesla:
   cs: vysunutý zlom
   kategorie: opevneni
   pozn: Výstupek či zalomení vozové hradby vysunuté před řadu vozů (Schnepfen, Kröpfung), odkud střelci bočně postřelují útočníky.
+- id: vystrojeni
+  cs: vystrojení
+  kategorie: zbrane
+  hledat: [\bvystrojení\w*]
+  pozn: Zurüstung – vystrojení, souhrn toho, čím se vojsko, dělo nebo vůz opatřuje (náčiní, střelivo, příslušenství) a co se k tažení připravuje. U Solmse se Zurüstung překládá vždy „vystrojení“; v ostatních knihách vede tvar na heslo zbroj.
 - id: vyterak
   cs: vytěrák
   kategorie: delostrelectvo
@@ -4674,6 +4906,12 @@ hesla:
   cs: vývrt (hlavně)
   kategorie: delostrelectvo
   hledat: [\bvývrt\w*]
+  pozn: Kern – vývrt hlavně a jeho osa, podle níž se kontroluje přímost hlavně (Solms 4-008v, 4-010r–v); tvar Kern vede na jádrovou dráhu, proto se v tomto smyslu neodkazuje.
+- id: vyzbroj
+  cs: výzbroj
+  kategorie: zbrane
+  hledat: [\bvýzbroj\w*]
+  pozn: Rüstung / Kriegsrüstung – výzbroj a válečné zásoby (zbraně, děla, střelivo, náčiní), u jezdce i jeho zbroj. U Solmse se Rüstung překládá vždy „výzbroj“; v ostatních knihách vede tvar na heslo zbroj.
 - id: vyzbrojni-vuz
   cs: výzbrojní vůz
   kategorie: sluzba
@@ -4805,6 +5043,21 @@ hesla:
   cs: zápal
   kategorie: delostrelectvo
   hledat: [\bzápal(|u|em)\b]
+- id: zapalna-hmota
+  cs: zápalná hmota
+  kategorie: delostrelectvo
+  hledat: ['zápaln\w* hmot']
+  pozn: Feuerzeug (Brennzeug, Füllzeug) – zápalná náplň ohnivých koulí, šípů a trubiček (Solms, 3. kniha); jinde Feuerzeug = křesadlo.
+- id: zapalna-houba
+  cs: zápalná houba
+  kategorie: delostrelectvo
+  hledat: ['zápaln\w* houb']
+  pozn: Schwämmlein – kousek troudové houby jako roznětka zápalného šípu (Solms 3-041v, 3-045r).
+- id: zapalna-trubicka
+  cs: zápalná trubička
+  kategorie: delostrelectvo
+  hledat: ['\btrubič']
+  pozn: Rörlein – plechová či papírová trubička plněná zápalnou směsí v ohnivých koulích a ohňostrojích (Solms, 3. a 8. kniha); tvary Rör / Rörn vedou na heslo hlaveň.
 - id: zapalny-prach
   cs: zápalný prach
   kategorie: delostrelectvo
@@ -4820,6 +5073,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [zapalovac]
   pozn: Hůl (tyč) s upevněným doutnákem, jíž puškař zapaluje nálož děla.
+- id: zasek
+  cs: zásek
+  kategorie: opevneni
+  hledat: ['\bzás[eě]k']
+  pozn: Verhau – zátaras z pokácených stromů přes cestu či průsmyk (Solms 5-016v).
 - id: zastita
   cs: záštita (kryt)
   kategorie: opevneni
@@ -4876,7 +5134,7 @@ hesla:
 - id: zbran
   cs: zbraň
   kategorie: zbrane
-  pozn: Gewehr / Wehr – souhrnný název zbraně (zejména hlavní pěší zbraně – muškety či píky, případně poboční zbraně).
+  pozn: Gewehr / Wehr – souhrnný název zbraně (zejména hlavní pěší zbraně – muškety či píky, případně poboční zbraně). U Solmse (5., 8. a 9. kniha) Wehr / Wehren / Wehrn též obranné stavby a místa (úseky hradby, na něž se rozpisuje posádka) – tam se neodkazuje.
 - id: zbroj
   cs: zbroj
   kategorie: zbrane
@@ -4887,7 +5145,7 @@ hesla:
   kategorie: delostrelectvo
   hledat: [zbrojmist, zbrojní\w* mist]
   nepouzivat: [zbrojní mistr]
-  pozn: Velitel dělostřelectva a zbrojnice (Zeugmeister); nejvyšší (polní) zbrojmistr velí celému dělostřeleckému „pluku“.
+  pozn: Velitel dělostřelectva a zbrojnice (Zeugmeister); nejvyšší (polní) zbrojmistr velí celému dělostřeleckému „pluku“. Artoloreimeister (Solms 4-013r „Zeugmeister oder Artoloreimeister“) doslova „mistr dělostřelectva“.
 - id: zbrojmistr-zbrojnice
   cs: zbrojmistr zbrojnice
   kategorie: delostrelectvo
@@ -4958,6 +5216,11 @@ hesla:
   kategorie: velitele
   hledat: [zemsk\w* biřic]
   pozn: Freyweibel („svobodný biřic“) – v bernské správě civilní úředník, který řídil soudní jednání v zemských soudech (Landgerichte) v okolí Bernu; nejde o vojenskou hodnost.
+- id: zemsky-hejtman
+  cs: zemský hejtman
+  kategorie: velitele
+  hledat: ['zemsk\w* hejtman']
+  pozn: Hauptleute des Landes – zemští hejtmané, správci a velitelé zemské hotovosti (Solms 035v).
 - id: zemsky-lid
   cs: zemský lid
   kategorie: jednotky
@@ -4968,10 +5231,15 @@ hesla:
   kategorie: osoby
   hledat: ['zemsk\w* usedl[íi]k']
   pozn: Usedlý poddaný či nižší šlechtic vázaný k zemské obraně.
+- id: zentourovy-mlyn
+  cs: žentourový mlýn
+  kategorie: zold
+  hledat: ['\bžentour']
+  pozn: Rossmühle – mlýn poháněný koňmi v žentouru, užívaný v obleženém místě (Solms 020r, 8-010r, 8-011r).
 - id: zeug
   cs: výzbroj a dělostřelectvo (Zeug)
   kategorie: delostrelectvo
-  pozn: 'Zeug – široký pojem: výzbroj a materiál, dělostřelecký park (děla s nářadím a municí), povozy, ale i vojsko vůbec (reisiger Zeug = jízda, Fußzeug = pěchota). Překládá se podle kontextu.'
+  pozn: 'Zeug – široký pojem: výzbroj a materiál, dělostřelecký park (děla s nářadím a municí), povozy, ale i vojsko vůbec (reisiger Zeug = jízda, Fußzeug = pěchota). Překládá se podle kontextu. U Solmse též nářadí, materiál a postroj (Zeug vnd rüstung, allen Zeug zu den Pferden, lichten vnd Zeug), „schwerer Zeug“ u jízdy = těžká výstroj a Feuerzeug = zápalná hmota – v těchto smyslech se neodkazuje. U Solmse též nářadí, materiál a postroj (Zeug vnd rüstung, allen Zeug zu den Pferden, lichten vnd Zeug), „schwerer Zeug“ u jízdy = těžká výstroj a Feuerzeug = zápalná hmota – v těchto smyslech se neodkazuje.'
 - id: zimni-lezeni
   cs: zimní ležení
   kategorie: opevneni
@@ -5058,6 +5326,11 @@ hesla:
   kategorie: delostrelectvo
   hledat: [zvedací\w* koz]
   pozn: Trojnohý dřevěný zvedák s kladnicemi ke zvedání těžkých hlavní děl z vozů na lafety.
+- id: zvedak
+  cs: zvedák
+  kategorie: delostrelectvo
+  hledat: ['\bzvedák']
+  pozn: Hebzeug – zvedací stojan nebo hever ke zvedání děl (Solms 3-014v, 4-013r, 4-021r); v jiných knihách tvar vede na kladkostroj.
 - id: generalni-mistodrzitel
   cs: generální místodržitel
   kategorie: velitele
@@ -5137,7 +5410,7 @@ hesla:
   cs: korouhevník
   kategorie: velitele
   hledat: ['\bkorouhevní[kc]']
-  pozn: 'Porte-guidon – nositel korouhve (guidon) jízdní roty.'
+  pozn: 'Porte-guidon – nositel korouhve (guidon) jízdní roty. U Solmse též Fendrich / Fenderich u jízdy (v celé knize).'
 - id: dekurie
   cs: dekurie
   kategorie: jednotky

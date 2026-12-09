@@ -29,8 +29,8 @@ bloky:
   - ['', 'Drosser', '1']
   - ['', 'Wagen', '½']
   cs:
-  - ['12', 'Dále: měl na přehlídkové místo {Musterplatz} 68 mil {Meiln} a 22 dní byl s 11 koňmi {pferden} na cestě a ve stání; činí na koně po 6 bacenech {batzen}', '96 zl. {flo.} 12 bac.']
-  - ['', 'trénní kůň {Drosser}', '4 zlaté {gulden} 6 bacenů']
+  - ['12', 'Dále měl na přehlídkové místo {Musterplatz} 68 mil {Meiln} a 22 dní byl s 11 koňmi {pferden} na cestě a ve stání; činí na koně po 6 bacenech {batzen}', '96 zl. {flo.} 12 bac.']
+  - ['', 'trénní kůň {Drosser}', '4 zlaté 6 bacenů']
   - ['', 'vůz', '17 zlatých 9 bacenů']
   - ['', 'suma', '115 zlatých 12 bacenů[^1]']
   - ['součet strany {Summa lat.}', 'peněz je', '230 zlatých 6 bacenů']
@@ -38,12 +38,12 @@ bloky:
   - ['', 'trénních koní', '2']
   - ['', 'vozů', '2']
   - ['', 'Jednokoní jezdci {Einspennigen}.', '']
-  - ['13', 'Dále: měli na přehlídkové místo 53 mil a 18 dní byli se 7 koňmi na cestě a ve stání; činí na koně za den 6 bacenů', '50 zl. 6 bac.']
+  - ['13', 'Dále měli na přehlídkové místo 53 mil a 18 dní byli se 7 koňmi na cestě a ve stání; činí na koně za den 6 bacenů', '50 zl. 6 bac.']
   - ['', 'trénní kůň', '3 zlaté 9 bacenů']
   - ['', 'půl vozu', '7 zlatých 3 bacenů']
   - ['', 'suma', '61 zlatých 3 bacenů']
   - ['', 'Trubači {Trommeter}.', '']
-  - ['14', 'Dále: měli na přehlídkové místo 53 mil a 18 dní byli se 6 koňmi na cestě a ve stání; činí na koně za den 6 bacenů', '43 zl. 3 bac.']
+  - ['14', 'Dále měli na přehlídkové místo 53 mil a 18 dní byli se 6 koňmi na cestě a ve stání; činí na koně za den 6 bacenů', '43 zl. 3 bac.']
   - ['', 'suma', '43 zlatých 3 bacenů']
   - ['součet strany', 'peněz', '104 zl. 6 bac.']
   - ['', 'koní', '13']
@@ -77,7 +77,7 @@ bloky:
   - ['Z toho odečteno za trénní koně', '50 zlatých']
   - ['Zbývá ještě', '2384 zlatých 6 bacenů[^2]']
   - ['Příjezdné {Anrit gelt} Andrese Pflüga.', '']
-  - ['Úhrn jeho přijíždění činí', '2262 zlatých 3 bacenů']
+  - ['Úhrn jeho příjezdného činí', '2262 zlatých 3 bacenů']
   - ['Odečteno za trénní koně', '67 zlatých 5 bacenů']
   - ['Zbývá ještě', '2194 zlatých 13 bacenů']
   - ['Hennicken von Bortzfelt.', '']
@@ -87,7 +87,7 @@ bloky:
   - ['Helwig von Rückerßhausen a Daniel Scheurschloß.', '']
   - ['Úhrn jejich příjezdného činí', '423 zl. 14 bacenů']
   - ['A za trénní koně z toho již bylo odečteno.', '']
-  - ['Úhrn všech zbývajících sum činí vše dohromady', '4606 zl.[^3]']
+  - ['Úhrn všech zbývajících částek činí dohromady', '4606 zl.[^3]']
 poznamky:
 - n: 1
   text: Tisková chyba – 96 zl. 12 bac. + 4 zl. 6 bac. + 17 zl. 9 bac. = 118 zl. 12 bac.; s touto hodnotou souhlasí i součet strany 230 zl. 6 bac.

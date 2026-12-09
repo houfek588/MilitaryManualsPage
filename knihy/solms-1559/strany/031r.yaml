@@ -14,7 +14,7 @@ bloky:
   de: |-
     DEr oberst Leutenant representiert / wo er im feld ist / den obersten Feldhauptman / vnnd alles so er beuilcht / handlet vnd ordnet / ist souil als ob es der Oberst selbst befolhen hett / doch soll der oberst Leutenant der Ordnung vnd beuelch des obersten Feldhauptmans nichts zugegen beuelhen noch orden.
   cs: |-
-    Nejvyšší poručík zastupuje v poli nejvyššího polního hejtmana {obersten Feldhauptman}. Vše, co nařídí, vyřídí a ustanoví, platí stejně, jako by to přikázal sám plukovník {Oberst}; nejvyšší poručík však nemá nic nařizovat ani ustanovovat proti řádu a rozkazu nejvyššího polního hejtmana.
+    Nejvyšší poručík zastupuje v poli nejvyššího polního hejtmana {obersten Feldhauptman}. Vše, co nařídí, vyřídí a ustanoví, platí stejně, jako by to přikázal sám plukovník {Oberst}[^1]; nejvyšší poručík však nemá nic nařizovat ani ustanovovat proti řádu a rozkazu nejvyššího polního hejtmana.
 - typ: odstavec
   de: |-
     Es wer dann in abwesen des Obersten / daß sich beschwerlich handlungen zutrügen / das vnder dem Kriegsuolck / wie offt / auffrür würden / die Feinde bei tag oder nacht ins Leger fallen wolten / die Prouiant vnd futerung niderwerffen / oder in andere dergleichen notwendigen sachen / da ist jhm ein jeder im Leger gehorsam zu leisten schuldig / als ob der oberst Feldhauptman selbst darbei were.
@@ -29,12 +29,12 @@ bloky:
   de: |-
     Der Leutenant soll die Reisigen auff dem Zug / auß einem Leger in das ander in der Ordnung / wie ein Hauff auff den anderen ziehen soll / behalten / damit kein Geschwader für das ander rücke / sonst brengt es / wanns geschicht / grossen vnwillen / wiewol der Feldmarschalck vil mit den Reisigen zu handeln hat / kan er doch solches von verzuckts wegen / nicht versehen / wie hernach gehört.
   cs: |-
-    Poručík má na pochodu {Zug} z jednoho ležení do druhého udržovat jízdu {Reisigen} v pořadí {Ordnung}, v jakém má táhnout houf za houfem, aby žádná švadrona {Geschwader} nepředjížděla jinou; stane-li se to, plodí to velkou nevoli. Polní maršálek {Feldmarschalck} sice má s jízdou mnoho co dělat, ale protože jede napřed[^1], nemůže to obstarat, jak bude řečeno dále.
+    Poručík má na pochodu z jednoho ležení do druhého udržovat jízdu {Reisigen} v pořadí, v jakém má táhnout houf za houfem, aby žádná švadrona {Geschwader} nepředjížděla jinou; stane-li se to, plodí to velkou nevoli. Polní maršálek {Feldmarschalck} sice má s jízdou mnoho co dělat, ale protože jede napřed[^2], nemůže to obstarat, jak bude řečeno dále.
 - typ: odstavec
   de: |-
     Ein jeder oberster Leutenant soll / als vil jm möglich / dem obersten Feldhauptman biß zů den Finden / alle seine Geschefft außrichten / damit der Oberst bei rühe bleib / den sachen notturfftig nach zugedencken / vnd an den Feinden die arbeit desto baß ertragen kündt.
   cs: |-
-    Každý nejvyšší poručík má nejvyššímu polnímu hejtmanovi, nakolik jen může, obstarávat všechny jeho záležitosti, dokud nedojdou k nepřátelům[^2], aby plukovník zůstal v klidu, mohl o věcech náležitě přemýšlet a tváří v tvář nepříteli tím lépe snesl námahu.
+    Každý nejvyšší poručík má nejvyššímu polnímu hejtmanovi, nakolik jen může, obstarávat všechny jeho záležitosti, dokud nedojdou k nepřátelům[^3], aby plukovník zůstal v klidu, mohl o věcech náležitě přemýšlet a tváří v tvář nepříteli tím lépe snesl námahu.
 - typ: odstavec
   de: |-
     Der Leutenant oder Hauptman vber den gewaltigen hauffen / sollen den Kriegsherrn / wann er im feld ist / in gemelten hauffen ordnen / vnd jn mit gůten wolgerüsten leuten / fornen / hinden vnd neben wol verwaren / soll den Fendrich ausserhalb der Ordnung / biß sie beschlossen wirt / halten / alßdann soll der Kriegsherr auß der Ordnung /
@@ -43,7 +43,10 @@ bloky:
 poznamky:
 - n: 1
   text: |-
-    V tisku *von verzuckts wegen* (od *verrücken*, odjet) – polní maršálek jede napřed vyhledat a vyměřit nové ležení, a není tedy při pochodu šiků.
+    *Oberst* zde označuje nejvyššího polního hejtmana (*Oberster Feldhauptman*), vrchního velitele vojska; podle jednotné terminologie edice „plukovník“ (srov. [[015r|list 15 r]]).
 - n: 2
+  text: |-
+    V tisku *von verzuckts wegen*, patrně za *von vorzugs wegen* („kvůli předvoji“): polní maršálek táhne napřed vyhledat a rozbít nové ležení, a není tedy u pochodu šiků.
+- n: 3
   text: |-
     V tisku (ověřeno ve skenu) chybně *biß zů den Finden* místo *Feinden*.

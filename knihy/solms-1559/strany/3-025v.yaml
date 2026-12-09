@@ -9,7 +9,7 @@ bloky:
   de: |-
     Doch ist hiebei zumercken / daß diser vnd hernachuolgender Büchsen pöck oder Züg / nit so plöckigt / gewaltig oder starck / als zum schweren Geschütz / sonder ein jedes zugeordneten stücks grösse / schwere vnd last / zuheben gemeß gemacht vnd zugericht sollen sein.
   cs: |-
-    Přitom je však třeba pamatovat, že zvedací kozy {pöck} čili kladkostroje těchto i dále uvedených děl {Büchsen} nemají být tak masivní, mohutné a silné jako u těžkého dělostřelectva {Geschütz}. Každé zařízení má být zhotoveno a upraveno tak, aby odpovídalo velikosti, váze a tíze kusu, který jím má být zvedán.
+    Přitom je však třeba pamatovat, že zvedací kozy {pöck} čili kladkostroje těchto i dále uvedených děl {Büchsen} nemají být tak masivní, mohutné a silné jako u těžkých děl. Každé zařízení má být zhotoveno a upraveno tak, aby odpovídalo velikosti, váze a tíze kusu, který jím má být zvedán.
 - typ: odstavec
   de: |-
     Der stück jedes soll auch sein eigene Ladschauffel / darzů von kopffer gemachter Plechnerbüchsen drei / haben.
@@ -60,7 +60,7 @@ bloky:
     - '114'
   - - nabíjecích lopatek
     - '6'
-    - plechových nádob {Plechbüchsen}
+    - plechových nádob
     - '18'
 - typ: odstavec
   de: |-
@@ -71,7 +71,7 @@ bloky:
   de: |-
     Die 8. stück bedörffen 8. Laden oder gefäß / vnd derselben jeden für zuspannen / alweg einem Roß auch 4. Centner zuziehen gerechnet 12. Roß / thůt Zugpferdt 96.
   cs: |-
-    Těchto 8 kusů potřebuje 8 loží {Laden} čili lafet. Před každou je třeba zapřáhnout 12 koní (počítá se, že jeden kůň utáhne rovněž 4 centy),[^2] což činí 96 tažných koní.
+    Těchto 8 kusů potřebuje 8 loží čili lafet. Před každou je třeba zapřáhnout 12 koní (počítá se, že jeden kůň utáhne rovněž 4 centy),[^2] což činí 96 tažných koní.
 - typ: odstavec
   de: |-
     So nun den acht Büchsen auch 800. Kugeln nach gefürt werden / die halten 20. Centner an eysen / darzů bedarff mann alweg einem wagen 25. Centner / oder 100. Kugeln auffzuladen gerechnet / darunder auch einer wie oben gemelt mit beschloßner truhen sein solt / Wägen 8. Zugpferdt 32.
@@ -91,7 +91,7 @@ bloky:
   de: |-
     Deßgleichen soll auch deren stuck jedes sein eigene Ladschauffel darzů mehrgemelter Plechenbüchsen drei haben.
   cs: |-
-    Stejně tak má mít každý z těchto kusů vlastní nabíjecí lopatku a k tomu tři již několikrát zmíněné plechové nádoby {Plechenbüchsen}.
+    Stejně tak má mít každý z těchto kusů vlastní nabíjecí lopatku a k tomu tři již několikrát zmíněné plechové nádoby.
 - typ: odstavec
   de: |-
     Also halten die 8 halb Cartaun an jr selbst Zeug 288 Centner.
@@ -111,7 +111,7 @@ bloky:
   de: |-
     Item zu jnen selbst auch aller anderer vorgemelter jhrer rüstung.
   cs: |-
-    Dále pro děla samotná i pro veškeré jejich ostatní výše uvedené vybavení:
+    Dále pro děla samotná i pro veškerou jejich ostatní výše uvedenou výzbroj {rüstung}:
 - typ: tabulka
   de:
   - - Wagen

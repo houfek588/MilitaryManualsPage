@@ -14,7 +14,7 @@ bloky:
   - - Item auff den 6. Augusti Kertzen kaufft in die Gruben für
     - 3. sonnen kronen.
   cs:
-  - - Dále plukovníkovi {Obersten} nad horníky {Knappen}
+  - - Dále plukovníkovi {Obersten}[^1] nad horníky {Knappen}
     - 12 zlatých
   - - Dále jsem vyplatil 12 směn, které se začaly na štole úplně vzadu v šanci {schantz}, po 6 bacenech {batz} za směnu; činí za 12 směn
     - 4 zlaté 12 bacenů
@@ -24,7 +24,7 @@ bloky:
   de: |-
     Summa 111. flo. 6 batz.
   cs: |-
-    Součet 111 zlatých 6 bacenů.[^1]
+    Součet 111 zlatých 6 bacenů.[^2]
 - typ: odstavec
   de: |-
     Das ander Geding thůt an gelt/ Summa 149. flo.
@@ -34,7 +34,7 @@ bloky:
   de: |-
     Summa summarum 300. flo. weniger 5. batzen sein von Francisco Diguardi empfangen laut seines Registers/ von Keiserlicher Maiestat selbst.
   cs: |-
-    Celkový úhrn 300 zlatých bez 5 bacenů byl přijat od Francisca Diguardiho podle jeho rejstříku {Registers}, a to od samého Jeho Císařského Veličenstva.[^2]
+    Celkový součet 300 zlatých bez 5 bacenů byl přijat od Francisca Diguardiho podle jeho rejstříku {Registers}, a to od samého Jeho Císařského Veličenstva.[^3]
 - typ: odstavec
   de: |-
     Außgab der gantzen vnnd volen Bezalung da mann auff gehört hat zugraben/ hab ich sie bezalt wie hernach steht/ hat mein Gnediger Herr Graue Reinhart von Solms/ etc. das gelt dar geliehen.
@@ -67,7 +67,7 @@ bloky:
     - 12 bacenů
   - - Dále třetí a čtvrté úkolové dílo – v jedné jámě dvě léna {lehen} a jeden sáh {Klafftern}, ve druhé jámě půldruhého léna – činí rubačům {hawern} na penězích
     - 52½ zlatého
-  - - Dále čeledínům {Knechten}, kteří u obou jam čistili
+  - - Dále čeledínům, kteří u obou jam čistili
     - 38½ zlatého
   - - Dále jsem měl čtyři [muže u] větrných měchů {Focher}, kteří ve dne i v noci odpracovali 13 směn, po 6 bacenech za směnu; činí 13 směn
     - 5 zlatých 3 baceny
@@ -94,7 +94,10 @@ bloky:
 poznamky:
 - n: 1
   text: |-
-    Součet `90 fl.` (z předchozí strany) + `12 fl.` + `4 fl. 12 b.` + 3 sluneční koruny dává tištěných `111 fl. 6 b.`, jestliže 3 koruny = `4 fl. 9 b.`, tj. 1 sluneční koruna = 23 bacenů (kurz Solms neuvádí, vyplývá jen ze součtu).
+    *Obersten vber die Knappen* – vrchní předák nad horníky, nikoli vojenský velitel; podle jednotné terminologie edice „plukovník“.
 - n: 2
+  text: |-
+    Součet `90 fl.` (z předchozí strany) + `12 fl.` + `4 fl. 12 b.` + 3 sluneční koruny dává tištěných `111 fl. 6 b.`, jestliže 3 koruny = `4 fl. 9 b.`, tj. 1 sluneční koruna = 23 bacenů (kurz Solms neuvádí, vyplývá jen ze součtu).
+- n: 3
   text: |-
     První dílo (`150 fl. 10 b.`) + druhé dílo (`13 fl. 10 b. + 10 fl. 5 b. + 13 fl. 9 b. + 111 fl. 6 b. = 149 fl.`) činí přesně `299 fl. 10 bacenů`, tedy skutečně do posledního bacenu *300 zlatých méně 5 bacenů*. Rovněž konečné vyúčtování níže (`32 fl. + 12 b. + 52½ fl. + 38½ fl. + 5 fl. 3 b. + 6 b. + 32 fl. + 1 fl. 9 b. + 2 fl.`) vychází při 15 bacenech za zlatý na přesných `165 zlatých`.

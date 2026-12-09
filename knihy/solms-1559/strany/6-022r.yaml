@@ -55,7 +55,7 @@ bloky:
   - - Dále poručík {Leutenant} Jeho knížecí Milosti
     - 100 zl.
   - - |-
-      Na 6 vysokých úřadů, totiž rytmistra {Ritmeister}, kvartýrmistra {Quartirmeister}, vachmistra {Wachmeister}, proviantmistra {Prouiantmeister}, osobního lékaře {Leibartz} a ranhojiče {Wundartz}, každému 40 zlatých; to činí v penězích
+      Na 6 vysokých úřadů {hohen Empter}, totiž rytmistra {Ritmeister}[^1], kvartýrmistra {Quartirmeister}, vachmistra {Wachmeister}, proviantmistra {Prouiantmeister}, osobního lékaře {Leibartz} a ranhojiče {Wundartz}, každému 40 zlatých; to činí v penězích
     - 240 zl.
   - - |-
       Na kaplana {Caplan}, furýra {Forirer} a písaře {Schreiber}, každému 12 zlatých přeplatku; to činí v penězích dohromady
@@ -65,11 +65,11 @@ bloky:
   - - |-
       Dále 3 korouhevníci {Fendrichen}, každému 24 zlatých za jeho úřad; to činí
     - 72 zl.
-  - - Hejtmanovi střelců za jeho úřad
+  - - Hejtmanovi {Hauptman} střelců za jeho úřad
     - 50 zl.
   - - Dále dvanáct drabantů {Trabanten}, každému 8 zlatých; to činí
     - 96 zl.
-  - - Součet strany {Summa latris} a stavu {stats}[^1]
+  - - Součet strany {Summa latris} a stavu {stats}[^2]
     - 2063 zl.
   - - |-
       Celkem: zbrojných koní {gerüster pferde} je 648, na koně po 12 zlatých; to činí
@@ -92,7 +92,7 @@ bloky:
   de: |-
     Also nach vergleichung dessen anrit gelts vnd Musterung/ auch sollichs so der Durchleuchtig/ Hochgeborn Fürst vnnd Herr/ Herr Albrecht Marggraue zu Brandenburg/ etc. auff jrer Fürstlichen gnaden vnd derselben Reutter anzug empfangen haben/ wie die Summen der Register/ auch der empfengnuß außweist/ wie volgt.
   cs: |-
-    Po porovnání příjezdného {anrit gelts} a přehlídky {Musterung} i toho, co osvícený, vysoce urozený kníže a pán, pan Albrecht, markrabě braniborský atd., obdržel na příjezd svůj a svých jezdců, vychází podle úhrnů rejstříků i [záznamu] přijatých peněz toto:
+    Po porovnání příjezdného {anrit gelts} a přehlídky {Musterung} i toho, co osvícený, vysoce urozený kníže a pán, pan Albrecht, markrabě braniborský atd., obdržel na příjezd svůj a svých jezdců {Reutter}, vychází podle úhrnů rejstříků {Register} i [záznamu] přijatých peněz toto:
 - typ: tabulka
   de:
   - - |-
@@ -116,13 +116,13 @@ bloky:
   - - |-
       Nejprve úhrn všech peněz činí dohromady na 648 koní spolu se stavem Jeho knížecí Milosti, kyrysníky, trénními koňmi a vozy
     - 11790 zl.
-  - - Příjezdné {Anritgelt} pak činí
+  - - Příjezdné pak činí
     - 5166 zl. 11 bac.
   - - |-
       A Jeho knížecí Milost obdržela na těchto 5166 zlatých a 11 bacenů {batzen}
     - 6500 zl.
   - - |-
-      Těchto 6500 zlatých přijatých peněz jsem já, Christoffel von Schawenberg, Jeho knížecí Milosti odečetl; nad [příjezdné] tak Jeho knížecí Milosti ještě zůstává přeplatek[^2]
+      Těchto 6500 zlatých přijatých peněz jsem já, Christoffel von Schawenberg, Jeho knížecí Milosti odečetl; nad [příjezdné] tak Jeho knížecí Milosti ještě zůstává přeplatek[^3]
     - 1333 zl. 4 bac.
   - - Jeho knížecí Milosti zbývá ještě [doplatit]
     - 10456 zl. 11 bac.
@@ -134,7 +134,10 @@ bloky:
 poznamky:
 - n: 1
   text: |-
-    *Summa latris* (lat. *summa lateris*) se v dalších rejstřících zkracuje *Summa lat.* *Stat* (Staat) je rozpočet na velitele, jeho dvůr a úředníky (viz [[6-021v|s. 6-021v]]). Výpočty na této straně jsou v tisku aritmeticky správné: 2063 + 9727 = 11790 zl.; 6500 − 5166 zl. 11 bac. = 1333 zl. 4 bac.; 11790 − 1333 zl. 4 bac. = 10456 zl. 11 bac.; 10456 zl. 11 bac. − 9459 = 997 zl. 11 bac.
+    Služební list (čl. 6 na [[6-017r|s. 6-017r]]) jmenuje na tomto místě komorníka (*Komormeister*), nikoli rytmistra.
 - n: 2
+  text: |-
+    *Summa latris* (lat. *summa lateris*) se v dalších rejstřících zkracuje *Summa lat.* *Stat* (Staat) je rozpočet na velitele, jeho dvůr a úředníky (viz [[6-021v|s. 6-021v]]). Výpočty na této straně jsou v tisku aritmeticky správné: 2063 + 9727 = 11790 zl.; 6500 − 5166 zl. 11 bac. = 1333 zl. 4 bac.; 11790 − 1333 zl. 4 bac. = 10456 zl. 11 bac.; 10456 zl. 11 bac. − 9459 = 997 zl. 11 bac.
+- n: 3
   text: |-
     Markrabě dostal na příjezdné zálohu 6500 zl., tedy o 1333 zl. 4 bac. více, než mu podle rejstříku náleželo; tento přeplatek komisař odečetl od celkové částky stavu a měsíčního žoldu.

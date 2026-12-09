@@ -24,7 +24,7 @@ bloky:
     - ''
   - - 'úhrnem: peníze'
     - 237 zl. 5 bac.
-  - - 'úhrnem: koně'
+  - - 'úhrnem: koně {Pferde}'
     - '25'
   - - 'úhrnem: vozy'
     - '2'
@@ -47,7 +47,7 @@ bloky:
   cs:
   - - 'Celkový součet {Summa summarum} peněz: 652 koní, v nichž je zahrnuto i 6 trubačů {Trometter}; to činí v penězích'
     - 4413 zl. 8 bac.
-  - - Dále 57 přespočetných vozních koní – jsou zahrnuti v penězích
+  - - Dále 57 přespočetných tažných koní – jsou zahrnuti v penězích
     - 753 zl. 3 bac.
   - - Trénní koně {Drosser} nejsou v příjezdném {anrit} zahrnuti.
     - ''
@@ -57,7 +57,7 @@ bloky:
   de: |-
     Ende der Register.
   cs: |-
-    Konec rejstříků.[^2]
+    Konec rejstříků {Register}.[^2]
 poznamky:
 - n: 1
   text: |-

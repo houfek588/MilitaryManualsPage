@@ -1,6 +1,10 @@
 # Knižní specifika a přepisy glosáře pro solms-1559 (3. vrstva – viz GLOSAR.md).
 # Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/<jazyk>.yaml.
 
+# Tvary, které u Solmse nikdy neznamenají pojem, na který by vedly (3. revize, revize3-glosar.md):
+#   malstat = místo srazu (ne soudní místo); anschlag = návrh, plán, rozpočet (ne pažba); Esel = osli v trénu (ne zvedací koza)
+bez_odkazu: [malstat, anschlag, anschlagen, anschlags, anschlägen, Esel, Eseln]
+
 hesla:
 - id: kocka
   tvary: [Katze]
@@ -8,3 +12,239 @@ hesla:
   tvary: [standt]
 - id: zapalny-prach
   tvary: [Zündpulver, Zündtpuluer]
+- id: vyzbroj   # Rüstung = vždy „výzbroj“ (rozhodnutí autora projektu 2026-12-09); přednost před heslem zbroj
+  tvary: [Rüstung, Röstung, Kriegsrüstung, Kriegßrüstung, Kriegßrüstungen]
+- id: vystrojeni   # Zurüstung = vždy „vystrojení“ (rozhodnutí autora projektu 2026-12-09); přednost před heslem zbroj
+  tvary: [zurüstung, Zurüstung, zu rüstung]
+
+# --- Významy, které platí v této knize (přednost před sdílenými tvary; 3. revize, revize3-glosar.md)
+- id: clanek   # Artickel = článek řádu či bestalunku, ne artikulní list (jinde vede na artikulni-list)
+  tvary: [Artickel, Artickels, Artickeln, Articul]
+- id: strana-sporu   # Partheien = strany sporu / strany (u Solmse nikdy výprava)
+  tvary: [Parthei, Partheien]
+- id: jezek-naboj   # Igel jen 3-050r = kartáčová nálož
+  tvary: [Igel]
+- id: celni-plat   # Stirn = čelní plát koňské zbroje (078r, 6-002r, 6-002v)
+  tvary: [Stirn]
+- id: zvedak   # Hebzeug = zvedák (jinde kladkostroj)
+  tvary: [Hebzeug, Hebzeugen, Hepzeug, hebgezeugen]
+- id: predni-hlidka   # vorwart × Vorzug (5-013r, 7-001v); jinde Vorwarth = předvoj
+  tvary: [vorwart]
+- id: prehlidkova-cedule   # Musterzettel = přehlídková cedule; jinde Musterzedel = přehlídkový seznam
+  tvary: [Musterzettel, Muster Zettel, Musterzedel, Muster Zedel, Musterzetel, Musterzetels]
+- id: slepy-prikop   # jinde (Lavater) blinde Gräben vede na příkop
+  tvary: [blinde Gräben, blinden gräben, verborgen Gräben]
+- id: zapalna-hmota   # jinde Feuerzeug = křesadlo
+  tvary: [Feurzeug, Feurzeugs]
+- id: tram-zaver
+  tvary: [drem, Dremlin]
+- id: velka-lod   # jinde Nachen = člun
+  tvary: [Nachen, groß Nachen, grossen Nachen]
+- id: bubenik   # Trommenschlager = bubeník (jinde vede na heslo hudba; rozhodnutí 2026-12-09)
+  tvary: [Trommenschlager, Trummenschlager, Tromenschläger, Trommenschläger, Trumenschlager]
+- id: pistec   # Pfeiffer = pištec (jinde vede na heslo hudba; rozhodnutí 2026-12-09)
+  tvary: [Pfeiffer, Pfeyffer]
+
+# --- Doplněné tvary
+- id: prehlidka
+  tvary: [Musterug]
+- id: karel-v
+  tvary: [Carolo, Carols, Karl]
+- id: ryn
+  tvary: [am Rein]
+- id: frankfurt
+  tvary: [Franckfurt]
+- id: jugurtha
+  tvary: [Juiorta]
+- id: scipio
+  tvary: [Publius Carnelius Scipio]
+
+# --- Osoby (rejstřík)
+- id: antiochos-iv
+  cs: Antiochos IV. Epifanés
+  kategorie: osoby
+  tvary: [Antiocho]
+  hledat: ['\bepifan']
+  pozn: Seleukovský král (vládl 175–164 př. n. l.), pronásledovatel Židů; jeho strašný konec líčí 2. kniha Makabejská (2 Mak 9) – Solms 1-018v.
+- id: jan-evangelista
+  cs: sv. Jan Evangelista
+  kategorie: osoby
+  tvary: [Johannes, sanct Johann]
+  hledat: ['Jan\w* Evangelist']
+  pozn: Apoštol a evangelista, jemuž Kristus na kříži svěřil svou matku (J 19,26–27) – Solms 024r, 8-009r.
+- id: marek-rek
+  cs: Marek Řek (Marcus Graecus)
+  kategorie: osoby
+  tvary: [Marco Greco, Marcus Graecus]
+  hledat: ['Mar\w* Řek', 'Graec']
+  pozn: Legendární autor středověké sbírky zápalných receptů Liber ignium (Solms 3-039r).
+- id: vergilius
+  cs: Vergilius
+  kategorie: osoby
+  tvary: [Vergilius]
+  hledat: ['\bvergili']
+  pozn: Římský básník (70–19 př. n. l.); ve středověké tradici čaroděj a vynálezce, jemuž se připisoval i válečný oheň (Solms 3-040r).
+- id: moric-sasky
+  cs: Mořic Saský
+  kategorie: osoby
+  tvary: [Hertzog Moritz, Moritz zu Sachssen, Moritzen zu Sachssen, Moritz von Sachssen, Moritzen von Sachssen, Moritz Hertzog zu Sachssen]
+  hledat: ['\bMořic\w*']
+  pozn: Mořic, vévoda (od 1547 kurfiřt) saský (1521–1553); v roce 1544 vedl jízdu ve službách Karla V. (Šestá kniha – bestalunk a přehlídky).
+- id: albrecht-alkibiades
+  cs: Albrecht II. Alkibiades
+  kategorie: osoby
+  tvary: [Margraue Albrecht, Margraff Albrecht, Marggraue Albrecht, Marggraff Albrecht, Albrecht zu Brandenburg, Margraue Albrichs von Brandenburgs]
+  hledat: ['Alkibiad', 'markrab\w* Albrecht']
+  pozn: Albrecht II. Alkibiades, markrabě braniborsko-kulmbašský (1522–1557); v roce 1544 vedl jízdu ve službách Karla V. (Šestá kniha).
+- id: christoph-von-schauenburg
+  cs: Christoph von Schauenburg
+  kategorie: osoby
+  tvary: [Christoff von Schauwenberg, Christoffel von Schawenburg, Christoffeln von Schawenburg, Christoffel von Schawenberg]
+  hledat: ['Schauenburg']
+  pozn: Císařský komisař, který spolu s Reinhardem ze Solmsu vedl v roce 1544 přehlídky jízdy (Šestá kniha).
+- id: johan-von-lier
+  cs: Johan von Lier
+  kategorie: osoby
+  tvary: [Johan von Lier]
+  hledat: ['\bLier\b']
+  pozn: Pán z Berchemu, rada Karla V.; jménem císaře vydal pokyny k shromáždění jízdy (Solms 6-004v).
+- id: andelot
+  cs: pán z Andelotu
+  kategorie: osoby
+  tvary: [Herr von Andelot, Herrn von Andelot]
+  hledat: ['Andelot']
+  pozn: Patrně Jean d'Andelot († 1556), štolba císaře Karla V.; v roce 1544 ve Špýru (Solms 6-004r).
+- id: andres-pflug
+  cs: Andres Pflug
+  kategorie: osoby
+  tvary: [Andres Pflůg, Andres Pflůgen]
+  hledat: ['\bPflug']
+  pozn: Hejtman, který naverboval část jízdy Mořice Saského (Solms 6-007v, 6-008r).
+- id: vilem-z-furstenbergu
+  cs: Vilém z Fürstenbergu
+  kategorie: osoby
+  tvary: [Wilhelm von Fürstenberg, Wilhelms von Fürstenbergs]
+  hledat: ['Fürstenberg']
+  pozn: Hrabě Vilém z Fürstenbergu (1491–1549), žoldnéřský vůdce v císařských službách (Solms 6-004v).
+- id: karel-smely
+  cs: Karel Smělý
+  kategorie: osoby
+  tvary: [Hertzog Carl, Hertzog Carlen]
+  hledat: ['Karl\w* Směl']
+  pozn: Karel Smělý, vévoda burgundský (1433–1477); v letech 1474–1475 obléhal Neuss (Solms 9-016r).
+- id: himilkon
+  cs: Himilkón
+  kategorie: osoby
+  tvary: [Himilco]
+  hledat: ['Himilk']
+  pozn: Kartáginské jméno; v Solmsově válečné karetní hře (7-006r) nejvyšší mistr dělostřelectva Hannibalovy strany.
+- id: hasdrubal
+  cs: Hasdrubal
+  kategorie: osoby
+  tvary: [Astrubal]
+  hledat: ['Hasdrub']
+  pozn: Kartáginské jméno; v Solmsově válečné karetní hře (7-006r) polní hejtman neboli místodržitel Hannibalovy strany.
+- id: syfax
+  cs: Syfax
+  kategorie: osoby
+  tvary: [Syphax]
+  hledat: ['Syfa']
+  pozn: Numidský král (3. stol. př. n. l.); v Solmsově válečné karetní hře (7-006r) šlechtic u dělostřelectva.
+- id: karthalo
+  cs: Karthalo
+  kategorie: osoby
+  tvary: [Cartalo]
+  hledat: ['Karthal']
+  pozn: Kartáginský velitel jízdy za druhé punské války; v Solmsově válečné karetní hře (7-006r) polní maršálek.
+- id: magon
+  cs: Magón
+  kategorie: osoby
+  tvary: [Mago]
+  hledat: ['Magón']
+  pozn: Kartáginské jméno (Hannibalův bratr); v Solmsově válečné karetní hře (7-006r) mistr vozové hradby.
+- id: filip-v-makedonsky
+  cs: Filip V. Makedonský
+  kategorie: osoby
+  tvary: [Philippus Macidonie Rex]
+  hledat: ['Filip\w* V\. Makedon']
+  pozn: Makedonský král (vládl 221–179 př. n. l.), Hannibalův spojenec; v Solmsově válečné karetní hře (7-006r) kapitán justice.
+- id: juba
+  cs: Juba
+  kategorie: osoby
+  tvary: [Juba]
+  hledat: ['\bJub(a|y|ou)\b']
+  pozn: Jméno numidského krále (ze Sallustia a Caesara); v Solmsově válečné karetní hře (7-006v) rytmistr.
+- id: bocchus
+  cs: Bocchus
+  kategorie: osoby
+  tvary: [Pochus]
+  hledat: ['Bocch']
+  pozn: Mauretánský král, Jugurthův tchán (Sallustius); v Solmsově válečné karetní hře (7-006v) rytmistr.
+- id: micipsa
+  cs: Micipsa
+  kategorie: osoby
+  tvary: [Micipsa]
+  hledat: ['Micips']
+  pozn: Numidský král, Masinissův syn (Sallustius); v Solmsově válečné karetní hře (7-006v) rytmistr.
+- id: hiempsal
+  cs: Hiempsal
+  kategorie: osoby
+  tvary: [Hiemsalem]
+  hledat: ['Hiempsal']
+  pozn: Numidský princ, Micipsův syn (Sallustius); v Solmsově válečné karetní hře (7-006v) rytmistr.
+- id: saburra
+  cs: Saburra
+  kategorie: osoby
+  tvary: [Sabura]
+  hledat: ['Sabur']
+  pozn: Numidský velitel (Caesarovy Zápisky o válce občanské); v Solmsově válečné karetní hře (7-006v) rytmistr.
+
+# --- Místa (rejstřík)
+- id: spyr
+  cs: Špýr
+  kategorie: mista
+  tvary: [Speir]
+  hledat: ['\bŠpýr\w*']
+  pozn: Speyer, říšské město na Rýně; v roce 1544 odtud císař řídil shromažďování jízdy (Šestá kniha).
+- id: mohuc
+  cs: Mohuč
+  kategorie: mista
+  tvary: [Meintz]
+  hledat: ['\bMohuč\w*']
+  pozn: Mainz na Rýně, přechod jízdy přes řeku (Solms 6-003v, 6-004r).
+- id: oppenheim
+  cs: Oppenheim
+  kategorie: mista
+  tvary: [Oppenheim]
+  hledat: ['Oppenheim']
+  pozn: Město na Rýně jižně od Mohuče, přechod jízdy přes řeku (Solms 6-003v, 6-004r).
+- id: kaiserslautern
+  cs: Kaiserslautern
+  kategorie: mista
+  tvary: [Keisserßlautern]
+  hledat: ['Kaiserslautern']
+  pozn: Město ve Falci na cestě od Rýna k Métám (Solms 6-004r).
+- id: landau
+  cs: Landau
+  kategorie: mista
+  tvary: [Landaw]
+  hledat: ['\bLandau']
+  pozn: Landau ve Falci, přehlídkové místo jízdy v roce 1544 (Šestá kniha).
+- id: hildesheim
+  cs: Hildesheim
+  kategorie: mista
+  tvary: [Hildeßheim]
+  hledat: ['Hildesheim']
+  pozn: Biskupské město v Dolním Sasku, odkud jezdci táhli na přehlídkové místo (Solms 6-013r, 6-013v).
+- id: brunsvik
+  cs: Brunšvik
+  kategorie: mista
+  tvary: [Braunschweig, Braunschwig]
+  hledat: ['Brunšvi']
+  pozn: Braunschweig v Dolním Sasku, odkud jezdci táhli na přehlídkové místo (Solms 6-013r, 6-026r).
+- id: neuss
+  cs: Neuss
+  kategorie: mista
+  tvary: [Neuß]
+  hledat: ['\bNeuss']
+  pozn: Město na Rýně, které v letech 1474–1475 neúspěšně obléhal Karel Smělý (Solms 9-016r).

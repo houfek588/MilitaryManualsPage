@@ -23,7 +23,7 @@ bloky:
   - ['', 'Andres Ecke.', '']
   - ['12', 'zbrojní koně', '5']
   - ['součet strany {Summa lat.}[^1]', 'koně', '51']
-  - ['', 'trénní kůň {Droß}[^2]', '1']
+  - ['', 'trénní kůň[^2]', '1']
   - ['', 'vozy', '4']
 - typ: tabulka
   de:
@@ -39,7 +39,7 @@ bloky:
 - typ: nadpis
   uroven: 3
   de: Musterzettel deren Reutter so Helweck von Rückerßhausen/ vnd Daniel Scheurschloß beworben haben/ vnd gemustert worden auff Mitwochen nach Exaudi/ den 28. tag Mai/ Anno Domini/ 1544.
-  cs: Přehlídkový lístek {Musterzettel} jezdců, které naverbovali Helweck von Rückerßhausen a Daniel Scheurschloß a kteří byli přehlédnuti {gemustert} ve středu po neděli Exaudi, 28. dne května léta Páně 1544.[^3]
+  cs: Přehlídková cedule {Musterzettel} jezdců, které naverbovali Helweck von Rückerßhausen a Daniel Scheurschloß a kteří byli přehlédnuti ve středu po neděli Exaudi, 28. dne května léta Páně 1544.[^3]
 - typ: tabulka
   de:
   - ['', 'Daniel Scheurschloß.', '']
@@ -145,7 +145,7 @@ poznamky:
 - n: 1
   text: Summa lateris – mezisoučet „strany“, tj. úseku rejstříku (v tisku vždy se svorkou); součty nemusí odpovídat celé tištěné stránce, rejstřík je ve dvou sloupcích a čte se nejprve levý, pak pravý sloupec.
 - n: 2
-  text: V přehlídkovém lístku se trénní kůň platí polovinou sazby zbrojného koně (6 zl. proti 12 zl. měsíčně).
+  text: V přehlídkové ceduli se trénní kůň platí polovinou sazby zbrojného koně (6 zl. proti 12 zl. měsíčně).
 - n: 3
   text: Neděle Exaudi (6. neděle po Velikonocích) připadla roku 1544 na 25. května, následující středa tedy skutečně na 28. května. Jména jezdců ukazují převážně na hesenskou a franskou šlechtu (dnes von der Tann, Urff, Völkershausen, Linsingen, Rückershausen); jména se ponechávají v podobě tisku.
 - n: 4

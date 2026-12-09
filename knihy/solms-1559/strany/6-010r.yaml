@@ -92,9 +92,9 @@ bloky:
   - ['1', 'Přehlídka dvorské družiny vévody Mořice činí podle přehlídkového rejstříku {Muster Registers} dohromady', '2548 zl.']
   - ['2', 'Přehlídka Andrese Pflüga činí vše dohromady', '4460 zl.']
   - ['3', 'Přehlídka Hennickena von Portfel činí vše dohromady', '1434 zl.']
-  - ['4', 'Přehlídka Helwiga von Rückerßhausen a Daniela Scheurschloße činí podle přehlídkového lístku {Musterzetels} dohromady', '2220 zl.']
+  - ['4', 'Přehlídka Helwiga von Rückerßhausen a Daniela Scheurschloße činí podle přehlídkové cedule dohromady', '2220 zl.']
   - ['', 'součet strany', '10662 zl.']
-  - ['1', 'Na stav vévody Mořice náleží Jeho knížecí Milosti ze 699 koní {pferde} od každého jeden zlatý, činí', '699 zl.']
+  - ['1', 'Na stav vévody Mořice náleží Jeho knížecí Milosti ze 699 koní {pferde} od každého jeden zlatý, činí[^2]', '699 zl.']
   - ['2', 'Na každých 100 koní připadá jeden drabant {Drabant}, to je 7 drabantů, každému osm zlatých, činí', '56 zl.']
   - ['3', 'Na 50 koní připadá jeden rotmistr {Rotmeister}, náleží mu 25 zlatých, činí', '350 zl.']
   - ['4', 'Na každých 100 koní připadá jeden podkovář {Huffschmidt} a každému 12 zlatých přeplatku, činí', '84 zl.']
@@ -106,3 +106,6 @@ bloky:
 poznamky:
 - n: 1
   text: Rotenhausen – snad francký rod von Rotenhan; jejich podíl se započítal, přestože se k přehlídce nedostavili. Součty položek 9–12 (41 koní) i celkových 152 koní tuto rotu zahrnují.
+- n: 2
+  text: |-
+    Zbrojných koní je ve čtyřech rejstřících celkem 713 (166 + 293 + 102 + 152); hejtmanský zlatý se tu však počítá jen ze 699 koní a z tohoto počtu vycházejí i drabanti, rotmistři a podkováři. Rozdíl 14 koní tisk nevysvětluje.

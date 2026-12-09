@@ -44,25 +44,25 @@ bloky:
   - ['', 'trénních koní {Drosser}', '1']
   - ['', 'vozů', '3']
   - ['', 'Johan von Ratzenberg.', '']
-  - ['7', 'Dále: měl na přehlídkové místo {Musterplatz} 28 mil {Meiln} a 9 dní byl se 7 koňmi na cestě a ve stání; na koně 6 bacenů', '30 zl. {flo.} 12 bac.']
+  - ['7', 'Dále měl na přehlídkové místo {Musterplatz} 28 mil {Meiln} a 9 dní byl se 7 koňmi na cestě a ve stání; na koně 6 bacenů', '30 zl. 12 bac.']
   - ['', 'vůz', '9 zlatých']
   - ['', 'suma', '39 zlatých 12 bacenů']
   - ['', 'Andres von Ecken.', '']
-  - ['8', 'Dále: měl z Hildesheimu na přehlídkové místo 32 mil a 12 dní byl s 5 koňmi na cestě a ve stání; na každého koně každý den 6 bacenů, za 12 dní a 5 koní', '24 zlatých']
+  - ['8', 'Dále měl z Hildesheimu na přehlídkové místo 32 mil a 12 dní byl s 5 koňmi na cestě a ve stání; na každého koně každý den 6 bacenů, za 12 dní a 5 koní', '24 zlatých']
   - ['', 'součet strany', '24 zlatých']
   - ['', 'Jost von Altar Mandelsa.[^2]', '']
-  - ['9', 'Dále: měli na přehlídkové místo 36 mil a 12½ dne byli na cestě a ve stání; na koně za den počítáno 6 bacenů', '32 zl. 6 bac.']
+  - ['9', 'Dále měli na přehlídkové místo 36 mil a 12½ dne byli na cestě a ve stání; na koně za den počítáno 6 bacenů', '32 zl. 6 bac.']
   - ['', 'vůz', '10 zlatých 12 bacenů']
   - ['', 'suma', '43 zlatých 3 bacenů']
   - ['', 'Conradt von Mandelsa.', '']
-  - ['10', 'Dále: měl na přehlídkové místo 36 mil a 13½ dne byl se 6 koňmi na cestě a ve stání; na koně 6 bacenů', '32 zlatých 6 bacenů']
+  - ['10', 'Dále měl na přehlídkové místo 36 mil a 13½ dne byl se 6 koňmi na cestě a ve stání; na koně 6 bacenů', '32 zlatých 6 bacenů']
   - ['', 'suma', '32 zlatých 6 bacenů']
   - ['součet strany', 'peněz', '139 zlatých 6 bacenů']
   - ['', 'koní', '26']
-  - ['', 'trénních koní {Droß}', '0']
+  - ['', 'trénních koní', '0']
   - ['', 'vozů', '2']
   - ['', 'Vick a Jost von Velten.', '']
-  - ['13', 'Dále: měli na přehlídkové místo 38 mil a 13½ dne byli s 12 koňmi na cestě a ve stání; na koně za den 6 bacenů', '64 zl. 12 bac.[^3]']
+  - ['13', 'Dále měli na přehlídkové místo 38 mil a 13½ dne byli s 12 koňmi na cestě a ve stání; na koně za den 6 bacenů', '64 zl. 12 bac.[^3]']
   - ['', 'jeden vůz činí na penězích', '10 zlatých 12 bacenů']
   - ['', 'suma', '75 zlatých 9 bacenů']
   - ['součet strany', 'peněz', '75 zl. 9 bac.']
@@ -76,7 +76,7 @@ bloky:
   - ['Summarum aller Wagen ist 8/ thůn an gelt', '81 gulden 12 batz.']
   - ['Summarum alles gelt der pferde/ Drosser vnd wägen ist samptlich', '610 gulden 1½ batzen.']
   cs:
-  - ['Jezdeckých koní je celkem 104, činí na penězích', '520 zl. 12 bac.']
+  - ['Jezdeckých koní je celkem 104, činí na penězích', '520 zl. 12 bac.[^4]']
   - ['Všech trénních koní je celkem 3, činí na penězích', '7 zlatých 7½ bac.']
   - ['Všech vozů je celkem 8, činí na penězích', '81 zlatých 12 bac.']
   - ['Úhrn všech peněz za koně, trénní koně a vozy činí celkem', '610 zlatých 1½ bacenu']
@@ -84,6 +84,9 @@ poznamky:
 - n: 1
   text: Součet strany za položky 3–6 (Christoffel von Bortzfelt až Rudolff von Bortzfelt). Tisková chyba – tištěná částka 139 zl. 6 bac. je převzata ze součtu položek 7–10 níže; položky 3–6 dávají 237 zl. 9 bac. Správnost této hodnoty potvrzuje celkový součet (157 zl. 7½ bac. + 237 zl. 9 bac. + 139 zl. 6 bac. + 75 zl. 9 bac. = 610 zl. 1½ bac.). Počty koní, trénních koní a vozů sedí.
 - n: 2
-  text: Tisk „Jost von Altar Mandelsa“ se slovesem v množném čísle („haben … sind“); jde patrně o Josta von Alten a [Gieße] von Mandelsen z přehlídkového lístku Henickena von Bortzfelt [[6-009r|na listu 9]]. Položka neuvádí počet koní.
+  text: Tisk „Jost von Altar Mandelsa“ se slovesem v množném čísle („haben … sind“); jde patrně o Josta von Alten a [Gieße] von Mandelsen z přehlídkové cedule Henickena von Bortzfelt [[6-009r|na listu 9]]. Položka neuvádí počet koní.
 - n: 3
-  text: Číslování položek přeskakuje z 10 na 13 – Vick a Jost von Velten jsou dvě osoby (v přehlídkovém lístku položky 8 a 10).
+  text: Číslování položek přeskakuje z 10 na 13 – Vick a Jost von Velten jsou dvě osoby (v přehlídkové ceduli položky 8 a 10).
+- n: 4
+  text: |-
+    Jednotlivé částky za koně dávají dohromady 521 zl. 0 bac. a za trénní koně 7 zl. 4½ bac.; obě tištěné částky se tedy liší o 3 bacenů opačným směrem a celkový úhrn 610 zl. 1½ bac. sedí.
