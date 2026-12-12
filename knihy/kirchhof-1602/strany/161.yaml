@@ -1,0 +1,47 @@
+id: '161'
+list: '161'
+strana: recto
+sken: 173
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: LXXII. Wie mit den Gefangenen gebaret wirdt / vnd Ranzonen.
+  cs: LXXII. Jak se zachází se zajatci a o výkupném {Ranzonen}
+- typ: odstavec
+  de: |-
+    BJß daß ein Theil erlegt / vnd den Rücken zu kehren gedrungen / gehet es Stich vmb Stich: Darnach aber / was nicht den Füssen zusprechen mag / wirdt entweder erstochen oder gefangen: Doch die Häuptleut vom Adel vnd andere grosse Hansen / werden allhie / wie sonst in allen andern Dingen / auch besser dann andere gehalten: Ohne daß sie mit grosser Summa Geldt / sich meinst Theil lösen / vnd das Mahl bezahlen müssen. Dazu sich offt einer dem andern abkaufft / jnen also jr Vermögen daheim gar außzupressen. Den alten war gebräuchlich / sich lösen mit seiner Besoldung / oder derer Werth.
+  cs: |-
+    Dokud jedna strana není poražena a donucena obrátit se zády, jde to ránu za ránu. Potom však, kdo se nemůže zachránit nohama, je buď proboden, nebo zajat. Hejtmani {Häuptleut} ze šlechty a jiní velcí páni[^1] se však i zde, jako ve všech jiných věcech, těší lepšímu zacházení než ostatní – jenže se většinou musejí vykoupit velkou sumou peněz a zaplatit útratu.[^2] Navíc je často jeden od druhého odkupuje, aby z nich tak vymačkal i všechen majetek, který mají doma. Dříve bývalo zvykem vykoupit se svým žoldem {Besoldung} nebo jeho hodnotou.[^3]
+- typ: odstavec
+  de: |-
+    Die gemeinen Knecht aber / nach dem sie aller jhrer Rüstung vnd Wehren beraubt / werden / wann sie etliche Monat gegen diesen Herrn / der im Feldt obgelegen / nicht zu dienen geschworen / mit weissen Stäblein darvon gelassen.
+  cs: |-
+    Prostí knechti {Knecht} však, když je oberou o všechnu zbroj {Rüstung} a zbraně {Wehren}, jsou propuštěni s bílými hůlkami,[^4] jakmile přísahají, že několik měsíců nebudou sloužit proti tomu pánovi, který v poli zvítězil.[^5]
+- typ: nadpis
+  uroven: 2
+  de: LXXIII. Trossz deß geschlagenen Hauffens.
+  cs: LXXIII. Trén poraženého vojska
+- typ: odstavec
+  de: |-
+    PLünderung vnd Entblössung alles dessen / was bey dem Trossz funden / wirdt keines verschonet / sie seyen dann vorhin außgerissen. Die leichten Weiber / die sonsten einen vmb den andern zu geben pflegen / trawren vmb solchen Glücksfall so viel weniger. Arme redtliche Ehefrauwen aber / da die in der Feindt Hauffen nicht eben bekandte Knechte / oder Weiber antreffen / bey denen sie sich vor Vnehr bewahren mögen / müssen / so sie nicht eines jedern Fußtuch / vnnd seinem Muhtwillen vnderthan seyn wöllen / jhr Trawren an andere
+  cs: |-
+    Při plenění a obírání o všechno, co se u trénu {Trossz} najde, se nikoho nešetří, leda by předtím utekli. Lehké ženy, které i jindy obvykle mění jednoho [muže] za druhého, truchlí nad takovým obratem štěstěny o to méně. Ubohé počestné manželky však, pokud v nepřátelském vojsku nenarazí zrovna na známé knechty nebo ženy, u nichž by se mohly uchránit před potupou, musejí – nechtějí-li být rohožkou pod nohama každého[^6] a poddat se jeho svévoli – svůj zármutek odložit na jiná
+poznamky:
+- n: 1
+  text: grosse Hansen – hovorově „velcí páni“, tj. urození a vznešení zajatci.
+- n: 2
+  text: |-
+    das Mahl bezahlen – doslova „zaplatit hostinu“; úsloví ve smyslu nést útraty, odnést to.
+- n: 3
+  text: |-
+    Den alten war gebräuchlich – „u starých“, tj. dříve; srov. str. 180: obvyklé výkupné bývalo za dřívějších časů jeden měsíční žold.
+- n: 4
+  text: |-
+    Bílá hůlka byla znamením odzbrojeného, propuštěného zajatce nebo kapitulující posádky, která odcházela bez zbraní („mit weißen Stäblein abziehen“).
+- n: 5
+  text: |-
+    Marginálie: Gemeiner Knecht Verschwerung. (Odpřisáhnutí prostých knechtů – přísaha, že po určitou dobu nebudou sloužit proti vítězi.)
+- n: 6
+  text: Fußtuch – doslova „hadr na nohy, rohožka“.

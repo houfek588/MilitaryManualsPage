@@ -1,0 +1,37 @@
+id: '021'
+list: '21'
+strana: recto
+sken: 33
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ersetzen: Darüber sie jederzeit der Anzahl ein Verzeichnuß der Oberkeit / sich darnach zu richten / vberreichen sollen. Vnd so viel jetzt von den Festungen / da noch kein Feindt vorhanden / in gemein.
+  cs: |-
+    doplnit; a o tom množství by měli vždy předložit vrchnosti {Oberkeit} seznam, aby se podle něho mohla řídit. A tolik nyní obecně o pevnostech v době, kdy ještě není nablízku nepřítel.
+- typ: nadpis
+  uroven: 2
+  de: XXIII. Auff Belägerung / wie sich zu rüsten.
+  cs: XXIII. Jak se chystat na obležení
+- typ: odstavec
+  de: |-
+    WEre man aber durch offene Absag oder Feindsbrieffe (darvon wirdt vnden ein eygner Tittel folgen) oder durch gewisse Kundtschafft (deren man nimmer / vnangesehen / was Kostens darauff lieffe / mangeln soll) eines feindtlichen Vberzugs verwarnet oder vermuhtlich: soll Kleinmühtigkeit ferrn / ab vnd hin seyn / vnnd wie Hiskia der König thät in seiner noht / die Sachen erstlich Gott heymgebracht vnd befohlen / darnach die bestelten Obersten vnd Kriegsleut gemahnet werden / eylendts gute / kecke vnd muhtige / keine vngeübte / oder deß Schimpffs vngewohnete Knecht zu werben / vnd in die Festung zu verschaffen. Wer auch die Festung oder Statt deren weyte / vnd zu gebrauchen von nöhten / Hofleute / daß man auch etliche bey zeiten / die wol gerüst / zu wegen brächte.
+  cs: |-
+    Bude-li však člověk otevřenou opovědí {Absag} neboli odpovědními listy {Feindsbrieffe}[^1] (o nich bude níže následovat zvláštní kapitola) anebo spolehlivými vyzvědy (o něž nesmí být nikdy nouze, ať by to stálo cokoli) varován před nepřátelským vpádem, nebo dá-li se takový vpád předpokládat, ať je malomyslnost daleko pryč. A jak to učinil král Ezechiáš ve své nouzi[^2], má se věc nejprve odevzdat a poručit Bohu; potom se mají napomenout najatí plukovníci {Obersten} a válečníci {Kriegsleut}, aby rychle naverbovali dobré, smělé a odvážné knechty {Knecht}, žádné necvičené ani boje nezvyklé, a dopravili je do pevnosti {Festung}. A bude-li pevnost nebo město tak rozlehlé, že je třeba použít i dvořanů {Hofleute}[^3], ať se včas opatří také několik dobře vyzbrojených.
+- typ: odstavec
+  de: |-
+    Doch ist hierin guter Fürsichtigkeit nöhtig / damit nicht zu viel / noch zu wenig Volck in die Festung geführet werde. Wann / wie Mangel am Volck / nicht alle stätt vnd Plätz / vorm Feindt beschirmen mag. Also auch / da eine Statt oder Festung vbermenget / wirdt viel Proviandt / daran man sonst bey rechter Zahl lange Zeit gnug hett / der gestalt mit dem vbrigen Volck vnnützlich verschwendet vnd vmbbracht: vnd mögen sie die Belägerung / weil Hunger der Auffgebung geneigt / in die Harr nicht erleyden oder dulden. Entstehet auch / wo viel Leut an einem engen Ort bey einander verschlossen / auß vielem Gestanck / desto ehe vnvermeidliche Kranckheit vnd Sterben.
+  cs: |-
+    Přitom je však třeba dobré prozíravosti, aby se do pevnosti nepřivedlo příliš mnoho ani příliš málo lidu. Neboť jako při nedostatku lidu nelze ubránit před nepřítelem všechna místa a stanoviště, tak také, je-li město nebo pevnost přeplněno, přebytečný lid zbytečně promrhá a zničí mnoho proviantu {Proviandt}, kterého by jinak při náležitém počtu bylo dost na dlouhou dobu; a obležení pak nemohou obléhání nadlouho snášet a vydržet, protože hlad vede ke vzdání. A kde je mnoho lidí zavřeno pohromadě na těsném místě, vzniká z velkého zápachu tím dříve nevyhnutelná nemoc a umírání.
+poznamky:
+- n: 1
+  text: |-
+    Absag, Feindsbrieffe – opověď, odpovědní listy, jimiž se podle středověkého práva pře (Fehde) předem vypovídalo nepřátelství.
+- n: 2
+  text: |-
+    Marginálie: „4. Reg. 19. Isa. 35.“ – 4. kniha Královská podle Vulgáty = 2 Kr 19; v Izajášovi vypráví o Ezechiášovi a asyrském obležení Jeruzaléma kap. 36–37 (tisk „35“).
+- n: 3
+  text: |-
+    Hofleute – dvořané, tj. dobře vyzbrojená jízdní družina knížecího dvora (šlechtici a dvorská čeleď).

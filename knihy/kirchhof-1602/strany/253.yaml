@@ -1,0 +1,53 @@
+id: '253'
+list: '253'
+strana: recto
+sken: 265
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Auch soll allhie in diesem Läger jhre Namen der Scharpffrichter an den Galgenposten / oder sonst an eine darzu auffgerichte Seul / darmit sich männiglich vor solchen Schelmen zu hüten wisse / öffentlich zu sehen / anschlagen.
+  cs: |-
+    Také má kat {Scharpffrichter} zde v tomto ležení {Läger} jejich jména veřejně na odiv přibít na sloup šibenice nebo jinak na sloup k tomu vztyčený, aby se každý věděl mít před takovými šelmami na pozoru.
+- typ: odstavec
+  de: |-
+    Mit solchem allen geschicht dem Rechten gnugsam Vollstreckung. Gesprochen im Feldtläger für N. (oder im Läger zu N.) an N. Monatstag / etc. Anno / etc.
+  cs: |-
+    Tím vším se právu dostává dostatečného výkonu. Vyneseno v polním ležení před N. (nebo v ležení u N.) dne N. měsíce atd., léta atd.“
+- typ: nadpis
+  uroven: 2
+  de: XXXIV. Stab brechen.
+  cs: XXXIV. Zlomení hole
+- typ: odstavec
+  de: |-
+    AVff ein solchs / vnnd vorige Malefitzische Händel / Vrtheil / bricht der Schultheiß / mit Befehlung Gott die Seel / vnnd den Raben (oder den Würmen) das Fleisch / den Stab / im Nahmen deß Vatters / vnd deß Sohns / vnd deß heyligen Geistes.
+  cs: |-
+    Po takovém rozsudku {Vrtheil} a po předchozích hrdelních věcech zlomí rychtář {Schultheiß} hůl {Stab}[^1] ve jménu Otce i Syna i Ducha svatého a poručí duši Bohu a tělo havranům (nebo červům).
+- typ: odstavec
+  de: |-
+    Es wirdt aber manchmal an solch Vrtheil zu Endt ein Vorbehalt gehefftet: Daß so etliche der vorbenennten / wie viel beschicht / von Feinden / daß es niemandt bewust / gefangen / auch durch Kranckheit oder andere Verhinderung aussenblieben weren / vnd dessen gnugsame schrifftliche / versiegelte / oder lebendige Vrkundt vorhanden: Wirdt es vor einem gantzen offenen Hauffen vnd Regiment / da sie erscheinen / erkläret / vnd sie durch einhellige Mehr wider in jre vorige Ehr gesetzt vnd gut gemacht: Vnd jhm (oder jhnen) dessen vom Schultheissen vnd vnder seinem Siegel ein schrifftlicher Beweiß mitgetheilt. Besihe oben.
+  cs: |-
+    K takovému rozsudku se však někdy na konec připojuje výhrada: kdyby někteří z výše jmenovaných, jak se často stává, byli zajati nepřítelem, aniž by o tom kdo věděl, nebo se nedostavili pro nemoc či jinou překážku a existovalo by o tom dostatečné písemné, zapečetěné nebo živé svědectví,[^2] vyhlásí se to, až se dostaví, před celým veřejně shromážděným vojskem a plukem {Regiment}, jednomyslným hlasováním {Mehr} se jim vrátí jejich předešlá čest a napraví se to; a rychtář mu (nebo jim) o tom vydá písemný doklad pod svou pečetí. Viz výše.[^3]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    XXXV. Kundtschafft zu verfassen / vnd Warnung vorm Falschen oder Meyneidt.
+  cs: |-
+    XXXV. Jak sepsat svědectví a varování před křivým svědectvím neboli křivou přísahou
+- typ: odstavec
+  de: |-
+    WElche Partey Kundtschafften zu verhören begehret / soll jhre Zeugen dem Schultheissen / mit
+  cs: |-
+    Která strana žádá o vyslechnutí svědectví {Kundtschafften}, má rychtáři oznámit své svědky se
+poznamky:
+- n: 1
+  text: |-
+    Zlomením soudní hole rychtář stvrzuje, že rozsudek je konečný a soud nad odsouzeným skončil; zde nad odsouzenými v nepřítomnosti.
+- n: 2
+  text: |-
+    lebendige Vrkundt – „živé svědectví“, tj. výpověď žijících svědků (na rozdíl od listin).
+- n: 3
+  text: |-
+    Odkaz na kap. XXXI ([[251|s. 251]]), kde je vzor výroku o osvobození a vydání soudního potvrzení.

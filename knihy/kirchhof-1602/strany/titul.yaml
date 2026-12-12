@@ -1,0 +1,60 @@
+id: titul
+list: titulní list [1] r
+strana: recto
+sken: 1
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    MILITARIS DISCIPLINA, Das ist: Kriegs Regiments Historische vnnd außführliche Beschreibung:
+  cs: |-
+    MILITARIS DISCIPLINA, to jest: Dějepisný a podrobný popis válečného řádu {Kriegs Regiments}:[^1]
+- typ: odstavec
+  de: |-
+    Wie / vnd was massen / solches bey vnsern löblichen Vorfahren / vnd der alten Mannlichen Teutschen Nation vorzeiten / innsonderheit aber bey den Großmächtigsten Keysern / Maximiliano I. vnd Carolo V. vnd folgendts in vblichem Gebrauch gehalten / auch nach vnd nach verbessert worden: In drey vnderschiedliche Discurß oder Bücher abgetheilet.
+  cs: |-
+    Jak a jakým způsobem jej zachovávali naši chvalní předkové a starý mužný německý národ za dávných časů, zvláště však za nejmocnějších císařů Maxmiliána I. a Karla V. a potom v obvyklé praxi, a jak byl postupně zdokonalován. Rozděleno do tří různých rozprav čili knih.
+- typ: odstavec
+  de: |-
+    In welcher Erstem / weitläufftig erkläret vnd angezeiget wirdt / welcher Gestalt es jederzeit in Festungen vnnd Besatzungen / am füglichsten vnnd allerbesten / anzustellen:
+  cs: |-
+    V první z nich se obšírně vykládá a ukazuje, jak je nejvhodnější a nejlepší jej vždy zařídit v pevnostech {Festungen} a posádkách {Besatzungen};
+- typ: odstavec
+  de: |-
+    Im Andern aber nottürfftiglich / vnd nach längs außgeführet / vnnd dargethan wirdt / was in Bestallung hoher vnnd anderer Empter / vnder ein Regiment Fußvolck gehörig: Deßgleichen in Bewerben / Musterplatz / Articulsbrieff / Musterung / Zug vnnd Schlachtordnung / Lägerschlagen / Auffsein / Bevrlauben / Gardthauffen / etc. gewöhnlich vnd nohtwendig: Vnd dann auch / was für Orationes Commendatoriæ, Adhortatoriæ, etc. hierzu pflegen gebraucht zu werden.
+  cs: |-
+    ve druhé se pak náležitě a obšírně podává a dokládá, co náleží k obsazení vysokých i jiných úřadů {Empter} pluku {Regiment} pěchoty {Fußvolck}, rovněž co je obvyklé a nutné při verbování, na přehlídkovém místě {Musterplatz}, u artikulního listu {Articulsbrieff}, při přehlídce, pochodu a bitevním šiku {Schlachtordnung}, při rozbíjení ležení, vytahování[^2], propouštění, u houfů gartujících knechtů {Gardthauffen} atd.; a pak také, jaké řeči doporučující, povzbuzující atd. (Orationes Commendatoriae, Adhortatoriae) se při tom obvykle užívají;
+- typ: odstavec
+  de: |-
+    So auch im Dritten / wie das Stehendt Recht / Recht vor dem gemeinen Mann / oder den langen Spiessen: Letztlich / wie Malefitz Recht der Justitien gemäß / ordentlich soll vnd mag gehalten werden.
+  cs: |-
+    a rovněž ve třetí, jak se má a může řádně vést stanné právo[^3], soud před obcí {gemeinen Mann} čili dlouhými píkami {langen Spiessen} a konečně, podle spravedlnosti, hrdelní právo {Malefitz Recht}.
+- typ: odstavec
+  de: |-
+    Der mehrertheil alles / nach den fürnembsten Puncten auß eygener Erfahrung / gantz fleissig vnd eygentlich beschrieben / vnnd an Tag gegeben: Deßgleichen zuvor niemals in Truck außgangen.
+  cs: |-
+    To vše je z větší části podle nejdůležitějších bodů z vlastní zkušenosti velmi pilně a přesně popsáno a vydáno na světlo; nic takového dosud nikdy nevyšlo tiskem.
+- typ: odstavec
+  de: |-
+    Durch Hans Wilhelmen Kirchhoff / deß Fürstlichen Hauses Spangenbergs jetzigen Burggrafen.
+  cs: |-
+    Sepsal Hans Wilhelm Kirchhof, nynější purkrabí knížecího hradu Spangenberg[^4].
+- typ: odstavec
+  de: |-
+    Gedruckt zu Franckfurt am Mayn / durch Joachim Brathering / Im Jahr 1602.
+  cs: Vytištěno ve Frankfurtu nad Mohanem u Joachima Bratheringa léta 1602.
+poznamky:
+- n: 1
+  text: |-
+    Titulní list je tištěn černě a červeně. Rukou jsou připsány signatura knihovny „240.30 Quod. (2)“ a na pravém okraji „p. 774“ (nejspíš odkaz starého katalogu); do přepisu nepatří. Výraz Kriegs Regiment zde znamená celé válečné zřízení a správu vojska, nikoli útvar.
+- n: 2
+  text: |-
+    Auffsein – čtení nejisté: písmeno za „Auffſ-“ je špatně otištěné, lze číst i „Auffſern“. V dobové vojenské řeči „aufsein“ = zvednout se, vytáhnout z ležení na pochod.
+- n: 3
+  text: |-
+    Stehendt Recht – „stojící“ (stanné) právo, řádný vojenský soud pod širým nebem s rychtářem a přísedícími; Kirchhof ho ve třetí knize odlišuje od soudu před obcí neboli práva dlouhých pík a od hrdelního práva.
+- n: 4
+  text: |-
+    Spangenberg – hrad a úřad v lantkrabství Hesensko-Kasselském; Kirchhof tu byl od roku 1584 purkrabím (správcem) lantkraběcího hradu.

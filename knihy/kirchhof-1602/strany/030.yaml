@@ -1,0 +1,42 @@
+id: '030'
+list: '30'
+strana: verso
+sken: 42
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    dergleichen Instrumenten / neben Mülten / Wannen / liesse zusammen in eygen gewiß Hauß tragen. Da ja der andern im Zeughauß zerrinnen würden / diese behendt zu finden weren. Wie nun jeder das seine auffschreiben liesse / möchte er es / wann der Feindt abzöge / wider / oder für das so da mangelt / gebührliche Bezahlung empfahen.
+  cs: |-
+    podobných nástrojů, spolu s necky a opálkami[^1], snést dohromady do jednoho určitého domu. Kdyby se totiž ostatních ve zbrojnici {Zeughauß} nedostávalo, byly by tyto rychle po ruce. A protože si každý dal to své zapsat, může je dostat zpět, až nepřítel odtáhne, nebo za to, co chybí, obdržet náležitou úhradu.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    XXXII. Proviandt der Festung / so man zuhalten gedenckt / am meinsten nöhtig.
+  cs: XXXII. Proviant je pro pevnost, kterou chceme udržet, nejpotřebnější
+- typ: odstavec
+  de: |-
+    ALle Festung / starcker Baw / vnd ander Rüstung / würde wenig vorträglich / da nicht auch würde Speiß vnd Tranck vorhanden seyn. Deßwegen dem Proviandtmeister wil von nöhten seyn / wie viel Personen / groß vnnd klein / vberhaupt schon in der Festung / zu erforschen / auch was noch darüber hineyn kommen werde oder möcht. Letztlich zu beschriebener gewisser Zahl noch etliche hundert vngewisse zulegen / vnd Summa machen: Alsdannn mag er sehen / was täglich an Fleisch / Korn oder Mehl / Weytzen / Brodt / etc. (dann jedem sein gewisse Gewicht vnd Zahl zu reychen ist) also ein Wochen / Monat oder Jahr auffgehen wolte. Gleicher gestalt mit Außrechnung / Wein / Bier / darnach mit der Brawfrucht / Maltz / Hopffen / etc. gebüren. Wolte es mit dem Fruchtmalen etwas eyngezogener werden / were der Gersten zu mältzen abzubrechen / vnnd ins Backhauß zu wenden / köndte man je auch besser mit den Gänsen trincken dann essen. Wirdt also viel Proviandt / wie viel auff die vngewisse zugelegt Zahl Volcks gerechnet / an den andern / so da seynd / gesparet.
+  cs: |-
+    Veškeré opevnění, pevná stavba a ostatní výzbroj by byly málo platné, kdyby nebylo k dispozici také jídlo a pití. Proto bude zapotřebí, aby proviantmistr {Proviandtmeister} zjistil, kolik osob, velkých i malých, je v pevnosti {Festung} už teď celkem, a také kolik jich tam ještě navíc přijde nebo by mohlo přijít. Nakonec má k tomuto zapsanému určitému počtu připočíst ještě několik set nejistých a udělat součet. Potom[^4] může vidět, kolik masa, obilí či mouky, pšenice, chleba atd. by denně, a tedy za týden, měsíc nebo rok spotřebovalo (neboť každému se má vydávat jeho určená váha a počet). Stejně je třeba postupovat při propočtu vína a piva a potom obilí na vaření piva, sladu, chmele atd. Kdyby bylo třeba s mletím obilí poněkud šetřit, mělo by se přestat sladovat ječmen a obrátit ho do pekárny; vždyť s husami se dá spíš pít než jíst.[^2] Tak se na těch, kdo tam skutečně jsou, ušetří tolik proviantu {Proviandt}, kolik se počítalo na onen nejistý připočtený počet lidí.
+- typ: odstavec
+  de: |-
+    Habern vor die Reyssigen vnd andere Pferde / muß nicht auß dem Register bleiben.
+  cs: |-
+    Ani oves pro jízdu {Reyssigen} a ostatní koně {Pferde} nesmí v soupisu chybět.
+- typ: odstavec
+  de: Grütz / geschelte Gersten / Erbeis / Bonen / Linsen / seyndt als
+  cs: Kroupy, loupaný ječmen, hrách, boby a čočka[^3] jsou jakožto
+poznamky:
+- n: 1
+  text: |-
+    „Mülten / Wannen“ – necky (Mulde) a opálky či vany (Wanne), v nichž se při stavebních pracích nosila zemina.
+- n: 2
+  text: |-
+    „köndte man je auch besser mit den Gänsen trincken dann essen“ – úsloví „pít s husami“ znamená pít vodu: pivo lze nahradit vodou, chléb však ničím.
+- n: 3
+  text: 'Marginálie: „Küchenspeiß.“ (kuchyňské pokrmy)'
+- n: 4
+  text: 'V tisku „Alsdannn“ (tisková chyba za „Alsdann“).'

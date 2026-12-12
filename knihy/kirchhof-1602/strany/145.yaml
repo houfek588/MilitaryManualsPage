@@ -1,0 +1,48 @@
+id: '145'
+list: '145'
+strana: recto
+sken: 157
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    die Ohren fleissig zuspitzen vnd horchen / dann demselbigen gilt es seinen Batzen zum ersten. Vergeß er auch die Losung / vnd da jhn der Befehlhaber drumb fragte / vnnd nicht recht antwortet / mag er solchen darnider schlagen.
+  cs: |-
+    [je třeba] bedlivě nastražit uši a naslouchat, neboť on první nastavuje kůži.[^1] Kdyby také zapomněl heslo {Losung} a velitel {Befehlhaber} se ho na ně zeptal a on neodpověděl správně, smí ho velitel srazit k zemi.
+- typ: odstavec
+  de: |-
+    Die andern Schar vnd Schildtwachten / dürffen sich bey einem Fewerlein / der Gelegenheit nach / etwas erwärmen.
+  cs: |-
+    Ostatní stráže a hlídky {Schildtwachten} se smějí podle okolností trochu ohřát u ohníčku.[^2]
+- typ: odstavec
+  de: |-
+    Beyläufftig vmb Mitternacht (kan man Schlagvhren hören / ists am besten) lassen die Befehlshaber die Spiel hören / vnd thun Scharwacht / das ist / besehen ein Schildtwacht nach der andern. Besichtigen / doch stillschweigendt / die eussersten Schildtwachten / forschen heymlich nach der Losung / oder was man vernommen habe / oder noch vernemme / alles fein gründtlich vnnd vmbständtlich. Verfügen sich demnach wider zum Fähnlein: biß Morgens der Tag hergehet / führen sie abermal mit dem Spiel / solche gesagte eusserste Schildtwachten ab / vnd bey das Fähulein / vnd als dann sämptlich nach dem Läger.
+  cs: |-
+    Přibližně o půlnoci (lze-li slyšet bicí hodiny, je to nejlepší) dají velitelé zaznít hudbě {Spiel} a konají obchůzku {Scharwacht}, to jest prohlížejí jednu hlídku za druhou.[^3] Prohlédnou, avšak mlčky, nejzazší hlídky, tajně se vyptají na heslo a na to, co kdo zaslechl nebo ještě slyší, všechno pěkně důkladně a podrobně. Potom se zase odeberou k praporci {Fähnlein}. Když ráno nastane den, odvedou opět s hudbou řečené nejzazší hlídky k praporci[^4] a potom všechny společně do ležení {Läger}.
+- typ: odstavec
+  de: |-
+    Besichtigung der Wacht / oder die Wacht begehen / durchauß / eine so wol als die ander / stehet nicht allein zu den Befehlhabern jedes Fähnleins: Sondern der Feldtherr selbst / Feldtmarschall / dessen Leutenampt / etc. General Wachtmeister / denen allen gut Auffsehens zu haben gebühret / vnd nohthafftig ist / begehen vnd besichtigen / mit grosser vnd ernstlicher Erforschung / wie es vmb alle Wachten bewandt / so wol nach als vor Mitternacht.
+  cs: |-
+    Prohlídka stráže {Wacht} neboli obcházení stráží, a to všech bez rozdílu, nepřísluší jen velitelům každého praporce; nýbrž i sám válečný pán {Feldtherr}, polní maršálek {Feldtmarschall}, jeho poručík {Leutenampt} atd. a nejvyšší vachmistr {General Wachtmeister}, jimž všem přísluší a je nezbytné dobře dohlížet, je obcházejí a prohlížejí a velmi pozorně a vážně zkoumají, jak se má věc se všemi strážemi, a to po půlnoci stejně jako před ní.[^5]
+- typ: odstavec
+  de: |-
+    Es fallen offt starcke Vermuhtungen vnd Vrsachen vor / die ein Feldtherr zeucht in tieff Bedencken / vnd derwegen die Losung durchauß verendert / oder eine doppelte Losung machet / dadurch Verrähterey zuvor kommen. Jst aber besser bey einer Losung (wo es jmmer seyn kan) geblieben: Dann sonst möcht das gemein Kriegsvolck sich leichtlich jrren / vnnd eine Losung für die ander nemmen / vnd vnverwindtlicher Spott vnnd Schaden darauß erwachsen.
+  cs: |-
+    Často se vyskytnou silná podezření a důvody, které válečný pán důkladně uváží, a proto heslo úplně změní nebo zavede heslo dvojí, aby tím předešel zradě. Lépe je však (kde jen to jde) zůstat u jednoho hesla, neboť jinak by se obecný válečný lid {Kriegsvolck} snadno zmýlil a vzal jedno heslo za druhé, a mohla by z toho vzejít nenapravitelná potupa a škoda.[^6]
+poznamky:
+- n: 1
+  text: |-
+    „gilt es seinen Batzen zum ersten“ – doslova „jde nejprve o jeho bacen“ (drobnou minci), tj. on první platí kůží. Marginálie: Schildtwacht mit Sorgen zu thun. (Hlídku je třeba konat bedlivě.)
+- n: 2
+  text: |-
+    „Schar vnd Schildtwachten“ – Scharwachten zde obecně strážní oddíly (u rot), na rozdíl od jednotlivých hlídek. Marginálie: Feuwer / wem auff der Wacht zugelassen. (Komu je na stráži dovolen oheň.)
+- n: 3
+  text: 'Marginálie: Scharwacht thun. (Konat obchůzku.)'
+- n: 4
+  text: V tisku tisková chyba „Fähulein“ (za Fähnlein), ponecháno.
+- n: 5
+  text: 'Marginálie: Besichtigung der Wacht. (Prohlídka stráže.)'
+- n: 6
+  text: 'Marginálie: Losung verendern. (Změna hesla.)'

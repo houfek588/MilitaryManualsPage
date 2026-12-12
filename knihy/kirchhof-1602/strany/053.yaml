@@ -1,0 +1,34 @@
+id: '053'
+list: '53'
+strana: recto
+sken: 65
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: 'MILITARIS DISCIPLINAE: Das ist / Kriegshandlungen / Ander Theil:'
+  cs: 'Militaris disciplinae, to jest Válečné činy, Druhý díl:'
+- typ: odstavec
+  de: |-
+    Wie die in vorzeiten in Besatzung der Festungen / Stätt vnd Schlössern / etc. So auch zu Feldt vnd Belägerung der Festungen / ist geübt vnd gehalten worden.
+  cs: |-
+    Jak se za starých časů postupovalo a jaký řád se dodržoval v posádkách {Besatzung} pevností, měst a zámků atd., stejně jako v poli a při obléhání pevností.
+- typ: nadpis
+  uroven: 2
+  de: I. Vom Feldtherrn.
+  cs: I. O válečném pánovi
+- typ: odstavec
+  de: |-
+    DEn Feldtherrn vnd seinen Hof zu beschreiben / ist hie vnnöhtig / dann jederman weiß / wie ein Fürst vnd Herr / vnnd was er für Diener zu haben pfleget. Doch wirdt nachmals von jedem in sonderheit / vnnd seinen Emptern / ins Feldt gehörig / etwas Meldung geschehen.
+  cs: |-
+    Popisovat zde válečného pána {Feldtherrn} a jeho dvůr je zbytečné, neboť každý ví, jaký je kníže a pán a jaké služebníky obvykle mívá. Přesto se později o každém zvlášť a o jeho úřadech, které patří do pole, něco zmíníme.
+- typ: nadpis
+  uroven: 2
+  de: II. Von Hofleuten vnd Reutern.
+  cs: II. O dvořanech a jezdcích
+- typ: odstavec
+  de: |-
+    WIe der Hofleut oder Reuter Obersten / Oberstleutenampt / Rittmeister / dessen Leutenampt / Fenrich / Furirer / Schreiber / Rottmeister / Wachtmeister / Proviandtmeister / Profoß / Brandtmeister / bestellet vnd angenommen: Item / von jhrem Wartgeldt / Anrittgeldt / Monadtlicher
+  cs: |-
+    Jak se najímají a přijímají plukovník {Obersten} dvořanů {Hofleut} neboli jezdců {Reuter}, podplukovník {Oberstleutenampt}, rytmistr {Rittmeister}, jeho poručík {Leutenampt}, praporečník {Fenrich}, furýr {Furirer}, písař {Schreiber}, rotmistr {Rottmeister}, vachmistr {Wachtmeister}, proviantmistr {Proviandtmeister}, profous {Profoß} a výpalný mistr {Brandtmeister}; dále o jejich čekacím platu {Wartgeldt}, příjezdném {Anrittgeldt}, měsíčním

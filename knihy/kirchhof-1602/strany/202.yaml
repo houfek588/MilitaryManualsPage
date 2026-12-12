@@ -1,0 +1,40 @@
+id: '202'
+list: '202'
+strana: verso
+sken: 214
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Losamenter desto besser wider deß Winders Kälte vnnd den Regen zu bewahren.
+  cs: |-
+    ubytování {Losamenter} tím lépe ochránila proti zimnímu chladu a dešti.
+- typ: odstavec
+  de: |-
+    Stroh / Häw / mag da nicht zu viel: findet man dessen nit mehr in den Scheuwern / müssen desto mehr Dächer auff den Bauwernhäussern herhalten. Wolte aber Stroh / lang Graß / Schilff / solche Matery oder Bretter mangeln / mit zu decken / graben die Knecht Löcher in die Erden / setzen Stangen wie ein Dach drum zusammen / besetzen solche mit abgestochenen Erdtrasen vnd andere Erden darauff: Auch wol mit Mist / vnd was mancher zuwegen bringen mag / deß Sommers mit Verlangen darunder zu erwarten.
+  cs: |-
+    Slámy a sena tam nikdy nemůže být příliš: když se ho ve stodolách už nenajde, musí o to víc posloužit střechy selských stavení. Kdyby však chyběla sláma, dlouhá tráva, rákos, podobný materiál nebo prkna ke krytí, vykopou knechti {Knecht} jámy do země, sestaví nad nimi tyče jako střechu,[^1] obloží je vyrytými drny a navrší na ně další zeminu, případně i hnůj a co kdo může sehnat, aby pod tím s touhou vyčkali léta.
+- typ: nadpis
+  uroven: 2
+  de: CVIII. Wie verstorbene Kriegsleut zur Erden bestattet werden.
+  cs: CVIII. Jak se pohřbívají zemřelí válečníci
+- typ: odstavec
+  de: |-
+    VOn Kranckheit der Knechte haben wir auch droben in eim besonder Capitel / am 116. Blat etwas gesagt / vnnd ist einmal gewiß / daß jhr vnmässiges Leben / böse / vergiffte vnd vnreine Lufft / auß dem hefftigen Gestanck / der Menge halber im Stroh / so hart in einander / wüst vnd Genist ligende / verursacht vnnd zuwegen bringt / vnder jhnen viel Seucht vnnd Kranckheit: Sonderlich die Breune / welcher Gebrechen jhr gar viel zu Adams Mutter fordert: Vnd wil ich daran nicht vnrecht sagen: daß jhrer vielmehr verderben vnd sterben / auß Mangel der Artzeney / anderer Wartung vnd Hülffe / dann von der Kranckheit selbst. Vnd welches noch das allerärgste / seyndt wenig bey solchen Krancken vnd Sterbenden / die sie jhrer Sünden / vnd der Gnade durch CHRJSTVM erworben / erinnerten / vnd mit Gottes Wort trösteten: Greiffet auch solche Seucht jmmer weyter / weil allda keiner den andern meydet / auch nicht meyden kan.
+  cs: |-
+    O nemoci knechtů {Knechte} jsme už výše něco řekli ve zvláštní kapitole [[116|na 116. straně]],[^2] a je to jisté: jejich nestřídmý život a zlý, otrávený a nečistý vzduch z prudkého zápachu – protože jich tolik leží ve slámě tak těsně na sobě, v nečistotě a smetí – působí a přivádí mezi ně mnoho nákaz a nemocí, zvláště „bräunu“;[^3] tento neduh jich velmi mnoho povolá k Adamově matce.[^4] A neřeknu nepravdu, když povím, že jich mnohem víc hyne a umírá pro nedostatek léků, jiného ošetřování a pomoci než na nemoc samotnou. A co je ze všeho nejhorší: u takových nemocných a umírajících je jen málokdo, kdo by jim připomněl jejich hříchy a milost získanou skrze Krista a potěšil je slovem Božím. Taková nákaza se také šíří stále dál, protože se tam nikdo nikomu nevyhýbá a ani vyhnout nemůže.
+poznamky:
+- n: 1
+  text: |-
+    V tisku „wie ein Dach drū-|zusammen“ (zkratka nad u), přepsáno „drum zusammen“ (= kolem toho, nad tím).
+- n: 2
+  text: |-
+    Kapitola XLIV „Krancke Knecht nachzubringen“ na s. 116; „Blat“ tu znamená stranu tisku (kniha je stránkovaná).
+- n: 3
+  text: |-
+    Breune (Bräune) – dobový název těžkých horečnatých onemocnění s otokem a zčernáním hrdla a jazyka (angína, záškrt; „uherská nemoc“ či skvrnitý tyf v táborech se také označovaly jako „Bräune“).
+- n: 4
+  text: |-
+    zu Adams Mutter fordern – „povolat k Adamově matce“, tj. do země (Adam byl stvořen z prachu země); opis pro smrt.

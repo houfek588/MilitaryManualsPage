@@ -1,0 +1,48 @@
+id: '231'
+list: '231'
+strana: recto
+sken: 243
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    gebührlich / geneygt zu seyn: Sondern nach löblicher Außweisung Rechtens erklären.
+  cs: |-
+    podle práva náležité, nýbrž aby [svůj výrok] vyslovovali podle chvalného nálezu {Außweisung} práva.
+- typ: odstavec
+  de: |-
+    Daß sie alle / der Schreiber / Wäybel vnd alle Gerichtsleut / dieses also ehrlich vnd auffrichtig annemmen / halten / vnd wircklich vollnbringen wöllen / lässet er jhm / sie alle vnd jeden besonder für sich selbst / Ja / sagen / vnd mit Handtgelübtnuß versprechen: Darnach mit auffgerichten Fingern / wie oben die Eydtstattung / als das gantz Regiment in Eydt genommen / begreiffet / schwehren.
+  cs: |-
+    Že to všichni – písař {Schreiber}, šikovatel {Wäybel} i všichni přísedící {Gerichtsleut} – takto poctivě a upřímně přijmou, zachovají a skutečně vykonají, to si od nich všech i od každého zvlášť nechá stvrdit slovem „ano“ a slíbit podáním ruky; potom je nechá přísahat se zdviženými prsty, jak to obsahuje výše [popsané] skládání přísahy, když byl celý pluk {Regiment} vzat do přísahy {Eydt}.
+- typ: odstavec
+  de: |-
+    Es plegt auch ein weiser / fürsichtiger Schultheiß / sonderlich so ehehaffte Handlungen vorhanden seyn / oder man Recht halten wil / die Gerichtsleut zu sich fordern / sie gleich wie auff einer Schul / von diesem vnd jenen Articul examiniren vnd befragen / was vnd wie sich in einem vnd andern zu achten / vnd zu halten: Da einer von dem andern vnderricht zu werden / sich nicht soll beschweren oder beschämen.
+  cs: |-
+    Moudrý a prozíravý rychtář {Schultheiß} si také obvykle,[^1] zvláště když jsou na pořadu závažné věci[^2] nebo když se má konat soud, povolá přísedící k sobě a jako ve škole je zkouší a vyptává se jich na ten či onen artikul, čeho a jak je třeba v té či oné věci dbát a jak se zachovat; přitom se nikdo nemá zdráhat ani stydět nechat se poučit od druhého.
+- typ: nadpis
+  uroven: 2
+  de: XI. Gerichtsbanck.
+  cs: XI. Soudní lavice
+- typ: odstavec
+  de: |-
+    AVff einem bequemen Ort (geschicht gemeinglich auffm Lermanplatz / doch mit der Oberkeit Vorwissen) gebürt dem Gerichtswäybel / die Gerichtsbanck auffzuschlagen vnd zuzurichten. Doch alle zeit also: Daß dem Schultheissen die Sonne auff den Rücken scheine / vnnd der arme Beklagte gegen Auffgang gestellet werde.
+  cs: |-
+    Soudnímu šikovateli {Gerichtswäybel} přísluší postavit a připravit soudní lavici {Gerichtsbanck} na vhodném místě (obvykle se to děje na poplachovém shromaždišti {Lermanplatz}, avšak s vědomím vrchnosti {Oberkeit}). Vždy však tak, aby rychtáři svítilo slunce do zad a ubohý obžalovaný byl postaven čelem k východu.
+- typ: nadpis
+  uroven: 2
+  de: XII. Vmbschlagen zum Malefitzrechten.
+  cs: XII. Vybubnování k hrdelnímu soudu
+- typ: odstavec
+  de: |-
+    VNd so man nechstkünfftigen Morgen Malefitzrecht halten wil / soll den Tag zuvor / am Morgen sehr
+  cs: |-
+    A má-li se nejbližšího rána konat hrdelní soud {Malefitzrecht}, má den předtím, a to velmi
+poznamky:
+- n: 1
+  text: |-
+    plegt – tisková chyba za „pflegt“ (obvykle činí), ponecháno podle tisku.
+- n: 2
+  text: |-
+    ehehaffte Handlungen – „ehehaft“ = zákonně platný, závažný, právně důležitý; tj. závažné soudní věci.

@@ -1,0 +1,66 @@
+id: '126'
+list: '126'
+strana: verso
+sken: 138
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Leinwadt im Feldt bräuchlich waschet / ist nicht dahinden zulassen: Viellerley Vnrath / der mit Hembdern / vnd andern köndt zuwegen bracht werden / zu verhüten.
+  cs: |-
+    v poli obvykle pere prádlo, nelze nechat doma[^1] – aby se předešlo rozličným zlým věcem, které by se daly způsobit košilemi a jiným [prádlem].[^2]
+- typ: odstavec
+  de: |-
+    Ohngefehr vor deß Feldtherrn Losament / sollen die Kriegsrähte jhre Zelten auffschlagen: Seyndt sie allezeit so viel ehe zu finden. Ist auch also besser / wer täglich bey jhnen auß vnd eyngehet / wahrzunemmen.
+  cs: |-
+    Přibližně před ubytováním {Losament} válečného pána {Feldtherrn} mají váleční radové {Kriegsrähte}[^3] postavit své stany; tak je lze vždy tím snáze najít. Také se tak lépe dá dávat pozor, kdo k nim denně chodí a od nich odchází.
+- typ: odstavec
+  de: |-
+    Die Rheysigen / alte erfahrne / wegkündige Knecht pflegt man zu nechst diesen zu finden.
+  cs: |-
+    Jízdní pacholky, staré zkušené knechty {Knecht} znalé cest, obvykle najdeš hned vedle nich.[^4]
+- typ: odstavec
+  de: |-
+    Was vnder der Häupt oder Hofffahnen reytet / haben jhr Quartier neben / hinden oder vornen bey dem Fürsten.
+  cs: |-
+    Kdo jezdí pod hlavní neboli dvorskou korouhví {Hofffahnen}, mají svůj kvartýr {Quartier} u knížete – vedle něho, za ním nebo před ním.[^5]
+- typ: nadpis
+  uroven: 2
+  de: XLIX. Häuptfahnen zu ordnen / vnd wer sie führet.
+  cs: XLIX. Jak řadit hlavní korouhve a kdo je nese
+- typ: odstavec
+  de: |-
+    WJe nun deß Herrn Häuptfahn (führet deß Fürstlichen Hauses / davon der Feldtherr erboren / Erbmarschall) zu beyden Seyten mit andern Schützenfahnen beschlossen wirdt: Auch so zweyer Feldtherrn Häuptfahnen / rücken sie zusammen / nichts desto weniger zu jeder Seyten der Häuptfahnen / halten jhnen jhres Herrn Schützenreuter.
+  cs: |-
+    Jako je pánova hlavní korouhev {Häuptfahn} (nese ji dědičný maršálek[^6] knížecího rodu, z něhož válečný pán pochází) z obou stran uzavřena jinými střeleckými korouhvemi, tak je tomu i tehdy, jde-li o hlavní korouhve dvou válečných pánů: sestoupí se k sobě, a přesto po každé straně hlavních korouhví při nich stojí jízdní střelci jejich pána.
+- typ: odstavec
+  de: |-
+    Die andern Hoffleut oder Soldtreuter / werden nach Erheischung deß Orts / doch da viel Zäun sindt jhnen am füglichsten / quartieret. Selten ist einer / oder jhrer etliche zusammen / die nicht jhre Zelten mitführen. Die Pferde aber müssen vnderm freyen Himmel stehen / fressen jhr Futter auß angehengten leinen Säcklein. Etliche führen schmale / von Thannenholtz gemachte Baren oder Krippen mit / werden an Pfäle vor den Rossen her angehenckt.
+  cs: |-
+    Ostatní dvořané {Hoffleut} nebo žoldnéřští jezdci[^7] se ubytují podle toho, jak to místo vyžaduje; nejvhodněji však tam, kde je mnoho plotů. Zřídka se najde jeden nebo několik z nich pohromadě, kdo by s sebou nevezl své stany. Koně však musejí stát pod širým nebem a žerou krmení z plátěných pytlíků, které se jim zavěsí. Někteří s sebou vezou úzké žlaby nebo jesle z jedlového dřeva; ty se zavěsí na kůly před koňmi.
+- typ: odstavec
+  de: |-
+    An den Fahnen / so vor die Zelten der Fähnrich gesteckt / seynd die Quartier zu vnderscheiden.
+  cs: |-
+    Kvartýry lze rozeznat podle korouhví {Fahnen}, které jsou zabodnuty před stany praporečníků {Fähnrich}.
+poznamky:
+- n: 1
+  text: dahinden zulassen – nechat vzadu, tj. nebrat s sebou do pole.
+- n: 2
+  text: |-
+    Marginálie: „Wäscherin.“ (Pradlena.) – Vnrath: škoda, zlo; patrně se myslí otrávení nebo očarování prádla, proto má prát jen spolehlivá žena.
+- n: 3
+  text: 'Marginálie: „Kriegsrähte.“ (Váleční radové.)'
+- n: 4
+  text: |-
+    Marginálie: „Rheysige Knechte.“ (Jízdní pacholci.) Jde o zkušené jízdní pacholky znalé cest, kteří slouží jako průvodci.
+- n: 5
+  text: 'Marginálie: „Häuptfahn Quartier.“ (Kvartýr hlavní korouhve.)'
+- n: 6
+  text: |-
+    Erbmarschall – dědičný maršálek, dvorský úřad knížecího rodu, s nímž bylo spojeno právo nést hlavní korouhev.
+- n: 7
+  text: |-
+    Marginálie: „Soldtreuter.“ (Žoldnéřští jezdci.) – jezdci najatí za žold.

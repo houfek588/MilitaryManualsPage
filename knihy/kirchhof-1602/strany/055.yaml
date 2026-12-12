@@ -1,0 +1,48 @@
+id: '055'
+list: '55'
+strana: recto
+sken: 67
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    nemlich Pfeiffer vnd Trommenschläger / ein geschickten Feldtscherer / der vber vnd auff die andern Feldtscherer vnder dem Regiment zu sehen hat. So es ausserhalb Teutschlandt ist / ein eygenen Tolmetsch.
+  cs: |-
+    totiž pištce a bubeníky {Trommenschläger}, a zručného ranhojiče {Feldtscherer}, který má dohled nad ostatními ranhojiči v pluku {Regiment}. Je-li to mimo Německo, [má i] vlastního tlumočníka {Tolmetsch}.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    V. Obersten Leutenampt vnnd sein Gesindt / wie auch eines jedern Häuptmanns.
+  cs: V. Podplukovník a jeho čeleď, jakož i čeleď každého hejtmana
+- typ: odstavec
+  de: |-
+    DIesem wirdt auch neben seiner obersten Leutenamptschafft ein eygen Fähnlein vergönnet / das er durch einen andern Leutenampt läst verwesen: Doch wirdt sein / deß Obersten Leutenampts Namen vmbgeschlagen / seine Zugehörigen / die auch im Register vnd Musterung / im vordern Blat angemeldet vnd gezehlet werden: nemlich / Leutenampt / Fänrich / Feldtwäybel / Feldtscherer / Schreiber / seine Trabanten / Schützen / Pfeiffer vnd Trommenschläger / einer mehr dann der ander / Dolmetsch / Eynkäuffer / rheysige Knecht / Wagenknecht. Vnd solche hat ein Häuptmann alle macht an vnd abzusetzen / nach seinem Gefallen / vnd heissen Empter vom Herrn. Vom gemeinen Mann aber / wie vnden weyter soll gesagt / werden Monatlichen / der Führer / zwen gemeine Wäybel vnd Furirer / erwehlet.
+  cs: |-
+    Tomu se vedle jeho úřadu podplukovníka přiznává také vlastní praporec {Fähnlein}, který dává spravovat jinému poručíkovi {Leutenampt}; bubnem se však vyhlašuje jeho, totiž podplukovníkovo {Obersten Leutenampts} jméno. Jeho lidé, kteří se také v rejstříku {Register} a při přehlídce {Musterung} ohlašují a počítají na předním listu, jsou: poručík, praporečník {Fänrich}, šikovatel {Feldtwäybel}, ranhojič {Feldtscherer}, písař {Schreiber}, jeho drabanti {Trabanten}, střelci {Schützen}, pištci a bubeníci, jeden víc než druhý[^1], tlumočník, nákupčí[^2], jízdní pacholci {rheysige Knecht} a vozový pacholek {Wagenknecht}. Ty všechny má hejtman {Häuptmann} plnou moc dosazovat a sesazovat podle svého uznání a nazývají se úřady od pána. Obec {gemeinen Mann} však, jak bude dále níže řečeno, volí každý měsíc vůdce {Führer}, dva obecní šikovatele a furýra {Furirer}.
+- typ: odstavec
+  de: |-
+    Leutenampt heist vnd ist eygentlich so viel / als eines andern Verweser / Statthalter / vom Lateinischen: Locum tenens, wird darauß corruptè, das ist gebrochen: das Welsch Lieutenant, Darvon es die Teutschen genommen / vnd sprechen Leutenampt.
+  cs: |-
+    Poručík[^3] se nazývá a vlastně znamená tolik co zástupce, místodržící {Statthalter} někoho jiného, z latinského locum tenens („držící místo“); z toho vzniklo zkomoleně (corruptè), to jest porušeně, románské[^4] Lieutenant, odkud to převzali Němci a říkají Leutenampt.
+- typ: nadpis
+  uroven: 2
+  de: VI. Schultheiß.
+  cs: VI. Rychtář
+- typ: odstavec
+  de: |-
+    VNd seine Zugehörige / Gerichtschreiber / zum wenigsten sechs Gerichtsmänner / Gerichtswäybel / ein Trabant / vnd ein Wagenknecht. Den Schultheissen / wie auch die andern hohe Empter / braucht der Oberst zu Kriegsrähten.
+  cs: |-
+    A jeho lidé: soudní písař {Gerichtschreiber}, nejméně šest přísedících {Gerichtsmänner}, soudní šikovatel {Gerichtswäybel}, jeden drabant a jeden vozový pacholek. Rychtáře {Schultheissen} stejně jako ostatní vysoké úřady {hohe Empter} používá plukovník {Oberst} jako válečné rady {Kriegsrähten}.
+poznamky:
+- n: 1
+  text: |-
+    einer mehr dann der ander – nejspíš „jeden [hejtman] jich má víc než druhý“, tj. počet hudebníků se u jednotlivých hejtmanů liší.
+- n: 2
+  text: |-
+    Eynkäuffer – nákupčí, který obstarává hejtmanovi potraviny a potřeby (srov. Spenditor).
+- n: 3
+  text: 'Marginálie: Nota. (Pozor.)'
+- n: 4
+  text: Welsch – románský, zde francouzský (lieutenant).

@@ -1,0 +1,50 @@
+id: '110'
+list: '110'
+strana: verso
+sken: 122
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ein Feldtherr / wirdt doch zu weilen der helle Hauffen / darumb / daß er in mercklicher Anzahl / auch in zwey Theil gesondert / welche mit dem Vorzug täglich vmbwechseln. Darnach vnder jedem / dieser beyden Hauffen / zeucht heut ein Regiment vornen / Morgen das ander. So wirdt es auch mit dem Vorziehen der Regiment vnder einem Hauffen / der schon vngetheilt bleibt / gehalten.
+  cs: |-
+    válečný pán {Feldtherr}, bývá přesto celý houf {helle Hauffen}, protože je značně početný, někdy také rozdělen na dvě části, které se vpředu denně střídají. V každém z těchto dvou houfů pak táhne vpředu dnes jeden pluk {Regiment}, zítra druhý. Stejně se pluky vpředu střídají i v houfu, který zůstává nerozdělen.
+- typ: odstavec
+  de: |-
+    Etliche Stunden vor dem Auffbrechen / eben so baldt in der Nacht / als am Tag: wanns regnet / schneyet oder ander Vngewitter ist / wol ehe dann bey guten Wettertagen / schlägt deß Obersten Trommenschläger vmb / schreyet oder rüffet: Also jhr Brüder / alle die Knecht / so da ligen vnder N. Regiment / sollen sich rüsten / wann man zum andernmal vmbschlägt / wil man auffseyn. Hie gehet es zu / wie auch bey den Hoffleuten / kümmerlich mag sich ein jedlicher mit seinen Zelten / Wagen / Plunder zusammen lesen / vnnd anderm sich fertig machen / es wirdt wider vmbgeschlagen / daß jederman zum Fähnlein ziehen / vnd auff seyn solle.
+  cs: |-
+    Několik hodin před vyrážením, stejně dobře v noci jako ve dne – když prší, sněží nebo je jiná nepohoda, spíše dříve než za pěkného počasí –, obejde plukovníkův {Obersten} bubeník {Trommenschläger} [ležení] s bubnem a volá či vyvolává: „Nuže, bratři, všichni knechti {Knecht}, kteří leží pod plukem N., ať se strojí; až se podruhé bude bubnovat, vyráží se.“[^1] Tu to chodí jako u dvořanů: sotva si každý stačí posbírat své stany, vozy a svršky a s ostatním se připravit, už se znovu bubnuje, aby každý šel k praporci {Fähnlein} a vyrazil.
+- typ: odstavec
+  de: |-
+    Baldt solches geschehen / machet sich alle Tage ein Hauptmann / Morgen wider ein ander / vnd so fortan / mit seinem Leutenampt / vnd andern Befehlhabern vor hinauß / zu verhüten / vnd alle die jenigen von Knechten oder Troß / so diesem Regiment zuständig / vorhin hudeln / oder ausser der Ordnung lauffen wöllen / auffzuhalten / vnd in die Ordnung / oder deß Troß zu warten / zwingen.
+  cs: |-
+    Jakmile se to stane, vydá se každý den jeden hejtman {Hauptmann}, zítra zase jiný a tak dále, se svým poručíkem {Leutenampt} a jinými veliteli {Befehlhabern} napřed,[^2] aby dával pozor a všechny knechty i trén {Troß} příslušné k tomuto pluku, kteří se chtějí napřed hrnout nebo běhat mimo šik {Ordnung}, zadržel a donutil zařadit se do šiku nebo čekat na trén.
+- typ: odstavec
+  de: |-
+    Widerumb ist es heut an diesem / Morgen an jenem Häuptmann / sampt seinem Leutenampt / Feldtwäybel / vnnd andern Befehlhabern / die Zugordnung zu machen / die Glieder fein gleich // vnd die Knecht in der Ordnung zu behalten.
+  cs: |-
+    Opět je dnes na tomto, zítra na onom hejtmanovi spolu s jeho poručíkem, šikovatelem {Feldtwäybel} a jinými veliteli, aby sestavil pochodový šik {Zugordnung},[^3] udržel řady {Glieder} pěkně rovné a knechty v pořádku.
+- typ: odstavec
+  de: |-
+    Ein jedes Regiment für sich allein / zeucht aber auff dem Zug / je eines auffs ander in der Ordnung / wie folgt:
+  cs: |-
+    Každý pluk však na pochodu táhne sám o sobě, jeden za druhým, v tomto pořádku:
+- typ: odstavec
+  de: |-
+    Am allerersten vnd zu vorderst / reyten Gliederweiß die vom Adel / so vndern Fähnlein für Landtsknecht ligen: Wann aber
+  cs: |-
+    Úplně nejprve a nejvíce vpředu jedou v řadách ti šlechtici, kteří leží pod praporci jako lancknechti {Landtsknecht};[^4] když však
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: „Vmbschlagen vnnd auffbrechen.“ (Bubnování a vyrážení.) „vmbschlagen“ = obejít ležení s bubnem a vybubnovat povel.
+- n: 2
+  text: 'Marginálie: „Auffhalten.“ (Zadržování.)'
+- n: 3
+  text: |-
+    Marginálie: „Ordnung machen.“ (Sestavení šiku.) Zdvojená virgule za „gleich“ („gleich//“) je podle tisku.
+- n: 4
+  text: |-
+    Marginálie: „Erstlich reyten die Edelleut.“ (Nejprve jedou šlechtici.) Jde o šlechtice sloužící u pěchoty jako lancknechti (často dvojžoldnéři v prvních řadách).

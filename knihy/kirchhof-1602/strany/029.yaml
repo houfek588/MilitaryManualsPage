@@ -1,0 +1,47 @@
+id: 029
+list: '29'
+strana: recto
+sken: 41
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: XXX. Die Vnbewehrten zu staffirn.
+  cs: XXX. Jak vyzbrojit neozbrojené
+- typ: odstavec
+  de: |-
+    VNbewehrt Volck in die Festung zu führen / soll / so viel möglich / vermietten werden. Doch / da daran der Mangel sich erhielte / muß dasselbige auß deß Herrn Rüstkammer / welchem das Hauß oder Festung zuständig / ersetzt werden. Hierumb soll auch nimmermehr eines Fürsten vnd Herrn / sein Zeug oder Rüsthauß so ledig bleiben / daß nicht fein sauber / rein vnd fett gehalten / darinnen stäts zu finden seyen / wo nicht viel tausendt / doch etliche hundert Harnisch oder Rüstung mit Sturmhüten / langen Achseln vnd Beintaschen / Pantzern / vnd Stürmhüte für die Hackenschützen: eine merckliche Anzahl guter gewisser / beschossener langer Handtrohr / jedes mit einem Feuwer vnd Schwammschloß / sampt zugehörenden Zündt vnd Pulverflaschen / Formen / Krätzern / etc. Item / bey mehr dann ein tausendt (zum wenigsten) Lange Spieß / daran Eysen mit langen Feddern geschlagen / damit nicht die Spieß im Sturm leicht abgehauwen / oder geschlagen mögen werden: Federspieß / Mörgenstern / Englische Beyl / wie oben gemeldt / eyserne Flögel / vnd dergleichen kurtzer Wehren nicht wenig.
+  cs: |-
+    Přivádět do pevnosti {Festung} neozbrojený lid je třeba se pokud možno vyhnout. Kdyby však na tom byl nedostatek, je třeba jej doplnit ze zbrojnice pána, jemuž hrad či pevnost náleží. Proto také zbrojnice[^1] knížete a pána nemá nikdy zůstat tak prázdná, aby v ní nebylo – pěkně čisté, uklizené a vymaštěné – stále k nalezení ne-li mnoho tisíc, tedy aspoň několik set zbrojí {Harnisch} s útočnými přilbami {Sturmhüten}, dlouhými nárameníky a tasetami[^2], pancíře a útočné přilby pro střelce z hákovnic {Hackenschützen}; dále značný počet dobrých, spolehlivých, nastřelených[^3] dlouhých ručnic {Handtrohr}, každá s ohnivým a troudovým zámkem[^4], spolu s příslušnými prachovnicemi na zápalný a nábojový prach, formami [na kule], vytěráky[^5] atd. Dále nejméně přes tisíc dlouhých pík {Spieß}, na nichž jsou železné hroty přibity dlouhými pásy[^6], aby se píky při útoku nedaly snadno usekat nebo urazit; [a k tomu] nemálo federšpísů {Federspieß}, kropáčů {Mörgenstern}, anglických seker[^7], o nichž byla řeč výše, železných cepů a podobných krátkých zbraní {kurtzer Wehren}.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    XXXI. Stattvolcks Wehr vnd Instrument zum Bauwen dienlich / zu besehen.
+  cs: XXXI. Prohlédnout zbraně městského lidu a nástroje užitečné ke stavbě
+- typ: odstavec
+  de: |-
+    BEy dem Stattvolck ist sich auch zu erkündigen / was ein jeder an diesen oder jenen Wehren / mehr dann für seinen Leib zu gebrauchen / in Häusern hette. Darmit man auch je zu zeiten etliche bewehren möchte: Schadet auch nicht / so man die Bürger / was jeder vber seine Nohtturfft hette / an Exten / Picken / Hauwen oder Hacken / Schüpffen oder
+  cs: |-
+    U městského lidu je také třeba vyzvědět, kolik té či oné zbraně {Wehren} má každý doma nad to, co potřebuje pro svou vlastní osobu, aby se jimi dalo případně vyzbrojit i několik dalších. Neuškodí také, když se měšťanům dá snést, co kdo má nad svou potřebu seker, krumpáčů, motyk či kopáčů, lopat nebo
+poznamky:
+- n: 1
+  text: |-
+    V originále „Zeug oder Rüsthauß“ (zbrojnice, zbrojní dům); na začátku odstavce „Rüstkammer“ (zbrojní komora).
+- n: 2
+  text: |-
+    „langen Achseln vnd Beintaschen“ – dlouhé nárameníky (plechové kryty ramen) a tasety (Beintaschen, plátové kryty stehen zavěšené na kyrysu).
+- n: 3
+  text: „beschossener“ – vyzkoušených zkušební střelbou (nastřelením hlavně).
+- n: 4
+  text: |-
+    „Feuwer vnd Schwammschloß“ – „ohnivý zámek“ je patrně zámek kolový (s křesacím kolečkem), „troudový zámek“ (Schwammschloß) zapaloval prach doutnajícím troudem místo doutnáku.
+- n: 5
+  text: |-
+    „Krätzer“ – vytěrák, šroubovitý hák na nabíjecí tyči k vytahování ucpávky a čištění hlavně.
+- n: 6
+  text: |-
+    „Eysen mit langen Feddern geschlagen“ – hroty s dlouhými železnými pásy (Federn, „pera“), které se přibíjely podél ratiště a chránily ho před useknutím.
+- n: 7
+  text: |-
+    „Englische Beyl“ – anglické bardy (Englische Barten), o nichž autor mluví na [[027|str. 27]] (tam přeloženo „anglické sudlice“).

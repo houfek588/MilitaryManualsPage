@@ -1,0 +1,54 @@
+id: '120'
+list: '120'
+strana: verso
+sken: 132
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Troß / vnnd den Krancken daher / erstlich die Doppelsöldtner / vnd von denselbigen / welche die gröste Besoldung haben / zu hinderst / am allerletzten aber die Hackenschützen. Vnd ist also der Hauff hinden vnd vornen mit Schützen beschlossen.
+  cs: |-
+    trénem {Troß} a nemocnými: nejprve dvojžoldnéři, a z nich ti, kdo mají největší žold {Besoldung}, úplně vzadu, a docela naposled střelci z hákovnic {Hackenschützen}. A tak je houf vzadu i vpředu uzavřen střelci {Schützen}.
+- typ: nadpis
+  uroven: 2
+  de: XLV. Blaw Fähnlein führen.
+  cs: XLV. Nést modrý praporec.
+- typ: odstavec
+  de: |-
+    WElche aber sich heimlich / von dem rechten Zug zur Seyten außdrehen / vnnd (vor Zeiten hieß es das blaw Fähnlein geführet) jhrem Mausen / auch wol vnbedacht der gefreyeten Dörffer oder Höffen nachhangen / werden von dem Rumormeister / der auff solche Mäußköpff zu greiffen Befehl / vnd denen / so er mit sich hat / erschnappet / in die Eysen geliffert / oder auch wol Holtz in die Erden zu ziehen / an die Hälß / biß die Hörner wachsen / gebunden. Oder reiben jhnen die Bawern die Köpff mit Flögelskappen / vor die Flüß.
+  cs: |-
+    Ti však, kdo se potají stočí z řádného pochodu {Zug} stranou a (za starých časů se tomu říkalo „nést modrý praporec“)[^1] jdou za svým pytlačením a lupem, a to i bez ohledu na osvobozené vesnice a dvory,[^2] ty pochytá rumormistr {Rumormeister}, který má rozkaz chytat takové lupiče, se svými lidmi a dodá je do okovů, anebo je také uváže za krk [na šibenici], aby táhli dřevo do země, dokud jim nenarostou rohy.[^3] Nebo jim sedláci promnou hlavy cepovými čepicemi proti rýmě.[^4]
+- typ: nadpis
+  uroven: 2
+  de: XLVI. Brandtmeister.
+  cs: XLVI. Výpalný mistr.
+- typ: odstavec
+  de: |-
+    BRandtmeister hat den Nahmen daher / daß er vom Kriegsfürsten oder Feldtherrn bestellet vnd verordnet ist / alle gewonnene Stätte / Schlösser vnd Festung / deßgleichen alle andere Flecken / Dörffer vnd Höfe in der Feinde Landt / dem Feindt zum Nachtheil vnd Schaden: Deßgleichen die Orter / so sich mit angebottener Brandtschatzung / vnnd die Saulue guarde (man möchts ein Freyzeichen nennen) nit lösen wöllen / in Brandt zu stecken.
+  cs: |-
+    Výpalný mistr {Brandtmeister} má své jméno odtud, že ho válečný kníže {Kriegsfürsten} nebo válečný pán {Feldtherrn} ustanovil a nařídil mu, aby všechna dobytá města, zámky a pevnosti {Festung}, stejně jako všechna ostatní městečka {Flecken}, vesnice a dvory v nepřátelské zemi, nepříteli ke škodě a újmě vypálil; a rovněž místa, která se nechtějí vykoupit nabídnutým výpalným {Brandtschatzung} a ochranným listem {Saulue guarde} (dalo by se to nazvat „znamením svobody“).[^5]
+- typ: odstavec
+  de: |-
+    Solche Brandtschatzung aber gehöret nicht deß Brandtmeisters / oder den seinen: sondern muste es / vermöge Eydt vnnd Pflicht / seinem Herrn / dem er dienete / in specie verrechnen vnd
+  cs: |-
+    Takové výpalné však nepatří výpalnému mistrovi ani jeho lidem, nýbrž musel je podle své přísahy a povinnosti svému pánu, jemuž sloužil, přesně v tom, co vybral (in specie),[^6] vyúčtovat a
+poznamky:
+- n: 1
+  text: |-
+    „das blaw Fähnlein führen“ – lancknechtský výraz pro svévolné opuštění pochodu za účelem loupení; srov. „blau machen“.
+- n: 2
+  text: |-
+    „Mausen“ – krást, lupit (jako myš); „gefreyete Dörffer oder Höffe“ – vesnice a dvory, které mají od velitele ochranu (glejt, ochranný list) a nesmějí se plenit. Odtud dále „Mäußköpff“ – lupiči, „myšilovové“.
+- n: 3
+  text: |-
+    Ironický opis oběšení: viselec svou vahou „táhne dřevo do země“, „dokud mu nenarostou rohy“ = navždy.
+- n: 4
+  text: |-
+    „Flögelskappen“ – „cepové čepice“, tj. rány cepem do hlavy; „vor die Flüß“ = proti rýmě, ironicky jako lék.
+- n: 5
+  text: 'Marginálie: „Saulue guarde.“ (franc. sauvegarde, ochranný list).'
+- n: 6
+  text: |-
+    in specie (lat.) – v tomtéž druhu, tj. přesně v tom, co bylo vybráno (peníze či věci), ne v náhradě.

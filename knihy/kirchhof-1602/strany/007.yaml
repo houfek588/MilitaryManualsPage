@@ -1,0 +1,38 @@
+id: '007'
+list: '7'
+strana: recto
+sken: 19
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    der einen Thurn bauwen: Oder einem andern König / der stärcker dann er / entgegen ziehen wolte / damit er nit vor aller Welt zu Spott vnd Schanden würde / den Kosten vberschlage vnnd außrechne / damit er nach Befindung der Sachen / vnnd seiner Vnvermöglichkeit / den Wagen / weil es noch geräum ist / vmbwenden könne.
+  cs: |-
+    kdo chce stavět věž nebo táhnout proti jinému králi, který je silnější než on: aby se před celým světem nestal terčem posměchu a hanby, ať odhadne a spočítá náklady, aby podle toho, jak věci shledá, a podle své nemohoucnosti mohl obrátit vůz, dokud je ještě místo.[^1]
+- typ: nadpis
+  uroven: 2
+  de: VI. Obersten vnder Hofleuten vnd Knechten zu erwehlen.
+  cs: VI. O volbě plukovníků nad dvořany a knechty
+- typ: odstavec
+  de: |-
+    TRägt er denn vmb einer guten Sachen willen ein gut Gewissen / welches das beste ist / vnd auch eine gute Hoffnung zum glückseligen Außgang gebieret: Welches böse / faule / vnd zum Stoltz gebrochene Krieg nit thun / noch nimmer thun können: weiß auch sich vorm Gewalt deß Feindts starck gnug auffzuhalten / vnnd die Silberkammer / welches in solchen Dingen die Nervi vnnd starcken Bandt seyndt / Herrn vnnd Kriegsvolck bey einander zu behalten / gnugsam staffirt seyn: Als dann ist zu trachten / vnd seynd in gewisse Bestallung vnnd Eydt auff vnd anzunemmen / Obersten vber Hofleut vnd Reuter / vnd Fußvolcks / deßgleichen Rittmeister vnd Landtsknecht Häuptleut / auch sonst zu allerley Emptern dienlich.
+  cs: |-
+    Má-li tedy pán pro dobrou věc dobré svědomí, což je to nejlepší a co také plodí dobrou naději na šťastný konec – což zlé, prohnilé a z pýchy rozpoutané války nečiní a nikdy činit nemohou –, a ví-li, že je dost silný, aby se ubránil moci nepřítele, a že jeho stříbrnice, která je v takových věcech nervem a pevným poutem[^2], je dostatečně opatřena, aby udržela pány a válečný lid {Kriegsvolck} pohromadě: tehdy je třeba se postarat a přijmout na pevný služební list {Bestallung} a pod přísahu plukovníky {Obersten} nad dvořany {Hofleut} a jezdci {Reuter} i nad pěchotou {Fußvolcks}, rovněž rytmistry {Rittmeister} a hejtmany lancknechtů {Landtsknecht} a také jiné osoby, způsobilé ke všelijakým úřadům {Emptern}.
+- typ: nadpis
+  uroven: 2
+  de: VII. Was zu bedencken in der Wahl der Obersten.
+  cs: VII. Co je třeba uvážit při volbě plukovníků
+- typ: odstavec
+  de: |-
+    HIerzu seyndt feine tapffere wolberedte Männer vnd Personen / damit sie künfftig beym Kriegsvolck so viel mehr Authoritet vnnd Ansehen haben / wo müglich / zu erwehlen.
+  cs: |-
+    K tomu je třeba volit pokud možno řádné, statečné a výmluvné muže a osoby, aby pak u válečného lidu měli tím větší autoritu a vážnost.
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: „Luc. 14.“ (L 14,28–32 – podobenství o stavbě věže a o králi, který táhne proti silnějšímu) a „Wagen vmbwenden.“ („obrátit vůz“, tj. včas od záměru upustit). geräum = prostorné, je ještě dost místa.
+- n: 2
+  text: |-
+    Nervi (lat. „nervy, šlachy“) – narážka na antické rčení „pecunia nervus belli“ (peníze jsou nervem války). Silberkammer = pokladna, komora se stříbrem.

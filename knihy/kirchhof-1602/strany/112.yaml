@@ -1,0 +1,46 @@
+id: '112'
+list: '112'
+strana: verso
+sken: 124
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    je fünff vnd fünff oder sieben dick / ist der gemeine Brauch eine Zugordnung zu machen.
+  cs: |-
+    vždy po pěti a pěti nebo po sedmi vedle sebe; to je obvyklý způsob, jak sestavit pochodový šik {Zugordnung}.
+- typ: odstavec
+  de: |-
+    Abermal ein ziemlicher Raum nach den Schützen / ziehen die Feldtwäybel / denen folgen widerumb ein / zwey / drey oder mehr Spiel / nach dem der Fähnlein viel seyndt: Weyter ziehen daher die Duppelsöldner / vnder denen / die vom Adel vnd best angeleget vnd staffirt seynd am vordersten / in gleicher Ordnung / strecken die Glieder fein weyt von einander. Da dieser Glieder drey vorüber / führet man darzwischen eyn / ein Gliedt mit Schlachtschwerdtern / oder andern kurtzen Wehren. Ist das Regiment so starck / vnnd der kurtzen Wehr viel vberig / wirdt auffs neuw hiereyn abgezehlet / vnnd noch einmal nach dem dritten Gliedt Spiesser oder Duppelsöldner / ein Gliedt mit Schlachtschwerdern zwischen eyngeführet / vnnd als dann wider Spiesser oder lange Glieder.
+  cs: |-
+    Opět v přiměřeném odstupu za střelci {Schützen} táhnou šikovatelé {Feldtwäybel}, za nimiž zase jde jedna, dvě, tři nebo více hudeb {Spiel}, podle toho, kolik je praporců {Fähnlein}. Dále táhnou dvojžoldnéři {Duppelsöldner}[^1] – mezi nimi šlechtici a ti nejlépe vyzbrojení a vystrojení úplně vpředu – ve stejném pořádku a řady {Glieder} od sebe pěkně daleko roztahují. Když přejdou tři takové řady, zařadí se mezi ně jedna řada s obouručními meči {Schlachtschwerdtern} nebo jinými krátkými zbraněmi {kurtzen Wehren}.[^2] Je-li pluk {Regiment} dost silný a krátkých zbraní mnoho nazbyt, odpočítá se sem znovu a ještě jednou se po třetí řadě kopiníků {Spiesser} nebo dvojžoldnéřů vřadí jedna řada s obouručními meči, a pak zase kopiníci neboli dlouhé řady.
+- typ: odstavec
+  de: |-
+    Nach Erwegung vnd Grösse deß Regiments / wissen erfahrne Kriegsleut vnd Feldtwäybel abzuzehlen / wie sie die vordersten oder Blutfähnlein / wie sie genennet werden / eynführen sollen.
+  cs: |-
+    Zkušení válečníci {Kriegsleut} a šikovatelé umějí podle uvážení a podle velikosti pluku odpočítat, jak mají zařadit přední, neboli jak se jim říká, krvavé praporce {Blutfähnlein}.[^3]
+- typ: odstavec
+  de: |-
+    Vnd ist zu mercken / daß Monatlichen die Fähnrich / welche biß zu Endung künfftiges Monats zum Blutfähnlein / mitteln oder gewaltigen Fähnlein / oder zum letzten verordnet werden sollen / es sey auff dem Zug / Feldtschlagen / etc. spielen. Im fall es seyen vnder einem Regiment fünfftzehen Fähnlein / mag man vornen fünff / mitten sieben / vnnd zum hindersten drey eynführen.
+  cs: |-
+    A je třeba si všimnout, že praporečníci {Fähnrich} každý měsíc hrají o to,[^4] kdo z nich má být až do konce příštího měsíce určen ke krvavému praporci, k prostředním neboli hlavním praporcům, nebo k posledním, ať už na pochodu, v polní bitvě atd. Je-li v jednom pluku patnáct praporců, lze vpředu zařadit pět, uprostřed sedm a na konci tři.[^5]
+- typ: odstavec
+  de: |-
+    Wann nun die langen Glieder fortgestreckt / vnd da es die Gelegenheit geben wil / führet man etliche Glieder Schlachtschwerdt / Fedderspieß / Helmbarten vnd andere kurtze Wehr zu nechst dran / als dann die Fähnrich mit jhren zugehörigen Spielen. Widerumb wirdt dann angefangen / Glieder zu machen / den vorigen an der Zahl gleich / mit kurtzen Wehren.
+  cs: |-
+    Když se pak dlouhé řady natáhnou a pokud to okolnosti dovolí, zařadí se hned za ně několik řad s obouručními meči, federšpísy {Fedderspieß}, halapartnami {Helmbarten} a jinými krátkými zbraněmi a potom praporečníci se svými příslušnými hudbami. Pak se opět začnou tvořit řady s krátkými zbraněmi, počtem stejné jako předešlé.
+poznamky:
+- n: 1
+  text: 'Marginálie: „Duppelsöldner.“ (Dvojžoldnéři.)'
+- n: 2
+  text: 'Marginálie: „Kurtze Wehr.“ (Krátká zbraň.)'
+- n: 3
+  text: |-
+    Marginálie: „Blutfähnlein.“ (Krvavé praporce.)
+- n: 4
+  text: |-
+    Marginálie: „Fähnrich spielen vmb das Vorziehen.“ (Praporečníci hrají o přední místo.) „spielen“ – patrně losují nebo hrají v kostky o pořadí.
+- n: 5
+  text: 'Marginálie: „Wie viel Fähnlein eynzuführen.“ (Kolik praporců zařadit.)'

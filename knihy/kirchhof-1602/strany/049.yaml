@@ -1,0 +1,40 @@
+id: 049
+list: '49'
+strana: recto
+sken: 61
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    auffbricht / oder dannen wirdt geschlagen / die Belägerung verlässet: Muß der Außfall / vnd dem Feindt nachzutreiben / vnd im Nachzug jhm abzubrechen / nit baldt oder eylendts ohne bedacht / folgen: Sondern gute Kundschafft / durch / dieser Händel / gnugsame verständige / warhafftige Leut zu Roß vnnd Fuß / vorher gehen / nemlich wo der Feindt den Kopff hinauß wende / ob er auff mehr dann einen Hauffen oder Strassen getheilet / oder stracks eylendts fortziehe: Ob etliche bißweilen an verdächtigen Enden / da Auffsatz darhinder stecken möchte / auffstutzen vnnd sich wenden.
+  cs: |-
+    vytáhne nebo je odtud odražen a obležení opustí, nesmí se výpad {Außfall}, pronásledování nepřítele a dorážení na jeho zadní voj {Nachzug} podnikat hned ani kvapně a bez rozvahy. Napřed je třeba vyslat dobré vyzvědy, totiž v takových věcech dostatečně zkušené a spolehlivé muže na koni i pěšky, [a zjistit], kam nepřítel obrací hlavu, zda se rozdělil do více než jednoho houfu nebo na více cest, anebo zda táhne rovnou a spěšně dál; a zda se někteří občas na podezřelých místech, kde by za tím mohla vězet léčka[^1], nezastavují a neobracejí.
+- typ: odstavec
+  de: |-
+    Ist alsdann der Feindt mit einem grossen Geschrey von hinden zu / in guter Ordnung / vnd nit weyt von einander zersträuwet / anzufallen. Doch auch vorzusehen / daß seine maß habe / vnd man sich nicht zu fern verthu / vnd der gestalt der Weg wider zu wenden / gegen der Festung verlegt / Schandt vnd Schaden darmit für Beut vnd Ehr erlanget würde.
+  cs: |-
+    Potom je třeba nepřítele s velkým křikem napadnout zezadu, v dobrém šiku {Ordnung} a ne daleko od sebe rozptýleni. Přitom je však také třeba dbát, aby to mělo svou míru a aby se člověk nepouštěl příliš daleko, a nebyla mu tak zatarasena cesta zpět k pevnosti {Festung}; tím by místo kořisti {Beut} a cti získal hanbu a škodu.
+- typ: odstavec
+  de: |-
+    Vnd am letzten / da sich nun deß Feindts dißmals nicht mehr zu besorgen: Ist billich / Gott dem HERRN für seine bewiesene gnädige Hülffe von Hertzen dancksagen: Wie auch alsdann jederman / so in diesen Nöhten der Festung beygestanden / vnd sich gewagt / deßgleichen abzudancken / wol zu bezahlen / vnnd mit gutem Willen hinzulassen gebüren wil. Darvon wirdt vnden an eim andern Ort erfolgen.
+  cs: |-
+    A nakonec, když už se tentokrát není třeba nepřítele obávat, je spravedlivé ze srdce poděkovat Pánu Bohu za jeho prokázanou milostivou pomoc. Stejně tak se pak sluší každého, kdo v těchto nesnázích stál pevnosti po boku a nasazoval se, rovněž propustit ze služby[^2], dobře zaplatit a s dobrou vůlí nechat odejít. O tom bude řeč níže na jiném místě.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    LVIII. Etlicher massen Beschreibung / Vnfalls / einer mit Gewalt eroberten Statt.
+  cs: LVIII. Nástin neštěstí města dobytého násilím
+- typ: odstavec
+  de: |-
+    VNerachtet / daß man zu kochen / wäschen / Krancken warten / etc. der Weiber eben so wenig in Besatzung / als zu Feldt entrahten kan: So werden doch vielmal in angehender Besatzung / alle (ohne etliche wenige)
+  cs: |-
+    Ačkoli se při vaření, praní, ošetřování nemocných atd. lze bez žen obejít v posádce {Besatzung} právě tak málo jako v poli, přece bývají často, když se posádka teprve zřizuje, všechny (až na několik málo)
+poznamky:
+- n: 1
+  text: |-
+    Auffsatz – nástraha, léčka, skrytá záloha nepřítele (srov. „záloha“, Hinterhalt).
+- n: 2
+  text: |-
+    abdancken – propustit ze služby (s vyplacením žoldu), tj. „odděkovat“ najatým válečníkům.

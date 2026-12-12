@@ -1,0 +1,44 @@
+id: predmluva-1
+list: '[4] r'
+strana: recto
+sken: 7
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Vorrede An den guthertzigen vnd wolgönnenden Leser.
+  cs: Předmluva k dobrosrdečnému a příznivě nakloněnému čtenáři
+- typ: odstavec
+  de: |-
+    EHe vnd zuvor ich dir / mein guthertziger / wolgönnender vnd frommer Leser / von nachgesetztem meinem Büchlein / allerley Bericht darthue / wil ich dir die Vrsach / derenthalben ich es zu schreiben vorgefast / erkläre. Es haben zwar meine liebe Eltern / beyde selige / mich / da ich kaum an Bäncken zugehen anfieng / zur Schulen vnd Lehr / mit grossem jrem Kosten / in vnd ausserhalb Landts gehalten / vnd ich auch besondern Lust vnd Lieb darzu truge: Haben mir / der ich noch kaum auß der Kindheit in die Jugendt gekrochen / darzu sehr geringes Leibs / der Chronographorum vnd Geschichtschreiber Bücher / als Titi Liuii, Iulii Cæsaris, vnd anderer mehr / Anlaß geben / hinder Wissen vnd Willen meiner Eltern / ja auß grossem meinem Vnverstandt / meine angefangene studia zu seponieren / ein weil an Nagel zu hencken / vnd in das Kriegsleut Leben zu verwechseln / vnnd auch nach einem Namen zu streben.
+  cs: |-
+    Dříve než ti, můj dobrosrdečný, příznivě nakloněný a zbožný čtenáři, podám o své následující knížce všelijakou zprávu, chci ti vysvětlit důvod, proč jsem se ji rozhodl napsat. Moji milí rodiče, oba již zesnulí, mě sice, sotva jsem začal chodit podél lavic[^1], s velkým nákladem posílali do školy a na učení doma i za hranicemi země, a i já jsem k tomu měl zvláštní chuť a lásku. Mně však, který jsem se teprve stěží vyhrabal z dětství do mládí a byl k tomu velmi malé postavy, daly knihy kronikářů a dějepisců, jako Tita Livia, Julia Caesara a jiných dalších, podnět, abych bez vědomí a vůle svých rodičů, ba z veliké své nerozumnosti, odložil započatá studia, pověsil je na čas na hřebík, zaměnil je za život válečníků {Kriegsleut} a usiloval také o nějaké jméno.
+- typ: odstavec
+  de: |-
+    Bin also von der Zeit an / biß Anno 55. solchen Händeln / von Anfang her / mein selbst Mann / so wol in frembden Nationen / als in vnserm lieben Vatterlandt obgelegen / mich darbey finden vnd brauchen lassen. Doch / verstehe / allzeit vnder den frommen Landtsknechten. Darzwischen / da etwa kein Herr vorhanden / vnd darmit ich auch zuweilen an denen Ortern / da gelehrte Leut vorhanden / mit jhnen zu conuersieren vnd conferieren / verharrete / auff daß ich die fragmenta bonarum artium, mir vberblieben / nicht gar verzettelt / ist wenig Zeit verschienen.
+  cs: |-
+    Od té doby až do roku [15]55[^2] jsem se tedy od počátku jako svůj vlastní pán věnoval takovým věcem, a to jak u cizích národů, tak v naší milé vlasti, a dával jsem se při nich nalézt a užívat – ovšem, rozuměj, vždy mezi zbožnými lancknechty {Landtsknechten}. Mezitím, když zrovna nebylo pána, jemuž bych sloužil, a také abych se občas zdržel na místech, kde byli učení lidé, rozmlouval a radil se s nimi a docela nepromarnil zlomky dobrých umění[^3], které mi zůstaly, mi uplynulo jen málo času nazmar.
+- typ: odstavec
+  de: |-
+    In solchen Zügen / auff daß ich mit der Zeit etwas mehr dann andere werden vnd erfahren möchte / hab ich allweg bey diesen Kriegs vnnd Ehrenleuten / die jres Standts vnnd Ampts zuvor andern tapffer vnd ansehnlich waren / Kundtschafft vnd gutwilliger Beywohnung Bequemheit gesucht / vnd auch funden / stattliche ehrliche Vnderhaltung vnd Besoldung ist mir / so viel jedes Orts Gelegenheit immer vergönnen wolte / nicht abgeschlagen worden. Deß Vorsatzs / so lang Gott mir mein Leben fristen / diesen Orden nit wider zu verendern.
+  cs: |-
+    Na takových taženích {Zügen} jsem, abych se časem stal něčím víc než jiní a více zakusil, vždy u těch válečných a čestných mužů, kteří byli ve svém stavu a úřadu {Ampts} zdatní a vážení nad jiné, hledal známost a příležitost k ochotnému soužití s nimi a také jsem ji nalezl; ani slušné a čestné zaopatření a žold {Besoldung} mi nebyly odepřeny, pokud to jen poměry toho kterého místa dovolily. Měl jsem v úmyslu tento stav, dokud mi Bůh prodlouží život, už nikdy nezměnit.
+- typ: odstavec
+  de: |-
+    Dannenher ein geringes nicht angesehen / bey denen Personen / also auch Artalarey vnd Zeugmeistern / bevorab den Welschen / vnd von wem Redlichs ich nur etwas erfahren vnd lernen möchte / bekandt zu werden: Hierumb in jhren Schantzen / mit welchem Vortheil sie angehaben / gemacht vnd behalten / wie sie die Stück fürgebracht / die Festung angriffen / beschössen / nit allein selbst abgemerckt: sondern auff mein bittlich Erforschen vnnd Begehren von jhnen
+  cs: |-
+    Proto jsem nepovažoval za nepatrné seznámit se s těmi osobami, a tedy i s dělostřelci {Artalarey}[^4] a zbrojmistry {Zeugmeistern}, zvláště s Vlachy {Welschen}, a s každým, od koho jsem se mohl dozvědět a naučit něco pořádného. Proto jsem v jejich šancích {Schantzen} nejen sám vypozoroval, s jakou výhodou je začínali, budovali a udrželi, jak přivezli děla {Stück}, napadli pevnost {Festung} a ostřelovali ji, nýbrž na své prosebné vyptávání a žádost jsem od nich
+poznamky:
+- n: 1
+  text: |-
+    an Bäncken zugehen – chodit podél lavic, tj. přidržovat se lavic jako dítě, které se teprve učí chodit; obrazně „sotva jsem odrostl batolecímu věku“.
+- n: 2
+  text: |-
+    Anno 55 = 1555. Kirchhof (nar. kolem 1525 v Kasselu) sloužil jako lancknecht zhruba od počátku 40. let 16. století (mj. v Itálii a ve Francii) až do roku 1555, kdy vstoupil do civilní služby.
+- n: 3
+  text: |-
+    fragmenta bonarum artium (lat.) – zlomky dobrých (svobodných) umění, tj. zbytky školního vzdělání. Celá věta je v originálu nepřehledná; smysl je, že ani mezi službami nezahálel.
+- n: 4
+  text: |-
+    Artalarey – zde ve smyslu „lidé od dělostřelectva, dělostřelci“. Na začátku věty stojí v tisku „ein ſgeringes“ (před slovem znak jako ſ/j, nejspíš tisková vada); přepsáno „ein geringes“.

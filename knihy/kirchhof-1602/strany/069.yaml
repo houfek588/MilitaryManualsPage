@@ -1,0 +1,37 @@
+id: 069
+list: '69'
+strana: recto
+sken: 81
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Haltung / haben wir zu Endt dieser Bestallung / vns mit eygenen Handen / neben vnsern lieben getreuwen N. vnnd N. in vnd von wegen aller vnser Vnderthanen vom Adel / vnd N. vnd N. von wegen der Stätte vnd Landtsassen vnsers Fürstenthumbs vnderschrieben. Darzu vnser N. Insiegel / vnd deß jetztbenendten sampt vns / die jhren hieran wissentlich hencken lassen. Geschehen / etc.
+  cs: |-
+    dodržení jsme se na konci tohoto služebního listu {Bestallung} podepsali vlastní rukou spolu s našimi milými věrnými N. a N. za všechny naše poddané ze šlechty a s N. a N. za města a zemské usedlíky našeho knížectví. K tomu jsme vědomě dali přivěsit naši N. pečeť a spolu s námi [pečeti] právě jmenovaných. Stalo se atd.
+- typ: odstavec
+  de: |-
+    Vnd diese Bestallung (etliche wöllen derer Copien / so der Oberst eygener Handt vnderschrieben / neben seinem angebornen äuffgetruckten Pittschafft) vberlieffert vnd befiehlt all vnd jeden Monat besondern / der Oberster einem der Führern / vnder seinem Regiment / daß die andern vbrigen Führer nichts darvon wissen / wer oder welcher sie habe / dann auch dieser / vermittelst seines Eydts darvon stillschweigen muß. Folgenden Monat vberlieffert sie dieser dem Obersten wider: der gibt sie dann auff vorige Weiß auffs neuwe von sich / nach seinem Gefallen / damit eben so wol der gemeine Mann / als die Oberkeit deß jhren versichert seye.
+  cs: |-
+    A tento služební list[^1] (podle některých jen jeho opisy, které plukovník {Oberst} podepsal vlastní rukou a opatřil otiskem své rodové pečeti) předává a svěřuje plukovník každý měsíc zvlášť jednomu z vůdců {Führern} ve svém pluku {Regiment}, a to tak, aby ostatní vůdci nevěděli, kdo nebo který z nich jej má; i tento [vůdce] o tom totiž musí mlčet, jak ho zavazuje jeho přísaha {Eydts}. Následující měsíc jej plukovníkovi zase odevzdá a ten jej pak předchozím způsobem znovu vydá z rukou, komu se mu zlíbí – aby si byl prostý muž stejně jako vrchnost {Oberkeit} jist tím, co mu náleží.
+- typ: nadpis
+  uroven: 2
+  de: XVI. Von Stattung deß Eydts / so die Kriegsleut schwehren.
+  cs: XVI. O vykonání přísahy, kterou skládají válečníci
+- typ: odstavec
+  de: |-
+    BEy etlichen Alten war es bräuchlich / wer auch noch nit vnformlich gehandelt / so dem N. Commissario, nach Verlesung deß Articulsbrieffs / mit Verschonung deß Obersten / die andern / als Oberster Leutenampt / Häuptleut vnd Hohenämpter / Handtgelübnuß thäten. Sprach darnach der Oberster oder sein öberster Leutenampt zu dem Hauffen: Also jhr lieben Landtsknecht / lieben Brüder: Was der N. vnd N. vnser gnädiger Fürst vnnd Herr vns in dem Articulsbrieff gnädig / etc. nichts wenigers in der Bestallung hat
+  cs: |-
+    U některých starých bylo zvykem – a ani dnes by to nebylo nepatřičné –, že po přečtení artikulního listu {Articulsbrieffs} složili N. komisaři {Commissario} slib podáním ruky[^2] všichni ostatní kromě plukovníka, totiž podplukovník {Oberster Leutenampt}, hejtmani {Häuptleut} a vysoké úřady.[^3] Potom promluvil plukovník nebo jeho podplukovník k houfu: Nuže, vy milí lancknechti {Landtsknecht}, milí bratři: Co nám N. a N., náš milostivý kníže a pán, v artikulním listu milostivě atd. a neméně i ve služebním listu
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: Wer die Bestallung bey sich habe. (Kdo má služební list u sebe.)
+- n: 2
+  text: |-
+    Handtgelübnuß – slib stvrzený podáním ruky (Handgelübde), slavnostní náhrada přísahy u vyšších osob.
+- n: 3
+  text: |-
+    Hohenämpter – „vysoké úřady“, tj. plukovní úředníci a velitelé (vachmistr, profous, kvartýrmistr, rychtář apod.), kteří se v předchozí kapitole ujímali svých úřadů.

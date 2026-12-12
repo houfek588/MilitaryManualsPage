@@ -1,0 +1,45 @@
+id: 099
+list: '99'
+strana: recto
+sken: 111
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    werden die Renn vnd Schützenfahnen / auch wol andere mehr Fahnen darzu: Auch wol ein Fähnlein eytel Hackenschützen (wie bey vielen Herren / also ein Fähnlein Hackenschützen zu haben / gewöhnlich) verordnet / darmit der oberste Quartiermeister / sampt andern Quartiermeistern / vnder die Hoffleut vnd Regiment Fußvolck gehörig / vor Auß vnnd Vberfall sicher / die Gegendt zum Läger fügsam vnnd bequemlich erwehlen vnd abzircken mögen. Vnd dieweil jhnen alsdann / wie frembden ankommenden Gästen / zu Ehren auß der Festung vnd Wehren herrlich vnd weydlich entgegen geblasen / wirdt es nicht vnbillich Berennen genennet / dann sie an einem Ort nicht lang / vmb grossen Schaden zu vermeiden / still halten dörffen.
+  cs: |-
+    určí se k tomu předvojové a střelecké korouhve,[^1] případně i další korouhve, a také třeba praporec {Fähnlein} samých střelců z hákovnic {Hackenschützen} (jak je u mnoha pánů zvykem mít praporec střelců z hákovnic), aby nejvyšší kvartýrmistr {Quartiermeister} spolu s ostatními kvartýrmistry, kteří patří k dvořanům {Hoffleut}[^2] a k pluku {Regiment} pěchoty, mohl bezpečně před výpady a přepady vhodně a pohodlně vybrat a vyměřit místo pro ležení. A protože jim pak z pevnosti a z hradeb, jako cizím přijíždějícím hostům, na počest nádherně a zdatně „zatroubí“ vstříc,[^3] nenazývá se to neprávem „berennen“ – objíždění, neboť se nesmějí na jednom místě dlouho zastavit, aby se vyhnuli velké škodě.
+- typ: odstavec
+  de: |-
+    So viel besser handeln hetten sie / mit den Feinden / vnnd zu widerstehen: wann jeder Hoffmann ein Hackenschützen hinder jhm führete / etc.
+  cs: |-
+    O to lépe by si mohli s nepřáteli poradit a odolat jim, kdyby každý dvořan vezl za sebou jednoho střelce z hákovnice atd.
+- typ: nadpis
+  uroven: 2
+  de: XXXV. Von Auffbrechen vnd Furterziehen / vnd was darinn zu bedencken.
+  cs: XXXV. O odtažení z ležení a dalším pochodu a co je přitom třeba uvážit
+- typ: odstavec
+  de: |-
+    ZVvor vnnd ehe auß einem vnd altem Läger auffgebrochen / vnd in ein anders vnnd neuwes Läger verrucket wirdt / rahtschlaget ein Feldtherr mit seinen bestellten / verordneten vnd bewehrten Kriegsrähten / erstlich: Was Nutzen oder Frommen auß Verlassung vnd räumen gegenwärtigs Lägers / jhm selbst / oder dem Feindt erspriessen möchte.
+  cs: |-
+    Dříve než se odtáhne z dosavadního starého ležení {Läger} a přesune se do jiného, nového ležení, radí se válečný pán {Feldtherr} se svými ustanovenými, jmenovanými a osvědčenými válečnými rady {Kriegsrähten} nejprve o tom, jaký užitek nebo prospěch by z opuštění a vyklizení nynějšího ležení mohl vzejít jemu samému nebo nepříteli.
+- typ: odstavec
+  de: |-
+    Item / durch welche Statt / Läger / etc. man dem Feindt seinen Vortheil verennen vnd vorkommen: Auch jhm den Durchzug / Passz / vnd also Proviandt / vnd alle andere Nohtturfft eynzubekommen / wehren vnd abstricken möge.
+  cs: |-
+    Dále, kterým městem, ležením atd. by mohl nepříteli zahradit cestu k jeho výhodě a předejít ho, a také mu zamezit a odříznout průchod, průsmyk {Passz}, a tím i přísun proviantu {Proviandt} a všech ostatních potřeb.
+- typ: odstavec
+  de: Ob es auch vmb das neuwe Läger also bewandt / daß Wasser /
+  cs: Zda je to také s novým ležením tak, že voda,
+poznamky:
+- n: 1
+  text: |-
+    Renn vnd Schützenfahnen – předvojové (jízdní) korouhve a korouhve či praporce střelců, tj. lehké oddíly, které jdou před vojskem.
+- n: 2
+  text: |-
+    Srov. hlavní neboli dvorskou korouhev dvořanů na [[085|str. 85]].
+- n: 3
+  text: |-
+    entgegen geblasen – ironicky: obránci je „vítají“ palbou z děl; odtud i výklad slova „berennen“ (od „rennen“, běžet, jezdit) – obkličující jezdci musí být stále v pohybu, aby je střelba nezasáhla.

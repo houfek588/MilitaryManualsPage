@@ -1,0 +1,52 @@
+id: '031'
+list: '31'
+strana: recto
+sken: 43
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Köchsal / die wenig Brodt bedörffen: Auch wol ohn Brodt / wie auch Rindtslebern / gesaltzen vnd gedörret Rindtfleisch / wol ohne Brodt gessen mögen werden / sollen fürnemlich da seyn.
+  cs: |-
+    vařená jídla[^1], jež potřebují málo chleba, ba dají se dobře jíst i bez něj – stejně jako hovězí játra a solené a sušené hovězí maso – tím hlavním, co tu má být.
+- typ: odstavec
+  de: |-
+    Platteysen / Stockfisch / Hering / nach Gelegenheit der Zeit im Jar (doch können die Hering in Kellern zur Noht im Sommer behalten werden) sampt viel Butter / Speck / Käß / sindt in solchen Nöhten tröstlich.
+  cs: |-
+    Platýsy, sušená treska[^2] a sledě podle ročního období (sledě však lze v nouzi uchovat ve sklepech i v létě) spolu s velkým množstvím másla, slaniny a sýra jsou v takových nesnázích útěchou.
+- typ: odstavec
+  de: |-
+    Saltz / die edelste vnnd beste Würtz / ist in keinen weg zu vergessen. Mehr Proviandt / Speise / Würtz / mage ein fürsichtiger / kluger vnnd nachdenckender Proviandtmeister selbst versehen.
+  cs: |-
+    Na sůl, nejvzácnější a nejlepší koření, se nesmí v žádném případě zapomenout.[^3] Další proviant {Proviandt}, jídlo a koření může obstarat sám prozíravý, chytrý a přemýšlivý proviantmistr {Proviandtmeister}.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    XXXIII. Sparsam in Besatzung leben / nutzt: Tägliche Füllerey schadet viel.
+  cs: |-
+    XXXIII. Šetrný život v posádce prospívá, každodenní hodování velmi škodí
+- typ: odstavec
+  de: |-
+    GEsetzt / es seye alles Dings / nicht ein Nohtturfft / sondern Vberfluß (wie es sich ansehen läst) vorhanden: Ist doch darauff zu schauwen / daß man nicht anfangs zu viel täglich auffgehen lasse / vergeblich vergeude / vnnd von dem Schlemmer singe: Sonst würde (weil man der Entsetzung vngewiß) zu besorgen / die Faßnacht würde nicht so lang / wie hernach die Fasten / wehren.
+  cs: |-
+    Dejme tomu, že je všeho nikoli jen nezbytně, nýbrž (jak se zdá) nadbytek. Přesto je třeba dbát, aby se hned zpočátku denně nespotřebovávalo příliš mnoho, zbytečně se nemrhalo a nezpívala se píseň o hýřilovi[^4]. Jinak by bylo (protože vyproštění {Entsetzung} je nejisté) se obávat, že masopust nebude trvat tak dlouho jako potom půst.
+- typ: odstavec
+  de: |-
+    Hefftige Karckheit vnd stümfflicher Abbruch / soll darneben auch nicht seyn / sonst macht es das Volck bey vnablässiger Gefahr vnnd Arbeyt vnwillig vnnd verdrossen: Dann Vberfluß / Mangel vnnd Hunger / seyndt beyde Vrsach vieles Vnrahts vnd Kranckheit. Ist auch zehenmal besser / nach verrichtem vnnd geendetem Krieg sey noch vberig / dann in wehrender Feindtschafft Hunger vnnd Kummer leyden: Welche alle bitterer vnnd ärger seyndt in der Festung / vnd sie hefftiger stürmet / vnnd zur Rachtung dringet / dann der
+  cs: |-
+    Na druhé straně však nemá být ani krutá skoupost a lakotné odpírání, jinak to lid při neustálém nebezpečí a práci učiní nevolným a mrzutým. Neboť nadbytek i nedostatek a hlad jsou obojí příčinou mnoha nesnází a nemocí. Je také desetkrát lepší, aby po vykonané a skončené válce ještě něco zbylo, než za trvajícího nepřátelství trpět hladem a strádáním. To vše je v pevnosti {Festung} trpčí a horší, útočí na ni prudčeji a k ujednání[^5] ji dohání naléhavěji než
+poznamky:
+- n: 1
+  text: |-
+    „Köchsal“ (Kochsel) – vařená, kašovitá jídla; podle smyslu „to, co se vaří“.
+- n: 2
+  text: 'Marginálie: „Fischwerck.“ (ryby)'
+- n: 3
+  text: 'Marginálie: „Saltz.“ (sůl)'
+- n: 4
+  text: |-
+    „von dem Schlemmer singen“ – zpívat [píseň] o hýřilovi, tj. hodovat a žít bezstarostně z plného.
+- n: 5
+  text: „Rachtung“ – smluvní ujednání, zde vyjednání kapitulace pevnosti.

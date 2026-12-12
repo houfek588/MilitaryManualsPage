@@ -1,0 +1,47 @@
+id: '070'
+list: '70'
+strana: verso
+sken: 82
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    anmelden vnd zusagen lassen / haben jr / lieben Kriegsleut gnugsam / darfür mans achtet / verstanden. Vnd ist fürter nun an dem / daß jhr alle mit mir die Mehr machen / vnd sprech ich darumb: Dem es lieb ist / demselbigen also von vns nachzusetzen / vnd dessen einen leiblichen Eydt zu schwehren willens / der hebe mit mir eine Handt auff.
+  cs: |-
+    oznámit a přislíbit, to jste, milí válečníci {Kriegsleut}, jak se má za to, dostatečně pochopili. A nyní dále přichází na řadu, abyste se mnou všichni hlasovali {Mehr},[^1] a proto pravím: Komu je milé, abychom to tak dodržovali, a kdo je ochoten na to složit tělesnou přísahu {Eydt},[^2] ten ať se mnou zvedne ruku.
+- typ: odstavec
+  de: |-
+    Da dieses / wie begehret / auch geschehen / stattet oder spricht jhnen der Commissarius den Eydt vor / vnd wann sie alle zween Finger jeder auffgereckt / spricht er jhnen verständig vnnd langsam vor / vnd sie jhm nach: Alles was ich hie hab hören verlesen / mit Worten vnderricht bin / auch mit Handtauffhebung gelobt vnnd zugesagt habe: dem wil ich also getrewlich nachkommen / ohn alles gefehrde: So wahr mir Gott helff / die H. Dreyfaltigkeit / vnd sein heylig seligmachendes Wort / Amen.
+  cs: |-
+    Když se to, jak bylo žádáno, stalo, předříká jim komisař {Commissarius} přísahu;[^3] a když všichni, každý z nich, zvednou dva prsty, předříká jim zřetelně a pomalu a oni po něm opakují: Všechno, co jsem zde slyšel přečíst, o čem jsem byl slovy poučen a co jsem také zvednutím ruky slíbil a přislíbil, to chci věrně dodržovat, bez jakéhokoli úskoku. K tomu mi dopomáhej Bůh, Svatá Trojice a jeho svaté spasitelné slovo. Amen.
+- typ: odstavec
+  de: |-
+    Hierauff beut der Commissarius dem Obersten vnd allen Fürnembsten die Handt / wündschet jhnen vnd dem gantzen hellen Hauffen / vnerschrockene mannhafftige Hertzen vnd Gemüter / viel Heyl / Glück / Gesundtheit / Sieg vnnd Vberwindung / gegen jhre Feinde: mit hoher Dancksagung jhr aller.
+  cs: |-
+    Nato podá komisař plukovníkovi {Obersten} a všem nejpřednějším ruku a přeje jim i celému houfu {hellen Hauffen} neohrožená, mužná srdce a mysli, mnoho zdaru, štěstí, zdraví, vítězství a přemožení jejich nepřátel – a všem jim vřele poděkuje.
+- typ: nadpis
+  uroven: 2
+  de: XVII. Musterung in Teutschlandt.
+  cs: XVII. Přehlídka v Německu
+- typ: odstavec
+  de: |-
+    NVn wirdt zur Musterung gegrieffen / vnd deß Obersten Fähnlein erst vorgenommen. Die andern spielen darumb / wie sie einander folgen sollen: Man führet sie gemeinlich vnnd gern in einen beschlossen Hoff oder Ort / der solche Menge fassen mag / lieset sie nacheinander durch ein einigs Thürlein / darneben die Musterherrn / Musterschreiber / Oberster / vnd die Häuptleut bey einem Tisch / also auch deß Obersten / vnd jedes Häuptmanns Schreiber sitzen / wider hinauß /
+  cs: |-
+    Nyní se přistoupí k přehlídce {Musterung} a nejprve se vezme plukovníkův praporec {Fähnlein}. Ostatní [praporce] o to hrají, v jakém pořadí mají jít jeden za druhým.[^4] Obvykle a nejraději se praporce vedou do uzavřeného dvora nebo místa, které takové množství pojme, a [muži] se pouštějí[^5] jeden po druhém zase ven jedinými dvířky, u nichž u stolu sedí přehlídkoví komisaři {Musterherrn}, přehlídkový písař {Musterschreiber}, plukovník a hejtmani {Häuptleut}, a rovněž plukovníkův písař a písař každého hejtmana {Häuptmanns Schreiber},
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: Mehr machen. – „Udělat většinu“, tj. hlasovat zvednutím ruky; lancknechtské obce rozhodovaly o společných věcech většinou hlasů.
+- n: 2
+  text: |-
+    leiblicher Eydt – tělesná přísaha, tj. přísaha složená osobně se zdviženými prsty (na rozdíl od pouhého slibu).
+- n: 3
+  text: 'Marginálie: Eyd schweren. (Skládání přísahy.)'
+- n: 4
+  text: |-
+    spielen darumb – o pořadí, v němž jednotlivé praporce půjdou k přehlídce, se losovalo nebo hrálo (v kostky).
+- n: 5
+  text: |-
+    V tisku „lieset sie … durch ein einigs Thürlein … wider hinauß“ – snad za „lässet“ (pouští), případně od „lesen“ (přebírat jednoho po druhém).

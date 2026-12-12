@@ -1,0 +1,39 @@
+id: '243'
+list: '243'
+strana: recto
+sken: 255
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    nutz seyn mag / berahtschlagt haben / verfügt sich ein jeder gebettener Raht wider in die Banck an seinen Ort / vnnd spricht der Fursprecher: Herr Schultheiß / wolt jhr mich dann hören / von wegen deß Profosen? oder N. N. vnd N.?
+  cs: |-
+    mohlo být užitečné, vrátí se každý vyžádaný rádce zase na soudní lavici {Banck} na své místo a řečník {Fursprecher} řekne: „Pane rychtáři {Schultheiß}, chcete mě tedy vyslechnout jménem profousa {Profosen}?“ (nebo N. N. a N.).
+- typ: odstavec
+  de: |-
+    Schultheiß: Das höre ich vnd die Rechtsprecher / redet wozu jhr recht habt.
+  cs: |-
+    Rychtář: „To slyším já i nálezci práva {Rechtsprecher}; mluvte, k čemu máte právo.“
+- typ: nadpis
+  uroven: 2
+  de: XXIII. Klag deß Profosen / wider einen so die Schildtwacht verlassen.
+  cs: XXIII. Žaloba profousa proti tomu, kdo opustil hlídku
+- typ: odstavec
+  de: |-
+    FVrsprech: Wolan Ehrngeachter Herr Schultheiß / es hat mir der Profoß also zu reden / vnnd von wegen Regiments ins Recht zu bringen befohlen / gegen vnd wider N. hie zugegen / der gestalt: Daß / nachdem er O. nechst vergangenen 6. Monatstag deß N. Nachts / von seinem Rottmeister / mit gegebener Losung / auff die Schildtwacht geführt / hab er Beklagter P. dieselbige heymlich / stillschweigendt / vnd arglistiger vorsetzlicher Weiß verlassen / sich auch darüber bey jhm selbst / seines bösen Vorhabens bewust / auß Furcht der wolverdienten billichen Straff / flüchtig gemacht: doch wider betretten / vnd gefänglich angenommen worden.
+  cs: |-
+    Řečník: „Nuže, ctihodný pane rychtáři, profous mi uložil, abych takto promluvil a jménem pluku {Regiments} přednesl před soud {Recht} [žalobu] proti N., zde přítomnému, a to v tom smyslu, že když jej, O., minulého 6. dne měsíce N. v noci jeho rotmistr {Rottmeister} se sděleným heslem {Losung} odvedl na hlídku {Schildtwacht}, opustil ji on, obžalovaný P.,[^1] tajně, potichu a lstivě a úmyslně, a navíc, vědom si svého zlého úmyslu, ze strachu před zaslouženým a spravedlivým trestem uprchl; byl však znovu přistižen a zajat.
+- typ: odstavec
+  de: |-
+    Dieweil aber / wie allen Kriegsleuten wissentlich / nicht ein geringes / an solcher / der Schildtwacht / welche im Feldt gleich wie eine Mauwer der Kriegsleut / vmb sie her seyn soll / gelegen ist: Vnd auch was Schaden / Schanden / Schmach vnd Nachtheil / so dem Feindt / der mit diesem Feldtflüchtigen hirüber / wie starck zu vermuhten / die Losung zu erfahren / ein Verstandt gehabt / damals solches bewust gewesen / vnserm gnädigen Fürsten vnd Herrn zu N. jhrer Fürstlichen Gnad selbst / vnnd derselbigen Landt vnnd Leuten / auch dem gantzen hellen Hauffen darauß kommen vnnd entstanden were: Haben der Herr
+  cs: |-
+    Protože však, jak všichni válečníci {Kriegsleuten} vědí, na takové hlídce, která má být v poli kolem válečníků jako zeď, nemálo záleží; a také [vzhledem k tomu], jaká škoda, hanba, potupa a újma by z toho vzešla a vznikla našemu milostivému knížeti a pánu z N., Jeho knížecí Milosti samé, jeho zemi a lidu i celému vojsku, kdyby se to byl tehdy dozvěděl nepřítel, s nímž měl tento zběh z pole – jak lze silně předpokládat – dohodu, že se dozví heslo:[^2] pan
+poznamky:
+- n: 1
+  text: |-
+    N., O., P. – zástupná písmena za jméno obžalovaného a za datum ve vzorové žalobě; tisk je střídá nedůsledně.
+- n: 2
+  text: |-
+    Věta je v tisku nepřehledná („so dem Feindt, der mit diesem Feldtflüchtigen … ein Verstandt gehabt, damals solches bewust gewesen“); přeloženo podle smyslu: škoda by vznikla, kdyby se nepřítel, spolčený se zběhem, dozvěděl heslo.

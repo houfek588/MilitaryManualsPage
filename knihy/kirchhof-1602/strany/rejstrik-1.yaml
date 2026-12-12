@@ -1,0 +1,129 @@
+id: rejstrik-1
+list: rejstřík [1] r
+strana: recto
+sken: 279
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Register vber diese Kriegsbeschreibung / kürtzlich derer Jnnhalt anzeigend / wie es nemlich mit Kriegen beschaffen / was eigentlich darzu gehört / etc. auch was sonsten für denckwürdiges darin hin vnd wider angezeigt wirdt / vermeldend.
+  cs: |-
+    Rejstřík k tomuto popisu války, stručně ukazující jeho obsah – totiž jak je to s válkami a co k nim vlastně náleží atd. – a uvádějící i to, co jiného pozoruhodného je v něm tu a tam zmíněno[^1]
+- typ: nadpis
+  uroven: 3
+  de: A
+  cs: A
+- typ: seznam
+  de:
+  - Abraham rüstet dreyhundert seiner eygenen Knecht zum Streit 5
+  - Abschiessen wan es zeit vnd gut 156. 157.
+  - Abwechselung der Gefangenen 179.
+  - Acht tausent Pferde was die Monatlich zu halten kosten 214
+  - Anfang deß Malefitz Rechts 234. 235. 236
+  - Anlauff der Feinde zum Sturm 46
+  - Anstandt was es sey 205
+  - Anweissung einem Schreiber sein Register zu schliessen 83
+  - Arme gemeine Leut trifft der Krieg vnnd Winderlager am härtesten 201
+  - Artalarey Wagen 127
+  - Artalarey Personen ibidem
+  - Articulbrieff vnd desen Summarischer Jnnhalt 65. 66
+  - Auff vnd zuschliessen 19
+  - Auffbrechen vnd furter ziehen 99. was darinnen zu bedencken ibid.
+  - Aufforderung der Stätt vnnd Schlösser 86. 87. 88. 89
+  - |-
+    Außfal vnnd Scharmützel ohne erhebliche vrsachen nicht leicht vorzunehmen 40
+  - Außspruch einen ledig zu erkennen 251
+  cs:
+  - Abraham vyzbrojil k boji tři sta svých vlastních služebníků, [[005|5]]
+  - |-
+    Vypálit ze zbraní – kdy je k tomu čas a kdy je to dobré, [[156|156]], [[157|157]]
+  - Výměna zajatců, [[179|179]]
+  - Osm tisíc koní – kolik stojí jejich měsíční vydržování, [[214|214]]
+  - |-
+    Zahájení hrdelního soudu {Malefitz Recht}, [[234|234]], [[235|235]], [[236|236]]
+  - Nápor nepřátel při útoku {Sturm}, [[046|46]]
+  - Příměří {Anstandt} – co to je, [[205|205]]
+  - Návod pro písaře {Schreiber}, jak uzavírat svůj rejstřík, [[083|83]]
+  - |-
+    Chudé prosté lidi zasahuje válka a zimní ležení {Winderlager} nejtvrději, [[201|201]]
+  - Dělostřelecké {Artalarey} vozy, [[127|127]]
+  - Osoby u dělostřelectva, [[127|tamtéž]]
+  - |-
+    Artikulní list {Articulbrieff} a jeho souhrnný obsah, [[065|65]], [[066|66]]
+  - Otevírání a zavírání [bran], [[019|19]]
+  - |-
+    Vytáhnout a táhnout dál, [[099|99]]; co je přitom třeba uvážit, [[099|tamtéž]]
+  - |-
+    Vyzvání měst a zámků [ke vzdání], [[086|86]], [[087|87]], [[088|88]], [[089|89]]
+  - |-
+    Výpady a šarvátky {Scharmützel} nepodnikat lehkomyslně bez závažných důvodů, [[040|40]]
+  - Výrok, jímž se obžalovaný uznává nevinným, [[251|251]]
+- typ: nadpis
+  uroven: 3
+  de: B
+  cs: B
+- typ: seznam
+  de:
+  - Baw vnd Wehren verbessern 23
+  - Bäume vnnd alles vor der Statt wegreumen 22
+  - Bella defensiua vnnd violenta was die seyen 4
+  - Belagerung einer Statt 187. 188. 189 wie sich darauff zu schicken 21
+  - Belägerten erledigung nit einerley 47. 48
+  - |-
+    Belägerten womit sie furnemlich zur gedult vnd gutwilligkeit angereitzt werden 34
+  - Beschiessung der Städt vnd Schlösser 169
+  - Besichtigung der Wacht 141
+  - |-
+    Beschreibung einer mit gewalt eroberten Statt / sampt derer Vnfall vnd jämmerlichem zustandt 49. 50. 51. 52
+  - Beschluß aller vrtheil 251
+  - Besserung mancherley Gebrechen in einer Festung sehr nöhtig 24
+  - |-
+    Bestallung vnd derseben Jnnhalt 67. 68. wer die bey sich hab 69. derselben gemeß leben 8
+  - Bestättigung deß Leutenampts vnd Feldwaibels 74
+  - Beste vnd stärckeste Maur ist die wacht 142
+  - |-
+    Bewerbung der Kriegsleut / vnd wie es darumb gethan 57. Brauch der alten hierinnen 58
+  - |-
+    Bezahlung vnd Abzug 212 wie es die Könige in Franckreich hiermit gehalten ibid.
+  - Blaw Fähnlein führen 120
+  - Blendung wie zu machen 167. 168. 174. 176
+  - Blochhäusser bey den Alten bräuchlich 198 wie die zu bauwen ibid.
+  - Blut Fähnlein wo die in der Ordnung hin gestellet werden 154
+  cs:
+  - Zlepšovat stavby a hradby, [[023|23]]
+  - Odklidit stromy a vše ostatní před městem, [[022|22]]
+  - |-
+    Bella defensiva a violenta (obranné a násilné války) – co to je, [[004|4]]
+  - |-
+    Obléhání města, [[187|187]], [[188|188]], [[189|189]]; jak se na ně připravit, [[021|21]]
+  - Vysvobození obležených neprobíhá vždy stejně, [[047|47]], [[048|48]]
+  - |-
+    Obležené – čím je především povzbudit k trpělivosti a ochotě, [[034|34]]
+  - Ostřelování měst a zámků, [[169|169]]
+  - Obhlídka stráže {Wacht}, [[141|141]]
+  - |-
+    Popis města dobytého násilím, jeho neštěstí a žalostného stavu, [[049|49]], [[050|50]], [[051|51]], [[052|52]]
+  - Závěr všech rozsudků, [[251|251]]
+  - |-
+    Náprava rozličných nedostatků v pevnosti {Festung} je velmi nutná, [[024|24]]
+  - |-
+    Služební list {Bestallung} a jeho obsah, [[067|67]], [[068|68]]; kdo jej má mít u sebe, [[069|69]]; žít podle něho, [[008|8]]
+  - Potvrzení poručíka {Leutenampts} a šikovatele, [[074|74]]
+  - Nejlepší a nejsilnější zdí je stráž, [[142|142]]
+  - |-
+    Najímání válečníků {Kriegsleut} a jak se to dělá, [[057|57]]; obyčej starých v tom, [[058|58]]
+  - |-
+    Placení a odchodné {Abzug}, [[212|212]]; jak to v tom drželi francouzští králové, [[212|tamtéž]]
+  - Vést modrý praporec {Fähnlein}, [[120|120]]
+  - |-
+    Clony {Blendung} – jak je dělat, [[167|167]], [[168|168]], [[174|174]], [[176|176]]
+  - |-
+    Sruby {Blochhäusser} byly obvyklé u starých, [[198|198]]; jak je stavět, [[198|tamtéž]]
+  - |-
+    Krvavé praporce {Blut Fähnlein} – kam se v šiku {Ordnung} staví, [[154|154]]
+poznamky:
+- n: 1
+  text: |-
+    Rejstřík je v tisku sázen ve dvou sloupcích; položky jsou zde v pořadí čtení (levý sloupec, pak pravý), podřízené údaje odsazené v tisku pod heslem jsou připojeny k témuž heslu. „Ibid.“ (ibidem) = tamtéž, tj. na téže straně jako předchozí odkaz. Čísla stran jsou převzata z tisku beze změny, i kde nesedí s textem. Rejstřík pokračuje na [[rejstrik-2|další straně]].

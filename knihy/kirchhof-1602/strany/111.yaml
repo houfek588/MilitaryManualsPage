@@ -1,0 +1,53 @@
+id: '111'
+list: '111'
+strana: recto
+sken: 123
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    der Zug durch eine grosse Statt gehet / oder so man schier zum Läger kommen / müssen sie offt absitzen / vnd mit jhren Langenspiessen / die biß her jhre Jungen tragen / sich vornen in die Ordnung stellen. Nach denen vom Adel der Häuptleuten rheysige Knecht vnd Leutenampt. Also jhnen nach / was von Häuptleuten nicht eben andere Dinge / wie kurtz hiervor angeregt / verrichten. Die von hohen Emptern. Deß Obersten rheysige Knecht / vnnd hinder diesen zu nechst vor dem Regiment der Oberst selber.
+  cs: |-
+    pochod {Zug} jde přes velké město nebo když se už skoro dojde do ležení {Läger}, musejí často sesednout a se svými dlouhými píkami {Langenspiessen}, které dosud nesla jejich pachata {Jungen}, se postavit dopředu do šiku {Ordnung}. Po šlechticích jdou jízdní pacholci {rheysige Knecht} hejtmanů {Häuptleuten} a poručíci {Leutenampt}.[^1] Za nimi pak ti z hejtmanů, kteří právě nekonají jiné věci, jak bylo krátce předtím zmíněno.[^2] [Potom] ti, kdo zastávají vysoké úřady.[^3] [Dále] jízdní pacholci plukovníka {Obersten} a hned za nimi, těsně před plukem {Regiment}, sám plukovník.[^4]
+- typ: odstavec
+  de: |-
+    Diesen zu Roß folgen etliche Führer vnd Befehlhaber / vnder denen täglich einer (verstehe von jhnen den Führern) einen Bawern / oder sonst einen dieser Landtsart wegwissenden / sie nur den nechsten vnd besten Weg zuführen / zuwegen bringen / vnnd bey sich haben muß.
+  cs: |-
+    Za těmito jezdci jdou někteří vůdci {Führer} a velitelé {Befehlhaber};[^5] z nich (rozuměj z vůdců) musí každý den jeden opatřit a mít u sebe sedláka nebo jiného člověka znalého cest v té krajině, aby je vedl nejkratší a nejlepší cestou.
+- typ: odstavec
+  de: |-
+    Auff solchem Zug nun wirdt nichts / keines besameten Feldts / wolstehendt oder wolgerahten Flor oder Geträydts / Ecker / Wiesen / Garten / fruchtbarer Bäum / Zäunen / Wälden / etc. im geringsten nicht verschonet: Sondern heisset nur / flugs fort / nur hindurch / stracks ab / stracks vber / strack durch: Was hindert vnnd im Weg seyn wolt / wirdt von den Zimmerleuten / so vorn in der Ordnung bey den Schützen ziehen / nider gerissen vnd gehauwen.
+  cs: |-
+    Na takovém pochodu se nic nešetří, ani v nejmenším: žádné oseté pole, pěkně stojící či dobře vzrostlá úroda nebo obilí, role, louky, zahrady, ovocné stromy, ploty, lesy atd.[^6] Nýbrž platí jen: honem dál, jen skrz, rovnou dolů, rovnou přes, rovnou napříč! Co překáží a chtělo by stát v cestě, to tesaři, kteří táhnou vpředu v šiku u střelců {Schützen}, strhnou a vysekají.
+- typ: odstavec
+  de: |-
+    Nechst den Führern (etliche haben auch hie ein Spiel) die Feldscherer / was derer nit reyten: Nach diesen kommen Gliederweiß / der Edelleut (die jetzundt / wie oben berührt / reyten) Jungen mit derer Stürmhüten vnd Spiessen: Fürter der Leutenampt vnnd Häuptleut / Schultheissen / Profosen / Quartier / Proviandt vnnd Wachtmeisters Jungen / sampt denen / die deß Obersten Rüstung vnd Spieß / auch seines Obersten Leutenampts tragen.
+  cs: |-
+    Hned za vůdci (někteří mají i zde hudbu {Spiel}) ranhojiči {Feldscherer}, pokud nejedou na koni. Za nimi přicházejí v řadách pachata šlechticů (kteří nyní, jak bylo výše řečeno, jedou na koni) s jejich útočnými přilbami {Stürmhüten} a píkami {Spiessen}. Dále pachata poručíků a hejtmanů, rychtářů {Schultheissen}, profousů {Profosen}, kvartýrmistrů, proviantmistrů a vachmistrů {Wachtmeisters} spolu s těmi, kdo nesou zbroj a píku plukovníka a také jeho podplukovníka {Obersten Leutenampts}.[^7]
+- typ: odstavec
+  de: |-
+    Zween / drey / vier / mehr oder weniger der gemeiner Wäybel / ziehen vor den Schützen / vnd ein Spiel oder etlich. Darnach die beste / mit Sturmhüten vnd schönen Rohren / gerüste Schützen /
+  cs: |-
+    Dva, tři, čtyři, více nebo méně obecních šikovatelů {gemeiner Wäybel} táhne před střelci[^8] a [s nimi] jedna nebo několik hudeb. Potom nejlepší střelci, vystrojení útočnými přilbami a pěknými ručnicemi,
+poznamky:
+- n: 1
+  text: 'Marginálie: „Leutenampt.“ (Poručík.)'
+- n: 2
+  text: 'Marginálie: „Häuptleut.“ (Hejtmani.)'
+- n: 3
+  text: 'Marginálie: „Hohe Empter.“ (Vysoké úřady.)'
+- n: 4
+  text: 'Marginálie: „Oberst.“ (Plukovník.)'
+- n: 5
+  text: |-
+    Marginálie: „Führer.“ (Vůdci.) „Führer“ zde jsou průvodci pochodu, kteří vedou vojsko po cestě (srov. dále vůdce s místním znalcem cest).
+- n: 6
+  text: |-
+    Marginálie: „Grosser Schadt / wo der Zug / hergehet.“ (Velká škoda, kudy jde pochod.)
+- n: 7
+  text: |-
+    „Quartier / Proviandt vnnd Wachtmeisters Jungen“ – zkráceně za pachata kvartýrmistrů, proviantmistrů a vachmistrů. „seines Obersten Leutenampts“ – plukovníkův zástupce, tj. podplukovník.
+- n: 8
+  text: 'Marginálie: „Schützen.“ (Střelci.)'

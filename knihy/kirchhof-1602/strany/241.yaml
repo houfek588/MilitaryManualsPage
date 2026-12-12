@@ -1,0 +1,48 @@
+id: '241'
+list: '241'
+strana: recto
+sken: 253
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: XXI. Ferrner Proceß mit Klag vnd Antwort vorm Rechten.
+  cs: XXI. Další postup se žalobou a odpovědí před soudem
+- typ: odstavec
+  de: |-
+    HIerin wirdt solche Ordnung gehalten: Daß die Sachen / das Regiment betreffend / der Profoß zum ersten anzutragen pflegt. Darnach die andern Partheyen. Vnnd mussen alle Parten vom Schultheissen vmb einen Fürsprecher bitten.
+  cs: |-
+    Přitom se dodržuje tento pořádek: věci týkající se pluku {Regiment} obvykle přednáší nejprve profous {Profoß}, po něm ostatní strany. A všechny strany musejí rychtáře {Schultheissen} požádat o řečníka {Fürsprecher}.
+- typ: odstavec
+  de: |-
+    Spricht der Schultheiß: Er sey euch erläubt. Dann mögen sie einen benennen vnd fordern / wer jhnen im Rechten / oder im Vmbstandt geliebt.
+  cs: |-
+    Rychtář odpoví: „Budiž vám povolen.“ Potom smějí jmenovat a povolat kohokoli, kdo se jim zalíbí, ze soudu {Rechten} nebo z okolostojících.
+- typ: odstavec
+  de: |-
+    Es hette / Anno 47. 48. der Gestreng / Edle vnnd Ehrnveste Herr Ludwig von Deben / seliger Gedächtnuß / weylandt der Kron Franckreich bestellter Oberster / vber ein Regiment Teutscher Landtsknecht / in der Belägerung vor Bolonien / in Picardy / zween alte / bescheydene / feine / kluge / sittsame Männer vnnd Landtsknecht bestellet / welcher einer allezeit dem Kläger / der ander dem Beklagten / sein Wort vorm Rechten thäte. War zwar eine löbliche Gewonheit / were auch noch nicht zu verachten / damit mancher armer Gefangener durch freche vnverständige Schreyer nicht in ein weyter Badt geführt / vnd verkürtzet würde. Hiermit gnug.
+  cs: |-
+    Statečný, urozený a ctihodný pan Ludwig von Deben, blahé paměti, kdysi plukovník {Oberster} ve službách francouzské koruny nad plukem německých lancknechtů {Landtsknecht}, ustanovil v letech [15]47 a [15]48 při obléhání Boulogne v Pikardii[^1] dva staré, rozvážné, slušné, moudré a mravné muže a lancknechty, z nichž jeden vždy mluvil před soudem za žalobce a druhý za obžalovaného. Byl to jistě chvalitebný obyčej a ani nyní by se jím nemělo pohrdat, aby se leckterý ubohý zajatec vinou drzých a nerozumných křiklounů nedostal do ještě horší lázně[^2] a nebyl zkrácen [na svém právu]. Tolik k tomu.
+- typ: odstavec
+  de: |-
+    Spricht nun der Geforderte: Herr Schultheiß erläubt jhr mir dann auffzustehen?
+  cs: 'Povolaný nyní řekne: „Pane rychtáři, dovolujete mi tedy povstat?“'
+- typ: odstavec
+  de: 'Schultheiß: Es sey euch erläubt.'
+  cs: 'Rychtář: „Budiž vám dovoleno.“'
+- typ: odstavec
+  de: |-
+    Sagt der Fürsprech fürter: Herr Schultheiß / wolt jhr mir dann dem Profosen (dem guten Gesellen / etc.) sein Wort / nach meinem Vermügen / vnd jhm zum besten / zu thun vnnd vorzutragen / vergönnen vnd zulassen?
+  cs: |-
+    Řečník {Fürsprech} dále řekne: „Pane rychtáři, chcete mi tedy přát a dovolit, abych za profousa (dobrého druha atd.) podle svých sil a jemu k dobru mluvil a přednesl jeho věc?“
+- typ: odstavec
+  de: 'Schultheiß: Es sey euch erläubt / doch so ferrn / vnd darzu jr'
+  cs: 'Rychtář: „Budiž vám dovoleno, avšak jen potud a k tomu, k čemu'
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: Nota. (Pozor.) – Bolonien = Boulogne-sur-Mer, které roku 1544 dobyl anglický král Jindřich VIII.; Francouzi je pak obléhali a sevřeli opevněními až do jeho vrácení roku 1550. Ludwig von Deben – plukovník lancknechtů ve francouzských službách, jméno podle tisku (blíže neurčen).
+- n: 2
+  text: |-
+    in ein weyter Badt führen – rčení „vést do lázně“ = přivést do nesnází; zde do ještě horšího postavení, k přísnějšímu trestu.

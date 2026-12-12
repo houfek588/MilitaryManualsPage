@@ -1,0 +1,31 @@
+id: '001'
+list: '1'
+strana: recto
+sken: 13
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: 'MILITARIS DISCIPLINAE: Das ist / Kriegshandlungen / Erster Theil:'
+  cs: Militaris disciplinae, to jest Válečné činy, První díl:[^1]
+- typ: odstavec
+  de: |-
+    Von Festungen / vnd deren nohtwendigen Zugehörungen / etc. vermeldende.
+  cs: |-
+    Pojednává o pevnostech {Festungen} a o tom, co k nim nezbytně náleží atd.
+- typ: nadpis
+  uroven: 2
+  de: I. Was Krieg vnd Kriegen seye?
+  cs: I. Co je válka a válčení?
+- typ: odstavec
+  de: |-
+    ERstlich / was der Krieg / das greulich wütendt Vbel / seyt dem ersten Grundtstein deß Kriegs vnd Brudermordts / so Cain an seinem Bruder Abel begangen / vnder Adamskindern bißher / für Jammer angericht: Was für gantze herrliche Monarchjen / gewaltige Reiche vnd Landt dardurch zu Grundt gangen: Wie viel Könige / grosse Helden vnd Potentaten darüber vmbkommen: Wie manche feste wehrliche Statt derhalben in die Aschen gelegt: Wie manche Wittwen / Wäysen / vnd armer betrübter Leut gemacht / etc. seynd alle
+  cs: |-
+    Předně: jakou bídu napáchala válka, ta hrozná, zuřivá pohroma, mezi dětmi Adamovými od prvního základního kamene války a bratrovraždy, kterou spáchal Kain na svém bratru Ábelovi[^2], až dosud; jaké celé skvělé monarchie, mocné říše a země tím vzaly za své; kolik králů, velkých hrdinů a mocnářů přitom zahynulo; kolik pevných a branných měst kvůli ní lehlo popelem; kolik vdov, sirotků a ubohých zarmoucených lidí nadělala atd. – tím jsou plné všechny
+poznamky:
+- n: 1
+  text: |-
+    Nad nadpisem dřevořezová ozdobná hlavička (vlys s úponky, putti a fantastickými zvířaty kolem vázy); v přepisu se jako výzdoba neuvádí. Latinský název ponechán: „Vojenské kázně [část], to jest …“. Na dalších stranách prvního dílu je živé záhlaví „MILITARIS DISCIPLINÆ: oder / Kriegshandlungen / Erster Theil.“, které se vynechává.
+- n: 2
+  text: 'Marginálie: „Gen. 4.“ (Gn 4,1–16, Kain a Ábel).'

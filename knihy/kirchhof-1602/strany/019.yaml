@@ -1,0 +1,43 @@
+id: 019
+list: '19'
+strana: recto
+sken: 31
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: XVIII. Morgens Auffschliessen vnd Tagwacht.
+  cs: XVIII. Ranní otevírání a denní stráž
+- typ: odstavec
+  de: |-
+    MOrgens ist nicht ehe auffzumachen / es sey denn / wer im Feldt wandelt / zu erkennen.
+  cs: |-
+    Ráno se nemá otevírat dřív, než lze rozeznat, kdo se pohybuje v poli.
+- typ: odstavec
+  de: |-
+    Die Tagwacht an jeder Pforten / soll niemandts Frembds / zuvorab Reysigen / vngerechtfertigt / ohn erkündigt jhres Namens / in die Festung vergönnen: dieselbigen dem Obersten Befehlhaber / wie starck / vnd bey wem sie zur Herberg eynkehren / vermeldten.
+  cs: |-
+    Denní stráž {Tagwacht} u každé brány {Pforten} nemá vpustit do pevnosti {Festung} nikoho cizího, zvláště ne jezdce {Reysigen}, bez prověření a bez zjištění jejich jména; a má je ohlásit nejvyššímu veliteli {Befehlhaber} – kolik jich je a u koho se ubytují.
+- typ: nadpis
+  uroven: 2
+  de: XIX. Abendts zuschliessen.
+  cs: XIX. Večerní zavírání
+- typ: odstavec
+  de: |-
+    NAch Erachtung der Tagläng / jeder Zeit im Jar / soll die Festung bey rechter Zeit Abendts verschlossen werden: Doch nicht ehe / man könne dann einen Menschen im Feldt nicht mehr erkennen. Vnd diß ist gesagt von der Zeit / wenn noch kein Feindt vorhanden.
+  cs: |-
+    Podle délky dne v kterékoli roční době se má pevnost večer zavírat v pravý čas, avšak ne dřív, než už nelze rozeznat člověka v poli. A to platí pro dobu, kdy ještě není nablízku nepřítel.
+- typ: nadpis
+  uroven: 2
+  de: XX. Schlüssel holen vnd wegtragen.
+  cs: XX. Vyzvedávání a odnášení klíčů
+- typ: odstavec
+  de: |-
+    DJe Schlüssel sollen durch den Wachtmeister / Abends vnd Morgens beym Obersten geholet / vnd allweg demselbigen wider geliffert werden. Das sicherste / vnnd ohn einigen Verdacht / Verfälschung oder Abdrückung der Schlüssel (wie Anno 50. vngefähr an bekandten Orten geschahe / darüber vier geviertheilt worden / deren Namen ich mit Fleiß vbergehe) möchte also vollnführet werden: Daß der Oberster die Schlüssel in ein Käßlein beschlossen legete / darzu er so viel gemeiner Schlüssel hette / als geschwohrne / verordnete Schliesser der Pforten weren: Jener aber
+  cs: |-
+    Klíče má vachmistr {Wachtmeister} večer i ráno vyzvedávat u velitele {Obersten} a vždy mu je zase odevzdat. Nejbezpečněji a bez jakéhokoli podezření z padělání nebo otisknutí klíčů (jak se to stalo zhruba roku [15]50 na známých místech, za což byli čtyři rozčtvrceni – jejich jména úmyslně pomíjím) by se to dalo provést takto: velitel by klíče uložil do zamčené skříňky, k níž by měl tolik obyčejných klíčů[^1], kolik je přísežných, ustanovených klíčníků bran. Ti však
+poznamky:
+- n: 1
+  text: |-
+    „gemeiner Schlüssel“ – patrně klíče (resp. zámky) od skříňky; každý z klíčníků má jeden, takže skříňku lze otevřít jen společně (viz pokračování na str. 20).

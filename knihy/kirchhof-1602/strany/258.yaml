@@ -1,0 +1,78 @@
+id: '258'
+list: '258'
+strana: verso
+sken: 270
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: Item / von Kundtschafft zu verhören / von jederm Zeugen 2. Batzen.
+  cs: |-
+    Dále za vyslechnutí svědectví {Kundtschafft} od každého svědka 2 baceny {Batzen}.
+- typ: odstavec
+  de: |-
+    Item / von jeder Vmbfrag im Rechten / müssen jede Partheyen 2. Batzen zahlen.
+  cs: |-
+    Dále za každé hlasování {Vmbfrag} u soudu musí každá ze stran zaplatit 2 baceny.
+- typ: odstavec
+  de: |-
+    Item / von jeder Klag vnd Antwort / so wol deß Klagers / als Beklagien / muß jeder Theil geben 2. Batzen.
+  cs: |-
+    Dále za každou žalobu a odpověď, jak žalobce, tak obžalovaného[^1], musí každá strana dát 2 baceny.
+- typ: odstavec
+  de: |-
+    Item / von jeder Kundtschafft zu verlesen im Rechten / nemlich von jederm Zeugen gibt der Klager so wol als Beklagter 2. Batz.
+  cs: |-
+    Dále za přečtení každého svědectví u soudu, totiž za každého svědka, dává žalobce stejně jako obžalovaný 2 baceny.
+- typ: odstavec
+  de: |-
+    Also auch von jeder Klag vnnd Antwort zu verlesen / jede Part 2. Batzen.
+  cs: Rovněž za přečtení každé žaloby a odpovědi každá strana 2 baceny.
+- typ: odstavec
+  de: Item vom Vrtheil jede Parthey ein Goldtgülden.
+  cs: Dále za rozsudek každá strana jeden zlatý golden {Goldtgülden}.
+- typ: odstavec
+  de: |-
+    Sonst seynd noch mancherley Händel / die vnder eines Schultheissen Siegel geschrieben werden: Als Schlägerey / Verträg / Verwundung / Ehesachen vnd anders halber / etc. Die gibt vnd lehret die tägliche Vbung vnd Erfahrung.
+  cs: |-
+    Jinak je ještě mnoho rozličných záležitostí, které se sepisují pod rychtářovou {Schultheissen} pečetí: například ve věcech rvaček, smluv, zranění, manželských sporů a jiných atd. S nimi seznámí a naučí je každodenní praxe a zkušenost.
+- typ: nadpis
+  uroven: 3
+  de: Gerichtschreibers Accidentalia.
+  cs: Vedlejší příjmy soudního písaře {Gerichtschreibers}
+- typ: odstavec
+  de: |-
+    Erstlich / was vnder deß Schultheissen Siegel beschlossen / gebühret jhm darvon ein halber Gülden / wie der Herr bezahlet.
+  cs: |-
+    Za prvé: z toho, co se uzavírá pod rychtářovou pečetí, náleží jemu [soudnímu písaři] půl zlatého {Gülden}, v té hodnotě, v jaké platí pán.
+- typ: odstavec
+  de: Item / von jeder Kundtschafft zu schreiben / jedes Zeugen 2. Batzen.
+  cs: Dále za sepsání každého svědectví, za každého svědka 2 baceny.
+- typ: odstavec
+  de: |-
+    Item / von der Klag vnnd Antwort / so wol deß Klagers als Beklagten / zu schreiben / jede Part 2. Batzen.
+  cs: |-
+    Dále za sepsání žaloby a odpovědi, jak žalobce, tak obžalovaného, každá strana 2 baceny.
+- typ: odstavec
+  de: |-
+    Item / von derselbigen Klagen vnnd Antworten im Rechten zu verlesen / jede Parthey 2. Batzen.
+  cs: Dále za přečtení týchž žalob a odpovědí u soudu každá strana 2 baceny.
+- typ: odstavec
+  de: |-
+    Item / von jeder Kundschafft zu lesen im Rechten / eines jeden Zeugen Aussag / gibt der Klager so wol als Beklagter jeder 2. Batzen.
+  cs: |-
+    Dále za přečtení každého svědectví u soudu, tj. výpovědi každého jednotlivého svědka, dává žalobce i obžalovaný každý 2 baceny.
+- typ: odstavec
+  de: Vom Vrtheil [je]de Parthey 2. Batzen.
+  cs: Za rozsudek každá strana 2 baceny.[^2]
+- typ: odstavec
+  de: |-
+    DEm Gerichtswäybel gebürt von jederm Vorgebott / auch von jederm Zeugen vorzugebieten 2. Batzen.
+  cs: |-
+    Soudnímu šikovateli náleží za každé předvolání, také za předvolání každého svědka, 2 baceny.
+poznamky:
+- n: 1
+  text: V tisku „Beklagien“ – tisková chyba za „Beklagten“ (obžalovaného).
+- n: 2
+  text: |-
+    V tisku „Vom Vrtheil  de Parthey“ – na místě slabiky „je“ je v sazbě mezera (nevytištěná litera); doplněno „[je]de“ podle souběžných položek výše.

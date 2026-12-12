@@ -1,0 +1,44 @@
+id: '060'
+list: '60'
+strana: verso
+sken: 72
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    lang verweylet / Vrsach schöpffen / vnd ehe sie in Eydt kommen / wider zu verlauffen.
+  cs: |-
+    protáhne, nenašli záminku, aby se zase rozutekli dřív, než složí přísahu {Eydt}.
+- typ: odstavec
+  de: |-
+    Solchen versamleten Knechten wirdt darneben mit Ernst hefftig eyngebunden / vndersagt vnd befohlen / auch in frembden Herrschafften (vielmehr gebührt es sich / bey deß Herrn Vnderthanen / in deß Namen sie geworben) sich allerley Muhtwillens / vnd Zwang / entweder mit vbrigem Essen vnnd Trincken / vber Vermögen zu bestellen / vnnd anderer muhtwilliger Händel zu enthalten: durch keinerley vnnöhtige Beschwehrung / Beschädigung vnd Entwendung deß jhren / oder deren Weiber vnd Kinder in Vnzucht zu ziehen / vnd gewaltsamen Nohtzwang anzulegen / vnd alles ander / dardurch solche Leut / ab jhnen zuklagen / vnd sich zu rechen bewegt werden möchten / vermeyden.
+  cs: |-
+    Takto shromážděným knechtům {Knechten} se vedle toho vážně a důrazně vštěpuje, zakazuje a přikazuje, aby se i na cizích panstvích (a tím spíše u poddaných pána, v jehož jménu byli naverbováni) zdrželi veškeré svévole a nátlaku, ať už objednáváním nadbytečného jídla a pití nad možnosti [hostitelů], nebo jiných svévolných činů; aby se vyvarovali jakéhokoli zbytečného obtěžování, poškozování a odcizování jejich majetku, svádění jejich žen a dětí ke smilstvu a znásilňování i všeho ostatního, čím by tito lidé mohli být pohnuti, aby si na ně stěžovali a mstili se.
+- typ: odstavec
+  de: |-
+    Gilt nicht / daß man sich / wann noch kein Regiment auffgericht / beschönen / vnd geübten vorsetzlichen Frevel verkleistern / vnd klein machen wolte: Sintemal ehrenliebende verständige Kriegsleut / alle Zeit den Articulsbrieff im Busen tragen / vnd sich alle schon beeydet achten sollen / das ist: sich wissen zu bescheiden / vnd thun / was der Ehrbarkeit anständig vnd gemäß ist: Solchs auch bezeugeten / daß sie die Famos Gesellen / welcher Exceß schon vor auffgerichtem Regiment begangen / nicht bey jhnen zu Tisch leyden wolten / die Tischtücher vor jnen abgeschnitten / oder von denselbigen auffstunden / vnangesehen / wann oder wo sie das recht Ziel vberschritten. Daß ich solches ein Exempel setze: Merck / Anno 47. worden zu Cassel jhrer drey vor Recht / vnnd dem gemeinen Mann / oder lange Spiesse gestellet / welcher einer Kloppenburg genennet / ledig wardt gesprochen. Die andern zween aber Funck N. vnd Veithken von Staden / auffm Forst vor Cassel durch die Spieß gejagt worden. Ihre Malefitz exagerirt vnd macht groß (weren sonst auch darvon kommen) weil angezeigt wardt / daß sie beyde in vergangenen Jaren im Oldenlandt vnder Bremen gelegen / bey einem Gardthauffen (da auch
+  cs: |-
+    Neplatí, kdyby se někdo chtěl vymlouvat, že pluk {Regiment}[^1] ještě nebyl zřízen, a tak zastírat a zlehčovat úmyslně spáchanou svévoli. Neboť čest milující a rozumní válečníci {Kriegsleut} mají artikulní list {Articulsbrieff} vždycky nosit v ňadrech a pokládat se všichni za již přísahou zavázané, to jest mají se umět ovládat a činit, co je slušné a co se srovnává se ctí. To také dokazovali tím, že ty proslulé[^2] chlapíky, kteří se dopustili výstřelků už před zřízením pluku, nechtěli u sebe trpět u stolu: odřízli před nimi ubrusy[^3] nebo od nich vstali, bez ohledu na to, kdy a kde ti překročili náležitou mez. Abych k tomu uvedl příklad: Všimni si, že roku [15]47 byli v Kasselu tři z nich postaveni před soud {Recht}, totiž před obec {gemeinen Mann} neboli dlouhé píky[^4]; jeden z nich, zvaný Kloppenburg, byl osvobozen. Ostatní dva, Funck N. a Veithken ze Stade[^5], však byli na Forstu u Kasselu[^6] hnáni skrze píky {Spieß}. Jejich zločin {Malefitz} zveličilo a zvětšilo (jinak by také vyvázli) to, že se ukázalo, že oba v minulých letech leželi v Oldenlandu pod Brémami[^7] u jednoho houfu gartujících {Gardthauffen} (kde také
+poznamky:
+- n: 1
+  text: |-
+    Regiment auffrichten – zřídit pluk, tj. po přehlídce přečíst artikulní list, složit přísahu a ustanovit soud a úřady; teprve tím vstupoval vojenský řád v platnost.
+- n: 2
+  text: |-
+    Famos Gesellen – z lat. famosus, zde ve smyslu „pověstný, nechvalně proslulý“.
+- n: 3
+  text: |-
+    Tischtücher abschneiden – zvyk vyloučit nečestného druha ze společenství tím, že se před ním odřízne kus ubrusu, aby s ostatními nejedl „u jednoho stolu“.
+- n: 4
+  text: |-
+    Soud „gemeiner Mann oder lange Spiesse“ – právo dlouhých pík, při němž soudila celá obec (shromáždění knechtů) a odsouzený byl popraven tím, že byl hnán uličkou pikenýrů, kteří ho probodali.
+- n: 5
+  text: |-
+    Jména v tisku: „Kloppenburg“, „Funck N.“ (příjmení Funck, křestní jméno neuvedeno), „Veithken von Staden“ (Vítek ze Stade na dolním Labi).
+- n: 6
+  text: Forst – pole na východním okraji Kasselu (dnes čtvrť Forstfeld).
+- n: 7
+  text: |-
+    Oldenlandt vnder Bremen – Altes Land, marš na levém břehu dolního Labe mezi Stade a Hamburkem, tehdy v brémském arcibiskupství.

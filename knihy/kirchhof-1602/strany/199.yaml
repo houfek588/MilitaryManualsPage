@@ -1,0 +1,52 @@
+id: '199'
+list: '199'
+strana: recto
+sken: 211
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vnd die Erden gegen den Freunden hinauß geworffen / vermögen die Feinde / von der Tieffe vnnd Höhe wegen / so viel desto kümmerlicher darüber kommen. Von derhalben dieses Werck / wie auch oben angeregt / vorgenommen / vnd strenge Tagwacht darinnen wirdt gehalten. Die Wacht wirdt Abends vnd Morgends / wie Kriegsleut Gebrauch ist / auff vnd abgeführet.
+  cs: |-
+    a zemina se vyhazuje ven na stranu přátel, takže nepřátelé se přes ni kvůli hloubce a výšce dostanou o to nesnadněji. Proto se toto dílo, jak bylo zmíněno i výše, podniká a drží se v něm přísná denní stráž {Tagwacht}. Stráž se večer a ráno, jak je u válečníků {Kriegsleut} zvykem, nastupuje a střídá.
+- typ: odstavec
+  de: |-
+    Stücklein Feldtgeschütz / Serpentinlein / oder wie man sagt / Scharpffentinlein vnd Duppelhacken / Sturmbüchsen vnd zugehörige Büchsenmeister: Also auch Bechkrentzen / Stein vnnd sonst Dinge in den Sturm / vnd zu den Stücklein / als Kraut vnd Loth nohtwendig.
+  cs: |-
+    [Patří tam] kusy polních děl {Feldtgeschütz}, serpentiny {Serpentinlein}, neboli, jak se říká, „šarpentinky“,[^1] a dvojité hákovnice {Duppelhacken}, útočné pušky {Sturmbüchsen} a k nim příslušní puškaři {Büchsenmeister}; rovněž smolné věnce {Bechkrentzen}, kameny a jiné věci potřebné při útoku a k dělům, jako prach a olovo {Kraut vnd Loth}.
+- typ: odstavec
+  de: |-
+    Aller Proviandt ein ziemliche Nohtturfft / soll man darinn bestellen. An welchem Endt der Profoß nicht persönlich seyn kan / dahin ordnet er vmb Zucht willen zu halten / oder Proviand zu schätzen / einen seiner Diener.
+  cs: |-
+    Všeho proviantu {Proviandt} se v něm má opatřit dostatečná zásoba. Na místo, kde profous {Profoß} nemůže být osobně, ustanoví jednoho ze svých služebníků, aby udržoval kázeň a oceňoval proviant.[^2]
+- typ: odstavec
+  de: |-
+    Der Proviandtplatz aber soll vor dem Blochhauß gehalten / vnd niemandts / der nicht hineyn gehöret / oder gute Kundtschafft drinnen hat / vnnd doch nicht hinder deß Capitäns Vorwissen / hineyn zugehen vergönnet vnd zugelassen seyn.
+  cs: |-
+    Proviantní tržiště {Proviandtplatz} se však má držet před srubem {Blochhauß}. Nikomu, kdo tam nepatří nebo nemá uvnitř dobré známé – a ani tomu ne bez vědomí hejtmana {Capitäns} – nemá být dovoleno a dopuštěno vejít dovnitř.
+- typ: odstavec
+  de: |-
+    Damit nun diese Blochhäusser vor stärckerm Vberfall / so viel mehr versichert / vnd da es noht thet entsetzt werden möchten / ligt etwa das gewaltig oder groß Läger / nicht vber weyt darvon: Also auch in Dörffern / wo nit zu Feldt / etliche Fahnen Reuter.
+  cs: |-
+    Aby tedy byly tyto sruby před silnějším přepadem tím lépe zajištěny a v případě nouze mohly být vyproštěny, leží obvykle hlavní neboli velké ležení {Läger} nepříliš daleko od nich; a stejně tak ve vesnicích, ne-li v poli, několik korouhví {Fahnen} jízdy {Reuter}.[^3]
+- typ: nadpis
+  uroven: 2
+  de: CV. Durchschlagen / warumb vnd wie es geschicht.
+  cs: CV. Probíjení se [z obležení], proč a jak se děje
+- typ: odstavec
+  de: |-
+    IN eusserster Noht / wann kein Proviandt mehr vorhanden / oder keiner Entsetzung sich zu vertrösten / auch keiner ehrlicher Mittel in Ergebung / oder Gnad von den Feinden zu hoffen: Ehe sie dann gar außgemattet / vnd von stätem Hunger verderben / vnnd doch letzlich vom Feindt sterben
+  cs: |-
+    V krajní nouzi, když už není žádný proviant {Proviandt}, nelze se nadít vyproštění {Entsetzung} a nelze ani doufat v čestné podmínky při vzdání nebo v milost od nepřátel: dříve než by docela zemdleli, hynuli neustálým hladem a nakonec by stejně rukou nepřítele
+poznamky:
+- n: 1
+  text: |-
+    Scharpffentinlein – lidová podoba slova Serpentinlein, přikloněná k „scharf“ (ostrý); obojí označuje serpentinu, zde zdrobněle.
+- n: 2
+  text: |-
+    Proviand zu schätzen – stanovovat cenu potravin prodávaných markytány (taxa), což byla povinnost profousa.
+- n: 3
+  text: |-
+    Tisk zde odkazuje na vyobrazení, které v exempláři HAB (240.30 Quod. (2)) není: nákresy šesti druhů srubů ohlášené na s. 198 („wie hieunden sechserley Art … verzeichnet“) na s. 199–217 chybějí.

@@ -1,0 +1,107 @@
+id: rejstrik-9
+list: rejstřík [5] r
+strana: recto
+sken: 287
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - Vnbewehrte zu staffiren 29
+  - Vndergraben / vnd wobey zuerkennen 39
+  - |-
+    Vngleiche Rahtschläg / zweyerley gleiches gewalts Obrigkeit schaffen wenig guts 91
+  - Vnnöhtig schiessen auß der Festung zu meyden 28
+  - |-
+    Vorraht an Früchten sol ein jeder Bürger auff künfftige Belägerung haben 20
+  - Vortheil sol keiner leichtlich vbergeben 157
+  - Vrlaub geben vnd abdancken wie es darumb gethan 206. 207. 208. 209
+  - Vrtheil in Malefitzhändeln wie sie volstrecket werden 248
+  cs:
+  - Neozbrojené vyzbrojit, [[029|29]][^1]
+  - Podkopávání {Vndergraben} a podle čeho je poznat, [[039|39]]
+  - |-
+    Nejednotné rady; dvojí vrchnost o stejné moci přináší málo dobrého, [[091|91]]
+  - Zbytečnému střílení z pevnosti {Festung} se vyhýbat, [[028|28]]
+  - Zásobu obilí má mít každý měšťan pro budoucí obležení, [[020|20]]
+  - Výhodu nemá nikdo lehce vydávat, [[157|157]]
+  - |-
+    Udílení propustek a propouštění [vojska] – jak se to dělá, [[206|206]], [[207|207]], [[208|208]], [[209|209]]
+  - |-
+    Rozsudky v hrdelních věcech – jak se vykonávají, [[248|248]]
+- typ: nadpis
+  uroven: 3
+  de: W
+  cs: W
+- typ: seznam
+  de:
+  - Wacht 124 So einer die versäumet wirdt am Leib gestrafft 146
+  - Wagenburg vnnd wie es darumb gethan 127. 128
+  - Wagen für müde Knecht 119
+  - |-
+    Warnungs schrifft / Absag oder Feindbrieff wie die gesandt vnnd angenommen werden 89. 90. 91
+  - Wasser kann man nicht entrahten 165
+  - Wasser auffschwellen 37
+  - Wasser offen behalten vnd zu eyssen 38
+  - Wasser zuschliessen 39
+  - Weinkeller im füttern mit führen 129
+  - Weyß vnnd anleitung einen hauffen wie starck er sey zuerkennen 84
+  - |-
+    Wie man sich gegen dem Feind erzeigen sol daß er meinet / als ob die in der Festung an Volck noch eins so starck weren / auch mehr den einerley volck bey jnen hetten 35
+  - |-
+    Winderläger vertheilet die Regiment vnd Fähnlein 200. wirdt verrückt 201. Jtem im Feldt haben ibid.
+  cs:
+  - |-
+    Stráž {Wacht}, [[124|124]]; kdo ji zanedbá, je trestán na těle, [[146|146]]
+  - |-
+    Vozová hradba {Wagenburg} – jak se to s ní má, [[127|127]], [[128|128]]
+  - Vozy pro unavené knechty, [[119|119]]
+  - |-
+    Výstražné psaní, odpovědní list {Absag} čili nepřátelský list – jak se posílají a přijímají, [[089|89]], [[090|90]], [[091|91]]
+  - Bez vody se nelze obejít, [[165|165]]
+  - Vzdouvat vodu, [[037|37]]
+  - Udržovat vodu otevřenou a prosekávat led, [[038|38]]
+  - Uzavírat vodu, [[039|39]]
+  - Vinné sklepy vozit s sebou v pouzdrech, [[129|129]][^2]
+  - Způsob a návod, jak poznat, jak silné je vojsko, [[084|84]]
+  - |-
+    Jak se má počínat vůči nepříteli, aby se domníval, že těch v pevnosti je dvakrát tolik lidí a že mají u sebe víc než jeden druh vojska, [[035|35]]
+  - |-
+    Zimní ležení {Winderläger} rozděluje pluky {Regiment} a praporce {Fähnlein}, [[200|200]]; je přeloženo jinam, [[201|201]]; dále mít [zimní ležení] v poli, [[201|tamtéž]]
+- typ: nadpis
+  uroven: 3
+  de: Z
+  cs: Z
+- typ: seznam
+  de:
+  - Zeichen einer Statt / welche sich zu ergeben willens 47
+  - |-
+    Zeugen die nicht zu bestimpter zeit erscheinen werden in die Eysen geschlossen 254
+  - Zeugen wo vnd wie die abgehört werden 256
+  - |-
+    Zeughauß wer darzu zu bestellen / auch was fürnemlich darzu erfordert werde 26
+  - Zeugschreiber sol sich keiner mühe verdriessen lassen ibid.
+  - Zug im Krieg dreyfach 101
+  - Zween muthwillige Buben werden enthäupt 61
+  cs:
+  - Znamení města, které se chce vzdát, [[047|47]]
+  - |-
+    Svědci, kteří se nedostaví ve stanovený čas, jsou dáni do želez, [[254|254]]
+  - Svědci – kde a jak se vyslýchají, [[256|256]]
+  - |-
+    Zbrojnice {Zeughauß} – koho k ní ustanovit a co se k ní především vyžaduje, [[026|26]]
+  - |-
+    Zbrojní písař {Zeugschreiber} nemá litovat žádné námahy, [[026|tamtéž]]
+  - Pochod ve válce je trojí, [[101|101]]
+  - Dva svévolní darebáci jsou sťati, [[061|61]]
+- typ: odstavec
+  de: ENDE.
+  cs: KONEC
+poznamky:
+- n: 1
+  text: |-
+    Pokračování písmene V/U z [[rejstrik-8|předchozí strany]] (kustoda „Vnbewer-“). Staffiren = vystrojit, vyzbrojit.
+- n: 2
+  text: |-
+    „im füttern“ – Futter = pouzdro, schránka; „sklep“ je přenosná bedna s lahvemi vína, kterou si dvořané vezou na vozech (str. 129).

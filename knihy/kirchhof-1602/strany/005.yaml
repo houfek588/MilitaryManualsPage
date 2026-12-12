@@ -1,0 +1,44 @@
+id: '005'
+list: '5'
+strana: recto
+sken: 17
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    das Schwerdt empfangen / vnnd in das herrliche Ampt gesetzt worden / die wahre Religion / so fern jhr Beruff vnnd Ampt es erfordert / handthaben: Darnach jhr arme befohlene Vnderthanen / vor vnbillichem frembden Gewalt zuschützen / vertheydigen / vnd die derselben vberlästig seyn wolten / mit gleichem Gewalt abzutreiben / vnd zu verfolgen.
+  cs: |-
+    přijala meč a byla dosazena do vznešeného úřadu {Ampt}, aby zastávala pravé náboženství, pokud to její povolání a úřad vyžadují, a pak aby své chudé, jí svěřené poddané chránila a bránila před nespravedlivým cizím násilím a ty, kdo by je chtěli sužovat, stejným násilím odrážela a stíhala.
+- typ: odstavec
+  de: |-
+    So ist auch in den Keyserlichen vnd Weltlichen Rechten die Nohtwehr frey / jederman (warumb nicht zuforderst denen / die im Ampt seynd) erlaubt / ja / mit diesen Worten: Vim vi repellere licet, das ist / Gewaltsame mag man mit Gewalt schwächen vnd hindern / gleich aufferlegt vnd gebotten.
+  cs: |-
+    Také v císařském a světském právu je nutná obrana volná a dovolená každému (a proč ne především těm, kdo jsou v úřadě), ba těmito slovy přímo uložená a přikázaná: Vim vi repellere licet[^1], to jest násilí smí člověk násilím oslabit a zadržet.
+- typ: odstavec
+  de: |-
+    Die jetzgesetzte bestättigen die schönen Sententz vnd Sprüchwörter der löblichen alten Teutschen / damit sie zweiffels ohn zu kein lästerlichen Thaten anlaß geben: sondern zur tugendthafften Mannheit / vnd Mannlichen Tugendt / die Posteritet reitzen vnnd vermahnen wöllen / nemlich: Schlagen (darunder wirdt allerley muhtwilliger Frefel / vnd frefentlicher Muhtwill verstanden) ist verbotten. Sich aber wehren (vernimme guten Fugs vnd Rechts begründet) ist nicht verbotten. Wahrmanshauß steht am längsten. Ein Schwerdt behält das ander in der Scheyden. Der erste Streich ist eines Gülden wehrt. Item: Es ist gut seine Pferde an frembde Zäune binden.
+  cs: |-
+    To, co bylo právě uvedeno, potvrzují krásné průpovědi a přísloví chvalných starých Němců[^2], jimiž bezpochyby nechtěli dávat podnět k žádným hanebným činům, nýbrž povzbuzovat a nabádat potomstvo k ctnostné mužnosti a mužné ctnosti, totiž: Bít (čímž se rozumí každá svévolná zpupnost a zpupná svévole) je zakázáno. Bránit se však (rozuměj s dobrým důvodem a právem) zakázáno není. Dům opatrného stojí nejdéle.[^3] Jeden meč drží druhý v pochvě. První rána má cenu zlatého {Gülden}. Dále: Je dobré vázat své koně k cizím plotům.[^4]
+- typ: odstavec
+  de: |-
+    Vnd wiewol ich hievon Theologisch zu reden / meine Vngeschicklichkeit muß bekennen / doch wil ich aller Welthistorien (welche hierin allein zu zehlen vnd nennen vnmüglich) geschweigen / ein jeden Leser zurück in die H. Bibel vnd Bücher deß Alten Testaments / da jhm jmmer ein Exempel hievon zu verstehen / vbers ander vorlauffen wirdt / gewiesen haben. Darumb nur an statt der andern aller / vier Heylige Männer vnd Helden Thaten anziehen. Sihe / Abraham / dem sein Glaub von Gott zur Gerechtigkeit gerechnet wardt / rüstet seiner eygnen Knecht drey hundert / vnd die sonst mit jhm im Bundt waren / jagte den
+  cs: |-
+    A třebaže musím přiznat svou neschopnost mluvit o tom teologicky, chci – pomlčím-li o všech světských dějinách (jež zde ani není možné vyjmenovat a spočítat) – odkázat každého čtenáře zpět ke svaté Bibli a ke knihám Starého zákona, kde se mu jeden příklad, z něhož to lze pochopit, naskytne za druhým. Proto místo všech ostatních uvedu jen činy čtyř svatých mužů a hrdinů. Hle, Abraham, jemuž Bůh jeho víru počítal za spravedlnost, vyzbrojil tři sta svých vlastních služebníků a ty, kdo s ním jinak byli ve spojenectví, a hnal[^5]
+poznamky:
+- n: 1
+  text: |-
+    Vim vi repellere licet (lat.) – „násilí je dovoleno odrazit násilím“; zásada římského práva (Digesta 43,16,1,27, Ulpianus).
+- n: 2
+  text: |-
+    Marginálie: „Sprüchwörter der alten Teutschen.“ a u dalších řádků „Schlagen.“ a „Wehren.“ („Bít“, „Bránit se“).
+- n: 3
+  text: |-
+    Wahrmanshauß steht am längsten – doslova „dům toho, kdo se má na pozoru (wahren = střežit, opatrovat), stojí nejdéle“, tj. opatrnost a připravenost k obraně zachovávají.
+- n: 4
+  text: |-
+    Tj. je lepší vést válku na cizím území než na vlastním. Přísloví o meči v pochvě vyjadřuje odstrašení: kdo je ozbrojen, nemusí meč tasit.
+- n: 5
+  text: |-
+    Marginálie: „Abraham. Gen 18.“ – příběh je však v Gn 14,13–16, kde Abraham vyzbrojí 318 svých služebníků (Kirchhof zaokrouhluje na tři sta) a se spojenci Anerem, Eškolem a Mamrem pronásleduje krále, kteří zajali Lota. O víře počítané za spravedlnost Gn 15,6. Pod textem signatura „A iij“ a kustoda „Feinden“.

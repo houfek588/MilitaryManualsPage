@@ -1,0 +1,51 @@
+id: '249'
+list: '249'
+strana: recto
+sken: 261
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: XXIX. Proceß in Erforschung deß Endtvrtheils.
+  cs: XXIX. Postup při zjišťování konečného rozsudku
+- typ: odstavec
+  de: |-
+    DAnn soll der Schultheiß den Beyseß gethaner Klag vnd Antwort / sich wol zu erinnern / vnd in Bedencken zu nemmen / damit das Recht gestärckt / vnnd dem vbel / andern zum furchtsamen Exempel gewehret werde / fleissig ermahnen / vnnd einen der Gerichtsleut (wie offt gemeldet / doch nur in einer Sachen allein) fragen / diese Sachen mit einem billichen Endtvrtheil zu beschliessen.
+  cs: |-
+    Potom má rychtář {Schultheiß} přísedící {Beyseß}[^1] důrazně napomenout, aby si dobře připomněli podanou žalobu a odpověď a uvážili je, aby se právo posílilo a zlu se zabránilo, ostatním pro výstražný příklad; a má se zeptat jednoho z přísedících {Gerichtsleut} (jak bylo často řečeno, ovšem jen v jediné věci), aby tuto věc uzavřel spravedlivým konečným rozsudkem {Endtvrtheil}.
+- typ: odstavec
+  de: |-
+    Was dann derselbige vrtheilt oder spricht / soll vom Gerichtschreiber in achtung genommen / vnnd vmbständtlich auffs Papier bracht werden / desselbigen gleichen auch deß andern Gerichtsmanns Namen / welchen der Schultheiß fragen wirdt / jedes besondern auffschreiben / vnnd mit einem Strich hinauß zeichnen / nemlich also:
+  cs: |-
+    Co ten pak nalezne nebo vysloví, má soudní písař {Gerichtschreiber} zaznamenat a podrobně sepsat na papír; stejně tak má zapsat zvlášť jméno každého dalšího přísedícího {Gerichtsmanns}, kterého se bude rychtář tázat, a vytáhnout za ním čáru, totiž takto:
+- typ: seznam
+  de:
+  - A —|—|—|—|—|———
+  - B —|—|————
+  cs:
+  - A —|—|—|—|—|——— (5 hlasů)
+  - B —|—|———— (2 hlasy)
+- typ: odstavec
+  de: |-
+    Mit welchem Gerichtsmann / oder seinem Außspruch nun die andern Mittrichter / der mehrertheil gehelligen / so viel kleine Zwerchstrichlein / soll der Gerichtschreiber auff die lange Linien (wie obsteht) notieren / vnnd letzlich zehlen / den meinsten vnnd mehrerm wirdt gefolgt.
+  cs: |-
+    Kolik ostatních spolusoudců se pak přidá k tomu kterému přísedícímu nebo k jeho nálezu {Außspruch}, tolik malých příčných čárek má soudní písař na dlouhou čáru (jak je výše vidět) zaznamenat a nakonec je sečíst; řídí se podle většiny a nejvíce hlasů.[^2]
+- typ: odstavec
+  de: Vnd hie über soll der Schultheiß noch ein Vmbfrag thun.
+  cs: A o tom má rychtář provést ještě jedno hlasování {Vmbfrag}.
+- typ: nadpis
+  uroven: 3
+  de: 'Merck:'
+  cs: 'Poznámka:'
+- typ: odstavec
+  de: |-
+    Solchen Proceß / die Vrtheil nemlich zu fordern / mag der Schultheiß vornemmen / wann der Partheyen etliche in einerley Sachen Rechtens begehren. Doch diß jhr gebeten Vrtheil nicht ehe verlesen lassen / biß am Endt: Vnnd die andern Partheyen
+  cs: |-
+    Tento postup, totiž žádat o rozsudky {Vrtheil}, smí rychtář použít, když se několik stran domáhá soudu v jedné a téže věci. Tyto vyžádané rozsudky však nemá dát přečíst dříve než na konci, a ostatní strany
+poznamky:
+- n: 1
+  text: Beyseß – sbor přísedících (srov. [[246|s. 246]]).
+- n: 2
+  text: |-
+    Ukázka v tisku: k výroku přísedícího A se přidalo pět spolusoudců (pět čárek), k výroku B dva; platí tedy výrok A. Tisk má čárky sázené přímo v textu, nikoli jako dřevořez.

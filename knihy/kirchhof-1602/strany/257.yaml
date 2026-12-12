@@ -1,0 +1,63 @@
+id: '257'
+list: '257'
+strana: recto
+sken: 269
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: XXXVII. Schuldtrecht.
+  cs: XXXVII. Soud o dluhy
+- typ: odstavec
+  de: |-
+    DAs Schuldtrecht / was es / vnnd warumb also genennet seye / deutet sein eygener Nahme. Wirdt aller massen / wie obsteht / mit Vorgebieten / Vmbschlagen / Nidersitzen / Auffstehen / Rähte vnnd Fürsprecher bitten / Andingen zum Rechten / etc. gehalten / vnnd darinn procedirt vnnd fortgeschritten.
+  cs: |-
+    Co je soud o dluhy[^1] a proč se tak nazývá, vykládá už jeho vlastní jméno. Koná se zcela tak, jak je uvedeno výše: s předvoláním, vybubnováním, zasednutím, povstáním, žádáním o rádce {Rähte} a řečníky {Fürsprecher}, dovoláváním se práva[^2] atd., a tímto způsobem se v něm postupuje a pokračuje.
+- typ: odstavec
+  de: |-
+    Allein daß die Häuptleut vnnd Fähnrich weggehen: Sonst die Feldtwäybel / Gerichtsleut vnd Führer bleiben sitzen / diß Recht zu vollenden / vnd darinnen zu sprechen.
+  cs: |-
+    Jen s tím rozdílem, že hejtmané {Häuptleut} a praporečníci {Fähnrich} odejdou; jinak šikovatelé {Feldtwäybel}, přísedící {Gerichtsleut} a vůdcové {Führer} zůstanou sedět, aby tento soud dovedli do konce a vynesli v něm výrok.
+- typ: odstavec
+  de: |-
+    Der Profoß hat hiemit sonderlich nichts zu thun / so werden die Anklag vnd Vrtheil auff glimpfflichere Weise / dann die vorigen: Doch fast wie andere Vrtheil in Stätten vnnd andern Gerichten begriffen vnd beschlossen.
+  cs: |-
+    Profous {Profoß} s tím zvlášť nemá co činit; žaloba i rozsudek se proto formulují a usnášejí mírnějším způsobem než u předchozích [hrdelních soudů], totiž skoro tak jako jiné rozsudky ve městech a u jiných soudů.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    XXXVIII. Schultheissen / Gerichtschreibers vnd Gerichtwäybels Taxt vnd Gebür / ausserhalb jhrer Monatlichen Besoldung.
+  cs: |-
+    XXXVIII. Sazba a poplatky rychtáře, soudního písaře a soudního šikovatele nad rámec jejich měsíčního žoldu
+- typ: odstavec
+  de: |-
+    WAs von wegen Regiments gehandelt / gefallen weder dem Schultheissen / Gerichtschreiber / oder Gerichtswäybel einig accidentalia.
+  cs: |-
+    Z toho, co se projednává z moci pluku {Regiments}, nepřipadají rychtáři {Schultheissen}, soudnímu písaři {Gerichtschreiber} ani soudnímu šikovateli žádné vedlejší příjmy (accidentalia).[^3]
+- typ: odstavec
+  de: |-
+    Was aber sonst wird versiegelt / gebühret jhm / dem Schultheissen / darvon ein Gülden / wie der Herr bezahlet. Doch von einem / der nicht zum Regiment geschwohren / mag man nemmen / was man wil / doch ziemlich.
+  cs: |-
+    Z toho, co se jinak pečetí, však jemu, rychtáři, náleží jeden zlatý {Gülden}, v té hodnotě, v jaké platí pán.[^4] Od toho, kdo k pluku nepřisáhl, si však lze vzít, kolik kdo chce, ovšem v přiměřené míře.
+- typ: odstavec
+  de: |-
+    Item / vom hinderlegten Geldt ist der dritte Pfenning deß Schultheissen.
+  cs: |-
+    Dále z uložených peněz[^5] náleží rychtáři třetí fenik {Pfenning}, tj. třetina.
+poznamky:
+- n: 1
+  text: |-
+    Schuldtrecht – soud o dluhy a jiné civilní pře mezi vojáky, na rozdíl od hrdelního soudu (Malefizrecht) popsaného v předchozích kapitolách; proto se ho neúčastní profous a rozsudky jsou mírnější.
+- n: 2
+  text: |-
+    Andingen zum Rechten – formální dovolání se soudu (odvolání, vyhrazení si práva) v dobovém soudním řízení lancknechtů.
+- n: 3
+  text: |-
+    accidentalia (lat.) – vedlejší, nahodilé příjmy, tj. sportule a poplatky nad pravidelný žold.
+- n: 4
+  text: |-
+    wie der Herr bezahlet – tj. zlatý počítaný v té minci a hodnotě, v jaké válečný pán vyplácí žold.
+- n: 5
+  text: |-
+    hinderlegten Geldt – peníze složené (uložené) u soudu, např. jako jistota nebo sporná částka.

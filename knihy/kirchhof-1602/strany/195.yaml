@@ -1,0 +1,38 @@
+id: '195'
+list: '195'
+strana: recto
+sken: 207
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    nicht geschwindt auffgewesen: Auch zwo Fahnen Reuter / nemlich Daniel von Hotzfeldt / vnd Johann Katzenberg / zu einer andern Pforten hinauß gerennet weren / vnd die Feinde zur Seyten kecklich angewendet hetten. Bey etwan einer Stunden / wehret solche Handtlung / vnnd worden letzlich die Keyserischen weychendt.
+  cs: |-
+    rychle nevzchopili na nohy a kdyby dvě korouhve {Fahnen} jezdců {Reuter}, totiž Daniela z Hotzfeldtu a Johanna Katzenberga,[^1] nevyrazily jinou branou {Pforten} ven a smele neudeřily na nepřítele z boku. Tato potyčka trvala asi hodinu a nakonec císařští ustoupili.
+- typ: odstavec
+  de: |-
+    Die vnsern waren noch in diesem Krieg vngewohnet / also auß dem Schlaff geweckt zu werden / fiehlen darumb in der finstern Nacht / sonderlich die Rheysigen / vber einander / vnnd die Zeldtstrick.
+  cs: |-
+    Naši[^2] ještě v této válce nebyli zvyklí, aby je takto budili ze spánku, a proto v té temné noci padali, zvláště jezdci {Rheysigen}, jeden přes druhého a přes stanové provazy.
+- typ: nadpis
+  uroven: 3
+  de: Vnd mercket.
+  cs: 'A povšimněte si:'
+- typ: odstavec
+  de: |-
+    EJner von Volckmarßheym bürtig / ein Teutscher / vnnd nach der Handt Hessischer Diener / damals vnder den Spaniern ein Befehlhaber / neben etlichen Jtalienern / beyde Nation eytel Schützen / welche diesen Eynfall thäten / hat mir / der ich dieses schreibe / für gewiß gesagt: Wie sie / die Keyserischen / ja der Keyser selbst / gesagten Ort an der Schantz damals ledig bleiben solte / wol gewust. Weren derhalben verordnet gewesen / daß zwey tausendt Hackenschützen solten in deß Churfürsten Läger / vnd zwey tausendt Schützen solten zugleich in deß Landtgrafen Läger gefallen seyn. Jn der mitte aber auff dem ledigen Platz / zwischen beyden Lägern solten auch zwey tausent Schützen warten / welchem Hauffen es von nöhten gethan / zu hülff hetten kommen sollen. Widerumb zwey tausent Schützen zu Pferdt hetten vor der Schantz gehalten / die Flüchtigen zu ergreiffen: So were das ander Kriegsvolck deß Keysers auch schon wach gewesen / diesen zu folgen / etc.
+  cs: |-
+    Jeden rodák z Volkmarsenu,[^3] Němec, později hesenský služebník, tehdy velitel {Befehlhaber} u Španělů {Spaniern}, kteří spolu s několika Italy – oba národy samí střelci {Schützen} – tento vpád provedli, mi, který toto píšu, za jisté řekl: že oni, císařští, ba sám císař, dobře věděli, že řečené místo na šanci {Schantz} tehdy zůstane prázdné. Proto bylo nařízeno, že dva tisíce střelců z hákovnic {Hackenschützen} mají vpadnout do kurfiřtova ležení {Läger} a zároveň dva tisíce střelců do lantkrabětova ležení. Uprostřed pak na prázdném prostranství mezi oběma leženími měly čekat ještě dva tisíce střelců, aby přišli na pomoc tomu houfu, který by toho potřeboval. Dále měly před šancí stát dva tisíce jízdních střelců,[^4] aby pochytali prchající; a ostatní císařský válečný lid {Kriegsvolck} byl také již vzhůru, aby je následoval atd.
+poznamky:
+- n: 1
+  text: |-
+    Hotzfeldt – zřejmě Daniel z Hatzfeldu, hesenský rytmistr; Johann Katzenberg – hesenský jezdecký velitel. Jména ponechána v podobě tisku.
+- n: 2
+  text: |-
+    Die vnsern – Kirchhof píše o šmalkaldské (protestantské, hesensko-saské) straně jako o „našich“; patrně líčí události, jichž byl sám účastníkem.
+- n: 3
+  text: Volckmarßheym – Volkmarsen v severním Hesensku.
+- n: 4
+  text: Schützen zu Pferdt – jízdní střelci (arkebuzíři na koních).

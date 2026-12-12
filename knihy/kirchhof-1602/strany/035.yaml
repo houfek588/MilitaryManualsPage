@@ -1,0 +1,52 @@
+id: '035'
+list: '35'
+strana: recto
+sken: 47
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Befehl / Verrähterey zu vermeyden / niemandt ohne Vorwissen deß Obersten in die Festung zu nemmen / viel weniger ein Person hinauß lassen. Alle Brieff vnd Schreiben / ob derer kämen / dem Obersten zur Stundt / zuerbrechen / vbersenden.
+  cs: |-
+    rozkazem, aby se zabránilo zradě, nepouštět nikoho do pevnosti {Festung} bez vědomí plukovníka {Obersten}, a tím méně jedinou osobu ven. Všechny listy a psaní, pokud nějaké přijdou, je třeba ihned odevzdat plukovníkovi k otevření.[^1]
+- typ: odstavec
+  de: |-
+    Bey geringer Besatzung mag man dem Feindt / als ob sie sehr starck / vnd mehr dann einerley Volck darinnen seyen / ein Nasen machen: So ein Trummenschläger ist / der ein Wacht auff vnd ab führen / oder Scharwacht thun soll / den streich / jetzt Oberländisch / dann Niderländisch / Spanisch / etc. verändert.
+  cs: |-
+    Při slabé posádce {Besatzung} lze nepřítele obalamutit[^2], jako by byla velmi silná a byl v ní víc než jeden druh lidu: když bubeník {Trummenschläger}, který má stráž {Wacht} vyvádět a odvádět nebo konat obchůzku {Scharwacht}, mění úder [bubnu] – hned hornoněmecký, hned nizozemský, španělský atd.[^3]
+- typ: nadpis
+  uroven: 2
+  de: XL. Nicht ein jeder soll Sprach halten / oder vnnütz Gespey treiben.
+  cs: XL. Ne každý smí vést [s nepřítelem] řeči nebo se zbytečně posmívat
+- typ: odstavec
+  de: |-
+    NIemandt / ohne der Oberst / oder wer von jhm darzu abgesendet / soll mit den Feinden heimlich oder öffentlich Sprach halten: bey Leibstraff.
+  cs: |-
+    Nikdo kromě plukovníka {Oberst} nebo toho, koho k tomu vyšle, nesmí s nepřáteli tajně ani veřejně rozmlouvat, a to pod tělesným trestem {Leibstraff}.
+- typ: odstavec
+  de: |-
+    Vnnütz Gespey / Blerren vnd Geschrey oder Verrachtung / die kein gut thun / sollen die Belägerten gegen dem Feindt / mit nichten treiben / wie etlich viel vnd Grobewäscher im Brauch haben / damit sie wöllen für andern gerühmt seyn / bey hoher Straff vermeyden. Dann es fall auff welchen Weg es wölle / zur Eroberung oder Ergebung / bekömpt es denen in der Besatzung nicht zum besten: Ein Oberkeit soll es / da es geschehen / mit Ernst abschaffen.
+  cs: |-
+    Zbytečné posměšky, bučení a pokřikování či pohrdání, které k ničemu dobrému nevedou, obležení vůči nepříteli v žádném případě provozovat nemají, jak to má ve zvyku mnoho lidí a hrubých tlachalů[^4], kteří tím chtějí být před jinými chváleni; ať se jich vyvarují pod vysokým trestem. Neboť ať to dopadne jakkoli, dobytím nebo kapitulací, nevyjde to těm v posádce k dobrému. Vrchnost {Oberkeit} to má, pokud se to stane, přísně zarazit.
+- typ: nadpis
+  uroven: 2
+  de: XLI. Thurnwächter.
+  cs: XLI. Věžný
+- typ: odstavec
+  de: |-
+    DIe Wacht auff dem höchsten Thurn der Statt oder Festung / wol vnd weyt vmb sich zu schauwen / ist zu keiner Zeit vnfruchtbar gewesen. Dann sie kan da
+  cs: |-
+    Stráž {Wacht} na nejvyšší věži města nebo pevnosti, která se dobře a daleko rozhlíží kolem sebe, nebyla nikdy bez užitku. Může totiž
+poznamky:
+- n: 1
+  text: |-
+    „zur Stundt / zuerbrechen / vbersenden“ – čteno jako „zu erbrechen“, tj. dopisy se předají neotevřené, aby je otevřel plukovník.
+- n: 2
+  text: „ein Nasen machen“ – udělat někomu nos, tj. oklamat, vodit za nos.
+- n: 3
+  text: |-
+    Bubnové signály a pochodové údery se lišily podle národa (hornoněmecký – tj. jihoněmecký, nizozemský, španělský); střídáním úderů měl nepřítel nabýt dojmu, že v pevnosti leží několik různých sborů.
+- n: 4
+  text: „Grobewäscher“ – hrubí žvanilové (Wäscher = tlachal, mluvka).

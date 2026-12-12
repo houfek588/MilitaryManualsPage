@@ -1,0 +1,43 @@
+id: '040'
+list: '40'
+strana: verso
+sken: 52
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    entgegen graben / mit eyngesetztem Feuwerwerck oder Gestanck / also mit der Faust die Feindt vnd Arbeiter zu rück treiben.
+  cs: |-
+    kopat naproti a vloženým ohňostrojem {Feuwerwerck}[^1] nebo smradem, a tak vlastní rukou zahnat nepřátele a dělníky zpět.
+- typ: nadpis
+  uroven: 2
+  de: XLVII. Außfall vnd Scharmützeln.
+  cs: XLVII. Výpad a šarvátky
+- typ: odstavec
+  de: |-
+    HIenauß fallen / den Feinden ein Lermen machen / vnd scharmützeln / acht ich denen in der Festung / ohne merckliche Vrsach / als daß vnder deß etliche auß der Festung hienauß / oder darinn kommen köndten / in groß bedencken / vnd nicht leicht vorzunemmen / denn zu besorgen / es möchten jhrer weniger werden. Were es aber zu thun / vnd denen am Graben vnnd sonsten ein Lermen zu machen / daß auch die Widerkahr zur Festung jn nicht verlegt würde / an einem besondern Ort / vnd durch ein eygnen darzu bestellten Hauffen / in der Feindt Schantz zu fallen seyn / die Wacht / was antroffen wirdt / darinn nider zu stechen / in das Geschütz lange stähling Nägel in die Zündtlöcher zu schlagen: läst sich der Stahl so leicht nit wider außboren: Sie können auch das Geschütz nicht baldt wider brauchen.
+  cs: |-
+    Vyrážet ven, dělat nepřátelům poplach {Lermen} a svádět šarvátky {scharmützeln} považuji pro ty v pevnosti {Festung} bez závažného důvodu – například aby se mezitím někteří mohli dostat z pevnosti ven nebo do ní – za velmi pochybné a nemá se to podnikat lehkomyslně, neboť je třeba se obávat, že by jich ubylo. Kdyby se to však mělo provést a udělat poplach těm u příkopu {Graben} i jinde tak, aby jim nebyl odříznut ani návrat do pevnosti, je třeba na zvláštním místě a zvláštním houfem k tomu určeným vpadnout do nepřátelské šance {Schantz}, pobít v ní stráž {Wacht}, kterou tam zastihnou, a do děl {Geschütz} zatlouct do zátravek {Zündtlöcher} dlouhé ocelové hřeby: ocel se tak snadno zase nevyvrtá a nepřítel nemůže děla brzy znovu použít.
+- typ: odstavec
+  de: |-
+    Fässer voll Menschenkoth / mit vnd in die Schantz geführet / die Reyff abgehauwen / vnd also liegen lassen / vervnreynigt alles / so der Quat bereychet: haben auch ein zeitlang zu thun / das Ort herwider zusäubern vnd räumen. In deß mag jhnen ein ander herher / daß sie sehen / daß auch Leut in der Festung seyen / gemacht werden.
+  cs: |-
+    Sudy plné lidského kalu, přivezené s sebou do šance, s přesekanými obručemi a takto ponechané ležet, znečistí všechno, kam to svinstvo dosáhne; [nepřátelé] pak mají nějaký čas co dělat, aby to místo zase vyčistili a uklidili. Mezitím se jim může tady udělat jiný [poplach][^2], aby viděli, že i v pevnosti jsou lidé.
+- typ: nadpis
+  uroven: 2
+  de: XLVIII. Bauwen in der Festung.
+  cs: XLVIII. Stavění v pevnosti
+- typ: odstavec
+  de: |-
+    WEre in der Festung Holtz vnd ander Ding / darmit zu bauwen / nicht vorhanden / wirdt solches auß vnd von den nechstgelegenen Häusern / daselbst hinauff vnd
+  cs: |-
+    Kdyby v pevnosti nebylo dříví a jiných věcí ke stavění, obstará se to z nejbližších domů v místě, kudy má nahoru a
+poznamky:
+- n: 1
+  text: |-
+    „Feuwerwerck“ – zde zápalné a dýmové náplně; „Gestanck“ – smrdutá (dusivá) směs, která se zapalovala v podkopu.
+- n: 2
+  text: |-
+    „mag jhnen ein ander herher … gemacht werden“ – podstatné jméno chybí, podle smyslu se doplňuje „Lermen“ (poplach) z předchozího odstavce: zatímco nepřítel čistí šanci, provede se jinde další výpad.

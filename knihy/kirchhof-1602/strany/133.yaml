@@ -1,0 +1,36 @@
+id: '133'
+list: '133'
+strana: recto
+sken: 145
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: L. Lermanplatz.
+  cs: L. Poplachové shromaždiště
+- typ: odstavec
+  de: |-
+    AVff daß jedermann / ob der Feindt etwas am Tag herzu nahet / oder Nachts was vorzunemmen / sich sehen / oder sonsten was plützliches vermercken liesse / vnd ein Lerman entstünde / wo er / es seyen Hoffleut oder Fußvolck / mit seiner Wehr / die einem Kriegsmann nimmer von der Seiten kommen soll / weyter Bescheidts zu gewarten / sich solt finden lassen / wissens trüge / wirdt ein besonder Ort / der Lermanplatz genennet / vor oder neben dem Läger darzu bestimmet: Dahin wirdt auch wie gemeldt / das Geschütz / da hereyn man sich deß Feindtlichen Anlauffs am meinsten besorget / gestellet.
+  cs: |-
+    Aby každý – ať dvořané {Hoffleut}, nebo pěchota {Fußvolck} – věděl, kde se má se svou zbraní {Wehr}, která válečníkovi {Kriegsmann} nikdy nemá sejít z boku, dostavit a čekat na další rozkaz, kdyby se nepřítel za dne nějak přiblížil nebo v noci dal najevo, že něco chystá, anebo kdyby se jinak zpozorovalo něco náhlého a vznikl poplach {Lerman}, určí se k tomu před ležením {Läger} nebo vedle něho zvláštní místo, nazývané poplachové shromaždiště {Lermanplatz}. Tam se také, jak bylo řečeno, postaví děla {Geschütz}, na tu stranu, odkud se nejvíc obáváme nepřátelského útoku.
+- typ: odstavec
+  de: |-
+    Lerman ist die Bewegung vnd vnversehener Aufflauff zun Wehren / deß gantzen Hauffens / auß etwa einer Vrsach / derhalben man sich Schadens / Leibs vnd Guts befahret / entstanden. Kömpt vom Welschen vocabulo oder Worten alarma, wirt zusammen gezogen / vnd als ein Wort außgesprochen Allarma, als sagt man: zum Waffen / zur Wehr etc.
+  cs: |-
+    Poplach je pohyb a nenadálé sbíhání celého vojska ke zbraním, vzniklé z nějaké příčiny, kvůli níž se obáváme škody na životě a majetku. Pochází z vlašského slova alarma; to se stahuje a vyslovuje jako jedno slovo Allarma, jako bychom řekli: do zbraně, ke zbrani atd.[^1]
+- typ: odstavec
+  de: |-
+    In Ankunfft deß Feindes schlägt der mit den Heerpaucken Lerman / vnd blasen die Trommeter: Die Landtsknecht / Trommenschläger deßgleichen: ist in der Nacht ein erschrecklicher Handel. Hierumb da der Feldtmarschall / das Volck allenthalben verordnet / schicket er etliche Fahnen zu erkünden / wie alle Sachen draussen gethan vnd geschaffen / sich darnach gefast zu machen. Mag auch etliche Geschwader am andern Ort deß Lägers hinauß lassen / den Feindt von hinden zu / oder zur Seiten anzugreiffen. Nach Abziehung deß Feindts soll der Lermanplatz nicht so flugs geräumet werden: viel lieber noch ein Zeit erharret / da nicht vielleicht der Feindt sich wider wendet / sie der gestalt bemüdet vnd erschrockener denn zuvor befinde.
+  cs: |-
+    Při příchodu nepřítele bije kotlář[^2] na kotle poplach a troubí trubači {Trommeter}; u lancknechtů {Landtsknecht} stejně tak bubeníci {Trommenschläger}: v noci je to hrozná věc. Proto když polní maršálek {Feldtmarschall} všude rozestaví lid {Volck} [na svá místa], pošle několik korouhví {Fahnen} na výzvědy, jak se mají venku všechny věci, aby se podle toho mohl připravit. Může také na jiném místě ležení vypustit ven několik švadron {Geschwader}, aby napadly nepřítele zezadu nebo z boku. Když nepřítel odtáhne, nemá se poplachové shromaždiště hned vyklidit: mnohem raději je ještě chvíli vyčkat, zda se nepřítel snad zase neobrátí a nenajde je takto unavené a vyděšenější než předtím.
+- typ: odstavec
+  de: 'Merck: Vor dem Feldtherrn vnd andern fürnemmen Leuten /'
+  cs: 'Pozor: před válečným pánem {Feldtherrn} a jinými předními lidmi'
+poznamky:
+- n: 1
+  text: |-
+    Kirchhof odvozuje „Lerman“ (poplach) z italského all'arme / alarma = „do zbraně“; odtud i české „alarm“.
+- n: 2
+  text: |-
+    der mit den Heerpaucken – „ten s vojenskými kotli“, tj. kotlář (Heerpaucker), který spolu s trubači patřil k jízdě a k válečnému pánovi.

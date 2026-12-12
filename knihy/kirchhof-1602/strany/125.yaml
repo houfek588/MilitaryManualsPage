@@ -1,0 +1,53 @@
+id: '125'
+list: '125'
+strana: recto
+sken: 137
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Erstlich wirdt deß Feldtherrn Losament vnnd Zelten an solchem Platz vnd Endt geschlagen / da es vor feindlichem Vberfall zuvor andern versichert: Da jm auch in zustehendem Nohtfall / von allen Orten der seinen zeitige vnnd gnugsame Entsetzung vnd Rettung geschehen möge.
+  cs: |-
+    Nejprve se ubytování {Losament} a stany válečného pána {Feldtherrn}[^1] postaví na takovém místě a konci [ležení], kde je před nepřátelským přepadením bezpečnější než jiná místa a kde by mu také v případě nouze mohla ze všech stran od jeho lidí přijít včasná a dostatečná pomoc {Entsetzung} a záchrana.
+- typ: odstavec
+  de: |-
+    Eines fürtrefflichen Gewaltigen / vnnd derhalben hochberühmbten Kriegsfürsten Losament / hab ich gesehen / wie hienach gesetzte Abzeichnuß weiset: Deucht mich auch noch nicht vnformlich seyn. In der mittlern vnd grossen Zelten lage der Fürst selber / in den beyden zur Seyten / war in einer die Silberkammer / vnd in der andern der Kammerdiener Losament / in der grössern Zelt vnd Pforten vornen / lagen vnd wacheten Tag vnd Nacht / dreyssig Trabanten / in dem kleinern Zelt hinden / oder gegen diesem vber / zwantzig Trabanten: Alle von tapffern / versuchten / bekandten vnnd beeydeten Männern außerlesen. Darfür niemandt / es were dann sein Ampt / oder beruffen / da hineyn vergönnet wurde. Die Wandt zu rings herümb von einem Zeldt zum andern gezogen / ob sie schon leynen Tuch / ist sie doch darzu nütz / daß nicht ein jeder eben vnvermerckt / zu deß Fürsten Zeldt kommen mag: So lagen auch bey fünff oder sechs Rotten wolgerüste / außerlesen Hackenschützen / hierzu sonderlich bestellet / ausserhalb deß angezeigten leinen Mantels herumb. Diese Trabanten vnnd Hackenschützen hatten jhren eygenen Häuptmann vnd Spiel.
+  cs: |-
+    Viděl jsem ubytování jednoho vynikajícího, mocného, a proto velmi proslulého válečného knížete {Kriegsfürsten}, jak ukazuje níže připojený nákres;[^2] a zdá se mi, že nebylo nijak nevhodně uspořádané. V prostředním a velkém stanu ležel sám kníže; ze dvou stanů po stranách byla v jednom stříbrnice[^3] a ve druhém ubytování komorníků. Ve větším stanu a u brány vpředu leželo a dnem i nocí drželo stráž třicet drabantů {Trabanten}[^4], v menším stanu vzadu neboli naproti tomuto dvacet drabantů – všichni vybraní ze statečných, osvědčených, známých a přísežných mužů. Mimo ně nesměl nikdo dovnitř, ledaže by tam měl úřad nebo byl povolán. Stěna natažená dokola od jednoho stanu {Zeldt} k druhému je sice jen z plátna, přece však slouží k tomu, aby se ke knížecímu stanu nemohl dostat kdokoli jen tak nepozorovaně. Kromě toho leželo vně zmíněné plátěné ohrady[^5] dokola asi pět nebo šest rot {Rotten} dobře vyzbrojených, vybraných střelců z hákovnic {Hackenschützen}, zvlášť k tomu ustanovených.[^6] Tito drabanti a střelci z hákovnic měli svého vlastního hejtmana {Häuptmann} a hudbu {Spiel}.
+- typ: odstavec
+  de: |-
+    Seine deß Fürsten Küchen oder Zeldt / darinnen man für jhn kochet / soll Tag vnnd Nacht mit einer sonderlichen Guarden verhütet werden.
+  cs: |-
+    Jeho, knížecí kuchyně neboli stan, v němž se pro něj vaří, má být dnem i nocí střežena zvláštní stráží.[^7]
+- typ: odstavec
+  de: |-
+    Also auch ein feiner gesundter Kochbrunnen / so baldt in erster Ankunfft in das Läger / ausserwehlet / wirdt nimmer ohn eine hierzu sonderliche geschwohrne Tag vnd Nachtwacht gelassen.
+  cs: |-
+    Stejně tak pěkná zdravá studna na vaření, kterou je třeba vybrat hned při prvním příchodu do ležení {Läger}, se nikdy nenechává bez zvláštní přísežné denní a noční stráže {Nachtwacht}, k tomu určené.[^8]
+- typ: odstavec
+  de: Ein beglaubte vnd bekandte Frauw / die deß Feldtherrn
+  cs: Spolehlivou a známou ženu, která válečnému pánovi[^9]
+poznamky:
+- n: 1
+  text: 'Marginálie: „Feldtherrn Losament.“ (Ubytování válečného pána.)'
+- n: 2
+  text: |-
+    Tisk zde odkazuje na vyobrazení, které v exempláři HAB (240.30 Quod. (2)) není. Abzeichnuß – nákres, plánek (zde knížecího ležení).
+- n: 3
+  text: |-
+    Silberkammer – stříbrnice, úschovna knížecího stříbrného nádobí a cenností.
+- n: 4
+  text: 'Marginálie: „Trabanten.“ (Drabanti.)'
+- n: 5
+  text: |-
+    Mantel – „plášť“, tj. plátěná stěna obepínající stany knížecího ležení.
+- n: 6
+  text: 'Marginálie: „Hackenschützen.“ (Střelci z hákovnic.)'
+- n: 7
+  text: 'Marginálie: „Fürsten Küchen im Feldt.“ (Knížecí kuchyně v poli.)'
+- n: 8
+  text: 'Marginálie: „Kochbrunnen.“ (Studna na vaření.)'
+- n: 9
+  text: |-
+    Marginálie: „Nota.“ (Pozor.)

@@ -1,0 +1,36 @@
+id: '101'
+list: '101'
+strana: recto
+sken: 113
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vnerfahrne Leut nicht geschehen mag / zu verschicken. Item / weil sie wissen von Stätten zu Stätten / vber Berg / Thal / Wasser / Brücken vnd anders mehr / wie füglichst zu kommen / können sie die Hauffen / wann sie getheilet / jeder ein Theil den nechsten vnd besten Weg führen.
+  cs: |-
+    neznají, stát nemůže. Dále, protože vědí, jak se co nejvhodněji dostat od města k městu, přes hory, údolí, vody, mosty a jiné, mohou, když se houfy rozdělí, vést každý jednu část nejbližší a nejlepší cestou.
+- typ: nadpis
+  uroven: 2
+  de: XXXVII. Welche Straß man ziehen soll / wol zu bedencken.
+  cs: XXXVII. Kterou cestou se má táhnout, je třeba dobře uvážit
+- typ: odstavec
+  de: |-
+    FIele es also vor / daß durch zwo Strassen / den Feindt zu erfolgen / vorhanden / eine die ferrnere auff einer freyen Ebene: Die ander aber vnd die nähere / durch dicke Wildtnüß / enge Schlüpffe vnnd Thäle / oder vber hohe Berge: Soll solcher letzter Weg / ohne merckliche ehehafften nit an die Handt genommen: Sondern / da er ja nicht mag vermitten / vorhin solche ernennte Orter / Haldtstätte vnd Pässe gnugsam durch Kundtschaffter erforschet / vnd mit so viel Volck / als nöhtig / in eyl eyngenommen vnnd besetzt / auch durch die Menge der Zimmerleut vnd Schantzbauwern / nider vnd vmbgehawen / geräumet / eyngezogen vnnd geebnet werden. Die sonst vom Feind / so der Gelegenheit vnd Art kündig / vnnd Natur halben mit wenigen zu beschützen seyn würden.
+  cs: |-
+    Kdyby se stalo, že by k pronásledování nepřítele byly k dispozici dvě cesty, jedna, vzdálenější, po volné rovině, druhá, bližší, hustou divočinou, úzkými soutěskami a údolími nebo přes vysoké hory, nemá se tato druhá cesta bez závažných důvodů volit. Nedá-li se jí však vyhnout, mají se zmíněná místa, zastávky[^1] a průsmyky {Pässe} předem dostatečně prozkoumat skrze zvědy {Kundtschaffter} a co nejrychleji obsadit a osadit tolika lidmi, kolik je třeba, a množstvím tesařů a šancířů {Schantzbauwern} vysekat a pokácet, vyklidit, upravit a srovnat. Jinak by je totiž nepřítel, který zná jejich polohu a povahu, mohl díky přírodě ubránit s malým počtem lidí.
+- typ: odstavec
+  de: |-
+    Zwünge aber die Eyl hiezu nicht / ists besser vnd minder gefährlich / auff freyem Feldt ein Tagreyß oder zwo vmbschweyffen / wie das Sprüchwort der Teutschen lehret: Ein gut Weg vmb / mach keine Krümb. Vnd darbey dieser Vortheil / daß der Hauff auff dreyen Strassen / als nemlich die Artalarey vnnd Wagen auff einer: die Reuter auff der andern / so dann auff der dritten Straß das Fußvolck / doch so viel schleuniger fort zu bringen seyn.
+  cs: |-
+    Nenutí-li však k tomu spěch, je lepší a méně nebezpečné obejít to po volném poli oklikou dne nebo dvou dnů pochodu, jak učí německé přísloví: Dobrá cesta oklikou není zacházka.[^2] A k tomu je tu ta výhoda,[^3] že vojsko lze táhnout po třech cestách – totiž dělostřelectvo {Artalarey} a vozy po jedné, jezdce {Reuter} po druhé a pěchotu po třetí – a tak je dopravit o to rychleji.
+poznamky:
+- n: 1
+  text: |-
+    Haldtstätte – místa k zastavení či odpočinku na cestě; snad též místa vhodná k záloze (srov. „halt“ = záloha).
+- n: 2
+  text: |-
+    Přísloví „Ein gut Weg vmb / mach keine Krümb“ doslova – dobrá cesta oklikou nedělá zákrut.
+- n: 3
+  text: 'Marginálie: „Dreyfacher Zug.“ (Trojí pochod.)'

@@ -1,0 +1,54 @@
+id: 048
+list: '48'
+strana: verso
+sken: 60
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    alles was sie haben / nichts außgenommen / dem Feindt vberlassen / vnd darvon ziehen. Vnnd begibt sich offt / daß sie Verachtung halber / gegen dem Feindt außgegossen / allein in Hembdern / sowol die Eynwohner / als eyngelegte Besatzung darvon passieren müssen.
+  cs: |-
+    přenechat nepříteli všechno, co mají, nic nevyjímaje, a odtáhnout. A často se stává, že kvůli pohrdání, které předtím na nepřítele vylévali, musejí obyvatelé i vložená posádka {Besatzung} odejít jen v košilích.
+- typ: odstavec
+  de: |-
+    Vnnd fürs dritt / werden auch die Belägerten / auff bedingte Friedsarticul / Geldt / an vnd für den Kriegskosten / Geschütz / zu erlegen vnd geben / oder ander Straff anzunemmen / vnnd dem Feindt zu schweren gedrungen.
+  cs: |-
+    A za třetí bývají obležení také donuceni, aby podle smluvených mírových článků složili a odevzdali peníze na válečné náklady či jako náhradu za ně, [dále] děla {Geschütz}, anebo přijali jiný trest a přísahali nepříteli [věrnost].
+- typ: odstavec
+  de: |-
+    Die ander Erledigung derer in der Festung / geschicht durch Freundt oder Einigungs Verwandten Errettung / welche den Feindt auß dem Feldt abschlagen.
+  cs: |-
+    Podruhé bývají ti v pevnosti {Festung} vysvobozeni tím, že je zachrání přátelé nebo spojenci[^1], kteří nepřítele z pole odrazí.
+- typ: odstavec
+  de: |-
+    Vnd zum dritten / begibt sich die Erledigung darumb: daß der Feindt auß Furcht der zunahenden Entsatzung / deß Klopffens nicht abwarten wil: oder an Proviandt vnnd Geldt Mangel hat: oder weil sichs mit dieser Festung zu lang verziehen / er sich vor ein andere / daran er etwan bessern Vortheil gedenckt zu haben / legen will.
+  cs: |-
+    A za třetí obležení končí proto, že nepřítel ze strachu před blížícím se vyproštěním {Entsatzung} nechce čekat na výprask[^2], nebo že má nedostatek proviantu {Proviandt} a peněz, anebo že se to s touto pevností příliš protáhlo a chce se položit před jinou, u níž si myslí, že bude mít snad větší výhodu.
+- typ: odstavec
+  de: |-
+    Wie nun der Feindt seine erheblichen Vrsachen zum Abzug / wie gesagt: Also haben die Belägerten / auch jhre Vrsach jhrer Auffgebung mancherley: Daß sie deß Dings / das vnder dem Daumen herlaufft / nicht mehr haben: Wehrhafftige Leut abgangen: oder die sie entsetzen solten / zu lang verziehen / vnd vber bestimpte Zeit aussenbleiben: Oder letztlich das Maulfutter zu klein worden / etc.
+  cs: |-
+    Jako má tedy nepřítel, jak řečeno, své závažné důvody k odtažení, tak mají i obležení rozličné důvody ke vzdání: že už nemají té věci, která běhá pod palcem[^3]; že ubylo branných mužů; nebo že ti, kdo je měli vyprostit, příliš otálejí a nedostaví se v určený čas; anebo konečně že potravy[^4] zbylo příliš málo atd.
+- typ: nadpis
+  uroven: 2
+  de: LVII. Wie den abziehenden Feinden nachzujagen / etc.
+  cs: LVII. Jak pronásledovat odtahujícího nepřítele atd.
+- typ: odstavec
+  de: |-
+    WAnn der Feindt vmb Vrsach willen / wie obstehet / nemlich daß er auß Forcht vnd Mangel Lifferung etc.
+  cs: |-
+    Když nepřítel z důvodů, jak stojí výše, totiž že ze strachu a pro nedostatek zásobování atd.
+poznamky:
+- n: 1
+  text: |-
+    Einigungs Verwandten – členové spolku či jednoty (Einigung), tj. spojenci.
+- n: 2
+  text: |-
+    deß Klopffens nicht abwarten – doslova „nečekat na klepání“, tj. nečekat, až dostane bitím (od blížící se pomoci).
+- n: 3
+  text: |-
+    deß Dings / das vnder dem Daumen herlaufft – žertovné opsání peněz (mince, které se při počítání posouvají pod palcem).
+- n: 4
+  text: Maulfutter – doslova „píce pro hubu“, žertovně potrava, zásoby jídla.

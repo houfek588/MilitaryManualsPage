@@ -1,0 +1,54 @@
+id: '155'
+list: '155'
+strana: recto
+sken: 167
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Doppelsöldner vbrig vorhanden / soll man die einfachen oder blossen Knecht / am Ort nicht bloß lassen: Sondern wo nicht zu dreyen / ja zun zweyen / am wenigsten mit einem Doppelsöldner / insonderheit zuletzt in der Ordnung beschliessen.
+  cs: |-
+    dvojžoldnéřů {Doppelsöldner} nazbyt, nemají se obyčejní či nekrytí knechti {Knecht} nechávat na rohu bez ochrany, nýbrž se mají – ne-li po třech, tedy po dvou, nejméně jedním dvojžoldnéřem – uzavřít, zvláště na konci šiku {Ordnung}.
+- typ: odstavec
+  de: |-
+    Ob in diesen vermelden Dingen allesampt etwas vnderlassen / oder versäumet seye / gebühret den Fähnrichen selbst mit darauff zu sehen: da sie vnder deß einem redlichen vertrawten Mann / jhr Fähnlein / biß sie wider an jhr Ort kommen / geben.
+  cs: |-
+    Zda se ve všech těchto řečených věcech něco neopomnělo nebo nezanedbalo, na to mají dohlížet i sami praporečníci {Fähnrichen}; mezitím dají svůj praporec {Fähnlein} poctivému, spolehlivému muži, dokud se zase nevrátí na své místo.[^1]
+- typ: odstavec
+  de: |-
+    Diesen Hauffen vnd Schlachtordnung / werden die Flügel oder Hackenschützen / Glieder weiß / zu jeder Seiten drey Schützen angehenckt / macht es die Ordnung 57. Mann dick / weren aber zu einer Halb von Gräben / Wasser oder andern Dingen / Vortheil / möcht man sie auff einer Seiten alle anführen vnnd brauchen / könten auch desto grössern Widerstandt thun. Der Schultheiß oder Profoß / führeten in Vorzeiten die Schützen.
+  cs: |-
+    K tomuto houfu a šiku {Schlachtordnung} se připojí křídla {Flügel} neboli střelci z hákovnic {Hackenschützen}, po řadách, na každé straně tři střelci {Schützen}; tím je šik široký 57 mužů.[^2] Kdyby však na jedné straně byla výhoda v podobě příkopů, vody nebo jiných věcí, dalo by se je všechny vést a použít na jedné straně a mohli by klást tím větší odpor. Za dřívějších časů vedl střelce rychtář {Schultheiß} nebo profous {Profoß}.
+- typ: odstavec
+  de: |-
+    Bey etlichen war der Brauch (auch nicht vnrahtsam) hinder dem vordersten Gliedt / den Nechsten hereyn / ein Gliedt Hackenschützen eynzuführen.
+  cs: |-
+    U některých bylo zvykem (a není to ani neradno) uvést hned za přední řadu {Gliedt} jednu řadu střelců z hákovnic.[^3]
+- typ: odstavec
+  de: |-
+    Ob auch schon kurtz davor die Hackenschützen Kraut vnnd Loth bekommen: soll man doch dessen nichts sparen / jhnen jetzt eylends vmbschlagen / vnd es jhnen / insonderheit Kraut / verreichnen. Vielmal were nicht so grosser Schadt geschehen / da die Schützen Pulvers nicht Mangel gehabt.
+  cs: |-
+    I když střelci z hákovnic dostali prach {Kraut} a olovo teprve krátce předtím, nemá se tím přece šetřit; je třeba jim nyní rychle zabubnovat a vydat jim je, zvláště prach. Mnohokrát by se nestala tak velká škoda, kdyby střelci neměli nedostatek prachu {Pulvers}.[^4]
+- typ: odstavec
+  de: |-
+    Für allen Dingen aber ist auch dem gantzen Hauffen anzuzeigen / erstlich / daß ein jeder sein / vom Herrn befohlen Feldtzeichen habe / oder je einer von dem seinen einem andern etwas mittheile. Zum andern / das Feldtgeschrey / vnnd zum dritten die Losung. Durch das Feldtgeschrey mag je ein Hauff dem andern / da sie hart Noht leyden / ruffen / vnd sich im Rauch vnd Staub erkennen. Bey dem Feldzeichen ist zu sehen / ob jm Feindt oder Freund vorkomme. Vnd ob auch der Feindt einer sein Feldtzeichen verwandelt / wirdt er durch die Vnwissenheit der Losung vermerckt.
+  cs: |-
+    Především však je třeba oznámit celému houfu: zaprvé, aby každý měl své polní znamení {Feldtzeichen},[^5] které pán nařídil, nebo aby jeden druhému ze svého něco dal; zadruhé polní pokřik {Feldtgeschrey} a zatřetí heslo {Losung}. Polním pokřikem může jeden houf volat na druhý, když jsou v těžké nouzi, a mohou se tak poznat v dýmu a prachu. Podle polního znamení je vidět, zda proti někomu přichází nepřítel, nebo přítel. A kdyby některý z nepřátel své polní znamení změnil, prozradí ho neznalost hesla.[^6]
+poznamky:
+- n: 1
+  text: „vermelden“ – v tisku zkráceně za „vermeldeten“ (řečených), ponecháno.
+- n: 2
+  text: |-
+    51 mužů v řadě + 3 + 3 střelci na křídlech = 57. „dick“ zde znamená šířku řady (počet mužů vedle sebe).
+- n: 3
+  text: |-
+    Marginálie: Ein Glied Schützen nechst dem vordersten. (Řada střelců hned za přední řadou.)
+- n: 4
+  text: 'Marginálie: Kraut vnnd Loth reychen. (Vydat prach a olovo.)'
+- n: 5
+  text: 'Marginálie: Feldtzeichen. (Polní znamení.)'
+- n: 6
+  text: |-
+    Marginálie: Feldtgeschrey vnd Losung / warumb im Krieg bräuchlich. (Proč se ve válce používá polní pokřik a heslo.)

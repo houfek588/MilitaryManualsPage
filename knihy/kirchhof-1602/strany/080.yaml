@@ -1,0 +1,52 @@
+id: 080
+list: '80'
+strana: verso
+sken: 92
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    befehlen ist / daß man ohne Gemein halten gern verrichten / vnnd durch den Trommenschläger nicht öffentlich vermelden lassen wil: Mehr / die Bezahlung auch ordentlicher zu vollziehen / oder Proviandt außtheilen: Sollen Monatlich Rotten gemacht / vnnd von Doppelsöldnern sechs / acht Hackenschützen / vnd zehen einfache Knecht / in eine Rott / war als in Franckreich bräuchlich / vndern Teutschen / genommen / vnd vom Schreiber doch der Edelleut Rott / die Wachtfrey seyn / vnd andere fürnemme Kriegsleut / oder andere Gefreyete / zu vorderst auffgeschrieben werden.
+  cs: |-
+    přikázat, co se chce rádo vyřídit bez svolávání obce {Gemein} a nedávat veřejně ohlásit bubeníkem {Trommenschläger}; dále aby se i výplata konala pořádněji nebo [aby se dal pořádněji] rozdělovat proviant {Proviandt}: [k tomu všemu] se mají každý měsíc dělat roty {Rotten}, a to tak, že se do jedné roty {Rott} vezme šest dvojžoldnéřů {Doppelsöldnern}, osm střelců z hákovnic {Hackenschützen} a deset prostých knechtů {Knecht} – jak bylo zvykem u Němců ve Francii; písař {Schreiber} však má nejprve zapsat rotu šlechticů, kteří jsou osvobozeni od stráží, a jiné přední válečníky {Kriegsleut} nebo jiné osvobozené.[^1]
+- typ: odstavec
+  de: |-
+    Die Knecht in Rotten gefast / halten sich in allen Dingen gesundt oder kranck / eyntrechtlicher vnd bequemlicher zusammen / das sonster vnderwegen bliebe.
+  cs: |-
+    Knechti sevření do rot drží ve všech věcech, ve zdraví i v nemoci, svorněji a pohodlněji pohromadě, k čemuž by jinak nedošlo.
+- typ: odstavec
+  de: |-
+    Die Frantzosen haben in jren Rotten Doppelsöldner / Schützen vnd einfache Knecht zugleich / vnd also vnder einem Fähnlein offt kaum vber zwo oder drey Rotten.
+  cs: |-
+    Francouzi mají ve svých rotách dvojžoldnéře, střelce {Schützen} a prosté knechty pohromadě, a tak mají v jednom praporci {Fähnlein} často sotva víc než dvě nebo tři roty.
+- typ: nadpis
+  uroven: 2
+  de: XXIII. Vmbs Hackengeldt schiessen.
+  cs: XXIII. Střelba o hákovné
+- typ: odstavec
+  de: |-
+    IN Meynung / gute vnd hurtige Schützen / die jhres Thuns / vnnd mit jhren Rohren desto fertiger seyen: Lassen etliche der Häuptleut jre Schützen vmb den Hackengülden schiessen: So viel nöher oder weyter einer nun nach dem vorgestelten Ziel oder Scheiben troffen / so viel mehr oder minder wirdt jm vom Hackengülden geben. Die jhn gar bekommen / seynd sehr wenig / etlichen wirdt wol gar nichts darvon.
+  cs: |-
+    V úmyslu [mít] dobré a hbité střelce, kteří by byli ve svém řemesle a se svými ručnicemi tím zběhlejší, nechávají někteří hejtmani {Häuptleut} své střelce střílet o hákovnický zlatý {Hackengülden}:[^2] čím blíže nebo dále od postaveného cíle či terče kdo zasáhl, tím více nebo méně z hákovnického zlatého dostane. Těch, kdo ho dostanou celý, je velmi málo; někteří z něho nedostanou vůbec nic.
+- typ: odstavec
+  de: |-
+    Etliche Obersten oder Häuptleut ordnen jhren Schützen / allein vmb Vbung willen / jmmer einmal etwas gewinns / oder zum besten / als Geldt oder Tuch zu einem Kleydt.
+  cs: |-
+    Někteří plukovníci {Obersten} nebo hejtmani vypisují svým střelcům jen kvůli cvičení čas od času nějakou výhru čili cenu,[^3] například peníze nebo sukno na šaty.
+- typ: odstavec
+  de: |-
+    Jederm sein Gutbedüncken frey vnd vngeschumpffirt gelassen / hielt mein Sinn also: daß sichs offt begibt / daß einer / so deß Schiessens vor der Scheiben oder sonsten wol bewehret / vnd
+  cs: |-
+    Ponechávám každému jeho názor svobodně a bez hany; mé mínění však bylo takové: často se stává, že ten, kdo je ve střelbě na terč nebo jinak dobře osvědčen a
+poznamky:
+- n: 1
+  text: |-
+    Gefreyete – „osvobození“ (Gefreite), tj. přední knechti a šlechtici zproštění běžné stráže a jiných obecných služeb.
+- n: 2
+  text: |-
+    Hackengülden, Hackengeldt – hákovné, příplatek střelcům z hákovnic (na prach, olovo a doutnák); zde se o něj soutěžilo ve střelbě na terč.
+- n: 3
+  text: |-
+    zum besten – cena vypsaná pro nejlepšího střelce (das Beste), jak bylo obvyklé na měšťanských střelbách.

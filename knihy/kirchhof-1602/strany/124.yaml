@@ -1,0 +1,46 @@
+id: '124'
+list: '124'
+strana: verso
+sken: 136
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Allhie ist es mit Wachten Tag vnd Nacht / vor deß Obersten Losament / auch anderswo bräuchlich / wie vnden vom Feldtläger soll berühret werden. Denen Rotten aber / welchen die Nachtwach gebühren wil / wirdt zeitlich am Tag vmbgeschlagen / die Rottmeister genennet / vnd die Wacht angezeigt.
+  cs: |-
+    Zde je obvyklé držet stráže {Wachten}[^1] ve dne v noci před ubytováním {Losament} plukovníka {Obersten} i jinde, jak se o tom zmíníme níže u polního ležení {Feldtläger}. Rotám {Rotten}, na které připadá noční stráž, se však včas za dne vybubnuje[^2], jmenují se rotmistři {Rottmeister} a oznámí se jim stráž.
+- typ: odstavec
+  de: |-
+    Daß an Proviandt kein Mangel erscheine / die Regiment ligen beysammen oder zertheilet / muß der Proviandtmeister Fürsehung thun: Vnnd daß niemandt seines Gefallens einen Marckt anrichten dörffe / schickt der Profoß an so viel Ort die Fähnlein verlegt werden / auch so viel seiner Diener / sonst würde seinem Profit dardurch etwas abgehen.
+  cs: |-
+    Aby nebyl nedostatek proviantu {Proviandt}, ať pluky {Regiment} leží pohromadě nebo rozdělené, musí se o to postarat proviantmistr {Proviandtmeister}. A aby nikdo nesměl podle své libosti zřídit trh, pošle profous {Profoß} do tolika míst, do kolika jsou praporce {Fähnlein} rozloženy, také tolik svých služebníků[^3]; jinak by mu tím ušlo něco z jeho zisku.[^4]
+- typ: nadpis
+  uroven: 2
+  de: XLVIII. Läger ins Feldt zu schlagen.
+  cs: XLVIII. Jak rozbít ležení v poli
+- typ: odstavec
+  de: |-
+    WJe aber das Feldtläger vorzunemmen / darvon ist droben zum theil / bey dem Titul von Festungen / etc. zu berennen / etwas angezogen. Vnnd in Warheit hieran nicht gering gelegen / ja grosser Fürsichtigkeit wol wirdig / so ein General Quartiermeister / neben seinen zugeordneten (doch mit consens vnd Bestättigung deß Feldtherrn) einen zu allem Vortheil bequemen Platz / zum Feldtläger / absehen vnnd erwehlen soll / damit ein jegliche Nation / Rheysigen / Fußvolck / beyeinander / vnd also viel rühiger vnd weniger Vnfugs werde vnd bleibe / jhr Läger besondern haben.
+  cs: |-
+    Jak si počínat při zakládání polního ležení {Feldtläger}, o tom jsme se už zčásti zmínili výše v kapitole o obkličování pevností atd.[^5] A vpravdě na tom nemálo záleží, ba zasluhuje to velké opatrnosti, když má generální kvartýrmistr {General Quartiermeister} se svými přidělenými pomocníky (avšak se souhlasem a potvrzením válečného pána {Feldtherrn}) vyhlédnout a vybrat pro polní ležení místo ve všem výhodné, aby každý národ, jízda {Rheysigen} i pěchota {Fußvolck}, měl své ležení zvlášť pohromadě, a tak byl a zůstal mnohem klidnější a méně se dopouštěl výtržností.
+- typ: odstavec
+  de: |-
+    Bey diesen Händeln wirdt abermal / wie vor vom Zug angemeldet / wie wol die Felder vnd Geträydt stehen / wie schön die Wiesen grünen / die Bäume fruchtbar seyn vnd blühen / kein Gebäw so herrlich / köstlich vnd lustig / keinerley / sage ich / wirdt angesehen / daß sein verschonet würde: sondern was es trifft das trifft es. Was aber für Nutzen vnnd Wolgefallen schaffet / denen solche Acker / Wiesen / Häuser vnnd Garten zu kommen / ist leicht außzurechnen.
+  cs: |-
+    Při těchto věcech se opět, jak bylo řečeno už dříve u tažení {Zug}, nehledí na to, jak pěkně stojí pole a obilí, jak krásně se zelenají louky, jak úrodné jsou stromy a jak kvetou; žádná stavba není tak nádherná, drahocenná a půvabná – žádná, pravím –, aby se kvůli tomu ušetřila, nýbrž co to postihne, to to postihne. Jaký užitek a jakou radost to však přinese těm, jimž taková pole, louky, domy a zahrady patří, si snadno spočítá každý sám.
+poznamky:
+- n: 1
+  text: 'Marginálie: „Wacht.“ (Stráž.)'
+- n: 2
+  text: |-
+    vmbschlagen – vyhlásit bubnem, tj. obejít s bubnem kvartýry a oznámit rozkaz.
+- n: 3
+  text: |-
+    Marginálie: „Profosen Diener in sonderbaren Lägern.“ (Profousovi služebníci v oddělených leženích.)
+- n: 4
+  text: |-
+    Profous vybíral od markytánů a obchodníků v ležení poplatky (tržné), proto střežil, aby nikdo nezřídil trh mimo jeho dohled.
+- n: 5
+  text: |-
+    Odkaz na [[098|kap. XXXIV]] „Stätte / Festung / etc. berennen“ (berennen = obklíčit, uzavřít pevnost).

@@ -1,0 +1,44 @@
+id: '116'
+list: '116'
+strana: verso
+sken: 128
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    die Diernen jhre Knechte / so auch die Jungen jhre Herren / bringen denselbigen / was jeglichs guts haben mag / kalt Gebradens / gahr Fleisch / oder wol auch kaum trocken Brodt.
+  cs: |-
+    děvečky své knechty {Knechte} a stejně tak pachata {Jungen} své pány, a přinášejí jim, co kdo dobrého má: studenou pečeni, uvařené maso, nebo také sotva suchý chléb.
+- typ: odstavec
+  de: |-
+    Welche Kriegsleut sonst mit einander burssen / finden sich jetzundt auch / ein Laabbissen vnnd Trunck zu thun / zusammen. Etliche gemeine arme Blütlein ruffen: Ist nicht ein Landtsknecht hie der Brodt hat / ich hab Fleisch. Ein anderer fordert das Gegentheil / nemlich / daß er Fleisch habe: sey ein ander der Brodt habe / können sie mit einander wechseln vnd theilen.
+  cs: |-
+    Válečníci {Kriegsleut}, kteří spolu jinak tvoří družinu {Burß},[^1] se nyní také scházejí, aby si dali sousto na posilněnou a doušek. Někteří obyčejní chudáčci volají: „Není tu nějaký lancknecht {Landtsknecht}, který má chléb? Já mám maso.“ Jiný volá naopak, totiž že má maso, a ať se ozve jiný, kdo má chléb – mohou si to spolu vyměnit a rozdělit.
+- typ: odstavec
+  de: |-
+    Nach gehaltener Rast heben die vordersten wider an zu ziehen / vnd wie ein jeder vor der Rast gangen / desselbigen Gliedts muß er jetzt wider wahrnemmen: biß sie alle fürüber / harret der Troß abermal dahinden / vnd folgt als dann hernach.
+  cs: |-
+    Po odpočinku se přední znovu dají do pochodu, a jak kdo šel před odpočinkem, té řady se musí nyní opět držet. Dokud všichni nepřejdou, čeká trén {Troß} opět vzadu a teprve potom jde za nimi.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    XLIV. Krancke Knecht nachzubringen / vnd etwas von der Kranckheit Vrsach.
+  cs: |-
+    XLIV. Jak dopravovat nemocné knechty za vojskem a něco o příčině nemocí.
+- typ: odstavec
+  de: |-
+    DIeweil die Kriegsleut mancherley Vnfall / per se & per accidens, das ist / zufälliger Weise / oder auch auß jr selbst vervrsachen / begegnet / vnderworffen seynd / auch sich deren viel selbst vnderwerffen: Wil ich etliche wenig auß vielen erzehlen. Sehet / ist jhm nicht also? Heut ziehen sie im Frost vnd Kälte / Regen vnd vnflätigem Wetter / müssen in nassen Kleydern vnd Schuhen auff der harten Erden / vnd im Dreck / daß sie auch offtermal nicht einen saubern Stein haben / vnders Häupt zu legen / sich behelffen. Leyden darneben den bittern Hunger / haben weder zu beissen noch zu brechen / auch vielmal nit reyn lauter Wasser / das sie trincken möchten: Liegen im Vnflat / Wust / Leusen vnnd Stanck durch einander vnnd vbereinander. Baldt vertreibt die grewliche Kälte / stättig vnd lang feucht Wetter / die Verenderung Jahrs / Monat vnd Gelegenheit der
+  cs: |-
+    Protože válečníci jsou vystaveni rozličným nehodám, které je potkávají per se et per accidens,[^2] to jest nahodile, anebo i z jejich vlastního zavinění, a mnoha z nich se také sami vydávají, chci z mnohých vypočíst několik málo. Hleďte, není tomu tak? Dnes táhnou v mrazu a zimě, v dešti a ošklivém počasí, musejí se v mokrém šatstvu a obuvi spokojit s tvrdou zemí a s blátem, takže často nemají ani čistý kámen, který by si dali pod hlavu. Vedle toho trpí krutý hlad, nemají co kousnout ani co ulomit, mnohokrát ani čistou, průzračnou vodu, kterou by mohli pít. Leží v nečistotě, špíně, vších a smradu jeden přes druhého a jeden na druhém. Brzy pak ukrutnou zimu a ustavičné, dlouhé vlhké počasí zažene[^3] změna roční doby, měsíce a povahy
+poznamky:
+- n: 1
+  text: |-
+    „burssen“ – tvořit „Burß“ (Bursch), družinu válečníků, kteří spolu společně hospodaří, jedí a bydlí; Kirchhof ji vysvětluje na [[117|str. 117]] („Burßgesellen“).
+- n: 2
+  text: |-
+    per se et per accidens (lat.) – sama sebou a nahodile; Kirchhof to vykládá volně jako „nahodile, anebo i z vlastního zavinění“.
+- n: 3
+  text: |-
+    „Baldt vertreibt die grewliche Kälte … die Verenderung Jahrs, Monat vnd Gelegenheit der Landtsart, Lufft vnd Wasser“ – podmětem je „změna“, předmětem „zima“ a „vlhké počasí“: chlad vystřídá horko (viz str. 117).

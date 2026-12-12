@@ -1,0 +1,62 @@
+id: kirchhof-1602
+nazev: Vojenská kázeň
+nazev_orig: 'Militaris Disciplina, Das ist: Kriegs Regiments Historische vnnd außführliche Beschreibung'
+podtitul: 'Wie/ vnd was massen/ solches bey vnsern löblichen Vorfahren/ vnd der alten Mannlichen Teutschen Nation vorzeiten/ innsonderheit aber bey den Großmächtigsten …'
+autor: Hans Wilhelm Kirchhof
+autor_razeni: 'Kirchhof, Hans Wilhelm'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: '1525–1605, lancknecht, později hesenský úředník (purkrabí na Spangenbergu), autor sbírky Wendunmuth'
+vydani: Frankfurt nad Mohanem, Brathering, 1602
+rok: 1602
+katalog: 'HAB Wolfenbüttel, 240.30 Quod. (2)'
+rozsah: '[6] listů, 266 stran, [5] listů rejstříku, 4°'
+jazyk: de
+jazyk_orig: raná nová horní němčina
+popis: >-
+  Historicky podložený výklad válečného řádu od starověkých Římanů po lancknechty, který sepsal bývalý lancknecht
+  Hans Wilhelm Kirchhof a věnoval hrabatům ze Solmsu: válečné úřady a jejich povinnosti, opevňování a obrana
+  měst, obléhání, pochod a ležení, bitvy, vojenský soud a trestání – vše prokládané příklady z dějin.
+prekladatel: Přepis ze skenu (bez OCR) a překlad s pomocí LLM, 2026
+strankovani: strany
+strankovani_poznamka: úvodní listy a rejstřík čísla nemají
+strany_poznamka: >-
+  Úvod tvoří šest nestránkovaných listů: titulní list (sken 1), verše „Zum Christlichen Leser“ (sken 2), věnování
+  hrabatům Albrechtu Ottovi, Filipovi a Jindřichu Vilémovi ze Solmsu (skeny 3–6) a předmluva čtenáři (skeny 7–12).
+  Text je stránkován 1–266: strana N = sken N + 12; na str. 266 končí „Beschluß“. Následuje nestránkovaný rejstřík
+  (skeny 279–287); skeny 288–290 jsou prázdné předsádky a eb01–eb04 vazba.
+zdroj_textu: 'Německý text je přepsán přímo ze skenů Herzog August Bibliothek Wolfenbüttel (240.30 Quod. (2)); OCR k tisku neexistuje.'
+
+sken:
+  instituce: Herzog August Bibliothek Wolfenbüttel
+  kratce: HAB
+  portal: diglib.hab.de
+  paticka: 'Sken: Herzog August Bibliothek Wolfenbüttel (Wolfenbütteler Digitale Bibliothek)'
+  signatura: 240.30 Quod. (2)
+  id: drucke/240-30-quod-2s
+  url_dilo: https://diglib.hab.de/drucke/240-30-quod-2s/start.htm
+  url_strana: https://diglib.hab.de/drucke/240-30-quod-2s/start.htm?image={sken5}
+  url_obrazek: https://diglib.hab.de/drucke/240-30-quod-2s/{sken5}.jpg
+  licence: 'Volné dílo (tisk 1602); digitalizace: Herzog August Bibliothek Wolfenbüttel, podmínky užití viz diglib.hab.de/nutzungshinweise.html'
+  poznamka: >-
+    Strana N = sken N + 12 (str. 1 = sken 13, str. 266 = sken 278). Obrázek strany: …/NNNNN.jpg (1024 px),
+    větší …/max/NNNNN.jpg (2000 px). Skeny 288–290 a eb01–eb04 jsou předsádky a vazba.
+
+predsadka: [titul, ctenari, venovani-1, venovani-2, venovani-3, venovani-4, predmluva-1, predmluva-2, predmluva-3, predmluva-4, predmluva-5, predmluva-6]
+
+poznamky_k_prekladu: |
+  ZDROJ ORIGINÁLU: OCR NEEXISTUJE – německý text přepisuj ze skenu HAB (švabach, 4°, marginálie na okraji). Zachovej
+  pravopis tisku (vnd/vnnd, auff, Kriegsleut, Obrist, Fähnlein…), rozepiš zkratky (vñ → vnnd, ꝛc. → etc.,
+  ū/ē → un/en), vynech živé záhlaví („MILITARIS DISCIPLINÆ: oder“, „Kriegshandlungen / Erster Theil.“), čísla stran,
+  signatury a kustody; slovo rozdělené přes hranici stran patří celé na stranu, kde končí. Iniciálu doplň do slova.
+  Marginálie (okrajové poznámky) jdou do `poznamky` s [^n] v `cs`.
+
+  STRUKTURA: titul (sken 1); ctenari (sken 2, verše „Zum Christlichen Leser“); venovani-1–4 (skeny 3–6, věnování
+  hrabatům ze Solmsu, živé záhlaví „Vorrede“); predmluva-1–6 (skeny 7–12, „Vorrede an den gutherzigen vnd
+  wolgönnenden Leser“ / „an den Christlichen Leser“). Text str. 1–266 má tři díly „Von Kriegshandlungen“: Erster
+  Theil od str. 1 (sken 13), Ander Theil od str. 53 (sken 65), Dritter Theil (o soudním řízení) od str. 217 (sken 229);
+  „Beschluß“ str. 266. Rejstřík rejstrik-1–9 (skeny 279–287). Úroveň 1 = titul, věnování, předmluvy, díly,
+  Beschluß, rejstřík; úroveň 2 = kapitoly (nadpisy ve švabachu na střed); úroveň 3 = drobné mezinadpisy.
+
+  TERMINOLOGIE: podle glosáře (python -I nastroje/glosar_io.py knihy/kirchhof-1602) a rozhodnutí v
+  glosar/ROZHODNUTI.md. Obrist/Oberster = plukovník (velitel celého vojska = vrchní velitel), Feldoberster =
+  polní hejtman, Oberster Feldhauptmann = nejvyšší polní hejtman, Fähnlein = praporec (u jízdy korouhev),
+  Kriegsleute = válečníci, Item = „Dále“ (bez dvojtečky), Hacken schützen = střelci z hákovnic.

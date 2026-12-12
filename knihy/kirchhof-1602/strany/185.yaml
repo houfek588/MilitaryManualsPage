@@ -1,0 +1,43 @@
+id: '185'
+list: '185'
+strana: recto
+sken: 197
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ein Bein / dem dort ein Arm entzwey. Da ligt einer vnd schreyet vmb Hülffe / der ander ist todt / der dritte wolte gern / vnnd kan doch nicht ersterben: Halb Köpff / blutige Nasen / blaw Augen / hält man für nichts / sondern ein Schertz vnd Kinderspiel.
+  cs: |-
+    zlomí noha, tamhle druhému ruka. Tu leží jeden a volá o pomoc, druhý je mrtev, třetí by rád umřel, a přece nemůže skonat. Rozťaté hlavy, krvavé nosy a monokly se nepočítají za nic, jen za žert a dětskou hru.
+- typ: odstavec
+  de: |-
+    Befürcht man sich vergebener Arbeyt / vnd nichts dann Verlust guter theuwerer Leute / wirdt das Regiment wider abgefordert / vnd gibt als dann erst im Abzug gute Kappen / vnnd die meinsten Kegel.
+  cs: |-
+    Hrozí-li, že práce bude marná a nepřinese nic než ztrátu dobrých, drahých lidí, pluk {Regiment} se zase odvolá; a teprve při odchodu pak [pluk] schytá pořádné rány a padne nejvíc kuželek.[^1]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    XCVII. Die Feinde am Sturm hinder sich zu treiben: Vnd Gefahr zu vermeiden.
+  cs: XCVII. Jak při útoku zahnat nepřítele nazpět a vyhnout se nebezpečí
+- typ: odstavec
+  de: |-
+    JCh hab es nicht von hören sagen: daß den Knechten am Sturm / ein Losung oder Zeichen in der Schantz / mit einer Trommeten geben wardt / wann sie die Wehr auffs höchst erstiegen / sonderlich weils abgeschossen Erden war / vnd die drinnen häuffig / sie zurück zu stechen vnd schiessen / herzu lieffen / sie die hie aussen / sage ich / plötzlich wider hinder sich fielen vnd wiechen: Gieng das grob Geschütz in gewisser Anzahl / auß der Schantz vber sie hin in die Lücken vnd Feinde: Als dann wischten diese hie aussen im huy wider hinan / funden wenig in der Lücken / die jhnen widerstunden. Wann sich dann die Feinde wider häuffig herzu thäten / gieng es wider zu / mit dem Zeichen vnd Schiessen auß der Schantz / wie vorhin. Vnnd wardt die Festung der Gestalt zuletzt erobert.
+  cs: |-
+    Nemám to z doslechu, že knechtům {Knechten} při útoku {Sturm} dávali v šanci {Schantz} trubkou {Trommeten} heslo {Losung} neboli znamení: když vystoupili na hradby co nejvýš – zvlášť když to byla sestřelená hliněná hradba[^2] – a ti uvnitř se hojně sbíhali, aby je odbodali a odstříleli zpět, tu oni venku, pravím, [na to znamení] náhle zase couvli nazpět a ustoupili. Tu vypálil určitý počet těžkých děl {grob Geschütz} ze šance přes ně do průlomu a do nepřátel. Hned nato vyrazili ti venku v mžiku znovu nahoru a našli v průlomu jen málo těch, kdo by jim kladli odpor. Když se pak nepřátelé zase hojně sešli, šlo to opět jako předtím, se znamením a se střelbou ze šance. A tímto způsobem byla pevnost {Festung} nakonec dobyta.
+- typ: odstavec
+  de: |-
+    Zu vermeyden etlicher massen der Gefahr / so auch mehr der verborgenen / vnd vmb sich schlahenden Feuwers halber zu befürchten / thun jhm die Knecht also: Wann sie sehen einen Platz oder Lücken / da hineyn der Sturm fürgenommen / ledig vnd ohne Besatzung / ist gewiß der Mauß daselbst gestellet. Sollen
+  cs: |-
+    Aby se do jisté míry vyhnuli nebezpečí, jehož se je třeba bát spíše kvůli skrytému a kolem sebe šlehajícímu ohni,[^3] dělají to knechti takto: Vidí-li, že místo nebo průlom, kam se má útočit, je prázdný a bez posádky {Besatzung}, je tam jistě nastražena past na myš. Mají
+poznamky:
+- n: 1
+  text: |-
+    gute Kappen / vnnd die meinsten Kegel – nejasné rčení, patrně z kuželek: „Kappen“ zřejmě údery, rány (srov. „eine Kappe geben“); „die meisten Kegel“ = nejvíc sražených kuželek, tj. nejvíc padlých. Smysl: největší ztráty utrpí pluk až při ústupu.
+- n: 2
+  text: |-
+    weils abgeschossen Erden war – zlom (průlom) byl v sestřelené hliněné hradbě (valu), na niž se snáze vystupuje i z níž se snáze sjíždí.
+- n: 3
+  text: |-
+    Skrytý oheň – podkopy a nastražené prachové nálože (miny) pod průlomem, které obránci zapálí, když se útočníci nahrnou dovnitř.

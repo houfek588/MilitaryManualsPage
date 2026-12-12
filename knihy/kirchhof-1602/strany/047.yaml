@@ -1,0 +1,49 @@
+id: '047'
+list: '47'
+strana: recto
+sken: 59
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    dieselbigen glüendt machen / sie mit Pfannen vnnd Schauffeln auff die Feinde zu werffen. Item / wie oben gemeldet / heyß Oel vnd Wasser auff der Wehr bereyten. Kübel / Kessel vnd Topffen voll Menschenkath bringen / hinauß zu werffen vnnd stossen. Also Töpffen mit Kalck / machen viel stäubens / vnnd verblenden das Angesicht.
+  cs: |-
+    rozpalují do žhava, aby je pánvemi a lopatami házeli na nepřítele. Dále, jak bylo řečeno výše, je třeba připravit na hradbách horký olej a vodu, přinést putny, kotle a hrnce plné lidských výkalů a házet a shazovat je dolů. Stejně tak hrnce s vápnem: ty nadělají mnoho prachu a oslepují zrak.
+- typ: odstavec
+  de: |-
+    Auß denen Festungen / die starck besetzt / vnd deß Volcks entrahten können / mag man zu einer Nohtpforten heimlich hinauß lassen / einen Hauffen / die am Sturm / hinden anzufallen: Oder im Läger Lermen zu machen: ob sie vom Sturm vielleicht abliessen / vnd denen in der Festung / der gestalt / sich wider von der Mütigkeit zu erquicken vnd erholen / Zeit vergönnet würde.
+  cs: |-
+    Z pevností {Festungen}, které jsou silně obsazené a mohou lid postrádat, lze tajně vypustit výpadní brankou {Nohtpforten} houf mužů, aby útočníky {Sturm} napadli zezadu anebo způsobili poplach {Lermen} v ležení {Läger}: zda by snad od útoku neupustili a těm v pevnosti by se tak dopřálo času, aby se zase občerstvili a zotavili z únavy.
+- typ: odstavec
+  de: |-
+    Schwerlich kan aber diß zugehen / sintemal von allen Seyten hinauff gesehen / vnd solchen / da sie schon hervor wider zu kehren / selten Raum vergönnet wirdt.
+  cs: |-
+    To se však podaří jen stěží, neboť se ze všech stran hledí vzhůru [na hradby], a takovým [mužům] se, i když už vyrazí ven, jen zřídka dopřeje místa, aby se zase vrátili.
+- typ: odstavec
+  de: |-
+    Welche sich aber / wann der Feindt zum Stürmen daher zeucht / zu ergeben in willens / stecken einen Hut / oder sonst was / an einer Stangen vber die Wehr herauß.
+  cs: |-
+    Kdo se však hodlá vzdát, když nepřítel táhne k útoku, vystrčí přes hradbu na tyči klobouk nebo něco jiného.
+- typ: nadpis
+  uroven: 2
+  de: LVI. Der Belägerten Erledigung nicht einerley.
+  cs: LVI. Obležení nekončí vždy stejně
+- typ: odstavec
+  de: |-
+    DReyerley Weise werden die Belägerten erlediget. Erstlich: daß sie die Festung durch Auffgebung / dem Feindt vberlassen. Welche Auffgebung geschicht abermal auff dreyerley Weise. Erstlich auff Gnad / so sie das Stattvolck / bey allem jhrem vorigen Wesen vnd Freyheiten / Gütern / Hauß vnd Hof: oder sonst die andern mit aller Haab vnd Gut / frey sicher abzuziehen gelassen werden.
+  cs: |-
+    Obležení bývá pro obležené ukončeno[^1] trojím způsobem. Za prvé tak, že pevnost {Festung} vzdáním přenechají nepříteli. A takové vzdání se děje opět trojím způsobem. Za prvé na milost[^2], kdy je městský lid ponechán při všem svém dosavadním stavu a svobodách, statcích, domu a dvoru, anebo kdy se ostatním dovolí svobodně a bezpečně odtáhnout s veškerým jměním a statkem.
+- typ: odstavec
+  de: |-
+    Auff Gnad vnnd Vngnad aber auffgeben / ist / sich in deß Vberwinders Gewalt / wie es derselbig mit jhnen schaffen wil / ergeben: Diese müssen gemeinlich nechst Fristung deß Lebens /
+  cs: |-
+    Vzdát se na milost a nemilost však znamená vydat se do moci vítěze, ať s nimi naloží, jak chce. Ti musejí obvykle, kromě toho, že je jim ponechán život,
+poznamky:
+- n: 1
+  text: |-
+    Erledigung / erledigen – „zproštění, ukončení“ obležení jakýmkoli způsobem (vzdáním, vyproštěním zvenčí, odtažením nepřítele); proto se odlišuje od vyproštění (Entsatzung).
+- n: 2
+  text: |-
+    auff Gnad – vzdání „na milost“, tj. za podmínek, jimiž vítěz poraženým zaručí život, majetek a svobody; protikladem je vzdání „na milost a nemilost“ v následujícím odstavci.

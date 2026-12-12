@@ -1,0 +1,47 @@
+id: '042'
+list: '42'
+strana: verso
+sken: 54
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    In der Lücken deß Sturms wirdt jhnen das Luder auch also gelegt: Ein vber sich schlahendt Feuwerwerck vnd Pulver / wirdt vnder Bretter / Erden vnd Stein verborgen: vnd da sie den Ort erstiegen / am wenigsten sich der Schlappen versehen / durch ein heymlich lauffendt Feuwer angesteckt / vnd die darauff betretten / gen Himmel gesendet.
+  cs: |-
+    V útočném průlomu se jim také nastraží návnada[^1] takto: pod prkna, zeminu a kamení se ukryje ohňostroj, který šlehá vzhůru, a prach {Pulver}. A když místo vylezou a takovou ránu čekají nejméně, zapálí se tajně vedeným ohněm[^2] a ti, kdo na něj vstoupili, jsou posláni do nebe.
+- typ: nadpis
+  uroven: 2
+  de: 'L. Stein auff die Wehr tragen: vnd Streychwehren zu versehen.'
+  cs: L. Nosit kamení na hradby a opatřit boční obrany {Streychwehren}
+- typ: odstavec
+  de: |-
+    AN keinem Ort allein in der Festung / oder nur etlichen / sondern rings vmbher / doch am meinsten / da die Mauer oder Wall zum Sturm geöffnet / sollen bey zeiten grosse Hauffen Stein / vnd auff der Brustwehr allenthalben gelegt werden: sich der anlauffenden Feinde / darmit / wie ein vngestümmer Hagel / auffzuhalten.
+  cs: |-
+    Nejen na jednom místě v pevnosti {Festung} nebo jen na některých, nýbrž všude kolem, nejvíc však tam, kde je hradba nebo val {Wall} otevřen k útoku {Sturm}, mají být včas složeny velké hromady kamení, a to všude i na předprsni {Brustwehr}, aby se jím jako prudkým krupobitím zadrželi útočící nepřátelé.
+- typ: odstavec
+  de: |-
+    Da der Stein im Sturm mangeln wöllen / müssen Weibsvolck / Jungen / vnd jederman Vnwehrhafftigs / das nechst Pflaster in der Festung darbey auffhacken / vnnd die Stein an das nohtwendigst Ort vnsäumlich tragen.
+  cs: |-
+    Kdyby se při útoku začalo nedostávat kamení, musí ženy, chlapci a všichni, kdo nejsou schopni boje, rozsekat nejbližší dlažbu v pevnosti a kameny neprodleně nosit tam, kde jsou nejvíc potřeba.
+- typ: odstavec
+  de: |-
+    Kurtze Feuwerhacken / Englische Beyl / Hellnbarten / Fedderspieß vnd andere kurtze Wehren / sampt Misthacken / deß Feinds angeschlagene Leytern von sich zu rück zu stossen / mit Leuten vnd allem. Auch kurtze Leytern / darmit die langen angelehneten deß Feindts Leytern / die längst an den Mauren / hinweg zu dringen / da allweg drey / vier / fünff oder mehr Mann an eine der kurtzen Leytern tretten / soll nicht vnderlassen werden. Mögen daselbst die Hackenschützen vnnd Sturmbüchsen / mit Hagelschrot / Ketten vnd Stück von Eysenschienen / jedes besondern / oder miteinander in ein Feygenkorb / Sack / darnach ins Stück geladen / vnnd hinauß geworffen / jhr Wehr auch nach dem sichersten vorbringen / vnd dem Feindt sein Eynsteigen verhindern.
+  cs: |-
+    Krátké požární háky[^3], anglické sekery, halapartny {Hellnbarten}, federšpísy {Fedderspieß} a jiné krátké zbraně {kurtze Wehren} spolu s hnojnými háky [mají být po ruce], aby se nepřátelské přistavené žebříky odstrčily zpět i s lidmi a se vším. Ani krátké žebříky se nemají opomenout, jimiž se dají odtlačit dlouhé nepřátelské žebříky opřené podél hradeb, když se vždy tři, čtyři, pět nebo více mužů postaví na jeden z krátkých žebříků. Tam mohou také střelci z hákovnic {Hackenschützen} a útočné pušky[^4] co nejbezpečněji uplatnit své zbraně a zabránit nepříteli ve vniknutí: hagl[^5], řetězy a kusy železných pásů se – každé zvlášť nebo dohromady v košíku na fíky či v pytli – nabijí do hlavně a vystřelí ven.
+poznamky:
+- n: 1
+  text: |-
+    „das Luder legen“ – nastražit vnadidlo (lovecký výraz Luder = návnada).
+- n: 2
+  text: |-
+    „heymlich lauffendt Feuwer“ – skrytě vedený zápalný oheň, tj. stopina vedená ke skryté náloži.
+- n: 3
+  text: |-
+    „Feuwerhacken“ – požární háky na dlouhých násadách, jimiž se při požárech strhávaly hořící trámy; zde kratší, použité k odstrkování žebříků. Další zbraně viz [[029|str. 29]].
+- n: 4
+  text: |-
+    „Sturmbüchsen“ – útočné (obranné) pušky, těžší ruční palné zbraně nebo lehká děla k obraně hradeb.
+- n: 5
+  text: |-
+    „Hagelschrot“ – hagl, broky a sekané olovo; nabíjelo se volně nebo v pytlíku či košíku („Feygenkorb“ – košík na fíky) jako kartáč.

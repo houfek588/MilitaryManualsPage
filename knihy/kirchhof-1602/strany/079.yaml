@@ -1,0 +1,48 @@
+id: 079
+list: '79'
+strana: recto
+sken: 91
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Empter vnder sich selbst / welcher Häuptmann / etc. Profoß / der auch ein Regiment am Gürtel trägt / vnnd anders zu jhrer Gewohnheit. Item / welcher Windtmüller / das ist / Narr seyn müsse. Straffen auch den Spielmann / welcher die Rast / wann es an jhm ist auff dem Zug / oder wo / oder wann jhm auffzuwarten gebüret / versäumet. Gering ist nicht dran gelegen / daß man gute geübte Spielleut / der Oberst zuvor an ein Spiel fürbündig gut / vnd zum wenigsten jeder Häuptmann zwey / zu vorderst Trommenschläger / die stäts etlich Fell im Vorrhat haben. Den Kriegsleuten zur Wacht vnnd andern vmbzuschlagen / Lerman schlagen / etc. welches nit wol / weil mans so gewohnet ist / sonst geschehen köndte / daß das Kriegsvolck in eyl wach würde. Dannenher auch ein Trommenschläger jmmer bey der Handt vnnd Fähnlein / auch nit ein Augenblick ohne Vorwissen vnd Vrlaub insonderheit vorm Feindt / deß Lägers sich vereussern solle.
+  cs: |-
+    úřady {Empter} mezi sebou: kdo má být hejtmanem {Häuptmann} atd., profousem {Profoß}, který také nosí u pasu „regiment“,[^1] a jiné podle jejich zvyku. Dále kdo má být „větrným mlynářem“, to jest bláznem.[^2] Trestají také hudebníka, který zanedbá svůj úsek,[^3] když je na pochodu na řadě, nebo kde či kdy mu náleží přisluhovat. Nezáleží na tom málo, aby se měli dobří, zběhlí hudebníci – plukovník {Oberst} předně nějakou hudbu {Spiel} obzvlášť dobrou a každý hejtman alespoň dva [hudebníky], především bubeníky {Trommenschläger}, kteří mají vždy v zásobě několik kůží. [Ti mají] válečníkům {Kriegsleuten} vytloukat k stráži {Wacht} a k jiným věcem, bít na poplach {Lerman} atd.; jinak by se totiž – protože jsou na to tak zvyklí – sotva podařilo válečný lid {Kriegsvolck} ve spěchu zburcovat. Proto také má být bubeník vždy po ruce a u praporce {Fähnlein} a nemá se ani na okamžik bez vědomí a dovolení vzdálit z ležení {Lägers}, zvláště tváří v tvář nepříteli.
+- typ: odstavec
+  de: |-
+    Auff den Obersten wartender Trommenschläger / soll von noht wegen eine gute helle verständige Stimm haben / dann sein fürnemlich Ampt ist / vmbschlagen zum Gehör Göttlichs Worts / Malefitz zu halten / Mustern / auffseyn: Ob jemandt was verlohren hette / etc. So zieren auch noch das Feldt gute Spieleute / ob sie schon das Hertz nicht machen (sonst bliebe der Haß auch beym Trommenschläger) so erregen sie doch den Kriegerischen Muht / der in einem Mannhafftigen Hertzen steckt vnd ist / sich mercken zu lassen.
+  cs: |-
+    Bubeník, který přisluhuje plukovníkovi {Obersten}, musí mít dobrý, jasný a srozumitelný hlas, neboť jeho hlavním úřadem {Ampt} je vytloukat k slyšení Božího slova, k hrdelnímu soudu {Malefitz},[^4] k přehlídce {Mustern}, k nástupu na pochod, [vyhlašovat], zda někdo něco neztratil atd. Dobří hudebníci také zdobí pole; a i když srdce nedělají (jinak by i zajíc zůstal stát u bubeníka[^5]), přece podněcují válečnou odvahu, která tkví a přebývá v mužném srdci, aby se projevila.
+- typ: nadpis
+  uroven: 2
+  de: XXII. Rotten machen.
+  cs: XXII. Rozdělování do rot
+- typ: odstavec
+  de: |-
+    VIelmal begibt sichs / daß zu einem Anschlag nicht gantze Fähnlein / sondern auß jederm etliche Zahlknechte / sollen genommen werden: Auch Schaar / Schilt oder andere Wachten zu versehen. Item / so den Knechten etwas anzuzeigen vnnd
+  cs: |-
+    Mnohokrát se stává, že se k nějakému podniku[^6] nemají vzít celé praporce, nýbrž z každého jen několik placených knechtů;[^7] rovněž [je třeba] obstarat obchůzky, hlídky {Schilt} nebo jiné stráže. Dále, má-li se knechtům {Knechten} něco oznámit a
+poznamky:
+- n: 1
+  text: |-
+    Regiment – profousova malovaná hůl, odznak jeho moci (viz [[056|str. 56]]); profous hudebníků, zvolený z jejich řad, nosil svůj „regiment“ za pasem.
+- n: 2
+  text: |-
+    Windtmüller – „větrný mlynář“, přezdívka pro šaška či blázna mezi hudebníky.
+- n: 3
+  text: |-
+    Rast – zde úsek pochodu (vzdálenost mezi dvěma odpočinky), během něhož má určitý hudebník hrát; hudebníci se na pochodu střídali.
+- n: 4
+  text: |-
+    Malefitz halten – zasedání hrdelního soudu (Malefizrecht), k němuž se svolávalo bubnem.
+- n: 5
+  text: |-
+    Haß – zajíc (Hase), symbol zbabělce: kdyby hudba dodávala srdce, nezutekl by ani zajíc.
+- n: 6
+  text: Anschlag – válečný podnik, výpad, přepad.
+- n: 7
+  text: |-
+    Zahlknechte – knechti zapsaní a placení v praporci (na rozdíl od vojáků mimo platový rejstřík).

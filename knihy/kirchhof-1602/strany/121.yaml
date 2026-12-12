@@ -1,0 +1,45 @@
+id: '121'
+list: '121'
+strana: recto
+sken: 133
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    liffern: Darumb er auch sampt einem geschwornen Schreiber / ein Register drüber gehalten. Jetzundt verstehe ich (eine schöne Gewonheit) wie die jenigen / so es andern wehren solten / auch gegen männiglich / vnnd deß Herrn Vnderthanen / dem sie gelobt vnd geschwohren / durch Practicken das jhre abtrutzen / etc. Ja / schier ein jeglicher / ohn Vnderscheidt solcher Brandtschatzung sich annimpt / etc.
+  cs: |-
+    odvést; proto o tom také spolu s přísežným písařem vedl rejstřík. Nyní však slyším (pěkný zvyk), jak ti, kdo by to měli jiným bránit, i na komkoli a na poddaných pána, jemuž slíbili a přísahali, vymáhají pletichami jejich majetek atd. Ba skoro každý se bez rozdílu takového výpalného {Brandtschatzung} chápe atd.
+- typ: odstavec
+  de: |-
+    Saulueguarde ist deß Feldt oder Bezahlherrn Wapen / wo dieselbige vmb ein grosse vnd benandte Summa Geldt gekaufft vnd angeschlagen / ist dasselbige Ort Brennens oder Vnfalls sicher / vor männiglichem dieses Hauffens gefreyet.
+  cs: |-
+    Ochranný list {Saulueguarde} je erb válečného pána nebo pána, který platí žold; kde se koupí za velkou a stanovenou sumu peněz a přibije, je to místo jisto před vypálením nebo jinou pohromou a osvobozeno před kýmkoli z tohoto vojska.
+- typ: odstavec
+  de: |-
+    Es lassen sich auch wol etliche Gesellen gelüsten / denen es nicht befohlen / geben sich bey weytgelegenen Flecken oder Dörffern für Brandtmeister auß / was sie dann erschnappen / gibt jnen eine gute Widerzehrung: Etliche beissen sich auch / wanns von jhnen außkompt / mit den Achseln durch ein hänffen Fenster.
+  cs: |-
+    Zachce se také leckterým chlapíkům, kterým to nebylo uloženo, aby se u daleko položených městeček {Flecken} nebo vesnic vydávali za výpalné mistry {Brandtmeister}; co pak uchvátí, to jim poslouží za dobrou útratu na cestu. Někteří se ale také, když to o nich vyjde najevo, prokousávají rameny skrze konopné okno.[^1]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    XLVII. Von Läger schlagen / vnd zu haben / erstlich in Stätten vnd Dörffern.
+  cs: XLVII. O rozbíjení a držení ležení, nejprve ve městech a vesnicích.
+- typ: odstavec
+  de: |-
+    LAng fragens bedarff es nicht / wer dem Hauffen nach wil / wo das Läger seyn werde: Dann hie die vielen Fußpfädlein / welche die Landtsknecht / die vielfältige frische vnd tieffen Wagenleysen / dort das Gedrippel / da die Rheygen hingezogen seyndt: Dann allenthalben die außgesträuwete Gänß vnnd Hüner feddern / seyndt seine stättige Wegweiser. Solches Weydwercks seyndt nicht allein die Landtsknecht / sondern auch diß vnd anders vnzehliches vielmehr / die Wagenknecht geflissen / vor denen schier nichts bleibt vnbesucht / vnzerrissen vnd vnverwüstet. Daß recht mag gesagt werden: Wer ein Landt verderben wölle / soll einen Bawren vbern andern führen.
+  cs: |-
+    Kdo chce jít za vojskem, nemusí se dlouho vyptávat, kde bude ležení {Läger}. Neboť tu mnoho stezek, které [vyšlapali] lancknechti {Landtsknecht}, tu četné čerstvé a hluboké vyjeté koleje od vozů, tam ušlapaná půda, kudy táhly zástupy,[^2] a všude rozházené husí a slepičí peří – to jsou jeho stálí ukazatelé cesty. Takovému lovu se oddávají nejen lancknechti, ale v tomto i v nesčíslném jiném ještě mnohem víc vozatajové,[^3] před nimiž skoro nic nezůstane neprohledáno, neroztrháno a nezpustošeno. Takže se právem může říci: kdo chce zemi zkazit, ať vede jednoho sedláka přes druhého.[^4]
+poznamky:
+- n: 1
+  text: 'Ironický opis oběšení: „konopné okno“ = smyčka z konopného provazu.'
+- n: 2
+  text: |-
+    „Gedrippel“ – ušlapání, stopy po mnoha nohou (Getrippel); „Rheygen“ – zřejmě „Reyhen“, zástupy, řady pochodujících. Čtení „Rheygen“ ve skenu jisté, význam nejistý.
+- n: 3
+  text: |-
+    Marginálie: „Höchste Landtsverderber.“ (Největší kazisvěti země.) „Wagenknecht“ – pacholci a vozkové u vozů, často najatí sedláci.
+- n: 4
+  text: |-
+    Přísloví: sedlák, který se dostane nad jiné sedláky (zde jako vozka ve vojsku), je k nim nejkrutější.

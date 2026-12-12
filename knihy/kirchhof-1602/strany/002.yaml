@@ -1,0 +1,44 @@
+id: '002'
+list: '2'
+strana: verso
+sken: 14
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Historien voll / beyd Biblischer / also auch in andern Schrifften. So seynd auch jetzundt / leyder / in mehr dann einem Königreich / solcher elendiglicher augenscheinlicher Exempel gnug vorhanden: daß nich Fragens oder Schreibens / was der Krieg seye / von nöhten: sondern es erkläret der Handel sich an jhm selber.
+  cs: |-
+    dějiny, jak biblické, tak i ty v jiných spisech. A bohužel je i nyní ve více než jednom království dost takových žalostných a zjevných příkladů, takže není třeba se ptát ani psát, co je válka, nýbrž ta věc se vysvětluje sama.
+- typ: nadpis
+  uroven: 2
+  de: II. Vrsach deß Kriegs.
+  cs: II. Příčina války
+- typ: odstavec
+  de: |-
+    ZVm andern ist doch einmal gewiß / daß Gott solch Vbel / den Krieg / zur Prob den Seinen / vnd den Gottlosen Vngehorsamen für ein Straff zusendet / vnd vber sie kommen läst. Wie / damit ich für viel vnzehliche Orter der Schrifft nur etliche wenige anzeige / Exod. 26. Deut. 28. Hesek. 33. zusehen. Zuweilen erweckt auch auß Verhängnuß Gottes / vnnd Gerechten seinen Vrsachen / Krieg vnd Verderbnuß / der Sathan / ein Feindt menschliches Geschlechts / so wol bey vnnd vber die Bösen / als Gottselige Menschen. Solches bezeuge ich mit 2. Paral. 18. vnd Hiob. 1.
+  cs: |-
+    Za druhé je přece jednou jisté, že Bůh tuto pohromu, válku, sesílá a nechává přijít na své věrné ke zkoušce a na bezbožné a neposlušné za trest. To lze vidět – abych z velmi mnoha nesčetných míst Písma uvedl jen několik málo – v Exod. 26, Deut. 28 a Ezech. 33.[^1] Někdy také z Božího dopuštění a z jeho spravedlivých důvodů probouzí válku a zkázu satan, nepřítel lidského pokolení, a to jak u zlých a nad zlými, tak u zbožných lidí. To dokládám 2. Paral. 18 a Jób 1.[^2]
+- typ: nadpis
+  uroven: 2
+  de: III. Ob ein Christ kriegen mög oder nicht.
+  cs: III. Zda křesťan smí válčit, či nikoli
+- typ: odstavec
+  de: |-
+    OB aber ein Christ möge mit gutem Gewissen Krieg führen / oder sich zum Krieg / vnnd wie fern / gebrauchen lassen / oder in Kriegen die richtige Mittelstrassen gehen / ist nicht allhie / wie ich mich dann solches außführlich gnugsam darzuthun / zu schwach befinde / mein Vorhaben gewesen / sondern wer hierüber Christliches Berichts begierig / den weise ich zu dem Extract auß dem Büchlein / so D. Martinus Lutherus / seliger Gedächtnuß / vnderm Titul: Ob auch Kriegsleut in einem seligen Standt seyn können / Anno 27. außgehen lassen. Item / was vom Standt der Kriegleut D. Andreas Musculus
+  cs: |-
+    Zda však křesťan smí s dobrým svědomím vést válku nebo se dát k válce použít, a nakolik, anebo jak má ve válkách jít správnou prostřední cestou, to zde nebylo mým záměrem, neboť se cítím příliš slabý, abych to vyložil dostatečně obšírně. Kdo však touží po křesťanském poučení o této věci, toho odkazuji na výtah z knížky, kterou dr. Martin Luther blahé paměti vydal roku [15]27 pod názvem „Zda i válečníci {Kriegsleut} mohou být ve stavu spásy“[^3]. Dále na to, co o stavu válečníků dr. Andreas Musculus[^4]
+poznamky:
+- n: 1
+  text: |-
+    Tak v tisku. Exod. 26 (stavba svatostánku) k věci nepatří; míněno patrně Lev. 26 (tresty za neposlušnost, mj. meč a nepřítel), tisková či autorova chyba. Deut. 28 – kletby za neposlušnost; Ezech. (Hesek.) 33 – strážný a přicházející meč.
+- n: 2
+  text: |-
+    2. Paral. 18 = 2. kniha Paralipomenon (Letopisů) 18 – lživý duch, který na Boží dopuštění svede krále Achaba do války; Jób 1 – satan smí na Boží dopuštění zkoušet Jóba. Číslice „2.“ je ve skenu rozmazaná.
+- n: 3
+  text: |-
+    Lutherův spis „Ob Kriegsleute auch in seligem Stande sein können“ vyšel koncem roku 1526 (s letopočtem 1526/1527); Kirchhof uvádí rok [15]27.
+- n: 4
+  text: |-
+    Andreas Musculus (1514–1581), luterský teolog a generální superintendent v Braniborsku, profesor ve Frankfurtu nad Odrou, autor řady populárních mravoučných spisů.

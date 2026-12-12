@@ -1,0 +1,52 @@
+id: '206'
+list: '206'
+strana: verso
+sken: 218
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    gethan / einen der seinen mit dem frembden Gesandten ab / der jenen Herrn vnd Fürsten in der Person / schwehren sehe vnd höre: Dieser auch an statt seines Herrn den Eydtschwur leyste. Hiervon meldet sonderlich der von Commines.
+  cs: |-
+    složil, vypraví s cizím vyslancem jednoho ze svých lidí, aby viděl a slyšel onoho pána a knížete osobně přísahat; a ten pak rovněž složí přísahu místo svého pána. O tom zvláště vypráví pan de Commines.[^1]
+- typ: odstavec
+  de: |-
+    Solcher Friedt wirdt mit vnsäglicher Frewd vnd Frolocken männiglichs / sonderlich aber deß gemeinen Volcks / offentlich außgeruffen / gebotten vnd angeschlagen.
+  cs: |-
+    Takový mír se pak za nevýslovné radosti a jásotu všech, zvláště však obecného lidu, veřejně vyhlásí, nařídí a vyvěsí.
+- typ: nadpis
+  uroven: 2
+  de: CXI. Erinnerung.
+  cs: CXI. Připomenutí
+- typ: odstavec
+  de: |-
+    GEschicht aber vielmal mehr vnd ehe / danns gut ist / daß sie kaum die Händt auß den Haren gelassen / röpset jhnen der Krieg widerumb auff / daß sie denselbigen vnverdauwet erneuwern / vnd ein vertrochen Feuwer mehr vnd fester dann vor anblasen. Nemlich / machen etliche nur allein betrüglich Frieden / vnd lassen jhr Volck darumb lauffen / darmit jhr Gegentheil auch so thue: Wann das geschehen / vnd sie die Stärcksten ohn das / jr Gegentheil aber so bald nicht wider auff die Bein zu stehen kommen kan / verschlagen sie jhre Rencken / bringen heymlich ein Röttlein zusammen / vnd versuchen jhn ein Pancket zuzurüsten. Wer nicht wil weise werden / vnd gnugsame Geissel nemmen / biß er sihet / wo es hinauß wil / mags lassen. Es heist: Fœlix quem faciunt aliena pericula cautum.
+  cs: |-
+    Často se však stává, častěji a dřív, než je dobré, že sotva si [strany] pustily ruce z vlasů, válka se jim znovu ozve jako říhnutí, takže ji ještě nestrávenou obnoví a skrytý oheň[^2] rozdmýchají víc a silněji než předtím. Někteří totiž uzavírají mír jen lstivě a nechají proto svůj válečný lid {Volck} rozejít, aby jejich protivník učinil totéž. Když se to stane a oni jsou beztak silnější, kdežto protivník se tak brzy nemůže znovu postavit na nohy, spřádají své pikle, tajně sesbírají malou rotu a snaží se mu připravit „hostinu“.[^3] Kdo nechce zmoudřet a vzít si dost rukojmí, dokud neuvidí, kam to směřuje, ať si to přičte sám.[^4] Říká se: Šťasten, koho cizí nebezpečí učiní opatrným.[^5]
+- typ: nadpis
+  uroven: 2
+  de: CXII. Vrlaub geben vnd abdancken / etc.
+  cs: CXII. Propuštění a rozpuštění vojska atd.
+- typ: odstavec
+  de: |-
+    FVglicher vnnd bequemer kan das Abdancken / ( doch wie es jeder Zeit der Zahlherr für gut ansihet ) nicht geschehen / dann daß erst der Hauffe werde
+  cs: |-
+    Vhodněji a pohodlněji se rozpuštění (ovšem vždy tak, jak to plátce žoldu {Zahlherr} uzná za dobré) nemůže provést, než že se vojsko nejprve
+poznamky:
+- n: 1
+  text: |-
+    Philippe de Commynes (asi 1447–1511), francouzský diplomat a dějepisec, autor Pamětí o Ludvíku XI. a Karlu VIII., kde popisuje přísahy při mírových smlouvách (např. Péronne 1468, Picquigny 1475).
+- n: 2
+  text: |-
+    V tisku zřetelně „vertrochen“, snad tisková chyba za „verkrochen“ (skrytý, doutnající pod popelem).
+- n: 3
+  text: |-
+    ein Pancket zurüsten – ironicky „připravit hostinu“, tj. připravit nepříteli zlé překvapení (přepadení).
+- n: 4
+  text: |-
+    mags lassen – doslova „ať to nechá být“; smysl: kdo se nepoučí a nepojistí, ať nese následky sám.
+- n: 5
+  text: |-
+    Latinské přísloví „Felix quem faciunt aliena pericula cautum“ (středověká sentence, srov. Tibullus a Publilius Syrus).

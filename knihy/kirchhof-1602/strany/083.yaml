@@ -1,0 +1,75 @@
+id: 083
+list: '83'
+strana: recto
+sken: 95
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    bey guter Bezahlung / ist zehenmal mehr vnd grösser. Dann gute Bezahlung / sagt man / macht vnd behält gute Freundtschafft. Möcht einer sagen: wie kan sichs allweg so schicken? Mancher gebe gern / da ers hette. Hierauff antworte ich: Da mag ein Herr / der kriegen wil / für sorgen.
+  cs: |-
+    při dobré výplatě jsou desetkrát větší a vyšší. Neboť dobrá výplata, jak se říká, dělá a udržuje dobré přátelství. Někdo by mohl říci: Jak se to může vždycky tak zařídit? Leckdo by rád dal, kdyby měl. Na to odpovídám: O to ať se postará pán, který chce válčit.
+- typ: odstavec
+  de: |-
+    Beschehener erster vnd ander Musterung / da ein geschickter Schreiber (der einem Häuptmann zu vielen Dingen sehr nöhtig / vnnd in Ehren zu halten ist) fleissig vberlegt / erstlich das vorter Blat / darnach wie viel vnder seines Häuptmanns Fähnlein Personen in der Musterung gut gemacht / hat er so viel Söldt / vnnd die mit 4. multiplicirt / was darauß kömpt / so viel Gülden weyter darzu gelegt / eines jeden Doppelsöldners Vberbesoldung / der Schützen Hackengülden vnd anders / hat er / was diese Posten in Summa Gülden Reinisch ertragen: Wann er dasselbig in die groben Müntzsorten / vnnd deren Werth dasmal ganghafftig / verwechselt / nach einander in ein Täffelein / wie viel es an Krohnen / Ducaten / Gülden in Goldt / Thalern / etc. stellet: darff er vor oder bey dem Pfennigmeister / da man mit mehr Leuten / dann mit jm zu thun: vnd jhm die Eyl möcht Schaden bringen / es nicht lang vberlegen vnd außrechnen.
+  cs: |-
+    Po vykonané první a druhé přehlídce {Musterung}, když zručný písař {Schreiber} (který je hejtmanovi {Häuptmann} k mnoha věcem velmi potřebný a má být ve vážnosti) pilně probere nejprve přední list[^1] a potom [zjistí], kolik osob bylo v praporci {Fähnlein} jeho hejtmana při přehlídce uznáno, má tolik žoldů {Söldt}; ty vynásobí čtyřmi, a co vyjde, tolik je zlatých {Gülden}. K tomu dále připočte příplatek k žoldu {Vberbesoldung} každého dvojžoldnéře {Doppelsöldners}, hákovné {Hackengülden} střelců {Schützen} a jiné [položky] – a má, kolik tyto položky v souhrnu vynesou v rýnských zlatých. Když to pak přepočte na hrubé mince podle jejich tehdy platné hodnoty a jednu po druhé zanese do tabulky, kolik to činí v korunách {Krohnen}, dukátech {Ducaten}, zlatých ve zlatě, tolarech {Thalern} atd., nemusí to před pokladníkem {Pfennigmeister} nebo u něho, kde se jedná s více lidmi než jen s ním a kde by mu spěch mohl přivodit škodu, dlouze probírat a propočítávat.[^2]
+- typ: odstavec
+  de: |-
+    Mag auch zur Bezahlung eben das Register / darinnen die Rotten verzeichnet stehen / brauchen.
+  cs: |-
+    K výplatě může použít i právě ten rejstřík {Register}, v němž jsou zapsány roty {Rotten}.
+- typ: odstavec
+  de: |-
+    Vergisset er hierneben seines Lehyregisters / ist der Schade sein am grösten.
+  cs: |-
+    Zapomene-li přitom na svůj rejstřík půjček,[^3] je škoda největší pro něho.
+- typ: odstavec
+  de: |-
+    Edelleut Rott hat kein Zahl / man wolte dann solcher Rotten zwo machen.
+  cs: |-
+    Rota šlechticů nemá [stanovený] počet, ledaže by se chtěly udělat dvě takové roty.
+- typ: odstavec
+  de: |-
+    Anderer Doppelsöldner nur 6. wie obsteht / acht Schützen / vnd zehen einfach Knecht.
+  cs: |-
+    Ostatní [roty mají] dvojžoldnéřů jen šest, jak stojí výše, střelců osm a prostých knechtů {Knecht} deset.
+- typ: odstavec
+  de: Kan also stehen in Latere.
+  cs: 'Na straně[^4] to tedy může stát takto:'
+- typ: tabulka
+  de:
+  - - Thut Personen Soldt
+    - '6.'
+    - 24. flor.
+  - - Vberbesoldung
+    - ''
+    - N. flor.
+  - - Beyde Summen
+    - ''
+    - N. flor.
+  cs:
+  - - Žold osob činí
+    - '6'
+    - 24 zl.
+  - - Příplatek k žoldu
+    - ''
+    - N zl.
+  - - Obě sumy
+    - ''
+    - N zl.
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: Anweisung einem Schreiber sein Register zu schliessen. (Návod pro písaře, jak uzavřít rejstřík.) – „vorter Blat“ je přední (titulní) list přehlídkového rejstříku.
+- n: 2
+  text: |-
+    Výpočet: počet uznaných osob × 4 zlaté (měsíční žold prostého knechta) + příplatky (příplatek k žoldu dvojžoldnéřů, hákovné střelců) = celková suma v rýnských zlatých, kterou písař předem rozpočítá na skutečné mince.
+- n: 3
+  text: |-
+    Lehyregister – zřejmě „Leihregister“, rejstřík záloh a půjček, které hejtman během měsíce poskytl rotám (srov. „Geldt leyhen auff die Rotten“, [[081|str. 81]]); při výplatě se odečítaly.
+- n: 4
+  text: |-
+    in Latere (lat.) – „na straně“, tj. jako vedlejší výpočet na okraji rejstříku. Tabulka je vzor pro rotu šesti dvojžoldnéřů: 6 žoldů × 4 zlaté = 24 zlatých (součet sedí), k tomu jejich příplatek k žoldu (N) a obě sumy dohromady (N) – částky N tisk ponechává nevyplněné.

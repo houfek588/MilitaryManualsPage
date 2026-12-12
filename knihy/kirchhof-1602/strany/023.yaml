@@ -1,0 +1,43 @@
+id: '023'
+list: '23'
+strana: recto
+sken: 35
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Landts / darbey gewesen / vnd gesehen / welche sagten: Hedden wi an den Bömen Föstung genug gehat / wi hedden den Wall nit gebowet: Komet he rede dörr die Böme / de Düvel föhrt öhn drümme nit över den Wall.
+  cs: |-
+    země zažil a viděl; [měšťané] tehdy říkali: „Kdybychom měli ve stromech dost opevnění, nebyli bychom stavěli val {Wall}. Projde-li [nepřítel] už stromy, čert ho proto ještě nepřenese přes val.“[^1]
+- typ: odstavec
+  de: |-
+    Diese Statt hatt alle Thor sonst offen: da hineyn alle Tag für Tag allerley zu Marckt geführet vnnd getragen wardt / wie sonst zu andern Zeiten: Allein ein Thor gegen deß Feindts Läger war verschlossen / nicht auß Furcht vor jhm: Sondern daß nicht etwan jemandts da auß oder eynliesse / dem es nicht befohlen were.
+  cs: |-
+    Toto město mělo jinak všechny brány otevřené a den co den se do něho vozilo a nosilo na trh všechno možné jako kdykoli jindy. Jen jedna brána směrem k nepřátelskému ležení {Läger} byla zavřená – ne ze strachu před ním, nýbrž aby tudy snad někdo, komu to nebylo poručeno, nevycházel nebo někoho nevpouštěl.
+- typ: odstavec
+  de: |-
+    Auff der andern Seyten deß Wassers / darüber der Feindt zu lauffen gebrückt hatte / waren von den vnsern durch die Garten / vnd zwischen den Bäumen Lauffgraben vnnd Vortheil gemacht / darhinder die jenigen / so im Feldt zu thun / vor dem Vberfall der Feinde fliehen / auch Kühe / Schafe / vnd Gänse / so täglich hienauß an die Weydt getrieben worden / sicher seyn möchten. In diesen Lauffschantzen war jmmerdar eine Tagwacht / die vnwehrhafftigen zu entsetzen / verordnet.
+  cs: |-
+    Na druhé straně řeky, přes niž si nepřítel postavil most, aby mohl přebíhat, udělali naši přes zahrady a mezi stromy aproše {Lauffgraben} a výhodná postavení, za nimiž mohli najít bezpečí ti, kdo měli co dělat v poli a prchali před nepřátelským přepadem, i krávy, ovce a husy, které se denně vyháněly ven na pastvu.[^2] V těchto zákopech byla stále ustanovena denní stráž {Tagwacht}, aby bezbranným přispěla na pomoc.
+- typ: nadpis
+  uroven: 2
+  de: XXV. Baw vnd Wehren verbessern.
+  cs: XXV. Opravit stavby a hradby
+- typ: odstavec
+  de: |-
+    JEtzt ist es Zeit / daß an der Festung zu rings herumb mit grosser Fürsorg vnnd allerseyts Betrachtung / kein Fleiß gesparet / vnnd alle Ding nach Raht der Kriegsverständigen / wol besichtiget werden: Damit das Mangel vnnd Bresthafftige / in sonderheit / da man sich deß Feindts am meinsten befahret / ergäntzen / vnd so viel die Eyl zulassen wil / verbessert werden mag.
+  cs: |-
+    Nyní je čas nešetřit na pevnosti {Festung} všude dokola pílí, s velkou péčí a s uvážením ze všech stran, a dobře všechno prohlédnout podle rady znalců válečnictví, aby se nedostatky a vady mohly doplnit a, pokud to spěch dovolí, opravit, zvláště tam, kde se nepřítele nejvíce obáváme.
+- typ: odstavec
+  de: |-
+    Die Gräben voll Wassers zu lassen / soll man nicht in Vergeß stellen. Wo an der Festung etwan Lücken / die nur mit einer
+  cs: |-
+    Nemá se zapomenout nechat příkopy {Gräben} plné vody. Kde jsou na pevnosti nějaké mezery, které jsou chráněny jen
+poznamky:
+- n: 1
+  text: |-
+    Výrok je v tisku dolnoněmecky: „Hedden wi an den Bömen Föstung genug gehat / wi hedden den Wall nit gebowet: Komet he rede dörr die Böme / de Düvel föhrt öhn drümme nit över den Wall.“ Kirchhof město nejmenuje; rok 1550, dolnoněmčina i řeka, přes niž nepřítel stavěl most, ukazují nejspíš na obléhání Magdeburku vojskem Mořice Saského (1550–1551) – jde však jen o domněnku.
+- n: 2
+  text: Na okraji u řádku s „Gänse“ je hvězdička bez marginálního textu.

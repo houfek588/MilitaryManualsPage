@@ -1,0 +1,50 @@
+id: '166'
+list: '166'
+strana: verso
+sken: 178
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    anders vnzehlichs mehr / erligt wo kein Wasser / oder das vnnütz vnd stinckendt ist.
+  cs: |-
+    dalšího nesčetného ustane, kde není voda nebo kde je nepoužitelná a páchne.
+- typ: odstavec
+  de: |-
+    Summa / in einer Festung ist vnder den fürnembsten Stücken / die nohtwendig seyn müssen / Wasser nicht das geringste zu achten: Also auch keine Noht / Bedrangung / Geschütz / etc. treibet eine Festung so hart zur Ergebung / als eben Mangel an Wasser.
+  cs: |-
+    Zkrátka, v pevnosti {Festung} se voda nemá mezi nejpřednějšími věcmi, které nezbytně musejí být, považovat za tu nejmenší; a také žádná nouze, tíseň, děla {Geschütz} atd. nedoženou pevnost tak tvrdě ke vzdání jako právě nedostatek vody.[^1]
+- typ: odstavec
+  de: |-
+    Darumb / da eine Festung oder Hauß dermassen geschaffen / daß die schnelle Ergebung nicht zu hoffen / soll man schauwen / durch Berg vnd Thal herumb forschen / erster Belägerung die Brunnen / so zur Statt oder Festung geleytet / wo müglich / jnen abgestrickt / abgraben / oder sonst entwehret werden / wie sonst auch alle Pässz vnd Zugänge an Proviandt.
+  cs: |-
+    Proto, je-li pevnost nebo hrad uzpůsoben tak, že nelze doufat v rychlé vzdání, má se hledět a pátrat po horách i údolích kolem, aby jim hned na počátku obléhání {Belägerung} byly, je-li to možné, prameny svedené do města nebo pevnosti přerušeny, odkopány nebo jinak odňaty,[^2] tak jako i všechny průsmyky {Pässz} a přístupy, kudy přichází proviant.
+- typ: odstavec
+  de: |-
+    Weren die Wassergraben auff solche Maß verwahret / daß sie nicht abzustechen / geschicht wol / daß hinder der Schar / zu Nacht tieff gnug eyngesenckt / wo es den Außgang haben kan / ein Loch der läng nach gemacht / vnd mit dicken Brettern außgefüttert / Pulver nach Erachtung der Nohtturfft / drunder vnd darzwischen gesetzt / vnd oben wider zugedeckt wirdt: Ist durch eine eyngelegte Lunden anzuzünden / wirfft vnnd stösset es die Schar in Graben / vnd eröffnet dem Wasser einen Außgang / gibt auch sonst Raum / desto besser in Graben zu kommen.
+  cs: |-
+    Jsou-li vodní příkopy {Wassergraben} zajištěny tak, že je nelze vypustit prokopáním,[^3] stává se, že se v noci za okrajem příkopu[^4] – tam, kudy může [voda] odtéct – vyhloubí dost hluboko podélná jáma, vyloží se tlustými prkny, pod ně a mezi ně se podle uvážení potřeby uloží střelný prach {Pulver} a shora se jáma zase zakryje. Zapálí se vloženým doutnákem {Lunden}; prach vyhodí a vrazí břeh do příkopu {Graben}, otevře vodě odtok a také jinak uvolní místo, aby se lépe dalo dostat do příkopu.
+- typ: odstavec
+  de: |-
+    Da jhnen auch fliessendt Wasser / die etwas groß / oder Bäche abzugraben weren / soll nicht vnder wegen bleiben. Wolte aber die Weyte oder sonst etwas anders nicht zugeben / einen solchen Graben / dem vorigen Wasserfluß gemeß / zu machen: Soll man doch schauwen / daß man allenthalben / wo sichs nur an dem rechten Wasserfluß leyden wil / vnnd ein wenig das Wasser einen Abzug nemmen kan / kleine Runß oder Gräben / vnd der etwan manchen machen / einen jeden Graben / wo hinauß sichs schicken wil / doch schlimm herab / oder mit dem Fluß / daß das Wasser also von jhm selbst auß dem rechten Fluß dareyn lauffe.
+  cs: |-
+    Dají-li se jim odkopat i tekoucí vody, které jsou poněkud větší, nebo potoky, nemá se to opomenout.[^5] Kdyby však vzdálenost nebo něco jiného nedovolovaly udělat takový příkop odpovídající dosavadnímu toku vody, má se přece hledět, aby se všude, kde to jen u hlavního toku jde a kudy může voda aspoň trochu odtékat, udělaly malé strouhy[^6] nebo příkopy, klidně i mnoho, každý příkop tam, kam se to hodí, avšak šikmo dolů neboli po proudu, aby do nich voda z hlavního toku vtékala sama od sebe.
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: Mangel an Wasser / Vrsach zur Ergebung. (Nedostatek vody – příčina vzdání.)
+- n: 2
+  text: |-
+    Marginálie: Brunnen abgraben. (Odkopat studny.) – „Brunnen, so zur Statt oder Festung geleytet“ jsou prameny, jejichž voda je svedena (vodovodem) do města nebo pevnosti.
+- n: 3
+  text: |-
+    Marginálie: Wassergraben außlassen. (Vypustit vodní příkopy.) – abstechen = prokopat, odvést vodu průkopem.
+- n: 4
+  text: |-
+    Schar – zde zřejmě okraj, vnější břeh (násep) vodního příkopu, který drží vodu; srov. s. 172 a 173 („auff die Schar vnd Stattgraben“, „längst der Schar hin“). Výklad nejistý.
+- n: 5
+  text: 'Marginálie: Fliessende Wasser abzuwenden. (Jak odvrátit tekoucí vody.)'
+- n: 6
+  text: Runß – strouha, výmol (dnes Runse).

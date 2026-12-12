@@ -1,0 +1,50 @@
+id: '213'
+list: '213'
+strana: recto
+sken: 225
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    abgegedanckt / wardt jhnen nur halb Besoldung zum Abzug. Die ander Besoldung gieng aber biß daher desto länger fort / vnnd war schier eines mit dem vorigen / so sie auff Frantzösischem Boden verurlaubt worden.
+  cs: |-
+    byli propuštěni,[^1] dostali na odchodné {Abzug} jen poloviční žold {Besoldung}. Ostatní žold však až do té doby běžel o to déle, takže to vyšlo skoro nastejno, jako kdyby byli propuštěni na francouzské půdě.
+- typ: odstavec
+  de: |-
+    3. Zu viel malen wirdt sonsten den Kriegsleuten zu Rosß vnnd Fuß / mancherley der Bezahlung halber vorgehalten. Etliche Herren zahlen für benendte Monaten mit bahrem Geldt / auch etwan mit Tuch vnd anderm ab. Geben für den Rest Brieffe vnd Versicherung.
+  cs: |-
+    3. Jindy se válečníkům {Kriegsleuten} na koni i pěšky mnohokrát předkládají ohledně placení všelijaké [návrhy]. Někteří páni zaplatí za určené měsíce hotovými penězi, někdy také suknem a jinými věcmi; za zbytek dají listy a úpisy.
+- typ: odstavec
+  de: |-
+    4. Wolten die Knecht hierüber ( dann daß jhrer etliche nicht so baldt zuplatzen / wer kan sie dessen verargen ) bedenckzeit nemmen / Gemein halten / vnnd Rähte außschiessen: Führen die Herren mitler Zeit die Fähnlein von einander / bekommen entweder von etlichen / mit listigen guten Worten / das Mehr vnnd Verwilligung / wirdt à maiori ad minus argumentirt / das ist / die wenigsten müssen auch fort / wie diese: Practica est multiplex, beatus qui intelligit.
+  cs: |-
+    4. Kdyby si knechti {Knecht} o tom chtěli vzít čas na rozmyšlenou (vždyť kdo jim může zazlívat, že někteří nepřikvačí hned), svolat obec {Gemein} a zvolit si rádce {Rähte}, páni mezitím rozvedou praporce {Fähnlein} od sebe a od některých lstivými, vlídnými slovy získají většinu {Mehr} a svolení; pak se argumentuje „à maiori ad minus“,[^2] to jest: i ta menšina musí odejít jako ostatní. Practica est multiplex, beatus qui intelligit.[^3]
+- typ: odstavec
+  de: |-
+    5. Etliche auß denselbigen Fähnlein werden bahr bezahlet / vnd mit diesen die bezahlt seyndt / sampt den Landtsassen vnnd Bauwersvolck / welches dann ohne das hierzu geneygt / neben zugeordentem Feldtgeschütz / treiben sie die andern auß dem Landt: Daß sie Bezahlung vnd Abzug / da sie nicht Auffschlag haben wöllen / biß man zum andernmal vmbschlägt / länger müssen beruhen lassen. Kompt auch wol / daß sie durch jhr Schnarcken / darmit sie den Herrn pochen wöllen / solches selbst verursachen.
+  cs: |-
+    5. Někteří z týchž praporců dostanou zaplaceno v hotovosti, a s těmi, kdo jsou zaplaceni, spolu se zemskými usedlíky a selským lidem, který je k tomu beztak nakloněn, a s přidělenými polními děly {Feldtgeschütz} vyženou ty ostatní ze země, takže musejí s placením a odchodným, nechtějí-li dostat bití,[^4] počkat déle, až se zase podruhé bude bubnovat k verbování. Stává se také, že si to sami způsobí svým vychloubáním, jímž chtějí pánovi vzdorovat.
+- typ: odstavec
+  de: |-
+    6. Dieser obesagten Ding brauchen etliche Herren keine / geben keinem Vrlaub / auch nit viel Geldt: Halten aber jr Kriegsvolck doch dermassen / daß sie nichts mehr dann Vrlaub begehren / versterben / vnd mit der Zeit selbst verlauffen.
+  cs: |-
+    6. Někteří páni nepoužívají nic z toho, co bylo výše řečeno: nikoho nepropouštějí a ani nedávají mnoho peněz, ale zacházejí se svým válečným lidem {Kriegsvolck} tak, že si [vojáci] nepřejí nic jiného než propuštění, vymírají a časem se sami rozutečou.
+- typ: odstavec
+  de: |-
+    Vnd ist kein Wunder / daß solcher Practicken vnnd Grifflein ( es lobets aber keiner dann die / welchen der Seckel nichts desto weniger gespickt worden ist ) je mehr vnd mehr erdacht
+  cs: |-
+    A není divu, že se takové úklady {Practicken} a kousky (chválí je však jen ti, jimž se tím měšec přesto pěkně nadíval) čím dál víc
+poznamky:
+- n: 1
+  text: |-
+    V tisku přes hranici stran zdvojená slabika „abge-|gedanckt“ (str. 212/213), tj. abgedanckt; v přepisu ponecháno podle tisku.
+- n: 2
+  text: |-
+    à maiori ad minus – „od většího k menšímu“, logický úsudek: co platí pro většinu, platí i pro menšinu.
+- n: 3
+  text: 'Latinsky: „Úklady jsou mnohotvárné; blahoslavený, kdo jim rozumí.“'
+- n: 4
+  text: |-
+    Nejisté: „da sie nicht Auffschlag haben wöllen“ – Auffschlag snad ve smyslu „rány, bití“ (nechtějí-li být napadeni), nebo „odklad“; smysl věty: zbylí vojáci musejí čekat na výplatu až do příštího verbování.

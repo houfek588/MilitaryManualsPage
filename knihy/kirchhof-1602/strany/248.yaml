@@ -1,0 +1,51 @@
+id: '248'
+list: '248'
+strana: verso
+sken: 260
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    So wirdt jhnen doch / auff deß Schultheissen Vmbfrag / durch den Beysessz / vom ersten biß auff den andern / vnnd vom andern biß auff den dritten Rechtstag / Auffschub erkennet / vnd zugelassen.
+  cs: |-
+    Přesto se jim na rychtářovo {Schultheissen} hlasování {Vmbfrag} přísedícími {Beysessz}[^1] přizná a povolí odklad z prvního na druhý a z druhého na třetí soudní den {Rechtstag}.
+- typ: odstavec
+  de: |-
+    Dann vielleicht einer mancherley Verhinderung / als der Feindt / Kranckheit oder sonsten halber außbleibt / dannenher er mag versprochen / vnd vnderdeß durch zufällige Mittel / vnnd gnädiges Nachgeben der Oberkeit / jhrer (oder seiner) Sachen mag geholffen werden.
+  cs: |-
+    Neboť snad se někdo nedostaví pro rozličné překážky, jako je nepřítel, nemoc nebo jiné, a proto může být omluven[^2] a mezitím mu (nebo jim) může být v jeho (nebo jejich) věci pomoženo nahodilými prostředky a milostivou shovívavostí vrchnosti {Oberkeit}.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    XXVIII. Wie zum Vrtheil in diesen vnd andern Malefitzhändeln wirdt geschritten.
+  cs: |-
+    XXVIII. Jak se v těchto i jiných hrdelních věcech přistupuje k rozsudku
+- typ: odstavec
+  de: |-
+    NAch gnugsamer Verhörung / eynbrachter Klag vnd Antwort / vermög deß dritten Malefitzrechten / sagt der Schultheiß zu einem der Gerichtsleut.
+  cs: |-
+    Po dostatečném výslechu a po podané žalobě a odpovědi podle třetího hrdelního soudu {Malefitzrechten}[^3] řekne rychtář jednomu z přísedících {Gerichtsleut}:
+- typ: odstavec
+  de: |-
+    Ich frag euch N. auff beschehene Klag vnnd Antwort / der Partheyen / vmb ein endtliche Außweisung vnd Vrtheil.
+  cs: |-
+    „Ptám se vás, N., po podané žalobě a odpovědi stran o konečný nález {Außweisung} a rozsudek {Vrtheil}.“
+- typ: odstavec
+  de: |-
+    Gefragter: Herr Schultheiß: Nach dem jhr mich gefragt habt / vnnd mir in Krafft meines gethanen Eydts / vber dieser Sachen einen Raht vnd endtlichs außweisendes Vrtheil / vnsers löblichen Rechtens zu geben / Ampts halber aufferlegt / erkenne ich mich demselbigen zu gehorsamen schuldig. Dieweil ich aber solchem allein nicht weiß gnug / vnnd ein nachdencklicher / wichtiger vnd schwehrer Handel ist: Wöllet den Vmbstande abzutretten verschaffen / mag desto besser / wie sich hierin zu halten / durch die andern geschwohrnen Mittrichter berahtschlagt / vnd zu recht gesprochen werden.
+  cs: |-
+    Tázaný: „Pane rychtáři, protože jste se mě tázal a z moci úřadu mi uložil, abych na základě své složené přísahy {Eydts} dal v této věci radu a konečný nalézající rozsudek našeho chvalného soudu, uznávám, že jsem povinen tomu vyhovět. Protože však na to sám nejsem dost moudrý a je to věc povážlivá, důležitá a těžká, račte zařídit, aby okolostojící odstoupili; pak se mohou ostatní přísežní spolusoudci tím lépe poradit, jak se v tom zachovat, a vyslovit, co je po právu.“
+- typ: odstavec
+  de: Dem Profosen gebühret den Vmbstandt abzutreiben / vnd Raum zu machen.
+  cs: Profousovi {Profosen} přísluší odehnat okolostojící a udělat místo.
+poznamky:
+- n: 1
+  text: |-
+    Beysessz – tak tisk (zřejmě místo „Beyseß“), sbor přísedících; srov. [[246|s. 246]].
+- n: 2
+  text: |-
+    versprochen – zde ve smyslu „obhájen, omluven“ (verantwortet, entschuldigt).
+- n: 3
+  text: |-
+    vermög deß dritten Malefitzrechten – tj. podle [průběhu] třetího soudního dne hrdelního soudu, po třetím kole žaloby a odpovědi.

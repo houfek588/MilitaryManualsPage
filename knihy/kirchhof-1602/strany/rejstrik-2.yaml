@@ -1,0 +1,139 @@
+id: rejstrik-2
+list: rejstřík [1] v
+strana: verso
+sken: 280
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - |-
+    Beklagten Antwort durch seinen Fursprechen in dreyen vnterschiedlichen gerichtstagen 245. 246
+  - Böser Brauch etlicher Fursten 218
+  - Bottschafft zu senden / vnd anzunehmen in gemein 96
+  - Brandtmeister 120
+  - Brück mit schiff vber die Mosel gemacht 102
+  - Brunnen abgraben vnd das Wasser verderben 165
+  - Burgerschafft die beste Guardi 17. ist fürnemlich dreyerley 18
+  - Burßgesellen was / vnd wer die seyen 117
+  cs:
+  - |-
+    Odpověď obžalovaného skrze jeho řečníka {Fursprechen} ve třech různých soudních dnech, [[245|245]], [[246|246]][^1]
+  - Špatný obyčej některých knížat, [[218|218]]
+  - Posílání a přijímání poselstev obecně, [[096|96]]
+  - Výpalný mistr {Brandtmeister}, [[120|120]]
+  - Most z lodí postavený přes Moselu, [[102|102]]
+  - Odkopat studny a zkazit vodu, [[165|165]]
+  - |-
+    Měšťanstvo je nejlepší stráží, [[017|17]]; je především trojího druhu, [[018|18]]
+  - Druhové z družiny {Burßgesellen} – co a kdo to jsou, [[117|117]]
+- typ: nadpis
+  uroven: 3
+  de: C
+  cs: C
+- typ: seznam
+  de:
+  - Cales wenn erobert 15
+  - Claudit woher so genennet / vnnd was sein Ampt sey 56
+  - |-
+    Christen ist zu Kriegen erlaubt 2. wirdt mit göttlicher Schriefft erwiesen 3. 4.
+  - |-
+    Churfurst zu Sachsen vnnd Landtgraff zu Hessen liegen vor Jngolstadt 194
+  cs:
+  - Calais – kdy bylo dobyto, [[015|15]]
+  - |-
+    Klaudit (žalářník) – odkud má své jméno a jaký je jeho úřad {Ampt}, [[056|56]][^2]
+  - |-
+    Křesťanům je dovoleno válčit, [[002|2]]; dokazuje se to Písmem svatým, [[003|3]], [[004|4]]
+  - Saský kurfiřt a hesenský lantkrabě leží před Ingolstadtem, [[194|194]]
+- typ: nadpis
+  uroven: 3
+  de: D
+  cs: D
+- typ: seznam
+  de:
+  - Diedenhoffen wirdt gewonnen 15
+  - |-
+    D. M. Luther lest hievon (ob ein Kriegsman in einem seligen Standt sey) ein Buch außgehen 2
+  - |-
+    D. Andreas Musculus hat vom Standt der Kriegsleut weitläufftig geschrieben 2. 3.
+  - |-
+    Drey werden zu Cassel vor Recht gestelt / Zween durch die Spieß geiagt / einer aber loßgelassen 60. Beider mißhandlung der straff wol werth 61
+  - Durchschlagen wie es geschehe vnd volbracht werde 199
+  - Durchzug schadet sehr viel wo er hinlangt 111
+  cs:
+  - Diedenhofen (Thionville) je dobyt, [[015|15]]
+  - |-
+    Dr. Martin Luther o tom vydal knihu (zda může být i voják ve stavu spásy), [[002|2]]
+  - |-
+    Dr. Andreas Musculus obšírně psal o stavu válečníků {Kriegsleut}, [[002|2]], [[003|3]]
+  - |-
+    Tři jsou v Kasselu postaveni před soud; dva hnáni skrze píky {Spieß}, jeden však propuštěn, [[060|60]]; provinění obou si trest plně zasloužilo, [[061|61]]
+  - Probít se [nepřítelem] – jak se to děje a provádí, [[199|199]]
+  - Průtah [vojska] velmi škodí, kamkoli dosáhne, [[111|111]]
+- typ: nadpis
+  uroven: 3
+  de: E
+  cs: E
+- typ: seznam
+  de:
+  - |-
+    Ein einig Haupt vnnd Feldtherr / der nüchtern vnd wacker / am besten 91. Sol sich aller Völlerey / vnd anderer üppigkeit entschlagen 92. Alle Wachten zu rechter gewöhnlicher zeit besehen ibid.
+  - Einer vorn Spiessen verdampt / wirdt mit dem Schwerdt gericht 227
+  - Edelleut wie die vor reiten vnd jnen andere folgen 110
+  - Empter vom gemeinen Man besetzen 75. 76
+  - Entlauffener Schelmen vrtheil 252
+  - |-
+    Englische Barten ein gute Wehr 27 hiermit grosser schade geschehen ibid.
+  - Ermahnung eines Obersten an sein Kriegsvolck 160
+  - Ermahnung an den vmbstandt in wehrendem Recht 240
+  cs:
+  - |-
+    Nejlepší je jediná hlava a válečný pán {Feldtherr}, střízlivý a bdělý, [[091|91]]; má se vyvarovat veškerého obžerství a jiné nestřídmosti, [[092|92]]; všechny stráže {Wachten} má obhlížet v pravou obvyklou dobu, [[092|tamtéž]]
+  - |-
+    Jeden odsouzený před píkami {Spiessen} je popraven mečem, [[227|227]][^3]
+  - Šlechtici – jak jedou vpředu a ostatní za nimi, [[110|110]]
+  - Obsazování úřadů {Empter} obcí {gemeinen Man}, [[075|75]], [[076|76]]
+  - Rozsudek nad uprchlými šelmami, [[252|252]]
+  - |-
+    Anglické bradatice jsou dobrou zbraní, [[027|27]]; byla jimi způsobena velká škoda, [[027|tamtéž]]
+  - |-
+    Napomenutí plukovníka {Obersten} k jeho válečnému lidu {Kriegsvolck}, [[160|160]]
+  - Napomenutí přihlížejícím během soudu, [[240|240]]
+- typ: nadpis
+  uroven: 3
+  de: F
+  cs: F
+- typ: seznam
+  de:
+  - |-
+    Fähnlein wie es dem Fähnrich befohlen 73 wie viel derer einzuführen 112. wie lang die fliehen 113
+  - Fähnrich spielen vmb das vorziehen 112
+  - Fähnrich wirdt erschossen 194
+  - Fähnrichs gebrauch im Läger 123
+  - Feindt von bauwen abtreiben vnnd verhindern 176
+  - Feindt bleibt nicht bey einem Sturm 45
+  - Feinde am Sturm hindersich treiben / vnd
+  cs:
+  - |-
+    Praporec {Fähnlein} – jak se svěřuje praporečníkovi {Fähnrich}, [[073|73]]; kolik jich zavádět, [[112|112]]; jak dlouho vlají, [[113|113]][^4]
+  - Praporečníci hrají o to, kdo potáhne vpředu, [[112|112]]
+  - Praporečník je zastřelen, [[194|194]]
+  - Zvyklosti praporečníka v ležení {Läger}, [[123|123]]
+  - Zahnat nepřítele od stavebních prací a bránit mu v nich, [[176|176]]
+  - Nepřítel nezůstane u jednoho útoku {Sturm}, [[045|45]]
+  - Při útoku zahnat nepřátele zpět a
+poznamky:
+- n: 1
+  text: |-
+    Pokračování rejstříku z [[rejstrik-1|předchozí strany]]; poslední položka přechází na [[rejstrik-3|další stranu]].
+- n: 2
+  text: |-
+    Claudit – profousův žalářník (Stockmeister), podle str. 56 nazvaný „à claudendo“, od zamykání (vězňů do želez).
+- n: 3
+  text: |-
+    vorn Spiessen verdampt – odsouzený „před píkami“, tj. právem dlouhých pík; podle str. 227 šlo o případ z polního ležení před Schweinfurtem 1553, kdy byl odsouzenec nakonec popraven mečem.
+- n: 4
+  text: |-
+    „fliehen“ zde znamená „vlát“ (fliegen): podle str. 113 nechávají praporečníci na pochodu praporce rozvinuté jen při průchodu městem či významným místem nebo blízko ležení a nepřítele.

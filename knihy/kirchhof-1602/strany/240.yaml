@@ -1,0 +1,53 @@
+id: '240'
+list: '240'
+strana: verso
+sken: 252
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Also hierumb nun gebiete vnd verbiete ich / als ein Schultheiß / ohn widerrüfflich / daß keiner sonder Verläubnuß in das Recht rede / trette / noch sich nider setze / oder ohne Verläubnuß auffstehe / bey vermeydung gewöhnlicher Peen eines Goldgulten.
+  cs: |-
+    Proto nyní jako rychtář {Schultheiß} neodvolatelně přikazuji a zakazuji, aby nikdo bez dovolení do soudu {Recht} nemluvil, nevstupoval ani si nesedal, ani bez dovolení nevstával, pod obvyklou pokutou {Peen} jednoho zlatého goldenu {Goldgulten}.“
+- typ: odstavec
+  de: |-
+    Dieser Frefel wirdt verbüsset mit Cronen / oder in Goldt Thalern / etc. darnach der Herren Bezahlung jeders Orts gehet.
+  cs: |-
+    Za tento přečin[^1] se platí pokuta korunami {Cronen} nebo zlatými tolary {Thalern} atd., podle toho, jakou mincí páni na kterém místě platí [žold].
+- typ: nadpis
+  uroven: 2
+  de: XX. Ermahnung an den Vmbstandt.
+  cs: XX. Napomenutí okolostojícím
+- typ: odstavec
+  de: |-
+    ICh wil auch den Vmbstandt fleissig verwarnet haben / daß sie sich hüten / damit keiner die Gerichtsbanck anrühre / bey Peen eines Goldtgülden.
+  cs: |-
+    „Chci také okolostojící[^2] důrazně varovat, aby se měli na pozoru, aby se nikdo nedotkl soudní lavice {Gerichtsbanck}, pod pokutou jednoho zlatého goldenu.
+- typ: odstavec
+  de: |-
+    Soll auch männiglich mit Ernst gewarnet seyn / sich für Schaden wissen zu hüten / nemlich: So der Profoß oder seine Diener / einen oder mehr Gefangenen vorführen wolten / vnnd jhnen dieselbigen durch etliche andere verhindert / entkämen / vnd einer oder mehr darüber betretten / wirdt der oder diejenigen / an statt deß entkommenen / Gefangenen oder Vbelthäters / vermöge deß Articulbrieffs angenommen vnd gestrafft werden.
+  cs: |-
+    Také každý budiž vážně varován, aby se dovedl uchránit škody: kdyby totiž profous {Profoß} nebo jeho služebníci chtěli předvést jednoho nebo více zajatců a ti by jim, protože jim v tom někteří jiní zabránili, utekli a jeden nebo více [z nich] by byli při tom přistiženi, bude ten nebo ti podle artikulního listu {Articulbrieffs} zadrženi a potrestáni místo uprchlého zajatce nebo zločince.
+- typ: odstavec
+  de: |-
+    Da man auch Vrtheil oder sonst Recht fellen oder sprechen wolte / soll jhnen der Vmbstandt weichen: Würde sich aber etwan einer oder mehr diesem vngehorsamlich widersetzen / der oder dieselbigen sollen / wie obgemeldt / gestrafft werden / nemlich vmb einen Gülden Goldt.
+  cs: |-
+    Když se bude vynášet nebo vyhlašovat rozsudek {Vrtheil} či jiný právní výrok, mají jim okolostojící ustoupit. Kdyby se však tomu snad jeden nebo více neposlušně vzepřeli, ten nebo ti mají být potrestáni, jak výše řečeno, totiž jedním zlatým goldenem.“
+- typ: odstavec
+  de: |-
+    Nach solchem thut der Schultheiß an alle Beysitzer eine gemeine rechtliche Vmbfrage / ob auch das Recht gnugsam verbannet / vnnd alle ding nach Ordnung deß Rechtens versehen seyen.
+  cs: |-
+    Potom se rychtář všech přísedících {Beysitzer} obecně a podle práva otáže, zda byl soud dostatečně zahájen {verbannet} a zda je vše opatřeno podle soudního řádu.
+- typ: odstavec
+  de: |-
+    Als dann spricht er: Wer nun zu klagen hat / der trette vor / nach Ordnung deß Rechten. Wirdt vnd soll demnach auff Klag vnd Antwort / was recht ist / gesprochen werden.
+  cs: |-
+    Nato řekne: „Kdo má co žalovat, ať předstoupí podle soudního řádu.“ Poté se na žalobu a odpověď vyhlásí, a má se vyhlásit, co je po právu.
+poznamky:
+- n: 1
+  text: |-
+    Frefel – svévolný přečin proti soudnímu míru (rušení soudu); za něj se platila pokuta v penězích.
+- n: 2
+  text: |-
+    Vmbstandt – okolostojící, přihlížející lid kolem soudní ohrady (u lancknechtského soudu celý shromážděný pluk).

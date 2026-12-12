@@ -1,0 +1,42 @@
+id: '057'
+list: '57'
+strana: recto
+sken: 69
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: X. Proviandtmeister /
+  cs: X. Proviantmistr
+- typ: odstavec
+  de: |-
+    HAt einen / wo nicht mehr / Schreiber / Dolmetschen / auch etliche Knechte / so jhm helffen zusehen: in der Commiß / einen Metzger.
+  cs: |-
+    Má jednoho, ne-li více písařů {Schreiber}, tlumočníka {Dolmetschen}, také několik pacholků, kteří mu pomáhají dohlížet, a při komisu {Commiß}[^1] řezníka.
+- typ: nadpis
+  uroven: 2
+  de: XI. Knechtwerbung / vnd wie es darvmb gethan.
+  cs: XI. Verbování knechtů a jak se při něm postupuje
+- typ: odstavec
+  de: |-
+    EIn Fürst oder Bezahlherr / nach dem er mit seinen Rähten vnnd Kriegsverständigen / wie viel er zu vorgenommenem Feldtzug / Leut vnd Kriesvolck bedörfftig / abgeredt: So viel beschreibt er eylendts / seiner bestellten Obersten / befleist sich auch auffs new / andere mehr neben den vorigen in seinen Eydt zubekommen. Bey diesen Händeln aber muß Geldts kein Mangel seyn / welches (nechst Göttlicher Hülff vnd Beystandts) solche Händel glücklich anzufahen / treiben vnnd enden / das fürnembst ist.
+  cs: |-
+    Když se kníže nebo ten, kdo vojsko platí[^2], se svými rady a lidmi znalými války dohodne, kolik lidí a válečného lidu[^3] bude k zamýšlenému tažení {Feldtzug} potřebovat, tolik svých najatých plukovníků {Obersten} spěšně obešle a snaží se také znovu získat do své přísahy {Eydt} vedle dřívějších ještě další. Při těchto věcech však nesmějí chybět peníze, které jsou (hned po Boží pomoci a přispění) to nejdůležitější, aby se takové věci šťastně započaly, vedly a dokončily.
+- typ: odstavec
+  de: |-
+    Da als dann die Obersten / jeder auff benandte Anzahl Fähnlein / sein Lauffgeldt empfangen / theilt er das vnder seine Häuptleut. Solche schreiben vnd trachten ohn allen Verzug nach guten Leuten / zu Emptern / was sie deren noch ledig haben / vnnd sonst jhr Fähnlein mit zudecken / tüchtig. Den Befehls vnd andern verständigen Leuten / geben die Häuptleut fürder jedem ein Anzahl Gülden / vnd außdrücklichen Befehl / wie viel sie auff jegliche Person zu Lauffgeldt zu wenden: zeigen jnen auch / an welchs Endt oder Ort deß Landts (dann also werden die Häuptleut / damit keiner den andern an seinem Lauff hindere / vorher miteinander zu frieden) sie den Lauff machen / Geldt geben / vnd die angenommene Knechte bescheiden sollen.
+  cs: |-
+    Když pak plukovníci, každý na určený počet praporců {Fähnlein}, obdrží své běžné {Lauffgeldt}, rozdělí je každý mezi své hejtmany {Häuptleut}. Ti bez jakéhokoli odkladu píšou a shánějí dobré lidi, schopné pro úřady, které mají ještě neobsazené, a vůbec k tomu, aby svůj praporec naplnili. Velitelům a jiným zkušeným lidem dávají hejtmani dále každému určitý počet zlatých {Gülden} a výslovný rozkaz, kolik mají na každou osobu vynaložit jako běžné; ukážou jim také, ve kterém kraji či místě země (neboť na tom se hejtmani předem mezi sebou dohodnou, aby jeden druhému nepřekážel v jeho verbování[^4]) mají verbovat, dávat peníze a kam mají přijaté knechty předvolat.
+poznamky:
+- n: 1
+  text: |-
+    Commiß – komis, vojenské zásobování; řezník porážel dobytek pro vojsko.
+- n: 2
+  text: Bezahlherr – „platební pán“, tj. ten, kdo vojsko najímá a platí.
+- n: 3
+  text: |-
+    V tisku „Kriesvolck“ – zjevná tisková chyba za „Kriegsvolck“, v přepisu ponechána.
+- n: 4
+  text: |-
+    Lauff – zde „běh“, tj. verbování (shromažďování knechtů, kteří se k praporci „sbíhají“); den Lauff machen = pořádat verbování.

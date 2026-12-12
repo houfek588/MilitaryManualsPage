@@ -1,0 +1,497 @@
+# Knižní specifika a přepisy glosáře pro kirchhof-1602 (3. vrstva – viz GLOSAR.md).
+# Nejdřív doplněné tvary sdílených hesel (pravopis tisku 1602), pak knižní hesla. Kirchhofova homonyma: Brandtmeister =
+# výpalný mistr, Capitän = hejtman, Banck/Gerichtsbanck = soudní lavice, Gardt = gart.
+
+hesla:
+- id: valecny-pan
+  tvary:
+  - Feldtherr
+  - Feldtherrn
+  - Feldtherren
+- id: podplukovnik
+  tvary:
+  - Oberster Leutenampt
+  - Obersten Leutenampt
+  - Obersten Leutenampts
+  - öberster Leutenampt
+  - öberst Leutenampt
+  - Obersterleutenampt
+- id: delostrelectvo
+  tvary:
+  - Artalarey
+  - Artlarey
+- id: polni-marsalek
+  tvary:
+  - Feldtmarschall
+  - Feldtmarschalck
+- id: sancir
+  tvary:
+  - Schantzbauwern
+  - Schantzbawern
+- id: halapartna
+  tvary:
+  - Helnbarten
+  - Hellnbarten
+  - Helmbarten
+- id: cely-houf
+  tvary:
+  - helle Hauffen
+  - hellen Hauffen
+  - gantze helle Hauffen
+- id: jizdni-pacholek
+  tvary:
+  - rheysige Knecht
+  - rheysigen Knecht
+- id: jizda
+  tvary:
+  - Rheysigen
+  - Rheysige
+  - Rheysiger
+- id: dvojzoldner
+  tvary:
+  - Duppelsöldner
+  - Doppelsöldtner
+- id: obecni-sikovatel
+  tvary:
+  - gemeiner Wäybel
+  - gemeinen Wäybel
+  - gemeine Wäybel
+- id: rada
+  tvary:
+  - Gliedt
+  - Gliedts
+- id: tlumocnik
+  tvary:
+  - Dolmetsch
+  - Tolmetsch
+- id: zalarnik
+  tvary:
+  - Claudit
+  - Clauditen
+- id: vozka
+  tvary:
+  - Fuhrknecht
+  - Fuhrknechte
+- id: poterna
+  tvary:
+  - Nohtpforte
+  - Nohtpforten
+- id: rondel
+  tvary:
+  - Rundel
+  - Rundeln
+- id: posadka
+  tvary:
+  - Garnisounen
+- id: kartouna
+  tvary:
+  - Quartaunen
+  - doppel Karthaunen
+- id: prachovy-mlyn
+  tvary:
+  - Puluermölen
+- id: ohnostroj
+  tvary:
+  - Feuwerwerck
+  - Lustfeuwer
+- id: smolny-venec
+  tvary:
+  - Bechkräntz
+  - Bechkrentzen
+- id: padaci-mriz
+  tvary:
+  - Schußgattern
+- id: kat
+  tvary:
+  - Züchtiger
+- id: herold
+  tvary:
+  - Ehrenholdt
+- id: vyzvedac
+  tvary:
+  - Außspäher
+- id: gartovani
+  tvary:
+  - Gardthauffen
+  - Gardthauff
+  - Gardtbrüder
+  - Gardt
+  - Garde
+- id: chomout
+  tvary:
+  - Kommet
+- id: mimochodnik
+  tvary:
+  - Zeltnern
+- id: nevestky-a-chlapci
+  tvary:
+  - Hurn vnnd Buben
+  - Huren vnnd Buben
+- id: losament
+  tvary:
+  - losiret
+- id: ochranny-list
+  tvary:
+  - Saulue guarde
+  - Saulueguarde
+- id: prehlidkovy-komisar
+  tvary:
+  - General vnd Obersten Musterherr
+- id: koruna
+  tvary:
+  - Krohnen
+- id: spravce-zbroje
+  tvary:
+  - Zeugwärter
+- id: hakovnice
+  tvary:
+  - Duppelhacken
+- id: brantmeister
+  tvary:
+  - Brandtmeister
+- id: nejvyssi-vachmistr
+  tvary:
+  - General Wachtmeister
+- id: kratka-zbran
+  tvary:
+  - kurtze Wehren
+  - kurtzer Wehren
+  - kurtze Wehr
+  - kurtzer Wehr
+  - kurtzen Wehr
+- id: ztraceny-houf
+  tvary:
+  - Verlohrn Hauffen
+  - verlohrnen Hauffens
+  - Verlohrner hauffen
+- id: straz
+  tvary:
+  - Nachtwacht
+  - Nachtwach
+- id: tren
+  tvary:
+  - Trossz
+- id: vykupne
+  tvary:
+  - Ranzion
+  - Ranzonen
+- id: pytel-s-vlnou
+  tvary:
+  - Wollnsack
+  - Wollnsäcken
+- id: borice-hradeb
+  tvary:
+  - Mauwerbrecher
+- id: prusmyk
+  tvary:
+  - Pässz
+- id: ranhojic
+  tvary:
+  - Feldtscherern
+- id: aprose
+  tvary:
+  - Lauffschantzen
+- id: bubenik
+  tvary:
+  - Trommenschläger
+  - Trummenschläger
+  - Trommenschlager
+- id: vypad
+  tvary:
+  - Außfall
+- id: zahajeni-soudu
+  tvary:
+  - verbanne
+  - verbann
+  - verbannet
+- id: soudni-hul
+  tvary:
+  - Gerichtstab
+  - Stäblein
+- id: prisedici
+  tvary:
+  - Beyseß
+  - Beysessz
+- id: nalez
+  tvary:
+  - Außweisung
+  - Außspruch
+- id: zlaty-golden
+  tvary:
+  - Goldgulten
+  - Goldtgülden
+  - Gülden Goldt
+- id: obleheni
+  tvary:
+  - Belägerung
+  - Belägerungen
+  - Belegerung
+- id: artikulni-list
+  tvary:
+  - Articul
+  - Artickulbrieff
+  - Articulsbrieff
+- id: prisaha
+  tvary:
+  - leiblicher Eydt
+  - leiblichen Eydt
+- id: serpentina
+  tvary:
+  - Serpentinlein
+  - Serpenteinlein
+  - Scharpffentinlein
+- id: zimni-lezeni
+  tvary:
+  - Winderläger
+- id: proviantni-trziste
+  tvary:
+  - Proviandtplatz
+- id: markytan
+  tvary:
+  - Marquatanten
+- id: poplachove-shromazdiste
+  tvary:
+  - Lermanplatz
+- id: bocni-obrana
+  tvary:
+  - Streychweren
+- id: nabijak
+  tvary:
+  - Setzkolben
+- id: ohniva-koule
+  tvary:
+  - Feuwerkugeln
+  - Feuwerkugel
+- id: hejtman
+  tvary:
+  - Capitän
+  - Capitänen
+  - Capitäns
+- id: vysoke-urady
+  tvary:
+  - Hohenämpter
+  - Hohen Ämpter
+- id: pravo-dlouhych-kopi
+  tvary:
+  - lange Spiesse
+  - langen Spiesen
+- id: proviantmistr
+  tvary:
+  - Proviandmeister
+  - Proviandtmeister
+- id: falkonet
+  tvary:
+  - Falckounen
+- id: jizdni-strelec
+  tvary:
+  - Schützenreuter
+- id: kotlar
+  tvary:
+  - Heerpaucken
+- id: serzant
+  tvary:
+  - Serganten
+- id: hrdelni-vec
+  tvary:
+  - Malefitzhändeln
+  - Malefitzhändel
+- id: dvoran
+  cs: dvořané
+  kategorie: jednotky
+  tvary:
+  - Hofleute
+  - Hofleut
+  - Hofleuten
+  - Hoffleut
+  - Hoffleuten
+  hledat:
+  - \bdvořan\w*
+  pozn: |-
+    Hofleute – šlechtičtí jezdci ze dvora válečného pána, jeho těžká jízdní družina.
+- id: hlavni-korouhev
+  cs: hlavní korouhev
+  kategorie: jednotky
+  tvary:
+  - Häuptfahn
+  - Häuptfahnen
+  - Häupt Fahn
+  - Hoff Fahn
+  - Hofffahnen
+  hledat:
+  - hlavní\w* korouh\w*
+  - dvorsk\w* korouh\w*
+  pozn: |-
+    Häupt- neboli Hoffahne – korouhev válečného pána a jeho dvořanů; nese ji dědičný maršálek.
+- id: odpovedni-list
+  cs: odpovědní list
+  kategorie: pravo
+  tvary:
+  - Absag
+  - Absagbrieff
+  - Feinds Brieffe
+  - Feindsbrieffe
+  - Verwahrungsbrieffe
+  hledat:
+  - odpovědn\w* list\w*
+  - opovědn\w* list\w*
+  pozn: |-
+    Absag, Fehdebrief – formální vypovězení nepřátelství před zahájením války.
+- id: federspis
+  cs: federšpís
+  kategorie: zbrane
+  tvary:
+  - Federspieß
+  - Fedderspieß
+  - Fedderspiessen
+  hledat:
+  - \bfederšpís\w*
+  pozn: |-
+    Lehká bodná dřevcová zbraň s úzkým listem (často s postranními křidélky).
+- id: krvavy-praporec
+  cs: krvavý praporec
+  kategorie: jednotky
+  tvary:
+  - Blutfähnlein
+  hledat:
+  - krvav\w* praporc\w*
+  - krvav\w* praporec
+  pozn: |-
+    Blutfahne – červený praporec, pod nímž se trestalo hrdelně, resp. přední praporec šiku.
+- id: burs
+  cs: družina
+  kategorie: jednotky
+  tvary:
+  - Burß
+  - Burßgesellen
+  hledat:
+  - \bdružin\w*
+  pozn: |-
+    Burß – skupina knechtů, kteří spolu bydlí a hospodaří ze společného měšce.
+- id: verbir
+  cs: verbíř
+  kategorie: velitele
+  tvary:
+  - Bewerbsleut
+  - Bewerbsleuten
+  hledat:
+  - \bverbíř\w*
+  pozn: Bewerbsleute – pověřenci, kteří pro hejtmana najímají knechty.
+- id: polni-kazatel
+  cs: polní kazatel
+  kategorie: velitele
+  tvary:
+  - Feldtprediger
+  hledat:
+  - poln\w* kazatel\w*
+  pozn: Feldprediger – duchovní pluku.
+- id: vrchni-zold
+  cs: příplatek k žoldu
+  kategorie: zold
+  tvary:
+  - Oberbesoldung
+  - Vberbesoldung
+  hledat:
+  - příplat\w*
+  pozn: |-
+    Oberbesoldung – příplatek nad prostý žold (pro dvojžoldnéře a úředníky praporce).
+- id: satlava
+  cs: šatlava
+  kategorie: pravo
+  tvary:
+  - Stockhauß
+  hledat:
+  - \bšatlav\w*
+  pozn: Stockhaus – vězení u profousa.
+- id: polni-pokrik
+  cs: polní pokřik
+  kategorie: sluzba
+  tvary:
+  - Feldtgeschrey
+  - Feldgeschrey
+  hledat:
+  - poln\w* pokřik\w*
+  pozn: |-
+    Feldgeschrei – nahlas volané společné heslo, podle něhož se v boji a v noci poznávají vlastní.
+- id: slepy-poplach
+  cs: slepý poplach
+  kategorie: sluzba
+  tvary:
+  - blinde Lerman
+  - blinden Lermans
+  - blinde Lermen
+  hledat:
+  - slep\w* poplach\w*
+  pozn: |-
+    Blinder Lärm – falešný (cvičný) poplach, kterým se zkouší pohotovost vojska.
+- id: soudni-lavice
+  cs: soudní lavice
+  kategorie: pravo
+  tvary:
+  - Gerichtsbanck
+  - Gerichtsbancks
+  - Banck
+  hledat:
+  - soudn\w* lavic\w*
+  pozn: |-
+    Gerichtsbank – lavice, na níž zasedá rychtář s přísedícími; „spannen“ = zahájit soud (srov. soudní ohrada).
+- id: konecny-rozsudek
+  cs: konečný rozsudek
+  kategorie: pravo
+  tvary:
+  - Endtvrtheil
+  - Endtvrtheils
+  hledat:
+  - konečn\w* rozsud\w*
+  pozn: |-
+    Endurteil – rozsudek vynesený třetí soudní den lancknechtského hrdelního soudu.
+- id: soudni-den
+  cs: soudní den
+  kategorie: pravo
+  tvary:
+  - Rechtstag
+  hledat:
+  - soudn\w* d(en|ne|ni|nů|ech)\b
+  pozn: |-
+    Rechtstag – den zasedání soudu; hrdelní proces lancknechtů má tři soudní dny.
+- id: garda
+  cs: garda
+  kategorie: jednotky
+  tvary:
+  - Gwardi
+  - Leibgwardi
+  hledat:
+  - \bgard(a|y|u|ou|ě|ám|ách)\b
+  pozn: Gwardi – stálá placená stráž (městská nebo osobní).
+- id: primeri
+  cs: příměří
+  kategorie: pravo
+  tvary:
+  - Anstandt
+  - Stillstandt
+  - Anstande
+  - Stilstandt
+  hledat:
+  - \bpříměří\w*
+  - zastavení boj\w*
+  pozn: |-
+    Anstand – příměří na měsíce či roky; Stillstand – krátké zastavení bojů na několik dní.
+- id: stanne-pravo
+  cs: stanné právo
+  kategorie: pravo
+  tvary:
+  - Stehendt Recht
+  - Stehende Recht
+  hledat:
+  - stann\w* práv\w*
+  pozn: |-
+    Stehendes Recht – soud konaný ve stoje v kruhu (bez lavic), u Kirchhofa první ze soudních řízení lancknechtů.
+- id: utocna-puska
+  cs: útočná puška
+  kategorie: zbrane
+  tvary:
+  - Sturmbüchsen
+  - Sturmbüchse
+  hledat:
+  - útočn\w* pušk\w*
+  - útočn\w* pušek
+  pozn: Sturmbüchse – těžší ruční palná zbraň k obraně hradeb při šturmu.

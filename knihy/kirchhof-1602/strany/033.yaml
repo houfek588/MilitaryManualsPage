@@ -1,0 +1,40 @@
+id: '033'
+list: '33'
+strana: recto
+sken: 45
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    gewonnen: wechselt man jederm besonder solche Küpfferne oder Messing Entscheidung / mit gutem Geldt / in dem Wehrt / vnd so thewer / sie es vorhin nemmen müssen / widerumb ab / vnd hat sich niemandt vber etwas zu beklagen.
+  cs: |-
+    dojde konce, vymění se každému zvlášť tyto měděné nebo mosazné drobné peníze[^1] zpět za dobré peníze v té hodnotě a za tolik, zač je dříve museli přijímat, a nikdo si nemá nač stěžovat.
+- typ: nadpis
+  uroven: 2
+  de: XXXVII. Damit am Wasser kein Mangel sey.
+  cs: XXXVII. Aby nebyl nedostatek vody
+- typ: odstavec
+  de: |-
+    WEil es mehr dann gewiß / daß ein Feindt den nechsten / so er vor ein Hauß oder Festung sein Läger geschlagen / schauwet / wo den Belägerten die Trencken / Brunnen / oder ander Wasser abzustricken vnnd abzugraben seyen. Kan man / so grab man in der Statt / da vermuhtlich / Wasser zu finden / newe Nohtbrunnen. Fasse auch (in sonderheit / wo keine Cisternen sindt) das herabfallende Regenwasser allenthalben auff. Ist es / so die Tage nicht zu gar heiß / gut vnd nutz zu gebrauchen.
+  cs: |-
+    Je víc než jisté, že nepřítel, jakmile před hradem nebo pevností {Festung} rozbije ležení {Läger}, hned hledí, kde by obleženým mohl odříznout a odkopat napajedla, studny či jiné vody. Lze-li to, ať se tedy ve městě, kde se dá vodu předpokládat, vykopou nové nouzové studny. Ať se také (zvláště kde nejsou cisterny) všude zachycuje padající dešťová voda. Pokud nejsou dny příliš horké, je dobrá a dá se užitečně použít.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    XXXVIII. Meuterey vnd Zwytracht zeitlich in der Festung abzuschaffen vnnd zu straffen.
+  cs: |-
+    XXXVIII. Vzpouru a nesvornost v pevnosti je třeba včas odstranit a trestat
+- typ: odstavec
+  de: |-
+    SObaldt nun der Feindt vor handen / die Pforten zu / vnd die Festung beschlossen / ist fast am meinsten Theil das Statt vnd Haußregiment gefallen / vnd nicht geringe Veränderung vorhanden. Derhalben gut Regiment vnd Ordnung / den Bürgern vnd Kriegsvolck von nöhten / wann sie zu gleichem Glück sich bey einander begeben / vnnd es miteinander heben vnd legen müssen / sich wol vnd freundtlich zusammen betragen / ernstlich anzeigen / vnd bey endtlicher Peen zu gebieten: Daß nemlich die Bürger dem eyngelegten Kriegsvolck / das Kriegsvolck den Bürgern kein Vrsach zu Zanck vnd
+  cs: |-
+    Jakmile je nepřítel na místě, brány {Pforten} zavřené a pevnost uzavřená, pozbývá městská i domácí správa z velké části platnosti a nastává nemalá změna.[^2] Proto je zapotřebí dobré správy a pořádku: měšťanům a válečnému lidu {Kriegsvolck}, kteří se spolu vydali na tutéž štěstěnu a musí spolu všechno nést a snášet, je třeba vážně ukázat, aby se k sobě chovali dobře a přátelsky, a pod konečnou pokutou {Peen} přikázat, aby totiž měšťané ubytovanému válečnému lidu a válečný lid měšťanům nedávali žádnou příčinu ke svárům a
+poznamky:
+- n: 1
+  text: |-
+    „Entscheidung“ – čtení ve skenu jasné; patrně ve smyslu drobné rozměnné mince (srov. Scheidemünze). Jde o nouzové peníze z [[032|str. 32]].
+- n: 2
+  text: |-
+    Tj. za obležení už neplatí obvyklý řád města a domácností, rozhoduje válečná správa.

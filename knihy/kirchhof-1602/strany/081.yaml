@@ -1,0 +1,35 @@
+id: 081
+list: '81'
+strana: recto
+sken: 93
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    einem (dörfft wol sagen) einen Pfennig auff einem Finger / ohne Schaden treffen solt / bekömpt mit dieser seiner Geschickligkeit den Gülden / Doch aber vorm Feindt so verzagt vnd erschrocken / daß er nicht weiß für Zittern sein Rohr abzuschiessen / oder wider fertig zu machen. Ein ander der dieses zu thun nicht weiß / doch aber das Pulver riechen mag / dem Feindt vnder Augen kommen / vnnd jhm das Rohr auff die Haut setzen darff / trägt deß Hackengülden kleinsten Theil / oder wol gar nichts darvon: vnd ist also an beyden vnbedacht vnd vbel gefahren.
+  cs: |-
+    kdo by (troufám si říci) dokázal trefit fenik na něčím prstu, aniž by mu ublížil, získá touto svou zručností zlatý {Gülden}, ale před nepřítelem je tak zmalomyslněný a vyděšený, že se třese a neví, jak vystřelit ze své ručnice nebo ji znovu nabít. Jiný, který tohle dělat neumí, ale snese pach prachu {Pulver}, dokáže předstoupit nepříteli před oči a přiložit mu ručnici až na kůži, si z hákovnického zlatého {Hackengülden} odnese nejmenší díl nebo vůbec nic. A tak se s oběma naložilo nerozvážně a špatně.
+- typ: nadpis
+  uroven: 2
+  de: XXIV. Von Monatlicher Bezahlung.
+  cs: XXIV. O měsíční výplatě
+- typ: odstavec
+  de: |-
+    EIn hoch vnd weytberühmbter Christlicher Herr / vnd Teutscher Kriegsfürst / pflegte zu sagen / wie auß seiner F. G. Mundt ich Anno 46. gehöret: Man köndte die Kriegkleut nicht besser / dann in diesen dreyen Dingen betriegen: Dann so jnen erstlich geben würde / was jhnen nach Verheissung gebühret. Fürs ander / scharpff Regiment gehalten. Vnd zum dritten / so sie alle Tag weydlich vmb die Haut vnd vorn Feindt getrieben würden. Durch das erste behelt man sie willig / durch das ander gehorsam / vnd durch das dritte Stück geschickt vnd hurtig / in denen Dingen / darzu sie angenommen / vnd bestellet seynd. So weißlich diß geredt / so wahr ist es auch: Dann was jmmer wehrendt Geldt leyhen auff die Rotten / dardurch den Knechten jhre Besoldung verzippelt vnd verlappert wirdt / oder gar nicht / oder ja langsam zahlen / für vnsäglichen Vnraht gebieret / lehret vns die tägliche Erfahrung: Nemlich / einen verschmachteten / nackenden / vbelbekleydeten / außgehungerten / matten / krancken / vnbewehrten / vnwilligen vnnd verdrossenen Hauffen. Dann wer wolte dahin / da kein Geldt oder Bezahlung gehört wirdt / Brodt / Wein / Bier / etc. Tuch / Schuch /
+  cs: |-
+    Jeden vysoce a široko daleko proslulý křesťanský pán a německý válečný kníže {Kriegsfürst}[^1] říkával, jak jsem to roku [15]46 slyšel z úst Jeho knížecí Milosti: Válečníky[^2] prý nelze lépe „ošálit“[^3] než těmito třemi věcmi: za prvé, kdyby se jim dávalo, co jim podle slibu náleží; za druhé, kdyby se nad nimi držel přísný řád; a za třetí, kdyby byli každý den pořádně hnáni nést kůži na trh[^4] a před nepřítele. Tou první věcí si je člověk udrží ochotné, tou druhou poslušné a třetím kusem zručné a hbité ve věcech, k nimž jsou přijati a najati. Jak moudře to bylo řečeno, tak je to i pravdivé. Neboť jaké nevýslovné zlo plodí ustavičné půjčování peněz na roty {Rotten}, jímž se knechtům {Knechten} jejich žold {Besoldung} drobí a mrhá, nebo to, že se [jim] neplatí vůbec, anebo jen pomalu, to nás učí denní zkušenost: totiž [plodí to] zubožený, nahý, špatně oděný, vyhladovělý, zemdlený, nemocný, neozbrojený, nevolný a mrzutý houf. Neboť kdo by chtěl tam, kde není slyšet o penězích ani o výplatě, vozit chléb, víno, pivo atd., sukno, obuv,
+poznamky:
+- n: 1
+  text: |-
+    Kníže není jmenován; v roce 1546 (šmalkaldská válka) šlo snad o některého z protestantských knížat, nejspíše o Kirchhofova pozdějšího pána, lankraběte Filipa Hesenského. Zkratka „F. G.“ = Fürstliche Gnaden (knížecí Milost).
+- n: 2
+  text: |-
+    V tisku „Kriegkleut“ – zřejmě tisková chyba (nebo poškozená litera) za „Kriegßleut“.
+- n: 3
+  text: |-
+    betriegen – doslova „oklamat, ošálit“; míněno ironicky: tyto tři věci jsou jediným „úskokem“, jímž se vojáci dají spolehlivě získat a ovládat.
+- n: 4
+  text: |-
+    vmb die Haut treiben – doslova „hnát o kůži“, tj. vystavovat nebezpečí života, nasazovat v boji.

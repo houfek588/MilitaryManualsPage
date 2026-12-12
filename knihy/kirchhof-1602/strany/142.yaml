@@ -1,0 +1,55 @@
+id: '142'
+list: '142'
+strana: verso
+sken: 154
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ins Läger anzeigen / vnnd die andern biß sie entsetzt / deß Feindts Eynfall / wie sie mögen / auffhalten.
+  cs: |-
+    oznámili do ležení {Läger} a ostatní, dokud nedostanou posilu, zadržovali vpád nepřítele, jak jen mohou.
+- typ: nadpis
+  uroven: 3
+  de: 'Oder:'
+  cs: 'Jinak řečeno:'
+- typ: odstavec
+  de: |-
+    DIe beste vnd stärckeste Mauwer oder Festung / (menschlicher Weiß darvon zu reden) ist die Wacht. Ist sie nun in einer wolerbauwten Festung nöhtig? wie vielmehr in offenem Felde / etc. Wie aber die Wacht zu Roß vnd Fuß im Felde vmbgeblasen / vmbgeschlagen / auff vnd abgeführet / besetzt wirdt / etc. wöllen wir etwas vermelden.
+  cs: |-
+    Nejlepší a nejsilnější zdí či pevností {Festung} je – řečeno po lidsku – stráž {Wacht}. Je-li nutná v dobře vystavěné pevnosti, oč více v otevřeném poli atd. Jak se však stráž jízdní i pěší v poli svolává troubením a bubnem,[^1] jak se vyvádí a odvádí a jak se rozestavuje atd., o tom chceme něco povědět.
+- typ: odstavec
+  de: |-
+    Vnd trägt sich vielmal zu: Daß man mit allen Hauffen vnd Schlachtordnungen / dem Feindt nach / oder jhm vnder Augen zeucht / etliche Tag vnd Nacht also ligen bleibt / vnd sämptlich in stäter Wehr bereyt vnd wachendt verharren muß.
+  cs: |-
+    Často se stává, že se se všemi houfy a šiky {Schlachtordnungen} táhne za nepřítelem nebo se mu jde vstříc a že se tak leží několik dní a nocí; všichni pak musejí setrvávat neustále ve zbrani, připraveni a bdělí.[^2]
+- typ: odstavec
+  de: |-
+    Wohin aber / vnd wie starck zu wachen / jeder Zeit deß Feinds Ab oder Anwesens / doch derselbig keiner Vrsach halber zu verachten / vnd Sicherheit sich zu vberreden ist / zu legen / wirdt zuvor zeitlich vom Feldtmarschall / Kriegsrähten / vnnd General oder Obersten Wachtmeister (der gewöhnlich vom Adel / vnnd hoher Erfahrung verrühmbt billich seyn soll) abgesehen vnnd außerkohren / vnd den andern special Wachtmeistern / vnderm Hauffen angezeigt vnd vermalstättet.
+  cs: |-
+    Kam a jak silnou stráž je třeba postavit – podle toho, zda je nepřítel vzdálen, nebo nablízku; nepřítelem však nelze z žádného důvodu pohrdat ani si namlouvat bezpečí –, to předem včas vyhlédne a určí polní maršálek {Feldtmarschall}, váleční radové {Kriegsrähten} a generální neboli nejvyšší vachmistr {Obersten Wachtmeister} (který má být obvykle šlechtic a, jak se sluší, proslulý velkou zkušeností); ti to pak oznámí ostatním zvláštním vachmistrům {Wachtmeistern} u vojska a vykážou jim místa.[^3]
+- typ: odstavec
+  de: |-
+    Wann den Hoffleuten vmbgeblasen / vnd sie zu Pferdt gesessen / führet sie der Reuter Wachtmeister / Fahnen oder Rotten weiß hinauß / ein guts oder ziemlichs weyter / dann der Landtsknecht Wacht zu seyn pflege. Die bey der Fahnen oder Reutern bleiben / müssen eben so wol / als die fürbaß hinauß die Schildtwacht haben / nicht von den Rossen sitzen.
+  cs: |-
+    Když se dvořanům {Hoffleuten} zatroubí a oni nasednou na koně, vyvede je vachmistr jízdy {Reuter} po korouhvích {Fahnen} nebo po rotách {Rotten} ven, dobrý kus nebo hodně dál, než bývá stráž lancknechtů {Landtsknecht}.[^4] Ti, kdo zůstávají u korouhve nebo u jezdců, nesmějí sesednout z koní, stejně jako ti, kdo drží hlídku {Schildtwacht} dál vpředu.
+- typ: odstavec
+  de: |-
+    Morgens früh / so die Nachtwach abgeführet / ziehen andere Reuter zur Tagwacht hinauß / streyffen im Feldt hin vnnd wider / acht zu haben / was sich von Feinden hervor thun / vnnd etwas anfahen wolte.
+  cs: |-
+    Časně ráno, když je noční stráž {Nachtwach} odvedena, vyjedou jiní jezdci na denní stráž {Tagwacht} a projíždějí polem sem a tam, aby dávali pozor, zda se z nepřátel něco neukáže a nechtělo něco podniknout.[^5]
+poznamky:
+- n: 1
+  text: |-
+    vmbgeblasen / vmbgeschlagen – stráž jízdy se svolávala troubením trubače, stráž pěchoty bubnem („umschlagen“).
+- n: 2
+  text: 'Marginálie: Gantzer Hauff wachet. (Celé vojsko drží stráž.)'
+- n: 3
+  text: |-
+    vermalstättet – od „Malstatt“ (určené místo, stanoviště): vachmistrům se vykážou místa stráží. Marginálie: Wohin die Wacht zu führen. (Kam vést stráž.)
+- n: 4
+  text: 'Marginálie: Hoffleut Nachtwacht. (Noční stráž dvořanů.)'
+- n: 5
+  text: 'Marginálie: Hoffleut Tagwacht. (Denní stráž dvořanů.)'

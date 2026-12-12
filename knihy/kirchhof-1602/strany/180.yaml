@@ -1,0 +1,40 @@
+id: '180'
+list: '180'
+strana: verso
+sken: 192
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    gehet / keinen Zug noch Wacht thun. Würde einer oder mehr darüber auff einem Scharmützel oder sonst von Feinden bekommen / vnd auff ein newes gegriffen / ist Hencken sein erstes vnd gewisses.
+  cs: |-
+    konat žádné tažení {Zug} ani stráž {Wacht}. Kdyby přesto někoho z nich nepřátelé v šarvátce {Scharmützel} nebo jinak dostali do rukou a znovu zajali, čeká ho hned a najisto oprátka.
+- typ: odstavec
+  de: |-
+    Die gewöhnliche Ranzion war in Vorzeiten eines Monatliche Besoldung: jetzundt aber darff wol einer drey oder viermal / vnd jmmer höher vnd höher verkaufft / welche letzte Summa / oder noch wol ein gut Theil darzu / wil er anders ledig werden / derselbige Gefangen muß abstatten. Durch solche Schrapperey wirdt mancher / sampt den seinen / ins eusserste Verderben gedrungen.
+  cs: |-
+    Obvyklé výkupné {Ranzion}[^1] činilo za dřívějších časů jeden měsíční žold {Besoldung}. Nyní však bývá leckdo prodán třikrát či čtyřikrát, a pokaždé dráž a dráž; a tuto poslední částku, nebo k ní ještě dobrý kus navíc, musí takový zajatec zaplatit, chce-li vůbec být propuštěn. Takovým vydřiduchstvím[^2] je mnohý i se svými blízkými uvržen do krajní zkázy.
+- typ: nadpis
+  uroven: 2
+  de: XCI. Stürmen ohne Bedacht / plumbs nicht anzufahen.
+  cs: XCI. Útok nezačínat bez rozmyslu a zbrkle
+- typ: odstavec
+  de: |-
+    OHne vorgehende Berahtschlagung vnnd Erkundigung / nemlich / daß man starcke Vermuhtung habe / etwas nutz zuschaffen / das doch auch etwa betrogen / wie ich selbst erfahren / sey niemandt / sage ich / so verwegen (wie auch droben vom Schlagen im Feldt angezogen) einige Festung / wie schlimm vnd vnwehrhafft sie auch anzusehen / mit stürmender Handt anzufallen: Dann ein ander / von dessen Haut es ein Riemen gilt / denckt auch etwas: Daß harte Nüß zu beissen / den Gästen vorgetragen werden. Vnnd warlich / solche Schantzen zu gewinnen / muß der ander Spieler nicht schlimm auffsetzen / oder beyschlagen. Auch wol mehr Sturm verlohren / dann gewonnen seyndt. Geschichts / daß man vngeschafft abweichen muß / werden die in der Festung fürsichtiger / ja / muhtiger vnd trutziger. Bey denen hieraussen aber gebieret es verdrossene / vnwillige vnnd verzagte Leute. Die künfftig sich vor der Laugen fürchten / vnd nicht verlangen tragen / jhnen also zu
+  cs: |-
+    Bez předchozí porady a průzkumu – totiž aby byla silná naděje, že se něco užitečného vykoná, což ovšem také někdy zklame, jak jsem sám zakusil – ať nikdo, pravím, není tak opovážlivý (jak bylo řečeno již výše o bitvě v poli), aby na jakoukoli pevnost {Festung}, ať se zdá sebešpatnější a sebeméně schopná obrany, udeřil útokem. Neboť i ten druhý, jemuž jde o kůži,[^3] také na něco myslí: totiž aby hostům předložil tvrdé ořechy k louskání. A věru, má-li se takové šance vyhrát,[^4] nesmí ten druhý hráč vsadit ani přisadit špatně. Také se už prohrálo víc útoků {Sturm}, než vyhrálo. Stane-li se, že se musí odtáhnout s nepořízenou, jsou ti v pevnosti opatrnější, ba odvážnější a vzdornější. U těch venku to však plodí nevrlé, nevolné a zmalomyslnělé lidi, kteří se napříště bojí louhu a nemají chuť nechat si takto
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: Ranzion. (Výkupné.)
+- n: 2
+  text: |-
+    Schrapperey – hrabivost, vydírání (od „schrappen“ = škrábat, shrabovat).
+- n: 3
+  text: |-
+    von dessen Haut es ein Riemen gilt – doslova „z jehož kůže jde o řemen“; rčení pro toho, komu jde o život, tj. obránce.
+- n: 4
+  text: |-
+    Schantzen – slovní hříčka: „Schanze“ znamená šanci (opevnění) i šanci ve hře (fr. chance, vklad v kostkách); proto „hráč“, „vsadit“ a „přisadit“ (auffsetzen, beyschlagen).

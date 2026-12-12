@@ -1,0 +1,50 @@
+id: '123'
+list: '123'
+strana: recto
+sken: 135
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Dem Profosen sein Gesindt / vnd bey den das Stockhauß / sampt dem Züchtiger. Vnnd dieser Losament sindt angemerckt mit einem Galgen: Also auch vor die Commiß.
+  cs: |-
+    Profousovi {Profosen} [vyhledá ubytování] pro jeho čeleď a u ní šatlavu {Stockhauß} spolu s katem {Züchtiger}. I tato ubytování {Losament} se označí šibenicí; stejně tak i [ubytování] pro komis {Commiß}.[^1]
+- typ: odstavec
+  de: |-
+    Was vberig ist / vberschlägt er / vnnd ordinirts auff die Fähnlein / so viel er sich düncken läst / einem jedern besondern gebüren wölle / vnnd läst die Furierer drümb spielen. Solches geschicht etwa nicht ohn grosses vnnd vieles Schnarcken / Gepöch vnd Zancken der Furierer / wann vielleicht jrer einer ein Hauß oder Losamentlein mehr bekömpt / in sein Quartier / dann die andern: Drümb bleibt auch ein solcher gern am längsten bey dem Befehl / daß er sich nicht baldt läst vberhuyen.
+  cs: |-
+    Co zbude, rozpočítá a rozvrhne na praporce {Fähnlein} podle toho, kolik podle jeho uvážení kterému z nich náleží, a nechá o to furýry {Furierer} losovat.[^2] To se ovšem neobejde bez velkého a hojného bručení, hřmotu a hádek furýrů, když snad jeden z nich dostane do svého kvartýru {Quartier} o dům nebo světničku víc než ostatní. Proto takový furýr také rád zůstává při rozdělování nejdéle, aby se nedal hned ošidit.[^3]
+- typ: odstavec
+  de: |-
+    Als dann durchsihet vnd erforschet jeder Furierer widerumb für sich in sein gefallen Quartier / daß er das beste Losament vor sein Häuptmann behalte / also auch eins dem Leutenampt / Fähnrich / Edelleutrott / Feldtwäybel / die andern Befehlhaber / Feldscherer etc. mit Namen bezeichnet.
+  cs: |-
+    Potom každý furýr zase sám za sebe prohlédne a prozkoumá kvartýr, který mu připadl, aby nejlepší ubytování podržel pro svého hejtmana {Häuptmann}, a stejně tak jedno označí jménem pro poručíka {Leutenampt}, praporečníka {Fähnrich}, šlechtickou rotu[^4], šikovatele {Feldtwäybel}, ostatní velitele {Befehlhaber}, ranhojiče {Feldscherer} atd.
+- typ: odstavec
+  de: |-
+    Lässet darnach der andern / nemlich der Doppelsöldner / Hackenschützen / vnd gemeiner Knechten Rottmeister / jhm jeglicher ein Messer in sein Hut legen / fasset er den Hut oben zusammen / schüttelt die Messer durcheinander / nimpt darnach vnbesehen eines nach dem andern wider herauß / steckets vor die Häuser / wie viel Rotten darinn losiret werden können / so viel Messer / lauffen die Rottmeister hernach / besehen / vnnd wo einer sein Messer vorgesteckt findet / daselbst zeucht er mit seiner Rott hineyn.
+  cs: |-
+    Potom nechá rotmistry {Rottmeister} ostatních, totiž dvojžoldnéřů {Doppelsöldner}, střelců z hákovnic {Hackenschützen} a obyčejných knechtů {Knechten}, aby mu každý vložil do klobouku nůž. Klobouk nahoře sevře, nože v něm protřepe, potom je naslepo jeden po druhém zase vytahuje a zabodává je před domy – kolik rot {Rotten} se v domě může ubytovat, tolik nožů. Rotmistři pak obcházejí a prohlížejí, a kde kdo najde svůj zabodnutý nůž, tam se se svou rotou nastěhuje.[^5]
+- typ: odstavec
+  de: |-
+    Jeglicher Fähnrich stecket sein Fähnlein an seinem Losament zum Fenster hinauß / kan männiglich sein Quartier desto besser finden: Kein Fähnrich gehet auch auß seinem Losament / so wol im Felde als hie / der nicht zuvor bey das Fähnlein jemandt / als den Führer / oder sonst einen Vertrauwten verordnet / ob sich etwas Aufflauff oder Meuterey zutrüge / doch jemandt das Fähnlein / biß er selbst wider darzu käme / in Verwaltung hette.
+  cs: |-
+    Každý praporečník vystrčí svůj praporec u svého ubytování z okna, aby každý tím snáze našel svůj kvartýr.[^6] Žádný praporečník také nevyjde ze svého ubytování – v poli stejně jako zde –, aniž by předtím k praporci ustanovil někoho, totiž vůdce {Führer} nebo jiného spolehlivého muže, aby, kdyby se strhlo nějaké srocení nebo vzpoura {Meuterey}, přece měl někdo praporec ve správě, dokud se k němu sám nevrátí.
+poznamky:
+- n: 1
+  text: |-
+    Commiß – zde zásoby chleba a potravin vydávané na účet válečného pána (komisní chléb), resp. jejich výdejna.
+- n: 2
+  text: 'Marginálie: „Furiern in Stätten.“ (Furýři ve městech.)'
+- n: 3
+  text: |-
+    Čtení „vberhuyen“ je ve skenu zřetelné, význam nejistý (snad „überhauen“ = ošidit, předstihnout); překlad podle souvislosti.
+- n: 4
+  text: |-
+    Edelleutrott – rota šlechticů (Edelleute) v praporci.
+- n: 5
+  text: |-
+    Marginálie: „Wie die Knecht losirt werden.“ (Jak se ubytovávají knechti.)
+- n: 6
+  text: |-
+    Marginálie: „Fähnrichs Gebrauch im Läger.“ (Obyčej praporečníka v ležení.)

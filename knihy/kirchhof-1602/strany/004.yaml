@@ -1,0 +1,53 @@
+id: '004'
+list: '4'
+strana: verso
+sken: 16
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Es ist sich aber vor dem bösen / das ist / vor der Sünden zu hüten / so wirdt dann die Göttliche Hülff vnd Rettung / vermöge seiner Verheissung nicht aussen bleiben / vnd ist bey jm kein Vnderscheidt zu helffen / vnder vielen / oder da kein Krafft ist.
+  cs: |-
+    Je však třeba vystříhat se zlého, to jest hříchu; pak Boží pomoc a záchrana podle jeho zaslíbení nevynechá, a pro něho není rozdílu pomoci mnohým, nebo těm, kdo nemají žádnou sílu.[^1]
+- typ: odstavec
+  de: |-
+    Der Glaub sihet auch auff diese vnd dergleichen Sprüche / der ist mehr / die bey vns sindt / dann die bey jhnen sindt. Bey jnen ist ein fleischlicher Arm / mit vns aber ist der HERR vnser Gott / daß er vns helffe / vnd führe vnsern Streit. Der in euch ist / ist grösser / denn der in der Welt ist.
+  cs: |-
+    Víra hledí také k těmto a podobným výrokům: „Více jest těch, kteří jsou s námi, nežli těch, kteří jsou s nimi.“ „S nimi je paže z masa, s námi však Hospodin, náš Bůh, aby nám pomáhal a vedl naše boje.“ „Ten, který je ve vás, je větší než ten, který je ve světě.“[^2]
+- typ: nadpis
+  uroven: 3
+  de: Summa.
+  cs: Shrnutí
+- typ: odstavec
+  de: |-
+    Hilfft Gott durch Mittel / hält er ob seiner Ordnung: Geschichts ohne Mittel / beweist er seine vollmächtige Krafft.
+  cs: |-
+    Pomáhá-li Bůh skrze prostředky, drží se svého řádu; děje-li se to bez prostředků, prokazuje svou všemocnou sílu.
+- typ: nadpis
+  uroven: 2
+  de: IV. Wie mancherley die Krieg seyen.
+  cs: IV. Kolikerého druhu jsou války
+- typ: odstavec
+  de: |-
+    NVn zum vierdten gebüret sich zu wissen / daß alle Bella, das ist / Kriege / seyen zweyerley / nemlich: Violenta vnnd Defensiva. Erstlich Violenta bella, nennen wir solche Kriege / die ohne einige rechtmässige Vrsach / allein auß Haß / Grimm / Neydt / grossem Reichthumb / Stoltz / Pracht / Rachgierigkeit / Vbermuht vnd Ehrgeitz / so alle der Vnsinnigkeit verwandt / vnnd keine maß zu halten gewohnet seynd / von hochmütigen Köpffen Vrsprung haben / vnnd einen andern ohn alle Vrsach beleydigen / vberwältigen / beschädigen / vnnd vnder sich zwingen.
+  cs: |-
+    Nyní za čtvrté se sluší vědět, že všechny války (bella) jsou dvojího druhu, totiž útočné (violenta) a obranné (defensiva).[^3] Za prvé útočnými válkami (violenta bella) nazýváme takové války, které bez jakékoli oprávněné příčiny, jen z nenávisti, zloby, závisti, velkého bohatství, pýchy, okázalosti, mstivosti, zpupnosti a ctižádosti – vlastností, jež jsou všechny spřízněny s nerozumem a nejsou zvyklé zachovávat míru – vycházejí z hlav zpupných lidí a bez jakékoli příčiny jiného urážejí, přemáhají, poškozují a podrobují si ho.
+- typ: odstavec
+  de: |-
+    Defensiva bella aber haben daher diesen Namen / darümb / daß sie zur billigen zugelassenen Noht vnd Gegenwehr / oder die vnbefügte Vberziehung deß Feindts zuvor kommen / oder in Hindernuß zu bringen / angefangen werden. Wann dann ein Christliche Oberkeit / je darumb fürnemlich / vnd in sonderheit von Gott
+  cs: |-
+    Obranné války (defensiva bella) však mají toto jméno proto, že se zahajují k oprávněné a dovolené nutné obraně a odporu, anebo k tomu, aby se předešlo neoprávněnému vpádu nepřítele nebo aby se mu zabránilo.[^4] Neboť když křesťanská vrchnost {Oberkeit} právě proto především a zvláště od Boha
+poznamky:
+- n: 1
+  text: |-
+    Odstavec v tisku začíná bez odsazení, proto je veden jako pokračování 4. článku z předchozí strany (kustoda „Es ist“). Marginálie: „2. Par. 25. Deut. 23. Levit. 26. Deut. 21. 2. Par. 24.“ Poslední myšlenka parafrázuje 2 Pa 14,10 (11) („Hospodine, není rozdílu u tebe, pomoci mnohým nebo těm, kteří nemají žádné síly“).
+- n: 2
+  text: |-
+    Marginálie: „4. Reg. 6. 2. Par. 52. 1. Joh. 4.“ (první číslice je nezřetelná, spíše 4 než 1). Citováno 2 Kr 6,16 (ve Vulgátě 4. Reg. 6), 2 Pa 32,8 (tisk „52“ je chyba, 2. kniha Paralipomenon má jen 36 kapitol) a 1 J 4,4.
+- n: 3
+  text: 'Marginálie: „Violenta & Defensiva bella.“ (útočné a obranné války).'
+- n: 4
+  text: |-
+    Marginálie: „Notwehr recht / vnnd zugelassen.“ („Nutná obrana je oprávněná a dovolená.“)
