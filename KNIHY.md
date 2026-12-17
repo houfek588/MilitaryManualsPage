@@ -1,6 +1,6 @@
 # Knihy edice
 
-Katalog knih v `knihy/` (27 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
+Katalog knih v `knihy/` (28 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
 Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání knihy [PRIDANI_KNIHY.md](PRIDANI_KNIHY.md).
 Údaje o knize a skenu jsou závazně v `knihy/<kniha>/kniha.yaml` – při přidání knihy doplň i tento přehled.
 
@@ -45,6 +45,12 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   rukopis** kolem 1540, BnF Français 650, `jazyk: fr`, foliováno; věnovací exemplář pro Františka I. s kresbami šiků
   v ozdobných rámech a skládanými tabulemi fol. 31–40; sken Gallica (f = zobrazení), přepis paleograficky z PDF,
   protože Gallica blokuje automatický přístup; list N r = f 2N + 5, skládané listy N r = f 4N − 56, N v = f 4N − 55)
+- `machiavelli-1521` (Niccolò Machiavelli, Libro della arte della guerra, Florencie 1521 – **italský originál**,
+  `jazyk: it`, foliováno od titulu, první vydání; dialog Fabrizia Colonny s mladými Florenťany v sedmi knihách,
+  obrazce šiků a ležení s vysvětlivkami značek na 115 v; sken Real Academia de la Historia, Madrid, 2/3441
+  (Public Domain Mark) – RAH nemá IIIF a stahování chrání ověřením proti robotům, proto jsou náhledy skenů z PDF
+  uložené v `obrazky/sken-NNNN.jpg`; list N r = sken 2N + 7; OCR není, pomůckou ke čtení je moderní text
+  Wikisource v `zdroje/wikisource/`; španělské zpracování téhož díla je `salazar-1536`)
 - `salazar-1536` (Diego de Salazar, Tratado de re militari, Alcalá de Henares 1536 – **španělský originál**, `jazyk: es`,
   foliováno; dialog Gonzala Fernándeze de Córdoba („Gran Capitán“) s vévodou z Nájery v sedmi knihách, volné
   přepracování Machiavelliho „Dell'arte della guerra“; sken BSB bsb10196118 (NoC-NC), přepis ze skenu, OCR BSB jen
@@ -109,6 +115,9 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
 - `ott-1530` – Michael Ott von Echterdingen (připisováno), *Kriegsordnung*, [Augsburg, Silvan Otmar, kolem 1530]
   (VD16 O 1451). Sken: Bayerische Staatsbibliothek München, Res/2 A.lat.b. 788#Beibd.1,
   [bsb00089558](https://www.digitale-sammlungen.de/de/view/bsb00089558) – Public Domain Mark 1.0.
+- `machiavelli-1521` – Niccolò Machiavelli, *Libro della arte della guerra*, Florencie, dědicové Filippa di Giunta,
+  16. 8. 1521. Sken: Real Academia de la Historia, Madrid, 2/3441,
+  [Biblioteca Digital RAH](https://bibliotecadigital.rah.es/es/consulta/registro.do?id=44667) – Public Domain Mark 1.0.
 - `salazar-1536` – Diego de Salazar, *Tratado de re militari*, Alcalá de Henares, Miguel de Eguía, 1536 (BV001489751).
   Sken: Bayerische Staatsbibliothek München, Res/2 App.mil. 35, [bsb10196118](https://www.digitale-sammlungen.de/de/view/bsb10196118)
   – rightsstatements.org NoC-NC 1.0.

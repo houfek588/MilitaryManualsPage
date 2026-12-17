@@ -1,0 +1,39 @@
+id: 012v
+list: '12'
+strana: verso
+sken: 33
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    medesimi fare un esercito, non possono fare cosi spesso danni graui, nondimeno ne hanno fatti assei uolte. Come io ui dissi di Francesco & di Sforza suo padre, & di Braccio da Perugia, si che questa usanza di tenere le genti d'arme io non la appruouo, & è corrotta, & puo fare inconuenienti grandi.
+  cs: |-
+    vytvořit vojsko {esercito}, nemohou tak často působit těžké škody; přesto jich mnohokrát[^1] způsobili, jak jsem vám vyprávěl o Francescovi a o Sforzovi, jeho otci, a o Bracciovi z Perugie. Takže tento zvyk vydržovat těžkou jízdu {genti d'arme} neschvaluji: je zkažený a může působit velké nepříjemnosti.
+- typ: odstavec
+  de: |-
+    COSIMO. Vorresti uoi fare sanza? ò tenendone, come le uorresti tenere?
+  cs: |-
+    **Cosimo.** Chtěl byste se bez ní obejít? Nebo kdybyste ji měl, jak byste ji chtěl vydržovat?
+- typ: odstavec
+  de: |-
+    FABRITIO. Per uia d'ordinanza, non simile à quella del Re di Francia, perche la è pericolosa & insolente come la nostra, ma simile à quelle degli antichi. Iquali creauano la caualleria de subditi loro, Et ne tempi di pace gli mandauano alle case loro à uiuere delle loro arti, come piu largamente, prima finisca questo ragionamento disputero. Si che se hora questa parte di esercito, puo uiuere in tale esercitio, anchora quando sia pace, nasce dall'ordine corrotto. Quanto alle prouisioni che si riserbano à me & aglialtri capi, ui dico che questo medesimamente è uno ordine corrottissimo. Perche una sauia Republica non le debbe dare ad alcuno, anzi debbe operare per capi nella guerra i suoi cittadini, & à tempo di pace uolere che ritornino all'arte loro. Cosi anchora uno sauio Re, ò e non le debbe dare, ò dandole debbono essere le cagioni, ò per premio di alcuno egregio fatto, ò per uolersi ualere duno huomo, cosi nella pace, come nella guerra. Et perche uoi allegaste me, io uoglio essemplificare sopra di me, Et dico non hauer mai usata la guerra per arte, perche l'arte mia è gouernare i miei subditi & defendergli, & per potergli defendere amare la pace & saper fare la guerra, Et il mio Re non tanto mi premia & stima per intendermi io della guerra, quanto per
+  cs: |-
+    **Fabrizio.** Formou domobrany {ordinanza},[^2] ne však podobné té, kterou má francouzský král, protože ta je nebezpečná[^3] a zpupná jako naše, nýbrž podobné domobranám starých, kteří tvořili jízdu {caualleria} ze svých poddaných a v časech míru je posílali domů, aby žili ze svých řemesel, jak to obšírněji vyložím, než tento rozhovor skončí. Může-li tedy nyní tato část vojska žít z této činnosti i tehdy, když je mír, pochází to ze zkaženého řádu. Pokud jde o služné, které je vyhrazeno mně a jiným velitelům, pravím vám, že i to je nanejvýš zkažený řád. Moudrá republika je totiž nemá dávat nikomu, nýbrž má ve válce užívat jako velitelů svých občanů a v časech míru chtít, aby se vrátili ke svému řemeslu. Tak také moudrý král je buď nemá dávat, nebo, dává-li je, musí k tomu mít důvod: buď odměnit nějaký vynikající čin, nebo chtít využít nějakého muže v míru stejně jako ve válce. A protože jste uvedl[^4] mne, chci to doložit na sobě: pravím, že jsem nikdy neprovozoval válku jako řemeslo, neboť mým řemeslem je spravovat své poddané a bránit je, a abych je mohl bránit, milovat mír a umět vést válku; a můj král[^5] mě neodměňuje a neváží si mě ani tak proto, že rozumím válce, jako proto, že
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „assei uolte“ (tisková chyba za „assai uolte“, mnohokrát); stejně v exempláři RAH, Errata neopravují.
+- n: 2
+  text: |-
+    „Ordinanza“ – zde dvojí smysl: francouzské „ordonnance“, stálé kompanie těžké jízdy (compagnies d'ordonnance) zřízené Karlem VII. roku 1445, a Machiavelliho „ordinanza“, florentská domobrana z vlastních poddaných, kterou sám roku 1506 zorganizoval. Fabrizio chce jízdu odváděnou z poddaných podle antického vzoru, ne stálou placenou jízdu.
+- n: 3
+  text: |-
+    Tisk má „perche la è pericolosa“; Errata (123 v) opravují na „perch'ella“ (Car. xij. uer. xxxix), význam se nemění.
+- n: 4
+  text: |-
+    Tisk má „allegaste“; Errata (123 v) opravují na „allegasti“ (Car. xij. uer. lv).
+- n: 5
+  text: |-
+    Fabrizio Colonna sloužil Ferdinandu Aragonskému jako králi neapolskému. Machiavelli tak paradoxně vkládá kritiku kondotiérství do úst kondotiérovi.

@@ -1,0 +1,95 @@
+id: machiavelli-1521
+nazev: Kniha o umění války
+nazev_orig: Libro della arte della guerra
+podtitul: 'Libro della arte della guerra di Niccolo Machiavegli cittadino et segretario fiorentino.'
+autor: Niccolò Machiavelli
+autor_razeni: 'Machiavelli, Niccolò'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: '1469–1527, florentský státník a spisovatel, sekretář Druhé kanceláře a Rady deseti Florentské republiky (1498–1512), organizátor florentské domobrany (ordinanza, 1506); autor Vladaře a Rozprav o prvních deseti knihách Tita Livia'
+vydani: 'Florencie, dědicové Filippa di Giunta, 16. srpna 1521'
+rok: 1521
+katalog: 'Real Academia de la Historia, Madrid, 2/3441 (olim 2-5-7/3171; ex libris knihovny E. F. San Román)'
+rozsah: '124 listů (a–p⁸, q⁴), 8°, kurzíva, dřevořezové obrazce šiků a ležení'
+jazyk: it          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ITALSKÝ text a tvary
+jazyk_orig: italština (florentský tisk 1521)
+popis: >-
+  Jediné Machiavelliho dílo vytištěné za jeho života: dialog v sedmi knihách, v němž kondotiér Fabrizio Colonna
+  v zahradách Cosima Rucellaie ve Florencii vykládá mladým Florenťanům, jak obnovit vojsko podle římského vzoru.
+  Odvod a výcvik vlastních občanů místo žoldnéřů, zbraně a šikování pěchoty (bataillon), jízda, dělostřelectvo, bitva,
+  pochod, ležení, obléhání a opevnění měst; na konci obrazce šiků a ležení. Věnováno Lorenzu di Filippo Strozzi.
+prekladatel: Přepis ze skenu a překlad s pomocí LLM, 2026.
+strankovani: folio
+strany_poznamka: >-
+  Listy jsou počítány od titulního listu (titul = fol. 1 r, rub prázdný); tištěná foliace začíná listem 2 a s tímto
+  počítáním souhlasí. Proemio (věnování Lorenzu Strozzimu) fol. 2 r – 3 r (3 v prázdná), knihy I–VII fol. 4 r – 115 r, „A chi legge“
+  a vysvětlivky značek 115 v – 116 r, obrazce šiků a ležení 116 v – 123 r (tištěná foliace zde omylem 16–20 místo
+  116–120), errata 123 v – 124 r s registrem archů a tiráží, tiskařský znak Giuntů 124 v.
+zdroj_textu: 'Italský text je přepsán podle digitalizace Real Academia de la Historia (Biblioteca Digital RAH, 2/3441) a zkontrolován na exempláři Biblioteca Nazionale Centrale di Firenze (Teca Digitale, Edit16 CNCE 28762)'
+
+sken:
+  instituce: Biblioteca Nazionale Centrale di Firenze
+  kratce: BNCF
+  portal: Teca Digitale BNCF
+  paticka: 'Sken: Biblioteca Nazionale Centrale di Firenze, Teca Digitale (CC BY-NC 4.0)'
+  signatura: Teca Digitale BNCF00004084922
+  id: BNCF00004084922
+  url_dilo: https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF00004084922
+  url_strana: https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF0000{erara_id}&azione=showImg
+  url_obrazek: obrazky/bncf-{sken4}.jpg
+  zaklad_id: 4084922
+  licence: 'CC BY-NC 4.0 (Biblioteca Nazionale Centrale di Firenze, Teca Digitale); tisk 1521 je volné dílo'
+  poznamka: >-
+    Sken = pořadí snímku v prohlížeči Teca Digitale BNCF; snímek má id objektu BNCF0000 + (4084922 + sken), odkaz
+    „Otevřít“ vede přímo na snímek strany. Exemplář má složku i (listy 65–72) svázanou dvakrát (snímky 138–153 a
+    znovu 154–169, BNCF je popisuje jako 63 r sic …), proto list N r = sken 2N + 8 pro N ≤ 72 a 2N + 24 pro N ≥ 73 (N v o jedna víc); převod ověřen na všech
+    246 stranách proti popisům snímků BNCF. Snímky 1–9 a 274–281 jsou vazba a předsádky, skeny 11 a 15 prázdné strany (rub titulu, 3 v).
+    Na titulu tohoto exempláře je jméno autora přeškrtané inkoustem. Náhledy (asi 456 × 700 px, větší BNCF
+    nevydává) jsou uloženy u edice (obrazky/bncf-NNNN.jpg). Text byl původně přepsán podle exempláře Real
+    Academia de la Historia, Madrid, 2/3441 (Biblioteca Digital RAH, Public Domain Mark; náhledy jen asi 250 × 440 px,
+    uložené v raw/machiavelli-1521/rah) a celý zkontrolován na exempláři BNCF; sazba obou exemplářů souhlasí až na
+    092v („uittoriose“ BNCF × „uittorioso“ RAH; text podle BNCF) a možná 028r a 092r (viz poznámky stran).
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je ITALSKY (Florencie, Giunta 1521, první vydání). Pole `de` obsahuje italský text. OCR
+  není – text přepisuj ZE SKENU (obrazky/bncf-NNNN.jpg, exemplář BNCF, asi 456 × 700 px; čti zvětšený výřez a
+  pomáhej si textem Wikisource). Pomůckou ke čtení je moderní text Wikisource
+  (zdroje/wikisource/, modernizovaný pravopis a interpunkce, jiné členění) – NIKDY ho nekopíruj do `de`, pravopis
+  i interpunkce jsou podle tisku 1521. Sazba je kurzíva, oktáv. Zachovej pravopis tisku (u/v: hauere, uirtu; et, &;
+  h: huomo, hebbe; ti/tti: militia, gratia; z/zz: forteza; apostrofy a spojení slov podle tisku), dlouhé ſ převáděj na
+  s, zkratky s vlnovkou rozepiš (q̃ → que, cõ → con, ẽ → en, ꝑ → per, p̃ → pre, ã → an / am), akcenty podle tisku (à, è,
+  ò jako předložky a slovesa; tisk často NEMÁ akcent u budoucího času a minulých tvarů – diro, sara, mostro –
+  nedoplňuj ho podle moderního pravopisu), zkratky s tečkou (Rep., Repu.) rozepiš (Republica), ligaturu ct
+  přepisuj ct (factione). SPOJENÍ SLOV podle tisku jen tam, kde mezera na snímku BNCF zřetelně chybí (příklonky
+  se slovesem: sene, sidisse; iquali, ilquale, laquale; gli + samohláska: glialtri, gliordini; illuogo, illoro);
+  při pochybnosti piš zvlášť. Vynech živé záhlaví (LIBRO / PRIMO …), číslo listu, signatury (a ij) a kustody.
+
+  STRUKTURA: titul (fol. 1 r, sken 10); PROEMIO – věnování Lorenzu di Filippo Strozzi 2 r – 3 r (3 v prázdná); LIBRO PRIMO 4 r (sken 16),
+  SECONDO 23 r (sken 54), TERZO 45 v (sken 99), QUARTO 61 v (sken 131), QUINTO 71 v (sken 151), SESTO 82 v (sken 189),
+  SETTIMO 100 r (sken 224); konec knihy VII „Fine del Settimo et ultimo Libro“ 115 r; „Niccolo Machiavegli … a chi legge“
+  s vysvětlivkami značek 115 v; popis obrazců 116 r; obrazce FIGURA PRIMA – SETTIMA 116 v – 123 r; ERRATA 123 v – 124 r,
+  REGISTRVM a tiráž 124 r; tiskařský znak Giuntů (lilie) 124 v. Úroveň 1 = titul, Proemio, jednotlivé knihy („Libro primo
+  dell'arte della guerra di Niccolo Machiavegli … a Lorenzo di Filippo Strozzi“ – celý nadpis), A chi legge, obrazce,
+  errata; úroveň 2 = jednotlivé obrazce (Figura prima …). Jiné nadpisy NEVYMÝŠLEJ (kapitoly kniha nemá).
+
+  DIALOG: mluvčí jsou Fabrizio Colonna (FABRITIO), Cosimo Rucellai (COSIMO), Zanobi Buondelmonti (ZANOBI), Battista
+  della Palla (BATISTA) a Luigi Alamanni (LVIGI). Jméno mluvčího je v tisku verzálkami uprostřed řádku a replika
+  pokračuje v témže odstavci. Každá replika = nový blok `odstavec` (i když tisk nezačíná nový řádek); v `de` jméno
+  ponech, jak je v tisku („FABRITIO. Io credo …“), v `cs` dej na začátek tučně v ustálené podobě: **Fabrizio.**,
+  **Cosimo.**, **Zanobi.**, **Battista.**, **Luigi.** Delší replika může mít více odstavců podle tisku.
+
+  OBRAZCE (116 v – 123 r): šiky a ležení sazené z písmen a značek; jejich význam vysvětluje tabulka na 115 v (značka
+  → Fanti con lo scudo, Fanti con la picca, Capidieci, Veliti ordinarij, Veliti straordinarij, Centurioni,
+  Connestaboli, Capo del battaglione, Capitano generale, Il suono, La bandiera, Huomini d'arme, Cavagli leggieri,
+  Artiglierie). Tabulku na 115 v převeď jako `tabulka` (značka | italsky | česky); značky přepiš co nejvěrněji
+  Unicode znaky a nejisté popiš v poznámce. Každá strana obrazců = nadpis úrovně 2 + blok `obrazek` (celá strana
+  obrazky/bncf-NNNN.jpg nebo výřez) s podrobným `popis`: co obrazec ukazuje podle popisu na 116 r a v knihách III, V a VI,
+  přepis a překlad nápisů (CARRIAGGI ET DISARMATI, FRONTE, via di piazza …).
+
+  TERMINOLOGIE: závazné sjednocení je v zdroje/ZADANI_REVIZE.md a v glosáři knihy. Hlavní rozhodnutí:
+  capitano = vojevůdce (velitel vojska; rozhodnutí autora projektu 2026-12-16), capitano generale = vrchní vojevůdce,
+  capo generale = hlavní velitel (bataillonu), ordinanza = domobrana, battaglione = bataillon, battaglia = šik,
+  giornata = bitva, zuffa = srážka, huomini d'arme = kyrysníci, connestabile = konetábl, capidieci = desátník,
+  veliti = velité, scudati = štítonoši, scoppiettieri = střelci, suono = hudba, alloggiamento = ležení, deletto =
+  odvod, fortezza = pevnost. Antická jména a místa česky v ustálené podobě (Annibale → Hannibal, Cesare → Caesar,
+  Scipione → Scipio, Pirro → Pyrrhos). Salazar 1536 (knihy/salazar-1536) je španělské zpracování téhož díla.

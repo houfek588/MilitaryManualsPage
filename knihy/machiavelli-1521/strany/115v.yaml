@@ -1,0 +1,65 @@
+id: 115v
+list: '115'
+strana: verso
+sken: 255
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: NICCOLO Machiauegli cittadino & Secretario Fiorentino a chi leggie.
+  cs: Niccolò Machiavelli, florentský občan a sekretář, čtenáři.[^1]
+- typ: odstavec
+  de: |-
+    Io credo che sia necessario à uolere che uoi Lettori possiate sanza difficulta intendere lordine delle battaglie & degli eserciti, & degli alloggiamenti secondo che nella narratione si dispone, mostrarui le figure di qualunque di loro. Donde conuiene prima dichiararui sotto quali segni ò, caratteri i fanti, i cauagli & ogni altro particulare membro si dimostra.
+  cs: |-
+    Domnívám se, že máte-li vy, čtenáři, bez obtíží porozumět uspořádání šiků {battaglie}, vojsk {eserciti} i ležení {alloggiamenti}, jak je ve výkladu popsáno, je nutné ukázat vám obrazce každého z nich. Proto je třeba vám nejprve vysvětlit, jakými znaky či literami se v nich značí pěšáci, jezdci a každá jiná jednotlivá složka [vojska].
+- typ: odstavec
+  de: Sappiate adunque che questa lettera.
+  cs: Vězte tedy, že tato litera
+- typ: tabulka
+  de:
+  - ['O', 'significa Fanti con lo scudo']
+  - ['ó', 'Fanti con la picca']
+  - ['X', 'Capidieri']
+  - ['r', 'Veliti ordinarij']
+  - ['t', 'Veliti straordinarij']
+  - ['C', 'Centurioni']
+  - ['ƨ', 'Connestaboli delle battaglie.']
+  - ['Φ', 'Capo del battaglione']
+  - ['ω', 'Capitano generale.']
+  - ['s', 'Il suono']
+  - ['Z', 'La bandiera']
+  - ['‘φ’', 'Huomeni d''arme']
+  - ['Y', 'Cauagli leggieri']
+  - ['θ', 'Arteglierie']
+  cs:
+  - ['O', 'znamená: štítonoši (pěšáci se štítem)[^2]']
+  - ['ó', 'pikenýři (pěšáci s píkou {picca})']
+  - ['X', 'desátníci {Capidieci}[^3]']
+  - ['r', 'řádní velité {Veliti ordinarij}[^4]']
+  - ['t', 'mimořádní velité {Veliti straordinarij}']
+  - ['C', 'setníci {Centurioni}']
+  - ['ƨ', 'konetáblové {Connestaboli} šiků[^5]']
+  - ['Φ', 'hlavní velitel bataillonu {Capo del battaglione}']
+  - ['ω', 'vrchní vojevůdce {Capitano generale}']
+  - ['s', 'hudba {suono}[^6]']
+  - ['Z', 'prapor {bandiera}']
+  - ['‘φ’', 'kyrysníci {Huomini d''arme}[^7]']
+  - ['Y', 'lehká jízda {Cauagli leggieri}']
+  - ['θ', 'dělostřelectvo {Arteglierie}']
+poznamky:
+- n: 1
+  text: Doslova „kdo čte“ (a chi leggie). Úvod k obrazcům šiků a ležení, které následují na listech 116 v – 123 r; jejich stručný přehled je na [[116r|následující straně]]. Nad nadpisem je živé záhlaví LIBRO (jako na všech rubech knihy VII), na pravé straně je proto v tisku ještě záhlaví SETTIMO. V exempláři BNCF je jméno autora v nadpisu přeškrtnuto inkoustem (zásah majitele, Machiavelli byl na Indexu); v exempláři RAH je čitelné.
+- n: 2
+  text: Značky v levém sloupci jsou převedeny nejbližšími znaky Unicode (O – velký kroužek; ó – malý kroužek s čárkou vpravo nahoře, v obrazcích kroužek se šikmým tahem = píka; X – křížek; r a t – drobná písmena; ƨ – znak podobný otazníku bez tečky, v obrazcích otočený jako 9; Φ – kroužek přeškrtnutý svislou čarou; ω – dvojitá smyčka, v obrazcích naležato jako 3 nebo 8; s – tučné s, v obrazcích i ʃ nebo ~; Z – v obrazcích otočené jako И nebo 2; ‘φ’ – φ s čárkami po obou stranách; θ – plný ovál se špičkou, v obrazcích přeškrtnutý ovál = dělo). Moderní vydání (Wikisource) uvádí jinou, zjednodušenou sadu písmen (o, n, x, v, u, C, T, D, A, s, z, r, e, θ).
+- n: 3
+  text: Tisk má „Capidieri“ – tisková chyba za „Capidieci“ (desátníci); Errata ji neuvádějí.
+- n: 4
+  text: Velité (veliti) – lehká pěchota pojmenovaná podle římských velitů. Řádní (ordinarij) patří ke každému šiku (50 na šik) a stojí po jeho bocích, mimořádní (straordinarij) tvoří samostatný oddíl bataillonu (500 mužů), viz výklad v knize II.
+- n: 5
+  text: Konetábl (connestabile) – u Machiavelliho velitel jednoho šiku (battaglia) o 450 mužích; v sestaveném šiku stojí s praporem a hudbou v mezeře mezi řadami pík a štítonošů (kniha II). Mimořádní pikenýři bataillonu mají tři vlastní konetábly.
+- n: 6
+  text: Il suono – „zvuk“, tj. hudebníci, kteří dávají povely zvukem (buben, trubka, píšťala); v obrazcích stojí spolu s praporem vedle velitele.
+- n: 7
+  text: Tisk má „Huomeni d'arme“ (za obvyklé „huomini“); tvar „huomeni“ se v knize vyskytuje i jinde (114 v).

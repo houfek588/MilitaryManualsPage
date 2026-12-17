@@ -1,0 +1,168 @@
+# Knižní specifika a přepisy glosáře pro machiavelli-1521 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/<jazyk>.yaml.
+# Homonyma it.yaml a návrhy hesel z dávek doplní hlavní relace po překladu (agenti glosář needitují).
+
+hesla:
+# --- Účastníci dialogu a adresát věnování
+- id: fabrizio-colonna
+  cs: Fabrizio Colonna
+  kategorie: osoby
+  tvary: [Fabritio Colonna, Fabritio]
+  hledat: [\bFabrizi\w*]
+  pozn: Fabrizio Colonna (asi 1460–1520), římský šlechtic a kondotiér ve službách Aragonců, Francie a Španělska, velkokonstábl Neapolského království; hlavní mluvčí dialogu.
+- id: cosimo-rucellai
+  cs: Cosimo Rucellai
+  kategorie: osoby
+  tvary: [Cosimo Rucellai]
+  hledat: [\bRucellai\w*]
+  pozn: Cosimo Rucellai (1494–1519), florentský šlechtic a básník, hostitel humanistického kroužku v zahradách Orti Oricellari, kde se dialog odehrává; v době vydání už nežil.
+- id: zanobi-buondelmonti
+  cs: Zanobi Buondelmonti
+  kategorie: osoby
+  tvary: [Zanobi Buondelmonti, Zanobi]
+  hledat: [\bZanobi\w*]
+  pozn: Zanobi Buondelmonti (1491–1527), florentský šlechtic z kroužku Orti Oricellari, Machiavelliho přítel (věnoval mu Rozpravy o Liviovi); účastník dialogu.
+- id: battista-della-palla
+  cs: Battista della Palla
+  kategorie: osoby
+  tvary: [Batista della Palla, Batista]
+  hledat: [\bBattist\w* della Pall\w*]
+  pozn: Battista della Palla (1489–1532), florentský obchodník s uměním a diplomat z kroužku Orti Oricellari; účastník dialogu.
+- id: luigi-alamanni
+  cs: Luigi Alamanni
+  kategorie: osoby
+  tvary: [Luigi Alamanni, Luigi]
+  hledat: [\bAlamann\w*]
+  pozn: Luigi Alamanni (1495–1556), florentský básník z kroužku Orti Oricellari, po spiknutí proti Medicejským 1522 ve vyhnanství ve Francii; nejmladší účastník dialogu.
+- id: lorenzo-strozzi
+  cs: Lorenzo di Filippo Strozzi
+  kategorie: osoby
+  tvary: [Lorenzo di Filippo Strozzi, Lorenzo Strozzi]
+  hledat: [\bStrozz\w*]
+  pozn: Lorenzo di Filippo Strozzi (1482–1549), florentský patricij a literát, bratr Filippa Strozziho mladšího; jemu je dílo věnováno.
+
+# --- Rozhodnutí autora projektu (2026-12-16): capitano = vojevůdce (velitel vojska), ne kapitán
+- id: vojevudce
+  tvary: [capitano, capitani, capitanio, Capitano, Capitani]
+  pozn: Capitano – u Machiavelliho velitel celého vojska (lat. dux, imperator), antický i současný; nikoli hodnost kapitána setniny. Kondotiéři mají v překladu podle smyslu „kapitán“ bez odkazu.
+- id: kapitan
+  vynechat: true
+- id: vrchni-vojevudce
+  cs: vrchní vojevůdce
+  kategorie: velitele
+  tvary: [capitano generale, capitani generali, capitanio generale, Capitano generale]
+  hledat: [\bvrchní\w* vojevůd\w*]
+  pozn: Capitano generale – vrchní velitel vojska složeného z více bataillonů.
+- id: generalni-kapitan
+  vynechat: true
+
+# --- Kolize s it.yaml: v této knize jiný význam
+- id: domobrana
+  tvary: [ordinanza, ordinanze]
+  pozn: Ordinanza – vojsko z vlastních poddaných, odvedené a cvičené v míru; Machiavelli ji sám zřídil ve Florencii (1506). Kde jde o bitevní šik, je slovo bez odkazu.
+- id: kyrysnik
+  tvary: [huomini d'arme, huomo d'arme, huomoni d'arme]
+  pozn: Huomini d'arme – těžcí jezdci v plné zbroji s kopím (francouzští gens d'armes, italské kompanie), u Machiavelliho vždy kyrysníci.
+- id: strettnuti
+  cs: bitva
+  tvary: [giornata, giornate, fatto d'arme]
+  hledat: [\bbitv\w*]
+  pozn: Giornata – rozhodující bitva vojsk v poli („fare giornata“ = svést bitvu); zuffa = srážka.
+- id: lezeni
+  tvary: [alloggiamento, alloggiamenti]
+  pozn: Alloggiamento – ležení vojska jako celek i jednotlivé ubytování v něm (podle smyslu „ubytování“).
+- id: palisada
+  tvary: [steccato, steccati]
+  pozn: Steccato – ohrada ležení ze zaražených kůlů; u Machiavelliho nikoli kolbiště.
+- id: most          # ponte/ponti: v it.yaml homonymum s bodem kvadrantu – zde vždy most
+- id: zebrik        # scale: v it.yaml homonymum s měřítkem – zde žebřík
+- id: kuse
+  tvary: [balestra, balestre]
+- id: balista
+  tvary: [balista, baliste]
+  nahradit_tvary: true
+- id: stit
+  tvary: [scudo, scudi, rotella, rotelle]
+  pozn: Scudo – velký štít Machiavelliho štítonošů (po římském vzoru); rotella – kulatý štítek velitů a důstojníků.
+- id: ohnivy-stit
+  tvary: [rotella di fuoco, rotelle di fuoco, rotella de fuoco, rotelle de fuoco]
+  nahradit_tvary: true
+- id: zold
+  tvary: [soldo, soldi]
+  pozn: Soldo – žold a žoldnéřská služba („esercito del soldo“, „stare al soldo“); nikoli mince sold.
+- id: sold
+  vynechat: true
+- id: pevnost
+  tvary: [fortezza, fortezze]
+  pozn: Fortezza – pevnost, tvrz (městská citadela); opevnění obecně je fortificatione.
+- id: hudba
+  tvary: [suono, suoni]
+  pozn: Suono – signální hudba (buben, trubka, píšťala) a její hráči, kterými velitel dává povely; v obrazcích značka hudby.
+- id: skorpion
+  tvary: [scorpione, scorpioni]
+- id: stir
+  vynechat: true
+- id: zimoviste
+  tvary: [stanze]
+- id: principove
+  tvary: [principi]
+  pozn: Principes – druhá linie římské legie; jinde „principi“ = vladaři, knížata (bez odkazu).
+
+# --- Machiavelliho bataillon
+- id: hlavni-velitel
+  cs: hlavní velitel (bataillonu)
+  kategorie: velitele
+  tvary: [capo generale, capi generali, capo del battaglione, capo generale del battaglione, capo generale di tutto il battaglione]
+  hledat: [\bhlavní\w* velitel\w*]
+  pozn: Capo generale – velitel jednoho bataillonu (6 000 pěšáků); nad více bataillony stojí vrchní vojevůdce.
+- id: ctvercove-vojsko
+  cs: čtvercové vojsko
+  kategorie: jednotky
+  tvary: [esercito quadrato]
+  hledat: [\bčtvercov\w* vojsk\w*]
+  pozn: Esercito quadrato – pochodový šik do čtverce se zavazadly uprostřed (lat. agmen quadratum), kniha V a obrazec 5.
+
+# --- Návrhy z revize (2026-12-16)
+- id: trubka              # tromba je u Machiavelliho hudební nástroj, ne ohnivá trouba
+  tvary: [tromba, trombe, tromba capitana]
+- id: ohniva-trouba
+  tvary: [tromba de fuoco, trombe de fuoco, tromba di fuoco, trombe di fuoco]
+  nahradit_tvary: true
+- id: oddil               # squadra = oddíl, ne kvadrant
+  tvary: [squadra, squadre]
+- id: kvadrant
+  vynechat: true
+- id: bagaz               # impedimenti = zavazadla (ZADANI_REVIZE)
+  tvary: [impedimenti, impedimento]
+- id: tren
+  tvary: [carriaggi, carriaggio]
+  nahradit_tvary: true
+- id: tabor               # v této knize jen „ležení“
+  vynechat: true
+- id: vykupne
+  tvary: [taglia, taglie]
+- id: bok-siku
+  tvary: [fianco, fianchi]
+- id: tyl
+  tvary: [coda, spalle]
+- id: prostranstvi        # piazza = prostranství v šiku / ležení
+- id: polni-znameni
+  tvary: [segno, segni]
+- id: predvoj
+  tvary: [antiguardo, antiguardi]
+- id: zadni-voj
+  tvary: [retroguardo, retroguardi]
+- id: magister-equitum
+  tvary: [maestro de cauagli]
+- id: nebojovnici
+  tvary: [huomini disarmati]
+- id: holenice
+  tvary: [stinieri]
+- id: partyzana
+  tvary: [partigiane]
+- id: rucnice
+  tvary: [scoppitto]
+- id: prak
+  tvary: [fromba]
+- id: padaci-mriz
+  tvary: [cateratta, cateratte]

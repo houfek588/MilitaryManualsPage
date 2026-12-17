@@ -1,0 +1,53 @@
+id: 045v
+list: '45'
+strana: verso
+sken: 99
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    LIBRO TERZO DELL'ARTE DELLA guerra di Niccolo Machiauegli cittadino & Secretario Fiorentino, à Lorenzo di Filipppo Strozzi.
+  cs: |-
+    Kniha třetí o umění války Niccola Machiavelliho, florentského občana a sekretáře, Lorenzu di Filippo Strozzimu.[^1]
+- typ: odstavec
+  de: |-
+    COSIMO. POI CHE noi mutiamo ragionamento, io uoglio che si muti domandatore. Perche io non uorrei essere tenuto presuntuoso, il che sempre ho biasimato ne gli altri. Pero io depongo la dittatura, & do questa autorità à chi la uuole di questi altri miei amici.
+  cs: |-
+    **Cosimo.** Když teď měníme předmět rozhovoru, chci, aby se změnil i tazatel. Nerad bych totiž byl pokládán za domýšlivého, a to jsem u jiných vždycky odsuzoval. Proto skládám svou diktaturu[^2] a tuto pravomoc předávám tomu z mých ostatních přátel, kdo ji chce.
+- typ: odstavec
+  de: |-
+    ZANOBI. E ci era gratissimo che uoi seguitassi, pure poi che uoi non uolete, dite al meno quale di noi dee succedere nel luogo uostro.
+  cs: |-
+    **Zanobi.** Bylo by nám velmi milé, kdybyste pokračoval; když však nechcete, řekněte aspoň, kdo z nás má nastoupit na vaše místo.
+- typ: odstavec
+  de: |-
+    COSIMO. Io uoglio dare questo carico al Signore.
+  cs: |-
+    **Cosimo.** Ten úkol chci svěřit panu [Fabriziovi].
+- typ: odstavec
+  de: |-
+    FABRITIO. Io Sono contento prenderlo. Et uoglio che noi seguitiamo ilcostume Vinitiano che il piu giouane parli prima. Perche sendo questo esercitio da giouani, mi persuado che i giouani sieno piu atti à ragionarne, come essi sono piu pronti ad essequirlo.
+  cs: |-
+    **Fabrizio.** Rád ho přijímám. A chci, abychom se drželi benátského zvyku, podle něhož mluví první nejmladší.[^3] Protože je to zaměstnání pro mladé, jsem přesvědčen, že mladí jsou způsobilejší o něm rozmlouvat, tak jako jsou ochotnější je vykonávat.
+- typ: odstavec
+  de: |-
+    COSIMO. Adunque e tocca à uoi Luigi. Et come io ho piacere di tale successore, cosi uoi ui sodisfarete di tale domandatore. Pero ui priego torniamo alla materia & non perdiamo piu tempo.
+  cs: |-
+    **Cosimo.** Je tedy řada na vás, Luigi. A jako mám já radost z takového nástupce, tak vy budete spokojen s takovým tazatelem. Prosím vás proto, vraťme se k věci a neztrácejme už čas.
+- typ: odstavec
+  de: |-
+    FABRITIO. Io son certo che à uolere dimostrare bene come si ordina uno esercito per far la giornata, sarebbe necessario narrare, come i Greci & i Romani ordinauano le schiere negli loro eserciti. Non di meno potendo uoi medesimi leggiere & considerare queste cose mediante
+  cs: |-
+    **Fabrizio.** Jsem si jist, že kdybych chtěl dobře ukázat, jak se vojsko {esercito} šikuje k bitvě, bylo by nutné vyprávět, jak Řekové a Římané rozestavovali šiky {schiere} ve svých vojscích. Protože si však tyto věci můžete sami přečíst a promyslet
+poznamky:
+- n: 1
+  text: |-
+    Začátek třetí knihy (fol. 45 v). Tisk má v nadpisu chybně „Filipppo“ (tři p); iniciála C slova COSIMO je doplněna. Od této knihy se jako tazatel ptá Luigi Alamanni.
+- n: 2
+  text: |-
+    Žert: Cosimo Rucellai vedl jako tazatel rozhovor v knihách I a II; „diktaturu“ skládá jako římský diktátor, který mimořádnou moc po splnění úkolu odevzdával.
+- n: 3
+  text: |-
+    V benátských radách se podle dobového podání jako první vyjadřovali nejmladší členové, aby je nesvazovala vážnost starších. Nejmladší z přítomných je Luigi Alamanni (nar. 1495).

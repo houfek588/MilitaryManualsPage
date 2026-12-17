@@ -5816,3 +5816,78 @@ hesla:
   kategorie: sluzba
   hledat: ['\bčtvr(ť|ti|tí|tích|tím|těmi)\b']
   pozn: 'Quartel – úsek ležení přidělený terciu nebo setnině; při obraně města či pevnosti úsek hradeb, který oddíl střeží.'
+- id: stitonos
+  cs: štítonoš
+  kategorie: jednotky
+  hledat: ['\bštítonoš\w*']
+  pozn: 'Scudati – Machiavelliho pěšák se štítem a mečem po vzoru římského legionáře; jádro šiků jeho bataillonu.'
+- id: tergiduktor
+  cs: tergiduktor
+  kategorie: velitele
+  hledat: ['\btergidukt\w*']
+  pozn: 'Tergiductor – velitel zadní řady a týlu šiku (podle Vegetia); Machiavelli ho přejímá do svého bataillonu.'
+- id: nebojovnici
+  cs: nebojovníci
+  kategorie: sluzba
+  hledat: ['\bnebojovní\w*']
+  pozn: 'Disarmati – neozbrojený doprovod vojska (vozatajové, sluhové, řemeslníci, kupci), který táhne s trénem.'
+- id: principove
+  cs: principové
+  kategorie: jednotky
+  hledat: ['\bprincip(ové|ů|y|ech|ům)\b']
+  pozn: 'Principes – druhá linie manipulární římské legie, za hastáty a před triarii.'
+- id: sarisa
+  cs: sarisa
+  kategorie: zbrane
+  hledat: ['\bsaris\w*']
+  pozn: 'Dlouhé kopí makedonské falangy (podle Machiavelliho 10 loktů).'
+- id: pilum
+  cs: pilum
+  kategorie: zbrane
+  hledat: ['\bpil(um|em|u)\b']
+  pozn: 'Těžký vrhací oštěp římského legionáře.'
+- id: prakovnik
+  cs: prakovník
+  kategorie: jednotky
+  hledat: ['\bprakovní\w*']
+  pozn: 'Funditor – lehký pěšák bojující prakem.'
+- id: katafrakt
+  cs: katafrakt
+  kategorie: jednotky
+  hledat: ['\bkatafrakt\w*']
+  pozn: 'Cataphractus – jezdec i s koněm celý v pancíři (Parthové, Arméni).'
+- id: srpovy-vuz
+  cs: srpový vůz
+  kategorie: zbrane
+  hledat: ['\bsrpov\w* v[oů]z\w*']
+  pozn: 'Currus falcatus – antický válečný vůz se srpy na nápravách a ojích.'
+- id: reduit
+  cs: útočiště (reduit)
+  kategorie: opevneni
+  hledat: ['\bútočišt\w*', '\breduit\w*']
+  pozn: 'Ridotto – vnitřní ústupové opevnění pevnosti, kam se obránci stáhnou po ztrátě vnější hradby.'
+- id: mimoradni-pikenyri
+  cs: mimořádní pikenýři
+  kategorie: jednotky
+  hledat: ['\bmimořádn\w* pikenýř\w*']
+  pozn: 'Picche estraordinarie – u Machiavelliho tisíc pikenýrů bataillonu mimo jeho deset šiků; v bitvě kryjí boky.'
+- id: centurie
+  cs: centurie
+  kategorie: jednotky
+  hledat: ['\bcenturi\w*']
+  pozn: 'Centuria – římská setnina; u Machiavelliho čtvrtina šiku (battaglia) pod setníkem.'
+- id: zimoviste
+  cs: zimoviště
+  kategorie: sluzba
+  hledat: ['\bzimovišt\w*']
+  pozn: 'Stanze – zimní ubytování vojska v posádkách a městech, kam se dříve na zimu stahovalo.'
+- id: skorpion
+  cs: škorpion (vrhací stroj)
+  kategorie: zbrane
+  hledat: ['\bškorpion\w*']
+  pozn: 'Scorpio – antický šípomet; nezaměňovat se šikem zvaným štír.'
+- id: srazka
+  cs: srážka
+  kategorie: sluzba
+  hledat: ['\bsrážk\w*']
+  pozn: 'Zuffa – srážka, boj zblízka mezi vojsky nebo jejich částmi; menší a méně rozhodná než bitva.'

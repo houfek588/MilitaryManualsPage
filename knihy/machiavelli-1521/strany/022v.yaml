@@ -1,0 +1,59 @@
+id: 022v
+list: '22'
+strana: verso
+sken: 53
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Et prima che io descenda all'altre parti, io uoglio ragionare del deletto degli huomini à cauallo. Questo si faceua appresso à gliantichi de piu ricchi, hauendo riguardo & à gli anni, & alla qualita dell'huomo, & ne eleggieuano trecento per legione, tanto che i cauagli Romani in ogni esercito Consolare, non passauano la somma di secento.
+  cs: |-
+    A dříve než přejdu k dalším částem, chci promluvit o odvodu {deletto} jízdních mužů. U starých se konal z nejbohatších, s ohledem jak na věk, tak na postavení člověka, a vybírali jich tři sta na legii {legione}, takže v žádném konzulském vojsku nebylo víc než šest set římských jezdců.[^1]
+- typ: odstavec
+  de: |-
+    COSIMO. Faresti uoi ordinanza di cauagli per esercitargli à casa et ualersene col tempo?
+  cs: |-
+    **Cosimo.** Zřídil byste i domobranu {ordinanza} jezdců, abyste je cvičil doma a časem jich použil?
+- typ: odstavec
+  de: |-
+    FABRITIO. Anzi è necessario, & non si puo fare altrimenti, à uolere hauere l'armi che sieno sue. & à non uolere hauere à torre diquegli che ne fanno arte.
+  cs: |-
+    **Fabrizio.** Ba je to nutné a jinak to nejde, chce-li mít [vládce] vlastní zbraně a nechce-li být nucen najímat ty, kdo z toho mají řemeslo.
+- typ: odstavec
+  de: |-
+    COSIMO. Come gli eleggieresti?
+  cs: |-
+    **Cosimo.** Jak byste je vybíral?
+- typ: odstavec
+  de: |-
+    FABRITIO. Imiterei i Romani, torrei de piu ricchi, darei loro capi in quel modo che hoggi à glialtri si danno, et gli armerei & eserciterei.
+  cs: |-
+    **Fabrizio.** Napodobil bych Římany: bral bych je z nejbohatších, dal bych jim velitele tak, jak se dnes dávají ostatním, ozbrojil bych je a cvičil.
+- typ: odstavec
+  de: |-
+    COSIMO. A' questi sarebb'egli bene dare qualche prouisione?
+  cs: |-
+    **Cosimo.** Bylo by dobré dávat jim nějaký plat?
+- typ: odstavec
+  de: |-
+    FABRITIO. Si bene, ma tanta solamente quanta è necessaria à nutrire il cauallo, perche arrecando à tuoi subditi spesa, potrebbono dolere di te, pero sarebbe necessario pagare loro il cauallo et le spese di quello.
+  cs: |-
+    **Fabrizio.** Ovšem, ale jen tolik, kolik je nutné na výživu koně; kdybys totiž svým poddaným působil výdaje, mohli by si na tebe stěžovat.[^2] Proto by bylo nutné platit jim koně a náklady na něj.
+- typ: odstavec
+  de: |-
+    COSIMO. Quanto numero ne faresti? & come gliarmeresti?
+  cs: |-
+    **Cosimo.** Kolik byste jich zřídil? A jak byste je ozbrojil?
+- typ: odstavec
+  de: |-
+    FABRITIO. Voi passate in un'altro ragionamento, io uel diro nel suo luogo, che fia quando io ui haro detto come si debbono armare i fanti, ò come à fare una giornata si preparano.
+  cs: |-
+    **Fabrizio.** Přecházíte k jinému výkladu; povím vám to na svém místě, totiž až vám vyložím, jak se mají ozbrojovat pěšáci {fanti} nebo jak se připravují k bitvě {giornata}.
+poznamky:
+- n: 1
+  text: 'Podle Polybia (Dějiny VI, 20) se k legii vybíralo 300 jezdců; konzulské vojsko mělo dvě římské legie, tedy 600 římských jezdců (bez jízdy spojenců). Zde končí první kniha; druhá začíná na následující straně.'
+- n: 2
+  text: |-
+    V tisku „spesa, potrebbono dolere di te“ (ř. 48 listu); opraveno v Errata (123 v): „spesa si potrebbono [dolere]“.

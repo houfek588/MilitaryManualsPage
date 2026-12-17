@@ -1,0 +1,25 @@
+id: 100r
+list: '100'
+strana: recto
+sken: 224
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    LIBRO SETTIMO DELL'ARTE DELLA guerra di Niccolo Machiauegli cittadino & Secretario Fiorentino, à Lorenzo di Filippo Strozzi.
+  cs: |-
+    Kniha sedmá o umění války Niccola Machiavelliho, florentského občana a sekretáře, Lorenzu di Filippo Strozzimu.
+- typ: odstavec
+  de: |-
+    VOI DOVETE SAPERE come le terre & le rocche possono essere forti ò per natura ò per industria. Per natura sono forti quelle che sono circundate da fiumi ò da paludi, come è Mantoua, & Ferrara, ò che sono poste sopra uno scoglio, ò sopra uno monte erto, come Monaco, ò Santoleo. Perche quelle poste sopra à monti, che non sieno molto difficili à salirgli, sono hoggi, rispetto alle artiglierie & le caue, debolissime. Et pero il piu delle uolte nello edificare, si cerca hoggi uno piano per farlo forte con la industria. La prima industria è fare le mura ritorte & piene di uolture & di ricetti. La qual cosa fa ch'el nimico non si puo accostare à quelle, potendo facilmente essere ferito non solamente à fronte, ma per fianco. Se le mura si fanno alte, sono troppo esposte à colpi dell'artiglieria, s'elle si fanno basse, sono facilissime à scalare. Se tu fai i fossi innanzi à quelle per dare difficulta alle scale, se aduiene che il nimico gli riempia, il che puo uno grosso esercito fare facilmente, resta il muro in preda del nimico. Pertanto io credo (saluo sempre migliore giudicio) che à uolere prouuedere all'uno & allaltro
+  cs: |-
+    Musíte vědět, že města a hrady {rocche} mohou být pevné buď od přírody, nebo lidským umem.[^1] Od přírody jsou pevná ta místa, která obklopují řeky nebo bažiny, jako Mantova a Ferrara, nebo která leží na skalisku či na příkré hoře, jako Monako nebo San Leo.[^2] Neboť ta, která leží na horách, na něž není příliš obtížné vystoupit, jsou dnes vzhledem k dělostřelectvu {artiglierie} a minám {caue} velmi slabá. Proto se dnes při stavbě většinou hledá rovina, aby se opevnila umem. Prvním takovým umem je stavět hradby {mura} lomené, plné zalomení a ústupků;[^3] díky tomu se k nim nepřítel nemůže přiblížit, protože může být snadno raněn nejen zpředu, ale i z boku. Stavějí-li se hradby vysoké, jsou příliš vystaveny ranám dělostřelectva; stavějí-li se nízké, lze je velmi snadno zlézt. Vykopeš-li před nimi příkopy {fossi}, abys ztížil útok po žebřících {scale}, a nepřítel je zasype – což velké vojsko {essercito} dokáže snadno –, zůstane hradba nepříteli napospas. Proto se domnívám (vždy s výhradou lepšího úsudku), že chceme-li předejít jedné i druhé
+poznamky:
+- n: 1
+  text: Sedmá kniha začíná bez jména mluvčího; dál mluví Fabrizio Colonna. V exempláři chybí iniciála; písmeno doplněno podle návodné litery (V). „Terra“ znamená u Machiavelliho opevněné město nebo městečko, „rocca“ hrad, pevnost.
+- n: 2
+  text: Mantova a Ferrara byly chráněny jezery, řekami a bažinami (Mincio, Pád). Monako – skalní pevnost Grimaldiů na ligurském pobřeží; San Leo (v tisku „Santoleo“) – skalní pevnost v Montefeltru, v Urbinském vévodství.
+- n: 3
+  text: „Mura ritorte & piene di uolture & di ricetti“ – hradby s mnoha zalomeními (uolture), výstupky a ústupky, z nichž lze útočníka ostřelovat z boku (flankovat).

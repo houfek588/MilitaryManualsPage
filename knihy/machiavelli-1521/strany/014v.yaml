@@ -1,0 +1,81 @@
+id: 014v
+list: '14'
+strana: verso
+sken: 37
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    antichi eserciti si possano introdurre in uno esercito di huomini messi insieme per simile uia.
+  cs: |-
+    starých vojsk lze zavést do vojska {esercito} složeného z mužů sebraných takovým způsobem.
+- typ: odstavec
+  de: |-
+    COSIMO. Quale uia si harebbe à tenere adunque?
+  cs: |-
+    **Cosimo.** Jakou cestou by se tedy mělo jít?
+- typ: odstavec
+  de: |-
+    FABRITIO. Quella che io dissi, scergli di suoi suggetti, & con l'autorita del principe.
+  cs: |-
+    **Fabrizio.** Tou, o které jsem mluvil: vybírat je z vlastních poddaných, a to mocí vládce.
+- typ: odstavec
+  de: |-
+    COSIMO. Negli scelti cosi introdurerebbesi alcuna antica forma?
+  cs: |-
+    **Cosimo.** A dala by se do mužů takto vybraných vštípit nějaká antická forma?[^1]
+- typ: odstavec
+  de: |-
+    FABRITIO. Ben sapete che si. Quando chi gli comandasse fusse loro principe ò signore ordinario quando fusse principato ò come cittadino, Et per quel tempo Capitano sendo una Republica. Altrimenti è difficile fare cosa di buono.
+  cs: |-
+    **Fabrizio.** Dobře víte, že ano – pokud by jim velel jejich vládce nebo řádný pán, jde-li o knížectví, anebo občan, který je na tu dobu vojevůdcem {Capitano}, jde-li o republiku. Jinak je těžké udělat něco dobrého.
+- typ: odstavec
+  de: |-
+    COSIMO. Perche?
+  cs: |-
+    **Cosimo.** Proč?
+- typ: odstavec
+  de: |-
+    FABRITIO. Io uel diro al tempo, per hora uoglio ui basti questo, che non si puo operare bene per altra uia.
+  cs: |-
+    **Fabrizio.** Řeknu vám to v pravý čas; prozatím chci, aby vám stačilo toto: jinou cestou nelze dobře postupovat.
+- typ: odstavec
+  de: |-
+    COSIMO. Hauendosi adunque à far questo deletto ne suoi paesi, donde giudicate uoi che sia meglio trarli, ò della citta, ò del contado?
+  cs: |-
+    **Cosimo.** Má-li se tedy tento odvod {deletto} provádět ve vlastních zemích, odkud je podle vás lépe je brát – z města, nebo z venkova?[^2]
+- typ: odstavec
+  de: |-
+    FABRITIO. Questi che ne hanno scritto tutti saccordano che sia meglio eleggiergli del contado, sendo huomini aduezzi à disagi, nutriti nelle fatiche, consueti stare al sole, fuggire l'ombra, sapere adoperare il ferro, cauare una fossa, portare un peso, & essere sanza astutia, & sanza malitia. Ma in questa parte l'oppinione mia sarebbe che sendo di due ragioni soldati à pie & à cauallo, che si eleggiessero quegli à pie del contado, & gli à cauallo delle cittadi.
+  cs: |-
+    **Fabrizio.** Ti, kdo o tom psali, se všichni shodují, že je lépe vybírat je z venkova, protože jsou to muži zvyklí na útrapy, odchovaní v lopotě, zvyklí pobývat na slunci a vyhýbat se stínu; umějí zacházet se železem, vykopat příkop {fossa}, nést břemeno a jsou bez lsti a bez zloby.[^3] V tomto bodě by však můj názor byl, že když jsou vojáci {soldati} dvojího druhu, pěší a jízdní, měli by se pěší vybírat z venkova a jízdní z měst.
+- typ: odstavec
+  de: |-
+    COSIMO. Di quale età gli torresti uoi?
+  cs: |-
+    **Cosimo.** V jakém věku byste je bral?
+- typ: odstavec
+  de: |-
+    FABRITIO. Torregli quando io hauessi à fare nuoua militia, da .xvii. à .xl. anni. Quando la fusse fatta, & io l'hauessi ad instaurare di .xvij. sempre.
+  cs: |-
+    **Fabrizio.** Kdybych měl zřizovat nové vojsko, bral bych je od 17 do 40 let; kdyby už bylo zřízeno a já je měl doplňovat, vždy sedmnáctileté.
+- typ: odstavec
+  de: |-
+    COSIMO. Io non intendo bene questa distintione.
+  cs: |-
+    **Cosimo.** Tomuto rozlišení dobře nerozumím.
+- typ: odstavec
+  de: |-
+    FABRITIO. Dirouui. Quando io hauessi à ordinare una militia doue la non fusse,
+  cs: |-
+    **Fabrizio.** Vysvětlím vám to. Kdybych měl zřizovat vojsko tam, kde žádné není,
+poznamky:
+- n: 1
+  text: |-
+    V tisku „introdurerebbesi“ (ř. 6) a „doue la non fusse“ (ř. 30); opraveno v Errata (123 v): „introdurrebesi“ a „dou'ella [non fusse]“.
+- n: 2
+  text: 'Contado – venkovské území podřízené městu (u Florencie celé florentské venkovské panství), na rozdíl od samotného města (città).'
+- n: 3
+  text: 'Podle Vegetia (Epitoma rei militaris I, 3), který dává přednost venkovanům před městskými lidmi.'
