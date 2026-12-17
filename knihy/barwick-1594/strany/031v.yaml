@@ -1,0 +1,48 @@
+id: 031v
+list: '31'
+strana: verso
+sken: 77
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    publish the same but by action.
+  cs: |-
+    zveřejnit jinak než činem.
+- typ: odstavec
+  de: |-
+    And whereas some may peraduenture imagin that I haue written rather to set foorth my owne vaine glorie, than for any other iust cause heerein contained: for answere whereof I do heerein protest, that the onely cause which mooued mee to write, is as before in the proheme of this Treatise I haue declared, to giue my opinion as concerning the force and effect, difference and disabilitie of weapons, as well the one as other, and the vse thereof, whereof I could not shew my full intent, except I should make rehearsall partly of such matters as I haue in times of seruice had the experience of.
+  cs: |-
+    A protože si snad někdo pomyslí, že jsem psal spíše z ješitné touhy po slávě než z nějaké jiné spravedlivé příčiny, která je zde obsažena, odpovídám na to a slavně zde prohlašuji, že jedinou příčinou, která mě pohnula psát, je – jak jsem už vyložil v [[u004r|úvodu]] tohoto pojednání[^1] – podat svůj názor na sílu a účinek, rozdílnost a nedostatečnost zbraní, jedněch i druhých, a na jejich užívání; a svůj úmysl bych nemohl plně ukázat, kdybych zčásti nevylíčil věci, které jsem za své služby zažil.
+- typ: odstavec
+  de: |-
+    And notwithstanding that I haue not set down things done in France or Burgondie as they were performed one after another, wherein I haue rather regarded the effect of the matter, than obseruing of the time: yet can it not be denied, but all the same is most true.
+  cs: |-
+    A ačkoli jsem věci vykonané ve Francii či v Burgundsku[^2] nezaznamenal tak, jak se odehrávaly jedna po druhé – v čemž jsem dbal spíše na podstatu věci než na zachování časového pořadí –, přesto nelze popřít, že je to všechno naprostá pravda.
+- typ: nadpis
+  uroven: 2
+  de: The 17. Discourse.
+  cs: 17. rozprava
+- typ: odstavec
+  de: |-
+    And for that I haue read ouer the most part of the discourses of warre lately written by that famous Gentleman and woorthy souldier Mounsier de la Novv. Notwithstanding that I am not woorthy to carie his Halbard: yet I will shew my opinion touching his rare discourse, and of the setting his two Battelyons, To march three French leagues ouer plaine grounds with fower thousand footemen, maugre de 2000. Launces, it is of him excellently handled and especially in the garding of the flanks of the saide two battelyons, it is both new &
+  cs: |-
+    A protože jsem přečetl větší část válečných rozprav, které nedávno sepsal onen slavný šlechtic a znamenitý voják monsieur de La Noue[^3] – ačkoli nejsem hoden nosit mu halapartnu {Halbard}[^4] –, chci přece říci svůj názor na jeho vzácnou rozpravu a na rozestavení jeho dvou bataillonů {Battelyons}: „jak pochodovat tři francouzské míle po rovině se čtyřmi tisíci pěšáků {footemen} navzdory 2000 kopiníkům {Launces}“.[^5] Je to od něho znamenitě zpracováno, a zvláště ochrana boků {flanks} obou bataillonů je zároveň nová a
+poznamky:
+- n: 1
+  text: |-
+    „Proheme“ = úvod, předmluva; míněna předmluva „To all skilfull Captaines and Souldiours“ (úvodní listy 4 r – 7 r), kde Barwick vykládá účel knihy.
+- n: 2
+  text: |-
+    „Burgondie“ – burgundské državy Habsburků (Franche-Comté, Lucembursko, Artois, Henegavsko a ostatní Nizozemí), kde se vedla válka Karla V. s Francií.
+- n: 3
+  text: |-
+    François de La Noue zvaný Bras-de-Fer (1531–1591), hugenotský velitel a válečný spisovatel; jeho *Discours politiques et militaires* (Basilej 1587) vyšly téhož roku anglicky jako *The Politicke and Militarie Discourses of the Lord de La Nouue* (překlad E. A., tj. Edward Aggas). Tisk píše jméno „la Novv“, „la Novve“, „la Nowe“.
+- n: 4
+  text: |-
+    Úsloví o hlubokém obdivu (nejsem hoden být ani jeho sluhou, nosit mu zbraň); halapartnu nosili ve 2. polovině 16. století hlavně šikovatelé.
+- n: 5
+  text: |-
+    Kurzívou v tisku je citován La Nouův paradox, že 4000 pěšáků (pikenýrů se střelci) může projít tři míle po otevřené rovině navzdory útokům 2000 kopiníků (těžké jízdy). „Maugre de“ = fr. *malgré*, navzdory. Francouzská míle (lieue) měřila asi 4 km.

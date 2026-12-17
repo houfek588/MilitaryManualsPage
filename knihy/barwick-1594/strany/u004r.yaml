@@ -1,0 +1,37 @@
+id: u004r
+list: '[4] r'
+strana: recto
+sken: 6
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: To all skilfull Captaines and Souldiours, who hath had the vse and doo know the force and effect of weapons of war, and to all such as are willing to know or vnderstand the true effect thereof. Of whome H. B. craueth equall Iudgement.
+  cs: Všem zkušeným kapitánům {Captaines} a vojákům, kteří válečných zbraní užívali a znají jejich sílu a účinek, a všem, kdo chtějí jejich pravý účinek poznat a pochopit. Od nich H. B. žádá nestranného soudu.
+- typ: odstavec
+  de: |-
+    There are three principall causes that dooth giue vnto Conquestes great and happye successe. viz.
+  cs: |-
+    Jsou tři hlavní věci, které dávají výbojům velký a šťastný zdar, totiž:[^1]
+- typ: seznam
+  de:
+  - Loyaltie in Subiects.
+  - Exercises in Armes.
+  - And perfect intelligence
+  cs:
+  - Věrnost poddaných.
+  - Výcvik ve zbraních.
+  - A spolehlivé zprávy [o nepříteli].
+- typ: odstavec
+  de: |-
+    I Doo not a little maruaile what the cause should be that men are so slowe in thinges to so good effect: is there any in doubt to do good in causes most requisite? dooth not euery Captaine repine and thinke much that dooth knowe the force and effect of all weapons of warre, to heare such arguments and so many reasons and deuices to fortefie a matter against all true knowledge and experience? what, shall we refuse the Cannon and fall to the Ram againe, or to knowne weapons more meeter for Sauadge people then for puissaunt Princes, that are able to maintaine those of the greatest force: or shall we be carried away with affection, threatnings, or eloquent and sweete woords? it is not our partes, we must abide the greatest blowes, or els what wilbe the issue of the matter? shall the blinde leade himselfe? or shall we runne into a mischeefe headlong that wee both see and know? considering how farre the same dooth differ from the matter alleadged, euen so farre that euery
+  cs: |-
+    Nemálo se divím, co je příčinou, že lidé jsou tak liknaví ve věcech tak prospěšných. Pochybuje snad někdo, zda má konat dobro ve věcech nanejvýš potřebných? Cožpak každý kapitán, který zná sílu a účinek všech válečných zbraní, nereptá a nenese nelibě, když slyší takové argumenty a tolik důvodů a výmyslů, jimiž se podpírá věc proti veškerému pravému vědění a zkušenosti? Což, máme snad odmítnout kanon {Cannon} a vrátit se zase k beranu,[^2] nebo ke starým známým zbraním, které se hodí spíš pro divochy než pro mocné panovníky, kteří jsou s to vydržovat zbraně té největší síly? Anebo se máme dát strhnout náklonností, výhrůžkami nebo výmluvnými a sladkými slovy? To nám nepřísluší; my musíme snášet nejtěžší rány – jinak jaký bude konec té věci? Má slepý vést sám sebe? Nebo se máme střemhlav vrhnout do neštěstí, které vidíme i známe? Uvážíme-li, jak daleko se to liší od toho, co se tvrdí – tak daleko, že každý
+poznamky:
+- n: 1
+  text: |-
+    Úvodní odstavec je označen odstavcovou značkou ¶; tři položky jsou v tisku sevřeny po obou stranách složenými závorkami. „Intelligence“ v dobovém vojenském smyslu = zprávy, zpravodajství (o nepříteli). Předmluva je vysázena kurzívou a začíná zdobnou iniciálou I.
+- n: 2
+  text: |-
+    Beran (*Ram*) – starověké a středověké obléhací beranidlo na prolamování bran a zdí; Barwick jím ilustruje návrat k zastaralé zbrani, stejně jako by byl návrat od palných zbraní k luku.

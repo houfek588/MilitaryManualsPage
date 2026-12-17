@@ -5891,3 +5891,68 @@ hesla:
   kategorie: sluzba
   hledat: ['\bsrážk\w*']
   pozn: 'Zuffa – srážka, boj zblízka mezi vojsky nebo jejich částmi; menší a méně rozhodná než bitva.'
+- id: lukostrelba
+  cs: lukostřelba
+  kategorie: zbrane
+  hledat: ['\blukostřelb\w*']
+  pozn: 'Archery – střelba z dlouhého luku; jádro sporu Smythe × Barwick o převahu luku nad palnými zbraněmi.'
+- id: salir
+  cs: šalíř
+  kategorie: zbrane
+  hledat: ['\bšalíř\w*']
+  pozn: 'Sallet (Schaller) – otevřená přilba s protaženým týlem, nošená lehkou jízdou a pěchotou.'
+- id: pulhakovnice
+  cs: půlhákovnice
+  kategorie: zbrane
+  hledat: ['\bpůlhákovnic\w*']
+  pozn: 'Halfe hake – lehčí hákovnice, ruční palná zbraň menší ráže než hákovnice.'
+- id: zakopmistr
+  cs: zákopmistr
+  kategorie: velitele
+  hledat: ['\bzákopmistr\w*']
+  pozn: 'Trench maister – velitel zákopníků, řídí zákopové a šancovací práce vojska.'
+- id: predjezdec
+  cs: předjezdec
+  kategorie: jednotky
+  hledat: ['\bpředjezd\w*']
+  pozn: 'Vauntcurrers, avant-coureurs – jízdní předvoj, který jede před vojskem na zvědy a k prvním šarvátkám.'
+- id: robinet
+  cs: robinet
+  kategorie: delostrelectvo
+  hledat: ['\brobinet\w*']
+  pozn: 'Nejmenší anglické polní dělo (koule asi 1 libra), menší než falkonet.'
+- id: base-delo
+  cs: base (komorové dělko)
+  kategorie: delostrelectvo
+  hledat: ['\bbas[ei]\b|\bbasí\b|\bbasemi\b']
+  pozn: 'Base – malé komorové dělo (zadovka) na otočném čepu, hlavně na lodích a člunech.'
+- id: zapalny-otvor
+  cs: zápalný otvor
+  kategorie: zbrane
+  hledat: ['\bzápaln\w* otvor\w*']
+  pozn: 'Touch hole – otvor v hlavni, jímž zápalný prach z pánve zažehne hlavní nálož.'
+- id: zapalna-jehla
+  cs: zápalná jehla
+  kategorie: zbrane
+  hledat: ['\bzápaln\w* jehl\w*']
+  pozn: 'Priming iron – jehla k pročištění zápalného otvoru.'
+- id: plackart
+  cs: plackart
+  kategorie: zbrane
+  hledat: ['\bplackart\w*']
+  pozn: 'Placket (placcate) – přídavný prsní plát přes dolní část kyrysu.'
+- id: kresadlovy-zamek
+  cs: křesadlový zámek
+  kategorie: zbrane
+  hledat: ['\bkřesadlov\w* zám\w*']
+  pozn: 'Snaphance – raný křesadlový zámek ručnice (křesadlo a kamínek místo doutnáku).'
+- id: celenka-kone
+  cs: čelenka (koňská)
+  kategorie: zbrane
+  hledat: ['\bčelenk\w*']
+  pozn: 'Chanfron (chieffront) – čelní plát koňské zbroje.'
+- id: naprsnik-kone
+  cs: náprsník (koňský)
+  kategorie: zbrane
+  hledat: ['\bnáprsník\w*']
+  pozn: 'Peytral (petron, poitrel) – náprsní plát koňské zbroje.'

@@ -1,0 +1,37 @@
+id: 008r
+list: '8'
+strana: recto
+sken: 28
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    It is supposed by many, that the weapon called commonly a Caliuer, is another thinge then a Harquebuze, whereas in troath it is not, but onely a Harquebuze, sauing that it is of a greater circuite or Bullet, then the other is of: wherfore the French man dooth cal it a peece de Calibre, which is as much as to say, a peece of bigger circute.
+  cs: |-
+    Mnozí se domnívají, že zbraň obecně nazývaná kalivr {Caliuer}[^1] je něco jiného než arkebuza {Harquebuze}, ačkoli ve skutečnosti tomu tak není: je to jen arkebuza, až na to, že má větší vývrt čili kouli než ta druhá. Proto ji Francouz nazývá *pièce de calibre*, což znamená zbraň většího vývrtu.[^2]
+- typ: nadpis
+  uroven: 2
+  de: The fourth discourse.
+  cs: Čtvrtá rozprava.
+- typ: odstavec
+  de: |-
+    And nowe for that the Harquebuze, was the first weapon that I did vse, I will therefore say some thing touching the same: it is a weapon moste offenciue, that as yet euer was inuented, for all maner of seruice, as well on horsebacke as one foote, and in the handes of a skilfull souldier, well practised and trained with the vse thereof, a most terrible and deadly weapon. But this I muste needes confesse, that in the handes of an ignoraunt person, neither apte nor willing to vse the same, as of right it ought to be, it is rather hurtfull then commodious: For whosoeuer shall take in hand to vse the same weapon, must take (as it were) a delighte in the well vsing thereof. First to keepe the same cleane and cleere as well within as without, and to haue his molde, to cast his Bullets, as round as is possible, and the same well pared, to that ende it may fall close to the powder, without staying by the way, then his match well made and dry, his steele and flinte to strike fire, his scrues and wormes to serue all for his skowring sticke, and for euery tenne souldiers to haue a casting panne. For flasks, it were better that the vse of them were lefte, and in liewe thereof the Spanishe vse, which is nowe had with vs for our muskets, for it is the best, the surest and the readiest, that yet hath
+  cs: |-
+    A protože arkebuza {Harquebuze} byla první zbraní, kterou jsem používal, řeknu o ní něco. Je to nejútočnější zbraň, jaká kdy byla vynalezena, pro všechny druhy služby, jak na koni, tak pěšky, a v rukou zkušeného vojáka, dobře procvičeného a vycvičeného v jejím užívání, je to zbraň nanejvýš hrozná a smrtící. Musím však přiznat, že v rukou nevědomého člověka, který není schopen ani ochoten ji užívat, jak se náleží, je spíše škodlivá než užitečná.[^3] Kdokoli se totiž té zbraně ujme, musí mít v jejím dobrém užívání (abych tak řekl) zalíbení. Předně ji má udržovat čistou a jasnou uvnitř i zvenku a mít svou formu na lití koulí co nejkulatějších a dobře oříznutých, aby dosedly těsně na prach a nikde cestou neuvázly; dále doutnák {match} dobře udělaný a suchý, ocílku a křesací kámen k vykřesání ohně, šroubky a vytahováky,[^4] které se všechny nasazují na jeho nabiják {skowring sticke}, a na každých deset vojáků jednu licí pánev. Pokud jde o prachovnice {flasks}, bylo by lepší přestat je užívat a místo nich [zavést] španělský způsob, jaký nyní máme u svých mušket {muskets},[^5] neboť je to nejlepší, nejspolehlivější a nejpohotovější [způsob], jaký byl dosud
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *The Duke of Guise was the first that did inuent them* – Vévoda de Guise byl první, kdo je vynalezl. – Míněn patrně François de Lorraine, vévoda de Guise (1519–1563), za jehož velení se ve Francii zavedla jednotná ráže pěchotních ručnic („arquebuse de calibre“).
+- n: 2
+  text: |-
+    Kalivr (z fr. *calibre*) byla arkebuza jednotné, o něco větší ráže, takže všichni střelci mohli užívat stejné koule.
+- n: 3
+  text: |-
+    Marginálie: *Harquebuze in the hands of ignoraunt men are rather hurtfull then commodious* – Arkebuzy jsou v rukou nevědomých lidí spíše škodlivé než užitečné.
+- n: 4
+  text: |-
+    „Scrues and wormes“ – šroubovák a vytahovák (spirálový „červ“), nástavce na nabiják k vytažení zaseknuté koule nebo vlhkého náboje z hlavně; „casting panne“ – pánev (lžíce) k tavení olova na koule.
+- n: 5
+  text: |-
+    „Spanishe vse“ – bandalír, pás s dřevěnými pouzdry, v každém odměřená nálož prachu, jaký se užíval u mušketýrů (srov. heslo bandalír).

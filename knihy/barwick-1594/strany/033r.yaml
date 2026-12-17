@@ -1,0 +1,32 @@
+id: 033r
+list: '33'
+strana: recto
+sken: 80
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: And now ouerlooke the two Battels for some effect set downe by the Author, who is not to be adiudged by Scots, or our northern Spearmen, for then I should be condemned, but by men at arms, or Launcers such as the Lord la Novv doth meane.
+  cs: A nyní si prohlédněte oba šiky {Battels}, jak je pro jistý účel rozestavil autor; toho nemají soudit Skotové ani naši severní oštěpníci – to bych byl odsouzen –, nýbrž kyrysníci {men at arms} či kopiníci {Launcers}, jaké má na mysli pan de La Noue.[^1]
+- typ: obrazek
+  soubor: obrazec-80.jpg
+  popis: |-
+    Barwickovo rozestavení týchž dvou bataillonů, pohled shora. Nahoře vpravo čtverec, jehož strany tvoří řady drobných čárek kolmých ke straně (muži v řadách, po všech stranách stejně hustě), se stranami označenými B (nahoře, čelo), C (vlevo), D (vpravo) a A (dole). Pod ním svislé měřítko s dílky 10, 20, 30, 40, 50, 60, 70, 80 a nápisem *pas* (fr. kroky). Vlevo dole, šikmo pod prvním, druhý stejně velký čtverec nakreslený plnou čarou se stranami 2 (nahoře), 3 (vlevo), 4 (vpravo) a 1 (dole). Oproti La Nouovu obrazci na [[032v|předchozí straně]] je uspořádání zrcadlově obrácené: šiky stojí uskočeně zprava shora doleva dolů, takže jezdci, kteří by zaútočili na čelo B a vyjeli u C, se dostanou před čelo 2 druhého šiku a oba šiky si navzájem kryjí boky.
+- typ: odstavec
+  de: |-
+    Mark if the front B. can any way be charged, and come foorth at C. but to be in danger of the front marked 2. Some wil alledge that the flank marked D. may bee charged and to come foorth at B. whereunto I answer, that the flanke marked 4. doth succour the same, and so doth the second battell in euery point for the first, and the first for the second.
+  cs: |-
+    Povšimněte si, zda lze na čelo {front} B nějak zaútočit a vyjet u C, aniž by [útočníci] byli v nebezpečí od čela označeného 2. Někdo namítne, že lze zaútočit na bok {flank} označený D a vyjet u B; na to odpovídám, že tomu boku pomáhá bok označený 4, a stejně tak ve všem pomáhá druhý šik prvnímu a první druhému.[^2]
+- typ: odstavec
+  de: |-
+    Consider that in charging, men must come in by right line, wheras at their comming foorth they are to wheele about for their best aduantage, hauing performed their part.
+  cs: |-
+    Uvažte, že při útoku musí [jezdci] najíždět v přímé čáře, kdežto při vyjíždění, když už vykonali svůj díl, se mají stočit tak, jak je pro ně nejvýhodnější.
+poznamky:
+- n: 1
+  text: |-
+    Skotové a severoangličtí pohraniční jezdci („northern Spearmen“) bojovali na lehkých koních s lehkými kopími či oštěpy; Barwick chce, aby jeho šiky posuzovali jen znalci útoku těžké jízdy s kopím (kyrysníci, francouzští *gens d'armes*), proti níž je La Nouův i jeho obrazec určen.
+- n: 2
+  text: |-
+    Z obrazce není zřejmé, jak bok 4 dolního šiku „podporuje“ bok D horního: bok 4 leží zhruba pod levou stranou C horního šiku a je obrácen doprava, kdežto D je na jeho pravé straně. Barwickův výklad obrazců je místy nejasný (snad zaměnil označení stran).

@@ -41,16 +41,23 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   Londýn 1590 – **anglický originál**, `jazyk: en`, foliováno; obhajoba dlouhého luku a kritika „nizozemských“
   válečníků; mikrofilm Early English Books v Internet Archive; nefoliovaná předmluva (Proeme) `u001r`–`u017v`
   = sken 2N, fol. N r = sken 2N + 34; marginálie a čitelné rukopisné přípisky čtenáře jako poznámky)
+- `barwick-1594` (Humfrey Barwick, A Breefe Discourse, Concerning the force and effect of all manuall weapons of fire,
+  Londýn asi 1594 – **anglický originál**, `jazyk: en`, foliováno; odpověď na Smythe 1590 a Rogera Williamse
+  v osmnácti rozpravách, obhajoba palných zbraní proti luku; mikrofilm Early English Books v Internet Archive;
+  text z ručního přepisu **EEBO-TCP A05277** (CC0) rozděleného po snímcích do `zdroje/tcp/NNNN.txt`; úvod `u002r`–`u007r`
+  = sken 2N − 2, fol. N r = sken 2N + 12, za skládanou tabulí `tab-01` (sken 66, na mikrofilmu složená) 2N + 14)
 - `chantareau-1540` (Jacques Chantereau, Le miroir des armes militaires et instruction des gens de pied – **francouzský
   rukopis** kolem 1540, BnF Français 650, `jazyk: fr`, foliováno; věnovací exemplář pro Františka I. s kresbami šiků
   v ozdobných rámech a skládanými tabulemi fol. 31–40; sken Gallica (f = zobrazení), přepis paleograficky z PDF,
   protože Gallica blokuje automatický přístup; list N r = f 2N + 5, skládané listy N r = f 4N − 56, N v = f 4N − 55)
 - `machiavelli-1521` (Niccolò Machiavelli, Libro della arte della guerra, Florencie 1521 – **italský originál**,
   `jazyk: it`, foliováno od titulu, první vydání; dialog Fabrizia Colonny s mladými Florenťany v sedmi knihách,
-  obrazce šiků a ležení s vysvětlivkami značek na 115 v; sken Real Academia de la Historia, Madrid, 2/3441
-  (Public Domain Mark) – RAH nemá IIIF a stahování chrání ověřením proti robotům, proto jsou náhledy skenů z PDF
-  uložené v `obrazky/sken-NNNN.jpg`; list N r = sken 2N + 7; OCR není, pomůckou ke čtení je moderní text
-  Wikisource v `zdroje/wikisource/`; španělské zpracování téhož díla je `salazar-1536`)
+  obrazce šiků a ležení s vysvětlivkami značek na 115 v; text přepsán z náhledů Real Academia de la Historia,
+  Madrid, 2/3441 (malé, `raw/machiavelli-1521/rah`) a celý zkontrolován na exempláři BNCF Firenze (Teca Digitale,
+  CC BY-NC 4.0), jehož snímky ukazuje web (`obrazky/bncf-NNNN.jpg`, sken = pořadí snímku BNCF, odkaz na snímek přes
+  `{erara_id}` se `zaklad_id: 4084922`); exemplář BNCF má složku i svázanou dvakrát: list N r = sken 2N + 8
+  (N ≤ 72), 2N + 24 (N ≥ 73); OCR není, pomůckou je moderní text Wikisource v `zdroje/wikisource/`; španělské
+  zpracování téhož díla je `salazar-1536`)
 - `salazar-1536` (Diego de Salazar, Tratado de re militari, Alcalá de Henares 1536 – **španělský originál**, `jazyk: es`,
   foliováno; dialog Gonzala Fernándeze de Córdoba („Gran Capitán“) s vévodou z Nájery v sedmi knihách, volné
   přepracování Machiavelliho „Dell'arte della guerra“; sken BSB bsb10196118 (NoC-NC), přepis ze skenu, OCR BSB jen
@@ -116,7 +123,9 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
   (VD16 O 1451). Sken: Bayerische Staatsbibliothek München, Res/2 A.lat.b. 788#Beibd.1,
   [bsb00089558](https://www.digitale-sammlungen.de/de/view/bsb00089558) – Public Domain Mark 1.0.
 - `machiavelli-1521` – Niccolò Machiavelli, *Libro della arte della guerra*, Florencie, dědicové Filippa di Giunta,
-  16. 8. 1521. Sken: Real Academia de la Historia, Madrid, 2/3441,
+  16. 8. 1521 (Edit16 CNCE 28762). Sken: Biblioteca Nazionale Centrale di Firenze, Teca Digitale BNCF00004084922,
+  [Teca Digitale](https://teca.bncf.firenze.sbn.it/ImageViewer/servlet/ImageViewer?idr=BNCF00004084922) – CC BY-NC 4.0;
+  přepis původně podle Real Academia de la Historia, Madrid, 2/3441,
   [Biblioteca Digital RAH](https://bibliotecadigital.rah.es/es/consulta/registro.do?id=44667) – Public Domain Mark 1.0.
 - `salazar-1536` – Diego de Salazar, *Tratado de re militari*, Alcalá de Henares, Miguel de Eguía, 1536 (BV001489751).
   Sken: Bayerische Staatsbibliothek München, Res/2 App.mil. 35, [bsb10196118](https://www.digitale-sammlungen.de/de/view/bsb10196118)
@@ -174,6 +183,10 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
   Londýn, Richard Johnes, 1590 (STC 22883). Sken: mikrofilm Early English Books v Internet Archive,
   [bim_early-english-books-1641-1700_certain-discourses-c_smythe-sir-john_1590](https://archive.org/details/bim_early-english-books-1641-1700_certain-discourses-c_smythe-sir-john_1590)
   – volné dílo.
+- `barwick-1594` – Humfrey Barwick, *A Breefe Discourse, Concerning the force and effect of all manuall weapons of
+  fire*, Londýn, [E. Allde?] pro Richarda Oliffe, [1594?] (STC 1542, ESTC S101056). Sken: mikrofilm Early English
+  Books v Internet Archive, [bim_early-english-books-1475-1640_a-breefe-discourse-conce_bavarick-h_1594](https://archive.org/details/bim_early-english-books-1475-1640_a-breefe-discourse-conce_bavarick-h_1594)
+  – volné dílo; přepis [EEBO-TCP A05277](https://github.com/textcreationpartnership/A05277) – CC0 1.0.
 - `schwendi-1593` – Lazarus von Schwendi, *Kriegs Discurs*, Frankfurt nad Mohanem, 1593 (VD16 S 5074). Sken: Bayerische
   Staatsbibliothek München, Res/4 Mil.g. 161, [bsb10202390](https://www.digitale-sammlungen.de/de/view/bsb10202390)
   – Public Domain Mark 1.0.

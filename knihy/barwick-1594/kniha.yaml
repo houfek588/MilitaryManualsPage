@@ -1,0 +1,86 @@
+id: barwick-1594
+nazev: Krátká rozprava o síle a účinku ručních palných zbraní
+nazev_orig: A Breefe Discourse, Concerning the force and effect of all manuall weapons of fire
+podtitul: 'A Breefe Discourse, Concerning the force and effect of all manuall weapons of fire, and the disability of the Long Bowe or Archery, in respect of others of greater force now in vse. With sundrye probable reasons for the verrifying therof: the which I haue doone of dutye towards my Soueraigne and Country, and for the better satisfaction of all such as are doubtfull of the same. Written by Humfrey Barwick, Gentleman, Souldier, Captaine, Et Encor plus oultre.'
+autor: Humfrey Barwick
+autor_razeni: 'Barwick, Humfrey'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 'činný v 2. polovině 16. století, anglický voják; podle vlastních slov sloužil od mládí ve Francii, bojoval u Guînes (1558) a u Leithu (1560)'
+vydani: 'Londýn, [Edward Allde?] pro Richarda Oliffe, [1594?] (druhý tisk po spálení prvního vydání)'
+rok: 1594
+katalog: 'STC (2nd ed.) 1542; ESTC S101056; Early English Books (mikrofilm)'
+rozsah: '[7], 35 listů, 1 skládaná tabule, 4°'
+jazyk: en          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ANGLICKÝ text a tvary
+jazyk_orig: raně novověká angličtina
+popis: >-
+  Odpověď starého anglického vojáka na Certain Discourses sira Johna Smythe (1590) a Briefe Discourse of Warre sira
+  Rogera Williamse: Barwick v osmnácti rozpravách hájí ruční palné zbraně (arkebuzu, kalivr, mušketu) proti dlouhému
+  luku, dokládá to vlastními zážitky z obléhání Guînes, Calais a Leithu, a píše o výcviku a výběru kapitánů, o zbroji
+  jezdců, o obraně pobřeží proti vylodění a o šicích pana de La Noue.
+prekladatel: Přepis podle EEBO-TCP a skenu a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Titulní list (sken 0; prázdný rub, sken 1, se vynechává). Úvodní nefoliované listy A2–B3 počítáme od titulu
+  ([2] r – [7] r, list [N] r = sken 2N − 2): připsání lordu Hunsdonovi [2] r – [3] v a předmluva „To all skilfull
+  Captaines and Souldiours“ [4] r – [7] r; [7] v je prázdná (sken 13). Rozpravy jsou foliovány 1–35: list N r =
+  sken 2N + 12 do listu 26; za listem 26 je skládaná tabule (obrazec vylodění, sken 66, na mikrofilmu nafocená
+  složená, viditelná jen část; prázdný rub sken 67), dále list N r = sken 2N + 14 (fol. 27 r = sken 68, fol. 35 r =
+  sken 84 s errata a FINIS; prázdný 35 v není nasnímán). Číslo na fol. 1 v a 2 r je v tisku chybně „2“.
+zdroj_textu: 'Anglický text je přepsán podle ručního přepisu EEBO-TCP A05277 (CC0, exemplář Huntington Library) a zkontrolován na mikrofilmu Early English Books v Internet Archive;'
+
+sken:
+  instituce: Early English Books / Internet Archive
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Early English Books (mikrofilm) / Internet Archive · text: EEBO-TCP (CC0)'
+  signatura: 'STC 1542 (mikrofilm Early English Books)'
+  id: bim_early-english-books-1475-1640_a-breefe-discourse-conce_bavarick-h_1594
+  url_dilo: https://archive.org/details/bim_early-english-books-1475-1640_a-breefe-discourse-conce_bavarick-h_1594
+  url_strana: https://archive.org/details/bim_early-english-books-1475-1640_a-breefe-discourse-conce_bavarick-h_1594/page/n{sken}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/bim_early-english-books-1475-1640_a-breefe-discourse-conce_bavarick-h_1594%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Volné dílo (tisk 1594?); digitalizace mikrofilmu Early English Books, zpřístupněno v Internet Archive; přepis EEBO-TCP A05277 pod CC0 1.0'
+  poznamka: >-
+    Sken = číslo snímku v archivu (IIIF …%24NNN, strana prohlížeče n NNN), počítáno od 0 = titulní list. Úvod [N] r =
+    sken 2N − 2; foliovaný list N r = sken 2N + 12 (listy 1–26), za skládanou tabulí (sken 66–67) 2N + 14 (listy
+    27–35). Převod ověřen na záhlavích listů 1–7, 25, 26, 27, 32, 34 a 35 a na signaturách (A2, A3, C3, D2, D3).
+    Exemplář mikrofilmu i přepisu TCP (Huntington Library) je „setting 2“: kustoda „kindes“ na fol. 22 r a na
+    fol. 35 r poznámka o novém tisku na autorovy náklady a errata.
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je ANGLICKY (Londýn, asi 1594). Pole `de` obsahuje anglický text. Hlavním zdrojem textu je
+  ruční přepis EEBO-TCP po snímcích v zdroje/tcp/NNNN.txt (NNNN = sken; „# “ = nadpis, prázdný řádek = odstavec,
+  [[marginálie: …]] = tištěná glosa na okraji u daného místa, […] = v TCP nečitelné; slova rozdělená na konci
+  řádku jsou už spojená, ligatura ee černého písma (TCP „thrée“) je převedena na „ee“). Přepis TCP kontroluj
+  proti skenu (IIIF) – hlavně nečitelná místa, čísla, interpunkci a hranice stran a odstavců. OCR archivu
+  (zdroje/ocr_ia/) je špatné a slouží jen k orientaci. Sazba hlavního textu je ČERNÉ PÍSMO (fraktura), jména
+  a cizí slova antikvou či kurzívou, marginálie kurzívou; úvod je antikvou a kurzívou.
+  Zachovej pravopis tisku podle TCP (u/v, i/j: vse, haue, Iohn; koncová -e; doo, beene, Caliuer, Harquebuze),
+  VV/vv → w (jméno „la Novv / la Nowe“ ponech podle tisku), zkratky s vlnovkou rozepiš
+  (the ̄ → them/then podle smyslu, ca ̄ → can; & ponech). Kurzívu v `de` neznač. Vynech živé záhlaví („Certaine
+  discourses of warre“ / „and vse of weapons.“), čísla listů, signatury a kustody.
+
+  STRUKTURA: titul (sken 0); připsání „To the right Honourable my very good Lord, Henry Carey, Baron of Hunsdon …“
+  (u002r–u003v, sken 2–5, podpis H. Barwick); předmluva „To all skilfull Captaines and Souldiours …“ (u004r–u007r,
+  sken 6–12); na fol. 1 r (sken 14) nadpis „Certaine discourses written by Humfry Barwicke Gentleman …“ a první
+  (nenadepsaná) rozprava; dále „The second discourse“ (5 r) … „The 18. Discourse“ (33 v); obrazce šiků pana de La
+  Noue „THE LORD DE LA NOVVE his Battalyons“ (32 v) a „And now ouerlooke the two Battels …“ (33 r); skládaná tabule
+  tab-01 (obrazec obrany pobřeží proti vylodění, k textu na 26 v); závěrečná poznámka „Diuers and sondrie
+  opinions …“ a „Faults escaped“ a FINIS na 35 r. Úroveň 1 = titul, připsání, předmluva, nadpis rozprav na 1 r,
+  errata; úroveň 2 = jednotlivé rozpravy („The second discourse“ …) a nadpisy obrazců. Jiné nadpisy NEVYMÝŠLEJ.
+
+  MARGINÁLIE: do `de` je NEPIŠ do souvislého textu; připoj je jako poznámku k místu, k němuž patří: v `cs` značka
+  `[^n]`, v `poznamky` text „Marginálie: *anglické znění* – český překlad“.
+
+  TERMINOLOGIE: jako u Smythe 1590 a Barreta 1598 (glosar/jazyky/en.yaml, knihy/smythe-1590/kniha.yaml): Captaine =
+  kapitán, Lieutenant = poručík, Ensigne / Ancient (osoba) = praporečník, Sergeant = šikovatel, Corporall = kaprál,
+  Coronell / Colonell = plukovník, Generall = generál; band / company = setnina, Regiment = pluk, troupe = oddíl,
+  battell / battaile = šik (jako část vojska hlavní voj), Battalyon = bataillon (šik), squadron = šik; shot =
+  střelci, Harquebuze = arkebuza, Harquebuzier = arkebuzír, Caliuer = kalivr, Musket / Mosquet = mušketa, Petronel = petrinál (jezdecká ručnice), Pistoll = pistole,
+  Long-bowe = dlouhý luk, Archer = lučištník, Crossebowe = kuše,
+  Pyke = píka / pikenýr, Bill = sudlice, Halbard = halapartna, Launce / Launcier = kopí / kopiník, men at armes =
+  kyrysníci, light horse = lehká jízda, Demilaunce = polokopiník; Campe = ležení, Trench = zákop, Bulwarke = bašta,
+  Rampire = val, Sconce = šance; ordinaunce = dělostřelectvo / děla, Cannon = kanon, Culuering =
+  kolubrina, Sacre = sakr, Fauconet = falkonet, Robinet = robinet, Organpipes = varhany (varhanové dělo); armour:
+  Cuirasse = kyrys, Taises = šosy, Collar = nákrčník, Burgonet / Morion = přilba, Brigandine = brigantina, Jacke =
+  prošívanice; pay = žold, Muster = přehlídka.

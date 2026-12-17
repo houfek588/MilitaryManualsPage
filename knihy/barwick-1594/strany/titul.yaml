@@ -1,0 +1,40 @@
+id: titul
+list: titulní list [1] r
+strana: recto
+sken: 0
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: A Breefe Discourse, Concerning the force and effect of all manuall weapons of fire, and the disability of the Long Bowe or Archery, in respect of others of greater force now in vse.
+  cs: Krátká rozprava o síle a účinku všech ručních palných zbraní a o nezpůsobilosti dlouhého luku {Long Bowe} čili lukostřelby {Archery} ve srovnání s jinými, silnějšími zbraněmi, jež se nyní užívají.[^1]
+- typ: odstavec
+  de: |-
+    With sundrye probable reasons for the verrifying therof: the which I haue doone of dutye towards my Soueraigne and Country, and for the better satisfaction of all such as are doubtfull of the same.
+  cs: |-
+    S rozličnými přesvědčivými důvody, které to dokládají. Učinil jsem to z povinnosti ke své panovnici a vlasti a k lepšímu přesvědčení všech, kdo o tom pochybují.
+- typ: odstavec
+  de: |-
+    Written by Humfrey Barwick, Gentleman, Souldier, Captaine, Et Encor plus oultre.
+  cs: |-
+    Sepsal Humfrey Barwick, šlechtic, voják, kapitán {Captaine}, *Et encor plus oultre* [A ještě dál].[^2]
+- typ: obrazek
+  soubor: znak-0.jpg
+  popis: |-
+    Tiskařský znak (dřevořez): na výšku postavený oválný medailon v širokém rámu z listoví (vavřínových či palmových ratolestí). Uprostřed na tečkovaném pozadí stojí na nízké patce váza či džbán s kyticí květin (lilie, růže a jiné květy), přes vázu je přehozena stuha nebo drapérie. Nahoře v rámu sluneční kotouč s lidskou tváří a paprsky, dole malý štítek rozdělený křížem na čtyři pole, po stranách rámu dvě prázdná oválná okénka. V rozích nahoře kvítky, dole dvě růžice. Znak nemá nápis ani iniciály; tiskaře podle něj na mikrofilmu bezpečně neurčíme. Po stranách znaku je na listu rukou připsáno jméno „Robert Gordone“ (není součástí tisku).
+- typ: odstavec
+  de: |-
+    AT LONDON. Printed for Richard Oliffe, and are to be solde in Paules Churchyard at the signe of the Crane.
+  cs: |-
+    V Londýně. Vytištěno pro Richarda Oliffa; k prodeji na hřbitově u Svatého Pavla ve znamení Jeřábu.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Titul je vysázen antikvou a kurzívou různých velikostí („Concerning the force“ největším písmem). Tisk není datován; katalogy (STC 1542, ESTC) ho kladou k roku 1594. Barwick odpovídá na *Certain Discourses* sira Johna Smythe (1590) a na *A Briefe Discourse of Warre* sira Rogera Williamse (1590). Rukopisné přípisky na listu se nepřepisují: vpravo nahoře nejasný přípis (snad cena a jméno), po stranách tiskařského znaku jméno majitele „Robert Gordone“.
+- n: 2
+  text: |-
+    „Et Encor plus oultre“ (franc., správně *et encore plus outre*) – „a ještě dál“, Barwickovo heslo, zřejmě narážka na devízu císaře Karla V. *Plus oultre* („Ještě dál“), kterou převzali i španělští králové. „Gentleman“ označuje urozeného muže nižší šlechty (zemana) s nárokem na erb.
+- n: 3
+  text: |-
+    Richard Oliffe (Olive), londýnský knihkupec činný v 90. letech 16. století; tiskař v titulu uveden není (ESTC uvažuje o Edwardu Alldeovi). Hřbitov u katedrály sv. Pavla (Paul's Churchyard) byl středem londýnského knižního obchodu; krámy se rozlišovaly domovními znameními, zde Jeřábem (Crane).

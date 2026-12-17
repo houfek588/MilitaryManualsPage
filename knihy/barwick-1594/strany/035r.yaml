@@ -1,0 +1,51 @@
+id: 035r
+list: '35'
+strana: recto
+sken: 84
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Diuers and sondrie opinions haue been deliuered about the burning of this Treatise, wherby the Author hath bidden the bitter censures of others onely, to his priuate friends, the truth thereof hath been manifest, but now that it may generally appeere that there was no such matter conteined in the same as was supposed, nor other then by him set downe of dutie and loue to his Countrey and Souereigne, to confirme the which, he hath at his own charges, caused the same to be newly Reprinted, before which time, it pleased some of the best calling to carrie a more better opinion of the same, then by others is deemed, so that now in conclusion he praieth of the Marshallest, equall iudgement, and of the Learned, pardon.
+  cs: |-
+    O spálení tohoto pojednání se vyslovovaly rozličné a nejrůznější názory,[^1] a autor tak musel snášet trpké odsudky druhých; jen jeho soukromým přátelům byla pravda o tom zjevná. Aby však nyní bylo všeobecně patrné, že v něm nebylo obsaženo nic takového, jak se předpokládalo, ani nic jiného, než co sepsal z povinnosti a lásky ke své vlasti a panovnici, dal je na potvrzení toho na vlastní náklady znovu vytisknout. Už předtím ráčili někteří [muži] nejvyššího postavení mít o něm mnohem lepší mínění, než jaké o něm mají jiní; a tak nyní na závěr prosí nejbojovnější [muže] o spravedlivý úsudek[^2] a učené o prominutí.
+- typ: nadpis
+  uroven: 1
+  de: Faults escaped.
+  cs: Tiskové chyby
+- typ: seznam
+  de:
+  - Folio 2. line 6. read 40.
+  - fol. 5. line 32. read mine owne knowledge.
+  - in diuers places lieftenants, reade leutenants.
+  - fol. 16. pag. 2. line 9. read Harbebuziers or archers be most readiest.
+  cs:
+  - '[[002r|Fol. 2]], ř. 6: má být *40*.[^3]'
+  - '[[005r|Fol. 5]], ř. 32: má být *mine owne knowledge* (z mé vlastní zkušenosti).[^4]'
+  - 'Na různých místech: místo *lieftenants* má být *leutenants* (poručíci).[^5]'
+  - '[[016v|Fol. 16, pag. 2]], ř. 9: má být *Harbebuziers or archers be most readiest* (zda jsou arkebuzíři, nebo lučištníci pohotovější).[^6]'
+- typ: odstavec
+  de: |-
+    FINIS.
+  cs: |-
+    KONEC.
+poznamky:
+- n: 1
+  text: |-
+    Tato poznámka patří k druhému tisku („setting 2“), který Barwick podle ní pořídil na vlastní náklady poté, co byl první tisk spálen; kdo a proč pálení nařídil, se neuvádí. „Bidden“ = abidden, snášel. Autor tu o sobě mluví ve 3. osobě.
+- n: 2
+  text: |-
+    „Marshallest“ = martiallest, superlativ od „martial“ (válečný, bojovný): ti, kdo nejvíce znají válku.
+- n: 3
+  text: |-
+    Na fol. 2 r stojí „ye Scots were 44. to one English man“ (ř. 6); podle errat má být 40 (Skotů na jednoho Angličana).
+- n: 4
+  text: |-
+    Na fol. 5 r stojí „of mine knowledge“; má být „of mine owne knowledge“.
+- n: 5
+  text: |-
+    Tisk píše „Lieftenant(s)“, „Liefetenant“ apod. např. na fol. 3 r, 7 r a 13 v; errata žádají „leutenants“.
+- n: 6
+  text: |-
+    Na fol. 16 v stojí „whether Musketiers and Harquebuziers be most readiest to giue vollies“; errata to opravují na „Harquebuziers or archers“ (otázka sira Johna Smythe zní, zda jsou pohotovější střelci s ohnivými zbraněmi, nebo lučištníci) – v samotných errátech je ovšem tisková chyba „Harbebuziers“.

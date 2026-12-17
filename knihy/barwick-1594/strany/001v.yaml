@@ -1,0 +1,37 @@
+id: 001v
+list: '1'
+strana: verso
+sken: 15
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    beyond the town of Ard towards Turwin, where encountering with the english light horsemen, the vantcarreres then did ouerthrowe them: which beeing perceiued by the Captaines of the Conuoy, then presentlye indused their carriages into a conueniente fourme, and placing conuenient numbers of Archers vnto two open places before and behinde, and forcing all other places betwixt cariage and cariages where the Frenche Launces might haue anye entraunce, after a long fight and many charges by the men at armes of Fraunce, and their shot giuen: the terrible effecte of the volley of Arrowes was such, that a great number of their horses were wounded or slaine: and one of their chiefe Captaines called Monsieur de Plesse lifting vp his sworde to strike, was shot in at the arme-hole through his Gosset of Maile, and there slaine, with many other french gentlemen and others of good accounte, in suche sorte that the Frenche did farre exceede the Englishe in number, were that day repulsed and ouerthrowne by the excellencie of archers, &c.
+  cs: |-
+    za městem Ardres směrem k Thérouanne. Tam se střetli s anglickými lehkými jezdci {light horsemen}, předjezdci {vantcarreres} [doprovodu], a porazili je.[^1] Když to kapitáni {Captaines} doprovodu {Conuoy} zpozorovali, sestavili ihned své vozy do příhodného útvaru, do dvou otevřených míst vpředu a vzadu postavili přiměřený počet lučištníků {Archers} a vyplnili[^2] všechna ostatní místa mezi jedním a druhým vozem, kudy by mohli francouzští kopiníci {Launces} nějak vniknout. Po dlouhém boji a mnoha nájezdech francouzských kyrysníků {men at armes} a po palbě jejich střelců {shot} byl strašlivý účinek salvy {volley} šípů takový, že velký počet jejich koní byl zraněn nebo zabit; a jeden z jejich předních kapitánů, zvaný Monsieur de Plesse, když zvedl meč k ráně, byl zasažen v podpaží skrze kroužkový klínek[^3] a na místě zabit, spolu s mnoha jinými francouzskými šlechtici a dalšími muži dobrého jména. A tak Francouzi, ačkoli Angličany daleko převyšovali počtem, byli toho dne odraženi a poraženi díky výtečnosti lučištníků atd.
+- typ: odstavec
+  de: |-
+    If Sir Iohn Smith doo giue credite vnto olde maister Candwell, and thereupon set downe as abouesaid: he may in that pointe be deceiued, as for example: doo but reade Hollinsheades Cronicle the fifth yeere of H. 8. folio. 817. vpon B. how the same fell out contrarie. Againe at solemne masse, where the power of Scotlande to the number of 15000. minding to iuade the West borders of England, and so being in the English ground in a mistie morning about twelue miles distaunce from the Scottishe power: there was vpon the warning of the Beaken comming from the Baronrie of Kendall, about two hundreth Archers, and notwithstanding the Scots nor Archers did not meete by tenne miles: yet was
+  cs: |-
+    Jestliže sir John Smith věří starému mistru Candwellovi[^4] a podle toho [věc] sepsal, jak je výše uvedeno, může se v tom bodě mýlit. Jako příklad: jen si přečtěte Holinshedovu kroniku k pátému roku [vlády] Jindřicha VIII., fol. 817 u písmene B,[^5] jak to dopadlo opačně. A dále u Solway Moss,[^6] kde skotské vojsko v počtu 15 000 [mužů] zamýšlelo vpadnout do západního pohraničí Anglie a bylo už na anglické půdě: tehdy jednoho mlhavého rána vytáhlo na výstrahu signálního ohně z baronie Kendal asi dvě stě lučištníků, vzdálených od skotského vojska asi dvanáct mil; a ačkoli se Skotové s lučištníky nesetkali ani na deset mil, přece se
+poznamky:
+- n: 1
+  text: |-
+    „The vantcarreres“ (tisk „ẏͤ vantcarreres“; *vaunt-couriers*, fr. *avant-coureurs*) – předjezdci, jízdní předvoj. Barwickovo zkrácené znění je nejasné; podle Smytha (fol. 34 r) to byli angličtí lehcí jezdci jedoucí před doprovodem jako předjezdci, a ty Francouzi porazili. Nahoře na straně je v tisku číslo listu „2“, ačkoli jde o rub listu 1 (chyba foliace, viz kniha.yaml).
+- n: 2
+  text: |-
+    „Forcing“ – tisk má (jako první vydání Smytha) „forcing“; Smytheova errata to opravují na *farcing* – vycpali, vyplnili. Přeloženo podle smyslu. „Indused their carriages“ = uvedli, sestavili své vozy (vozová hradba).
+- n: 3
+  text: |-
+    „Gosset of Maile“ (*gusset of mail*) – klínek z kroužkové zbroje kryjící podpaží, kam nesahal plátový kyrys. Monsieur de Plesse (u Smytha „de Plessis“), francouzský kapitán, blíže neurčen. Věta „in suche sorte that the Frenche did farre exceede … were … repulsed“ je v tisku nedokončená vazba (Smythe má „the French, which did farre exceed“); přeloženo podle smyslu („a tak Francouzi, ačkoli …“).
+- n: 4
+  text: |-
+    Smythe uvádí jako svědka příhody „starého anglického šlechtice, který dosud žije“, jménem Master Caudwell; Barwickův tisk má „Candwell“ (záměna u/n).
+- n: 5
+  text: |-
+    Raphael Holinshed, *Chronicles of England, Scotland and Ireland* (2. vyd. 1587). Pátý rok vlády Jindřicha VIII. = 1513/1514 (tažení k Thérouanne). „Folio 817 vpon B“ – patrně str. 817 tohoto vydání, místo označené písmenem B (dobová kroniková vydání značila úseky stránky písmeny pro citování).
+- n: 6
+  text: |-
+    „Solemne masse“ – Barwickova zkomolenina jména Solway Moss (bažiny u Solway Firth na anglicko-skotské hranici). Tam 24. listopadu 1542 malé anglické vojsko sira Thomase Whartona rozprášilo mnohem početnější skotské vojsko Jakuba V. „Iuade“ – tisková chyba místo *inuade*. „Beaken“ (*beacon*) – výstražný ohňový signál na kopci, jímž se v pohraničí ohlašoval vpád. Kendal – baronie (panství) ve Westmorlandu.
