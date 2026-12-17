@@ -1,0 +1,60 @@
+# Výjimky glosáře pro Smytha (1595, jako u vydání 1590) – jako u Barreta: company / band = setnina.
+hesla:
+- id: kompanie
+  vynechat: true
+- id: setnina
+  tvary: [company, companie, band, bande, bands, foote band, bandes and companies, bands and companies]
+- id: plukovnik
+  tvary: [Maestro de Campo, Maestros de Campo]
+# Smythe 1595: pique = píka (zbraň), piquer = pikenýr (voják) – ve sdíleném en.yaml jsou obojí u pikenýra.
+- id: pikenyr
+  nahradit_tvary: true
+  tvary: [piquer, Piquier, picquier, pikeman, pikemen, armed Picquier, armed piquers]
+- id: pika
+  tvary: [pique, Pike, piques]
+- id: polokopinik
+  tvary: [demilaunce, dimilaunce, demilaunces, dimilaunces, demilance, dimilance, dimilances, demilances]
+- id: oddeleni
+  tvary: [compertiment, compertiments, compertimentes, conpertiment]
+- id: sarvatka
+  tvary: [skirmishing]
+- id: krok
+  tvary: [pace, paces]
+- id: nejvyssi-sikovatel
+  tvary: [Sergeantes Maiors, Sergeant Maiors]
+- id: pistec
+  tvary: [phifer, phifers]
+- id: bubenik
+  tvary: [drommer, drommers, drummer, drummers]
+- id: rejtar
+  tvary: [Reistres, Reister]
+- id: buben
+  nahradit_tvary: true
+  tvary: [drumme, dromme, drum, drums]
+- id: prapor
+  nahradit_tvary: true
+  tvary: [Ensigne, Ensign, Ensignes, Ansigne, Ansignes, Colours, Coulours]
+- id: standarta
+  tvary: [Standard, Standards, Standerd]
+- id: predvoj
+  tvary: [vaungard, vauntguard, vaunguard, vauntgard]
+- id: lehka-jizda
+  tvary: [light horsmen, light horsemen]
+- id: prehlidka
+  tvary: [mustering, musters]
+- id: trubac
+  tvary: [trompettor, trompettors, trumpetter, trompetter, trumpettor, trumpetor, trumpetors]
+- id: rukav-strelcu
+  tvary: [sleeues of harquebuziers]
+- id: poplach
+  tvary: [Alarum, alarums]
+- id: hlavni-bubenik
+  tvary: [drummer Maior, drommer Maior]
+# Smythe: maister of the Campe = tábormistr (jiný důstojník než polní maršálek) – vyjmuto.
+- id: polni-marsalek
+  nahradit_tvary: true
+  tvary: [Lord Marshall, Lord high Marshall, Lord Marshal, L. Marshal, L. Marshall, high Marshall, high Marshall of the field, Marshall, Marshalls]
+- id: valecna-sekera
+  tvary: [battleaxes, battleaxers, battell axes, Battleaxe]
+- id: generalporucik
+  tvary: [Lord Lieutenant Generall, Lieutenant Generall, Lieutenant Generals]

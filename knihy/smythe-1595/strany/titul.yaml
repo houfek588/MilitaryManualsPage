@@ -1,0 +1,43 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 0
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: INSTRVCTIONS, Obseruations, and Orders Mylitarie.
+  cs: Pokyny, postřehy a vojenské řády[^1]
+- typ: odstavec
+  de: |-
+    Requisite for all Chieftaines, Captaines, and higher and lower men of charge, and Officers to vnderstand, knowe, and obserue.
+  cs: |-
+    Potřebné k tomu, aby je všichni velitelé, kapitáni {Captaines}, vyšší i nižší hodnostáři a důstojníci chápali, znali a zachovávali.[^2]
+- typ: odstavec
+  de: |-
+    Composed by Sir Iohn Smithe Knight, 1591. And now imprinted. 1595.
+  cs: |-
+    Sepsal sir John Smythe, rytíř, roku 1591. A nyní vytištěno roku 1595.[^3]
+- typ: obrazek
+  soubor: znak-0.jpg
+  popis: |-
+    Tiskařský znak: oválný medailon v páskové kartuši se svitky a volutami, v rozích rámu růže a kvetoucí snítky, nahoře a dole kulaté plody. V medailonu roste z pahorku rostlina se třemi květy – nahoře velký třepenitý karafiát (hvozdík), vlevo dole tudorovská růže, vpravo dole kopretina či měsíček. Po obvodu velšský nápis HEB DDIEV · HEB DDIM · – „Heb Dduw, heb ddim“, tj. „Bez Boha – nic“. Po stranách rámu písmena R a I, iniciály tiskaře Richarda Iohnese (Jonese), jehož jméno stojí v impresu.
+- typ: odstavec
+  de: |-
+    Imprinted at London by Richard Iohnes, at the signe of the Rose and Crowne next aboue S. Andrewes Church in Holborne, 1595.
+  cs: |-
+    V Londýně vytiskl Richard Johnes ve znamení Růže a koruny hned nad kostelem svatého Ondřeje v Holbornu, 1595.[^4]
+poznamky:
+- n: 1
+  text: |-
+    Nad titulem je ozdobná lišta (opice a satyři s girlandami, uprostřed sova na podstavci mezi svícny), „Instructions“ je sazeno kurzívními verzálkami, další řádky velkou antikvou; „Mylitarie“ s „y“ je pravopis titulního listu (v textu knihy „Militarie“). Sir John Smythe (asi 1534–1607), anglický voják a diplomat, bratranec krále Eduarda VI., sloužil ve Francii, v Nizozemí a v Uhrách proti Turkům a byl vyslancem Alžběty I. u Filipa II.; v roce 1590 vydal polemické Certain Discourses na obranu dlouhého luku. Roku 1596 byl pro pobuřující řeči k domobraně v Colchesteru uvězněn v Toweru.
+- n: 2
+  text: |-
+    „Chieftaines“ – velitelé obecně (vojevůdci, velitelé vojsk a útvarů), „men of charge“ – ti, kdo mají nějaké velení či úřad; „Officers“ – důstojníci a poddůstojníci setnin (praporečník, šikovatel, kaprálové). Druhá polovina řádku je sázena kurzívou.
+- n: 3
+  text: |-
+    Na titulu „Smithe“, jinde v knize „Smythe“. Vydání 1595 je titulní vydání (reissue) tisku z roku 1594: archy textu jsou tytéž, nový je titulní list a nově vysázené, asi pětkrát rozšířené věnování. Titul 1594 (podle přepisu EEBO-TCP) končil „… knight, 1591. And now first imprinted. 1594.“ – v roce 1595 tedy vypadlo slovo „first“ (poprvé).
+- n: 4
+  text: |-
+    Richard Jones (Johnes, činný 1564–1613), londýnský tiskař a knihkupec, vydavatel populárních tisků a balad; vydal i Smythovy Certain Discourses (1590). „At the signe of the Rose and Crowne“ – obchod byl označen domovním znamením Růže a koruny; Jones je měl v letech 1590 u Holbornského mostu, nyní „next aboue“, tj. hned nad (výše po ulici od) kostela St Andrew v Holbornu na západním okraji londýnské City.

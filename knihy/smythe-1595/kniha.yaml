@@ -1,0 +1,99 @@
+id: smythe-1595
+nazev: Pokyny, postřehy a vojenské řády
+nazev_orig: Instructions, Obseruations, and Orders Mylitarie
+podtitul: 'Instructions, Obseruations, and Orders Mylitarie. Requisite for all Chieftaines, Captaines, and higher and lower men of charge, and Officers to vnderstand, knowe and obserue. Composed by Sir Iohn Smythe Knight, 1591. And now imprinted. 1595.'
+autor: Sir John Smythe
+autor_razeni: 'Smythe, John'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 'asi 1534–1607, anglický voják a diplomat, sloužil ve Francii, Nizozemí a v Uhrách proti Turkům, vyslanec u Filipa II.'
+vydani: 'Londýn, Richard Johnes, 1595 (archy tisku z roku 1594 s novým titulním listem a rozšířeným věnováním)'
+rok: 1595
+katalog: 'STC (2nd ed.) 22885; Early English Books (mikrofilm)'
+rozsah: '[34], 220 stran, 4°'
+jazyk: en          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ANGLICKÝ text a tvary
+jazyk_orig: raně novověká angličtina
+popis: >-
+  Praktická příručka sepsaná roku 1591 a vydaná 1594: Smythe v ní předepisuje, jak mají kapitáni, šikovatelé
+  a seržanti majoři cvičit setniny, řadit je do jednoduchých řad a zdvojovat je, formovat šiky pikenýrů se
+  „sleeves“ (rukávy) střelců, jak se mají chovat praporečníci, jak mají střelci střílet zpod píkových šiků a jak se
+  mají cvičit a šikovat kyrysníci, polokopiníci, stradioti a jízdní lučištníci a střelci. Druhá část navrhuje
+  výběr, zápis, vyzbrojení a přehlídky domobrany anglických hrabství. Vydání 1595 je opatřeno novým titulním listem
+  a rozsáhle rozšířeným věnováním anglické šlechtě o úpadku vojenské kázně.
+prekladatel: Přepis podle EEBO-TCP a skenu a překlad s pomocí LLM, 2026
+strankovani: strany
+strany_poznamka: >-
+  Úvod tvoří nestránkované strany: titulní list (sken 0; prázdný rub, sken 1, se vynechává), věnování „To the
+  Knightes, Esquiers, and Gentlemen of England“ (venovani-1 až venovani-25, sken 2–26, živé záhlaví „The Epistle /
+  Dedicatorie“; prázdná strana, sken 27, se vynechává), obsah „The Table of the chiefe matters“ (obsah-1 až obsah-3,
+  sken 28–30; sken 31 je prázdný a skeny 32–34 jsou na mikrofilmu znovu nafocené strany obsahu, vynechávají se)
+  a errata „Faults happened in the printing“ (sken 35). Text je stránkován 1–220: strana N = sken N + 35 do str. 111
+  (sken 146); tisk pak číslování přeskakuje na 124 (str. 112–123 neexistují, nic nechybí) a strana N = sken N + 23
+  až do str. 220 (sken 243). Str. 79 je v tisku chybně číslována „71“ a str. 105 „150“. Poslední snímek (sken 244)
+  je prázdný.
+zdroj_textu: 'Anglický text je přepsán podle ručního přepisu EEBO-TCP A12568 (CC0; vydání 1594, jehož archy vydání 1595 znovu použilo) a zkontrolován na mikrofilmu Early English Books v Internet Archive; věnování vydání 1595, které TCP nemá, je přepsáno ze skenu;'
+
+sken:
+  instituce: Early English Books / Internet Archive
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Early English Books (mikrofilm) / Internet Archive · text: EEBO-TCP (CC0)'
+  signatura: 'STC 22885 (mikrofilm Early English Books)'
+  id: bim_early-english-books-1475-1640_instructions-obseruatio_smythe-sir-john_1595
+  url_dilo: https://archive.org/details/bim_early-english-books-1475-1640_instructions-obseruatio_smythe-sir-john_1595
+  url_strana: https://archive.org/details/bim_early-english-books-1475-1640_instructions-obseruatio_smythe-sir-john_1595/page/n{sken}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/bim_early-english-books-1475-1640_instructions-obseruatio_smythe-sir-john_1595%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Volné dílo (tisk 1595); digitalizace mikrofilmu Early English Books, zpřístupněno v Internet Archive; přepis EEBO-TCP A12568 pod CC0 1.0'
+  poznamka: >-
+    Sken = číslo snímku v archivu (IIIF …%24NNN, strana prohlížeče n NNN), počítáno od 0 = titulní list. Strana N =
+    sken N + 35 (str. 1–111), sken N + 23 (str. 124–220). Převod ověřen na záhlavích str. 7, 25, 69, 94, 104, 107,
+    124, 130, 159, 179, 205 a 218 a na shodě s přepisem TCP.
+
+predsadka: [titul, venovani-1, venovani-2, venovani-3, venovani-4, venovani-5, venovani-6, venovani-7, venovani-8, venovani-9, venovani-10, venovani-11, venovani-12, venovani-13, venovani-14, venovani-15, venovani-16, venovani-17, venovani-18, venovani-19, venovani-20, venovani-21, venovani-22, venovani-23, venovani-24, venovani-25, obsah-1, obsah-2, obsah-3, errata]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je ANGLICKY (Londýn 1595, archy tisku 1594). Pole `de` obsahuje anglický text. Hlavním
+  zdrojem textu je ruční přepis EEBO-TCP po snímcích v zdroje/tcp/NNNN.txt (NNNN = sken; „# “ = nadpis, prázdný
+  řádek = odstavec, [[marginálie: …]] = tištěná glosa na okraji u daného místa, … = v TCP nečitelné písmeno,
+  […] = nečitelné slovo či úsek; slova rozdělená na konci řádku jsou už spojená). Přepis TCP kontroluj proti skenu
+  (IIIF) – hlavně nečitelná místa, čísla, interpunkci a hranice stran a odstavců. TCP je pořízen z jiného exempláře
+  vydání 1594; liší-li se sken, platí SKEN. Věnování (venovani-1 až 25) TCP pro vydání 1595 nemá: přepisuj ho ze
+  skenu (zdroje/tcp/venovani_1594.txt je kratší znění z roku 1594, jen pomocně – mnohé věty se shodují). OCR archivu
+  (zdroje/ocr_ia/) je špatné a slouží jen k orientaci. Sazba je antikva s kurzívou (jména, cizí slova, marginálie).
+  Zachovej pravopis tisku (u/v, i/j: vse, haue, Iohn; koncová -e; piquers, mosquet, harquebuze), VV/vv → w, dlouhé
+  ſ → s, zkratky s vlnovkou rozepiš (cōmon → common, thē → them/then podle smyslu; & ponech). Kurzívu v `de`
+  neznač. Vynech živé záhlaví („The Epistle / Dedicatorie“, „Instructions and / Orders Militarie“, „Instructions
+  for / enrolling and Mustring“, „The Table“), čísla stran, signatury a kustody.
+
+  STRUKTURA: titul (sken 0); věnování „To the Knightes, Esquiers, and Gentlemen of England, that are honorablie
+  delighted in the Arte and Science Militarie“ (venovani-1 až 25, podpis „Your louing friende, Io. Smythe“, datum
+  „From my house at Badewe in Essex this first of May. 1594“); obsah „The Table of the chiefe matters that are
+  conteined in this Booke“ (obsah-1 až 3; položky jako seznam, čísla stran ponech v `de` i `cs`); errata „Faults
+  happened in the printing of this Booke …“; na str. 1 nadpis „Certen Instructions, obseruations and orders
+  militarie …“ a oddíly s vlastními nadpisy („That great bands of 500. vnder an Ensigne …“, „Concerning Ensignes
+  and Ensignebearers …“, „Certen orders, directions and briefe speeches …“ atd.); na str. 179 druhá část „Certen
+  proceedinges and obseruations that I would wish to be obserued in the first election, enrolling, arming, and
+  weaponing of Souldiors …“; závěr „Honor et gloria in excelsis Deo …“ na str. 220. Úroveň 1 = titul, věnování,
+  obsah, errata a nadpisy obou částí (str. 1 a 179); úroveň 2 = nadpisy oddílů uvnitř částí (v TCP `# `).
+  Marginální nadpisy (krátké glosy typu „How piquers should …“) NEJSOU nadpisy oddílů – jsou to marginálie.
+  Jiné nadpisy NEVYMÝŠLEJ.
+
+  MARGINÁLIE: do `de` je NEPIŠ do souvislého textu; připoj je jako poznámku k místu, k němuž patří: v `cs` značka
+  `[^n]`, v `poznamky` text „Marginálie: *anglické znění* – český překlad“.
+
+  POVELY: Smythe uvádí doslovná znění povelů („Close your rankes and files“, „Charge your piques“ …). V `cs`
+  je přelož do češtiny jako povel v uvozovkách, anglické znění nech v `de`; je-li povel zvlášť důležitý nebo
+  obtížný, uveď anglické znění v poznámce.
+
+  TERMINOLOGIE: jako u Smythe 1590, Barreta 1598 a Barwicka 1594 (glosar/jazyky/en.yaml, knihy/smythe-1590/
+  kniha.yaml): Captaine = kapitán, Lieutenant = poručík, Ensigne (osoba) / Ensignebearer = praporečník, Ensigne
+  (prapor) = prapor, Sergeant = šikovatel, Sergeant Maior = nejvyšší šikovatel, Corporall = kaprál,
+  Coronell = plukovník, Lord Marshall = polní maršálek, Generall = generál; band / company = setnina, Regiment =
+  pluk, troupe = oddíl, squadron = šik, battell / battle = šik (hlavní voj), Vauntgarde / Rereward = předvoj /
+  zadní voj, rankes / files = řady / zástupy (řada = rank vedle sebe, zástup = file za sebou), sleeue (of shot) =
+  rukáv (střelců), compertiment = oddělení (heslo glosáře; „oddíl“ je troupe); piquer = pikenýr, pique = píka, harquebuzier = arkebuzír,
+  harquebuze = arkebuza, caliuer = kalivr, mosquet = mušketa, mosquetier = mušketýr, battleaxe = bitevní sekera,
+  halbard = halapartna, archer = lučištník, crosbower = kušiník, weapons of volee = zbraně palné na dálku (střelné
+  zbraně), men at armes = kyrysníci, demilaunce = polokopiník, launce = kopí / kopiník, Stradiot = stradiot,
+  Argolettier = argoletýr, Reistres = rejtaři; drommer / phifer = bubeník / pištec, pioner = zákopník; Campe =
+  ležení, Trench = zákop; armour: corslet = půlzbroj (pikenýrská zbroj), cuirasse = kyrys, collar = nákrčník,
+  burgonet / morion = přilba, gauntlet = kovová rukavice, Jacke = prošívanice; Muster = přehlídka, enrolling =
+  zápis (odvod), Shires = hrabství, Lieutenants of Shires = hrabští místodržící.

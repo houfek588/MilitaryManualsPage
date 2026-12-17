@@ -1,0 +1,98 @@
+id: errata
+list: errata
+strana: verso
+sken: 35
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Faults happened in the printing of this Booke, by reason that sir Iohn Smythe was absent from London at the time of the imprinting thereof, And they are to be corrected and read, as followeth.
+  cs: |-
+    Chyby, k nimž došlo při tisku této knihy, protože sir John Smythe byl v době tisku nepřítomen v Londýně; mají být opraveny a čteny takto[^1]
+- typ: seznam
+  de:
+  - 5. 23. Put out And march.
+  - 7. 18. for Armour, read, Armours.
+  - 9. 32. for, the left feet, read, their left feet.
+  - 21. 16. for, Captain Lieutenant, read, Captaine or Lieutenant.
+  - 31. 26. for opinions, read, opinion.
+  - 36. 31. for, in a rank, read, in rankes,
+  - 39. 18. for, therein make, read, there make.
+  - 43. 3. for, which like number, read, which little number.
+  - 48. 9. for, forpart corner, read, forpart and corner.
+  - 48. 16. for, sort and weapon, read, sort of weapon.
+  - |-
+    56. 26. for, substance of the powder, read, substance & body of the powder
+  - 62. 11. for, 145. Read, 143.
+  - 63. 18. for 5. in frunt, read, 50. in frunt.
+  - 63. 33. for, the flanke, read, the left flanke.
+  - 74. 1. for, but one kind, read, but of one kind.
+  - |-
+    87. 33. for, that their in encountring, read, that in their encountring.
+  - 88. In the margent, for 3000. read, 5000.
+  - 93. 30. for piquers, read, piques.
+  - 94. 4. for ranke, read, rankes.
+  - 106. 27. for flankes, read, flanke.
+  - 111. 14. for 18000. read, 1800.
+  - 126. 35. for like, read, little.
+  - 134. 3. for double, read, doubt.
+  - 143. 2. for sortes, read, sort.
+  - 148. 33. for, and without, read, and not without.
+  - 150. 35. for, narrow or short, read, narrow and short.
+  - 156. 17. for motions, read, motion.
+  - 189. 25. for stocks, read, cocks.
+  - |-
+    194. 10. for, the piques of such sagging, read, the points of such sagging
+  - 197. 29. for septrionall, Read, septentrionall.
+  - '203. 16. for, into their bands, read, into bands:'
+  - |-
+    218. 3. for, at a great But discharge, read, at a great white in the midst of a great But.
+  cs:
+  - '[[005|Str. 5]], ř. 23: vypusť *And march*[^2]'
+  - '[[007|Str. 7]], ř. 18: místo *Armour* čti *Armours*'
+  - '[[009|Str. 9]], ř. 32: místo *the left feet* čti *their left feet*'
+  - |-
+    [[021|Str. 21]], ř. 16: místo *Captain Lieutenant* čti *Captaine or Lieutenant*
+  - '[[031|Str. 31]], ř. 26: místo *opinions* čti *opinion*'
+  - '[[036|Str. 36]], ř. 31: místo *in a rank* čti *in rankes*'
+  - '[[039|Str. 39]], ř. 18: místo *therein make* čti *there make*'
+  - |-
+    [[043|Str. 43]], ř. 3: místo *which like number* čti *which little number*
+  - '[[048|Str. 48]], ř. 9: místo *forpart corner* čti *forpart and corner*'
+  - '[[048|Str. 48]], ř. 16: místo *sort and weapon* čti *sort of weapon*'
+  - |-
+    [[056|Str. 56]], ř. 26: místo *substance of the powder* čti *substance & body of the powder*
+  - '[[062|Str. 62]], ř. 11: místo *145* čti *143*'
+  - '[[063|Str. 63]], ř. 18: místo *5. in frunt* čti *50. in frunt*'
+  - '[[063|Str. 63]], ř. 33: místo *the flanke* čti *the left flanke*'
+  - '[[074|Str. 74]], ř. 1: místo *but one kind* čti *but of one kind*'
+  - |-
+    [[087|Str. 87]], ř. 33: místo *that their in encountring* čti *that in their encountring*
+  - '[[088|Str. 88]], na okraji: místo *3000* čti *5000*'
+  - '[[093|Str. 93]], ř. 30: místo *piquers* čti *piques*'
+  - '[[094|Str. 94]], ř. 4: místo *ranke* čti *rankes*'
+  - '[[106|Str. 106]], ř. 27: místo *flankes* čti *flanke*'
+  - '[[111|Str. 111]], ř. 14: místo *18000* čti *1800*'
+  - '[[126|Str. 126]], ř. 35: místo *like* čti *little*'
+  - '[[134|Str. 134]], ř. 3: místo *double* čti *doubt*'
+  - '[[143|Str. 143]], ř. 2: místo *sortes* čti *sort*'
+  - '[[148|Str. 148]], ř. 33: místo *and without* čti *and not without*'
+  - |-
+    [[150|Str. 150]], ř. 35: místo *narrow or short* čti *narrow and short*
+  - '[[156|Str. 156]], ř. 17: místo *motions* čti *motion*'
+  - '[[189|Str. 189]], ř. 25: místo *stocks* čti *cocks*'
+  - |-
+    [[194|Str. 194]], ř. 10: místo *the piques of such sagging* čti *the points of such sagging*
+  - '[[197|Str. 197]], ř. 29: místo *septrionall* čti *septentrionall*'
+  - '[[203|Str. 203]], ř. 16: místo *into their bands* čti *into bands*'
+  - |-
+    [[218|Str. 218]], ř. 3: místo *at a great But discharge* čti *at a great white in the midst of a great But*
+poznamky:
+- n: 1
+  text: |-
+    Errata jsou v tisku sázena ve sloupcích „Page.“ (strana) a „line.“ (řádek) a opravě; položka „for X, read, Y“ znamená, že místo chybného X se má číst Y. Opravy nejsou v přepisu stran provedeny, uvádějí je poznámky na příslušných stranách. Přepis TCP (pořízený z exempláře 1594) má v nadpisu „for Iohn Smythe“, sken 1595 jasně „that sir Iohn Smythe“; TCP dále nečte „in a rank“ (ř. 36) a „body of yͤ powder“ (v tisku zkratka *yͤ* = the).
+- n: 2
+  text: |-
+    V tomto exempláři je první položka errat („5. 23. Put out And march.“) přeškrtnuta inkoustem, patrně majitelem knihy.

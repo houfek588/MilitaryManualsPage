@@ -50,6 +50,11 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   v osmnácti rozpravách, obhajoba palných zbraní proti luku; mikrofilm Early English Books v Internet Archive;
   text z ručního přepisu **EEBO-TCP A05277** (CC0) rozděleného po snímcích do `zdroje/tcp/NNNN.txt`; úvod `u002r`–`u007r`
   = sken 2N − 2, fol. N r = sken 2N + 12, za skládanou tabulí `tab-01` (sken 66, na mikrofilmu složená) 2N + 14)
+- `smythe-1595` (Sir John Smythe, Instructions, Obseruations, and Orders Mylitarie, Londýn 1595 – **anglický
+  originál**, `jazyk: en`, stránkováno; praktické pokyny k výcviku a šikování pěchoty a jízdy a k odvodu a zbrojení
+  domobrany; vydání 1595 = archy tisku 1594 s novým titulem a rozšířeným věnováním; text z přepisu **EEBO-TCP
+  A12568** (vydání 1594) po snímcích v `zdroje/tcp/NNNN.txt`, věnování `venovani-1`–`25` (sken 2–26) přepsáno ze
+  skenu; strana N = sken N + 35, po přeskočeném číslování 111 → 124 strana N = sken N + 23)
 - `chantareau-1540` (Jacques Chantereau, Le miroir des armes militaires et instruction des gens de pied – **francouzský
   rukopis** kolem 1540, BnF Français 650, `jazyk: fr`, foliováno; věnovací exemplář pro Františka I. s kresbami šiků
   v ozdobných rámech a skládanými tabulemi fol. 31–40; sken Gallica (f = zobrazení), přepis paleograficky z PDF,
@@ -194,6 +199,10 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
   fire*, Londýn, [E. Allde?] pro Richarda Oliffe, [1594?] (STC 1542, ESTC S101056). Sken: mikrofilm Early English
   Books v Internet Archive, [bim_early-english-books-1475-1640_a-breefe-discourse-conce_bavarick-h_1594](https://archive.org/details/bim_early-english-books-1475-1640_a-breefe-discourse-conce_bavarick-h_1594)
   – volné dílo; přepis [EEBO-TCP A05277](https://github.com/textcreationpartnership/A05277) – CC0 1.0.
+- `smythe-1595` – Sir John Smythe, *Instructions, Obseruations, and Orders Mylitarie*, Londýn, Richard Johnes, 1595
+  (STC 22885). Sken: mikrofilm Early English Books v Internet Archive,
+  [bim_early-english-books-1475-1640_instructions-obseruatio_smythe-sir-john_1595](https://archive.org/details/bim_early-english-books-1475-1640_instructions-obseruatio_smythe-sir-john_1595)
+  – volné dílo; přepis [EEBO-TCP A12568](https://github.com/textcreationpartnership/A12568) (vydání 1594) – CC0 1.0.
 - `schwendi-1593` – Lazarus von Schwendi, *Kriegs Discurs*, Frankfurt nad Mohanem, 1593 (VD16 S 5074). Sken: Bayerische
   Staatsbibliothek München, Res/4 Mil.g. 161, [bsb10202390](https://www.digitale-sammlungen.de/de/view/bsb10202390)
   – Public Domain Mark 1.0.

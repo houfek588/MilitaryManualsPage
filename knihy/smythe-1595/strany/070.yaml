@@ -1,0 +1,31 @@
+id: '070'
+list: '70'
+strana: verso
+sken: 105
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    their owne weapons of volee, or any waies troubling the rankes of their owne squadrons of armed footmen.
+  cs: |-
+    vlastní střelce nebo jakkoli obtěžovaly řady {rankes} vlastních šiků {squadrons} obrněné pěchoty {footmen}.
+- typ: odstavec
+  de: |-
+    The dimilaunces also belonging to those men at Arms (which according to discipline ought to bee in number double as manie as the men at Armes) which is that the men at Armes being 240. the dimilaunces ought to bee 480. which number of 480. Launces, I would deuide into 4. broad squares or hearses, of 120. in euerie hearse, euerie which number of 120. dimilaunces, I woulde reduce either into 4. rankes of 30. in euery ranke, or else into 5. rankes of 24. Launces in euery ranke, and woulde place two of those winges, the one by flanke in a manner euen with the right flank of the hearse or wing of the men at Armes reduced vpon the right flank of the vauntgard, and the other wing of dimilaunces in a manner euen by flanke, with the left flank of the wing of the men at armes that are reduced vpon the left flanke of the reregard: But yet both those two winges of dimilaunces I would place a little aduaunced more forward then the winges of the men at Armes, and so farre distant by flanke from both the foresaide winges of the men at Armes, as that there might be ground and roome enough betwixt them, for sixe little troupes or societies, I meane two troupes or societies of archers on horsebacke, and 4. troupes of Crosbowers on horsebacke of 10. in euerie societie, to place themselues in their troups in conuenient distances separated and oblique each one troupe from the other, readie vpon any charge by the Launces or men at Armes giuen or vnto them by the Enemie offered, to galloppe by the flankes of the Launces or of the men at Armes, but somthing more backe and in Rereward of them, and to giue their volees of quarrels and arrowes at the enemie, before the Launces or men at Armes should come to ioine and shocke with the enemies horsmen, or charge their footmen, or otherwise to giue their volees at any squadrons or troupes of horsmen or footmen, according to any other order and commandement vnto them by their superiors giuen.
+  cs: |-
+    Polokopiníků {dimilaunces},[^1] kteří k těmto kyrysníkům {men at Arms} rovněž náležejí, má být podle kázně dvakrát tolik co kyrysníků, to jest při 240 kyrysnících 480.[^2] Tento počet 480 kopiníků {Launces}[^3] bych rozdělil do 4 širokých čtverců {broad squares} čili širokých šiků {hearses} po 120 v každém širokém šiku. Každý tento počet 120 polokopiníků bych sestavil buď do 4 řad po 30 v každé řadě, nebo do 5 řad po 24 kopinících v každé řadě a dvě z těchto křídel {winges} bych postavil tak, aby jedno stálo bokem {flanke} zhruba v jedné linii s pravým bokem širokého šiku čili křídla kyrysníků, sestaveného na pravém boku předvoje {vauntgard}, a druhé křídlo polokopiníků zhruba v jedné linii bokem s levým bokem křídla kyrysníků, kteří jsou sestaveni na levém boku zadního voje {reregard}. Obě tato křídla polokopiníků bych však postavil poněkud více vysunutá vpřed než křídla kyrysníků a bokem tak daleko od obou řečených křídel kyrysníků, aby mezi nimi bylo dost terénu a místa pro šest malých oddílů {troupes} čili družin – míním dva oddíly čili družiny jízdních lučištníků {archers} a 4 oddíly jízdních kušiníků {Crosbowers} po 10 v každé družině –, které by se ve svých oddílech postavily ve vhodných rozestupech, každý oddíl oddělený od druhého a šikmo k němu,[^4] připraveny, kdykoli kopiníci nebo kyrysníci podniknou nájezd nebo kdykoli jim nepřítel nájezd nabídne, cválat podél boků kopiníků nebo kyrysníků, ale poněkud více vzadu a za nimi, a vypálit své salvy {volees} šipek {quarrels} a šípů na nepřítele dříve, než se kopiníci nebo kyrysníci střetnou a srazí s nepřátelskými jezdci {horsmen} nebo udeří na jejich pěchotu; anebo vypálit své salvy na jakékoli šiky či oddíly jezdců nebo pěších podle jakéhokoli jiného rozkazu a nařízení, které jim dají jejich nadřízení.
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *The ordering and placing of the Dimilaunces.* – Seřazení a rozmístění polokopiníků.
+- n: 2
+  text: |-
+    Poměr dvou polokopiníků na jednoho kyrysníka odpovídá starší praxi, kdy kyrysníka (man at armes) doprovázeli lehčeji odění jezdci; Smythe ho pokládá za pravidlo kázně.
+- n: 3
+  text: |-
+    TCP má „which number 480. Launces“, sken vydání 1595 jasně „which number of 480. Launces“ – v `de` podle skenu. „Launces“ zde znamená polokopiníky.
+- n: 4
+  text: |-
+    „Oblique“ – oddíly nestojí v jedné linii, ale odstupňovaně, šikmo za sebou, aby si při střelbě a ústupu nepřekážely.

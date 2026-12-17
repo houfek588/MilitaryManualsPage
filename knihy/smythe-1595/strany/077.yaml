@@ -1,0 +1,32 @@
+id: '077'
+list: '77'
+strana: recto
+sken: 112
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    and Corners of squadrons, then the small number of horses belonging to fawconets of three pounds or Fawcons of 6. pounds doo.
+  cs: |-
+    a rozích šiků {squadrons}, než působí malý počet koní, který náleží k falkonetům {fawconets} o třech librách nebo k falkonům {Fawcons} o 6 librách.
+- typ: odstavec
+  de: |-
+    Also Armies sometimes in marching in the open and plaine fieldes, doo light vpon sandie and such other softish and yeelding groundes, where either vppon the drawing or discharging of Sakers of 10. or 12. poundes the bullets, their Wheeles doo sinke so deepe into the ground, that oftentimes they giue great impediment and let to the Gonners and their aides to mannage and vse them, vpon diuers needefull occasions; besides that, vppon their discharginges they worke no greater effect against the Enemie, then such Fawcons and fawconets as aforesaid doo.
+  cs: |-
+    Také se vojska při pochodu po otevřených a rovných pláních někdy dostanou na písčitou a jinou takovou měkkou a poddajnou půdu, kde se při tažení nebo při výstřelu sakrů {Sakers} na kouli o 10 nebo 12 librách jejich kola zaboří tak hluboko do země, že to při rozličných potřebných příležitostech často působí velkou překážku a zdržení dělostřelcům a jejich pomocníkům při zacházení s nimi a jejich užívání; kromě toho při svých výstřelech nepůsobí proti nepříteli o nic větší účinek než takové falkony a falkonety, jak bylo řečeno.
+- typ: odstavec
+  de: |-
+    Also it is further to be noted that I would neuer place aboue the number of 8. field peeces by the flanks or corners of any battle, nor vnder the number of 4. I meane that I woulde neuer place aboue 3. Fawcons and one Fawconet, and those in conuenient distances wide from the right Corner of the Battle, and 3. Fawcons and one Fawconet, wide and in like distaunces from the left frunt and corner of the same Battle, or at the fewest 2. Fawcons and one Fawconet, some 8. or 10. paces wide from the one Corner, and 2. Fawcons and one Fawconet wide in the like distaunce from the other Corner of the same Battle, and that in respect that too manie fielde peeces beeing drawen and marching vppon the flankes of squadrons to the intent to bee planted as abouesaid vppon the day of battle, are for diuers causes and vppon diuers accidentes of farre greater impedimentes and trouble, then any waies profitable to their owne Squadrons.
+  cs: |-
+    Dále je třeba poznamenat, že bych nikdy nepostavil u boků {flanks} či rohů kteréhokoli voje víc než 8 polních děl {field peeces} ani méně než 4. Míním tím, že bych nikdy nepostavil víc než 3 falkony a jeden falkonet ve vhodných vzdálenostech stranou od pravého rohu voje a 3 falkony a jeden falkonet stranou a ve stejných vzdálenostech od levého čela {frunt} a rohu téhož voje, anebo nejméně 2 falkony a jeden falkonet nějakých 8 nebo 10 kroků {paces} stranou od jednoho rohu a 2 falkony a jeden falkonet stranou ve stejné vzdálenosti od druhého rohu téhož voje;[^1] a to proto, že příliš mnoho polních děl, která se táhnou a pochodují na bocích šiků, aby byla v den bitvy postavena, jak bylo řečeno výše, je z rozličných příčin a při rozličných nehodách svým vlastním šikům mnohem víc k překážce a obtíži než k jakémukoli užitku.
+- typ: odstavec
+  de: |-
+    Also it is further to bee noted that I woulde neuer place any Fielde peeces directlie before the frunt of anie Squadrons or Battailes, vnlesse I thought our forces in the field to bee much inferiour in strength to the Enemy,
+  cs: |-
+    Dále je třeba poznamenat, že bych nikdy nepostavil žádná polní děla přímo před čelo kterýchkoli šiků či vojů, leda bych usoudil, že naše síly v poli jsou silou daleko slabší než nepřítel,
+poznamky:
+- n: 1
+  text: |-
+    Na čele každého voje tedy nanejvýš 8 děl (2 × 3 falkony + 2 × 1 falkonet). Podle následujícího výčtu je nejmenší počet 2 × (2 + 1) = 6, ne 4; Smythovo „nor vnder the number of 4“ je buď nepřesnost, nebo míní jen falkony. – V předchozím odstavci má tisk „thev worke“ (poškozené y), v `de` „they“; TCP čte „fame Battle“, sken „same Battle“.

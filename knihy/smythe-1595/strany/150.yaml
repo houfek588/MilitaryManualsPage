@@ -1,0 +1,35 @@
+id: '150'
+list: '150'
+strana: verso
+sken: 173
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ground, how truly soeuer they take their sights at point and blanke, the aire dooth worke verie great effect, with their bullets that are lower by 4. or 5. bores then the heigth of their peeces, to carrie them by mounting, or otherwise from the marke or markes that they are shot at.
+  cs: |-
+    – ať zaměřují na přímý výstřel {point and blanke} sebepřesněji – působí vzduch velmi silně na jejich kule, které jsou o 4 nebo 5 čísel ráže menší než vývrt jejich zbraní,[^1] a odnáší je stoupáním či jinak od cíle nebo cílů, na které se střílí.
+- typ: nadpis
+  uroven: 2
+  de: Certen Orders, directions, and briefe speeches to be obserued by a Sergeant Maior, and Captaines, and leaders of Archers in the field.
+  cs: Některé řády, pokyny a krátké povely, které má v poli zachovávat nejvyšší šikovatel {Sergeant Maior}, kapitáni {Captaines} a vůdcové lučištníků {Archers}
+- typ: odstavec
+  de: |-
+    All the most notable and excellent kinges and their great captaines of our English nation in times past, (who as it is most manifest by many notable histories both auncient and moderne) were not any wayes inferior in knowledge and skill in the Arte and science military to the greatest kinges and captaines of our age deceased; but did also farre exceed and excell all the Princes and Captaines of this obscure time of Ignorance in christendome nowe liuing, in all proceedings and actions militarie, (as it is most apparant by the many battles & great victories by them in diuers ages, and against many warlike nations obtained) did (contrarie to the vaine and friuolous opinions of our newe English men of warre of this time) so greatly esteeme of our archers, through the continuall and great experience they had of their wonderful & miraculous effects in all battles and great incountryes; that vpon the composing & forming of any Armie, the same being deuided into fiue partes, alwaies three partes of the fiue did consist of archers: And because archers in all actions militarie were so continually & greatly emploied, they vsed to reduce them into the most conuenient orders and formes that they could deuise for them with their arrows to work their greatest effects, against both horsemen and footmen their Enemies; which was into the forme of hearses, which hearses were broad in frunt, and narrow or short by flankes, which is to be vnderstood, of many soldiors in euery ranke; and but of fewe rankes by flankes; in such sorte, as what
+  cs: |-
+    Všichni nejznamenitější a nejvýtečnější králové našeho anglického národa v minulých dobách a jejich velcí vojevůdci – kteří (jak je velmi zjevné z mnoha znamenitých dějepisů starých i nových) nebyli nijak pozadu ve znalosti a umění válečného umění a vědy za největšími zesnulými králi a vojevůdci našeho věku, nýbrž daleko převyšovali a předčili všechna knížata a vojevůdce této temné doby nevědomosti v nyní žijícím křesťanstvu ve všech vojenských postupech a činech (jak je velmi zřejmé z mnoha bitev a velikých vítězství, kterých v různých dobách nad mnoha bojovnými národy dosáhli) – si (na rozdíl od marných a lehkovážných názorů našich nových anglických válečníků této doby) tolik vážili našich lučištníků[^2] pro ustavičnou a velikou zkušenost, kterou měli s jejich podivuhodnými a zázračnými účinky ve všech bitvách a velikých střetnutích, že když skládali a sestavovali jakékoli vojsko, rozdělené na pět dílů, vždy tři díly z pěti tvořili lučištníci. A protože lučištníků bylo ve všech vojenských akcích tak ustavičně a hojně užíváno, sestavovali je do nejvhodnějších šiků a útvarů, jaké pro ně dokázali vymyslet, aby svými šípy dosáhli co největšího účinku proti nepřátelům, jak jízdě {horsemen}, tak pěchotě {footmen}. Byl to útvar širokých šiků {hearses},[^3] které byly široké v čele {frunt} a úzké čili mělké do boku {flankes}[^4] – čemuž se má rozumět tak, že v každé řadě {ranke} bylo mnoho vojáků, ale do boku jen málo řad; a to tak, že ať
+poznamky:
+- n: 1
+  text: |-
+    „Lower by 4. or 5. bores then the heigth of their peeces“ – kule menší o 4–5 čísel ráže (bore) než vývrt hlavně; volná kule v hlavni letí nepřesně a vzduch ji snadno odchýlí.
+- n: 2
+  text: |-
+    Marginálie: *The account made of archers in times past.* – Jak si lučištníků v minulých dobách vážili. – Smythe hájí anglický dlouhý luk proti stoupencům palných zbraní (spor luk × palné zbraně, viz jeho Certain Discourses, 1590); „kings and captaines“ = Eduard III., Černý princ, Jindřich V. aj. (Kresčak 1346, Poitiers 1356, Azincourt 1415).
+- n: 3
+  text: |-
+    Marginálie: *The auncient forme of reducing of archers were into hearses.* – Starobylý způsob sestavování lučištníků byl do širokých šiků.
+- n: 4
+  text: |-
+    Errata opravují ř. 35 „narrow or short“ na „narrow and short“ (úzké a mělké). V tomto exempláři je slovo „or“ přetřeno inkoustem a nad řádek rukou vepsáno „and“; TCP má jen „narrow short“. V `de` je znění tisku podle errat.

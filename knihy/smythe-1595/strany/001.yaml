@@ -1,0 +1,36 @@
+id: '001'
+list: '1'
+strana: recto
+sken: 36
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Certen Instructions, obseruations and orders military, requisit for al Chieftains, Captains, and higher and lower men of charge, & officers to vnderstand, know and obserue. Composed by sir Iohn Smythe, knight, 1591.
+  cs: |-
+    Některé pokyny, postřehy a vojenské řády, které mají chápat, znát a zachovávat všichni velitelé, kapitáni {Captains}, vyšší i nižší hodnostáři a důstojníci. Sepsal sir John Smythe, rytíř, roku 1591.[^1]
+- typ: odstavec
+  de: |-
+    The first thing belonging to the Art and Science Militarie, practised by all Warlike Nations in all ages hath bin, that al Captains after they haue receiued the charge of bands or companies of horsmen or footmen armed & weaponed, according to the discipline and vse of the Nation that they are of; haue first instructed and taught their souldiors to reduce themselues into their simple and single order of ranks, and to weare, carry, and vse all their weapons in soldior-like manner, according to the nature and effect of euery different sort of them, without which readilie and orderlie performed and dulie obserued, with all obedience, neyther Captains, officers, nor their soldiors, can in right vnderstanding be accounted worthy to beare the name of men of warre; and therfore I will first begin with the orderlie reducing of a band into forme to march in their rankes as followeth.
+  cs: |-
+    První věcí, která náleží k vojenskému umění a vědě a kterou ve všech dobách provozovaly všechny bojovné národy, bylo, že všichni kapitáni, jakmile převzali velení nad setninami {bands} čili kompaniemi {companies} jízdy {horsmen} nebo pěchoty {footmen}, opatřenými zbrojí a zbraněmi podle kázně a zvyklostí národa, k němuž patřili, nejprve své vojáky poučili a naučili, aby se sami uváděli do svého prostého a jednoduchého pořádku v řadách {ranks}[^2] a aby všechny své zbraně nosili, drželi a užívali po vojensku, podle povahy a účinku každého jejich druhu. Není-li to vykonáváno pohotově a spořádaně a se vší poslušností náležitě zachováváno, nelze při správném úsudku pokládat ani kapitány, ani důstojníky, ani jejich vojáky za hodny nést jméno válečníků. Proto začnu nejprve tím, jak se setnina spořádaně sestaví do útvaru k pochodu v řadách, a to takto.
+- typ: odstavec
+  de: |-
+    All Captaines, Lieutenants, and Sergeants of bands, are first to consider before they do reduce their bands of souldiors into their simple and single order of ranks, how many different sorts of weapons they haue in their bands with the number of euery different sort of weapon; which done, then are they to consider what sort & kind of weapon shall march in the first compertiment or deuision,
+  cs: |-
+    Všichni kapitáni, poručíci {Lieutenants} a šikovatelé {Sergeants} setnin mají dříve, než své setniny vojáků uvedou do prostého a jednoduchého pořádku v řadách, nejprve uvážit,[^3] kolik rozličných druhů zbraní mají ve svých setninách a kolik je kterého druhu zbraně. Když to učiní, mají uvážit, jaký druh zbraně má pochodovat v prvním oddělení {compertiment}[^4] čili části,
+poznamky:
+- n: 1
+  text: |-
+    Smythe pokyny sepsal roku 1591; tiskem vyšly 1594 a v tomto vydání 1595 znovu z týchž archů s novým titulním listem a rozšířeným věnováním. Nadpis zahajuje první část knihy (druhá začíná na [[179|str. 179]]).
+- n: 2
+  text: |-
+    „Simple and single order of ranks“ – základní pochodový pořádek jedné setniny: vojáci každého druhu zbraně stojí po několika (3 až 11) vedle sebe v řadách a řady jdou za sebou. Z něj se pak řady zdvojují, ztrojují nebo sestavují do šiků.
+- n: 3
+  text: |-
+    Marginálie: *Certen matters to be considered of and obserued by all Captaines before the reducement of their bands into their simple & single order of rankes.* – Některé věci, které mají všichni kapitáni uvážit a zachovat před uvedením svých setnin do prostého a jednoduchého pořádku v řadách. (Marginálie končí na okraji str. 2.)
+- n: 4
+  text: |-
+    Compertiment – úsek setniny tvořený vojáky jednoho druhu zbraně, seřazenými v řadách; Smythe pojem vymezuje v marginálii na [[002|str. 2]]. Překládáme „oddělení“ („oddíl“ je *troupe*).
