@@ -1,0 +1,104 @@
+# Knižní specifika glosáře pro vegetius-1529 (3. vrstva – viz GLOSAR.md).
+# Německý Vegetius překládá latinské miles jako „Ritter“ a militia / res militaris jako „Ritterschafft“,
+# castra jako „Wagenburg“ – proto se tyto tvary mapují na voják / vojenství / ležení, ne na rytíř a vozovou hradbu.
+
+hesla:
+- id: rytir
+  vynechat: true
+- id: rytirstvo
+  vynechat: true
+- id: vozova-hradba
+  vynechat: true
+- id: vojak
+  tvary: [Ritter, Rittere, Rytter, Rittern, Ryttern, Riter, rytern]
+- id: vojenstvi
+  tvary: [Ritterschafft, Ritterschaft, Rytterschafft, Ritterschafften, Ritterschafftt, Riterschafftt, riterschaft]
+- id: lezeni
+  tvary: [Wagenburg, Wagenburgk, Wagenburgen, wagenburg, wagennburg]
+- id: legie
+  tvary: [Legion, Legionen, Legionn]
+- id: kohorta
+  tvary: [Cohort, Cohorten, Cohors]
+- id: setnik
+  tvary: [Centurio, Centurion, Centurionen]
+- id: tribun
+  tvary: [Tribun, Tribunen, Tribunus, Tribuni, Tribunos, Tribunorum]
+# „Zeug“ je u Vegetia vojsko (exercitus), „spitz“ šik (acies) – ne výzbroj ani špice šiku.
+- id: zeug
+  vynechat: true
+- id: spice-siku
+  vynechat: true
+- id: vojsko
+  tvary: [Zeug, Zeugs, zeugk, Zeüg, zeüge, zewg]
+- id: sik
+  tvary: [spitz, spitzen, spytz, spytzen, spicz, Spitze]
+- id: tiro
+  tvary: [Tyrones, Tirones, Tyro, Tiro, Tyronen, Tyron, Tiron]
+- id: beranidlo
+  tvary: [Widder, Wider, Widdern, Wyder, widers, Aries, Arietes]
+# Tvary z překladu (2026-12-17, zprávy preklad-A…H).
+- id: oblehaci-vez
+  tvary: [Ziechthurn, Ziechthurnen, Ziechthürnen, ziechturn]
+- id: zelezny-jezek
+  tvary: [Füßeysen, Füßeysenn, Tribulus, Tribulos]
+- id: vrhaci-ostep
+  tvary: [schießlantze, schießlantzen, schyeßlantzen, schoßlantzen]
+- id: liburna
+  tvary: [Liburne, Liburnen, liburnarum]
+- id: kosovuz
+  tvary: [Falcatos, Freywagen]
+- id: cvicny-kul
+  tvary: [pfal, pfale, pfäle]
+- id: klin
+  tvary: [Cuneus, Cuneum, Cunei, cuneo, cuneos]
+- id: prak
+  tvary: [Schlingen, schlinge, schlyngen, handschlingen]
+- id: prakovnik
+  tvary: [schlingenwerffern, Schleuderer, schlingenwerffer, Funditores]
+- id: pancir
+  tvary: [pantzer, pätzer]
+- id: kyrys
+  tvary: [kürisch, kürissen, kirissen]
+- id: kyrysnik
+  tvary: [kürysser]
+- id: stit
+  tvary: [schilttenn, schiltte]
+- id: jizda
+  tvary: [reyter, reüttere]
+- id: zaloha
+  tvary: [hindhůt, hinderhůt]
+- id: predprsen
+  tvary: [brustwöre, brustwör, brustwere, brustweer]
+- id: padaci-mriz
+  tvary: [schußgatter, schießgättern]
+- id: zebrik
+  tvary: [Steygklaitter, Steygklaitteren, steigleytern, steigleitern, Steigleyter, steyckleytter, steigleyttern]
+- id: kuse
+  tvary: [Armbrost, armbroste]
+- id: ledek
+  tvary: [Salbetter, Salbeeter, Sallbetter]
+- id: drevene-uhli
+  tvary: [kol, kols]
+- id: salmiak
+  tvary: [Salarmoniack]
+- id: puskar
+  tvary: [püchsenmayster, püchsenmaister]
+- id: delo
+  tvary: [püchß, püchs]
+# Tvary z revize (2026-12-17, zprávy revize-A…F).
+- id: libra
+  tvary: [pfunnd]
+- id: medenka
+  tvary: [spongrün, Yspanicum]
+- id: sira
+  tvary: [Lebendiger schwebel]
+- id: kamenec
+  tvary: [alumen yspanicum]
+- id: kastel
+  tvary: [Castel, castel]
+- id: koule
+  tvary: [pleykugel]
+- id: pice
+  tvary: [fütterunng]
+- id: proviant
+  tvary: [profannde]

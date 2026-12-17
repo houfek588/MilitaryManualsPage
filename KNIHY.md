@@ -41,6 +41,10 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   Londýn 1590 – **anglický originál**, `jazyk: en`, foliováno; obhajoba dlouhého luku a kritika „nizozemských“
   válečníků; mikrofilm Early English Books v Internet Archive; nefoliovaná předmluva (Proeme) `u001r`–`u017v`
   = sken 2N, fol. N r = sken 2N + 34; marginálie a čitelné rukopisné přípisky čtenáře jako poznámky)
+- `vegetius-1529` (Flavius Vegetius Renatus, Vier bücher der Ritterschafft, Augsburg 1529 – **raně novohornoněmecký
+  překlad** antické „Epitoma rei militaris“ věnovaný Maxmiliánovi I., nefoliováno; list [N] r = sken 2N − 1; asi
+  polovina stran jsou celostránkové dřevořezy strojů (`drevorez-<sken>.jpg`); „Ritter“ = voják (miles),
+  „Wagenburg“ = ležení (castra) – knižní glosář přemapovává; na konci přídavek o puškařství a ohňostrojích)
 - `barwick-1594` (Humfrey Barwick, A Breefe Discourse, Concerning the force and effect of all manuall weapons of fire,
   Londýn asi 1594 – **anglický originál**, `jazyk: en`, foliováno; odpověď na Smythe 1590 a Rogera Williamse
   v osmnácti rozpravách, obhajoba palných zbraní proti luku; mikrofilm Early English Books v Internet Archive;
@@ -183,6 +187,9 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
   Londýn, Richard Johnes, 1590 (STC 22883). Sken: mikrofilm Early English Books v Internet Archive,
   [bim_early-english-books-1641-1700_certain-discourses-c_smythe-sir-john_1590](https://archive.org/details/bim_early-english-books-1641-1700_certain-discourses-c_smythe-sir-john_1590)
   – volné dílo.
+- `vegetius-1529` – Flavius Vegetius Renatus, *Vier bücher der Ritterschafft*, Augsburg, Heinrich Steiner, 1529
+  (VD16 V 466). Sken: Bayerische Staatsbibliothek München, 2 A.lat.b. 377#Beibd.1,
+  [bsb10140682](https://www.digitale-sammlungen.de/de/view/bsb10140682) – rightsstatements.org NoC-NC 1.0.
 - `barwick-1594` – Humfrey Barwick, *A Breefe Discourse, Concerning the force and effect of all manuall weapons of
   fire*, Londýn, [E. Allde?] pro Richarda Oliffe, [1594?] (STC 1542, ESTC S101056). Sken: mikrofilm Early English
   Books v Internet Archive, [bim_early-english-books-1475-1640_a-breefe-discourse-conce_bavarick-h_1594](https://archive.org/details/bim_early-english-books-1475-1640_a-breefe-discourse-conce_bavarick-h_1594)

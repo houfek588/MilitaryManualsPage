@@ -1,0 +1,103 @@
+id: 003r
+list: '[3] r'
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Flauij Vegetij Renati. Von der Ritterschafft / Das erst bůch / mit einer vorred / vnd achtundzweintzig cap.
+  cs: Flavia Vegetia Renata O vojenství {Ritterschafft}, kniha první, s předmluvou a dvaceti osmi kapitolami
+- typ: odstavec
+  de: |-
+    Diß erste bůch / weyset / vnd lernet / erwölunge der Jungen / auß welchen enden Oder welche Rittere / zůbeweren sein / vnd mit was werbunge / oder brauch der waffen / sie sollen vnderweyset werden.
+  cs: |-
+    Tato první kniha ukazuje a učí, jak vybírat mladé: z kterých končin a jací vojáci {Rittere} se mají zkoušet a přijímat a jakým cvičením či užíváním zbraní se mají vyučovat.
+- typ: seznam
+  de:
+  - Das erst capitel saget / Das die Römer die gantz welt / durch übunge der waffen / kunst castroum / vnd Ritterlichen brauch vberwunden haben.
+  - Das ander capitel saget / auß wöllichen regionen / vnd landen / die Rittere zůerwölen sein.
+  - Das dritte Capitel saget / Ob auß den Stetten / oder von dem lande / Ritter zůerwölen seyn.
+  - Das vierdte capitel lernet / wölches alters die Ritter zůbeweren sein.
+  - Das fünfft capitel saget / In was maß vnd statura / der lenge / oder kürtze / die ritter / zůbeweren sein.
+  - Das sechste capitel beweyset / das / auß dem angesicht vnd schickung des leibs / die Ritter zuerwölen seyn.
+  - Das sibend capitel saget / auß welichen handtwercken / die Ritter zůwölen / oder zůuerwerffen sein.
+  - Das achte capitel sagt / wie die Ritter durch jre tugent / stercke oder Ritterlichen brauch / zůbezeichen sein.
+  - Das neundte capitel sagt / wie die newen Riter / zů dem Ritterlichen gang / lauf vnd sprünge / zů vben sein.
+  - Das Zehend capitel saget / das die newen Ritter / zů der gewonheit des schwymmens zů üben sein.
+  - Das aylffte capitel sagt / wie die elltern zů dem geflochtem weyden schilt / vnd zů dem pfal / die newen ritter / geübet haben.
+  - Das zwelfft capitel / saget / das die newen / Ritter / nit zů hawen / sunder zů stechen zů vnderweysen seyn.
+  - Das dreytzehend cap. saget / das die newen Ritter / inn der vbunge der waffen zů vnderweysen seyn.
+  - Das xiiij capitel saget / das die Ritter / die schoßlantzen zůwerffen / zůüben vnnd zů vnderweysen sein.
+  - Das xv capitel / saget / das die Ritter / fleyssig in dem geschoß / zů vnderweisen sein.
+  - Das xvj. ca. saget / das die Ritter / den stein auß der schlingen zůwerffen zů üben sein.
+  - Das xvij. cap. saget / von der vbunge der bleykugel / wie man die werffen sol.
+  - Das xviij. capitel saget / wie sich dye ritter / auff die roß zůsteygen / vben sollen.
+  - Das xix. capitel saget / das die Ritter / groß burden zůtragen / sollen geübet werden.
+  - Das xx. capitel saget / was für waffen vnd harnisch / die elter gebraucht haben.
+  - Das xxj. cap. saget / wie die wagenburg sol beschyrmet vnd bewaret werden.
+  - Das xxij. capitel saget / an welchen stetten wagenburge / sollen gemachet / vnnd auffgeschlagen werden.
+  - Das xxiij capitel sagt / mit was gestalt wagenburge zůbawen sein.
+  - Das xxiiij. capitel saget / wie mann dye wagenburg bewaren soll.
+  - Das xxv. capitel saget / wie die wagenburg soll bewaret werdenn / so dye feynde nahet darzů kommen.
+  - Das xxvj. capitel saget / wie die newen Ritter / zů vben sein / das sie an der spytze / die ordnung / vnd vnder mittel behalten.
+  - Das xxvij cap. saget / wie weyt die Ritter geen / vnd widerkeren / oder wie offt in dem monat geübet werden sollen / So sye spacyeren gefürt werden.
+  - Das xxviij cap. saget / von ermanunge der ritterschafft / vnd der römischen macht.
+  cs:
+  - První kapitola praví, že Římané přemohli celý svět cvičením ve zbraních, uměním castroum[^1] a vojenskou praxí.
+  - Druhá kapitola praví, z kterých krajů a zemí se mají vojáci vybírat.
+  - Třetí kapitola praví, zda se mají vojáci vybírat z měst, nebo z venkova.
+  - Čtvrtá kapitola učí, v jakém věku se mají vojáci zkoušet a přijímat.
+  - Pátá kapitola praví, podle jaké míry a postavy (statura), totiž výšky nebo malosti, se mají vojáci zkoušet a přijímat.
+  - Šestá kapitola dokazuje, že se vojáci mají vybírat podle tváře a stavby těla.
+  - Sedmá kapitola praví, z kterých řemesel se mají vojáci vybírat nebo zamítat.
+  - Osmá kapitola praví, jak se mají vojáci podle své zdatnosti, síly nebo vojenské praxe označovat.[^2]
+  - Devátá kapitola praví, jak se mají noví vojáci cvičit ve vojenském kroku, v běhu a ve skocích.
+  - Desátá kapitola praví, že se noví vojáci mají cvičit, aby si zvykli plavat.
+  - Jedenáctá kapitola praví, jak staří cvičili nové vojáky s pleteným proutěným štítem {schilt} a u kůlu {pfal}.
+  - Dvanáctá kapitola praví, že se noví vojáci mají učit nesekat, ale bodat.
+  - Třináctá kapitola praví, že se noví vojáci mají vyučovat v cvičení se zbraněmi.[^3]
+  - Čtrnáctá kapitola praví, že se vojáci mají cvičit a učit metat vrhací oštěpy {schoßlantzen}.
+  - Patnáctá kapitola praví, že se vojáci mají pilně učit střelbě.[^4]
+  - Šestnáctá kapitola praví, že se vojáci mají cvičit ve vrhání kamene z praku {schlingen}.
+  - Sedmnáctá kapitola praví o cvičení s olověnými koulemi, jak se mají vrhat.[^5]
+  - Osmnáctá kapitola praví, jak se mají vojáci cvičit ve vyskakování na koně.
+  - Devatenáctá kapitola praví, že se vojáci mají cvičit v nošení velkých břemen.
+  - Dvacátá kapitola praví, jaké zbraně a zbroj {harnisch} užívali staří.
+  - Dvacátá první kapitola praví, jak se má ležení {wagenburg} opevňovat a hájit.
+  - Dvacátá druhá kapitola praví, na kterých místech se mají ležení zřizovat a rozbíjet.
+  - Dvacátá třetí kapitola praví, v jakém tvaru se mají ležení stavět.
+  - Dvacátá čtvrtá kapitola praví, jak se má ležení opevnit.
+  - Dvacátá pátá kapitola praví, jak se má ležení opevnit, když se k němu blíží nepřítel.
+  - Dvacátá šestá kapitola praví, jak se mají noví vojáci cvičit, aby v šiku {spytze} zachovávali pořadí a mezery.[^6]
+  - Dvacátá sedmá kapitola praví, jak daleko mají vojáci odcházet a vracet se, nebo kolikrát za měsíc se mají cvičit, když jsou vyváděni na pochod.
+  - Dvacátá osmá kapitola praví o povzbuzení k vojenství a o římské moci.
+- typ: nadpis
+  uroven: 2
+  de: Ayn vorrede des ersten Bůchs.
+  cs: Předmluva k první knize
+- typ: odstavec
+  de: |-
+    VOr alten gezeytten / ist gewonheit gewest fleyssig / nutzliche künste schrifftlich zůuerzeichen / vnnd dann allso beschribenn / Den Fürsten lassenn vberantworten / Dann nymmer wirdt etwas recht angefangen / es sey dann / das nach Gott vnserm herren / der Fürste auch
+  cs: |-
+    Za starých časů bylo zvykem užitečná umění pilně sepisovat a takto sepsaná odevzdávat knížatům. Neboť nic není nikdy správně započato, leda by to po Bohu, našem Pánu, také kníže
+poznamky:
+- n: 1
+  text: |-
+    castroum – tisková chyba za lat. „castrorum“ (genitiv „ležení“); umění castrorum = umění zakládat ležení. V nadpisu kapitoly na [[003v|následující straně]] je správně „castrorum“. Latinsky I, 1: „Romanos omnes gentes sola armorum exercitatione vicisse“.
+- n: 2
+  text: |-
+    Lat. I, 8: „Quando tirones signandi sint“ – kdy se mají nováčci označit (vpáleným či vytetovaným znamením při přijetí do služby). Německý překladatel místo „kdy“ píše „jak … podle zdatnosti“; viz samu kapitolu.
+- n: 3
+  text: |-
+    Lat. I, 13: „Ut tirones armaturam doceantur“ – armatura je zvláštní zbraňový výcvik (dril) se štítem a zbraněmi.
+- n: 4
+  text: |-
+    geschoß – zde lukostřelba (lat. I, 15 „ut sagittis diligenter tirones exerceantur“).
+- n: 5
+  text: |-
+    bleykugel – lat. I, 17 „plumbatae“ (také mattiobarbuli), tj. vrhací šipky zatížené olovem; německý překlad z nich udělal „olověné koule“.
+- n: 6
+  text: |-
+    „vnder mittel“ – mezery mezi řadami a muži (lat. I, 26 intervalla).

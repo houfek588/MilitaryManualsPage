@@ -1,0 +1,70 @@
+id: vegetius-1529
+nazev: Čtyři knihy o vojenství
+nazev_orig: Vier bücher der Ritterschafft
+podtitul: 'Flavij Vegetij Renati vier bücher der Ritterschafft zu dem aller durchleuchtigesten großmächtigesten Fürsten vnd Herren, Herren Maximilian Römischen Kayser löblicher gedächtnus etc. geschriben, mit mancherleyen gerüste, Bolwercken vnd gebeüwen, zů Kryegßleüffen gehörig, Mit yren mustern vnd Figuren, darneben verzeichnet. Mit einem zůsatz von Büchsen geschoß, puluer, Fewrwerck, Auff ain newes gemeeret vnd gebessert.'
+autor: Flavius Vegetius Renatus
+autor_razeni: 'Vegetius Renatus, Flavius'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 'konec 4. – 1. polovina 5. století, římský úředník a spisovatel'
+vydani: 'Augsburg, Heinrich Steiner, 1529'
+rok: 1529
+katalog: VD16 V 466
+rozsah: '[101] listů, 2°'
+jazyk_orig: raná nová horní němčina (švábská)
+popis: >-
+  Německý překlad nejvlivnější antické příručky vojenství, Vegetiova „Epitoma rei militaris“, věnovaný císaři
+  Maxmiliánovi: odvod a výcvik vojáků (I), zřízení legie (II), vedení války a bitvy (III), obrana a dobývání měst
+  a válka na moři (IV). Text doprovází na sto celostránkových dřevořezů obléhacích strojů, štítů, žebříků, mostů
+  a potápěčských zařízení; na konci je přidán „ohňostrojný“ spis o puškařství, prachu a ohňostrojích.
+prekladatel: Přepis z OCR a překlad s pomocí LLM, 2026.
+strankovani: folio
+strany_poznamka: >-
+  Tisk není foliován (jen signatury archů); edice čísluje listy v hranatých závorkách [1]–[100]: titulní list =
+  [1] r (sken 1), list [N] r = sken 2N − 1, [N] v = sken 2N. Prázdná strana [1] v (sken 2) se vynechává.
+  Kniha I začíná na [3] r (sken 5), kniha II na [25] r (sken 49), kniha III na [45] r (sken 89), kniha IV na [68] r
+  (sken 135), přídavek o puškařství na [90] r (sken 179); tiráž na [100] v (sken 200).
+zdroj_textu: 'Německý text je přepsán podle digitalizace Bayerische Staatsbibliothek München (2 A.lat.b. 377#Beibd.1, bsb10140682) z OCR s opravenými chybami podle skenu;'
+
+sken:
+  instituce: Bayerische Staatsbibliothek München
+  kratce: BSB
+  portal: digitale-sammlungen.de
+  paticka: 'Sken: Bayerische Staatsbibliothek München (No Copyright – Non-Commercial Use Only)'
+  signatura: '2 A.lat.b. 377#Beibd.1'
+  id: bsb10140682
+  urn: urn:nbn:de:bvb:12-bsb10140682-7
+  url_dilo: https://www.digitale-sammlungen.de/de/view/bsb10140682
+  url_strana: https://www.digitale-sammlungen.de/de/view/bsb10140682?page={sken}
+  url_obrazek: https://api.digitale-sammlungen.de/iiif/image/v2/bsb10140682_{sken5}/full/{sirka},/0/default.jpg
+  licence: 'No Copyright – Non-Commercial Use Only (NoC-NC 1.0); digitalizace: Bayerische Staatsbibliothek München'
+  poznamka: 'List [N] r = sken 2N − 1, list [N] v = sken 2N (200 skenů = 100 listů); skeny 201–208 jsou prázdné listy a vazba.'
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  ZDROJ ORIGINÁLU: německý text vychází z OCR BSB (zdroje/ocr_bsb/NNNN.txt) – švabach, dvousloupcová sazba; OCR je
+  použitelné, ale chybné (ſ/f, u/n, rozdělená a slitá slova, sloupce) – každou stranu porovnej se skenem.
+  Zachovej dobový pravopis (Ritterschafft, vnnd, yetzt, Kryeg, ů, ä/å podle tisku), rozepiš zkratky (vñ → vnd,
+  ē → en, dz → das, ꝛc. → etc.), vynech signatury archů (A ij, b iij …) a kustody.
+
+  ZNĚNÍ: jde o raně novověký německý překlad latinského Vegetia; překládáme NĚMECKÝ text, ne latinu. Kde je němčina
+  nejasná nebo se zjevně odchyluje od latiny (chyba překladatele, vynechávka, vysvětlující přídavek), přelož
+  němčinu a v poznámce uveď latinské znění (Epitoma rei militaris, kniha a kapitola). Latinská slova v němčině
+  (Rei militaris, Tyrones, Campidoctores …) ponech a vysvětli.
+
+  STRUKTURA NADPISŮ: uroven 1 = titul, věnování císaři Maxmiliánovi ([2] r), záhlaví knih „Flauij Vegetij Renati,
+  Von der Ritterschafft / Das erst buch …“ (I–IV) a „Hye nachuolget von Büchsen geschoß …“ (přídavek); uroven 2 =
+  kapitoly („Das erst Capitel …“ s názvem kapitoly) a předmluvy knih („Ayn vorrede des ersten Büchs“); uroven 3
+  = oddíly přídavku („Wie man …“). Seznamy kapitol na začátku knih jako seznam nebo odstavce podle tisku.
+
+  DŘEVOŘEZY: celostránkové dřevořezy (asi polovina stran) jako blok obrazek se souborem drevorez-<sken>.jpg
+  (výřez udělá nastroje/vyrez_drevorezy.py) a podrobným popisem: co stroj nebo výjev ukazuje, nápisy a písmena
+  s přepisem a překladem, k jaké kapitole patří (podle textu). Dřevořez s figurou lancknechta „VEGETIVS DE RE
+  MILITARI“ je na [2] v i [89] v.
+
+  TERMINOLOGIE: Ritter = voják (lat. miles), NE rytíř; Ritterschafft = vojenství / vojsko (lat. militia, res
+  militaris); Wagenburg = ležení (lat. castra), jen u skutečných vozů vozová hradba; Legion = legie, Cohort =
+  kohorta, Centurio = setník, Tribun = tribun, Hauptmann = velitel (kde Vegetius myslí dux) / hejtman; Tyrones
+  (die Jungen Ritter) = nováčci, odvedenci; Schützen = střelci (lukem či prakem), Schleuderer = prakovníci;
+  Katze = kočka (útočná stříška), Widder = beran, Antreyber = ochranná stříška (určí kapitola), Ziechthurn = obléhací (pojízdná) věž, Sturmzeug =
+  útočné stroje, Steigklaitter = útočný žebřík, Bolwerck = bašta / opevnění; Büchse = puška / dělo podle
+  kontextu, Büchsenmaister = puškař, Puluer = prach. Antické reálie stručně v poznámkách.

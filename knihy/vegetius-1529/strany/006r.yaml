@@ -1,0 +1,65 @@
+id: 006r
+list: '[6] r'
+strana: recto
+sken: 11
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    sich nit möcht bewegen / vnd wider die pfale fachten vnd schlůgen sy / mit dem geflochten schilt vnd streitkolben / als wider die feind / gleich als mit schilt vnnd schwert übet sie sich in der schlacht / yetzt als er den kopf oder dz angesicht treffen wolte / yetzt dräwet er den seitten / zů zeiten als ob er zů den schinbeynen vnd kniebugen hawen wölt / mit abziehen an springen / einlauffen / vnd gleich als het er seinen feind gegenwertig vor jm versůchte er den pfal mit aller vnstümmigkeit vnd aller kunst des streites / vnd in der übunge ward solche fürsichtigkeit gehalten das der ritter an keinem orte seines leibes / zů schlagen entplösset befunden ward.
+  cs: |-
+    se nemohl pohnout. Proti kůlům {pfale} bojovali a bili do nich pleteným štítem {schilt} a bojovou palicí jako proti nepříteli; tak se cvičili jako se štítem a mečem v bitvě. Hned [voják] dělal, jako by chtěl zasáhnout hlavu nebo obličej, hned hrozil bokům, chvílemi jako by chtěl sekat do holení a podkolenních jamek. S ustupováním, výpady a vbíháním, a jako by měl nepřítele před sebou, zkoušel kůl se vší prudkostí a se vším bojovým uměním. A při cvičení se dbalo takové opatrnosti, aby voják {ritter} nebyl na žádném místě těla shledán odkrytý pro úder.
+- typ: nadpis
+  uroven: 2
+  de: Das XII Capitel / Zů Stechen vnd nit zůhawen sollen die rittere am forderlichsten vnderweiset werden
+  cs: Dvanáctá kapitola. Vojáci se mají především učit bodat, a ne sekat
+- typ: odstavec
+  de: |-
+    WElche mit hawenden streichen / gestritten haben / die sind durch die römer / nit allein leichtlich vberwunden / sonder auch verspotet gewest / wiewol die streich mit vnstümickeit komen / so tödten sie doch selten / dann die vitalia / werden mit dem harnisch vnd gebeinen beschirmt / aber der stich ist gemenigklich tötlich / dann was eingestochen wirt / das durchdringt das leben / so der streich gefürt wirt / da leidett die seytte vnd arme / die stiche aber werden mit bedäcketten leibe gebraucht / vnd wunden den feind vnuerwarnet / vnd eher dann ers sycht / darumb haben sich die römer des im streit alzeit zůbrauchen beflyssen / vnnd haben den ritern zweymal schwerer / dann es gewölich gwest die schilt / vnd kolben gegeben / derhalb so der newe ritter geringe waffen zůstreiten hete angenomen / dz er sicherer vnd frölicher / so er der schweeren burden enntlediget were / kempffen vnd streiten möchte.
+  cs: |-
+    Ty, kdo bojovali sečnými ranami, Římané nejen snadno přemohli, ale také se jim posmívali. Ačkoli seky přicházejí prudce, přece zřídka zabíjejí, neboť vitalia[^1] jsou chráněna zbrojí {harnisch} a kostmi. Bodnutí je však obvykle smrtelné, neboť co se vbodne, to pronikne k životu. Když se vede sek, je odkrytý bok a paže; bodá se však s krytým tělem a bodnutí zraní nepřítele nečekaně, dříve než je spatří. Proto se Římané v boji vždy snažili toho užívat. A vojákům dávali štíty a palice dvakrát těžší, než bývalo obvyklé, aby nový voják, až v boji vezme lehčí zbraně, mohl bojovat a zápasit bezpečněji a čileji, zbaven těžkého břemene.
+- typ: nadpis
+  uroven: 2
+  de: Das XIII Capittel / Die newen rittere sein fleissig inn Armatura zů vnderweisen.
+  cs: Třináctá kapitola. Noví vojáci se mají pilně cvičit v armatuře
+- typ: odstavec
+  de: |-
+    DJe weere vnd Armatura / von den hauptleuten im ersten den Tiron gegeben / sollen mit grossem auffmercken zůgebrauchen gelernet werden vnd offt geübet / Dann die manichfeltige brauchunge vnd übung / behelt den ritter schicklich vnd streitbar / er vberwindet auch den vngeschickten wo er die weere / auß ler vnd gewonheit zůwechseln weißt / zůschwingen / vnd zůbrauchen / dise kunst vnd übunge der armatur / ist von vnsern grossen vnd eltern gehalten so herlich vnd tapffer das sie den zuchtmeistern vnd lerern der waffen / zwifach sold gegeben haben / vnd die rittere / die sich der vnderweysung yn dem fürspil / nit gebessert haben die sind gezwungen gersten für korn zůnemen / also das jn / yr teglich sold / nit gegeben ward / dann biß sie sich / in warhafftiger erfarunge geübet / vnd geschicket / gegenwertig dem vogte der legion / yn latino / prefectus legionis genant / auch der / die Tribuni hiessen / vnd der fürsten jr riterlicher kunst / bewert vnd erzeyget hetten / dieweil nichs stercker glückseliger noch löblicher sein mag / vnd dem gemeinen nutz fruchtbarlicher / dann dz vil rittere volkomenlich ritterlicher kunst vnderweiset vnd zůbrauchen / geschickt sein / Die feind werden auch nit durch die scheinbar / vnd geschmuckt kleider / oder des goldes / silbers / vnd der edelgstein menge / vns günstig geneygett / sonnder alleine durch die forcht der waffen / werden sie von vns vndergedrucket vnnd vberwunden / aber wo in anderen sachen (als Cato spricht) etwas geyrret nachglassen oder vergessen wirt / dz mag on grossen nachteil wol gebessert vnd geändert werden / Das aber im kriege / vergessenn oder geirret wirt / mag nit widerumb erholt noch gebessert werden / wann die pena vnd straffe der Jrrunge als bald folgt / Darumb wirt der vnwissend vnd vngeübete ritter / zůstreitten bald nidergelegt / oder zů der flucht gegeben / derhalb mügen sy den feinden / inn der weere nicht gleich sein.
+  cs: |-
+    Zbraň a armaturu,[^2] které nováčkům {Tiron} na počátku dávají velitelé,[^3] je třeba s velikou pozorností učit se užívat a často je cvičit. Neboť rozmanité užívání a cvičení udržuje vojáka zdatného a bojeschopného; přemůže i neobratného, umí-li ze cviku a zvyku zbraň střídat, máchat jí a užívat jí. Toto umění a cvičení armatury měli naši velcí předkové v takové vážnosti a úctě, že cvičitelům a učitelům zbraní dávali dvojnásobný žold. A vojáci, kteří se ve vyučování v předběžném cvičení nezlepšili, byli nuceni brát ječmen místo obilí,[^4] takže jim denní žold nebyl dáván, dokud se v opravdové zkoušce necvičili a nezdokonalili a dokud své vojenské umění neosvědčili a neukázali v přítomnosti fojta {vogte}[^5] legie {legion}, latinsky praefectus legionis zvaného, i těch, kterým se říkalo tribuni {Tribuni}, a „knížat“.[^6] Neboť nic nemůže být silnější, šťastnější ani chvályhodnější a obecnému dobru prospěšnější, než když je mnoho vojáků dokonale vycvičeno ve vojenském umění a zdatných v jeho užívání. Ani nepřátelé se k nám nenakloní přízní kvůli nádherným a zdobeným šatům nebo množství zlata, stříbra a drahokamů, nýbrž jen strachem ze zbraní je potlačíme a přemůžeme. Kde se v jiných věcech (jak praví Cato)[^7] něco pochybí, zanedbá nebo zapomene, dá se to bez velké škody napravit a změnit. Co se však zapomene nebo pochybí ve válce, nelze znovu napravit ani zlepšit, protože poena[^8] a trest za chybu následuje okamžitě. Proto je neznalý a necvičený voják v boji brzy sražen nebo obrácen na útěk; proto se takoví nemohou nepřátelům ve zbrani vyrovnat.
+- typ: nadpis
+  uroven: 2
+  de: Das XIIII Capitel. / Die rittere / sollen auch emsyg die schießlantzen zůwerffen / vnderweyset werden.
+  cs: Čtrnáctá kapitola. Vojáci se mají také pilně cvičit ve vrhání vrhacích oštěpů {schießlantzen}
+- typ: odstavec
+  de: |-
+    DAs ich zů den vorigen angehaben / widerumb kom / so sol der riter / welcher
+  cs: |-
+    Abych se vrátil k tomu, co jsem předtím začal: voják, který
+poznamky:
+- n: 1
+  text: |-
+    vitalia (lat.) – životně důležité orgány.
+- n: 2
+  text: |-
+    Armatura (lat.) – zvláštní zbraňový výcvik, dril se štítem a zbraněmi (lat. I, 13 „illo exercitii genere, quod armaturam vocant“).
+- n: 3
+  text: |-
+    hauptleut – zde za lat. campidoctores, tj. cvičitelé (instruktoři) výcviku.
+- n: 4
+  text: |-
+    Ječmen místo pšenice byl v římském vojsku obvyklým trestem; „korn“ tu znamená chlebové obilí (lat. frumentum).
+- n: 5
+  text: |-
+    Vogt – fojt, správce; německý překlad jím převádí lat. praefectus (zde praefectus legionis, v pozdní době skutečný velitel legie místo legáta).
+- n: 6
+  text: |-
+    Lat. I, 13: „praesente praefecto legionis tribunis vel principiis“ – za přítomnosti prefekta legie, tribunů nebo předních důstojníků (principia, principales). Německý překladatel přeložil „principia“ jako „fürsten“ (knížata).
+- n: 7
+  text: |-
+    Cato starší (viz [[005r|list 5 r]]), ze ztraceného spisu o vojenství.
+- n: 8
+  text: |-
+    pena (lat. poena) – trest.

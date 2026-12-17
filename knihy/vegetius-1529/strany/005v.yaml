@@ -1,0 +1,59 @@
+id: 005v
+list: '[5] v'
+strana: verso
+sken: 10
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Das IX Capitel. / Die Ritter sollen in Ritterlichem gang / lauffen / vnd Springen geübet werden
+  cs: Devátá kapitola. Vojáci se mají cvičit ve vojenském kroku, v běhu a ve skoku
+- typ: odstavec
+  de: |-
+    MJt grossem fleiß sollenn die Ritter auffsehen haben / An der spitz / vnd in dem ritterlichem gange jr geschicke / vnd ordnung zůhalten / Das kan nicht anderst geschehen / dann mit stätiger vbung / schnell vnd gleich / in dem lermen zůgon / Dann geteilter vnd vngeordneter zeug / hat allzeyt groß schaden entpfangen / In ritterlichem gang zů sommer zeit / yn fünff stunden / sollen zwentzigtausent schrit volnbracht werden Aber mit vollem gang / der ist behennder / sollen in fünff stunden vierundzweintzigtausent schritt geschehen / vnd was du darzů thůst / das wirt für lauffen geacht / des zil ist nit außzůlegen / vnd die Jungen sollen fürderlich zum lauffen gezogen vnd geübt werden / Auff das sy mit grosser vnstümigkeit / die feind anlauffen / vnd das sy die besten stette behalten vnd belegen mügenn / wo es die not fordert / vnnd das sie jren befelch vnnd fürnemen / dest zeittlicher verbringen / vnd widerumb zůhauß komen mügen / Zů dem springen / als vber gräben / oder vber etwelliche gerüste / oder höhe / sollen die Ritter darnach auch fleyssig geübt vnd vnderweiset werdenn / Dadurch mag der Ritter / on beschwerung in anlauffenden nötten / schadens gesichert werdenn / Darumb ym treffen vnnd scharmützel der waffen so der streytend yn den sprunge vnd in dem lauff kompt / So blendet er des widerteils augen / vnd erschrecket sein gemüt vnd volbringet seinen schlag oder streich / ehe das er zů der weer oder sich zů widerstand bewaret. Von der vbung des grossen streitbarn mannes Pompeij / wie Salustius sagt / ist wol zů einem beyspil zů mercken / der selbige hat mit dem frölichen gestritten / in dem sprunge / mit dem behenden in dem lauffen / mit dem starcken / in der stangen / Dann er hett Sertorio / nit gleichmessig mügen sein in seiner tugent / Er hette dann sich vnd die Ritter / mit stetter vbung gebraucht zů dem streit.
+  cs: |-
+    Vojáci {Ritter} mají s velikou pílí dbát, aby v šiku {spitz}[^1] a ve vojenském kroku zachovávali svou sestavu a pořádek. To se nemůže stát jinak než ustavičným cvičením, aby se při poplachu kráčelo rychle a stejnoměrně. Neboť rozdělené a neuspořádané vojsko {zeug} vždy utrpělo velikou škodu. Vojenským krokem se má v létě za pět hodin ujít dvacet tisíc kroků, ale plným krokem, který je rychlejší, se má za pět hodin ujít čtyřiadvacet tisíc kroků;[^2] co k tomu přidáš, to se počítá za běh a jeho míru nelze stanovit. Mladí se mají předně vést a cvičit k běhu, aby s velikou prudkostí napadali nepřítele, aby mohli, kde to nouze žádá, udržet a obsadit nejlepší místa, aby mohli své rozkazy a záměry tím rychleji vykonat a zase se vrátit zpět. Potom se mají vojáci také pilně cvičit a vyučovat ve skoku, například přes příkopy {gräben} nebo přes nějaká zařízení či výšiny. Tím se voják může bez obtíží uchránit škody, když na něho dolehne nouze. Neboť přijde-li bojovník ve střetnutí {treffen} a šarvátce {scharmützel} se zbraní skokem a během, oslní protivníkovi oči, poleká jeho mysl a zasadí svou ránu nebo úder dříve, než se on chopí zbraně nebo se připraví k odporu. Za příklad stojí za povšimnutí cvičení velikého bojovníka Pompeia, jak praví Sallustius:[^3] zápolil s čilými ve skoku, s rychlými v běhu a se silnými v zápase s tyčí. Neboť by se nemohl Sertoriovi[^4] vyrovnat ve zdatnosti, kdyby sebe i vojáky ustavičným cvičením nepřipravoval k boji.
+- typ: nadpis
+  uroven: 2
+  de: Das X Capitel. / Wie die Newen Ritter zů des wassers schwymmen sollen geübt werden.
+  cs: Desátá kapitola. Jak se mají noví vojáci cvičit v plavání ve vodě
+- typ: odstavec
+  de: |-
+    DJe gewonheit vnd vbunge des schwymmens soll ein yeglicher Ritter / zů sommer zeitten erlernen / Dann alle wasser vnd fliß synd nit mit brucken belegtt. Darumb müssen die getroffen haben / vnd auch die nacheilent zů gezeiten schwimmen müssen / vnd etwan erschüten sich die wasser durch regen vnd schnee mercklich groß / das mer vnglück vnd verderben komet von wasser dann von den feinden / derhalb haben dye alten / edeln Römer / die kunst der Ritterschafft geliebt / Vnd yre kinder geleret / vnd campum Martium / das streitfeld genant neben der Tiber / sich in den waffen zůbrauchen erwölt / darinn hat die Jugent nach der brauchung der waffen / den schweiß vnnd vnsauberkeit abgewäschenn / vnnd durch das schwimmen die müdigkeytt / durch arbeyt vnd lauffen vberkomen / ergetzet / vnd hingeleget / Auch sollen die füßknecht nitt alleine / Sonder auch die Reytter vnd roß zů dem schwimmen geübet werden / dz vnwissenheit / im treffen / oder in der zeitt der notturfft / nit schaden bringen.
+  cs: |-
+    Obyčeji a cviku plavání se má každý voják naučit v letním čase. Neboť ne všechny vody a řeky jsou opatřeny mosty. Proto musí ti, kdo se [s nepřítelem] střetli, i ti, kdo [ho] pronásledují, občas plavat;[^5] a někdy se vody deštěm a sněhem velmi rozvodní, takže víc neštěstí a zkázy přichází od vody než od nepřátel. Proto staří urození Římané milovali umění vojenství {Ritterschafft}, učili mu své děti a k cvičení ve zbraních si vyvolili campus Martius,[^6] zvaný bojiště, vedle Tibery. Tam mládež po cvičení se zbraněmi smývala pot a nečistotu a plaváním osvěžovala a zaháněla únavu, kterou si přivodila prací a během. Také se nemají cvičit v plavání jen pěšáci {füßknecht}, nýbrž i jezdci {Reytter} a koně, aby jim neznalost ve střetnutí nebo v čas nouze nepřinesla škodu.
+- typ: nadpis
+  uroven: 2
+  de: Das XI Capitel / Die Jungen Ritter sein zůlernen / wie sie den schilt / vnd pfal / brauchen sollen.
+  cs: Jedenáctá kapitola. Mladé vojáky je třeba naučit, jak mají užívat štítu {schilt} a kůlu {pfal}
+- typ: odstavec
+  de: |-
+    AUß der alten buecher befindet man / das sich die Ritter allzeyt haben geübet / schiltte von weyden / als ein korb / gezeunet / Der gestalt das der geflochtenn schilt / zwyrent so vil schwere hette / dann bey gemeinen schilten gwonlich / Auch haben sy hültzen kolbenn / vnd keulen mit duppel gewichtte für schwerter gebrauchet / Dergleichenn seindt die Ritter / den pfal vnnd stecken vor vnd nach mittag zůbrauchen vnderweyset / Solliche brauchunng des pfals ist den Ryttern nitt alleine nutzlich / sonndern auch den schirmmeystern / Es ist auch nit meher gehöret / das eyner auff dem sande / oder ym felde / solt den sig verlorn haben / wa er emsig den pfal zůbrauchen geübt vnd gelernet hete / Vonn yegklichem Ritter / ward ein pfal yn das erttrich geschlagen / sechs schůch hoch / dz er
+  cs: |-
+    Ze starých knih se zjišťuje, že se vojáci vždy cvičili se štíty spletenými z vrbového proutí jako koš, a to tak, že pletený štít vážil dvakrát tolik, než bývá u obyčejných štítů. Také místo mečů užívali dřevěných palic a kyjů dvojnásobné váhy. Rovněž se vojáci učili dopoledne i odpoledne cvičit u kůlu a tyče. Takové cvičení u kůlu není užitečné jen vojákům, ale i šermířům.[^7] Nikdy se také neslyšelo, že by někdo v aréně[^8] nebo v poli prohrál, pokud se pilně cvičil a učil u kůlu. Pro každého vojáka se do země zatloukl kůl, šest stop vysoký, aby
+poznamky:
+- n: 1
+  text: |-
+    Lat. I, 9: „ut … in itinere et in acie servent ordines“ – aby na pochodu i v šiku zachovávali řady.
+- n: 2
+  text: |-
+    Latinsky I, 9: „viginti milia passuum horis quinque dumtaxat aestivis“ a plným krokem „viginti quattuor milia“. Římský krok (passus, dvojkrok) měřil asi 1,48 m, 20 000 kroků je tedy asi 29,6 km, 24 000 kroků asi 35,5 km. „Letní hodina“ byla dvanáctina dne od východu do západu slunce, tedy delší než hodina dnešní.
+- n: 3
+  text: |-
+    Gnaeus Pompeius Magnus (106–48 př. n. l.); citát je ze ztracených Dějin (Historiae) Sallustiových: „cum alacribus saltu, cum velocibus cursu, cum validis vecte certabat“. „Stange“ je tu tyč, páka (lat. vectis).
+- n: 4
+  text: |-
+    Quintus Sertorius, protivník Pompeiův ve Španělsku (viz [[005r|list 5 r]]).
+- n: 5
+  text: |-
+    Lat. I, 10: „nam et cedens et insequens exercitus frequenter natare cogitur“ – ustupující i pronásledující vojsko je často nuceno plavat. Německé „die getroffen haben“ (ti, kdo se střetli, bojovali) míní zřejmě ustupující.
+- n: 6
+  text: |-
+    Campus Martius (lat.) – Martovo pole v Římě u Tibery, kde se mládež cvičila ve zbraních.
+- n: 7
+  text: |-
+    schirmmeyster – šermíř, zde za lat. gladiatores.
+- n: 8
+  text: |-
+    auff dem sande – doslova „na písku“, tj. v aréně (lat. „in harena“).

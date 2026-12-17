@@ -1,0 +1,38 @@
+id: titul
+list: titulní list [1] r
+strana: recto
+sken: 1
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Flauij Vegetij Renati vier bücher der Ritterschafft / Zů dem aller durchleuchtigesten großmächtigesten Fürsten vnd Herren / herrn Maximilian Römischen Kayser löblicher gedächtnus etc. geschriben / mit mancherleyen gerüsten / Bolwercken vnd gebeüwen / zů Kryegßleüffen gehörig / Mit yren mustern vnd Figuren / darneben verzeychnet.
+  cs: |-
+    Flavia Vegetia Renata čtyři knihy o vojenství {Ritterschafft},[^1] sepsané pro nejjasnějšího a nejmocnějšího knížete a pána, pana Maxmiliána, římského císaře slavné paměti atd.,[^2] s rozličnými stroji, baštami {Bolwercken} a stavbami, jež náležejí k válečným běhům,[^3] i s jejich vzory a vyobrazeními, zakreslenými vedle [textu].
+- typ: odstavec
+  de: |-
+    Mit einem zůsatz / von Büchsen geschoß / puluer / Fewrwerck / Auff ain newes gemeeret vnnd gebessert.
+  cs: |-
+    S přídavkem o střelbě z děl {Büchsen}, o prachu {puluer} a ohňostrojích {Fewrwerck}. Nově rozmnoženo a opraveno.
+- typ: obrazek
+  soubor: drevorez-1.jpg
+  popis: |-
+    Titulní list v dřevořezovém rámu. Horní část s titulem lemuje lišta s rostlinnými úponky a groteskními hlavami, po stranách svislé pásy s úponky, maskami a postavičkami. Dolní část tvoří architektonický rám: dva pilíře s vázami a rostlinným dekorem, nahoře římsa se dvěma delfíny či draky obrácenými k míči, dole lišta s úponky a maskami. Uvnitř rámu je výjev v táboře: před velkým kruhovým stanem s ozdobně vykrajovanou a ornamentálně zdobenou lambrekýnou (pod ní prázdná tabulka na nápis) stojí vlevo bezvousý muž s dlouhými vlasy v dlouhém plášti (šaubě) s širokým kožešinovým límcem a rozmlouvá se skupinou vousatých válečníků ve zbroji a v širokých baretech s bohatými pery; válečníci mají meče u boku, za nimi trčí dlouhá kopí či píky. Vlevo v pozadí je špičatý stan s praporkem, za ním hora a město s kostelní věží; při levém okraji je velké kolo (snad dělové lafety) a další ozbrojenci se svazkem kopí. Pod výjevem nápis „D. M. XXIX.“ – letopočet 1529. Postavy nejsou nijak označeny (prázdná tabulka nad nimi zůstala bez nápisu); zda muž v plášti představuje císaře Maxmiliána nebo autora, z obrázku určit nelze.
+- typ: odstavec
+  de: D. M. XXIX.
+  cs: D. M. XXIX [1529].[^4]
+poznamky:
+- n: 1
+  text: |-
+    Flavius Vegetius Renatus, pozdně římský úředník a spisovatel (konec 4. – 1. polovina 5. století), autor spisu Epitoma rei militaris („Výtah o vojenství“) ve čtyřech knihách. Německý překlad převádí latinské militia / res militaris jako „Ritterschafft“ a miles jako „Ritter“, proto „vojenství“ a „voják“, ne „rytířstvo“ a „rytíř“.
+- n: 2
+  text: |-
+    Maxmilián I. Habsburský (1459–1519), římský král od 1486, od 1508 volený římský císař. Věnování na následující straně ho oslovuje jako žijícího panovníka; titul vydání z roku 1529 o něm už mluví jako o zesnulém („löblicher gedächtnus“ – slavné paměti).
+- n: 3
+  text: |-
+    Kryegßleüffe (Kriegsläufte) – válečné běhy, tj. válečné události a tažení. „Gerüste“ jsou zde stroje a zařízení (obléhací a obranné), „gebeüwe“ stavby. „Bolwerck“ znamená v dobové němčině baštu, ale i vrhací stroj (tak v knize IV); na titulu může jít o obojí.
+- n: 4
+  text: |-
+    Letopočet je vysázen „D. M. XXIX“ místo obvyklého „M. D. XXIX“ (prohozené D a M); jde o rok 1529 (Augsburg, Heinrich Steiner).

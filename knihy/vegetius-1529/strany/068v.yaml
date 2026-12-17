@@ -1,0 +1,82 @@
+id: 068v
+list: '[68] v'
+strana: verso
+sken: 136
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    DJe stette vnd castell werden durch die natur oder durch die hand befestiget / Durch die natur als durch hohe berge oder wasserflüsse / aber durch die hannd als mitt gräben vnd mawrn / wie dann vil alte grosse stett im weiten gleichen felde erbawet sind vnd so sie von des lägers halbenn nit hülffe hetten / so wurden sie durch kunst vnd arbeyt vnüberwintbar gemacht.
+  cs: |-
+    Města a kastely {castell} se opevňují buď přírodou, nebo rukou. Přírodou, jako vysokými horami nebo řekami; rukou pak, jako příkopy {gräben} a hradbami. Tak bylo mnoho starých velkých měst vystavěno v širé rovné krajině, a protože jim poloha nijak nepomáhala, učinilo je umění a práce nedobytnými.
+- typ: nadpis
+  uroven: 2
+  de: Das ander Capittel. Das die mawren eckechtig vnd gebogen sollen gemacht werden.
+  cs: Druhá kapitola. Že hradby mají být stavěny lomené a zakřivené.
+- typ: odstavec
+  de: |-
+    DEn vmbkreyß der mauren haben dye alten nit gerade oder gleich lassen machen / auff das durch den wider oder andere gerüste die maure nit möchte niddergeleget werden / sonder so das fundament gesatzt warde / als dann beschlossen sie mit eckechtigen gebrochen vnd gebogenden mauren dye stette / vnd satzeten vil thürn in die ecken derhalb ob der feind steyckleytter oder ander gerüst zů der mauren brauchen wolt / das er nit allein vnder augen / sonder auch zů den seyten vnd zů rucke / als ob er in eym schuß begriffen were erschlagen wurde.
+  cs: |-
+    Obvod hradeb nedávali staří stavět rovný ani přímý, aby hradbu nemohl povalit beran {wider} nebo jiné stroje. Když byl položen základ, obehnali města hradbami lomenými a zakřivenými a do rohů postavili mnoho věží. Kdyby tedy nepřítel chtěl k hradbě přistavit útočné žebříky nebo jiné stroje, byl by pobit nejen zpředu, ale i z boků a zezadu, jako by byl sevřen v kapse[^1].
+- typ: nadpis
+  uroven: 2
+  de: Das Dritt Capitel. Wie der mauren vom erdtrich geschickligkait sol gegeben werden / das sie nit zurstöret werde.
+  cs: Třetí kapitola. Jak se má hradbě zeminou dodat vhodná úprava, aby nemohla být rozbořena.
+- typ: odstavec
+  de: |-
+    DAs ein maure nit zurbrochen müg werden / wirt sie in diser gestallt erbawet / ynwendig werden zwů wennde zwayntzig schůche weyt von einander auffgefürt / vnd das erdtrich auß den gräben wirt mit pfälen vnd rygeln wol verzapffet / dartzwyschenn geworffen vnd getemmet / also das die erste wand von der mauren etwas niderig vnnd die ander vil klainer gemacht werden / das man von der eben der stat / gleycher weyse als von stapffeln leychtlich zů den brustwören kommen müge / Dann kein machinament oder wider mag die mauren zurbrechenn / so sie mit erdtrich beschüttet vnd befestiget ist / vnnd so die steyn zurbrechenn / so ist doch dasselbige gebew den feynden vnnd eynfallenden an einer mauren statt zů widerstan zůachten.
+  cs: |-
+    Aby hradbu nebylo možné prolomit, staví se takto: uvnitř se vyvedou dvě zdi dvacet stop {schůche} od sebe a zemina z příkopů se mezi ně nahází a udusá a dobře se zpevní kůly a příčnými trámy[^2]. Přitom se první zeď [počítáno] od hradby udělá poněkud nižší a druhá ještě mnohem nižší, aby se z roviny města dalo snadno vystoupit k předprsním {brustwören} jako po schodech. Žádný stroj ani beran totiž nemůže prolomit hradbu, je-li zasypána a zpevněna zeminou; A i když se kameny rozbijí, ta stavba vzdoruje nepřátelům a útočníkům místo hradby.
+- typ: nadpis
+  uroven: 2
+  de: Das Vierdt Capitel. Das fewr den schußgättern vnd pforten nicht schade.
+  cs: Čtvrtá kapitola. Aby oheň neškodil padacím mřížím a branám.
+- typ: odstavec
+  de: |-
+    DAs die thor vnnd pforten mit fewr nit abgebrennet werden / sol man sie mitt leder vnd eysen bedecken / aber nutzlicher ist als die alten befunden haben / das vor dem thore ein brustwöre sey / vnnd in seinem eingang ein schußgatter der an eysern ketten oder stryckenn hengt / von vrsach wegen / ob die feynde inn das propugnakel kemen / alls dann wurde der gatter nyddergelassen / so wurde der feynd beschlossen vnd erwürget / vnd dye maure ist vber das thor zůrichtenn mit löchern auß wöllichen man von oben her ab die brustwör mit wasser erlöschen müge.
+  cs: |-
+    Aby brány a vrata {pforten} nebyla vypálena ohněm, má se je pokrýt kůží a železem. Užitečnější však je, jak zjistili staří, aby před branou byla předprseň {brustwöre}[^3] a v jejím vchodu padací mříž {schußgatter}, která visí na železných řetězech nebo provazech. Kdyby totiž nepřátelé vnikli do toho propugnakulu, spustí se mříž a nepřítel je uzavřen a pobit. Hradbu nad branou je pak třeba upravit s otvory, z nichž lze shora tu předprseň hasit vodou.
+- typ: nadpis
+  uroven: 2
+  de: Das Fünfft Capitel. Wie man die gräben machen sol.
+  cs: Pátá kapitola. Jak se mají dělat příkopy.
+- typ: odstavec
+  de: |-
+    VOr den stetten sollen vast hoche vnnd weytte gräben gemacht vnd auffgeworffen werden / auff das sie nitt lyederlich von den feinden außgefüllet vnd gleich gemacht werden auch so sie vol wassers sind das sie der feynde nit vnden möge durchgraben dann die grosse höhe vnd tieffe des wassers sollichs verhyndert.
+  cs: |-
+    Před městy se mají vykopat a nahodit velmi hluboké a široké příkopy {gräben}, aby je nepřátelé nemohli snadno zasypat a srovnat se zemí; a také aby je nepřítel, když jsou plné vody, nemohl podkopat, neboť tomu brání velká výška a hloubka vody.
+- typ: nadpis
+  uroven: 2
+  de: Das Sechst Capitel. Das der geschoß die leutte auff der maure nit belaydige.
+  cs: Šestá kapitola. Aby střely nezraňovaly lidi na hradbě.
+- typ: odstavec
+  de: |-
+    ZV fürchten ist so die Schützen inn der brustwöre erschrecken / das der Feynd steyckklaittere anwerff / derhalb sol man inn den stetten vil cataphracten vnd schylt auch zwyfache brustwöre vnd schütten haben / damit sie das geschoß vnd steyne auff halten / dann geschoß durchdrinnget nit lyederlich die ding die da weychen oder sich wenden / auch ist eyn mittel befunden das man auß holtze geflochten korb machte Metellas genant / die wurden mit steinen gefüllet / vnd zwyschen die zwů brustwöre gestellt / ob der feynd an der leyttern auff die mauren wolte vnd ein teyl begryffe / so würffe jm selbst die steine auff seinen kopff.
+  cs: |-
+    Je třeba se obávat, že když se střelci {Schützen} na předprsni zaleknou, nepřítel přistaví útočné žebříky. Proto mají mít města mnoho pancířů (cataphracten) a štítů a také dvojité předprsně a náspy {schütten}[^4], aby zachytily střely a kameny; střela totiž nesnadno pronikne tím, co povoluje nebo se odvrací. Byl také nalezen prostředek, že se z proutí pletly koše zvané metellae; ty se naplnily kameny a postavily mezi dvě předprsně; když chtěl nepřítel vystoupit po žebříku na hradbu a některého z nich se chytil, svrhl si kameny sám na hlavu.
+- typ: nadpis
+  uroven: 2
+  de: Das Sibendt Capitel. So ein statt beleget das sie durch hunger nit nachteyl habe.
+  cs: Sedmá kapitola. Je-li město obleženo, aby neutrpělo škodu hladem.
+- typ: odstavec
+  de: |-
+    ES seind mancherley wege sich auff zů halten / welche zů bequemer zeit forder gemelt werden / gegenwertig ist zůwissenn das zwayerlay gestalt zůbelegen ist. Zum ersten so der feind an bequemer stat / mit verordneter hülffe vnd gůttem vorradt teglich den belegten vberfellet. Zum andern so der Feind alle strassen nidergeleget vnnd beschlossen hat / hoffet durch notturfft des wassers oder bezwang des hungers die belegten zůüberobern / durch dise meinung mag er mit müssiggang den feind fatigieren vnnd bezwingen / Darumb solle mann zeyttlich vnnd vor dem kryege fütterunge prophanden / vnnd alles das dem leybe zů enthaltunge dyenet / in die stette füren vnd in bewarunge nemen / vnd das der Feynd durch armůt bezwungen
+  cs: |-
+    Je mnoho způsobů, jak se [před městem] držet[^5], o nichž se v příhodnou dobu pojedná dále; nyní je třeba vědět, že obléhat lze dvojím způsobem. Za prvé, když nepřítel na příhodném místě, s připravenou posilou a dobrými zásobami, denně napadá obležené. Za druhé, když nepřítel obsadil a uzavřel všechny cesty a doufá, že obležené přemůže nedostatkem vody nebo tísní hladu; tímto způsobem může nepřítele unavit a přemoci, aniž sám co dělá. Proto se má včas, ještě před válkou, svézt do měst a uložit do zásob píce {fütterunge}, proviant a vše, co slouží k obživě těla, aby nepřítel byl nouzí donucen
+poznamky:
+- n: 1
+  text: |-
+    Schuß = Schoß, „klín, záhyb“, překlad lat. „quasi in sinu“ (IV,2): útočník je sevřen v ohbí hradby a zasahován ze tří stran.
+- n: 2
+  text: |-
+    Lat. IV,3: zemina se mezi zdi nahází a udusá pěchy (vectibus densatur); německý překladatel z vectes udělal kůly a příčné trámy, jimiž se násyp „zpevňuje“ (verzapffet). Druhá zeď je u Vegetia „longe minor“ – mnohem nižší, takže val stoupá od města k hradbě jako po stupních.
+- n: 3
+  text: |-
+    Brustwöre (Brustwehr) tu překládá lat. propugnaculum před branou (předsunuté opevnění, barbakán), v jehož vchodu visí padací mříž; tisk užívá i latinské slovo „propugnakel“. Lat. dále: otvory nad branou se lije voda, aby uhasila oheň na bráně – němčina místo toho mluví o hašení předprsně.
+- n: 4
+  text: |-
+    Lat. IV,6: na předprsních se natahují dvojité houně a žíněné pokrývky (duplicia saga ciliciaque), protože střela neprojde tím, co povoluje a vlaje. Německý překladatel z toho udělal „zwyfache brustwöre vnd schütten“; zbytek věty („die ding die da weychen“) latinský smysl zachovává. Cataphracti jsou zde pancíře (u Vegetia obrněnci, resp. jejich zbroj); metellae – koše s kameny mezi stínkami cimbuří (inter duas pinnas).
+- n: 5
+  text: |-
+    „Sich auff zů halten“ tu odpovídá lat. obsidio (obléhání, IV,7): Vegetius rozlišuje obléhání s neustálými útoky a obléhání, které má obležené vyhladovět, a o dalších lstech slibuje pojednat později.

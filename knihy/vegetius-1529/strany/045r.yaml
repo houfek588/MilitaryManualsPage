@@ -1,0 +1,71 @@
+id: 045r
+list: '[45] r'
+strana: recto
+sken: 89
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Flauij Vegetij Renati. Das dritt bůch vonn der Ritterschafft / mit einer vorrede vnd seinen capitteln / sampt etwelchen Machinamenten vnd figuren / wie volgett.
+  cs: |-
+    Flavia Vegetia Renata třetí kniha o vojenství {Ritterschafft} s předmluvou a jejími kapitolami, spolu s několika stroji[^1] a vyobrazeními, jak následuje.
+- typ: odstavec
+  de: |-
+    Durch die alten Jarbyecher wirdt vns bezeugett / wie die Athenienses vnd Lacedemones / auch Macedones aller grossen künsten vnd reichtumbs sint jnhaber / vnnd besitzer gewest vnd bey den von Athenis / ist nit alleine die kunst vnnd synrichtigkeit der streytbarkeit vnd riterschaft gewest / sonder vil andere kunst haben sie erkundet vnd erfaren. Aber das sunderlichste aufmercken / der Lacedemonier ist auf kryegß leüffen gestanden / dann sie die ersten gwesen sind / welche im kryege versuchet / geübet / vnd gethan haben / Auch anfengklich vnd zum ersten von der ryterschaft vnd kriegs leuffen geschriben / mit solichem fleiß haben sie die kunst vnd brauchunge der ritterschaft welche alleyn in tugent vnnd seligkeit erhalten wirt durch fleissiges aufmercken / zu erlernen befestiget vnd herwiderbracht / sy haben auch yren kriegß vnd waffenmeistern die sie acticos gnant haben yre Jünglinge des kryegs übunge vnd verwandlunge zuleren gebotten. O dise mennere waren mit grossem verwundern zůloben / welich sich zu der kunst beflyssen haben zuleren / on welche die andern kunste nicht sein mochten / diser auffatzunge vnd leere / haben sich die Römer fleissig mit eruolgunge der gebot / vnd des kryegs übunge gehalten / vnd solchs offenbar in gschrifft vnd an tag bracht / welche durch manicherley lerer / vnd bücher geteilt vnd zustreüet waren. O vnüberwintlichster keiser / du hast mich diß werck heissen kürtzen Derhalb das kein verdrüssen oder wemütigkeit auß vilem erwachsen möchte / oder keyn gelaube nit sein solte in kleinen / Sage ich / das der Lacedemonier kunst in streyttenn ich wil der andern nit gedencken / höchlich vnd sonderlich groß vertreglich vnd nutz gewest sey / wirt durch das exempel Xantippi erklert / der den küng Attilium / vnd den Römischen zeug offt vberwand / da er den von Cartago nit mit macht / sonder durch kunst hylff thet / vnd erschlůg den zeug / auch volbrachte er / mit einem treffen / den gantzen streit / Deßgleichen Hannibal da er Italiam kriegen wolt / do suchete er einen Lacedemonischen waffenmeister durch welchs angeben vnd lere / er vil consules erschlagen vnd legion nidergeleget vnd vberwunden hat Darumb welicher fride begerte oder haben wolte / der schickete sich / vnd richt an einen krieg / vnd welcher sig oder gewynhafftigs glücke begertte / der vnderweiset fleissig seyne rytter vnd kryegßknechte / welicher aber gutt zůfäl habenn wolte / der streyt mit kunst / vnd nit auff zufal oder on gefer / vnd wo einer von den andern als ein obman yn geschickligkeit / auß kunst des streites / erkannt wurd / der bleybt von yederman zů kriege vnangereiffet vnd vnbeleydiget.
+  cs: |-
+    Staré letopisy nám dosvědčují, že Athéňané a Lakedaimoňané a také Makedonci byli držiteli a vlastníky všech velkých umění a bohatství. U Athéňanů přitom nekvetlo jen umění a důmysl boje a vojenství, nýbrž vyzkoumali a poznali i mnoho jiných umění. Lakedaimoňané však obraceli svou zvláštní pozornost k válečným věcem, neboť byli první, kdo válku zkoušeli, cvičili a vedli, a také první psali o vojenství a válečných věcech. S takovou pílí upevnili a obnovili umění a praxi vojenství – o němž se soudí, že spočívá jen ve statečnosti a štěstí[^2] –, aby se mu lidé pilnou pozorností naučili. Svým válečným mistrům a mistrům zbraní, které nazývali „acticos“[^3], také přikázali, aby své mladíky učili válečnému cvičení a rozličným způsobům boje. Ó, jak obdivuhodní a chvályhodní to byli muži, kteří se pilně snažili naučit tomu umění, bez něhož by jiná umění nemohla být! Těchto ustanovení a tohoto učení se Římané pilně drželi, plnili jeho příkazy i válečný výcvik a vydali je zřetelně písmem; [to učení však] bylo rozdělené a roztroušené po rozličných učitelích a knihách. Ó nepřemožitelný císaři, tys mi přikázal toto dílo zkrátit, aby z přílišného množství nevzešla nechuť nebo zármutek a aby přílišná stručnost nebrala [výkladu] věrohodnost. Říkám tedy, že umění Lakedaimoňanů v boji – o jiných se nechci zmiňovat – bylo vysoce a zvláště prospěšné a užitečné; to dokládá příklad Xanthippův[^4]: ten krále Atilia[^5] a římské vojsko {zeug} často přemohl, když Kartágincům pomohl ne silou, ale uměním; pobil vojsko a jediným střetnutím {treffen} dovršil celou válku. Podobně Hannibal, když chtěl válčit v Itálii, vyhledal lakedaimonského mistra zbraní, podle jehož rad a učení pobil mnoho konzulů a porazil a přemohl legie {legion}. Proto kdo touží po míru nebo ho chce mít, ať se připraví a chystá válku[^6]; kdo touží po vítězství nebo po šťastném zdaru, ať pilně cvičí své vojáky {rytter} a válečníky; kdo však chce mít dobrý výsledek, ať bojuje uměním, a ne nahodile nebo nazdařbůh. A koho druzí uznají za mistra v obratnosti a v umění boje, toho nechá každý být, nevyzývá ho k válce a neubližuje mu.
+- typ: nadpis
+  uroven: 2
+  de: Die Capitel des drittenn bůchs.
+  cs: Kapitoly třetí knihy.
+- typ: seznam
+  de:
+  - Das erste capitel saget wo auß vnd wie eyn zeug sol angerichtet werden.
+  - Das ander capi. wie die gesuntheit / vnd wo durch sie im zeuge zuenthalten sey.
+  - Das drytte capit. mit was verwarung vnd sorg / fütterung vnd korn / sol behalten werden
+  - Das viert capit. sonderlich aufsehen sol gehabt werden das die ritter kein zanck oder auflauff machen.
+  - Das fünfft capi. wie vil / vnnd was für zeichen die rytere habenn / darnach sie sich ym zeuge richten mögen.
+  - Das vi. capit. was fürsichtikeit zubrauchen sey / so des feinds zeug auffbrichtt oder außzeucht.
+  - Das vij. capi. wie man vber die grossen wasser die nit brucken haben / komen mög
+  - Das acht capit. wie die wagenburge angerüstet / vnd geordnet werden sollen
+  - Das ix. capi was / vnnd wie / zuuerston sey / so man wirt vberfallenn / ab hindlistig oder offentlich zutreffen sey.
+  - Das x. capi. was zubetrachten sey / so der zeug des streits vergessen hat vnd der Tiro lang zeit nit geübet vnd abgewonet
+  - Das xi. cap. So ein streit offentlich volbracht wirt was dann den selbigen tag zuthůn sey.
+  - Das xij. capit. fleissig sol erkundet werden / von den ryttern / was jhr bedencken / vnd fürgabe des streyts sey.
+  cs:
+  - Kapitola první praví, z čeho a jak se má sestavit vojsko {zeug}.
+  - Kapitola druhá – jak a čím se má ve vojsku udržovat zdraví.
+  - Kapitola třetí – s jakou opatrností a péčí se mají uchovávat píce {fütterung} a obilí.
+  - Kapitola čtvrtá – že se má zvlášť dbát, aby vojáci {ritter} nevyvolávali sváry ani vzbouření.
+  - Kapitola pátá – kolik a jaká znamení mají vojáci, aby se podle nich ve vojsku mohli řídit.
+  - Kapitola šestá – jaké opatrnosti je třeba užít, když nepřátelské vojsko zvedá ležení nebo vytáhne[^7].
+  - Kapitola sedmá – jak se přepravit přes velké vody, přes které nevedou mosty.
+  - Kapitola osmá – jak se mají ležení {wagenburge} vystrojit a uspořádat.
+  - Kapitola devátá – co a jak je třeba uvážit při přepadu – zda se má bojovat lstí, či otevřeně.
+  - Kapitola desátá – co je třeba uvážit, když vojsko zapomnělo boj a nováček {Tiro} dlouho necvičil a boji odvykl.
+  - Kapitola jedenáctá – co se má činit v ten den, kdy se svádí otevřená bitva.
+  - Kapitola dvanáctá – že se má od vojáků pilně vyzvědět, jaké je jejich smýšlení a úmysl o boji.
+poznamky:
+- n: 1
+  text: |-
+    Machinamenten – stroje (lat. machinamenta); míní se řada dřevořezů se stroji, která v tomto vydání předchází textu třetí knihy.
+- n: 2
+  text: |-
+    seligkeit – zde štěstí, zdar (lat. felicitas): „rem militarem, quae virtute sola vel certe felicitate creditur contineri“ (Epitoma III, předmluva).
+- n: 3
+  text: |-
+    acticos – chybný tvar za lat. „tacticos“ (taktikové, učitelé taktiky), jak stojí v latinské předmluvě ke III. knize.
+- n: 4
+  text: |-
+    Xanthippos – spartský žoldnéřský velitel v kartáginských službách, který r. 255 př. Kr. porazil u Tunetu římské vojsko konzula Marka Atilia Regula a zajal ho.
+- n: 5
+  text: |-
+    küng Attilium – lat. „Attilium Regulum“; německý překladatel zřejmě vyložil příjmení Regulus („králíček“) jako titul krále. Latina navíc mluví o římském vojsku „saepe victorem“ (často vítězném); němčina z toho udělala, že je Xanthippos „často přemohl“.
+- n: 6
+  text: |-
+    Lat. „Igitur qui desiderat pacem, praeparet bellum“ – zdroj pozdějšího úsloví „Si vis pacem, para bellum“ (Chceš-li mír, připravuj válku).
+- n: 7
+  text: |-
+    Lat. kap. 6: „Quanta sit cautela adhibenda, cum vicino hoste movetur exercitus“ (jaké opatrnosti je třeba, když se vlastní vojsko pohybuje v blízkosti nepřítele); němčina mluví o vytažení nepřátelského vojska.

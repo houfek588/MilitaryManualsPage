@@ -1,0 +1,76 @@
+id: 072v
+list: '[72] v'
+strana: verso
+sken: 144
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Das XLII Capitel. Wie das mör toppet das ist wie es ab vnd zů lauffe.
+  cs: Dvaačtyřicátá kapitola. Jak se moře vzdouvá[^1], to jest jak odtéká a přitéká.
+- typ: odstavec
+  de: |-
+    DAs wasser des mörs ist ein dritteil der weldt / welch natürlich on des winds bezwang sych erhebt / vnd laufft zůzeiten etweliche stunnde des tags / auch des nachts auß auff das land / darnach laufft es widerumb in seine höhe / sollichs geschicht an etwelchen enden so der monde zů oder abnimmett / Derhalb sol yeglicher schiffherre dise zeit des zů vnd ablauffens wissen das er nitt schaden neme.
+  cs: |-
+    Mořská voda zabírá třetinu světa; zvedá se přirozeně, bez nátlaku větru, a v některých hodinách dne i noci se rozlévá na pevninu a potom zase ustupuje do své výše[^2]. To se na některých místech děje, když měsíc přibývá nebo ubývá. Proto má každý lodní pán znát dobu přílivu a odlivu, aby neutrpěl škodu.
+- typ: nadpis
+  uroven: 2
+  de: Das XLIII. Capittel. Von bekentniß der stet vnd der růder.
+  cs: Třiačtyřicátá kapitola. O znalosti míst a o veslování.
+- typ: odstavec
+  de: |-
+    DJe eigenschafft gebüret einem schiffhern Das im die stat vnd pforten da er sägelt bekant sey / das er die fels vnd trucken furte wisse zůuermeidenn / Dann die sycherheit ist alzeit besser so das meer hoch ist / In den schifleutten wirt der fleiß / inn den regierern die kunst vnd wissentschafft / in den růdern ziehern die macht außerwelet / Dann so eyn schiffstreitt auff stillem möre vnd on windes hülffe geschicht / als dann wirt die krafft des vberwynders in den růdern gespüret vnd dem wirt gemeinlich der sig / wellche mit grossen starcken růderleutten / vnd eim gůtten verstendigen nagelregierer versorget seind.
+  cs: |-
+    Lodnímu pánovi přísluší, aby znal místa a přístavy[^3], kudy pluje, a uměl se vyhnout skalám a mělčinám; bezpečnost je totiž vždy větší, když je moře hluboké. U lodníků se vybírá píle, u kormidelníků umění a znalost, u veslařů síla. Když se totiž námořní bitva svádí na klidném moři a bez pomoci větru, projeví se síla vítěze ve veslech; a vítězství obvykle připadne těm, kdo jsou opatřeni velkými, silnými veslaři a dobrým, zkušeným kormidelníkem[^4].
+- typ: nadpis
+  uroven: 2
+  de: Das XLIIII. Capitel. Vonn geschoß vnnd manicherley wöre den schiffen zůgehörig.
+  cs: Čtyřiačtyřicátá kapitola. O střelách a rozličných zbraních, které patří k lodím.
+- typ: odstavec
+  de: |-
+    DEr feldstreit wil mancherley waffenn haben / aber der schiffstreit foderet nit alleine waffen sonder auch gerüste vnnd bolwerck als ob man auff mawren vnd thurn stritte / Dann was ist grawsamer dann auff schiffen treffen da die lewtte durch wasser vnd fewr ertödtet werden? Darumb sollenn die Ritter mit pantzer helm vnd beingewät wol verwaret sein / auch mag er sych der waffen beschwerunge so er stande streit nit beklagen / Auch sollen sie mit bereitenn grossenn schiltenn verwaret sein / das sie sich vor dem mercklichen schiffgeschosse mügen auffhalten / Item es gschicht offt / So ein schif seine machtt bekennet das sägelt zů dem feind vnd wirfft brucken an / vnnd gehenn in das schif vnd streitten da mit schwertern vonn hand zů hand / Auch machet man ihnn den grösten schiffen oben thürne vnd gerüst dauon wirfft man den feind als von einer mauren zů tod / vnd werffen fewr herab das heist Incendarium / mit öle schweffel werck / lein gmacht mit hartz / wachs vnd bech vmstrichen / das brennet on mittel / so dann der feind ertödtet ist / so fressen die fisch den cörper.
+  cs: |-
+    Bitva v poli vyžaduje rozličné zbraně, ale bitva lodí si žádá nejen zbraně, nýbrž i stroje a vrhací stroje[^5], jako by se bojovalo na hradbách a věžích. Neboť co je krutějšího než střetnutí na lodích, kde lidé hynou vodou i ohněm? Proto mají být vojáci {Ritter} dobře chráněni pancířem {pantzer}, přilbou a holeněmi; a nemá si stěžovat na tíhu zbroje, protože bojuje vestoje[^6]. Také mají být chráněni silnými[^7] velkými štíty {schilten}, aby se mohli ubránit mohutné lodní střelbě. Dále se často stává, že loď, která zná svou sílu, pluje k nepříteli, přehodí na něj můstky, [vojáci] vstoupí na loď a bojují tam meči muž proti muži. Na největších lodích se také nahoře dělají věže a stroje, z nichž se nepřítel jako z hradby zabíjí, a shora se vrhá oheň, kterému se říká incendiarium, udělaný z oleje, síry, koudele a lnu, s pryskyřicí a natřený voskem a smolou; to hned hoří. A když je nepřítel zabit, žerou jeho tělo ryby.
+- typ: nadpis
+  uroven: 2
+  de: Das XLV Capitel. Wie heimlich hůt in den schiff streittenn gehalten wirtt.
+  cs: Pětačtyřicátá kapitola. Jak se v námořních bitvách strojí léčka.
+- typ: odstavec
+  de: |-
+    DJe ein fäl im feldstreit vnuerwarnet geschicht den schifleuten / auch an den enden der ynsel werden hůt bestellett / Derhalb so sie vngerüstet seind als dann werden sie bald erschlagen / oder ob sie von den langen růder müde weren / oder ob sie widerwertigen winnd hetenn / ob der ab oder zůlauff verhanden sey / ob die feind schlaffen / ob der stand nit außgang hette / vnd ob bequeme zeit zůtreffen sey / so ist dem glück die hannd zůbieten / vnd so die feind die hinderhůt versehen vnd offentlich treffen / dann soll man die spitz mit den schiffen nit gerade sonnder eingebogen als der mond machen / vnnd so die cornua gmacht seind das der spitz in dem mittel sey ob die feinde durch zůbrechen versůchten das sie dann durch die ordnüg wurden vmbgeben vnd erschlagen / vnd in den cornibus wirt die gröste stercke der schiffe vnd rytter gestellet.
+  cs: |-
+    Jako léčka v polní bitvě[^8], tak i na lodníky [přichází] nečekaně: i u výběžků ostrovů se strojí léčky. Jsou-li tedy nepřipraveni, jsou rychle pobiti. Pokud jsou unaveni dlouhým veslováním, pokud mají protivítr, pokud je proti nim odliv či příliv, pokud nepřátelé spí, pokud jejich stanoviště nemá východ a pokud je příhodná doba ke střetnutí, je třeba podat štěstí ruku. A když nepřátelé léčku prohlédnou a svedou otevřené střetnutí, má se šik {spitz} lodí sestavit ne rovně, nýbrž prohnutě jako měsíc; a když jsou utvořena křídla (cornua) tak, že šik je uprostřed[^9], pak budou nepřátelé, pokusí-li se šik prorazit, tímto seřazením obklíčeni a pobiti. A na křídla (cornibus) se staví největší síla lodí a vojáků {rytter}.
+- typ: nadpis
+  uroven: 2
+  de: Das. XLVI. Capittel. Was geschehen sol so offen treffen mit den schiffen geschicht.
+  cs: Šestačtyřicátá kapitola. Co se má dít, když se lodě střetnou v otevřené bitvě.
+- typ: odstavec
+  de: |-
+    NVtzlich ist das dein schif alzeit des hohen offen mehres gebrauche / vnnd der feind an das land getriben werde so verlasset er die gewalt des streits. Zů den streiten gehören dreyerley waffen als asseres / falces / bipennes / Asser ist ein lang traum an beiden örtern mit eysen beschlagen / der wirt an den mastbawm gehengket damit erstosset man auff alle seyten schiff vnd lewtte / Aber falx ist ein fast scharpff eisenn wie einn sichel gekrümmet / das wirt an lange stangen angeschafft damit schneydet man bald die strick daran das sägel henget ab / so dann die segel nidergefallen wirt das schif trege vnnd vntüchtig. Bipennis ist ein axt vnd hat zů beyden seittenn ein scharpff breytt eisen / damit schnitten die erfaren schifleutte im streit auf kleinen schiflin farende / heimlich die stricke entzwey / Dann wirt das schif vntüchtig so es verloren hat / das dadurch es regiert wirt auch hat die gewonheit in disen dingen mer nutz bracht / dann die beschriben kunst / Got sey lob vnnd eere.
+  cs: |-
+    Je užitečné, aby tvá loď vždy využívala hlubokého otevřeného moře a nepřítel byl zahnán ke břehu; tak ztratí sílu k boji. K boji patří trojí zbraně: asseres, falces a bipennes. Asser je dlouhý trám, na obou koncích okovaný železem, který se zavěsí na stěžeň; jím se na všechny strany narážejí lodě i lidé. Falx je velmi ostré železo zakřivené jako srp, nasazené na dlouhých tyčích; jím se rychle přeřežou lana, na nichž visí plachta, a když plachta spadne, loď je těžkopádná a neschopná. Bipennis je sekera, která má na obou stranách ostré široké železo; jí zkušení lodníci, připlouvající za boje na malých lodičkách, tajně přetínali lana. Loď je pak neschopná, protože ztratila to, čím se řídí[^10]. V těchto věcech také zvyk přinesl více užitku než sepsané umění. Bohu buď chvála a čest[^11].
+poznamky:
+- n: 1
+  text: „toppet“ – nejasné slovo (snad „tobt“, bouří, nebo „doppelt“); lat. IV,42 De aestuariis, hoc est de reumate – o přílivu a odlivu.
+- n: 2
+  text: Lat. IV,42 říká, že moře se v určitých hodinách dne i noci střídavě rozlévá a vrací (reciproco cursu).
+- n: 3
+  text: Pforten tu znamená přístavy (lat. portus), ne brány.
+- n: 4
+  text: Nagelregierer – kormidelník; Nagel tu překládá lat. clavus (kormidelní páka).
+- n: 5
+  text: Bolwerck tu znamená vrhací stroje (lat. tormenta), ne bašty.
+- n: 6
+  text: „so er stande streit“ – lat. IV,44 „quia stantes pugnant“, protože na lodi se bojuje vestoje (ne v pohybu jako na souši).
+- n: 7
+  text: „bereiten“ – snad za „breiten“ (širokými); lat. IV,44 scuta validiora.
+- n: 8
+  text: Tisk má „DJe ein fäl“; smysl je „Wie ein fäl“ (jako léčka, past). Lat. IV,45 – jako v polních bitvách, tak i v námořních se strojí léčky, zejména u ostrovů a v úžinách.
+- n: 9
+  text: |-
+    Německé „das der spitz in dem mittel sey“ je nejasné; lat. IV,45 – loďstvo se má rozvinout do půlměsíce s vysunutými křídly (cornua) a prohnutým středem, aby nepřítel, který se pokusí prorazit střed, byl obklíčen.
+- n: 10
+  text: Lat. IV,46 – sekerami se přetínají lana, jimiž jsou připoutána kormidla (gubernacula).
+- n: 11
+  text: Závěrečná formule „Got sey lob vnnd eere“ je přídavek německého vydání; Vegetiova čtvrtá kniha jí v latině nekončí.

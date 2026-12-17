@@ -5956,3 +5956,33 @@ hesla:
   kategorie: zbrane
   hledat: ['\bnáprsník\w*']
   pozn: 'Peytral (petron, poitrel) – náprsní plát koňské zbroje.'
+- id: oblehaci-vez
+  cs: obléhací věž
+  kategorie: opevneni
+  hledat: ['\bobléhací\w* věž\w*']
+  pozn: 'Turris ambulatoria – pojízdná dřevěná věž, přisunutá k hradbám; z jejích pater útočníci střílejí a po padacím mostě přecházejí na hradbu (Vegetius IV, 17).'
+- id: zelezny-jezek
+  cs: železný ježek
+  kategorie: zbrane
+  hledat: ['\bželezn\w* jež\w*']
+  pozn: 'Tribulus – kovaná překážka ze čtyř hrotů, z nichž jeden vždy trčí vzhůru; rozhazuje se proti jízdě a slonům.'
+- id: vrhaci-ostep
+  cs: vrhací oštěp
+  kategorie: zbrane
+  hledat: ['\bvrhac\w* oštěp\w*']
+  pozn: 'Pilum, iaculum, missile – oštěp určený k hodu; římský legionář jej vrhal před srážkou.'
+- id: liburna
+  cs: liburna
+  kategorie: jednotky
+  hledat: ['\bliburn\w*']
+  pozn: 'Liburna – lehká a rychlá římská válečná loď s vesly (podle Liburnů z Dalmácie); Vegetius jí věnuje závěr knihy IV.'
+- id: kosovuz
+  cs: kosovůz
+  kategorie: zbrane
+  hledat: ['\bkosov\w*']
+  pozn: 'Quadrigae falcatae – válečný vůz s kosami na kolech a oji, užívaný Antiochem a Mithridatem.'
+- id: cvicny-kul
+  cs: cvičný kůl
+  kategorie: jednotky
+  hledat: ['\bcvičn\w* kůl\w*']
+  pozn: 'Palus – kůl zaražený do země, na němž nováček cvičil sečné a bodné rány štítem a dřevěným mečem (Vegetius I, 11).'

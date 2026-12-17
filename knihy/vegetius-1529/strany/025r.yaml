@@ -1,0 +1,108 @@
+id: 025r
+list: '[25] r'
+strana: recto
+sken: 49
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Flauij Vegetij Renati. Das ander bůch mit fünffvndzweintzig capitteln / vnd etwellichen figuren auch mustern darnach verzeichnet.
+  cs: Flavia Vegetia Renata druhá kniha o dvaceti pěti kapitolách, s některými obrazy a vzory zakreslenými za ní
+- typ: odstavec
+  de: |-
+    Dis ander Bůch lernet gewonheit der alten rytterschafft vnnd wie der fůßzeug sol angeschickt werden.
+  cs: |-
+    Tato druhá kniha učí obyčejům starého vojenství {rytterschafft} a tomu, jak se má zřídit pěchota {fůßzeug}.
+- typ: seznam
+  de:
+  - Das erst Capitel sagt vnd lernet in was vnd wie vil gschlecht die ritterschafft soll geteilt werdenn.
+  - Das ander capittel sagt / was vnder den legion / vnd auxilia / die zůsetze genant werden / vnderscheids sey.
+  - Das dritt capittel gibt anzeigunng auß was vrsachen die legiones abgethan werden.
+  - Das vierde capit. saget wie vil legiones die alten zum streit gefüret haben.
+  - Das fünffte capittel saget wie ein legion sol gemacht werden.
+  - Das sechst capitel sagt wie vil cohortes zů einer legion / vnd wie vil ritter zů einner cohorten gehören.
+  - Das sybende capit. saget die namen vnd wirdigkeit auch die grad der stende der legion.
+  - Das acht capit. zeigt an vnd nennet die namen der jenigen / welche die allten ordnung gefürt haben.
+  - Das neündt capit. sagt von dem ampt des volcks der legion.
+  - Das zehendt capit. sagt von dem ampt des volcks der wagenburg.
+  - Das Eilffte capit. sagt von dem Ampt des volcks der wercklewte.
+  - Das xij. capitel sagtt vonn dem Ampt des richters der Ritter.
+  - Das xiij. capitel sagt vonn den fannenn vnd panieren der füßknechte.
+  - Das xiiij. capitel sagt von der schar der legionischen rittere.
+  - Das xv. capitel saget wie man den spitz das ist acies der legion anschicken sol.
+  - Das xvi. capit. saget wie die Triarij oder Centuriones gewapnent sollen werden
+  - Das xvij. capittel sagt / so der streit geschehen ist das die mit den schwären harnisch das ist grauis armatura / sollen als ein mawre stan bleiben.
+  - Das xviij. capittel saget das die namen der Ritter vnd yhr grad sollen hinden an yre schilte geschryben werden.
+  - Das xix. capitel saget das vber die stercke des leybes / sollen die Ritter rechnung eins sunderlichen verstentnis wissen.
+  - Das xx. capit. saget das die Ritter halben teil des soldes sollen sunderlich zů dem panier zůbehalten legen.
+  - Das xxj. capittel / sagt das die zů dem stand der legion gefordert werden / sollen durch alle cohorten als tüchtig angenomen werden.
+  - Das xxij. capittel saget was vnderscheid sey vnder dem Hörhorn vnd pusawnen.
+  - Das xxiij. capitel sagtt von der übunng der Ritter.
+  - Das xxiiij. capit. setzet exempel der vermanung ritterlicher übung / auß andernn künsten gezogen.
+  - Das xxv. capittel setzet erzelunge der eysenwerck vnd gerüsten der legion.
+  cs:
+  - První kapitola praví a učí, v kolik a jaké druhy se má vojenství dělit.
+  - Druhá kapitola praví, jaký je rozdíl mezi legií {legion} a auxilii, jimž se říká pomocné sbory.
+  - Třetí kapitola ukazuje, z jakých příčin legie zanikají.
+  - Čtvrtá kapitola praví, kolik legií vodili staří do boje.
+  - Pátá kapitola praví, jak se má legie zřídit.
+  - Šestá kapitola praví, kolik kohort {cohortes} patří k jedné legii a kolik vojáků {ritter} k jedné kohortě.
+  - Sedmá kapitola uvádí jména a hodnosti, i stupně stavů v legii.
+  - Osmá kapitola ukazuje a jmenuje ty, kdo vedli staré řady.
+  - Devátá kapitola pojednává o úřadu fojta legie.[^1]
+  - Desátá kapitola pojednává o úřadu fojta ležení {wagenburg}.
+  - Jedenáctá kapitola pojednává o úřadu fojta řemeslníků.
+  - Dvanáctá kapitola pojednává o úřadu soudce vojáků.[^2]
+  - Třináctá kapitola pojednává o praporech a korouhvích {panieren} pěchoty.
+  - Čtrnáctá kapitola pojednává o houfu legionských jezdců.[^3]
+  - Patnáctá kapitola praví, jak se má postavit šik legie, to jest acies.[^4]
+  - Šestnáctá kapitola praví, jak mají být ozbrojeni triariové neboli setníci {Centuriones}.
+  - Sedmnáctá kapitola praví, že když se strhne boj, mají ti s těžkou zbrojí {harnisch}, to jest gravis armatura, stát a vydržet jako zeď.
+  - Osmnáctá kapitola praví, že jména vojáků a jejich hodnost se mají psát zezadu na jejich štíty {schilte}.
+  - Devatenáctá kapitola praví, že vojáci mají kromě tělesné síly ovládat počty, které vyžadují zvláštní důvtip.[^5]
+  - Dvacátá kapitola praví, že vojáci mají polovinu žoldu {soldes} ukládat zvlášť u korouhve do úschovy.
+  - Dvacátá první kapitola praví, že ti, kdo jsou povyšováni ve stavu legie, mají být jako způsobilí přijímáni postupně ve všech kohortách.
+  - Dvacátá druhá kapitola praví, jaký je rozdíl mezi válečným rohem a pozounami.[^6]
+  - Dvacátá třetí kapitola pojednává o cvičení vojáků.
+  - Dvacátá čtvrtá kapitola uvádí příklady povzbuzení k vojenskému cvičení, vzaté z jiných umění.
+  - Dvacátá pátá kapitola uvádí výčet železného nářadí a strojů legie.
+- typ: nadpis
+  uroven: 2
+  de: Das erst Capitel des andern Bůchs in wie vil gschlecht die Ritterschafft sol geteilet werden.
+  cs: První kapitola druhé knihy – v kolik druhů se má vojenství dělit
+- typ: odstavec
+  de: |-
+    DIe riterschaft / als der hochberümbte / der lateinischenn lerer / an dem anfang seines getichtes bezeugt / wirt auß waffen / tugenden / vnd krefften berümet vnd in drey teil geteilt / als rewter / fůßknechtt / vnd schiffe / auß den rewtern heissen etwelch Alares / das seind die flügel / auß diser vrsach das sie zůgleichnis der flügel zů beiden teilen den spitz beschirmen / die yetzt von der fannen / bannirer geheissen werden oder fenderiche / Es ist auch ein ander geschlecht der rewtere die legionische heissen / dann sie der legion anhengend synd / nach welcher exempel vnd form geschicket sollen werden / Der schyff seind zweyerley / Das ein Liburnarum das ander Lusoriarum / Den rittern werden die felde / Den schiffern / das mör vnd wasserflyß / vnd dem fůßzeug die berge / stette ebens / vnd gestreuchig zůgeeygent vnd befolen / auß disem wirt wol verstanden das der fůßzeug dem gemeinen nutze am notturfftigstem vnd nutzlichstem ist / vnd eyn grosse zal wirt mit mynder vnnd weniger kostunge gefürt / Exercitus das ist ein zeug entpfecht vnnd nimpt seinen namen selbst vom werck der reisunge / das yhm nimmer zymet seyner appellation vnnd namen vergessen / Die fůßknecht werden geteilt in legiones vnd auxilia / das synd zůsetz / die
+  cs: |-
+    Vojenství, jak na počátku své básně dosvědčuje onen přeslavný mezi latinskými učiteli,[^7] se proslavuje zbraněmi, ctnostmi a silami a dělí se na tři části: na jezdce {rewter}, pěší a lodě. Z jezdců se někteří nazývají alares, to jest křídla, a to proto, že na způsob křídel chrání šik z obou stran; ti se nyní podle praporu nazývají korouhevníci neboli praporečníci {fenderiche}.[^8] Je také jiný druh jezdců, kteří se nazývají legionští, protože jsou připojeni k legii; podle jejich příkladu a podoby se mají [jiní] zřizovat.[^9] Lodě jsou dvojího druhu: jedny liburny, druhé lusorie.[^10] Jezdcům[^11] jsou vykázána a svěřena pole, lodníkům moře a řeky a pěchotě hory, města, roviny a křovinaté kraje. Z toho se dobře rozumí, že pěchota je obecnému dobru nejpotřebnější a nejužitečnější a že se velký počet [pěších] dá vést s menšími náklady. Exercitus, to jest vojsko {zeug}, dostává a bere své jméno samo od díla „reisunge“ [tažení, cvičení],[^12] aby mu nikdy neslušelo zapomenout na své pojmenování a jméno. Pěchota se dělí na legie a auxilia, to jest pomocné sbory, které
+poznamky:
+- n: 1
+  text: |-
+    V seznamu u kapitol IX–XI tisk čte „des volcks“ (lidu), nadpisy samotných kapitol na [[027r|listu 27 r]] a [[027v|27 v]] však „des vogts“ (fojta) – „volcks“ je tisková chyba, přeloženo podle smyslu. Fojt zde odpovídá lat. praefectus: praefectus legionis, castrorum a fabrum (II, 9–11).
+- n: 2
+  text: Lat. „De officio tribuni militum“ (II, 12) – o úřadu vojenského tribuna; německý text ho nazývá „richter“ (soudce).
+- n: 3
+  text: Lat. „De turmis equitum legionariorum“ (II, 14); „Ritter“ zde výjimečně znamená jezdce (equites), proto „jezdců“.
+- n: 4
+  text: Slovo „spitz“ překládá v této knize latinské acies – bitevní šik, bitevní linii, ne jen jeho čelo (špici).
+- n: 5
+  text: Lat. (II, 19) žádá u nováčků kromě tělesné síly znalost písma („notarum“) a počtů; němčina mluví o „počtech zvláštního porozumění“.
+- n: 6
+  text: Lat. „Quid inter tubicines et cornicines et classicum intersit“ (II, 22) – rozdíl mezi trubači, hráči na roh a znamením „classicum“. „Hörhorn“ = válečný roh (Heerhorn), „pusawnen“ = pozouny, trouby.
+- n: 7
+  text: |-
+    Vergilius, jehož Aeneis začíná slovy „Arma virumque cano“ (Zbraně a muže opěvuji). Latinský Vegetius (II, 1) píše „res militaris … armis atque viris constat“ (vojenství stojí na zbraních a mužích); německý překladatel rozložil „muže“ na „ctnosti a síly“ (lat. virtus, vires).
+- n: 8
+  text: |-
+    Lat. „quae nunc vexillationes vocantur a velis“ – jízdní oddíly, nyní nazývané vexillationes podle praporců (vexillum); němčina z nich dělá korouhevníky a praporečníky.
+- n: 9
+  text: |-
+    Lat. „ad quorum exemplum ocreati equites sunt instituti“ – podle nich byli zřízeni jezdci v holenicích; němčina tuto zmínku vynechává.
+- n: 10
+  text: Liburny – lehké válečné lodě (podle Liburnů z ilyrského pobřeží); lusorie (naves lusoriae) – menší hlídkové lodě na řekách, zvláště na Rýně a Dunaji. Tisk ponechává latinské genitivy „Liburnarum“, „Lusoriarum“.
+- n: 11
+  text: „Rittern“ zde podle latiny (campos equites) znamená jezdce, ne vojáky obecně.
+- n: 12
+  text: |-
+    Lat. „exercitus ipse dictus est ab opere exercitii“ – vojsko (exercitus) má jméno od cvičení (exercitium). Německé „reisunge“ (od „reise“, válečné tažení) slovní hříčku nenapodobí; význam je zde „vojenské cvičení, příprava k tažení“.

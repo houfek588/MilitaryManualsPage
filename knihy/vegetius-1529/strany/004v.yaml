@@ -1,0 +1,65 @@
+id: 004v
+list: '[4] v'
+strana: verso
+sken: 8
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vnd trege wirt / Dann das ist eyns menschen geschickligkait vnd behendigkayt / wo er sich vil gebraucht vnnd geübet hat / dadurch wirt er kriegpar / gestreng vnd tapffer / Nach sagung Salustij / seind die jungen zůerwölen die in kriegs beschwerung nicht verdryeß tragen / vnd ordnung der wagenburg geübt / dadurch sie den namen der Ritterschafft erlangen mügen / Dann es ist allzeit besser / das der geübete Jüngling sich beklage vnd fürchte / das jme bequeme alter zů dem kriege vnd streyt gebreche / dann dz er alters halben / die zeit übergangen vnd verloren hette / Der Junge mag mit der zeit / aller Rytterliche kriegsleuffige brauchunge / erleernen / wye wol nit lyederlich die kunst / der waffen den rittern / den füßknechten / auch mit geschoß zů handeln / oder dem prafösener / alle zal der bewapten / mit aller geschickligkeit zůwissen / vnd in ordnung zůhalten / zů vnderweisen vnd zůlernen ist / Das er sein stadt nit verlasse / vnd ordnung halte / Vnd dye schyeßlantzen mit ermessnem schuß / vnnd grossen krefften werffe / auch das er pfäle wisse zůstecken / vnd den schilt zůbrauchen mit versätzten straichen / Den geschoß ab zůweisen / vnd den straich weyßlich zůmeiden / vnnd das er wisse kecklich zůtreffen / Wöllicher Ritter diser stuck / fleyssig vnderweiset wirt / vnd gebraucht / des wirt das handtspyl / des kryegs an der spytze / kein forchte bringen / sonder er wirt es für wollust erkennen.
+  cs: |-
+    a zlenivě. Neboť zdatnost a obratnost člověka spočívá v tom, v čem se mnoho zaměstnával a cvičil; tím se stává schopným války, tuhým a statečným. Podle slov Sallustiových[^1] se mají vybírat mladí, kteří nemají nechuť k válečným útrapám a jsou cvičeni v řádu ležení {wagenburg}, aby tím mohli dosáhnout jména vojska {Ritterschafft}. Je totiž vždy lepší, aby si cvičený mladík stěžoval a obával se, že mu chybí věk vhodný k válce a k boji, než aby mu pro věk čas uplynul a byl ztracen. Mladý se může časem naučit veškeré vojenské válečné praxi, ačkoli není snadné naučit a vyučit jezdce[^2] a pěšáky {füßknechten} umění zbraní a také zacházení se střelami, nebo [naučit] profousa[^3] znát se vší obratností celý počet ozbrojenců a držet je v pořádku; [voják se má naučit], aby neopouštěl své místo a držel řad, aby vrhal vrhací oštěpy {schyeßlantzen} odměřeným hodem a velikou silou, aby uměl zarážet kůly,[^4] užívat štítu {schilt} šikmými údery[^5] a odrážet střely, moudře se vyhýbat ráně a směle zasahovat. Voják {Ritter}, který je v těchto věcech pilně vycvičen a v nich zběhlý, tomu nepřinese válečná potyčka v šiku {spytze} žádný strach, nýbrž bude mu rozkoší.
+- typ: nadpis
+  uroven: 2
+  de: Das Funfft Capitel / In was statura / vnd masse / die Jungen Tyrones vnd Rittere / zůerwölen vnd außzůlesen seyn.
+  cs: Pátá kapitola. Podle jaké postavy (statura) a míry se mají vybírat a vyhledávat mladí nováčci {Tyrones} a vojáci
+- typ: odstavec
+  de: |-
+    MEnnliche vnd korperliche geschickligkeit / der Tyron / ist allzeit / zů gelück des kriegs zůerwölen gewest / Allso / das sie sechß oder fünff schůch / vnd zehen vntzen hetten / vnnd vnder den gegen Rittern / oder in den ersten cohorten der Legion / in söllicher gestalt / bewerlich befunden wurden / Aber zů den zeitten / war das volcke meher begerendt vnnd geneyget / dye gewappende Ritterschafft zůlernen / vnnd zůbrauchen / dann yetzent / Derhalb will die notturfft erfordern / nicht alleynn gantz wichtig / vnnd taugelich / die grosse statura der Tyron / vnd Rittern / Sonder auch die tugenthafftige geschickligkayt / in samlunge des zeuges / zůbedencken / Als vns Homerus bezeugt / Der den brauchlichen man / Tydeum / kleyns leibs / aber im harnisch starck / vnnd wol geschickt / anzeigt.
+  cs: |-
+    Mužná a tělesná zdatnost nováčků se ke štěstí ve válce vždy vybírala tak, aby měli šest stop, nebo pět stop a deset palců,[^6] a takové postavy byli shledáni a schváleni mezi vojáky stojícími proti [nepříteli][^7] nebo v prvních kohortách {cohorten} legie {Legion}. Ale v těch časech byl lid více žádostiv a nakloněn učit se ozbrojenému vojenství a provozovat je než nyní. Proto nutnost žádá, aby se při sbírání vojska {zeuges} brala v úvahu nejen velká postava nováčků a vojáků jako věc velmi důležitá a užitečná, nýbrž i ctnostná zdatnost, jak nám dosvědčuje Homér, který ukazuje Týdea,[^8] muže zkušeného, malého těla, ale ve zbroji {harnisch} silného a velmi obratného.
+- typ: nadpis
+  uroven: 2
+  de: Das Sechst Capitel / Das auß dem angesicht / vnnd des leybes proportion / vnd geschickligkeit / dye Tyrones / zůerwölen seyn.
+  cs: Šestá kapitola. Že se nováčci mají vybírat podle tváře, souměrnosti a zdatnosti těla
+- typ: odstavec
+  de: |-
+    WElicher einen zeug samlen will der sölle fleyssig auffmercken habenn das er / der Tyron angesichte / vnd augen / Auch aller gelyder geschickligkeit / erkenne / Dadurch er / des kriegers ampt vnd gebüre müge vollenden / Dann die tüchtigkayt / wirt nit durch Inditia / vnnd anzeigung an den menschen allaine / gemercket / vnd befunden / als vns vil hoch berümete lerer melden / Sonder auch an rossen vnd hunden / es ist auch / als vns Vergilius mantuanus saget / in zwayerlay weyse die gůttigkait der Bynen / durch anzeigung yr gestalt zůerkennen / dann yr künig weyse / vnd schwarmfürer / so er schöne ist / ann dem haupte / vnd klarschoppig / der wirt nutzlich / vnd für den besten erkandt / der ander ist trege / grausam / mit granen groß buchig / der mag nicht vil gůts wircken / gleicherweyse / sol der Junge Riter / den man zů streyt füret / vnd brauchen wil / mit frölichen wachenden augen / mit gestracktem halse / mit weyter brust / mit starcken schultern / mit krefftigen fingern / mit langenn armen / wenig bauchs / kleyner schinbaine / geschickten waden / mit vberigem fleischs vnbeladen / mit hertigkeyt der aderen befestiget / gesport / vnnd erkennet werden / Wo einer solliche zeychen an dem Ritter befindt / bey dem ist die grösse des cörpers nit mercklich zůachten / Dann dye Ritter mit der eyngeborner schycklicher stercke / werden den andern / groß korperlichenn / nutzlicher preferiert vnd fürgezogen.
+  cs: |-
+    Kdo chce sbírat vojsko, má pilně dbát, aby poznal tvář a oči nováčků i zdatnost všech jejich údů, aby [nováček] mohl vykonávat úřad a povinnost válečníka. Neboť schopnost se nepoznává a nezjišťuje podle známek (inditia)[^9] a příznaků jen u lidí, jak nám uvádí mnoho velmi slavných učitelů, nýbrž i u koní a psů. Také, jak nám praví Vergilius Mantuanus,[^10] lze dobrotu včel poznat podle známek jejich podoby dvojím způsobem: jejich král neboli vůdce roje,[^11] je-li krásný na hlavě a má-li jasné šupinky, je užitečný a pokládá se za nejlepšího; druhý je líný, ohyzdný, štětinatý a s velkým břichem, a ten nemůže mnoho dobrého vykonat. Stejně tak se má mladý voják, kterého chceme vést do boje a užívat, poznat a rozeznat podle veselých, bdělých očí, vzpřímené šíje, široké hrudi, silných ramen, silných prstů, dlouhých paží, malého břicha, štíhlých holení, obratných lýtek, nezatížený zbytečným masem, zpevněný tuhými šlachami. Kde někdo takové znaky na vojákovi najde, u toho není třeba velikost těla příliš brát v úvahu. Neboť vojákům s vrozenou obratnou silou se jako užitečnějším dává přednost před jinými, tělesně velkými.
+poznamky:
+- n: 1
+  text: |-
+    Gaius Sallustius Crispus (86–35 př. n. l.), římský historik; Vegetius cituje z jeho Spiknutí Catilinova (7, 4): mládež se učila válečnému řemeslu v ležení prací a cvičením.
+- n: 2
+  text: |-
+    rittern – zde ve významu „jezdci“, protože stojí proti „füßknechten“ (lat. „sive equitem sive peditem sagittarium“).
+- n: 3
+  text: |-
+    prafösener – nejasné slovo; snad zkomolený „Profoß“ (profous) nebo lat. praefectus. Latina tu mluví o vojákovi, který se má naučit „armaturae omnes numeros atque gestus“ (všechny cviky a pohyby zbraňového výcviku); německý překladatel z toho udělal znalost „počtu ozbrojenců“.
+- n: 4
+  text: |-
+    pfäle zůstecken – zarážet kůly palisády (lat. „sudes scienter figere“); nejde o cvičný kůl z kap. 11. Předchozí „fossam ducere“ (kopat příkop) německý text vynechává.
+- n: 5
+  text: |-
+    versätzte straiche – šikmé, odbočené údery; lat. „obliquis ictibus venientia tela deflectere“ (šikmým pohybem štítu odrážet přilétající střely).
+- n: 6
+  text: |-
+    Římská stopa (pes) měřila asi 29,6 cm, palec (uncia) jednu dvanáctinu stopy; šest stop je tedy asi 178 cm, pět stop a deset palců asi 172 cm.
+- n: 7
+  text: |-
+    gegen Rittern – lat. „inter alares equites“ (mezi jezdci křídel). Německé znění je nejasné; překládáme doslova.
+- n: 8
+  text: |-
+    Týdeus, otec Diomédův, jeden ze Sedmi proti Thébám; v Iliadě (5, 801) se o něm praví, že byl malý postavou, ale bojovník.
+- n: 9
+  text: |-
+    Inditia (lat. indicia) – známky, příznaky.
+- n: 10
+  text: |-
+    Publius Vergilius Maro z Mantovy (70–19 př. n. l.); popis dvou druhů včelích „králů“ (dnes víme, že jde o královny) je v Georgikách 4, 88–94.
+- n: 11
+  text: |-
+    künig weyse – „Weisel“, dobový název včelí matky, tehdy pokládané za krále úlu.

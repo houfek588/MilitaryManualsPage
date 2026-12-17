@@ -1,0 +1,74 @@
+id: 006v
+list: '[6] v'
+strana: verso
+sken: 12
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    zů dem pfal geübet ist / auch mit der lantzen die schweres ponderis / vnd burden / dann sonst der gewonlich brauch ist widder den pfal / als wider einen menschen seinen feinde / zůfechten gezwungen vnd vnderweyset werden / auß wölcher brauche mercket vnd befindet / Doctor armorum / der vnderweyser der waffen / auff das der ritter die lantzen mit grossen krefften erschütte / vnd mit einem wurffe anwerffe zů dem pfale / Oder nahet dabey / dann durch die vbung wirdt dem leibe krafft gegeben / vnnd dye geschickligkait waffen zůwerffen / wirdt dardurch erlanget.
+  cs: |-
+    se cvičí u kůlu {pfal}, má být také přinucen a vycvičen bojovat proti kůlu jako proti člověku, svému nepříteli, oštěpem těžšího ponderis[^1] a břemene, než jaký je obvyklý. Při tom cvičení dává doctor armorum,[^2] učitel zbraní, pozor, aby se voják {ritter} oštěpem velkou silou rozmáchl a jedním hodem trefil do kůlu nebo blízko něho. Neboť cvičením se tělu dodává síla a tím se získává zručnost ve vrhání zbraní.
+- typ: nadpis
+  uroven: 2
+  de: Das XV Capitel / Jn den gschossen / sollen die neüen Ritter fleyssig vnderweyset werden.
+  cs: Patnáctá kapitola. Noví vojáci se mají pilně cvičit ve střelbě
+- typ: odstavec
+  de: |-
+    DEr dritte / oder der vierdte teyl vnder den Jungen geschicklichsten vnd verstendigesten Rittern / sol mit dem hültzen Bogen vnd Armbrosten zůschyessen / zů dem pfal geübet werden / vnnd das gröste auffmercken sollen sie habenn / den bogen künstrigklich zůhalten / vnd das die lincke hand stet sey / auch die rechte hande mit gůtter vernunfft gebraucht werde / Also / das sein auge vnd gemütte / sich zůgleich / auff das fürgenommen dinng zůschyessen / eynmüttigklich wende / Auch dz er zů roß / vnd zů füsse recht schiessen erlerne / sölliche kunst vnd zucht / sol emssiglich mit täglicher vbunnge gehalten werden / was nutzes in kriegen / gůtt schützen bringen / das meldet Cato / inn den büchern der ritterlichen zucht / vnd Claudius bezeugt / das er vil gůtter vnd wolgelerter Schützen anrichtet damit er vberwunden hat seynen feynd dem er vormals vnngleich gewesen war / Scipio Aphricanus / da er den streit hat mit den Numantyner angefangen / die vormals den zeug des Römischen volckes / hetten nidergeleget / bedachte er ritterlich / das er den sig vnnd schlacht mitt nichte mochte behalten / dann auß der vrsach das er sein spytzen / in allen Cohorten die hundert man ynne hielten / mit erwölten / geschickten schützen verordent vnnd bestellet hette.
+  cs: |-
+    Třetina nebo čtvrtina nejzdatnějších a nejrozumnějších mladých vojáků se má cvičit ve střelbě do kůlu z dřevěného luku a z kuší {Armbrosten}.[^3] A mají dávat největší pozor, aby luk drželi umně, aby levá ruka byla pevná a pravou se zacházelo s dobrým rozmyslem, tak aby se oko i mysl obrátily zároveň a jednomyslně k věci, kterou si střelec umínil zasáhnout. Také se má naučit správně střílet na koni i pěšky. Takové umění a kázeň se má horlivě udržovat denním cvičením. Jaký užitek přinášejí ve válkách dobří střelci {schützen}, uvádí Cato v knihách o vojenské kázni; a Claudius[^4] dosvědčuje, že vycvičil mnoho dobrých a dobře vyučených střelců, a tím přemohl nepřítele, jemuž předtím nebyl roven. Scipio Africanus,[^5] když zahájil boj s Numantinci, kteří předtím porazili vojsko {zeug} římského lidu, uvážil po vojensku, že nemůže vítězství a bitvu nijak udržet jinak, než když do svých šiků {spytzen} ve všech kohortách {Cohorten}, které měly po stu mužích,[^6] rozmístí a ustanoví vybrané a zdatné střelce.
+- typ: nadpis
+  uroven: 2
+  de: Das XVI Capitel / Das dye Ritter / auß der schlingenn den stein zůwerffen / zů üben gelernet sollen werden.
+  cs: Šestnáctá kapitola. Vojáci se mají učit a cvičit vrhat kámen z praku
+- typ: odstavec
+  de: |-
+    DEn stein / mit den hennden / oder schlinngen zůwerffenn / das will den Jungen rittern zůbrauchen wol gebüren / der schlingen brauchung / haben anfencklich erfunden / vnnd künstlich geübet / dye einwoner der Jnsel / die genant wirt Baleares / Also das die müttere / yhren sünen vnd kindern / keine speise liessen gebrauchen / sye hetten dann einen ermessen vnd auffgesatzten wurff / auß der schlingen getroffen vnd geworffen / Dann oft haben die alten / sich wider die krieger / wölche mit kürischen vnd pantzern wol verwaret gwest / mit stein werffen auß der schlingen odder auß dem Fustibalo auffgehalten / es wirt auch diser wurff vnder allem werffen / oder geschoß / verlich vnd schwerlich geachtet / dann sy wircken vnd machen / an den glidern vnd gantzem leyb des feinds / grosse schmertze / vnnd on blůttes vergyessen bringen sye mit dem wurffe / den tod / Jn allen kryegen der elltern / haben die schlingenwerffer den sig behalten / Darumb solten alle Ritter / mit grosser vbunnge / dyse kunst erlernen / dann die schlingen zůtragen / ist kleine arbait. Zů gezeytten geschicht es / das man an steynigen orttern treffenn můß / oder das ein berg / oder ein hügel zůbehalten ist / oder das von belegunnge der stette vnd Castell / die feynde mit steynen vnd mit schlingen / zůuertreiben seindt.
+  cs: |-
+    Vrhat kámen rukama nebo prakem – toho se sluší mladým vojákům dobře užívat. Užívání praku {schlingen} zprvu vynalezli a umně provozovali obyvatelé ostrova, který se jmenuje Baleares;[^7] matky tam nedovolily synům a dětem jíst, dokud z praku netrefily odměřeným a nastaveným hodem. Neboť staří často zadržovali válečníky, kteří byli dobře chráněni kyrysy {kürischen} a pancíři {pantzern}, kameny vrhanými z praku nebo z fustibalu.[^8] Tento hod se také mezi vším vrháním a střelbou pokládá za nebezpečný a těžký, neboť způsobuje na údech a na celém těle nepřítele velikou bolest a hodem přináší smrt i bez prolití krve. Ve všech válkách předků prakovníci udrželi vítězství. Proto by se všichni vojáci měli s velikým cvičením naučit tomuto umění, neboť nosit prak je malá námaha. Někdy se stane, že je třeba bojovat na kamenitých místech nebo udržet horu či kopec, nebo že je třeba nepřátele kameny a praky zahnat od obléhání měst a kastelů {Castell}.
+- typ: nadpis
+  uroven: 2
+  de: Das XVII. Capitel. / Von brauchung / vnd vbunge der Bleykugel.
+  cs: Sedmnáctá kapitola. O užívání olověných koulí a o cvičení s nimi
+- typ: odstavec
+  de: |-
+    DJe Bleykugel zůwerffen / des söllen sich die Junngen ritter offt gebrauchen / welche vor zeitten Marciobarbuli seind genannt worden / Dann in Jllyrico / das ist Schlauenland / seynd zwů Legion die sechßtausent man heten gewesen / die auß diser vrsache / das sie die geschosse kunstlich vnd krefftigklich gebraucht heten wurden sy auch Marciobarbuli geheissen / vnd haben durch solichen geschoß / lange zeyt / fast gestrenge in allen kriegen / biß auf die zeit das Dioclecianus / vnd Maximianus zum reych komen synd / vmb jre zucht
+  cs: |-
+    Vrhání olověných koulí,[^9] které se kdysi nazývaly marciobarbuli, mají mladí vojáci často provozovat. Neboť v Illyricu, to jest ve Slovanské zemi,[^10] byly dvě legie {Legion}, které měly šest tisíc mužů a které se pro to, že těmito střelami vrhaly umně a silně, také nazývaly Marciobarbuli. Tímto vrháním byly dlouho velmi zdatné ve všech válkách, až do doby, kdy se ujali vlády Diocletianus a Maximianus;[^11] pro svou kázeň
+poznamky:
+- n: 1
+  text: |-
+    ponderis (lat. pondus) – váhy; lat. I, 14 „hastilia quoque ponderis gravioris quam vera futura sunt iacula“ – oštěpy těžší, než budou skutečné vrhací zbraně.
+- n: 2
+  text: |-
+    Doctor armorum (lat.) – učitel zbraní, cvičitel.
+- n: 3
+  text: |-
+    Kuše přidal německý překladatel; latina (I, 15) mluví jen o dřevěných lucích a cvičných šípech („arcubus ligneis sagittisque lusoriis“).
+- n: 4
+  text: |-
+    Lat. „Claudius“, snad císař Claudius II. Gothicus (vláda 268–270), který porazil Góty; Vegetius ho uvádí bez bližšího určení.
+- n: 5
+  text: |-
+    Publius Cornelius Scipio Aemilianus Africanus (mladší) dobyl roku 133 př. n. l. Numantii ve Španělsku; předtím Numantinci několikrát porazili římská vojska.
+- n: 6
+  text: |-
+    Lat. „in omnibus centuriis“ – ve všech centuriích (setninách). Německé znění mluví o kohortách „po stu mužích“, tedy o centuriích.
+- n: 7
+  text: |-
+    Baleáry, ostrovy ve Středozemním moři; baleárští prakovníci byli ve starověku proslulí.
+- n: 8
+  text: |-
+    Fustibalus (lat.) – prak upevněný na holi, tzv. holový prak.
+- n: 9
+  text: |-
+    Bleykugel – latinsky plumbatae (mattiobarbuli), vrhací šipky zatížené olověným závažím; německý překlad je chápe jako olověné koule.
+- n: 10
+  text: |-
+    Illyricum, římská provincie na východním pobřeží Jadranu; překladatel ji ztotožňuje se „Schlauenland“ (Slovanskem, tj. zhruba Slavonií a Dalmácií).
+- n: 11
+  text: |-
+    Diocletianus (vláda 284–305) a Maximianus (286–305), spoluvládci; za odměnu za statečnost dali těmto legiím čestná jména Ioviani a Herculiani (viz další stranu).
