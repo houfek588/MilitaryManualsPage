@@ -1,0 +1,45 @@
+id: '051'
+list: '51'
+strana: recto
+sken: 58
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    death for the same: for one such a recreant maie be the ouerthrowing of a great multitude.
+  cs: |-
+    za to smrt, neboť jediný takový zbabělec může přivodit porážku velkého množství lidí.
+- typ: odstavec
+  de: |-
+    11 Item, it standeth with the lawe of armes that each common souldier shall bee sworne that they will not haue amongest themselues anie priuate counsels, assemblies or conuenticles, vppon paine of the losse of their liues.
+  cs: |-
+    11. Dále je v souladu s válečným právem, aby každý prostý voják přísahal, že mezi sebou nebudou pod trestem ztráty života konat žádné soukromé porady, shromáždění ani tajné schůzky.
+- typ: odstavec
+  de: |-
+    12 Item, there shall no souldier neither in time of marching, nor during the time of their incamping holde or keepe anie whispering or talke, or secretlie conueie anie letters vnto their aduersaries, without license from the chiefe Captaine vppon paine of the losse of his life.
+  cs: |-
+    12. Dále nesmí žádný voják ani na pochodu, ani v době táboření {incamping} s protivníky šeptat či rozmlouvat nebo jim tajně posílat dopisy bez dovolení nejvyššího velitele, a to pod trestem ztráty života.
+- typ: odstavec
+  de: |-
+    13 Item, if there be anie one or a more number that shall goe about anie treason or anie other conspiracie to be committed against the campe or garrison, such a trattour or conspiratour shall be accused vnto the Knight marshall, and he that bewraieth and accuseth such an offendour shall haue for his reward a moneths wages or more: as the fact is hainous, so the rewarde is to be encreased vnto the partie that reuealeth the same, and the offender to receiue the reward of a false traitour.
+  cs: |-
+    13. Dále, chystá-li někdo sám nebo ve větším počtu zradu či jiné spiknutí proti ležení {campe} nebo posádce {garrison}, má být takový zrádce[^1] nebo spiklenec obžalován u rytířského maršálka {Knight marshall}.[^2] Kdo takového provinilce odhalí a obžaluje, dostane za odměnu měsíční žold nebo víc: čím ohavnější je čin, tím větší má být odměna tomu, kdo jej vyjeví. Provinilec pak má dostat, co náleží proradnému zrádci.
+- typ: odstavec
+  de: |-
+    14 Item, that no souldier shal be suffered to be of a ruffinlike behauiour, either to prouoke or to giue anie blow or thrust, or otherwise wilfullie strike with his daggar, to iniurie anie his fellowe souldiers with anie weapon, wherby mutines manie times ensueth, vpon paine of the losse of his life.
+  cs: |-
+    14. Dále se nesmí trpět, aby si některý voják počínal jako rváč, aby jiné popouzel, zasadil ránu či bodnutí nebo jinak svévolně udeřil dýkou a jakoukoli zbraní zranil některého ze svých spolubojovníků, z čehož mnohdy vznikají vzpoury, a to pod trestem ztráty života.
+- typ: odstavec
+  de: |-
+    15 Item, if anie one beareth hatred or malice, or anie euill will for anie occasion done vnto him, & so striketh him, he looseth his hand, if otherwise he seeketh reuenge, then by lawe he looseth his life.
+  cs: |-
+    15. Dále, chová-li někdo [k druhému] nenávist, zášť nebo zlou vůli pro něco, co mu [onen] způsobil, a proto ho udeří, přijde o ruku. Hledá-li pomstu jinak, přijde podle zákona o život.
+poznamky:
+- n: 1
+  text: |-
+    V tisku „trattour“, tisková chyba místo „traitour“.
+- n: 2
+  text: |-
+    „Knight marshall“ byl v Anglii soudní úředník královského dvora; tady patrně nejvyšší soudce vojska. Jeho vztah k profousovi a k polnímu maršálkovi Styward na tomto místě nevysvětluje.

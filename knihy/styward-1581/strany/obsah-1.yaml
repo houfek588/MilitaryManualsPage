@@ -1,0 +1,120 @@
+id: obsah-1
+list: obsah [1]
+strana: recto
+sken: 206
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: A Table declaring the Contents of the first booke.
+  cs: Přehled obsahu první knihy
+- typ: odstavec
+  de: Of the electing of the Generall Fol.1.
+  cs: O volbě generála {Generall}. [[001|str. 1]][^1]
+- typ: odstavec
+  de: Of the Generalls office. 2.
+  cs: O úřadě generála. [[002|str. 2]]
+- typ: odstavec
+  de: Of the office of a Generall. eod.
+  cs: O povinnostech generála. Tamtéž ([[002|str. 2]])[^2]
+- typ: odstavec
+  de: The office of the Maister of the Campe. 6.
+  cs: Úřad polního maršálka {Maister of the Campe}. [[006|str. 6]]
+- typ: odstavec
+  de: Of the treasurers office. 10.
+  cs: O úřadě pokladníka {treasurers}. [[010|str. 10]]
+- typ: odstavec
+  de: Of the Maister of the ordinaunce. 11.
+  cs: O zbrojmistrovi {Maister of the ordinaunce}. [[011|str. 11]]
+- typ: odstavec
+  de: The office of the Liuetenant or Generall of horsmen. 14
+  cs: |-
+    Úřad poručíka {Liuetenant} čili generála jízdy {horsmen}. [[014|str. 14]]
+- typ: odstavec
+  de: The office of a Coronell. 17.
+  cs: Úřad plukovníka {Coronell}. [[017|str. 17]]
+- typ: odstavec
+  de: Of the office of the great Sergeant or Sergeant maior. 19
+  cs: |-
+    O úřadě velkého čili nejvyššího šikovatele {great Sergeant or Sergeant maior}. [[019|str. 19]]
+- typ: odstavec
+  de: Of the electing and office of the foure Corporalls of the field. 29.
+  cs: |-
+    O volbě a úřadu čtyř polních kaprálů {Corporalls of the field}. [[029|str. 29]]
+- typ: odstavec
+  de: Of the warlike counsell and their othes. 30.
+  cs: O válečné radě a jejích přísahách {othes}. [[030|str. 30]]
+- typ: odstavec
+  de: |-
+    Of the othes that euerie officer ought to take, of what office so euer he be: and first of the Pretor. 31.
+  cs: |-
+    O přísahách, které má složit každý důstojník, ať zastává jakýkoli úřad; a nejprve o prétorovi {Pretor}. [[031|str. 31]]
+- typ: odstavec
+  de: Of the prouost Martiall. eod.
+  cs: O profousovi {prouost Martiall}. Tamtéž ([[031|str. 31]])
+- typ: odstavec
+  de: Of the Maister of the watch. 32.
+  cs: O mistru hlídky {Maister of the watch}. [[032|str. 32]]
+- typ: odstavec
+  de: Of the chiefe purueier of the victuals. eod.
+  cs: |-
+    O hlavním proviantmistrovi {chiefe purueier of the victuals}. Tamtéž ([[032|str. 32]])
+- typ: odstavec
+  de: Of the fire Maister. 33.
+  cs: O požárním mistrovi {fire Maister}. [[033|str. 33]]
+- typ: odstavec
+  de: Of the Clarke or Notarie of the court. 34.
+  cs: |-
+    O soudním písaři neboli notáři {Clarke or Notarie of the court}. [[034|str. 34]]
+- typ: odstavec
+  de: Of the common criar of the court. eod.
+  cs: |-
+    O soudním vyvolávači {common criar of the court}. Tamtéž ([[034|str. 34]])
+- typ: odstavec
+  de: Certeine necessarie pointes concerning the Captaines charge. eod.
+  cs: |-
+    Některé potřebné body o povinnostech kapitána {Captaines}. Tamtéž ([[034|str. 34]])
+- typ: odstavec
+  de: The Captaines charge. 36.
+  cs: Povinnosti kapitána. [[036|str. 36]]
+- typ: odstavec
+  de: Certeine pointes to the Lieuetenants charge. 37.
+  cs: Některé body o povinnostech poručíka. [[037|str. 37]][^3]
+- typ: odstavec
+  de: The Ensigne-bearers charge. 37.
+  cs: Povinnosti praporečníka {Ensigne-bearers}. [[037|str. 37]]
+- typ: odstavec
+  de: Of the Sergeant of the bands charge. 38.
+  cs: |-
+    O povinnostech šikovatele setniny {Sergeant of the bands}. [[038|str. 38]]
+- typ: odstavec
+  de: The Corporalls charge. eod.
+  cs: Povinnosti kaprála {Corporalls}. Tamtéž ([[038|str. 38]])
+- typ: odstavec
+  de: The Disners charge. 39.
+  cs: Povinnosti desátníka {Disners}. [[039|str. 39]]
+- typ: odstavec
+  de: The Drummes and Fifts charge. eod.
+  cs: |-
+    Povinnosti bubeníků {Drummes} a pištců {Fifts}. Tamtéž ([[039|str. 39]])
+- typ: odstavec
+  de: The Surgeons charge. 40.
+  cs: Povinnosti ranhojiče {Surgeons}. [[040|str. 40]]
+- typ: odstavec
+  de: The office of the Clarke of a band. eod.
+  cs: Úřad písaře setniny {Clarke of a band}. Tamtéž ([[040|str. 40]])
+- typ: odstavec
+  de: The Ministers charge. 41.
+  cs: Povinnosti kaplana {Ministers}. [[041|str. 41]]
+- typ: odstavec
+  de: The signification of the letters as men bearing weapons. 43.
+  cs: Význam písmen jakožto mužů nesoucích zbraně. [[043|str. 43]]
+poznamky:
+- n: 1
+  text: Tisk píše „Fol. 1“ (list 1), čísla však ve skutečnosti udávají strany.
+- n: 2
+  text: „Eod.“ je zkratka latinského eodem (tamtéž, na téže straně).
+- n: 3
+  text: |-
+    Číslo je chybné. Oddíl začíná už na [[036|str. 36]], hned po povinnostech kapitána, a na [[037|str. 37]] pokračuje.

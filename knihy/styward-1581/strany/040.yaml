@@ -1,0 +1,41 @@
+id: '040'
+list: '40'
+strana: verso
+sken: 47
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: The Surgeons charge.
+  cs: Povinnosti ranhojiče {Surgeons}
+- typ: odstavec
+  de: |-
+    Needfull it is that euerie companie haue one Surgeon, a man honest, sober and of good counsaile, skilfull in that science, able to heale and cure all kinds of sores, wounds and griefes, to take a pellet out of the flesh and bone and to slake the fire of the same, and that he haue all his tooles and instruments with other necessarie stuffe, as oiles, balmes, salues, stepres, roulers, boulsters, splenters and all other things to the science belonging, which also ought to haue courage for his patient and allowed stuffe. He shall readelie emploie his industrie vpon the sore and wounded, not intermedling with others to his owne charge noisome, such be placed with the Ensigne, and lodged neere to the Captaine and weare their baldrickes in time of fight, which by lawe of the field is their charter.
+  cs: |-
+    Je třeba, aby každá setnina {companie} měla jednoho ranhojiče, muže poctivého, střízlivého a dobré rady, zběhlého v tom umění, který dokáže hojit a léčit všechny druhy vředů, ran a neduhů, vyjmout kulku z masa i z kosti a uhasit její oheň.[^1] Má mít všechny své nástroje a náčiní i jiné potřebné věci, jako oleje, balzámy, masti, obklady,[^2] obinadla, vycpávky, dlahy a vše ostatní, co k tomu umění patří. Má mít také odvoz[^3] pro svého pacienta a povolenou výbavu. Má ochotně vynakládat svou píli na nemocné a raněné a nezaplétat se do jiných věcí, které by byly na škodu jeho vlastnímu úřadu. Ranhojiči mají místo u praporu {Ensigne}, jsou ubytováni blízko kapitána {Captaine} a v době boje nosí své šerpy, které jsou podle polního práva {lawe of the field} jejich ochranným listem.[^4]
+- typ: nadpis
+  uroven: 2
+  de: The office of the Clarke of a Band.
+  cs: Úřad písaře setniny {Clarke of a Band}
+- typ: odstavec
+  de: |-
+    A Clarke of a band would be a man chosen of a discreete behauiour, such a one as hath the vse of his pen and skilfull in Arithmeticke, who must haue a booke in the which he must write all the names of the souldiers apperteining to the band deuiding euerie weapon by themselues that they maie be the readier to be mustred as otherwise to be placed. In order of march againe the Clarke at watch & ward, must be attentiue with his booke to call euerie mannes name to see who is absent, and that cerificate thereof be made vnto the Captaine, who must without sicknesse or some speciall license of the head officers see him or them
+  cs: |-
+    Za písaře setniny má být vybrán muž rozvážného chování, který umí zacházet s perem a je zběhlý v aritmetice. Musí mít knihu, do níž zapíše jména všech vojáků patřících k setnině, a to každou zbraň zvlášť, aby je bylo možné pohotověji prohlížet nebo i jinak řadit v pochodovém pořádku.[^5] Při stráži a hlídce musí písař zase se svou knihou pozorně volat každého muže jménem, aby viděl, kdo chybí. Osvědčení o tom se má předat kapitánovi, který musí dohlédnout, aby ten či ti, kdo nejsou nemocní ani nemají zvláštní dovolení vyšších důstojníků, byli
+poznamky:
+- n: 1
+  text: |-
+    Podle tehdejší představy střelná rána pálila a byla otrávená prachem; „oheň kulky“ je zánět a horkost v ráně.
+- n: 2
+  text: |-
+    „Stepres“ v obou vydáních; slovo se nepodařilo doložit. Podle sousedství mastí a obinadel snad zkomolené *stupes*, obklady z koudele nebo látky namočené v léku.
+- n: 3
+  text: |-
+    Obě vydání mají *courage for his patient and allowed stuffe*, doslova „odvahu pro svého pacienta a povolenou výbavu“. To nedává dobrý smysl; patrně jde o chybu místo *carriage* (odvoz, povoz) a překlad se řídí tímto čtením.
+- n: 4
+  text: |-
+    „Baldrick“ je pás nebo šerpa přes rameno. Zřejmě označovala ranhojiče, aby ho v boji poznali a ušetřili; „charter“ je tu výsada, která jej chrání.
+- n: 5
+  text: |-
+    Tisk (obě vydání) klade tečku už před slova „In order of march“; podle smyslu patří k předchozí větě a nová začíná slovem „againe“.

@@ -1,0 +1,46 @@
+id: '045'
+list: '45'
+strana: recto
+sken: 52
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    also the long taces and the burganet, with swoord and daggar, their pikes of the vsuall length (for the strength of the battaile doth consist in the same) bearing the pikes on their shoulders, setting their thombs vnder the same, whereby it is ruled. They must oftentimes practise to traile, push, ward, couch, crosse, &c. as for the necessitie of the skirmish or battaile apperteineth.
+  cs: |-
+    také s dlouhými šosy {taces} a přilbou {burganet}, k tomu meč a dýku. Jejich píky {pikes} mají mít obvyklou délku (neboť v tom spočívá síla šiku {battaile}). Píky nosí na ramenou a palce kladou pod ně, čímž je ovládají. Často musí cvičit, jak píku vléci,[^1] bodat s ní, krýt se, sklonit ji, zkřížit ji atd., jak to vyžaduje potřeba šarvátky {skirmish} nebo bitvy.
+- typ: nadpis
+  uroven: 3
+  de: Billes.
+  cs: Sudličníci {Billes}
+- typ: odstavec
+  de: |-
+    These be gards vnto Captaines and Ensignes, which be most times chosen gentlemen of experience, who as occasion serueth, giue order to the numbers in araie, & approching the enimie to the assalt certeine of them, be oft appointed to aduaunce and maintaine the same: whose discret leading and valiant courage doth much comfort the rest to followe the same. These be armed with Corslettes and be placed in the heart of the battaile, vsuallie called the slaughter of the field, or execution of the same, who commonlie doe not fight but in verie great extremitie.
+  cs: |-
+    Jsou strážci kapitánů {Captaines} a praporů {Ensignes}. Většinou to bývají vybraní zkušení šlechtici, kteří podle potřeby dávají rozkazy mužstvu v pořadí {araie}. Když se přibližuje k nepříteli k útoku, bývají někteří z nich často určeni, aby jej vedli a podporovali; jejich rozvážné vedení a udatná odvaha velmi povzbuzují ostatní, aby je následovali. Jsou vyzbrojeni půlzbrojemi {Corslettes} a stojí v srdci šiku. Obvykle se jim říká „záhuba bojiště“ čili „pobíjení v poli“[^2] a zpravidla nebojují, leda ve velmi velké nouzi.
+- typ: odstavec
+  de: |-
+    Thus bee the Souldiers, with the great foure weapons armed and furnished to seruice conuenient to be trained and exercised, as heereafter followeth.
+  cs: |-
+    Tak jsou vojáci vyzbrojeni a vystrojeni čtyřmi hlavními zbraněmi[^3] a jsou schopni služby, aby mohli být cvičeni a procvičováni, jak následuje dále.
+- typ: nadpis
+  uroven: 2
+  de: Of mustering and training.
+  cs: O přehlídkách a výcviku
+- typ: odstavec
+  de: |-
+    Captaines hauing their bandes furnished with officers, souldiers, armour, weapons, & munitions, as aforesaid in times conuenient, resort wholie together to some ground necessarie to muster, march, and traine, exercise, and instruct such as are not perfect in the feates of warre, which be ordered
+  cs: |-
+    Když mají kapitáni své setniny {bandes} vybaveny důstojníky, vojáky, zbrojí, zbraněmi a municí, jak bylo řečeno, scházejí se s nimi ve vhodnou dobu všichni společně na nějakém místě potřebném k tomu, aby konali přehlídku, pochodovali a cvičili, procvičovali a poučovali ty, kdo nejsou dokonalí ve válečném umění. Přitom jsou řízeni
+poznamky:
+- n: 1
+  text: |-
+    „Traile“ – vléci píku: držet ji u hrotu a táhnout patou po zemi.
+- n: 2
+  text: |-
+    „The slaughter of the field, or execution of the same“ – ustálené anglické označení sudličníků a halapartníků (zná je i Barret 1598, s. 47). Větu lze vztáhnout i na místo uprostřed šiku, kde stojí; Barret však tak nazývá přímo jejich zbraně.
+- n: 3
+  text: |-
+    To jest střelnými zbraněmi (kalivr, currier), luky, píkami a sudlicemi.

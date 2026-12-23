@@ -1,0 +1,35 @@
+id: '015'
+list: '15'
+strana: recto
+sken: 22
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    must dispose euerie sort of weapons in seuerall troupes by themselues, who must appoint them in seruice, as he shall be directed by the Generall, or Lord high marshall. He is to appoint what bands shal watch & what vancorriers, prouiding that they which watch the night, may rest the daie, and others to supplie their places, that conuenient rest maie be had, whereby man and horse maie the better continue in seruice. Also at the sound of the trumpet in the morning he shall with all the troupes of horsemen repaire to the Generalls Tent, to knowe his pleasure, and then immediatelie to sette forth the Generalls standerd, causing all the troupes with their guydions to place themselues in rankes after the Generall, that he maie at euerie sodaine, drawe foorth such numbers that shall be required by the Marshall or Generall. He ought to giue warning to such horsmen as shall watch the night ensuing, that they maie be the better able to doe such seruice as they shall be enioined to doe.
+  cs: |-
+    Musí rozdělit každý druh zbraní do zvláštních oddílů {troupes} a nasazovat je do služby podle toho, jak mu nařídí generál {Generall} nebo nejvyšší maršálek {Lord high marshall}. Má určit, které setniny {bands} budou držet hlídku a které budou předjezdci {vancorriers}, a postarat se, aby ti, kdo hlídkují v noci, mohli ve dne odpočívat a jiní zaujali jejich místa. Tak se dosáhne přiměřeného odpočinku a muži i koně lépe vydrží ve službě. Také se má ráno na zvuk trubky odebrat se všemi oddíly jízdy {horsemen} ke stanu generála, aby se dozvěděl, co si přeje, a potom ihned vztyčit generálovu standartu. Všechny oddíly s jejich guidony[^1] se mají na jeho pokyn seřadit do řad {rankes} za generálem, aby mohl při každé náhlé příležitosti vyslat takový počet, jaký bude maršálek nebo generál požadovat. Jezdce, kteří budou hlídkovat následující noc, má předem uvědomit, aby byli lépe schopni vykonat službu, která jim bude uložena.
+- typ: odstavec
+  de: |-
+    When the Lord Marshall pretendeth to incampe, the Lieuetenant is to appoint a conuenient band to attend vpon his person, and to appoint a companie to take their rest, which shall feede their horses, till such time as he shall deliuer them to the scowte Master at night, who shall inioine them what to doe all the night after, and shall also deliuer them their watch word.
+  cs: |-
+    Když se nejvyšší maršálek hodlá utábořit, má poručík {Lieuetenant} určit přiměřenou setninu k jeho osobní službě a [další] setninu, která si odpočine a nakrmí koně, dokud ji v noci nepředá veliteli zvědů {scowte Master}. Ten jim nařídí, co mají po celou následující noc dělat, a sdělí jim také heslo {watch word}.
+- typ: odstavec
+  de: |-
+    And at such time as they enter into the campe, the Lieuetenant shall cause the horsemen to keepe the field, till all the footmen be encamped, causing first one band to enter, and the rest to keepe the field, and so orderlie to followe, placing themselues as the last Bandes maie bee as well lodged, as the first.
+  cs: |-
+    A když vcházejí do ležení {campe}, má poručík nařídit, aby jízda zůstala v poli, dokud se neutáboří všechna pěchota {footmen}. Nejdřív nechá vejít jednu setninu, zatímco ostatní zůstanou v poli, a ty potom po pořádku následují a rozmisťují se tak, aby poslední setniny byly ubytovány stejně dobře jako první.
+- typ: odstavec
+  de: |-
+    He must giue order that the coriers come not out of the field, till the trumpet sound to the watch, and sentinell come from the campe to take their places in the field.
+  cs: |-
+    Musí nařídit, aby předjezdci[^2] neodcházeli z pole, dokud trubka nezatroubí ke stráži a dokud z ležení nepřijde hlídka {sentinell}, aby zaujala jejich místa v poli.
+poznamky:
+- n: 1
+  text: |-
+    Guidon – malá jezdecká korouhev a zároveň oddíl, který pod ní slouží.
+- n: 2
+  text: |-
+    V tisku „coriers“, druhé vydání má „coziers“. Míní se patrně táž předsunutá jízda, která se výše jmenuje „vancorriers“, ne střelci s currierem.

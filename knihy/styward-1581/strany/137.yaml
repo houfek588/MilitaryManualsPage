@@ -1,0 +1,34 @@
+id: '137'
+list: '137'
+strana: recto
+sken: 162
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    battaile maie ioyne with the first, and the third with the second, and so to strengthen your battailes at pleasure, as otherwise two or three of thy battailes to giue the charge to one of his battailes, and if it should so hapen that thy first and second battailes should bee ouerthrowne, thy battaile plast in this order thou maist retire thy selfe and leaue of the field, mawger the head of thy enimie, who in prosecuting thee, disorder themselues, as manie times happens, maie be easilie conquered, vsing thy battailes in this order, I holde to be of greatest and most auailable.
+  cs: |-
+    šik {battaile} se může spojit s prvním a třetí s druhým, a tak můžeš své šiky libovolně posilovat, anebo mohou dva či tři tvé šiky zaútočit na jeden jeho. A kdyby se stalo, že by byl tvůj první a druhý šik poražen, můžeš se s vojskem takto postaveným stáhnout a opustit pole navzdory nepříteli. Ten, když tě pronásleduje, často ztratí pořádek a dá se pak snadno přemoci. Pokládám za nejlepší a nejúčinnější užívat šiků v tomto uspořádání.[^1]
+- typ: nadpis
+  uroven: 2
+  de: Of the office of a Generall, when the battaile is a fighting.
+  cs: O úřadu generála {Generall}, když se bitva bojuje
+- typ: odstavec
+  de: |-
+    Thy battaile set in order, the horse and shot beeing encountred, it is requisite that the Generall vseth some speach vnto the whole armie, without the which many times a whole armie ruinateth, for that his speaking taketh awaie feare, incourageth the mindes, increaseth the obstinants to fight, discouereth the deceipts, promiseth rewardes, sheweth the perills, and how to auoide them, reprehending, praieng, threatening, filling with hope, praise, shame, dooing those things by the which the humaine passions are extinct: vnto the Generall it apperteineth rather with wisdome circumspectly to forsee them boldlie to fight, because that his fighting cannot so much benefit the common weale, although he should shew force inuincible, as the loosing of his life should endamage the same, neither that in distresse to refraine from fight, by the which the souldiers maie doe some exploite, but the best is, with prudence to foresee things, and deliberating in times conuenient to counsell the common weale: principallie to the General, and to no other is requisite,
+  cs: |-
+    Když je tvůj šik uspořádán a jízda {horse} a střelci {shot} se už střetli, je třeba, aby generál promluvil k celému vojsku {armie}. Bez toho mnohdy celé vojsko přijde vniveč. Jeho řeč totiž zahání strach, dodává mysli odvahy, posiluje odhodlání k boji,[^2] odhaluje úklady, slibuje odměny, ukazuje nebezpečí i to, jak se jim vyhnout; kárá, prosí, hrozí, naplňuje nadějí, chválí, zahanbuje a dělá všechno to, čím lidské vášně hasnou.[^3] Generálovi přísluší spíše moudře a obezřetně předvídat než odvážně bojovat.[^4] Jeho vlastní boj totiž nemůže obci prospět tolik, i kdyby prokázal nepřemožitelnou sílu, jako by jí uškodila ztráta jeho života. Ani se však v tísni nemá vyhýbat boji, kterým mohou vojáci vykonat nějaký čin. Nejlepší však je prozíravě předvídat věci, ve vhodný čas je rozvážit a radit obci; to se žádá především od generála a od nikoho jiného.
+poznamky:
+- n: 1
+  text: |-
+    Věta je v předloze nedokončená („to be of greatest and most auailable“); patrně vypadlo slovo jako „effect“ (účinek).
+- n: 2
+  text: |-
+    „Increaseth the obstinants to fight“. Celý výčet účinků řeči je překladem Machiavelliho (Umění války, 1521, list 70v), kde stojí „crescie l'ostinatione“, posiluje zarputilost.
+- n: 3
+  text: U Machiavelliho „hasnou nebo se rozněcují“; druhá část tu v obou vydáních chybí.
+- n: 4
+  text: |-
+    Marginálie: *How the fighting of the Generall cannot benefit so much a common weale, as his wise counsell.* – Jak boj generálův nemůže obci prospět tolik jako jeho moudrá rada. „To forsee them boldlie to fight“ je patrně tisková chyba, v textu má stát „then“ (než). Úvaha i následující přirovnání ke kapitánu lodi pocházejí patrně z řecké příručky Onasandrovy O vojevůdci (1. stol. n. l.).

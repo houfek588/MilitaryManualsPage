@@ -1,0 +1,56 @@
+id: 082
+list: '82'
+strana: verso
+sken: 92
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Certeine points to exercise and traine three hundred men vnto seruice conuenient.
+  cs: |-
+    Některé body, jak procvičit a vycvičit tři sta mužů k příhodné službě
+- typ: odstavec
+  de: |-
+    A Captaine hauing charge of 300. men that be expert in seruice, may oft times victoriously accomplish exploits & points of seruice to them committed, which great numbers vnperfect maie not attaine vnto. The better to instruct the same, heere follow certeine orders & strengths in araie, which practised in time conuenient, maie bring perfection of seruice at neede.
+  cs: |-
+    Kapitán {Captaine}, který velí 300 mužům zkušeným ve službě, může často vítězně provést podniky a úkoly služby jim svěřené, jakých velké počty necvičených nemohou dosáhnout. K jejich lepšímu poučení zde následují některá pořadí a silné šiky. Nacvičí-li se ve vhodný čas, mohou v potřebě přivést službu k dokonalosti.
+- typ: odstavec
+  de: |-
+    The first. Sometime placing such numbers by 5. in ranke, maie be brought to diuerse pointes of seruice conuenient. 60 ranks conteine .300. men. fiue in ranke.
+  cs: |-
+    První.[^1] Postaví-li se takový počet někdy po 5 v řadě {ranke}, lze ho použít k rozličným vhodným úkolům služby. 60 řad obsahuje 300 mužů, po pěti v řadě.
+- typ: odstavec
+  de: |-
+    The second. To bring this number into a quadrant proportion, you must diuide your long weapons into three parts, placing foure in ranke, your bils and ensigne in the midst, & ioyned close together fal out to be .12. quadrant euerie way, your shot placed in the wings readie to skirmish, in the bodie of your battell are sixe score pikes, thirtie bills & in the wings, seuen score and ten shot, in the rerewarde thirtie shot. thus is this number at the sodeine brought to strength against the enimie.
+  cs: |-
+    Druhý. Chceš-li tento počet uvést do čtvercového tvaru {quadrant proportion}, musíš dlouhé zbraně rozdělit na tři části po čtyřech v řadě, sudlice {bils} a prapor {ensigne} doprostřed. Těsně spojeny dají čtverec o 12 [mužích] na každou stranu. Střelci {shot} stojí na křídlech {wings}, připraveni k šarvátce {skirmish}. V tělese tvého šiku {battell} je šestkrát dvacet pik {pikes} a třicet sudlic, na křídlech sedmkrát dvacet a deset střelců, v zadním voji {rerewarde} třicet střelců.[^2] Tak se tento počet rázem uvede v sílu proti nepříteli.
+- typ: odstavec
+  de: |-
+    The third. Sometime augment your ranks from 5. to 7. so 44 ranks conteine 308. men, which are to be ioyned vnto other numbers, and to be brought to force.
+  cs: |-
+    Třetí. Někdy rozšiř řady z 5 na 7 [mužů]; 44 řad pak obsahuje 308 mužů,[^3] které lze připojit k jiným počtům a uvést v sílu.
+- typ: odstavec
+  de: |-
+    The iiii. Sometime from 7. to .9. in ranke the long weapons of the same contein 18. ranks, your shotte placed in the voward and rereward as the ground maie serue, is a herse or broade square.
+  cs: |-
+    Čtvrtý. Někdy [je rozšiř] ze 7 na 9 v řadě. Dlouhé zbraně pak mají 18 řad a střelci stojí v předvoji {voward} a v zadním voji, jak to dovolí terén; to je široký šik {herse} neboli široký čtverec {broade square}.
+- typ: odstavec
+  de: |-
+    By these exercises of augmenting ranks as do appeare, souldiers maie be brought to perfection of order in aray, and by the same be brought in quadrant or herse battels, according as numbers and ground will serue.
+  cs: |-
+    Těmito cvičeními v rozšiřování řad, jak jsou zde předvedena, lze vojáky přivést k dokonalému pořádku v pochodovém šiku {aray} a z něho je uvést do čtvercových nebo širokých šiků, jak dovolí počet a terén.[^4]
+poznamky:
+- n: 1
+  text: |-
+    První až čtvrtý šik tří set mužů zobrazuje [[tab-01|skládaná tabule 1]], která je v použitém exempláři vlepena mezi strany 80 a 81; pátý a šestý jsou na [[084|str. 84]].
+- n: 2
+  text: |-
+    Na 300 mužů připadá 120 pik, 30 sudlic a 150 střelců (tabulka na [[043|str. 43]]). Sto padesát je tedy počet všech střelců a třicet v zadním voji je třeba počítat mezi ně; na křídlech jich pak zbude 120, jak to ukazuje i [[tab-01|skládaná tabule]]. Doslovný součet textu by dal 330 mužů.
+- n: 3
+  text: |-
+    Tak v exempláři, jehož snímky edice zobrazuje (44 × 7 = 308). Jiný exemplář prvního vydání a po něm druhé vydání z roku 1582 mají chybně „100. men“; číslo bylo opraveno během tisku.
+- n: 4
+  text: |-
+    I tato věta byla během tisku upravena. Jiný exemplář prvního vydání a druhé vydání mají „and by the same be brought to perfection in quadrant or hearse“ (a jimi je přivést k dokonalosti ve čtverci nebo v širokém šiku).

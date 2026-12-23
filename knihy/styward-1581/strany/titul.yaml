@@ -1,0 +1,35 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 0
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    THE PATHWAIE TO MARTIall Discipline, deuided into two Bookes, verie necessarie for young Souldiers, or for all such as loueth the profession of Armes: latelie set foorth by THOMAS STYWARD Gentleman.
+  cs: |-
+    Cesta k vojenské kázni, rozdělená do dvou knih, velmi potřebná pro mladé vojáky i pro všechny, kdo milují vojenské povolání, nedávno vydaná Thomasem Stywardem, gentlemanem
+- typ: odstavec
+  de: |-
+    THE FIRST BOOKE Entreateth of the Offices from the highest to the lowest, with the lawes of the Field, arming, mustering and training of Souldiers, with the imbattailing of such numbers, to the greatest force of the like Regiments.
+  cs: |-
+    První kniha pojednává o úřadech od nejvyššího po nejnižší, o zákonech pole, o výzbroji, přehlížení a cvičení vojáků a o šikování takových počtů k největší síle podobných pluků {Regiments}.
+- typ: odstavec
+  de: |-
+    THE SECOND BOOKE Entreateth of sundrie proportions and training of Caleeuers, and how to bring Bowes to a great perfection of seruice, with imbattailling of greater Regiments: also how to march with a Campe Royall: likewise how to encampe the same, with diuers Tables annexed for the present making of your battells, as otherwise to know how manie paces they require in their march & battels from 500. to 10000.
+  cs: |-
+    Druhá kniha pojednává o rozličných tvarech [šiku] a cvičení kalivrníků {Caleeuers}, o tom, jak přivést luky k veliké dokonalosti ve službě, a o šikování větších pluků; také jak táhnout s královským vojskem {Campe Royall} a jak se s ním položit táborem; s připojenými rozličnými tabulkami, podle nichž lze šiky {battells} ihned sestavit a také zjistit, kolik kroků potřebují na pochodu a v šiku od 500 do 10 000 [mužů].
+- typ: odstavec
+  de: |-
+    IMPRINTED AT LONDON BY T. East for Myles Jenyngs, dwelling in Paules Churchyard at the signe of the Bible. 1581.
+  cs: |-
+    Vytištěno v Londýně u T. Easta[^1] pro Mylese Jenyngse, bytem na hřbitově u sv. Pavla ve znamení Bible. 1581.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Thomas East (kolem 1540–1608), londýnský tiskař, známý hlavně tiskem not. Jiný exemplář téhož vydání má na titulním listu jen iniciály „T.E.“
+- n: 2
+  text: |-
+    Okolí katedrály sv. Pavla (Paul’s Churchyard) bylo střediskem londýnského knižního obchodu. Druhé vydání z roku 1582 má už na titulu tři knihy a slibuje navíc španělský válečný řád, nalezený v pevnosti v Irsku.

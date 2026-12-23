@@ -1,0 +1,41 @@
+id: 079
+list: '79'
+strana: recto
+sken: 86
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Orders of training two hundred men
+  cs: |-
+    Pořadí k cvičení dvou set mužů
+- typ: odstavec
+  de: |-
+    The fourth. Sometimes by commaundement of the Generall or head officers, you shall be commaunded to do some exploite by night, the which beeing lead by your guides through straites, wrong grounds, woods, &c. it is needfull that euerie pike man & bill man take holde of his lodsemans weapon, placing your shotte betwixt your pikes and your Ensigne in the midst, your pikes to march fiue in ranke, sixteene ranks is iust eightie pikes beside your bils, the ouerplus of your shotte to be placed in the rereward.
+  cs: |-
+    Čtvrtý. Někdy dostaneš od generála {Generall} nebo vyšších důstojníků rozkaz podniknout něco v noci. Vedou-li tě přitom průvodci soutěskami, neschůdným terénem, lesy apod., je třeba, aby se každý pikenýr {pike man} a sudličník {bill man} držel zbraně svého předáka {lodsemans}.[^1] Střelce {shotte} postav mezi pikenýry {pikes}, prapor {Ensigne} doprostřed. Pikenýři ať pochodují po pěti v řadě {ranke}; šestnáct řad je rovných osmdesát pikenýrů, nepočítaje sudličníky {bils}. Přebývající střelce postav do zadního voje {rereward}.
+- typ: odstavec
+  de: |-
+    The fift. Sometimes occasion serueth to march through long brome, corne, or ferne, so that souldiers must traile their pikes from the ground close together at the halfe pikes, in the voward the sharpe ends of the piks forward, & in the rereward the sharpe ends of the pikes to the ground, who maie ot the sodeine beeing assailed with horsmen, must presentlie aduance & couch their pikes euerie waie for defence of the horse, your Caliuers in the front and rereward, the archers in the flanks.
+  cs: |-
+    Pátý.[^2] Někdy se naskytne, že se pochoduje vysokým janovcem, obilím nebo kapradím, takže vojáci musejí píky vléci nad zemí, těsně u sebe a [drženy] v půli píky: v předvoji {voward} s hroty dopředu, v zadním voji s hroty k zemi.[^3] Mohou být znenadání napadeni jízdou {horsmen}, a tu musejí píky ihned zdvihnout a sklonit na všechny strany k obraně proti koním. Kalivrníky {Caliuers} [postav] do čela {front} a do zadního voje, lučištníky {archers} na boky {flanks}.
+- typ: odstavec
+  de: |-
+    The sixt. Also when you shall be called to the assalts of towne, fort, or anie such like, you must endure the great shot if it be not dismounted, wherefore your officers must cause them to march a good distance a sunder, and euerie man close to his lodseman, march with expedition, and manfullie emploie themselues vnto victorie, your Caliuers in the voward, your Archers next to your pikes.
+  cs: |-
+    Šestý. Také když tě povolají k útokům na město, pevnost nebo něco podobného, musíš snášet střelbu z děl, nejsou-li [děla] sražena z lafet. Proto musejí tvoji důstojníci zařídit, aby [vojáci] pochodovali ve velkých rozestupech, ale každý těsně za svým předákem, aby postupovali rychle a mužně se přičinili o vítězství. Kalivrníci [ať jsou] v předvoji, lučištníci hned vedle pik.[^4]
+poznamky:
+- n: 1
+  text: |-
+    Aby se muži ve tmě neztratili, drží se každý zbraně muže před sebou. Obrazec čtvrtého pořadí je na [[080|str. 80]].
+- n: 2
+  text: |-
+    Druhé vydání (1582) označení posledních dvou pořadí prohodilo: pochod porostem čísluje jako šesté a útok na město jako páté. Číslování prvního vydání potvrzují obrazce na [[080|str. 80]] a [[081|str. 81]]. V pátém pořadí má tisk „ot the sodeine“, zjevně chybně místo „of the sodeine“.
+- n: 3
+  text: |-
+    Slovosled originálu je neurčitý (traile their pikes from the ground close together at the halfe pikes). Smysl je patrně ten, že muži nesou píky nízko, uchopené v polovině délky, aby z porostu nevyčnívaly.
+- n: 4
+  text: |-
+    Obrazec šestého pořadí je na [[081|str. 81]].

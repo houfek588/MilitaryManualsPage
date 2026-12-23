@@ -1,0 +1,75 @@
+id: '152'
+list: '152'
+strana: verso
+sken: 181
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 'A TABLE TO KNOWE FROM .500. men vnto .10000. how manie paces they doe containe both in length and breadth in their march, from 5. to 11. in ranke, verie necessarie both for Chieftaines and Captaines.'
+  cs: 'Tabulka, z níž se pozná od 500 do 10 000 mužů, kolik kroků {paces} zaujímají na délku i na šířku na pochodu, při 5 až 11 mužích v řadě {ranke}; velmi potřebná velitelům i kapitánům {Captaines}[^1]'
+- typ: tabulka
+  de:
+  - ['[Men]', '[In breadth]', '[Paces in breadth]', '[Ouerplus]', '[In length]', '[Paces in length]']
+  - ['500.', '5. in breadth', '3. paces', '', '200. in length', '140. paces']
+  - ['1000.', '5. in breadth', '3. paces', '', '200. in length', '280. paces']
+  - ['2000.', '5. in breadth', '3. paces', '', '400. in length', '260. paces']
+  - ['3000.', '5. in breadth', '3. paces', '', '600. in length', '840. paces']
+  - ['4000.', '5. in breadth', '3. paces', '', '800. in length', '1120. pac.']
+  - ['5000.', '5. in breadth', '3. paces', '', '1000. in length', '1400. pac.']
+  - ['6000.', '5. in breadth', '3. paces', '', '1200. in length', '1680. pac.']
+  - ['7000.', '5. in breadth', '3. paces', '', '1400. in length', '1960. pac.']
+  - ['8000.', '5. in breadth', '3. paces', '', '1600. in length', '2240. pac.']
+  - ['9000.', '5. in breadth', '3. paces', '', '1800. in length', '2520. pac.']
+  - ['10000.', '5. in breadth', '3. paces', '', '2000. in length', '2800. pa.']
+  cs:
+  - ['[Mužů]', '[Na šířku]', '[Kroků na šířku]', '[Přebytek]', '[Na délku]', '[Kroků na délku]']
+  - ['500', '5 na šířku', '3 kroky', '–', '200 na délku[^2]', '140 kroků']
+  - ['1000', '5 na šířku', '3 kroky', '–', '200 na délku', '280 kroků']
+  - ['2000', '5 na šířku', '3 kroky', '–', '400 na délku', '260 kroků[^2]']
+  - ['3000', '5 na šířku', '3 kroky', '–', '600 na délku', '840 kroků']
+  - ['4000', '5 na šířku', '3 kroky', '–', '800 na délku', '1120 kroků']
+  - ['5000', '5 na šířku', '3 kroky', '–', '1000 na délku', '1400 kroků']
+  - ['6000', '5 na šířku', '3 kroky', '–', '1200 na délku', '1680 kroků']
+  - ['7000', '5 na šířku', '3 kroky', '–', '1400 na délku', '1960 kroků']
+  - ['8000', '5 na šířku', '3 kroky', '–', '1600 na délku', '2240 kroků']
+  - ['9000', '5 na šířku', '3 kroky', '–', '1800 na délku', '2520 kroků']
+  - ['10 000', '5 na šířku', '3 kroky', '–', '2000 na délku', '2800 kroků']
+- typ: tabulka
+  de:
+  - ['[Men]', '[In breadth]', '[Paces in breadth]', '[Ouerplus]', '[In length]', '[Paces in length]']
+  - ['500.', '7. in breadth', '4. paces a foote', '3. ouerplus', '71. in length', '99. pac. 2. foote']
+  - ['1000.', '7. in breadth', '4. paces a foote', '6. ouerplus', '142. in length', '198. pac. 4. foot']
+  - ['2000.', '7. in breadth', '4. paces a foote', '5. ouerplus', '285. in length', '399. pa. 2. foot']
+  - ['3000.', '7. in breadth', '4. paces a foote', '4. ouerplus', '428. in length', '599. pac. a foot']
+  - ['4000.', '7. in breadth', '4. paces a foote', '3. ouerplus', '571. in length', '799. pac. a foot']
+  - ['5000.', '7. in breadth', '4. paces a foote', '2. ouerplus', '719. in length', '999. pac. 3. foot']
+  - ['6000.', '7. in breadth', '4. paces a foote', '1. ouerplus', '857. in length', '1199. pa. 4. foot']
+  - ['7000.', '7. in breadth', '4. paces a foote', '', '1000. in length', '1400. paces']
+  - ['8000.', '7. in breadth', '4. paces a foote', '6. ouerplus', '1142. in length', '1598. pac. 4. foot']
+  - ['9000.', '7. in breadth', '4. paces a foote', '5. ouerplus', '1285. in length', '1799. paces']
+  - ['10000.', '7. in breadth', '4. paces a foote', '4. ouerplus', '1428. in length', '2999. pac. a foot']
+  cs:
+  - ['[Mužů]', '[Na šířku]', '[Kroků na šířku]', '[Přebytek]', '[Na délku]', '[Kroků na délku]']
+  - ['500', '7 na šířku', '4 kroky 1 stopa', '3', '71 na délku', '99 kroků 2 stopy']
+  - ['1000', '7 na šířku', '4 kroky 1 stopa', '6', '142 na délku', '198 kroků 4 stopy']
+  - ['2000', '7 na šířku', '4 kroky 1 stopa', '5', '285 na délku', '399 kroků 2 stopy[^3]']
+  - ['3000', '7 na šířku', '4 kroky 1 stopa', '4', '428 na délku', '599 kroků 1 stopa']
+  - ['4000', '7 na šířku', '4 kroky 1 stopa', '3', '571 na délku', '799 kroků 1 stopa[^3]']
+  - ['5000', '7 na šířku', '4 kroky 1 stopa', '2', '719 na délku[^3]', '999 kroků 3 stopy']
+  - ['6000', '7 na šířku', '4 kroky 1 stopa', '1', '857 na délku', '1199 kroků 4 stopy']
+  - ['7000', '7 na šířku', '4 kroky 1 stopa', '–', '1000 na délku', '1400 kroků']
+  - ['8000', '7 na šířku', '4 kroky 1 stopa', '6', '1142 na délku', '1598 kroků 4 stopy']
+  - ['9000', '7 na šířku', '4 kroky 1 stopa', '5', '1285 na délku', '1799 kroků']
+  - ['10 000', '7 na šířku', '4 kroky 1 stopa', '4', '1428 na délku', '2999 kroků 1 stopa[^3]']
+poznamky:
+- n: 1
+  text: |-
+    V tisku stojí vedle sebe dva sloupce údajů spojených svorkami, např. „500. – 7. in breadth containes 71. in length – 4. paces a foote, 3. ouerplus, 99. pac. 2. foote“; edice je rozepisuje do dvou tabulek. „Ouerplus“ (přebytek) jsou muži, kteří zbudou po rozdělení do plných řad. Z čísel vyplývá, že se na muže počítají 3 stopy na šířku a 7 stop na délku a že krok má 5 stop. Pokračování pro 9 a 11 mužů v řadě je na [[153|str. 153]].
+- n: 2
+  text: |-
+    Chyby předlohy, stejné v obou vydáních: u 500 mužů má být 100 na délku (údaj 140 kroků odpovídá stu řad), u 2000 mužů 560 kroků.
+- n: 3
+  text: |-
+    Chyby předlohy; podle výpočtu má být u 2000 mužů přesně 399 kroků, u 4000 mužů 799 kroků 2 stopy, u 5000 mužů 714 na délku a u 10 000 mužů 1999 kroků 1 stopa. Druhé vydání má u 2000 mužů 399 kroků 1 stopu, jinak se shoduje.

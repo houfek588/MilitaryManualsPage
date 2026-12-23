@@ -1,0 +1,65 @@
+id: styward-1581
+nazev: Cesta k vojenské kázni
+nazev_orig: The Pathwaie to Martiall Discipline
+podtitul: 'deuided into two Bookes, verie necessarie for young Souldiers, or for all such as loueth the profession of Armes'
+autor: Thomas Styward
+autor_razeni: 'Styward, Thomas'
+autor_zivot: 'anglický gentleman, činný kolem roku 1581; o jeho životě víme jen to, co o sobě říká ve věnování a předmluvě'
+vydani: 'Londýn, Thomas East pro Mylese Jenyngse, 1581 (první vydání)'
+rok: 1581
+katalog: 'STC (2nd ed.) 23413; Early English Books (mikrofilm)'
+rozsah: '[8], 167, [5] stran a 9 skládaných tabulí, 4°'
+jazyk: en          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ANGLICKÝ text a tvary
+jazyk_orig: raně novověká angličtina
+popis: >-
+  Jedna z prvních anglických příruček pěchotního výcviku. První kniha probírá úřady od generála po písaře setniny, přísahy,
+  zákony a artikule pole, výzbroj a cvičení setniny; druhá šikování střelců, lučištníků a celých pluků, pochod, ležení,
+  uspořádání bitvy, zajatce, kořist a příměří. Styward text podle vlastních slov sebral od italských, německých,
+  švýcarských, francouzských i anglických vojáků. Kniha vyniká množstvím obrazců šiků – od kruhu, esíčka a šneku
+  se sto muži až po křížový šik a půlměsíc na skládaných tabulích – a tabulkami, kolik mužů a kroků který šik potřebuje.
+prekladatel: Přepis podle skenu a EEBO-TCP a překlad s pomocí LLM, 2026
+strankovani: strany
+strankovani_poznamka: 'titulní list, erb, věnování, předmluva, skládané tabule a závěrečný obsah čísla stran nemají'
+strany_poznamka: >-
+  Titulní list (sken 0), erb (sken 1), věnování lordu Howardovi (venovani-1 až venovani-3, sken 2–4), předmluva
+  ke čtenáři (ctenari-1, ctenari-2, sken 5–6) a verše autora (verse, sken 7) nejsou stránkovány. Text má strany 1–167;
+  strany 54, 55, 56, 62 a 63 mají v tisku chybná čísla (56, 57, 38, 61, 62); druhý exemplář má 54 a 55 správně, zato 121 chybně (211). Skládané tabule jsou zařazeny jako tab-01 až tab-09 tam, kde
+  jsou svázány v použitém exempláři. Na konci je nestránkovaný obsah obou knih (obsah-1 až obsah-4, sken 206–209).
+zdroj_textu: 'Anglický text je přepsán podle skenu prvního vydání (1581) z mikrofilmu Early English Books v Internet Archive; oporou byl ruční přepis druhého vydání z roku 1582 (EEBO-TCP A13122, CC0) a druhý, neúplný exemplář prvního vydání;'
+
+sken:
+  instituce: Early English Books / Internet Archive
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Early English Books (mikrofilm) / Internet Archive · text s oporou v EEBO-TCP (CC0)'
+  signatura: 'STC 23413 (mikrofilm Early English Books)'
+  id: bim_early-english-books-1641-1700_the-path-waie-to-martial_styward-thomas_1581
+  url_dilo: https://archive.org/details/bim_early-english-books-1641-1700_the-path-waie-to-martial_styward-thomas_1581
+  url_strana: https://archive.org/details/bim_early-english-books-1641-1700_the-path-waie-to-martial_styward-thomas_1581/page/n{sken}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/bim_early-english-books-1641-1700_the-path-waie-to-martial_styward-thomas_1581%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Volné dílo (tisk 1581); digitalizace mikrofilmu Early English Books, zpřístupněno v Internet Archive; přepis EEBO-TCP A13122 pod CC0 1.0'
+  poznamka: >-
+    Sken = číslo snímku v archivu (IIIF …%24NNN, strana prohlížeče n NNN), počítáno od 0 = titulní list.
+    Strana N = sken N + 7 (str. 1–80), N + 10 (81–108), N + 13 (109–118), N + 17 (119–122), N + 21 (123–128),
+    N + 25 (129–142), N + 29 (143–152), N + 33 (153–156), N + 37 (157–167); posuny způsobují skládané tabule. Převod
+    ověřen na číslech stran v záhlaví všech 167 stran. Tabule jsou nasnímané na dvou skenech (levá a pravá půle), okolní
+    skeny ukazují jejich složený stav a rub. Druhý exemplář prvního vydání, čistší, ale končící stranou 122 (oba se místy liší opravami
+    sazby během tisku; `de` sleduje hlavní sken):
+    bim_early-english-books-1475-1640_the-pathwale-to-martiall_styward-thomas_1581. Snímek = strana N + 7 (1–24),
+    N + 13 (25–82; tabule mezi str. 24 a 25 na snímcích 33–36), N + 17 (83–108), N + 21 (109–112), N + 26 (113–122).
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je ANGLICKY (Londýn 1581). Pole `de` obsahuje text PRVNÍHO vydání podle skenu. Pracovní oporou
+  je zdroje/tcp/NNNN.txt (NNNN = sken) – ruční přepis DRUHÉHO vydání z roku 1582 (EEBO-TCP A13122), které přetiskuje první
+  stranu po straně, ale mění pravopis, interpunkci a místy slovo; hranice stran se mohou o několik řádků lišit.
+  Platí vždy sken. Významový rozdíl vydání se uvádí v poznámce.
+  Zachovej pravopis tisku (u/v, i/j, koncová -e, -ie), VV/vv → w, ſ → s; zkratky rozepiš (thẽ → them, ye s nadepsaným e →
+  the, yt → that), & ponech. Kurzívu neznač. Vynech čísla stran, živá záhlaví, signatury a kustody.
+
+  STRUKTURA: úroveň 1 = titul, věnování, předmluva, verše, úvodní nadpis první knihy (str. 1) a druhé knihy (str. 94),
+  obsah; úroveň 2 = nadpisy oddílů; úroveň 3 = nadpisy uvnitř oddílu a u obrazců. Marginálie jsou poznámky.
+
+  TERMINOLOGIE: jako u Smythe 1590, Barreta 1598 a Barwicka 1594; zvláštnosti této knihy jsou v knižním glosáři
+  a v zdroje/ZADANI_AGENTUM.md.

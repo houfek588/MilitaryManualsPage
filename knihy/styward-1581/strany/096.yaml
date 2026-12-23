@@ -1,0 +1,24 @@
+id: 096
+list: '96'
+strana: verso
+sken: 106
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: obrazec-096.jpg
+  popis: |-
+    Obrazec z písmen „s“ (kalivrníci): 15 zástupů po 11 mužích, střídavě posunutých o jednu řadu, takže osm zástupů vyčnívá vpředu a sedm vzadu; ve 14. zástupu jedno písmeno chybí, vytištěno je jich 164. Nahoře nápis „The voward“ – předvoj, dole „The rereward“ – zadní voj.
+- typ: nadpis
+  uroven: 3
+  de: The second.
+  cs: Druhý
+- typ: odstavec
+  de: |-
+    This number encountering the ring must discharge by ranks, and after the first ranke hath discharged, to retire betwixt the rankes vntill they come to the rereward, there to charge and followe his lodseman to seruice againe. Thus maie you continuallie mainteine skirmish how little or great so euer your number bee, it giueth great incouragement to the souldiers standing but one shot and retireth.
+  cs: |-
+    Tento počet, střetne-li se s kruhem {ring},[^1] musí střílet po řadách {ranks}. Když první řada vystřelí, má ustoupit mezi řadami, až dojde do zadního voje {rereward}; tam má každý nabít a následovat svého předáka {lodseman} znovu do boje. Tak můžeš šarvátku {skirmish} udržovat nepřetržitě, ať je tvůj počet jakkoli malý nebo velký. Vojákům to dodává velkou odvahu, protože každý stojí jen na jeden výstřel a ustupuje.
+poznamky:
+- n: 1
+  text: |-
+    Myšlen je patrně kruh střelců z předchozího obrazce ([[095|str. 95]]); obě uspořádání by tedy při cvičení bojovala proti sobě.

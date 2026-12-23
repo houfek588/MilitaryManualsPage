@@ -1,0 +1,36 @@
+id: 083
+list: '83'
+strana: recto
+sken: 93
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Heere followeth the fift and sixt order of training .300. men.
+  cs: |-
+    Zde následuje páté a šesté pořadí k cvičení 300 mužů
+- typ: odstavec
+  de: |-
+    The [fift]. Sometimes the Captaines with their bands aforesaid, be appointed to some exploits with such silence that drummes sound not, nor clap weapons, neither vse anie noise vntill they haue recouered the place conuenient for their enterprises, also somtimes the officers in the rereward sendeth a word passing from man to man vntil it come to the voward, from one ranke vnto an other which maye be said (Sarre aduance) or such like, appointing two or three ranks of gentlemen skilfull souldiers to leade the voward, who knowing the encounter to ioyne, that waie by order of the officers, the shot doth issue to skirmish betwixt the leders aforesayd. The battaile maie ioyne close together if occasion requireth, also the rest of the shotte may wade through to helpe the voward.
+  cs: |-
+    [Pátý].[^1] Někdy bývají kapitáni {Captaines} se svými řečenými setninami {bands}[^2] určeni k podnikům v takové tichosti, že bubny {drummes} nezní, zbraně neřinčí a nedělá se žádný hluk, dokud nedosáhnou místa vhodného pro svůj záměr. Někdy také důstojníci v zadním voji {rereward} pošlou slovo, které jde od muže k muži, z jedné řady {ranke} do druhé, až dojde do předvoje {voward}; může znít „Sarre, aduance“ (Sevřít, vpřed)[^3] nebo podobně. Do čela předvoje určí dvě nebo tři řady šlechticů, zkušených vojáků. Jakmile tito poznají, že dochází ke střetnutí, vybíhají tudy na rozkaz důstojníků, mezi řečenými vůdci, střelci {shot} k šarvátce {skirmish}. Šik {battaile} se může těsně sevřít, je-li toho třeba, a také zbytek střelců může projít skrz, aby předvoji pomohl.[^4]
+- typ: odstavec
+  de: |-
+    The sixt. As before is placed 12. in ranke, with your bills and ensigne in the midst, so it falleth out to be 12. in ranke in breadth, and 13. in length, placing your shot in the front and rereward, the which as occasion serueth, maie be brought to skirmish anie waies. This same battell as the ground serueth is verie stronge against the enimie.
+  cs: |-
+    Šestý. Postaví-li se jako dříve po 12 v řadě, sudličníci {bills} a prapor {ensigne} uprostřed, vyjde 12 [mužů] v řadě na šířku a 13 na délku. Střelce postav do čela {front} a do zadního voje; podle příležitosti je lze uvést do šarvátky kterýmkoli směrem. Tento šik je, kde to terén dovolí, proti nepříteli velmi silný.
+poznamky:
+- n: 1
+  text: |-
+    Z okrajového označení vyšlo v tisku jen „The“; slovo „fift“ (pátý) je doplněno podle nadpisu a druhého vydání.
+- n: 2
+  text: |-
+    Odstavec byl během tisku na několika místech opraven. Přepis sleduje opravený stav exempláře, jehož snímky edice zobrazuje. Jiný exemplář prvního vydání a druhé vydání (1582) mají: „with your bands“ (s tvými setninami), „yet sometimes“ (přece však někdy), „vntill it come to the voward onelie“ (až dojde jen do předvoje), „appointed two or three ranks“ (určeny dvě nebo tři řady) a před „knowing“ jim chybí „who“.
+- n: 3
+  text: |-
+    „Sarre“ je patrně sloveso sarrie, serry, tedy sevřít řady (srov. sarrie close together na [[074|str. 74]]). „Aduance“ znamená postoupit, u pik ale také zdvihnout je; povel lze tedy číst i jako „sevřít a píky vzhůru“.
+- n: 4
+  text: |-
+    Souvětí je v originále porušené (podmět se mění a „that waie“ nemá jasný vztah). Rozumíme mu tak, že střelci vybíhají mezerami mezi předními řadami šlechticů, které na obrazci na [[084|str. 84]] stojí před střelci.

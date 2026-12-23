@@ -1,0 +1,89 @@
+id: '043'
+list: '43'
+strana: recto
+sken: 50
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: The signification of the Letters.
+  cs: Význam písmen
+- typ: tabulka
+  de:
+  - ['[Letter]', '[Signification]']
+  - [C, Captaine]
+  - [L, Lieutenaunt]
+  - [S, Sergeaunt]
+  - [D, Drums]
+  - [F, Fiftei]
+  - [s, Caleuers.]
+  - [a, Archers.]
+  - [b, Billes.]
+  - [p, Pikes.]
+  - [h, Horsemen.]
+  cs:
+  - ['[Písmeno]', '[Význam]']
+  - [C, 'kapitán {Captaine}']
+  - [L, 'poručík {Lieutenaunt}']
+  - [S, 'šikovatel {Sergeaunt}']
+  - [D, 'bubeníci {Drums}']
+  - [F, 'pištci {Fiftei}[^1]']
+  - [s, 'kalivrníci {Caleuers}']
+  - [a, 'lučištníci {Archers}']
+  - [b, 'sudličníci {Billes}']
+  - [p, 'pikenýři {Pikes}']
+  - [h, 'jezdci {Horsemen}']
+- typ: odstavec
+  de: |-
+    As there is great alteration of weapons, and also deuision of the same, I purpose to note vnto you the iust numbers to euerie hundred at this present vsed: which shall greatlie profit to the making of your battailes from 1.C. vnto .15.C.
+  cs: |-
+    Protože se zbraně a také jejich rozdělení velmi mění, hodlám ti zaznamenat přesné počty na každou stovku, jak se užívají nyní. Velmi ti to prospěje při sestavování šiků {battailes} od 100 do 1500 mužů.
+- typ: tabulka
+  de:
+  - ['Men.', 'Pik.', 'Bils', 'shot']
+  - ['i.C.', '40', '10', '50']
+  - ['ii.C.', '80', '20', '100']
+  - ['iii.C.', '120', '30', '150']
+  - ['iiii.C.', '160', '40', '200']
+  - ['v.C.', '200', '50', '250']
+  - ['vi.C.', '240', '60', '300']
+  - ['vii.C.', '280', '70', '350']
+  - ['viii.C', '320', '80', '400']
+  - ['ix.C.', '340', '90', '450']
+  - ['Two x.C. Men', '400 pi.', '100 bil.', '500 shot.']
+  - ['xi.C.', '440', '110', '550']
+  - ['xii.C.', '480', '120', '600']
+  - ['xiii.C.', '520', '130', '650']
+  - ['xiiii.C', '560', '140', '700']
+  - ['xv.C.', '600', '150', '750']
+  cs:
+  - ['Mužů[^2]', 'Pikenýrů', 'Sudličníků', 'Střelců {shot}']
+  - ['100', '40', '10', '50']
+  - ['200', '80', '20', '100']
+  - ['300', '120', '30', '150']
+  - ['400', '160', '40', '200']
+  - ['500', '200', '50', '250']
+  - ['600', '240', '60', '300']
+  - ['700', '280', '70', '350']
+  - ['800', '320', '80', '400']
+  - ['900', '340[^3]', '90', '450']
+  - ['1000 mužů[^4]', '400 pikenýrů', '100 sudličníků', '500 střelců']
+  - ['1100', '440', '110', '550']
+  - ['1200', '480', '120', '600']
+  - ['1300', '520', '130', '650']
+  - ['1400', '560', '140', '700']
+  - ['1500', '600', '150', '750']
+poznamky:
+- n: 1
+  text: |-
+    „Fiftei“ (v nadpisu na [[039|str. 39]] „fiftes“) je zkomolený tvar slova „fifes“, píšťaly či pištci. V klíči chybí písmeno A, které v obrazcích stojí uprostřed sudličníků nad písmeny D a F; patrně označuje praporečníka (angl. *ancient*).
+- n: 2
+  text: |-
+    Názvy sloupců stojí v tisku pod tabulkou. Všechny řádky zachovávají stejný poměr: na sto mužů 40 pikenýrů, 10 sudličníků a 50 střelců.
+- n: 3
+  text: |-
+    Tak v obou vydáních; správně má být 360. S číslem 340 dává řádek jen 880 mužů místo 900.
+- n: 4
+  text: |-
+    Slova „Two … Men … pi. … bil. … shot“ jsou v tisku vysázena jen u tohoto řádku, ale platí zřejmě pro celou tabulku („na … mužů … pikenýrů, … sudličníků, … střelců“); druhé vydání je přesunulo k prvnímu řádku. „Two“ (dva) je patrně tisková chyba místo „To“ (na).

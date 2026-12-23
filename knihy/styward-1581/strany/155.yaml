@@ -1,0 +1,45 @@
+id: '155'
+list: '155'
+strana: recto
+sken: 188
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: 'Twofolde battels.'
+  cs: 'Dvojnásobné {Twofolde} šiky {battels}[^1]'
+- typ: tabulka
+  de:
+  - ['[Men]', '[In length]', '[Paces in length]', '[Ouerplus]', '[In breadth]', '[Paces in breadth]']
+  - ['500', '16 in length', '22 paces 2 foote', '4 ouerplus', '31 in breadth', '18 paces 3. foote']
+  - ['1000', '22 in length', '30. paces 4 foote', '10 ouerplus', '45 in breadth', '27. paces']
+  - ['2000', '31 in length', '43 paces 2 foot', '16 ouerplus', '64 in breadth', '38 paces 2 foot']
+  - ['3000', '38 in length', '53 paces 1 foot', '36 ouerplus', '78 in breadth', '46 paces 4 foot']
+  - ['4000', '44 in length', '61 paces 3 foote', '36 ouerplus', '90 in breadth', '44 paces']
+  - ['5000', '50 in length', '70 paces', '', '100 in breadth', '60 paces']
+  - ['6000', '55 in length', '77 paces', '5 ouerplus', '190. in breadth', '65 pa. 2 foot']
+  - ['7000', '59 in length', '82 pa 3 foote', '38 ouerplus', '118 in breadth', '70 pac 4 foot']
+  - ['8000', '63 in length', '88 pac 1 foote', '62 ouerplus', '126 in breadth', '75 paces 3 foot']
+  - ['9000', '67 in length', '93 paces 4 foote', '22 ouerplus', '134 in breadth', '80 paces 2 foot']
+  - ['10000', '69 in length', '96 paces 3 foot', '64 ouerplus', '144 in breadth', '68 pa 2 foote']
+  cs:
+  - ['[Mužů]', '[Na délku]', '[Kroků na délku]', '[Přebytek]', '[Na šířku]', '[Kroků na šířku]']
+  - ['500', '16 na délku', '22 kroků 2 stopy', '4', '31 na šířku', '18 kroků 3 stopy']
+  - ['1000', '22 na délku', '30 kroků 4 stopy', '10', '45 na šířku', '27 kroků']
+  - ['2000', '31 na délku', '43 kroků 2 stopy', '16', '64 na šířku', '38 kroků 2 stopy']
+  - ['3000', '38 na délku', '53 kroků 1 stopa', '36', '78 na šířku', '46 kroků 4 stopy']
+  - ['4000', '44 na délku', '61 kroků 3 stopy', '36[^2]', '90 na šířku', '44 kroků[^2]']
+  - ['5000', '50 na délku', '70 kroků', '–', '100 na šířku', '60 kroků']
+  - ['6000', '55 na délku', '77 kroků', '5', '190 na šířku[^2]', '65 kroků 2 stopy']
+  - ['7000', '59 na délku', '82 kroků 3 stopy', '38', '118 na šířku', '70 kroků 4 stopy']
+  - ['8000', '63 na délku', '88 kroků 1 stopa', '62', '126 na šířku', '75 kroků 3 stopy']
+  - ['9000', '67 na délku', '93 kroků 4 stopy', '22', '134 na šířku', '80 kroků 2 stopy']
+  - ['10 000', '69 na délku', '96 kroků 3 stopy', '64', '144 na šířku', '68 kroků 2 stopy[^2]']
+poznamky:
+- n: 1
+  text: |-
+    Pokračování tabulky ze [[154|str. 154]], počítané stejně. Dvojnásobný šik má na šířku přibližně dvakrát tolik mužů než na délku. V tisku stojí vlevo 500–5000 mužů, vpravo 6000–10 000; edice je řadí pod sebe.
+- n: 2
+  text: |-
+    Chyby předlohy, stejné v obou vydáních. Podle výpočtu má být: 4000 mužů – přebytek 40 a 54 kroků na šířku; 6000 – 109 na šířku (údaj 65 kroků 2 stopy tomu odpovídá); 10 000 – 86 kroků 2 stopy na šířku. Druhé vydání má místo 10 000 mužů chybně 100000.

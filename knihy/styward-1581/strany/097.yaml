@@ -1,0 +1,49 @@
+id: 097
+list: '97'
+strana: recto
+sken: 107
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Orders of shot verie necessarie for diuerse intents of seruice in the field.
+  cs: Uspořádání střelců {shot} velmi potřebná k rozličným účelům služby v poli
+- typ: obrazek
+  soubor: obrazec-097.jpg
+  popis: |-
+    Obrazec z písmen „s“ (kalivrníci), nad ním nápis „The Voward“ – předvoj. Dvě setniny stojí za sebou, každá v pěti řadách: přední má v řadě 15 mužů (75), zadní 16 mužů (80). Obě řadění jsou vzájemně posunutá, aby přední střelci mohli ustupovat mezerami mezi zadními.
+- typ: odstavec
+  de: |-
+    The third. These two bands chaunge ranks, and place on their broade sides.
+  cs: |-
+    Třetí.[^1] Tyto dvě setniny {bands} si vyměňují řady {ranks} a stavějí se širokými stranami [k nepříteli].
+- typ: obrazek
+  soubor: obrazec-097b.jpg
+  popis: |-
+    Obrazec z písmen „a“ (lučištníci): pět plných řad po 16 mužích (80), před nimi a za nimi po dvou skupinkách po čtyřech, celkem 96 lučištníků.
+- typ: odstavec
+  de: |-
+    The iiii. These bands of Archers be brought to seruice by the Caleeuers afore them.
+  cs: |-
+    Čtvrtý. Tyto setniny lučištníků {Archers} přivádějí do boje kalivrníci {Caleeuers}, kteří jsou před nimi.
+- typ: odstavec
+  de: |-
+    The third. These two bands of caleeuers set to encounter the enimie on their broad sides, the fronts discharge & turne their faces, retiring betwixt the other, which aduance in like manner to the rescew of the same. Those retire and charge againe to seruice, thus practising the skirmish may bring the bandes of archers to seruice, to the great anoieng and discomfiting of the enimie.
+  cs: |-
+    Třetí. Tyto dvě setniny kalivrníků jsou postaveny tak, aby se s nepřítelem střetly širokými stranami. Čela vystřelí, obrátí se a ustoupí mezi druhé, kteří stejným způsobem postoupí a přijdou jim na pomoc. Tamti ustoupí a znovu nabijí k boji. Vedou-li takto šarvátku {skirmish}, mohou přivést do boje i setniny lučištníků, k velkému sužování a zmatení nepřítele.
+- typ: odstavec
+  de: |-
+    The iiii. These bands of archers beeing brought to seruice by the Caleeuers, although that the Caleeuers be counted to be of greater force then they be of, & the archers be not vsed in the field so much as they haue bene, yet hauing light shafts made to shoot 12 or 14. score, maie keep their place, shooting altogether ouer the heads of the Caleeuers, to the blemishing and verie great anoie of the enimie.
+  cs: |-
+    Čtvrtý. Tyto setniny lučištníků přivádějí do boje kalivrníci. Ačkoli se kalivrníci pokládají za účinnější, než jsou oni,[^2] a lučištníků se už v poli neužívá tolik jako dříve, přece, mají-li lehké šípy zhotovené ke střelbě na dvanáctkrát nebo čtrnáctkrát dvacet [kroků],[^3] mohou držet své místo a střílet všichni najednou přes hlavy kalivrníků, ke škodě a velmi velkému sužování nepřítele.
+poznamky:
+- n: 1
+  text: |-
+    Pořadová slova „The third.“ a „The iiii.“ stojí na okraji dvakrát: vedle obrazců a znovu vedle odstavců, které je vykládají. Třetí obrazec jsou dvě setniny kalivrníků, čtvrtý lučištníci za nimi.
+- n: 2
+  text: |-
+    Místo „be counted to be of greater force then they be of“ je dvojznačné: „než jsou lučištníci“, nebo „než ve skutečnosti jsou“. Druhé vydání má totéž znění.
+- n: 3
+  text: |-
+    Score = dvacet; dostřel je tedy 240 až 280 kroků. Jednotku Styward neuvádí.

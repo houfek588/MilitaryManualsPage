@@ -1,0 +1,39 @@
+id: tab-01
+list: skládaná tabule 1
+strana: recto
+sken: 89
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: tab-01.jpg
+  popis: |-
+    Čtyři šiky tří set mužů vysázené z tiskařských písmen: s – kalivrník, p – pikenýr, b – sudličník, A – praporečník, D F – buben a píšťala, C – kapitán, L – poručík, velké S – šikovatel. Nahoře nad každým obrazcem nápis The Voward – předvoj, dole (kromě druhého) The Rereward – zadní voj.
+    Vlevo The first – první, pochod po pěti v řadě. Odpředu 15 řad kalivrníků (75), 12 řad pikenýrů (60), 6 řad sudličníků (27) s praporečníkem, bubnem a píšťalou uprostřed, 12 řad pikenýrů (60) a 15 řad kalivrníků (75), vzadu tři šikovatelé. Celkem 60 řad a 297 písmen mužstva.
+    Uprostřed nahoře The second – druhý, čtvercový šik. Těleso 12 × 12: vně pikenýři (120), uvnitř sudličníci (22) kolem praporečníka, bubnu a píšťaly. Na každém křídle 60 kalivrníků (12 řad po pěti), za třemi šikovateli v zadním voji ještě 33 (3 řady po jedenácti). Celkem 295.
+    Vpravo The third – třetí, pochod po sedmi v řadě: 75 kalivrníků (10 řad a 5 mužů), 60 pikenýrů, 28 sudličníků kolem praporečníka, bubnu a píšťaly, 60 pikenýrů a 73 kalivrníků (9 řad a dvakrát 5 mužů), vzadu tři šikovatelé. Celkem 296.
+    Uprostřed dole The fourth – čtvrtý, široký šik po devíti v řadě: 9 řad kalivrníků (81), 7 řad pikenýrů (63), 4 řady sudličníků (30) kolem praporečníka, bubnu a píšťaly, 7 řad pikenýrů (61) a 9 řad kalivrníků (81), vzadu tři šikovatelé. Celkem 316.
+- typ: seznam
+  de:
+  - The first.
+  - The second.
+  - The third.
+  - The foutth.
+  cs:
+  - První[^1]
+  - Druhý[^2]
+  - Třetí[^3]
+  - Čtvrtý[^4]
+poznamky:
+- n: 1
+  text: |-
+    Tabule patří k oddílu o cvičení tří set mužů na [[082|str. 82]]; v použitém exempláři je vlepena mezi strany 80 a 81, tedy ještě před ním. Písmena vysvětluje klíč na [[043|str. 43]]. Pátý a šestý šik jsou na [[084|str. 84]]. První šik odpovídá textu přesně: 60 řad po pěti mužích. Do tří set chybějí jen tři sudličníci, jejichž místo zabírá prapor s bubnem a píšťalou.
+- n: 2
+  text: |-
+    Text udává 120 pik, 30 sudlic, 150 střelců na křídlech a 30 střelců v zadním voji. Na tabuli je na křídlech jen 120 střelců a za šikem 33; sudličníků je 22, protože čtverec 12 × 12 víc míst nemá. Nad předvojem jsou vysazena dvě L, tedy dva poručíci; na jedné straně má patrně stát C (kapitán) jako u ostatních šiků.
+- n: 3
+  text: |-
+    Text počítá 44 řad po sedmi, tj. 308 míst. Písmena na tabuli jsou nestejně rozložená do 44 řad, některé z nich nejsou plné.
+- n: 4
+  text: |-
+    Tak v tisku, místo „fourth“. Text mluví o 18 řadách dlouhých zbraní; na tabuli je jich skutečně osmnáct (7 pikenýrů, 4 sudličníků a 7 pikenýrů). Střelců je však 162 místo 150 a jeden z nich, na konci šesté řady, je omylem vysazen jako p.

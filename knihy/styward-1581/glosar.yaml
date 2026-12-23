@@ -1,0 +1,762 @@
+hesla:
+- id: kompanie
+  vynechat: true
+- id: setnina
+  tvary:
+  - company
+  - companie
+  - companies
+  - Companie
+  - Companies
+  - band
+  - bande
+  - bands
+  - bandes
+  - Band
+  - Bands
+- id: polni-marsalek
+  nahradit_tvary: true
+  tvary:
+  - Maister of the campe
+  - Maister of the Campe
+  - maister of the campe
+  - maister of the Campe
+  - Master of the Campe
+  - maister of a campe
+  - Maisters of the Campe
+  - Master of a campe
+  pozn: |-
+    Maister of the Campe – u Stywarda první muž vojska po generálovi; odpovídá za spravedlnost, zakládá a ruší ležení.
+- id: plukovnik
+  tvary:
+  - Coronell
+  - Coronells
+  - Coronels
+  - Coronel
+- id: nejvyssi-sikovatel
+  tvary:
+  - Sergeant maior
+  - Sergeant Maior
+  - great Sergeant
+  - great Sergeant or Sergeant maior
+  - Sergeant generall
+  - Sergeants maior
+  - greate Sergeant
+  - Sergeaunts maior
+  - Sergeaunt maior
+- id: sikovatel
+  tvary:
+  - Sergeant
+  - Sergeants
+  - Sergeant of the band
+  - sergeants of bands
+  - Sergeaunt
+  - Sergeaunts
+- id: polni-kapral
+  tvary:
+  - Corporals of the fields
+  - Corporals of the field
+  - Corporalls of the fields
+  - foure Corporals
+- id: kapral
+  tvary:
+  - Corporal
+  - Corporals
+  - Corporall
+  - Corporalls
+- id: desatnik
+  tvary:
+  - Disner
+  - Disners
+  hledat:
+  - \bdesátní[kc]
+  pozn: |-
+    Disner (z franc. dizenier) – poddůstojník, který má na starost čtvrtinu setniny, 24 mužů; na setninu připadají čtyři.
+- id: prapornik
+  tvary:
+  - Ensigne bearer
+  - Ensigne bearers
+  - Ensigne-bearer
+  - ensign-beres
+- id: porucik
+  tvary:
+  - Lieuetenant
+  - Lieuetenants
+  - Lieuetenaunt
+  - Lieuetenaunts
+  - Lieutenant
+  - Lieutenants
+  - Liuetenant
+  - Liuetenants
+  - liuetenaunts
+  - Lieutenaunt
+  - Liuetenaunt
+- id: predvoj
+  tvary:
+  - Voward
+  - voward
+  - Vowarde
+  - vowarde
+- id: zadni-voj
+  tvary:
+  - Rereward
+  - rereward
+  - Rerewarde
+  - rerewarde
+  - Rerewards
+  - rerewerd
+  - retrogard
+- id: kalivr
+  tvary:
+  - Caliuer
+  - Caliuers
+  - caliuer
+  - caliuers
+  - Caleeuer
+  - Caleeuers
+  - caleeuers
+  - Caleuer
+  - Caleuers
+  - calleuers
+  - Calleeuers
+- id: sudlice
+  tvary:
+  - Bill
+  - Bills
+  - Billes
+  - billes
+  - bils
+  - Bils
+- id: pika
+  tvary:
+  - Pike
+  - Pikes
+  - pike
+  - pikes
+  - Pyke
+  - Pykes
+- id: pikenyr
+  nahradit_tvary: true
+  tvary:
+  - armed Pikes
+  - armed pikes
+  - vnarmed Pikes
+  - vnarmed pikes
+  - pikemen
+  - pikeman
+- id: argoletyr
+  tvary:
+  - Hargulater
+  - Hargulaters
+  - Hargulatiers
+  - Hargulatier
+- id: proviantmistr
+  tvary:
+  - Purueiour
+  - chiefe Purueiour
+  - Purueiour of the victuals
+  - Purueiours
+  - maister of the victuals
+  - chiefe Purueier
+  - chiefe Purueier of the victuals
+  - Purueier
+- id: pozarni-mistr
+  tvary:
+  - fire Maister
+  - fire Master
+  - fire maister
+- id: snek
+  tvary:
+  - Snaile
+  - snaile
+  pozn: |-
+    Snaile – setnina stočená do spirály podle písmene D; cvičný útvar jako kruh a „eso“.
+- id: sarvatka
+  tvary:
+  - eskirmish
+  - skirmish
+  - skirmishes
+  - eskermish
+  - Skirmish
+  - skirmise
+- id: kamisada
+  tvary:
+  - camisado
+  - camizado
+  - camisadoes
+  - Camisado
+- id: vojsko
+  tvary:
+  - armie
+  - Armie
+  - armies
+  - Campe Royall
+  - campe royall
+  - hoste
+  - host
+- id: lezeni
+  tvary:
+  - incamping
+  - encamping
+- id: prachovnicka
+  tvary:
+  - touch boxe
+  - touch box
+  - touchboxe
+- id: soudni-pisar
+  tvary:
+  - Clarke or Notarie of the Court
+  - Clarke or Notarie
+  - Notarie
+  - notarie
+  - scribe of the court
+- id: pisar
+  tvary:
+  - Clarke
+  - Clarke of a Band
+  - Clarke of a band
+  - Clarke of the band
+  - Clarkes
+- id: ranhojic
+  tvary:
+  - Surgeon
+  - Surgeons
+  - Surgion
+  - Surgions
+- id: kaplan
+  tvary:
+  - Minister
+  - Ministers
+  - Preacher
+  - Preachers
+- id: zbrojmistr
+  tvary:
+  - Maister of the ordinance
+  - Master of the ordinance
+  - Maister of the Ordinance
+  - maister of the ordinance
+  - Maister of the ordinaunce
+  - maister of the ordinaunce
+  - maister of ordinaunce
+- id: pokladnik
+  tvary:
+  - Treasurer
+  - treasurer
+  - Treasurers
+- id: profous
+  tvary:
+  - Prouost Martiall
+  - Prouost martiall
+  - Prouost
+  - Prouest
+  - Prouest martiall
+- id: kruh-sik
+  tvary:
+  - Ring
+  - ring
+  - limasson
+- id: krizovy-sik
+  tvary:
+  - Crosse
+  - crosse
+  - Battell called a Crosse
+- id: dvojnasobny-sik
+  tvary:
+  - two-folde
+  - twofold
+  - two fold
+  - twofolde
+  - two-fold
+  - two folde
+  - twofolde battels
+  - two-fold battaile
+  - two-folde Battell
+- id: siroky-sik
+  tvary:
+  - hearse
+  - Hearse
+  - broade square
+  - herse
+  - herse battaile
+  - hearse or broade square
+  - herse battels
+- id: pistec
+  tvary:
+  - Fife
+  - Fifes
+  - Fiffe
+  - fifes
+  - fife
+  - Fyfe
+  - fiftes
+  - fifts
+  - Fiftei
+- id: buben
+  tvary:
+  - Drum
+  - Drums
+  - drum
+  - drums
+  - Dromme
+  - Drumme
+  - Drummes
+  - drummes
+- id: pulzbroj
+  tvary:
+  - Corslet
+  - Corslets
+  - corslet
+  - corslets
+  - Corslettes
+  - coreslts
+- id: rukav-strelcu
+  tvary:
+  - sleeues
+  - sleeue
+- id: prisaha
+  tvary:
+  - oth
+  - othes
+  - oath
+  - oathes
+- id: ctverec
+  tvary:
+  - quadrant
+  - Quadrant
+  - quadrants
+  - square
+  - squares
+  - iust square
+  - quadrant proportion
+  - square Battaile
+  - square battaile
+- id: esko-sik
+  cs: esíčko (šik)
+  kategorie: jednotky
+  tvary:
+  - Esse
+  - esse
+  - Esses
+  hledat:
+  - \besíč\w*
+  pozn: |-
+    Esse – setnina stočená do tvaru písmene S; cvičný útvar, z něhož se střelci mohou stahovat pod ochranu pik.
+- id: mistr-hlidky
+  cs: mistr hlídky
+  kategorie: velitele
+  tvary:
+  - Master of the watch
+  - Maister of the watch
+  - master of the watch
+  - maister of the watch
+  hledat:
+  - \bmistr\w* hlíd
+  pozn: |-
+    Maister of the watch – důstojník, který od generála přejímá noční heslo, předává ho kapitánům a kontroluje stráže.
+- id: pretor
+  cs: prétor
+  kategorie: pravo
+  tvary:
+  - Pretor
+  - pretor
+  - Pretors
+  hledat:
+  - \bprét(or|oř)
+  pozn: |-
+    Pretor – u Stywarda soudce vojska, který bere vojákům přísahu na artikule; název převzatý z římského práva.
+- id: soudni-vyvolavac
+  cs: soudní vyvolávač
+  kategorie: pravo
+  tvary:
+  - common crier of the Court
+  - common crier
+  - crier
+  - common criar of the court
+  - common criar
+  hledat:
+  - \bvyvoláva\w*
+  pozn: |-
+    Common crier of the Court – soudní sluha, který vyvolává a vyhlašuje; u německých pluků mu odpovídá soudní biřic (Gerichtsweibel).
+- id: predak
+  cs: předák
+  kategorie: jednotky
+  tvary:
+  - lodseman
+  - lodesman
+  - loadsman
+  - lodsemen
+  hledat:
+  - \bpředá[kc]
+  pozn: |-
+    Lodseman (vůdčí muž) – voják, který v zástupu jde první a za nímž ostatní drží směr.
+- id: currier
+  cs: currier
+  kategorie: zbrane
+  tvary:
+  - Courrier
+  - Courriers
+  - Corier
+  - Coriers
+  - Currier
+  - Curriers
+  - courriers
+  hledat:
+  - \bcurrier
+  pozn: Currier – ručnice téže ráže jako kalivr, ale s delší hlavní.
+- id: arkebuzir
+  tvary:
+  - hargubuseirs
+  - hargubuseir
+  - hargubuseires
+  - hargubusires
+  - hargubeters
+  - ARGWBVSIERS
+- id: halapartna
+  tvary:
+  - holberds
+  - holbards
+  - holberdes
+  - Holberdes
+- id: halapartnik
+  tvary:
+  - Holbardes
+  - armed holbards
+- id: delostrelec
+  tvary:
+  - gonner
+  - gonners
+  - Gunner
+  - Gunners
+- id: delostrelectvo
+  tvary:
+  - greate ordinaunce
+- id: lehky-jezdec
+  tvary:
+  - Lighthorsmen
+  - lighthorsmen
+  - light horsmen
+- id: kopinik
+  tvary:
+  - Lancis
+  - LAWNCIS
+- id: predjezdec
+  tvary:
+  - vancorriers
+  - vancurriers
+  - Vancurriers
+- id: konvoj
+  tvary:
+  - conueie
+  - cownuoie
+- id: furyr
+  tvary:
+  - furrior
+- id: hlavni-bubenik
+  tvary:
+  - general drum
+- id: generalni-kapitan
+  tvary:
+  - generall Captaine
+- id: doutnak
+  tvary:
+  - mach
+- id: poplach
+  tvary:
+  - alarum
+- id: markytan
+  tvary:
+  - vitler
+  - vitlers
+- id: kurtina
+  tvary:
+  - curteine
+- id: generalporucik
+  tvary:
+  - Liuetenant General
+  - Lord Liuetenant General
+  - Lieuetenaunt generall
+- id: pulmesic-sik
+  tvary:
+  - halfe moone
+  - halfe Moone
+  - Moone
+- id: nuzky
+  tvary:
+  - sheeres
+- id: pila
+  tvary:
+  - saw
+- id: nabijak
+  tvary:
+  - rammor
+- id: tetiva
+  tvary:
+  - strings
+  - stringes
+- id: zved
+  tvary:
+  - scowte
+  - Scowte
+  - scowts
+  - scowtes
+  - explorators
+- id: vyzvedac
+  tvary:
+  - spialls
+  - spiall
+- id: sudlicnik
+  tvary:
+  - Billmen
+  - Bill men
+  - bill man
+- id: kyrys
+  tvary:
+  - curats
+  - curates
+- id: naramenice
+  tvary:
+  - poldrens
+  - poldrones
+- id: sosy
+  tvary:
+  - taces
+- id: herold
+  tvary:
+  - Harold at armes
+- id: falanga
+  tvary:
+  - Phalange
+- id: oddil
+  tvary:
+  - Troopes
+  - troups
+- id: vozova-hradba
+  tvary:
+  - waghon, borough
+- id: krok
+  tvary:
+  - pace
+  - paces
+- id: pistolnik
+  tvary:
+  - pistolaters
+  - pistolater
+- id: zakopnik
+  tvary:
+  - piners
+  - Piners
+- id: pechota
+  tvary:
+  - footman
+- id: princeps
+  tvary:
+  - Principie
+- id: ztraceny-houf
+  tvary:
+  - Eorlorne hoope
+  - Infans perdus
+- id: jizdni-strelec
+  tvary:
+  - shot on horsbacke
+- id: praporec
+  tvary:
+  - Auncients
+- id: kosoctverec
+  tvary:
+  - Diamond wise
+- id: pistole
+  tvary:
+  - Pistolate
+- id: dekurion
+  tvary:
+  - decurion
+  - decurions
+- id: nejvyssi-marsalek
+  cs: nejvyšší maršálek
+  kategorie: velitele
+  tvary:
+  - Lord high marshall
+  - Lord Marshall
+  - Lorde marshall
+  - high Marshall
+  hledat:
+  - \bnejvyšší\w* maršál
+  pozn: |-
+    Lord high marshall – u Stywarda vedle generála nejvyšší velitel anglického vojska; od polního maršálka (Maister of the Campe) ho rozlišuje.
+- id: vrchni-delostrelec
+  cs: vrchní dělostřelec
+  kategorie: velitele
+  tvary:
+  - maister gonner
+  - Maister gonner
+  hledat:
+  - \bvrchní\w* dělostřel
+  pozn: Maister gonner – představený dělostřelců, podřízený zbrojmistrovi.
+- id: picmistr
+  cs: pícmistr
+  kategorie: velitele
+  tvary:
+  - forage maister
+  - forering maister
+  hledat:
+  - \bpícmistr
+  pozn: Forage maister – řídí pícování a jezdecký doprovod pícníků.
+- id: velitel-zvedu
+  cs: velitel zvědů
+  kategorie: velitele
+  tvary:
+  - scowte Master
+  - scowte Maister
+  hledat:
+  - \bvelitel\w* zvědů
+  pozn: Scowte Master – řídí jízdní zvědy a předává jim noční heslo.
+- id: zelezna-lebka
+  cs: železná lebka
+  kategorie: zbrane
+  tvary:
+  - skull
+  hledat:
+  - \bželezn\w+ leb
+  pozn: |-
+    Skull – jednoduchá železná čapka chránící temeno; lučištníci ji nosili ke kabátci.
+- id: chranic-predlokti
+  cs: chránič předloktí
+  kategorie: zbrane
+  tvary:
+  - braser
+  - bracer
+  hledat:
+  - \bchránič\w* předloktí
+  pozn: |-
+    Bracer – chránič na předloktí ruky, která drží luk; brání úderu tětivy.
+- id: rytirsky-marsalek
+  cs: rytířský maršálek
+  kategorie: pravo
+  tvary:
+  - Knight marshall
+  hledat:
+  - \brytířsk\w+ maršál
+  pozn: |-
+    Knight marshall – soudní úředník, u něhož se podle Stywardových artikulů obžalovávají zrádci a spiklenci.
+- id: polovicni-kosoctverec
+  cs: poloviční kosočtverec (houf)
+  kategorie: jednotky
+  tvary:
+  - Demie Dimonde
+  - demie Dimonde
+  hledat:
+  - \bpolovičn\w+ kosočtver
+  pozn: Demie Dimonde – trojúhelníkový houf střelců před stranou šiku.
+- id: kyrysnik
+  tvary:
+  - MEN OF ARMES
+  - men of armes
+- id: prikop
+  tvary:
+  - TRNCHE
+  - TRENCHE
+- id: naslapny-jezek
+  tvary:
+  - Galtropes
+  - galtropes
+  - caltropes
+- id: ctverec-muzstva
+  tvary:
+  - quadrant battell of people
+  - quadrant of people
+- id: ctverec-plochy
+  tvary:
+  - quadrant of ground
+- id: prilba
+  tvary:
+  - burgonites
+- id: almain-rivet
+  cs: německý nýtovaný kyrys
+  kategorie: zbrane
+  tvary:
+  - Almon Ryuet
+  - Almain Ryuet
+  - Almaine Ryuet
+  hledat:
+  - \bněmeck\w+ nýtovan\w+ kyrys
+  pozn: |-
+    Almain rivet – levná lehká zbroj německého původu (prsní a zádový plát, šosy a často i nátepnice) s pohyblivě nýtovanými pláty, v Anglii běžná od počátku 16. století.
+- id: zold
+  tvary:
+  - wages
+  - moneths wages
+- id: zasobovatel
+  cs: zásobovatel
+  kategorie: zold
+  tvary:
+  - puruaiers
+  - purueier
+  - Purueiors
+  - purueiers
+  hledat:
+  - \bzásobovatel
+  pozn: |-
+    Purueiour – kdo pro vojsko obstarává potraviny; tito lidé podléhají proviantmistrovi (chiefe Purueiour).
+- id: strelec
+  tvary:
+  - shotte
+- id: pochodovy-sik
+  tvary:
+  - raie
+  - araie
+- id: guidon
+  cs: guidon
+  kategorie: jednotky
+  tvary:
+  - guidons
+  - guidon
+  - Guidon
+  - guydions
+  - Guidons
+  hledat:
+  - \bguidon
+  pozn: |-
+    Guidon – menší jízdní praporec s vykrojeným koncem a oddíl nebo důstojník, který jej nese.
+- id: hlavni-voj
+  cs: hlavní voj
+  kategorie: jednotky
+  tvary:
+  - Maineward
+  - maineward
+  - middle ward
+  hledat:
+  - \bhlavní\w* voj
+  pozn: |-
+    Maineward – prostřední ze tří dílů vojska, mezi předvojem (voward) a zadním vojem (rereward); jinde v knize „battell“.
+- id: konetabl
+  tvary:
+  - constables
+  - constable
+- id: protized
+  cs: protizeď
+  kategorie: opevneni
+  tvary:
+  - counter mure
+  - counter-mure
+  - countermure
+  hledat:
+  - \bprotizeď
+  - \bprotizd
+  pozn: |-
+    Counter mure – přídavná zeď za hlavní hradbou nebo před ní; u Catanea a Stywarda přeneseně násep příkopu, který kryje pochodující vojsko.
+- id: polni-pravo
+  cs: polní právo
+  kategorie: pravo
+  tvary:
+  - Cannons of the field
+  - Cannons & lawes of the field
+  - lawe of the field
+  - lawes of the field
+  hledat:
+  - \bpolní\w* práv
+  - \bkánon\w* .{0,12}pole
+  pozn: |-
+    Lawe (cannons) of the field – zákony a zvyklosti války; podle nich se zachází s kořistí, zajatci a výkupným.
+- id: kasemata
+  tvary:
+  - SLAWTER HOVSES

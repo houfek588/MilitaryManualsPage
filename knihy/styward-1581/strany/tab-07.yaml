@@ -1,0 +1,157 @@
+id: tab-07
+list: skládaná tabule 7
+strana: recto
+sken: 169
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    THIS TABLE SERVETH TO PVT IN ORDER OF BATTAILE LONG OR SQVARE, ON HORSEBACKE OR ON FOOTE, OR TO NVMBER ENIMIES so placed: also to tile or paue or measure ground of like proportion: also what ground serueth to encampe euerie one of the long or square Battailes.
+  cs: |-
+    Tato tabulka slouží k uspořádání do dlouhého nebo čtvercového šiku, na koni i pěšky, nebo k spočítání nepřátel tak postavených; také k dláždění nebo vyměřování půdy stejného tvaru; a také [ukazuje], kolik půdy je třeba k utáboření každého z dlouhých nebo čtvercových šiků[^1]
+- typ: obrazek
+  soubor: tab-07.jpg
+  popis: |-
+    Velká početní tabulka. Vlevo je v devíti kroužcích výměra půdy, vedle ní rozměry devíti dlouhých šiků a počty jejich mužů, dále dva sloupce čtvercových šiků se sudou a s lichou stranou. Všechna tato čísla jsou přepsána v tabulkách pod obrázkem.
+    Pravou, největší část zabírá mřížka o 101 × 101 čtverečcích; čtvereček znamená jednoho muže. Řádky i sloupce jsou očíslovány po levém a horním okraji od 5 do 101. Šik se v ní najde tak, že se na jednom okraji vyhledá šířka a na druhém délka; čtverečky mezi okraji a místem, kde se obě řady setkají, dávají počet mužů. Čtvercové šiky končí na úhlopříčce, na níž jsou vepsána lichá čísla 5, 7, 9 až 101. Devět dlouhých šiků z levé tabulky je vyznačeno řadami kroužků: řádek 15 vede ke sloupci 31, řádek 21 ke sloupci 41, 31 k 51, 41 k 61, 51 k 71, 61 k 81, 71 k 91, 81 a 91 ke sloupci 101; kroužky ohraničují i celý čtverec 101 × 101.
+- typ: tabulka
+  de:
+  - [HOWE muche grounde seruethe to encampe the longe battailes., THE nombers of hearse or broade square battailes, '[Longe]', '[Men]']
+  - [157 Roddes, 15 broad, 31 longe, '465']
+  - [1 Acres 130 Rod., 21 broad, 41 longe, '861']
+  - [3 Acres 53 Rod., 31 broad, 51 longe, '1581']
+  - [5 Acres 44 Rod., 41 broad, 61 longe, '2501']
+  - [7 Acres 102 Rod., 51 broad, 71 longe, '3621']
+  - [10 Acres 68 Rod., 61 broad, 81 longe, '4941']
+  - [13 Acres 101 Rod., 71 broad, 91 longe, '6461']
+  - [17 Acres 42 Rod., 81 broad, 101 longe, '8181']
+  - [19 Acres 63 Rod., 91 broad, 111 longe, '9191']
+  cs:
+  - [Kolik půdy je třeba k táboření dlouhých šiků, "Počty širokých šiků {hearse or broade square}: na šířku", '[na délku]', '[mužů]']
+  - ['157 prutů[^2]', 15 na šířku, 31 na délku, '465']
+  - [1 akr 130 prutů, 21 na šířku, 41 na délku, '861']
+  - [3 akry 53 prutů, 31 na šířku, 51 na délku, '1581']
+  - [5 akrů 44 prutů, 41 na šířku, 61 na délku, '2501']
+  - [7 akrů 102 pruty, 51 na šířku, 71 na délku, '3621']
+  - [10 akrů 68 prutů, 61 na šířku, 81 na délku, '4941']
+  - [13 akrů 101 prutů, 71 na šířku, 91 na délku, '6461']
+  - [17 akrů 42 prutů, 81 na šířku, 101 na délku, '8181']
+  - [19 akrů 63 prutů, 91 na šířku, '111 na délku[^3]', '9191']
+- typ: tabulka
+  de:
+  - [To imbattaile men in quadrant proportion euen., '[Side]', The nombers of men in quadrant proportion odde., '[Side]']
+  - ['36', '6', '25', '5']
+  - ['64', '8', '49', '7']
+  - ['100', '10', '81', '9']
+  - ['144', '12', '121', '11']
+  - ['196', '14', '169', '13']
+  - ['256', '16', '225', '15']
+  - ['324', '18', '289', '17']
+  - ['400', '20', '361', '19']
+  - ['484', '22', '441', '21']
+  - ['576', '24', '529', '23']
+  - ['676', '26', '625', '25']
+  - ['784', '28', '729', '27']
+  - ['900', '30', '841', '29']
+  - ['1024', '32', '961', '31']
+  - ['1126', '34', '1089', '33']
+  - ['1292', '36', '1225', '35']
+  - ['1444', '38', '1369', '37']
+  - ['1600', '40', '1521', '39']
+  - ['1744', '42', '1681', '41']
+  - ['1936', '44', '1849', '43']
+  - ['2116', '46', '2025', '45']
+  - ['2304', '48', '2209', '47']
+  - ['2500', '50', '2411', '49']
+  - ['2704', '52', '2601', '51']
+  - ['2916', '54', '2889', '53']
+  - ['3136', '56', '3025', '55']
+  - ['3364', '58', '3249', '57']
+  - ['3600', '60', '3481', '59']
+  - ['3844', '62', '3721', '61']
+  - ['4096', '64', '3989', '63']
+  - ['4356', '66', '4225', '65']
+  - ['4624', '68', '4489', '67']
+  - ['4900', '70', '4761', '69']
+  - ['5184', '72', '5041', '71']
+  - ['5476', '74', '5325', '73']
+  - ['5776', '76', '5625', '75']
+  - ['6084', '78', '5929', '77']
+  - ['6400', '80', '6241', '79']
+  - ['6724', '82', '6561', '81']
+  - ['7056', '84', '6889', '83']
+  - ['7396', '86', '7225', '85']
+  - ['7744', '88', '7569', '87']
+  - ['8100', '90', '7921', '89']
+  - ['8464', '92', '8281', '91']
+  - ['8836', '94', '8649', '93']
+  - ['9216', '96', '9025', '95']
+  - ['9600', '98', '9409', '97']
+  - ['10000', '100', '9801', '99']
+  - ['', '', '10201', '101']
+  cs:
+  - ["Jak sešikovat muže do čtvercového tvaru {quadrant proportion}: sudé [počty]", '[Strana]', "Počty mužů ve čtvercovém tvaru: liché", '[Strana]']
+  - ['36', '6', '25', '5']
+  - ['64', '8', '49', '7']
+  - ['100', '10', '81', '9']
+  - ['144', '12', '121', '11']
+  - ['196', '14', '169', '13']
+  - ['256', '16', '225', '15']
+  - ['324', '18', '289', '17']
+  - ['400', '20', '361', '19']
+  - ['484', '22', '441', '21']
+  - ['576', '24', '529', '23']
+  - ['676', '26', '625', '25']
+  - ['784', '28', '729', '27']
+  - ['900', '30', '841', '29']
+  - ['1024', '32', '961', '31']
+  - ['1126[^4]', '34', '1089', '33']
+  - ['1292[^4]', '36', '1225', '35']
+  - ['1444', '38', '1369', '37']
+  - ['1600', '40', '1521', '39']
+  - ['1744[^4]', '42', '1681', '41']
+  - ['1936', '44', '1849', '43']
+  - ['2116', '46', '2025', '45']
+  - ['2304', '48', '2209', '47']
+  - ['2500', '50', '2411[^4]', '49']
+  - ['2704', '52', '2601', '51']
+  - ['2916', '54', '2889[^4]', '53']
+  - ['3136', '56', '3025', '55']
+  - ['3364', '58', '3249', '57']
+  - ['3600', '60', '3481', '59']
+  - ['3844', '62', '3721', '61']
+  - ['4096', '64', '3989[^4]', '63']
+  - ['4356', '66', '4225', '65']
+  - ['4624', '68', '4489', '67']
+  - ['4900', '70', '4761', '69']
+  - ['5184', '72', '5041', '71']
+  - ['5476', '74', '5325[^4]', '73']
+  - ['5776', '76', '5625', '75']
+  - ['6084', '78', '5929', '77']
+  - ['6400', '80', '6241', '79']
+  - ['6724', '82', '6561', '81']
+  - ['7056', '84', '6889', '83']
+  - ['7396', '86', '7225', '85']
+  - ['7744', '88', '7569', '87']
+  - ['8100', '90', '7921', '89']
+  - ['8464', '92', '8281', '91']
+  - ['8836', '94', '8649', '93']
+  - ['9216', '96', '9025', '95']
+  - ['9600[^4]', '98', '9409', '97']
+  - [10 000, '100', '9801', '99']
+  - ['', '', 10 201, '101']
+poznamky:
+- n: 1
+  text: |-
+    Tabule je v použitém exempláři vevázána za [[142|str. 142]], s jejímž textem nesouvisí. Obsahem patří k tabulkám šiků a kroků na [[152|str. 152]] až [[155|155]].
+- n: 2
+  text: |-
+    Pruty (roddes) jsou zde čtvereční a na akr jich jde 160. Všechny řádky vycházejí v jednom poměru, asi 27 čtverečních prutů na 80 mužů. Při prutu o 16 a půl stopy je to na muže asi 92 čtverečních stop, tj. 8,5 m².
+- n: 3
+  text: |-
+    Má být 101: 91 × 101 = 9191, kdežto 91 × 111 by dalo 10 101. Číslo 101 potvrzuje i mřížka a výměra půdy v témž řádku. Součiny v ostatních řádcích souhlasí.
+- n: 4
+  text: |-
+    Osm druhých mocnin je v tisku chybných. Správně má být u strany 34: 1156; 36: 1296; 42: 1764; 98: 9604; 49: 2401; 53: 2809; 63: 3969; 73: 5329. Ostatní čísla souhlasí. V tisku stojí sudé a liché počty ve dvou sloupcích vedle sebe, vzájemně posunutých o půl řádku; strany lichých čtverců udává levý okraj mřížky (u 49 je tam omylem 40).

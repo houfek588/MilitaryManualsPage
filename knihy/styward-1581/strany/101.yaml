@@ -1,0 +1,24 @@
+id: '101'
+list: '101'
+strana: recto
+sken: 111
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: An order to imbattaile 600. men at the sodaine against horsemen and footemen.
+  cs: Jak narychlo sešikovat 600 mužů proti jízdě {horsemen} a pěchotě {footemen}
+- typ: obrazek
+  soubor: obrazec-101.jpg
+  popis: |-
+    Obrazec z písmen: dvě setniny vedle sebe, každá jako šik o 12 řadách po 13 mužích. Tři až čtyři krajní řady na každé straně tvoří pikenýři (p), uvnitř jsou sudličníci (b) a uprostřed praporečník (A), buben (D) a píšťala (F). Každá setnina má 121 pikenýrů a 30 sudličníků. Před šikem stojí čtyři houfy kalivrníků (s) po 7 × 6 mužích (168), na každém křídle houf 7 × 10 (dohromady 140), celkem 308 střelců. Před čelem každé setniny stojí poručík (L) a kapitán (C), za ní tři šikovatelé (S). Všech mužů ve zbrani je v obrazci 610.
+- typ: odstavec
+  de: |-
+    It is appointed vnto two Captaines to bring 600. men to conueie, charge, or doe exploits, as the commaundement of the higher officers shall appoint them. The Captaines aduertised of straights, passages, and scituations of the Countries: also on what part the Enimies be most like to assalt them, must giue order vnto your Officers, to place 13. in front, as before you is mentioned, your Ensigne in the middest with the Billes, your Shotte placed in the Wings as appeareth. At such times as the Enimie shall assault you, ioine both your Bandes, and become one strength, as the ground doth serue. This order is verie necessarie to do manie exploits.
+  cs: |-
+    Dvěma kapitánům {Captaines} je uloženo přivést 600 mužů k doprovodu, útoku nebo k podnikům, jak jim určí rozkaz vyšších důstojníků. Kapitáni, zpraveni o soutěskách, průchodech a poloze krajin a také o tom, ze které strany na ně nepřátelé nejspíš zaútočí, musí dát tvým důstojníkům[^1] rozkaz, aby postavili do čela {front} 13 mužů, jak máš uvedeno výše, prapor {Ensigne} doprostřed k sudličníkům {Billes} a střelce {Shotte} na křídla {Wings}, jak je vidět. Kdykoli tě nepřítel napadne, spoj obě své setniny {Bandes} v jednu sílu, jak dovolí terén. Toto uspořádání je velmi potřebné k mnoha podnikům.
+poznamky:
+- n: 1
+  text: |-
+    Tak v tisku: Styward uprostřed věty přechází ze třetí osoby (kapitáni) do druhé („your Officers“). Podobně i jinde v této kapitole.

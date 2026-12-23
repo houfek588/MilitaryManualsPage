@@ -1,0 +1,36 @@
+id: '010'
+list: '10'
+strana: verso
+sken: 17
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Of the Treasurers office.
+  cs: O úřadě pokladníka {Treasurers}
+- typ: odstavec
+  de: |-
+    This officer is of greate reputation, and hath to his charge committed, the paiments of Coronels, Captaines, and all other officers, he ought in the begining to receiue from the Generall, the true number, both of horse and footemen, within the campe or armie, and by perfect computation, to make a booke howe much is due euerie moneth to euerie Colonell, Captaine, and other officers, as well for themselues as other bands.
+  cs: |-
+    Tento úředník požívá velké vážnosti a je mu svěřeno vyplácení plukovníků {Coronels}, kapitánů {Captaines} a všech ostatních důstojníků. Na začátku má dostat od generála {Generall} pravdivý počet jízdy {horse} i pěchoty {footemen} v ležení {campe} čili ve vojsku {armie} a přesným výpočtem pořídit knihu, kolik každý měsíc náleží každému plukovníkovi, kapitánovi a ostatním důstojníkům, jak pro ně samé, tak pro ostatní setniny {bands}.
+- typ: odstavec
+  de: |-
+    He ought to make his proportion of paie well knowne to the Generall, whereby the Generall might accordinglie make his prouision, that moneie be not wanting to paie the souldiers.
+  cs: |-
+    Svůj rozpočet žoldu {paie} má dát generálovi dobře na vědomí, aby se generál mohl podle toho zařídit a nechyběly peníze na výplatu vojáků.
+- typ: odstavec
+  de: |-
+    He ought to conferre with the maister of the victuals to see how he is furnished, and accordinglie, to disburse vnto him that he be not destitute of prouision.
+  cs: |-
+    Má se domlouvat s proviantmistrem {maister of the victuals}, aby viděl, jak je zásoben, a podle toho mu vyplácet peníze, aby nezůstal bez zásob.
+- typ: odstavec
+  de: |-
+    He ought in like sort to make alowaunce when neede shall bee, to the maister of the ordinaunce, for supplieng his store of munition, as hee shall see cause, by reason of the consuming of the olde, or anie importaunt seruice to be done.
+  cs: |-
+    Stejným způsobem má v případě potřeby poskytnout peníze zbrojmistrovi {maister of the ordinaunce} na doplnění jeho zásoby munice, uzná-li to za důvodné, protože se stará spotřebovala nebo protože se má vykonat nějaká důležitá služba.
+- typ: odstavec
+  de: |-
+    Hee must conferre with the muster maister to see how the bands be furnished, and what souldiers bee slaine, when and howe manie, and when newe supplie is made, deliuering paie to euerie Colonell, and Captaine accordinglie, keeping their warraunts for his discharge.
+  cs: |-
+    Musí se domlouvat s přehlídkovým komisařem {muster maister}, aby viděl, jak jsou setniny vybaveny, kteří vojáci padli, kdy a kolik jich bylo a kdy se [mužstvo] nově doplnilo. Podle toho má vydávat žold každému plukovníkovi a kapitánovi a ponechat si jejich potvrzení jako doklad k vyúčtování.

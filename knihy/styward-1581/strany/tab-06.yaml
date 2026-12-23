@@ -1,0 +1,62 @@
+id: tab-06
+list: skládaná tabule 6
+strana: recto
+sken: 151
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: THE PLAT FOR INCAMPING.
+  cs: Plán ležení {INCAMPING}[^1]
+- typ: obrazek
+  soubor: tab-06.jpg
+  popis: |-
+    Půdorys čtvercového ležení. Uprostřed stojí velký kruhový stan s praporkem, stan generála. Dvě široké ulice se u něho kříží a dělí ležení na čtyři stejné čtvrti; vlevo a vpravo vedou po dřevěných mostech přes příkop.
+    Kolem stanu je šest okruhů obydlí a tržišť, oddělených ulicemi s nápisem WAYE, a úplně vně podél příkopu pás pro děla. Každý okruh je širokými ulicemi rozdělen na čtyři díly ve tvaru úhelníku. Nápisy běží po obvodu z jednoho dílu do druhého, takže se věta čte teprve v celém okruhu. Místo nápisů jsou v dolní části obrázky obyvatel: jezdci v plné zbroji s kopím, lehčí jezdci s kopím, kupec se soumarem, výčepní u sudu, pikenýři a arkebuzíři.
+    Po obvodu stojí děla namířená přes příkop, tři na každé straně každé čtvrti, a mezi nimi v dolní polovině leží sudy s prachem, koule a nabijáky a chodí dělostřelci. V rozích vybíhají do příkopu čtyři zaoblené bašty se strážemi, koulemi a sudy; z každé míří podél příkopu dvě děla. Děl je dohromady 32.
+- typ: tabulka
+  de:
+  - ['[Place]', '[Inscription]']
+  - ['[The outermost ring, along the trench]', THE SLAWTER HOVSES AND PLACES OF DEFENCE FOR THE ARTILERYE]
+  - ['[The second ring]', THE LODGINGES OF THOSE THAT HATHE THE CHARGE OF THE ARTILERYE]
+  - ['[The third ring]', A LODGINGE APOINTED FOR THE ARGWBVSIERS]
+  - ['[The fourth ring]', A LODGINGE FOR THE PICKES]
+  - ['[The fift ring]', 'MARCHANTS, VICTVALERS, MERCHANTS, VICTVALERS, MERCHANTS, VICTVALERS']
+  - ['[The sixt ring]', THE LODGINGE APOINTED FOR THE LAWNCIS]
+  - ['[The innermost ring, about the tent]', THE LODGINGE FOR THE MEN OF ARMES]
+  - ['[Between the rings]', WAYE]
+  - ['[The street on the left]', THE BROADE WAYE PASSE 30 d]
+  - ['[The street below]', THE BROADE WAYE PASSES 30 d]
+  - ['[The streets above and on the right]', MARCHANTS ARTIFICERS AND VICTVALERS]
+  - ['[The trench]', THE TRNCHE 80 PASSIS IN BREADTHE AND 20 PASSIS IN DEPTHE]
+  cs:
+  - ['[Místo]', '[Nápis]']
+  - ['[Vnější okruh podél příkopu]', 'kasematy {SLAWTER HOVSES}[^2] a obranná místa pro dělostřelectvo {ARTILERYE}']
+  - ['[Druhý okruh]', 'obydlí těch, kdo mají na starosti dělostřelectvo']
+  - ['[Třetí okruh]', 'obydlí určené pro arkebuzíry {ARGWBVSIERS}']
+  - ['[Čtvrtý okruh]', 'obydlí pro pikenýry {PICKES}']
+  - ['[Pátý okruh]', 'kupci, markytáni {VICTVALERS}, kupci, markytáni, kupci, markytáni[^3]']
+  - ['[Šestý okruh]', 'obydlí určené pro kopiníky {LAWNCIS}']
+  - ['[Vnitřní okruh kolem stanu]', 'obydlí pro kyrysníky {MEN OF ARMES}']
+  - ['[Mezi okruhy]', ulice]
+  - ['[Ulice vlevo]', 'široká ulice, 30 kroků[^4]']
+  - ['[Ulice dole]', 'široká ulice, 30 kroků']
+  - ['[Ulice nahoře a vpravo]', 'kupci, řemeslníci a markytáni']
+  - ['[Příkop]', 'příkop {TRNCHE},[^5] 80 kroků na šířku a 20 kroků do hloubky']
+poznamky:
+- n: 1
+  text: |-
+    Tabule patří k oddílu o uspořádání ležení na [[125|str. 125]] až [[129|129]]; v použitém exempláři je vevázána za [[128|str. 128]]. Na [[129|str. 129]] Styward píše, že tento způsob táboření zčásti převzal ze starověku a zčásti napodobil Turky. Pořadí obydlí odpovídá textu na [[126|str. 126]]: kolem generála kyrysníci, dále kopiníci, pikenýři a vně arkebuzíři. Zvláštní místo pro lehkou jízdu, o níž text mluví, na plánu vyznačeno není. V tabulce jsou nápisy sestaveny do souvislých vět, slova „a lodginge“ (3. a 4. okruh) začínají na plánu dvakrát, vlevo dole a vpravo nahoře.
+- n: 2
+  text: |-
+    „Slawter hovses“, doslova jatky: v dobové angličtině výraz pro kasematy, krytá postavení, z nichž se střílelo do příkopu. Stejně vykládá slovo „casamatta“ Robert Barret (1598, slovník na konci knihy).
+- n: 3
+  text: |-
+    Dva poslední díly pátého okruhu, dole po obou stranách široké ulice, nemají nápis, ale obrázky: vlevo muž s nákladem na zádech a kupec se soumarem, vpravo muž čepující ze sudu a druhý při práci u kádě nebo špalku.
+- n: 4
+  text: |-
+    Za číslem 30 stojí u obou ulic znak podobný písmenu d s křížkem na dříku; patrně zkratka, jejíž význam se nepodařilo určit.
+- n: 5
+  text: |-
+    V tisku chybně „trnche“ místo „trenche“. O šířce příkopu 80 kroků viz [[128|str. 128]]; hloubku 20 kroků text neuvádí. Při kroku po pěti stopách, s nímž počítá tabulka na [[152|str. 152]], by to bylo 100 stop (asi 30 m), což je na polní příkop sotva myslitelné.

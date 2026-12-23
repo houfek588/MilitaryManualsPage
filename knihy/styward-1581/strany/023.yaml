@@ -1,0 +1,20 @@
+id: '023'
+list: '23'
+strana: recto
+sken: 30
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    must multiplie by the number of souldiers which you will haue placed in the battell, then deuide the product by .1000. and after from the product you must take the quadrate roote which will shew the number of the souldiers which doe enter by the rankes. Then if you diuide by the same root aboue mentioned, which must bee placed in the battaile, the quotient shall shewe the number of the rankes, and that number which doth amount in the last diuision, shall shewe the number of them which cannot come into the order of the battaile, but maie be vsed as is said before diuers waies. But to constitute that forme of battaile which is called the quadrate in respect of the men themselues, it cannot otherwise be brought to passe, but by taking out the quadrate roote from the number of the souldiers, and that roote shall be the number of them that must enter by the rankes, as also it must be the number of the rankes themselues. When all this is done and the battaile thus appointed, next is, that by proclamation he giue in charge to euerie one to keepe his order, and besides the better to see it in his owne person he must ride vp and downe the armie, beeing assisted with the foure Corporals & the Sergeants of bands, to whom to haue them the better obeied, he must giue their charge openlie, and in the sight and hearing of all, willing them to be warie and diligent in seeing that none breake their rankes: and hee must commaund by name all Captaines & officers, that they remoue not from those places which they are appointed vnto, and in especiall from those places most to be feared, and of greatest importaunce, as by the voward, rereward, the flankes and sleeues of shot, and the same must be obserued in all other battailes and actions, who must of necessitie vse more then one, he must haue regarde, that he in no wise vse rough wordes to his souldiers, but modest
+  cs: |-
+    musíš vynásobit počtem vojáků, které chceš do šiku {battell} postavit. Součin pak vyděl 1000 a z výsledku vytáhni druhou odmocninu {quadrate roote}; ta ukáže počet vojáků, kteří vstoupí do [jedné] řady {rankes}. Vydělíš-li potom touto odmocninou [počet mužů], který má být do šiku postaven, podíl ukáže počet řad a číslo, které při posledním dělení zbude, ukáže počet těch, kdo se do pořádku šiku nevejdou, ale lze jich použít různě, jak bylo řečeno výše.[^1] Chceme-li však sestavit ten šik, který se nazývá čtvercový co do mužstva,[^2] nelze to provést jinak než tak, že se z počtu vojáků vytáhne druhá odmocnina: ta bude počtem těch, kdo vstoupí do [jedné] řady, a zároveň počtem samých řad. Když je toto všechno hotovo a šik takto rozvržen, má [nejvyšší šikovatel] dále veřejným vyhlášením každému přikázat, aby zachovával svůj pořádek. A aby na to sám osobně lépe dohlédl, musí jezdit podél vojska {armie} sem a tam, provázen čtyřmi [polními] kaprály {foure Corporals} a šikovateli {Sergeants} setnin {bands}. Aby jich lidé lépe poslouchali, musí jim úkol uložit veřejně, před očima a ušima všech, a nařídit jim, aby bedlivě a pilně dohlíželi, že nikdo nenaruší řady. Musí také jmenovitě přikázat všem kapitánům {Captaines} a důstojníkům, aby se nevzdalovali z míst, na něž jsou určeni, a zvláště z těch, kde hrozí největší nebezpečí a na nichž nejvíc záleží, jako u předvoje {voward}, zadního voje {rereward}, boků {flankes} a rukávů střelců {sleeues of shot}. Totéž je třeba zachovávat ve všech ostatních šicích a akcích, neboť jich nutně musí užívat víc než jeden druh. Musí dbát, aby se svými vojáky v žádném případě nemluvil hrubými slovy, nýbrž užíval umírněnou
+poznamky:
+- n: 1
+  text: |-
+    Tartagliův příklad (1554, list 46 r): 3500 × 2401 = 8 403 500, děleno 1000 = 8403; odmocnina 91 je počet mužů v řadě, 3500 : 91 dá 38 řad a zbude 42 mužů. Přepočet souhlasí.
+- n: 2
+  text: |-
+    Marginálie: *Of the quadrant battell of men.* – O šiku čtvercovém co do mužstva.

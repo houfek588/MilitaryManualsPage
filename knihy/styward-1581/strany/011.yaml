@@ -1,0 +1,45 @@
+id: '011'
+list: '11'
+strana: recto
+sken: 18
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Hee ought also at the paie daie to conferre with the maister of the ordinaunce, and maister of the victuals to see what is due vnto the Prince by the Colonell and Captaines for munition and victualles, and to deduct so much in their wages.
+  cs: |-
+    V den výplaty se má také domluvit se zbrojmistrem {maister of the ordinaunce} a proviantmistrem {maister of the victuals}, aby viděl, co plukovník {Colonell} a kapitáni {Captaines} dluhují knížeti za munici a potraviny, a tolik jim srazit z platu.
+- typ: odstavec
+  de: |-
+    This officer ought to be a man of great wisdome, and well experienced in martiall affaires: because he is vsed in counsell, where he is to speake his opinion in all exploites of importaunce, although they concerne not directlie his office.
+  cs: |-
+    Tento důstojník má být muž veliké moudrosti a dobře zkušený ve válečných věcech, protože se ho užívá v radě, kde má říkat své mínění o všech důležitých podnicích, i když se přímo netýkají jeho úřadu.
+- typ: nadpis
+  uroven: 2
+  de: Of the Maister of the ordinance.
+  cs: O zbrojmistrovi
+- typ: odstavec
+  de: |-
+    This officer beeing one of the chiefest officers, for that the charge of all the artilerie and munition for the warres is committed vnto him, woulde be a man of learning and experience, whereby hee shall the better conceiue anie exploite, wherein a verie good wit without experience shall bee amazed.
+  cs: |-
+    Tento důstojník patří k nejpřednějším, protože je mu svěřena péče o všechno dělostřelectvo {artilerie} a munici pro válku. Má to být muž učený a zkušený, aby lépe pochopil každý podnik, v němž by i velmi dobrý důvtip bez zkušenosti byl bezradný.
+- typ: odstavec
+  de: |-
+    He ought to be studied in histories the better to consider of such strategems as heeretofore by other noble souldiers hath bene vsed, the sundrie sortes of ingennes to assault and defende, also howe to passe Bridges and Waters, with other inuentions for conueieng of greate ordinaunce ouer marshes.
+  cs: |-
+    Má mít nastudované dějiny, aby mohl lépe uvažovat o válečných lstech, jichž dříve užívali jiní urození vojáci, o rozličných strojích k útoku a obraně, o tom, jak přecházet mosty a vody, i o jiných vynálezech, jak přepravovat velká děla {greate ordinaunce} přes bažiny.
+- typ: odstavec
+  de: |-
+    He ought to be studied in the mathameticalles, considering he shall be the better able to shoote at anie randons, to conueie mines vnder the earth, to anie curtaine, Bulwarke, or other place that shall be determined to be torne a peeces.
+  cs: |-
+    Má být vzdělán v matematice, neboť pak bude lépe schopen střílet při jakémkoli náměru[^1] a vést pod zemí miny {mines} ke kterékoli kurtině {curtaine}, baště {Bulwarke} nebo jinému místu, které má být roztrháno na kusy.
+- typ: odstavec
+  de: |-
+    Hee ought to fore-cast what quantitie of shot, powder, &c. shall be requisite for anie batterie or other exploite, & to set out in due proportion euerie particular
+  cs: |-
+    Má předem odhadnout, jaké množství střel, prachu atd. bude třeba pro kteroukoli baterii {batterie} nebo jiný podnik, a v náležitém poměru rozvrhnout každé jednotlivé
+poznamky:
+- n: 1
+  text: |-
+    Random (v tisku „randons“) je střelba se zvednutou hlavní na větší dálku, opak přímého výstřelu (point blank).

@@ -1,0 +1,64 @@
+id: '073'
+list: '73'
+strana: recto
+sken: 80
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    The first.
+  cs: |-
+    První[^1]
+- typ: obrazek
+  soubor: obrazec-073.jpg
+  popis: |-
+    Pochodový sloupec sta mužů po třech v řadě. Nahoře nápis The Voward – předvoj, pod ním L – poručík a C – kapitán. Shora 25 s (střelci), 20 p (pikenýři), 10 b (sudličníci) kolem A – praporečníka a DF – bubna a píšťaly, 20 p a 25 s; celkem 34 řad. Dole S – šikovatel a nápis The Rereward – zadní voj.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    The second.
+  cs: |-
+    Druhý
+- typ: obrazek
+  soubor: obrazec-073b.jpg
+  popis: |-
+    Čtvercový šik sta mužů o devíti zástupech a dvanácti řadách. V rozích stojí čtyři oddíly po 12 s (střelci), další dvě s jsou uprostřed předních a zadních pikenýrů, celkem 50. Pikenýři (p) jsou ve čtyřech částech: 11 vpředu, 11 vzadu a po 9 na obou bocích, celkem 40. Uprostřed 10 b (sudličníci) kolem A – praporečníka a DF – bubna a píšťaly. Nad šikem S – šikovatel, pod ním L – poručík a C – kapitán.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    The third.
+  cs: |-
+    Třetí
+- typ: obrazek
+  soubor: obrazec-073c.jpg
+  popis: |-
+    Pochodový sloupec po pěti v řadě. Nahoře nápis The Voward – předvoj, pod ním L – poručík a C – kapitán. Shora 5 řad s (25 střelců), 4 řady p (20 pikenýrů), 12 b (sudličníci) kolem A – praporečníka a DF – bubna a píšťaly, 4 řady p (20) a 5 řad s (25). Dole S – šikovatel a nápis The rereward – zadní voj.
+- typ: odstavec
+  de: |-
+    To augment from three vnto fiue.
+  cs: |-
+    Jak rozšířit [řadu] ze tří na pět.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    The fourth.
+  cs: |-
+    Čtvrtý
+- typ: obrazek
+  soubor: obrazec-073d.jpg
+  popis: |-
+    Šik po sedmi v řadě. Nahoře S – šikovatel, pod ním 3 řady po 7 p (pikenýři) a 4 řady, v nichž po dvou p z každé strany svírá 10 b (sudličníky) s A – praporečníkem a DF – bubnem a píšťalou. Na každém křídle stojí 15 s (střelci) po třech v pěti řadách. Pod čtvercem jsou mezi L – poručíkem a C – kapitánem 3 p a vzadu 3 řady po 7 s (21 střelců). Celkem 40 pikenýrů, 51 střelců a 10 sudličníků. Dole nápis The Rereward – zadní voj.
+- typ: odstavec
+  de: |-
+    These foure containe one hundred men a peece.
+  cs: |-
+    Každý z těchto čtyř [obrazců] obsahuje sto mužů.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Výklad ke všem čtyřem obrazcům je na [[072|str. 72]].
+- n: 2
+  text: |-
+    Přesně sto písmen pro mužstvo mají jen první dva obrazce. Ve třetím je jich 102 (o dva sudličníky víc), ve čtvrtém 101 (o jednoho střelce víc).

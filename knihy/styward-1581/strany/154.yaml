@@ -1,0 +1,86 @@
+id: '154'
+list: '154'
+strana: verso
+sken: 187
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 'A TABLE TO KNOWE HOW MVCH ground will conteine a quadrant battell of people, of people & ground, & twofolde, and how manie paces they require in their battels, from 500. to 10000. verie necessarie for the Sergeant maior or the Captaines.'
+  cs: 'Tabulka, z níž se pozná, kolik místa zabere šik čtvercový co do mužstva {quadrant battell of people}, [šik] co do mužstva a plochy a [šik] dvojnásobný {twofolde} a kolik kroků {paces} tyto šiky {battels} potřebují při 500 až 10 000 mužích; velmi potřebná nejvyššímu šikovateli {Sergeant maior} nebo kapitánům {Captaines}[^1]'
+- typ: nadpis
+  uroven: 3
+  de: 'Quadrant Battels.'
+  cs: 'Čtvercové šiky'
+- typ: tabulka
+  de:
+  - ['[Men]', '[In length]', '[Paces in length]', '[Ouerplus]', '[In breadth]', '[Paces in breadth]']
+  - ['500.', '22. in length', '30. pac. 4. foot', '16. men ouer', '22. in breadth', '13. pa. 2. foote']
+  - ['1000.', '31. in length', '43. pa. 2. foote', '8. men ouer', '32. in breadth', '19. pa. 1. foot']
+  - ['2000.', '44. in length', '61. pa. 3. foot', '20. men ouer', '45. in breadth', '27. paces']
+  - ['3000.', '54. in length', '71. pa. 3. foot', '30. men ouer', '55. in breadth', '33. paces']
+  - ['4000.', '63. in length', '88. pa. 1. foot', '31. men ouer', '63. in breadth', '37. pa. 4. foot']
+  - ['5000.', '70. in length', '98. paces', '30. men ouer', '71. in breadth', '42. pa. 3. foot']
+  - ['6000.', '77. in length', '170. pac 1 foot', '71. men ouer', '77. in breadth', '46. pa. 1. foot']
+  - ['7000.', '83. in length', '116. pa. 1. foot', '28. men ouer', '84. in breadth', '50. pa. 1. foot']
+  - ['8000.', '89. in length', '124. pa. 3. foot', '79. ouerplus', '89. in breadth', '53. paces 2. fo']
+  - ['9000.', '94. in length', '131 pa. 3. foot', '70. men ouer', '95. in breadth', '55. paces']
+  - ['10000.', '100. in length', '140. paces', '', '100. in breadth', '60. paces']
+  cs:
+  - ['[Mužů]', '[Na délku]', '[Kroků na délku]', '[Přebytek]', '[Na šířku]', '[Kroků na šířku]']
+  - ['500', '22 na délku', '30 kroků 4 stopy', '16', '22 na šířku', '13 kroků 2 stopy[^2]']
+  - ['1000', '31 na délku', '43 kroků 2 stopy', '8', '32 na šířku', '19 kroků 1 stopa']
+  - ['2000', '44 na délku', '61 kroků 3 stopy', '20', '45 na šířku', '27 kroků']
+  - ['3000', '54 na délku', '71 kroků 3 stopy[^2]', '30', '55 na šířku', '33 kroků']
+  - ['4000', '63 na délku', '88 kroků 1 stopa', '31', '63 na šířku', '37 kroků 4 stopy']
+  - ['5000', '70 na délku', '98 kroků', '30', '71 na šířku', '42 kroků 3 stopy']
+  - ['6000', '77 na délku', '170 kroků 1 stopa[^2]', '71', '77 na šířku', '46 kroků 1 stopa']
+  - ['7000', '83 na délku', '116 kroků 1 stopa', '28', '84 na šířku', '50 kroků 1 stopa[^2]']
+  - ['8000', '89 na délku', '124 kroků 3 stopy', '79', '89 na šířku', '53 kroků 2 stopy']
+  - ['9000', '94 na délku', '131 kroků 3 stopy', '70', '95 na šířku', '55 kroků[^2]']
+  - ['10 000', '100 na délku', '140 kroků', '–', '100 na šířku', '60 kroků']
+- typ: nadpis
+  uroven: 3
+  de: 'Battels of people and ground.'
+  cs: 'Šiky co do mužstva a plochy[^3]'
+- typ: tabulka
+  de:
+  - ['[Men]', '[In length]', '[Paces in length]', '[Ouerplus]', '[In breadth]', '[Paces in breadth]']
+  - ['500.', '14. in length', '19. paces 3. foote', '10. ouerplus', '35. in breadth', '21. paces']
+  - ['1000.', '22 in length', '30. paces 4 foote', '', '50. in breadth', '30. paces']
+  - ['2000.', '29. in length', '40. paces 3 foote', '28. ouerplus', '68. in breadth', '40. paces 4. foote']
+  - ['3000.', '36. in length', '50. paces 2 foote', '12. ouerplus', '83. in breadth', '49. paces 4. foote']
+  - ['4000.', '41. in length', '57. paces 2. foote', '23. ouerplus', '97. in breadth', '58. paces 1. foote']
+  - ['5000.', '46. in length', '64. paces 2 foote', '32. ouerplus', '108. in breadth', '64 paces 4. foot']
+  - ['6000.', '50. in length', '70. paces', '', '120. in breadth', '72 paces']
+  - ['7000.', '55. in length', '77. paces', '15. ouerplus', '127. in breadth', '76. paces 1. foot']
+  - ['8000.', '58. in length', '81. paces 1 foote', '57. ouerplus', '137. in breadth', '89. paces 1. foot']
+  - ['9000.', '62. in length', '86. paces 4. foote', '10. ouerplus', '145. in breadth', '87. paces']
+  - ['10000.', '65. in length', '91. paces', '55. ouerplus', '153. in breadth', '91. paces 4. foote']
+  cs:
+  - ['[Mužů]', '[Na délku]', '[Kroků na délku]', '[Přebytek]', '[Na šířku]', '[Kroků na šířku]']
+  - ['500', '14 na délku', '19 kroků 3 stopy', '10', '35 na šířku', '21 kroků']
+  - ['1000', '22 na délku[^4]', '30 kroků 4 stopy', '–', '50 na šířku', '30 kroků']
+  - ['2000', '29 na délku', '40 kroků 3 stopy', '28', '68 na šířku', '40 kroků 4 stopy']
+  - ['3000', '36 na délku', '50 kroků 2 stopy', '12', '83 na šířku', '49 kroků 4 stopy']
+  - ['4000', '41 na délku', '57 kroků 2 stopy', '23', '97 na šířku', '58 kroků 1 stopa']
+  - ['5000', '46 na délku', '64 kroků 2 stopy', '32', '108 na šířku', '64 kroků 4 stopy']
+  - ['6000', '50 na délku', '70 kroků', '–', '120 na šířku', '72 kroků']
+  - ['7000', '55 na délku', '77 kroků', '15', '127 na šířku', '76 kroků 1 stopa']
+  - ['8000', '58 na délku', '81 kroků 1 stopa', '57[^4]', '137 na šířku', '89 kroků 1 stopa[^4]']
+  - ['9000', '62 na délku', '86 kroků 4 stopy', '10', '145 na šířku', '87 kroků']
+  - ['10 000', '65 na délku', '91 kroků', '55', '153 na šířku', '91 kroků 4 stopy']
+poznamky:
+- n: 1
+  text: |-
+    V tisku stojí obě tabulky vedle sebe a údaje jsou spojeny svorkami; edice je rozepisuje pod sebe. Délka je počet řad za sebou (na muže 7 stop), šířka počet mužů vedle sebe (na muže 3 stopy), krok má 5 stop; přebytek jsou muži, kteří zbudou mimo šik. Dvojnásobné šiky jsou na [[155|str. 155]].
+- n: 2
+  text: |-
+    Chyby předlohy, stejné v obou vydáních. Podle výpočtu má být: 500 mužů – 13 kroků 1 stopa na šířku (číslice 2 je na skenu nezřetelná); 3000 – 75 kroků 3 stopy na délku; 6000 – 107 kroků 4 stopy na délku; 7000 – 50 kroků 2 stopy na šířku; 9000 – 57 kroků na šířku. Druhé vydání má navíc u 7000 mužů chybně 89 na šířku a 110 kroků na délku.
+- n: 3
+  text: |-
+    Šik, který je čtvercem co do plochy: na šířku má víc mužů než na délku, ale obě strany zaujímají přibližně stejný počet kroků.
+- n: 4
+  text: |-
+    Chyby předlohy, stejné v obou vydáních. U 1000 mužů počty nesedí: 22 × 50 je 1100; vyhovělo by 20 na délku, kroky však odpovídají číslu 22. U 8000 mužů má být přebytek 54 a 82 kroků 1 stopa na šířku.

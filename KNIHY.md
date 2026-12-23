@@ -1,6 +1,6 @@
 # Knihy edice
 
-Katalog knih v `knihy/` (35 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
+Katalog knih v `knihy/` (36 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
 Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání knihy [PRIDANI_KNIHY.md](PRIDANI_KNIHY.md).
 Údaje o knize a skenu jsou závazně v `knihy/<kniha>/kniha.yaml` – při přidání knihy doplň i tento přehled.
 
@@ -124,6 +124,15 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   strana N = sken N + 7; `de` sleduje první vydání, `zdroje/tcp/NNNN.txt` je přepis **druhého vydání** „Newly perused“
   (EEBO-TCP A15466, 56 stran) rozdělený podle stran prvního – liší se pravopisem a jednotlivými slovy; druhý snímek téže
   sazby (`…_williams-sir-roger_1590`, snímek = sken + 2) je ostřejší)
+- `styward-1581` (Thomas Styward, The Pathwaie to Martiall Discipline, Londýn 1581 – **anglický originál**, `jazyk: en`,
+  stránkováno `001`–`167`; úřady vojska, artikule pole, výcvik setniny, šiky 100–2000 mužů, pochod, ležení, bitva) má
+  předsádku `titul`, `erb`, `venovani-1…3`, `ctenari-1…2`, `verse`, devět skládaných tabulí `tab-01…09` a na konci
+  `obsah-1…4`. Tabule posouvají převod na sken, úplný je v `sken.poznamka`. `de` sleduje **první vydání** (STC 23413,
+  mikrofilm Early English Books v Internet Archive), `zdroje/tcp/NNNN.txt` je přepis **druhého vydání** 1582 (EEBO-TCP
+  A13122), přetištěného stranu po straně, ale s jinými slovy a čísly; strany 22, 23, 167, předmluvy a obsah v něm
+  chybějí. Druhý exemplář prvního vydání (`…_the-pathwale-to-martiall_styward-thomas_1581`, jen do str. 122) je čistší
+  a má opravy sazby během tisku; z něj jsou výřezy šiků `obrazec-<strana>.jpg` a většina tabulí. Dva výřezy (067, 073) mají
+  okolní text zakrytý tónem papíru, tabule jsou složené ze dvou půlek.
 - `hohenspach-1577` (Stanislaus Hohenspach, Feldtschreiberey, Heidelberg 1577; SBB Hu 21700, PPN831996242) je
   foliovaná: fol. N r = sken 2N + 19 (`001r`–`036r`), úvod `titul`, `venovani-1…10`, skládaná tabule `wachtzedel`.
   Obrazový server SBB automatické dotazy odmítá, proto jsou skeny stran uloženy v knize (`obrazky/sken-NNNN.jpg`,
@@ -252,6 +261,12 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
   [bim_early-english-books-1475-1640_a-briefe-discourse-of-wa_williams-sir-roger_1590_1](https://archive.org/details/bim_early-english-books-1475-1640_a-briefe-discourse-of-wa_williams-sir-roger_1590_1)
   – volné dílo; opora přepisu [EEBO-TCP A15466](https://github.com/textcreationpartnership/A15466) (2. vydání, STC 25733) –
   CC0 1.0.
+- `styward-1581` – Thomas Styward, *The Pathwaie to Martiall Discipline*, Londýn, Thomas East pro Mylese Jenyngse, 1581
+  (STC 23413). Sken: mikrofilm Early English Books v Internet Archive,
+  [bim_early-english-books-1641-1700_the-path-waie-to-martial_styward-thomas_1581](https://archive.org/details/bim_early-english-books-1641-1700_the-path-waie-to-martial_styward-thomas_1581)
+  – volné dílo; výřezy obrazců a kontrola čtení podle druhého exempláře
+  [bim_early-english-books-1475-1640_the-pathwale-to-martiall_styward-thomas_1581](https://archive.org/details/bim_early-english-books-1475-1640_the-pathwale-to-martiall_styward-thomas_1581);
+  opora přepisu [EEBO-TCP A13122](https://github.com/textcreationpartnership/A13122) (2. vydání, 1582) – CC0 1.0.
 - `barret-1598` – Robert Barret, *The Theorike and Practike of Moderne Warres*, Londýn, 1598 (STC 1500; ESTC S100498).
   Sken: mikrofilm Early English Books 1475–1640 v Internet Archive,
   [bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598](https://archive.org/details/bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598)

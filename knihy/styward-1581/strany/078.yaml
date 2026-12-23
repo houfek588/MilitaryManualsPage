@@ -1,0 +1,44 @@
+id: 078
+list: '78'
+strana: verso
+sken: 85
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    The first.
+  cs: |-
+    První[^1]
+- typ: obrazek
+  soubor: obrazec-078.jpg
+  popis: |-
+    Pochodový sloupec dvou set mužů sestavený z tiskařských písmen, 41 řad po pěti (tři řady kolem praporu nejsou plné, proto je jich o jednu víc než v textu). Nahoře nápis „The Voward“ (předvoj), L (poručík) a C (kapitán). Pak následuje 10 řad kalivrníků (s, 50 mužů), 8 řad pikenýrů (p, 40), 5 řad s 20 sudličníky (b) kolem praporečníka (A), bubnu a píšťaly (D F), dalších 8 řad pikenýrů (40) a 10 řad kalivrníků (50). Dole dvě S (šikovatelé) a nápis „The rereward“ (zadní voj).
+- typ: nadpis
+  uroven: 3
+  de: |-
+    The second.
+  cs: |-
+    Druhý
+- typ: obrazek
+  soubor: obrazec-078b.jpg
+  popis: |-
+    Široký šik dvou set mužů z tiskařských písmen. Pod nápisem „The Voward“ (předvoj) čtyři řady po patnácti střelcích: v první samí kalivrníci (s), v dalších třech uprostřed po pěti lučištnících (a); celkem 45 kalivrníků a 15 lučištníků. Za nimi L (poručík) a C (kapitán) a šik 15 mužů široký a 7 řad hluboký: 80 pikenýrů (p) a uvnitř 20 sudličníků (b) kolem praporečníka (A), bubnu a píšťaly (D F). Vzadu dvě S (šikovatelé), nápis „The Rereward“ (zadní voj) a po obou stranách 30 lučištníků (písmeno a je otočeno dozadu) a 10 kalivrníků.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    The third.
+  cs: |-
+    Třetí[^2]
+- typ: obrazek
+  soubor: obrazec-078c.jpg
+  popis: |-
+    Čtvercový šik dvou set mužů z tiskařských písmen. Pod nápisem „The Voward“ (předvoj) dvě řady po deseti střelcích (s), pak L (poručík) a C (kapitán). Vlastní čtverec 10 × 10 tvoří 80 pikenýrů (p) a uvnitř 19 sudličníků (b) s bubnem a píšťalou (D F). Na každém boku stojí 30 střelců (6 řad po pěti), vzadu dvě S (šikovatelé) a dvě řady po deseti střelcích. Dole nápis „The rereward“ (zadní voj).
+poznamky:
+- n: 1
+  text: |-
+    Obrazce k prvnímu až třetímu pořadí ze [[077|str. 77]].
+- n: 2
+  text: |-
+    Text žádá na boky lučištníky (a), obrazec tam má kalivrníky (s). Chybí v něm také písmeno A pro praporečníka.

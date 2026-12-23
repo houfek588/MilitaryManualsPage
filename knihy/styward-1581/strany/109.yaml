@@ -1,0 +1,34 @@
+id: '109'
+list: '109'
+strana: recto
+sken: 122
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: An order to imbattaile a Coronels charge.
+  cs: Jak sešikovat velení plukovníka {Coronels}[^1]
+- typ: odstavec
+  de: |-
+    Coronels and Chieftaines who oft times according to their experience & worthines of seruice haue the charge & leding of 15.C. men more or lesse, to whom is committed diuers sundrie exploits and points of seruice in the field, whereof they discrie anie multitude of horsmen, pretending for to charge them and to enuiron your battell, hauing no waghon, borough, or pale of carriages, water, hedge, ditch, or other succours, but onelie the strength of their manuall weapons and pollicie of defence vpon sight of the enimies, must cast the voward and rereward to become one strength, and to serue close together, to couch, crosse, and defend, as by this order maie appeare. The three outmost ranks faire armed and skilfull Gentlemen and others, doe pitch their pikes on the ground, couching and crossing the same, the two ranks next giuing the push at the length of the pikes, the shot placed within the pikes for safegard, shoot and charge stil in their places. This order to encounter with footmen if it bee possible, will recouer the aduauntage of winde, hill, and Sunne, in good order, on the one side of the hill to ioine in fight, where God giueth the victorie before these same encounterers.
+  cs: |-
+    Plukovníci a velitelé mívají podle svých zkušeností a zásluh ve službě často na starosti a pod svým vedením asi 1500 mužů a svěřují se jim rozličné podniky a úkoly v poli. Spatří-li [při nich] množství jezdců {horsmen}, kteří na ně zamýšlejí zaútočit a obklíčit jejich šik {battell}, a nemají-li vozovou hradbu {waghon, borough}[^2] ani ohrazení z vozů, vodu, živý plot, příkop nebo jinou pomoc, nýbrž jen sílu svých ručních zbraní a obranný důvtip, musí při spatření nepřátel svést předvoj {voward} a zadní voj {rereward} v jednu sílu a těsně se sevřít, sklonit [píky],[^3] zkřížit je a bránit se, jak je vidět v tomto uspořádání. Tři krajní řady {ranks}, dobře vyzbrojení a zkušení šlechtici a jiní, opřou píky {pikes} o zem, skloní je a zkříží; další dvě řady bodají na délku pik; střelci {shot}, postavení pro bezpečí mezi pikami, střílejí a nabíjejí stále na svých místech. Má-li se toto uspořádání střetnout s pěšími {footmen}, mají, je-li to možné, získat výhodu větru, kopce a slunce a v dobrém pořádku se pustit do boje po jedné straně kopce, kde Bůh dá vítězství před těmito protivníky.[^4]
+- typ: odstavec
+  de: |-
+    Reuiue your souldiers with meate, drinke, and good counsaile, and with comfortable words to animate and encourage the same.
+  cs: |-
+    Posilni své vojáky jídlem, pitím a dobrou radou a útěšnými slovy je povzbuzuj a dodávej jim odvahy.
+poznamky:
+- n: 1
+  text: |-
+    Charge = velení, svěřený oddíl; zde asi 1500 mužů. Obrazec k tomuto oddílu je na skládané tabuli vevázané před touto stranou: [[tab-02|velení plukovníka v dvojnásobném šiku se zkříženými píkami]].
+- n: 2
+  text: |-
+    Tisk má mezi slovy „waghon“ a „borough“ čárku (druhé vydání tečku); jde nejspíš o jedno slovo, „wagon-borough“, anglickou podobu německého Wagenburg, vozová hradba.
+- n: 3
+  text: |-
+    Druhé vydání má omylem „touch“ (dotýkat se) místo „couch“ (sklonit).
+- n: 4
+  text: |-
+    Závěr souvětí je v tisku porušený: „will recouer“ nemá podmět a smysl slov „before these same encounterers“ je jen odhad („dříve než protivníkům“ nebo „tváří v tvář protivníkům“). Druhé vydání má „before these same encounters“ – před těmito střety.

@@ -1,0 +1,29 @@
+id: '100'
+list: '100'
+strana: verso
+sken: 110
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Orders of shot verie necessarie for diuerse intents of seruice auaileable.
+  cs: Uspořádání střelců {shot} velmi potřebná a prospěšná k rozličným účelům služby[^1]
+- typ: obrazek
+  soubor: obrazec-100.jpg
+  popis: |-
+    Obrazec z písmen „s“ (kalivrníci): tři setniny za sebou, každá v pěti řadách a každá proti předchozí posunutá doprava, aby zástupy mířily do mezer. První má v řadě 14 mužů (70), druhá a třetí po 13 (65 a 65), celkem 200 střelců. Bez nápisů.
+- typ: odstavec
+  de: |-
+    These three bands marching at large maie wade through in skirmish, or retire betwixt the rankes as occasion serueth, either band rescewing other, to charge in the Rereward, and to aduance to seruice againe. Thus maie you continuallie mainteine skirmish.
+  cs: |-
+    Tyto tři setniny {bands}, pochodují-li v širokých rozestupech, mohou při šarvátce {skirmish} procházet skrze sebe nebo podle příležitosti ustupovat mezi řadami {rankes}, přičemž jedna setnina pomáhá druhé. V zadním voji {Rereward} nabijí a znovu postupují do boje. Tak můžeš udržovat šarvátku nepřetržitě.
+- typ: odstavec
+  de: |-
+    These practises and such like exercises in times conuenient may bring perfection to seruice with shot at need, the rather through the good industrie and painefull trauaile of the officers and the souldiers by whose gentle patience it is sooner obteined.
+  cs: |-
+    Tyto postupy a podobná cvičení, prováděné ve vhodný čas, mohou v případě potřeby dovést službu střelců k dokonalosti, zvlášť dobrou pílí a vytrvalou námahou důstojníků a vojáků, jejichž laskavou trpělivostí se jí dosáhne dříve.
+poznamky:
+- n: 1
+  text: |-
+    Obrazec nemá pořadové číslo; podle řady z předchozích stran by byl osmý. Obsah knihy ho uvádí slovy „Another of the same“ – jiný téhož druhu.

@@ -1,0 +1,35 @@
+id: '110'
+list: '110'
+strana: verso
+sken: 123
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: How to imbattaile .150. men in quadrant proportion.
+  cs: Jak sešikovat 150[^1] mužů do čtverce {quadrant proportion}
+- typ: odstavec
+  de: |-
+    As before I haue set foorth the order or imbatteling of 150. men in twofold wise, the which in some ground is much auaileable, for that it occupieth more hands then the iust square in fight at one instant, notwithstanding such must be assured that the enimie can approch but one waie, which els maie be preiudiciall, therfore in the plaine field the iust square or quadrant is, the strongest order that maie be, neuertheles conuenient it is at such time as you purpose to ioyne battel with the enimie, hauing ordinance & other carriage, to place the same in the wings & rereward, therby to impale the same that the enimie enter not but in the fronts. Also the expert Captaines must foresee to obteine hill, winde, Sunne, or anie other aduantage, the which diuerse waies greatlie profiteth. If your battaile be assalted with horse, then couch and crosse your pikes, and against footmen sarrie close, trailing your pikes vntil the encounter, and then to offer the push till repulse be giuen and God giue the victorie. In the fronts you must place your best armed and most valiant men, as well to encourage the rest, as to be a terrour to the enimies, your shot to bee placed in the wings and rereward, for beeing placed in the fronts, they cannot wel retire, but vpon their owne pikes or els vpon the shot in the wings. To be brought to this proportion you must place 6. ranks of pikes .19. in ranke euerie waies, which comes to 500. & 12. the shot to be placed in foure troups in the wings, 10. in ranke which is .400 and 300. 10. in ranke, and 3. in breadth in the rereward, the which are to succeede the other troups after they haue discharged, the .50. shot & 48 pikes are to be placed about the artilerie, or otherwise at the discreation of the Coronell, the Captaines & Liuetenants with the sergeants to be placed about the battell, to giue such order as may best preuaile. The Chiftaines & Coronell to be placed within the battell, as appeareth in the figure.
+  cs: |-
+    Předtím jsem vyložil uspořádání neboli sešikování 150 mužů do dvojnásobného {twofold} [šiku].[^2] Ten je v některém terénu velmi prospěšný, protože v boji zaměstná v jednom okamžiku víc rukou než pravidelný čtverec {iust square}. Přesto si [velitel] musí být jist, že se nepřítel může přiblížit jen jednou cestou; jinak to může být na škodu. Proto je v rovném poli pravidelný čtverec nejsilnějším uspořádáním, jaké může být. Hodláš-li však svést s nepřítelem bitvu a máš děla {ordinance} a jiné povozy, je vhodné postavit je na křídla {wings} a do zadního voje {rereward}[^3] a tím [šik] obestavět {impale}, aby nepřítel nemohl vniknout jinudy než čelem. Zkušení kapitáni {Captaines} se musí také předem postarat, aby získali kopec, vítr, slunce nebo jakoukoli jinou výhodu, což v mnohém ohledu velmi prospívá. Napadne-li tvůj šik {battaile} jízda {horse}, skloň píky {pikes} a zkřiž je. Proti pěším {footmen} se těsně sevři, píky vleč až do střetu a pak bodej, dokud nepřítele neodrazíš a Bůh nedá vítězství. Do čel musíš postavit nejlépe vyzbrojené a nejudatnější muže, jak pro povzbuzení ostatních, tak na postrach nepřátelům. Střelci {shot} se mají postavit na křídla a do zadního voje, protože kdyby stáli v čele, nemohli by dobře ustoupit jinam než na vlastní pikenýry nebo na střelce na křídlech. Abys [lidi] uvedl do tohoto tvaru, musíš postavit 6 řad {ranks} pikenýrů, 19 v řadě na každou stranu, což dá 512.[^4] Střelci se mají postavit ve čtyřech oddílech {troups} na křídla, po 10 v řadě, což je 400, a 300, po 10 v řadě a ve třech [oddílech] vedle sebe, do zadního voje.[^5] Ti mají nastoupit po ostatních oddílech, až ty vystřelí. [Zbylých] 50 střelců a 48 pikenýrů se má postavit kolem dělostřelectva {artilerie} nebo jinak podle uvážení plukovníka {Coronell}. Kapitáni a poručíci {Liuetenants} se šikovateli {sergeants} mají stát kolem šiku a dávat takové rozkazy, jaké nejlépe pomohou. Velitelé a plukovník mají stát uvnitř šiku, jak je vidět na obrazci.[^6]
+poznamky:
+- n: 1
+  text: |-
+    Má být 1500 („15.C.“), jak mluví předchozí oddíl na [[109|str. 109]]. Opraví-li se výpočet pikenýrů (pozn. 4), dává text s obrazcem 600 pikenýrů, 750 střelců a 150 sudličníků, tedy přesně počty, které pro 1500 mužů uvádí tabulka na [[043|str. 43]]. Číslo 150 je však v nadpisu, v textu, nad obrazcem i v obsahu knihy, v obou vydáních.
+- n: 2
+  text: |-
+    Rovněž má být 1500: dvojnásobný šik je velení plukovníka na skládané tabuli [[tab-02|před str. 109]].
+- n: 3
+  text: |-
+    Druhé vydání má „in the wings of the rereward“ – na křídla zadního voje.
+- n: 4
+  text: |-
+    Výpočet nesouhlasí: 4 × 6 × 19 = 456, ne 512. Obrazec na [[111|str. 111]] má kolem dokola šest řad a na každé ze čtyř stran 23 mužů v řadě, tedy 4 × 6 × 23 = 552. Se 48 pikenýry u děl to dá náležitých 600; správně má tedy patrně být „23 v řadě“ a „552“.
+- n: 5
+  text: |-
+    Anglicky „10. in ranke, and 3. in breadth“, doslova „10 v řadě a 3 na šířku“. Aby vyšlo 300, musí jít o tři oddíly po stovce (10 × 10) vedle sebe, stejné jako čtyři na křídlech. V obrazci na [[111|str. 111]] stojí vzadu deset řad po 29 (290). Druhé vydání má zkomolené „310 in rank, & 3. in bredth“.
+- n: 6
+  text: |-
+    Obrazec je na [[111|str. 111]].
