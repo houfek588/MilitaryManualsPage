@@ -11,7 +11,7 @@ zadání knihy (`kniha.yaml` → `poznamky_k_prekladu`, `zdroje/ZADANI_AGENTUM.m
 ## 1. Obor a persona agentů
 
 **Edice:** raně novověké vojenské traktáty a řády (konec 15. – polovina 17. století), tištěné i rukopisné, v originále
-německy (`de`), italsky (`it`), francouzsky (`fr`), anglicky (`en`) a španělsky (`es`); překlad do češtiny.
+německy (`de`), italsky (`it`), francouzsky (`fr`), anglicky (`en`), španělsky (`es`) a staročesky (`cs`); překlad do dnešní češtiny.
 Seznam knih: [KNIHY.md](KNIHY.md).
 
 **Persona agentů** (`.claude/agents/*.md` na ni odkazují):
@@ -57,6 +57,13 @@ Tady jsou konkrétní převody podle jazyka.
 - Němčina: *fromm* = zbožný/řádný, *gach* = zbrklý, *Practicken* = úklady, *ungefährlich* = přibližně,
   *Item* = Dále / Rovněž, *gebürt* = náleží, *billich* = spravedlivé/náležité.
 - Italština a ostatní jazyky: sleduj dobové technické a matematické termíny podle glosáře a zadání knihy.
+
+### 2.5 Stará čeština (`cs`)
+- Pole `de` drží český originál v pravopise předlohy (*w* = v, *g* = j, *j* = í, *au* = ou, *ss* = š, *uo* = ů), `cs` převod
+  do dnešní češtiny. Dlouhé *ſ* → *s*, *ſſ* → *ss*. Vzor: `knihy/vlcek-1490/zdroje/ZADANI_AGENTUM.md`.
+- Glosář nemá pro češtinu automatické koncovky: každý pádový tvar použitý v `{…}` se vypisuje v `glosar/jazyky/cs.yaml`.
+- Falešní přátelé: *wždy* = přece / stále, *puška* = dělo, *wozník* = tažný kůň, *zisstný* = výhodný, *trefně* = obratně,
+  *chutně* = hbitě, rázně, *ztepati* = pobít, *retowati* = zachránit.
 
 ## 3. Výchozí terminologie (platí, pokud glosář nebo kniha.yaml neurčí jinak)
 

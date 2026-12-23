@@ -1,0 +1,50 @@
+id: '012'
+list: '12'
+strana: verso
+sken: 12
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Pana Wáclawa Wlčka naučenj ku králi Wladislawowi, kterak se magj ssikowati gjzdnj, pěssj, i wozy. (Ze starého přjpisu w archivu Třebonském.)
+  cs: |-
+    Naučení pana Václava Vlčka králi Vladislavovi, jak se mají šikovat jízdní, pěší i vozy (podle starého opisu v třeboňském archivu)[^1]
+- typ: nadpis
+  uroven: 2
+  de: Wáclaw Wlček. Takto máš ssikowati gjzdné, pěssj i wozy.
+  cs: Václav Vlček. Takto máš šikovat jízdní, pěší i vozy
+- typ: odstavec
+  de: |-
+    Sto konj takto máš ssikowati: 20 konj w honcjch a 30 w posilcjch a 50 w haufci za nimi. Každý haufec má gmjti gednoho starssieho, aby ge wedl; a w těch padesáti konj w haufě s každé strany dwa střelce w stracencjch, dwa kopinnjky na sspici, tři za nimi, po čtyřech ať gedú za nimi.
+  cs: |-
+    Sto koní máš šikovat takto: 20 koní v honcích {honcjch}, 30 v posilcích {posilcjch} a 50 v houfci {haufci} za nimi. Každý houfec má mít jednoho staršího, aby je vedl. A v těch padesáti koních v houfu [dej] z každé strany dva střelce {střelce} do ztracenců {stracencjch}, dva kopiníky {kopinnjky} na špici {sspici},[^2] tři za ně, a za nimi ať jedou po čtyřech.
+- typ: odstavec
+  de: |-
+    Dwě stě konj takto máš ssikowati: aby w posilcjch bylo tomuto prwnjmu haufci sto konj, dwoge stracence, w gedniech 25 konj, w druhých 35, a w haufě 140 konj. Prwnj stracence dwa na sspici, tři za nimi a po čtyřech ať gedú; a w druhých stracencjch ať gedú tři na sspici, čtyři za nimi a po pěti ať gedú w ssiku.
+  cs: |-
+    Dvě stě koní máš šikovat takto: aby tomuto prvnímu houfci bylo v posilcích sto koní;[^3] [k tomu] dvoje ztracence, v jedněch 25 koní, ve druhých 35, a v houfu 140 koní. První ztracenci [ať mají] dva na špici, tři za nimi a [dál] ať jedou po čtyřech; a ve druhých ztracencích ať jedou tři na špici, čtyři za nimi a [dál] ať jedou v šiku {ssiku}[^4] po pěti.
+- typ: odstavec
+  de: |-
+    Tři sta konj takto máš ssikowati: 32 konj w stracencjch, a druhé stracence 42, w haufě 226 konj. W gedniech stracencjch tři na sspici, čtyři za nimi, a po pěti ať gedú w ssiku. Každý haufec ať geden wede, a w haufě pět na sspici, ssest za nimi, po sedmi (ať gedú w ssiku.)
+  cs: |-
+    Tři sta koní máš šikovat takto: 32 koní ve ztracencích, ve druhých ztracencích 42, v houfu 226 koní. V jedněch ztracencích tři na špici, čtyři za nimi, a [dál] ať jedou v šiku po pěti. Každý houfec ať vede jeden; a v houfu pět na špici, šest za nimi, [dál] po sedmi (ať jedou v šiku).
+- typ: odstavec
+  de: |-
+    Čtyři sta konj takto máš ssikowati: 50 konj w gedniech stracencjch, 3 na sspici, 4 za nimi, po čtyřech ať gedú w ssiku. W druhém haufci sto konj, pět na sspici, ssest za nimi, po ssesti ať gedú w ssiku za nimi; a w haufě ať ge 250 konj; 5 na sspici, 6 za nimi, po 7 ať gedú za nimi a po 8 ať gedú w ssiku za nimi; a každý haufec ať geden wede.
+  cs: |-
+    Čtyři sta koní máš šikovat takto: 50 koní v jedněch ztracencích, 3 na špici, 4 za nimi, [dál] ať jedou v šiku po čtyřech. Ve druhém houfci sto koní, pět na špici, šest za nimi, [dál] ať jedou za nimi v šiku po šesti; a v houfu ať je 250 koní: 5 na špici, 6 za nimi, za nimi ať jedou po 7 a za nimi ať jedou v šiku po 8; a každý houfec ať vede jeden.
+poznamky:
+- n: 1
+  text: |-
+    Nadpis je patrně Palackého; vlastní text začíná slovy „Václav Vlček. Takto máš šikovat…“. Vlček se obrací na krále tykáním („máš“) i vykáním („Králi milý! … budete“) a převod toto střídání zachovává.
+- n: 2
+  text: |-
+    *Špice* – první, nejužší řada houfu. Druhá (někdy i třetí) řada je o něco širší a zbytek už jede v řadách stejné šířky: houf je tedy hluboký sloup se zúženým čelem, ne plný klín.
+- n: 3
+  text: |-
+    Věta není zcela jasná. „Tento první houfec“ je snad houfec o sto koních z předchozího odstavce, který by měl dostat dalších sto koní jako posilce. Vlastní rozpis 25 + 35 + 140 dává právě 200, posilci v něm zvlášť uvedeni nejsou.
+- n: 4
+  text: |-
+    *Šik* zde znamená řadu jezdců vedle sebe („po pěti v šiku“ = pět v řadě); jinde u Vlčka i celý útvar.

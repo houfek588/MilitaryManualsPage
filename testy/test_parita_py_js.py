@@ -36,6 +36,23 @@ def _spust_node(skript, vstup, soubor=APP_JS):
 
 
 class TestParitaPyJs(unittest.TestCase):
+    def test_adresa_skenu(self):
+        """Šablony adres skenů: číslo snímku, e-rara (základ + skoky) a mapa id snímků (Kramerius)."""
+        vstup = [
+            ['https://x/{sken5}.jpg', {}, 64, None],
+            ['obrazky/sken-{sken4}.jpg', {}, 7, None],
+            ['https://e/{erara_id}/{sirka}', {'zaklad_id': 100, 'id_skoky': {'10': 200}}, 9, 700],
+            ['https://e/{erara_id}/{sirka}', {'zaklad_id': 100, 'id_skoky': {'10': 200}}, 12, 700],
+            ['https://k/{id_snimku}?w={sirka}', {'id_snimku': {'3': 'uuid:abc'}}, 3, 700],
+        ]
+        skript = (
+            "const j = require(process.argv[1]);"
+            "const v = JSON.parse(require('fs').readFileSync(0, 'utf-8'));"
+            "process.stdout.write(JSON.stringify(v.map(a => j.adresaSkenu(...a))));"
+        )
+        self.assertEqual(_spust_node(skript, vstup), [
+            'https://x/00064.jpg', 'obrazky/sken-0007.jpg', 'https://e/109/700', 'https://e/212/700', 'https://k/uuid:abc?w=700'])
+
     def test_norm_de_it_a_plain_shoda(self):
         de_vzorky = [
             'Oberst', 'Kriegßlewt', 'Zeügmaister', 'Veldtleger', 'Büchsenmeister',

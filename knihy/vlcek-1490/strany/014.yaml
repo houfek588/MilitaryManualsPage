@@ -1,0 +1,66 @@
+id: '014'
+list: '14'
+strana: verso
+sken: 14
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    na sspici 14, za nimi po 16 ať gedú w ssiku za nimi. Hauf ať dwa wedú a každé stracence ať wede geden.
+  cs: |-
+    na špici {sspici} 14, za nimi ať jedou v šiku {ssiku} po 16. Houf ať vedou dva a každé ztracence {stracence} ať vede jeden.
+- typ: odstavec
+  de: |-
+    Tři tisjce konj takto máš ssikowati: dwoge stracence po 500 na každú stranu, po 9 na sspici, po 10 za nimi, po 12 ať gedú w ssicjch. W haufě 2000 konj, 18 na sspici, 20 za nimi, po 22 ať gedú w ssicjch.
+  cs: |-
+    Tři tisíce koní máš šikovat takto: dvoje ztracence, po 500 na každou stranu, po 9 na špici, po 10 za nimi, [dál] ať jedou v šicích po 12. V houfu {haufě} 2000 koní, 18 na špici, 20 za nimi, [dál] ať jedou v šicích po 22.
+- typ: odstavec
+  de: |-
+    Čtyry tisjce konj takto máš ssikowati: po 700 we dwogjch stracencjch s každé strany haufu, po 9 na sspicjch, po 10 za nimi, po 12 w ssicjch ať gedú za nimi; w haufě 2600, 20 na sspicjch, 23 za nimi, po 25 ať gedú w ssicjch za nimi.
+  cs: |-
+    Čtyři tisíce koní máš šikovat takto: po 700 ve dvojích ztracencích z každé strany houfu, po 9 na špicích, po 10 za nimi, za nimi ať jedou v šicích po 12; v houfu 2600, 20 na špicích, 23 za nimi, za nimi ať jedou v šicích po 25.
+- typ: odstavec
+  de: |-
+    Pět tisjc konj takto máš ssikowati: po tisjci we dwoge stracence podlé haufuow s každé strany; po 9 na sspicjch, po 11 za nimi a po 15 ať gedú w ssicjch za nimi. W haufě 3000 konj, po 25 na sspici, 27 za nimi, 28 ať gedú w ssicjch za nimi.
+  cs: |-
+    Pět tisíc koní máš šikovat takto: po tisíci ve dvojích ztracencích podle houfů z každé strany; po 9 na špicích, po 11 za nimi a za nimi ať jedou v šicích po 15. V houfu 3000 koní, po 25 na špici, 27 za nimi, za nimi ať jedou v šicích po 28.
+- typ: odstavec
+  de: |-
+    Šest tisjc konj takto máš ssikowati: po 12 stech w stracencjch s každé strany, 12 na sspici, 14 za nimi, po 16 ať gedú w ssicjch. W haufě 3600 konj, 28ma na sspici, 31 za nimi, 33 ať gedú w ssicjch; třj ať wedú hauf, a ty každé stracence ať dwa wedú.
+  cs: |-
+    Šest tisíc koní máš šikovat takto: po 1200 ve ztracencích z každé strany, 12 na špici, 14 za nimi, [dál] ať jedou v šicích po 16. V houfu 3600 koní, 28 na špici, 31 za nimi, [dál] ať jedou v šicích po 33; houf ať vedou tři a každé z těch ztracenců ať vedou dva.
+- typ: odstavec
+  de: |-
+    Sedm tisjc konj takto máš ssikowati: po 1500 w stracencjch s každé strany haufu, po 11 na sspicjch, po 15 za nimi, po 18 w ssicjch ať gedú, 3000 w haufě, 35 na sspici, 37 za nimi, 39 ať gedú w ssicjch; třj ať wedú hauf, a ty dwoge stracence každý ať dwa wedeta.
+  cs: |-
+    Sedm tisíc koní máš šikovat takto: po 1500 ve ztracencích z každé strany houfu, po 11 na špicích, po 15 za nimi, [dál] ať jedou v šicích po 18; v houfu 3000,[^1] 35 na špici, 37 za nimi, [dál] ať jedou v šicích po 39; houf ať vedou tři a každé z těch dvojích ztracenců ať vedou dva.
+- typ: odstavec
+  de: |-
+    Osm tisjc konj takto máš ssikowati: po 1500 we dwoge stracence s každé strany, 35 na sspici, 37 za nimi, po 40 w ssicjch. Pět tisjc w haufě, 38 na sspici, 41 za nimi, po 44 ať gedú w ssicjch. Ten ať třj wedú, a každý hauf w stracencjch ať dwa wedeta.
+  cs: |-
+    Osm tisíc koní máš šikovat takto: po 1500 ve dvojích ztracencích z každé strany, 35 na špici, 37 za nimi, [dál] v šicích po 40.[^2] V houfu pět tisíc, 38 na špici, 41 za nimi, [dál] ať jedou v šicích po 44. Ten ať vedou tři a každý houf ve ztracencích ať vedou dva.
+- typ: odstavec
+  de: W těch wssech haufjch učinj summa 40,000 konj.
+  cs: Ve všech těch houfech to dělá úhrnem 40 000 koní.[^3]
+- typ: odstavec
+  de: |-
+    Ty dwa haufy poslednj nebo i tři aby opeřil pěssjmi oděnými a pawéznjky i těmi sudličnjky a cepnjky, a mezi ně s ručnicemi. A ti haufowé třj ať stogj pohotowě u wozjch na placu, a z wozuo gich newypússtěti, lečby
+  cs: |-
+    Ty poslední dva nebo i tři houfy opeř {opeřil}[^4] oděnými[^5] pěšími a pavézníky {pawéznjky} i sudličníky {sudličnjky} a cepníky {cepnjky} a mezi ně [dej pěší] s ručnicemi {ručnicemi}. A ty tři houfy ať stojí pohotově mezi vozy na placu {placu} a z vozů je nevypouštěj, ledaže by to
+poznamky:
+- n: 1
+  text: |-
+    Součet je 1500 + 1500 + 3000 = 6000; v houfu by mělo být 4000, aby vyšlo sedm tisíc. Chyba je v předloze.
+- n: 2
+  text: |-
+    Ztracenci o 1500 koních tu mají skoro stejně široké řady jako hlavní houf, zatímco stejně silní ztracenci v předchozím odstavci jen 11, 15 a 18. Čísla 35 a 37 se shodují s houfem sedmi tisíc koní; možná jde o písařskou chybu.
+- n: 3
+  text: |-
+    Vlček tu zřejmě sčítá všechny popsané houfy jako jedno velké vojsko (srov. rozdělení korouhví, [[015|str. 15]]–16). Součet je jen přibližný: houfy od tisíce do osmi tisíc koní dávají 37 500, i s menšími od sta koní 42 000.
+- n: 4
+  text: |-
+    *Opeřit* – obestavět houf jízdy po stranách pěšími jako „peřím“, křídly; srov. „pěší po obou stranách“ na [[016|str. 16]].
+- n: 5
+  text: '*Oděný* – ve zbroji (odění).'

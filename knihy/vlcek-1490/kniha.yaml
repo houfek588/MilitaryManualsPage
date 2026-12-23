@@ -1,0 +1,93 @@
+id: vlcek-1490
+nazev: Naučení, jak šikovat jízdní, pěší i vozy
+nazev_orig: Naučenj, kterak se magj ssikowati gjzdnj, pěssj, i wozy
+podtitul: 'Pana Wáclawa Wlčka naučenj ku králi Wladislawowi, kterak se magj ssikowati gjzdnj, pěssj, i wozy. S úvodem Františka Palackého a čtyřmi listy z roku 1478 (Časopis společnosti vlastenského Museum v Čechách, 1828)'
+autor: Václav Vlček z Čenova
+autor_razeni: 'Vlček z Čenova, Václav'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 'doložen od roku 1465, český válečník rytířského stavu, pán na Helfenburku; ve službách krále Jiřího, v letech 1480–1482 císaře Fridricha III.'
+vydani: 'Sepsáno po roce 1490 (datace F. Palackého), dochováno ve starém opise třeboňského archivu; první tisk: vydal František Palacký, Časopis společnosti vlastenského Museum v Čechách, roč. 2, sv. 2, Praha 1828, s. 3–28'
+rok: 1490
+katalog: 'Digitalizace: Národní digitální knihovna'
+rozsah: 'Strany 3–28 časopiseckého svazku (143 s., 8°)'
+jazyk: cs          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje STAROČESKÝ text a tvary
+jazyk_orig: stará čeština (konec 15. století) v pravopise tisku z roku 1828
+popis: >-
+  Česky psaný návod na šikování vojska, který válečník Václav Vlček z Čenova poslal českému a uherskému
+  králi, podle Palackého Vladislavu Jagellonskému po roce 1490. Radí, jak seřadit jízdu od sta do osmi tisíc
+  koní proti Turkům, jak postavit pěší bez vozů, jak táhnout a bojovat s vozovou hradbou, přelstít nepřítele a dobývat
+  město. Vlček v něm shrnuje českou vojenskou praxi pohusitské doby. Otištěn je s úvodem Františka Palackého
+  o válečném umění Čechů a se čtyřmi listy z roku 1478 o příměří s Českými Budějovicemi.
+prekladatel: Přepis ze skenu a převod do dnešní češtiny s pomocí LLM, 2026
+strankovani: strany
+strany_poznamka: >-
+  Strana N = sken N. Titulní list časopiseckého svazku je sken 1, prázdná str. 2 se vynechává. Str. 3–11 je úvod
+  Františka Palackého (19. století), str. 12–24 Vlčkovo Naučení, str. 25–28 čtyři listy z roku 1478. Další obsah
+  svazku (str. 29–143) s Vlčkem nesouvisí a v edici není.
+zdroj_textu: 'Staročeský text je přepsán ze skenu prvního vydání (F. Palacký, 1828) v Národní digitální knihovně; rukopis z třeboňského archivu nebyl k dispozici;'
+titul_popisek: 'Titulní list časopisu, v němž Palacký Vlčkovo Naučení vydal'
+
+sken:
+  instituce: Národní knihovna České republiky (Národní digitální knihovna)
+  kratce: NDK
+  portal: kramerius5.nkp.cz
+  signatura: 'Časopis společnosti vlastenského Museum v Čechách 2 (1828), sv. 2'
+  id: 'uuid:0bb0af90-8bd0-11dd-a3b6-000d606f5dc6'
+  url_dilo: https://kramerius5.nkp.cz/uuid/uuid:0bb0af90-8bd0-11dd-a3b6-000d606f5dc6
+  url_strana: https://kramerius5.nkp.cz/uuid/uuid:{id_snimku}
+  url_obrazek: https://kramerius5.nkp.cz/search/img?pid=uuid:{id_snimku}&stream=IMG_FULL&action=SCALE&scaledWidth={sirka}
+  licence: 'Volné dílo (tisk 1828); digitalizace: Národní knihovna ČR, NDK – jen pro nekomerční, vědecké, studijní a osobní užití. Snímky se zobrazují přímo ze serveru knihovny.'
+  paticka: 'Sken: Národní knihovna ČR, Národní digitální knihovna'
+  poznamka: >-
+    Sken = číslo strany; každá strana má v Krameriu vlastní identifikátor (mapa id_snimku). Snímky se v projektu
+    neukládají, protože NDK povoluje jen osobní a studijní užití kopií.
+  id_snimku:
+    1: 48db6112-be73-4d1c-8f2a-6f779fbb2c4d
+    3: 32952bfd-0f96-4496-aa42-69fbabde3dbd
+    4: 031ca768-e0b6-4cb2-93c5-8349c9166b34
+    5: 83e25382-53d7-4eb6-91b5-cfcc179feef7
+    6: 18cc5065-ab9c-43e3-97db-79ed9a414287
+    7: 448b46d3-6689-4840-b7ef-c32e300a1b5f
+    8: f3f1f5d5-09a9-432c-8fd0-0631f661d04f
+    9: 1373ea23-23b4-4f64-8374-799fe9fc8eae
+    10: 69a9da1f-8bf0-47a2-ac7c-8c53cf7d1a94
+    11: a2f78958-eb51-4bac-8fa2-35b057f4aa0a
+    12: a8959b90-829e-426c-917f-85257f99a1b5
+    13: 379ff8eb-249c-4dba-aa44-9553356ea2e3
+    14: aff76f20-8689-4798-997e-81ba41a056c4
+    15: 2b1750ba-b867-43fd-97f4-01d761d9f570
+    16: d1142849-f2d7-44af-8e2e-7ef7b5dcf2c7
+    17: 6b82decd-9291-4270-8c4d-81af5d160a9b
+    18: 37ed210f-65b4-4ba2-b32a-673e6001b711
+    19: fa1720a5-257b-49c5-b4f0-475dcf87ff42
+    20: 5a42ae06-4212-4bd8-bca3-c60629c1d226
+    21: 6d11dea9-e496-41c7-ad52-baec01b32afb
+    22: 8ced9f35-3182-4ebe-91d7-f06adef7f6d9
+    23: 6de9ccba-cb04-47bd-8b65-c5066170d06c
+    24: 7086ff2d-9c16-4309-8f5b-3490ad62d4b8
+    25: 39ea43ba-d53e-4773-9303-b91502ac07da
+    26: 7e591da4-3358-44ff-863a-d957abe88808
+    27: 210ce80d-83d5-483d-8136-0ebf1ab6e264
+    28: 81ae7b0f-684a-4372-bcda-f8f551733d2a
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je ČESKY. Pole `de` obsahuje přepis tisku z roku 1828 v pravopise tisku (w = v, g = j,
+  j = í, au = ou, ss = š, ů, uo, á, é); dlouhé ſ se přepisuje jako s, ſſ jako ss, „š“ jen tam, kde ho má tisk
+  (máš, píšeš, Šwaycaři, Šest). Prokládání se neznačí, zkratky (GMt, WMti, It.) zůstávají. Pole `cs` je převod do dnešní češtiny:
+  věrný, ale srozumitelný; doplňky editora jsou v [hranatých závorkách]. Text z 15. století se nemodernizuje
+  věcně – termíny (šik, houf, ztracenci, honci, posilci, okřídlí, taras) zůstávají a vysvětluje je glosář.
+
+  VRSTVY TEXTU: str. 3–11 a nadpisy v závorkách jsou Palackého (1828), str. 12–24 je Vlčkův text, str. 25–28 listy.
+  Poznámky tisku pod čarou (∗, ∗∗, ∗∗∗) jsou samostatné odstavce na konci strany; poznámky [^n] jsou editorské.
+  Latinské citáty zůstávají v `de` latinsky, v `cs` jsou přeložené.
+
+  STRUKTURA: úroveň 1 = titul, Palackého úvod, Naučení, Některá psaní; úroveň 2 = oddíly Naučení (jízdní, pěší bez vozů,
+  jiné šikování vozů) a jednotlivé listy. Jiné nadpisy NEVYMÝŠLEJ.
+
+  TERMINOLOGIE: ssik = šik (u jízdy řada jezdců vedle sebe, jinde celý útvar), hauf = houf, haufec = houfec, walnj
+  hauf = hlavní houf, sspice = špice (čelo klínu), stracenci = ztracenci, honci, posilci, harcownjci = harcovníci,
+  haytman = hejtman, korúhew = korouhev, kragnj wozy / řád = krajní vozy / řada, plac = plac, okřidlj / wykřidlj =
+  okřídlí / výkřidlí, zawierka = závěrka, haufnice = houfnice, hakownice = hákovnice, puška = dělo (puška jen s poznámkou),
+  wozatag = vozataj, wozník = tažný kůň, zisstný = výhodný, fortel = výhoda (místa), wálečné „wogsko“ = často
+  vojsko i s vozy (vozová hradba). Číselné chyby předlohy zůstávají a mají poznámku.

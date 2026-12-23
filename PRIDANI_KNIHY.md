@@ -107,10 +107,11 @@ nebo čtečka (`nastroje/web/app.js`):
 | `strany_poznamka`, `zdroj_textu` | vysvětlení číslování (přehled stran) a původu textu originálu (stránka „O edici“) |
 | `titul_popisek` | popisek úvodního obrázku místo „Titulní list“ (rukopis bez titulu) |
 | `predsadka` | id stran předsádky; build z něj bere jen **první** id = strana, na které začíná oddíl „Titulní list“ (chybí = `titul`, prázdný seznam `[]` = bez titulního listu). Pořadí stran určuje `sken`, ne tento seznam |
-| `sken.url_strana`, `sken.url_obrazek` | **povinné**: odkaz na stránku skenu v prohlížeči knihovny a adresa obrázku (IIIF nebo relativní cesta `obrazky/sken-{sken4}.jpg`); zástupné znaky `{sken}`, `{sken4}`, `{sken5}` (číslo snímku doplněné nulami na 4/5 číslic), `{erara_id}`, u obrázku `{sirka}` |
+| `sken.url_strana`, `sken.url_obrazek` | **povinné**: odkaz na stránku skenu v prohlížeči knihovny a adresa obrázku (IIIF nebo relativní cesta `obrazky/sken-{sken4}.jpg`); zástupné znaky `{sken}`, `{sken4}`, `{sken5}` (číslo snímku doplněné nulami na 4/5 číslic), `{erara_id}`, `{id_snimku}`, u obrázku `{sirka}` |
 | `sken.instituce`, `sken.kratce`, `sken.portal`, `sken.signatura`, `sken.id`, `sken.url_dilo` | popisky a odkazy u skenu (úvod čtečky, náhled skenu, O edici, seznam zdrojů na stránce O projektu); `sken.id` je i `{id}` pro `vyrez_drevorezy.py` |
 | `sken.licence`, `sken.paticka` | licence skenů („O edici“) a text patičky čtečky (chybí = „Sken: <instituce>“) |
 | `sken.zaklad_id`, `sken.id_skoky` | `{erara_id}` = `zaklad_id` + číslo skenu; `id_skoky: {sken_od: nový základ}` pro nesouvislá id (e-rara, Internet Archive – § 4) |
+| `sken.id_snimku` | mapa `{číslo snímku: id}` pro `{id_snimku}` – knihovny, kde má každý snímek vlastní identifikátor (Kramerius / NDK `uuid:…`; vzor `knihy/vlcek-1490`) |
 | `preklad_paticka`, `preklad_o_edici`, `pravopis_poznamka`, `rejstrik_podnadpis` | přepis textů čtečky z `projekt.yaml` → `texty` pro tuto knihu (stejný klíč přímo v `kniha.yaml`; `''` text vypne) |
 | `poznamky_k_prekladu` | pokyny pro překladatele a kontrolory (na web se neexportuje): zdroj originálu, úrovně nadpisů (co je díl/kniha = 1, kapitola = 2, podnadpis = 3), zvláštnosti knihy |
 

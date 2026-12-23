@@ -80,8 +80,17 @@ function castiProRozsah(casti, od, doo) {
   return casti.filter(c => c.od < doo && c.do > od);
 }
 
+// adresa skenu ze šablony kniha.yaml → sken.url_strana / url_obrazek a čísla snímku. {erara_id} = základ + číslo snímku
+// (`id_skoky` {sken: nový základ} tam, kde id nejsou souvislá), {id_snimku} = id snímku z mapy `id_snimku` {sken: id} (Kramerius)
+function adresaSkenu(sablona, sken, cislo, sirka) {
+  let zaklad = sken.zaklad_id || 0;
+  for (const [k, v] of Object.entries(sken.id_skoky || {}).sort((a, b) => a[0] - b[0])) if (Number(cislo) >= Number(k)) zaklad = v;
+  return sablona.replace('{sken}', cislo).replace('{sken5}', String(cislo).padStart(5, '0')).replace('{sken4}', String(cislo).padStart(4, '0'))
+    .replace('{erara_id}', zaklad + Number(cislo)).replace('{id_snimku}', (sken.id_snimku || {})[cislo] || '').replace('{sirka}', sirka);
+}
+
 if (typeof module !== 'undefined' && module.exports && typeof document === 'undefined') {
-  module.exports = {normNem, normIt, normEn, normFr, normObecna, vyberNorm, bezDiakritiky, plain, vytvorNajdiHeslo, potomciOddilu, slucTiskoveRozsahy, najdiPozici, vypoctiPoziciBubliny, castiProRozsah, rozeberHash};
+  module.exports = {normNem, normIt, normEn, normFr, normObecna, vyberNorm, bezDiakritiky, plain, vytvorNajdiHeslo, potomciOddilu, slucTiskoveRozsahy, najdiPozici, vypoctiPoziciBubliny, castiProRozsah, rozeberHash, adresaSkenu};
   return;
 }
 
@@ -154,16 +163,10 @@ const strop = (s, n) => s.length > n ? s.slice(0, n - 1) + '…' : s;
 // označení strany: foliace (fol. XII r) nebo stránkování (str. 12) podle kniha.yaml → strankovani
 const folio = p => !p.list ? p.id : (/^([IVXLC]+|\d+)$/.test(p.list) && M.strankovani !== 'strany') ? `fol. ${p.list} ${p.strana === 'verso' ? 'v' : 'r'}` : /^\d+$/.test(p.list) ? `str. ${p.list}` : p.list;
 const folioDlouze = p => !p.list ? p.id : (/^([IVXLC]+|\d+)$/.test(p.list) && M.strankovani !== 'strany') ? `list ${p.list}, ${p.strana === 'verso' ? 'rub (verso)' : 'líc (recto)'}` : /^\d+$/.test(p.list) ? `strana ${p.list}` : p.list;
-// id strany e-rara = základ + číslo skenu; `sken.id_skoky` ({sken: nový základ}) pro digitalizace, kde id stran nejsou souvislá
-const eraraId = p => {
-  let z = M.sken.zaklad_id || 0;
-  for (const [k, v] of Object.entries(M.sken.id_skoky || {}).sort((a, b) => a[0] - b[0])) if (Number(p.sken) >= Number(k)) z = v;
-  return z + Number(p.sken);
-};
 // strana s polem sken_jinde (chybí v hlavním skenu) ukazuje sken jiného exempláře nebo vydání
 const skenPopis = p => p.sj ? esc(p.sj.popis) : `sken č. ${p.sken}`;
-const skenUrl = p => p.sj ? p.sj.strana : M.sken.url_strana.replace('{sken}', p.sken).replace('{sken5}', String(p.sken).padStart(5, '0')).replace('{sken4}', String(p.sken).padStart(4, '0')).replace('{erara_id}', eraraId(p));
-const skenObr = (p, w) => p.sj ? p.sj.obrazek.replace('{sirka}', w) : M.sken.url_obrazek.replace('{sken}', p.sken).replace('{sken5}', String(p.sken).padStart(5, '0')).replace('{sken4}', String(p.sken).padStart(4, '0')).replace('{erara_id}', eraraId(p)).replace('{sirka}', w);
+const skenUrl = p => p.sj ? p.sj.strana : adresaSkenu(M.sken.url_strana, M.sken, p.sken);
+const skenObr = (p, w) => p.sj ? p.sj.obrazek.replace('{sirka}', w) : adresaSkenu(M.sken.url_obrazek, M.sken, p.sken, w);
 const hlavniOddil = s => { while (s && s.rodic) s = oddil[s.rodic]; return s; };
 const cestaOddilu = s => { const c = []; while (s) { c.unshift(s); s = s.rodic ? oddil[s.rodic] : null; } return c; };
 

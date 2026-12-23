@@ -1,0 +1,21 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 1
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Časopis společnosti wlastenského Museum w Čechách.
+  cs: Časopis Společnosti vlasteneckého muzea v Čechách
+- typ: odstavec
+  de: Druhý ročnj běh. Swazek druhý.
+  cs: Druhý ročník. Svazek druhý.[^1]
+- typ: odstavec
+  de: W Praze, nákladem Českého Museum. 1828.
+  cs: V Praze, nákladem Českého muzea, 1828.
+poznamky:
+- n: 1
+  text: |-
+    Vlčkovo Naučení vydal poprvé František Palacký v tomto čísle muzejního časopisu na str. 12–24; předchází mu Palackého úvod (str. 3–11) a následují čtyři listy z roku 1478 (str. 25–28). Ostatní obsah čísla s Vlčkem nesouvisí, a proto zde není.

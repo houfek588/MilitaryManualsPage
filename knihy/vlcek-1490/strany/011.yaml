@@ -1,0 +1,50 @@
+id: '011'
+list: '11'
+strana: recto
+sken: 11
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: 'slawný Bohuslaw z Lobkowic a na Hasissteině gemu napsal:'
+  cs: 'slavný Bohuslav z Lobkovic a na Hasištejně[^1] napsal:'
+- typ: verse
+  de:
+  - Hunc Wenceslaus tumulum, Caenovia proles,
+  - Ingens Arctoi gloria Martis, habet.
+  - Hoc sine non reges, gelidus quos alluit Albis,
+  - Duxerunt acies in fera bella suas;
+  - Hoc sine non gentes moverunt bella superbae,
+  - Nec dedit horribiles buccina rauca sonos.
+  - Hujus Danubius virtutem et Vistula novit,
+  - Et qui Sarmaticas potat, Alanus, aquas.
+  - Sed quae non juvenem potuerunt bella, nec enses
+  - Perdere, longa senem perdidit ecce dies.
+  cs:
+  - V tomto hrobě odpočívá Václav, čenovského rodu,
+  - nesmírná sláva severního Marta.
+  - Bez něho nevedli králové, jejichž zem omývá studené Labe,
+  - do krutých válek své šiky;
+  - bez něho nezačínaly války zpupné národy
+  - a chraplavá trouba nevydávala hrozné zvuky.
+  - Jeho udatnost poznal Dunaj i Visla
+  - a Alan, který pije sarmatské vody.
+  - Leč koho v mládí nemohly zahubit války ani meče,
+  - toho, hle, jako starce zahubil dlouhý věk.
+- typ: odstavec
+  de: |-
+    Z tohoto nápisu widěti gest, že Wáclaw Wlček byl za času swého bogownjk na slowo wzatý, že i w Polsstě bogowal, ač o tom paměti nepozůstáwá, a že welikého stářj dosáhl. Možná tedy, že i gesstě na počátku XVI. stoletj žiw byl, gakož w rukopisu Pernssteinském saudu komornjho od r. 1501 do 1510, (kterýž nynj w bibliotéce českého Museum se chowá), o něm častěgi zmjnka se činj. Ale gá pilněgssj o žiwotu geho wyssetřowánj nynj opausstjm, dosti mage na tom, že sem snad muže někdy slawného od nepaměti nezaslaužené ochránil.
+  cs: |-
+    Z tohoto nápisu je vidět, že Václav Vlček byl ve své době vyhlášený bojovník, že bojoval i v Polsku, ačkoli se o tom nedochovala žádná paměť, a že dosáhl vysokého věku. Je tedy možné, že byl živ ještě na počátku 16. století, neboť v pernštejnském rukopisu komorního soudu z let 1501–1510 (který je nyní uložen v knihovně Českého muzea) se o něm častěji činí zmínka. Pilnějšího zkoumání jeho života však nyní zanechám a spokojím se s tím, že jsem snad muže kdysi slavného uchránil nezaslouženého zapomenutí.
+- typ: odstavec
+  de: |-
+    Naučenj geho následugjcj, kteréž sem l. 1824 w archivu Třebonském nalezl, psáno gest králi Českému, který spolu králem Uherským byl; domýssljm se tedy, že králi Wladislawowi, a tak tedy ne před rokem 1490. Žeby zagisté králi Ladislawowi, a tudjž před r. 1457, aneb králi Mathiássowi, pokud částkau české země wládl, psáno býti mělo, zdá se z mnohých přjčin prawdě nepodobné.
+  cs: |-
+    Jeho následující Naučení, které jsem našel roku 1824 v třeboňském archivu, je psáno českému králi, který byl zároveň králem uherským; domnívám se tedy, že králi Vladislavovi {králi Wladislawowi}, a tudíž ne před rokem 1490. Že by totiž mělo být psáno králi Ladislavovi,[^2] tedy před rokem 1457, nebo králi Matyášovi {králi Mathiássowi}, dokud vládl části české země, se z mnoha příčin nezdá pravděpodobné.
+poznamky:
+- n: 1
+  text: |-
+    Bohuslav Hasištejnský z Lobkovic (1461–1510), latinský humanistický básník. Palacký epigram otiskuje jen latinsky; překlad je prozaický, řádek po řádku.
+- n: 2
+  text: Ladislav Pohrobek († 1457), český a uherský král.

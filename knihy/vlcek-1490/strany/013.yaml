@@ -1,0 +1,51 @@
+id: '013'
+list: '13'
+strana: recto
+sken: 13
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Pět set konj takto máš ssikowati: 80 konj w gedniech stracencjch, a w druhých tolikéž konj, na sspici 4, a po 5 za nimi, a po 6 ať gedú w ssiku; w haufě 350 konj, 5 na sspici, 6 za nimi, po 8 ať gedú w ssiku.
+  cs: |-
+    Pět set koní máš šikovat takto: 80 koní v jedněch ztracencích {stracencjch} a ve druhých také tolik, na špici {sspici} 4, za nimi po 5 a [dál] ať jedou v šiku {ssiku} po 6; v houfu {haufě} 350 koní, 5 na špici, 6 za nimi, [dál] ať jedou v šiku po 8.[^1]
+- typ: odstavec
+  de: |-
+    Šest set konj takto máš ssikowati: 100 w gedniech stracencjch a w druhých také 100; po 5 na sspici, po 6 za nimi, po 7 ať gedú w ssiku; 400 w haufě, 7 na sspici, 9 za nimi a po 11 ať gedú w ssiku za nimi.
+  cs: |-
+    Šest set koní máš šikovat takto: 100 v jedněch ztracencích a ve druhých také 100; po 5 na špici, po 6 za nimi, [dál] ať jedou v šiku po 7; v houfu 400, 7 na špici, 9 za nimi a za nimi ať jedou v šiku po 11.
+- typ: odstavec
+  de: |-
+    Sedm set konj takto máš ssikowati: po 125 konj we dwoge stracence, po 5 na sspici, po 6 za nimi, po 7 ať gedú w ssiku, 450 konj w haufě, 7 na sspici, 9 za nimi, po 11 ať gedú w ssiku za nimi.
+  cs: |-
+    Sedm set koní máš šikovat takto: po 125 koních ve dvojích ztracencích, po 5 na špici, po 6 za nimi, [dál] ať jedou v šiku po 7; v houfu 450 koní, 7 na špici, 9 za nimi, za nimi ať jedou v šiku po 11.
+- typ: odstavec
+  de: |-
+    Osm set konj takto máš ssikowati: dwoge stracence po 150 konj, 5 na sspici, 6 za nimi, po 7 ať w ssicjch gedú za nimi; 500 w haufě, 9 na sspici, 10 za nimi, po 11 ať w ssicjch gedú za nimi.
+  cs: |-
+    Osm set koní máš šikovat takto: dvoje ztracence po 150 koních, 5 na špici, 6 za nimi, za nimi ať jedou v šicích po 7; v houfu 500, 9 na špici, 10 za nimi, za nimi ať jedou v šicích po 11.
+- typ: odstavec
+  de: |-
+    Dewět set konj takto máš ssikowati: dwoge stracence po 150 konj, po 5 na sspicjch, 6 za nimi, po 7 w ssicjch ať gedú za nimi. W haufě 600, 9 na sspici, 11 za nimi a 14 w ssicjch ať gedú za nimi. Haufy ať dwa wedú, každé stracence ať geden wede.
+  cs: |-
+    Devět set koní máš šikovat takto: dvoje ztracence po 150 koních, po 5 na špicích, 6 za nimi, za nimi ať jedou v šicích po 7. V houfu 600, 9 na špici, 11 za nimi a za nimi ať jedou v šicích po 14. Houfy ať vedou dva, každé ztracence ať vede jeden.
+- typ: odstavec
+  de: |-
+    Tisjc konj takto máš ssikowati: 150 w gedniech stracencjch a 200 w druhých stracencjch a w haufě 650. Gedny stracence 5 na sspici, 6 za nimi, po 7 ať w ssicjch gedú za nimi. W druhých stracencjch, we dwú set konj, 7 na sspici a po 9 ať gedú za nimi. 650 w haufě, 10 na sspici, 11 za nimi, po 14 ať gedú w ssicjch za nimi. Hauf ať wedú dwa, každé stracence ať geden wede.
+  cs: |-
+    Tisíc koní máš šikovat takto: 150 v jedněch ztracencích, 200 ve druhých a 650 v houfu. Jedni ztracenci [ať mají] 5 na špici, 6 za nimi, za nimi ať jedou v šicích po 7. Ve druhých ztracencích, v těch dvou stech koních, 7 na špici a za nimi ať jedou po 9. V houfu, v těch 650, 10 na špici, 11 za nimi, za nimi ať jedou v šicích po 14. Houf ať vedou dva, každé ztracence ať vede jeden.
+- typ: odstavec
+  de: |-
+    Tisjc pět set konj takto máš ssikowati: dwoge stracence, každých 250 konj, 7 na sspici, po 9 za nimi w ssicjch. W haufě tisjc konj, 11 na sspici, 13 za nimi, po 15 ať gedú w ssicjch za nimi. Hauf ať wedú dwa, a každé stracence ať geden wede.
+  cs: |-
+    Tisíc pět set koní máš šikovat takto: dvoje ztracence, v každých 250 koní, 7 na špici, za nimi v šicích po 9. V houfu tisíc koní, 11 na špici, 13 za nimi, za nimi ať jedou v šicích po 15. Houf ať vedou dva a každé ztracence ať vede jeden.
+- typ: odstavec
+  de: |-
+    Dwa tisjce konj takto máš ssikowati: dwoge stracence po 400 konj s každé strany, 7 na sspici, po 8 za nimi, po 9 ať gedú za nimi. W haufě 12 set konj,
+  cs: |-
+    Dva tisíce koní máš šikovat takto: dvoje ztracence, po 400 koních z každé strany, 7 na špici, po 8 za nimi, za nimi ať jedou po 9. V houfu 1200 koní,
+poznamky:
+- n: 1
+  text: |-
+    Součet je 80 + 80 + 350 = 510, o deset víc než udaných pět set; chyba je v předloze.

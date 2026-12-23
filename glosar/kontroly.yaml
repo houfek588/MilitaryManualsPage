@@ -3,7 +3,7 @@
 # V novém projektu soubor smaž (testy se přeskočí) nebo ho nahraď vlastními rozhodnutími.
 
 # jazykové vrstvy glosar/jazyky/<jazyk>.yaml, které musí existovat a mít neprázdné `tvary`
-jazykove_vrstvy: [de, en, es, fr, it]
+jazykove_vrstvy: [cs, de, en, es, fr, it]
 
 # id hesla v glosar/zaklad.yaml → očekávané české heslo (sjednocená rozhodnutí z migrace glosáře, archiv/GLOSAR_migrace.md)
 hesla:

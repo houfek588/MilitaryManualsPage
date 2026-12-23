@@ -1,0 +1,198 @@
+# Knižní specifika a přepisy glosáře pro vlcek-1490 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/cs.yaml.
+
+hesla:
+# přepisy obecných hesel ve Vlčkově významu
+- id: sik
+  pozn: Ssik – u Vlčka jednak řada jezdců vedle sebe („po pěti v šiku“ = pět v řadě), jednak celý seřazený útvar.
+- id: praporec
+  pozn: Praporec – zde malý prapor pěších nebo praporec na dlouhém dřevci, ne útvar o několika stech mužích jako v 16. století.
+- id: spice-siku
+  cs: špice (houfu)
+  pozn: Sspice – první, nejužší řada houfu; druhá (někdy i třetí) je širší a další už jsou stejně široké, takže houf je hluboký sloup se zúženým čelem.
+- id: sipka
+  cs: šíp (do kuše)
+  pozn: Ssjp – střela do kuše; Vlček počítá na jeden vůz dvě kopy šípů.
+- id: rada-vozu
+  pozn: Řád wozuow – jedna z podélných řad vozů, v nichž vojsko táhne; rozlišují se prostřední a delší krajní řady, které umožní vozy vpředu i vzadu zavřít.
+- id: delo
+  pozn: Dělo, puška – těžká palná zbraň; „pussky“ jsou u Vlčka velká obléhací děla, ne ruční zbraně.
+- id: desatnik
+  pozn: Desátnjk – dohlíží na deset vozů krajní řady, aby jely těsně za sebou.
+
+- id: utok
+  pozn: Ssturm (z něm. Sturm) – útok na hradby průlomem prostříleným děly.
+
+# šikování
+- id: houf
+  tvary: [hauf, haufu, haufowé, haufjch, haufě, haufec, haufci, haufem]
+  cs: houf
+  kategorie: jednotky
+  hledat: ['\bhouf(?!nic)\w*']
+  pozn: Hauf – jízdní nebo pěší oddíl; haufec (houfec) je menší houf. Největší je valní (hlavní) houf.
+- id: ztracenci
+  tvary: [stracenci, stracence, stracencjch]
+  cs: ztracenci
+  kategorie: jednotky
+  hledat: ['\bztracen(c|ec)\w*']
+  pozn: Stracenci – u Vlčka oddíly jízdy po obou stranách houfu, u velkých vojsk samy velké houfy; u pěších střelci před šikem. Není to ztracený houf dobrovolníků 16. století. Přesné rozlišení nebylo jasné už Palackému.
+- id: honci
+  tvary: [honců, honcjch, hončj korúhew]
+  cs: honci
+  kategorie: jednotky
+  hledat: ['\bhonc\w*']
+  pozn: Honci – jízdní oddíl předvoje, který jde za harcovníky a nepřítele stíhá (honí); mívá vlastní korouhev.
+- id: posilci
+  tvary: [posilců, posilcjch]
+  cs: posilci
+  kategorie: jednotky
+  hledat: ['\bposilc\w*']
+  pozn: Posilci – jízdní oddíl mezi honci a houfem, určený honcům na posilu.
+- id: koneberky
+  tvary: [koněberky]
+  cs: koněberky
+  kategorie: sluzba
+  hledat: ['koněberk']
+  pozn: Koněberky – slovo nejistého významu, na které se ptá už Palacký; ze souvislosti předsunuté jízdní hlídky nebo zvědové.
+- id: drivi-praporecne
+  tvary: [dřjwj praporečné]
+  cs: praporcové dříví
+  kategorie: zbrane
+  hledat: ['praporcov\w* dřív']
+  pozn: Dřjwj praporečné – dlouhá kopí (dřevce) s praporci i holá; pěší je sklánějí přes pavézníky a zapírají do země proti jízdě.
+- id: operit
+  tvary: [opeřil, opeř]
+  cs: opeřit (houf)
+  kategorie: jednotky
+  hledat: ['\bopeř']
+  pozn: Opeřiti – obestavět jízdní houf po stranách pěšími, dát mu „křídla“ z pavézníků, sudličníků, cepníků a střelců.
+- id: fortel
+  tvary: [fortel, fortele]
+  cs: fortel
+  kategorie: sluzba
+  hledat: ['\bfortel\w*']
+  pozn: Fortel (z něm. Vorteil) – výhoda, zvláště výhodné místo, vítr v zádech nebo překážka po boku.
+
+# vozy
+- id: krajni-vozy
+  tvary: [kragné wozy, kragných wozjch, kragnjch wozjch, kragnj řád, kragnjch řadech, kragných řadech]
+  cs: krajní vozy
+  kategorie: opevneni
+  hledat: ['\bkrajní\w* (voz|řad)']
+  pozn: Kragnj wozy, kragnj řád – vnější řady vozů, vyzbrojené hákovnicemi a houfnicemi a obsazené pěšími; tvoří stěny vozové hradby.
+- id: okridli
+  tvary: [okřidlj, wuokřidlj]
+  cs: okřídlí
+  kategorie: opevneni
+  hledat: ['\bokřídl\w*']
+  pozn: Okřidlj – podle souvislosti přední a zadní část vozové hradby, kde krajní řady přesahují prostřední; stojí tu houf a před ním děla.
+- id: vykridli
+  tvary: [wykřidlj]
+  cs: výkřidlí
+  kategorie: opevneni
+  hledat: ['\bvýkřidl\w*']
+  pozn: Wykřidlj – patrně vysunuté čelo krajních řad vozů na pravé a levé straně; jeho vůdci hlídají rozestup řad.
+- id: zaverka
+  tvary: [zawierku]
+  cs: závěrka
+  kategorie: opevneni
+  hledat: ['\bzávěrk\w*']
+  pozn: Zawierka – vozy, kterými se vozová hradba vzadu uzavírá.
+- id: plac
+  tvary: [plac, placu]
+  cs: plac
+  kategorie: opevneni
+  hledat: ['\bplac(|u|em)\b']
+  pozn: Plac – volný prostor uprostřed vozové hradby pro jízdu, koně a zálohu.
+- id: vrouhvice
+  tvary: [wrauhwice]
+  cs: korouhvičky (?)
+  kategorie: opevneni
+  hledat: ['korouhvičk', 'vrouhvic']
+  pozn: Wrauhwice – nejasné slovo, nejspíš chybné čtení slova korúhvice (malé korouhve na předních vozech, podle nichž se řady řídily).
+- id: fasunek
+  tvary: [fasunky]
+  cs: fasuněk
+  kategorie: opevneni
+  hledat: ['\bfasuň\w*']
+  pozn: Fasuněk – korba, bednění vozu.
+- id: sperloch
+  tvary: [ssperlochowé]
+  cs: šperloch
+  kategorie: opevneni
+  hledat: ['\bšperloch\w*']
+  pozn: Ssperloch (z něm. Sperrlachen) – plachta přes vůz, před bojem se snímala.
+- id: voznik
+  tvary: [woznjci]
+  cs: vozník (tažný kůň)
+  kategorie: sluzba
+  hledat: ['tažn\w* ko[nň]', '\bvozní[kc]\w*']
+  pozn: Woznjk – tažný vozový kůň; Vlček počítá čtyři na bojový vůz.
+
+# právo, osoby a národy
+- id: myto
+  tvary: [mayto]
+  cs: mýto
+  kategorie: pravo
+  hledat: ['\bmýt(o|a|u|em)\b']
+  pozn: Mayto – poplatek za průjezd; Vlček ho vybíral na svém panství z koní i z nákladu.
+- id: aeneas-sylvius
+  tvary: [Aeneas Sylvius]
+  cs: Enea Silvio Piccolomini
+  kategorie: osoby
+  hledat: ['Aeneas Sylvius', 'Piccolomini']
+  pozn: Humanista (1405–1464), pozdější papež Pius II., autor latinské České kroniky.
+- id: zizka
+  tvary: [Jana Žižku, Žižky]
+  cs: Jan Žižka z Trocnova
+  kategorie: osoby
+  hledat: ['Žižk']
+  pozn: Husitský hejtman († 1424), s jehož jménem se spojuje rozvoj vozové hradby.
+- id: zikmund
+  tvary: [Cjsař Sigmund]
+  cs: Zikmund Lucemburský
+  kategorie: osoby
+  hledat: ['Zikmund']
+  pozn: Římský, uherský a český král, od roku 1433 císař († 1437).
+- id: jiri-z-podebrad
+  tvary: [krále Giřjho, králi Českému Giřjmu]
+  cs: Jiří z Poděbrad
+  kategorie: osoby
+  hledat: ['král\w* Jiří']
+  pozn: Český král 1458–1471.
+- id: lev-z-rozmitalu
+  tvary: [panu Lwowi, Lew z Rožmitála]
+  cs: Jaroslav Lev z Rožmitálu
+  kategorie: osoby
+  hledat: ['Rožmitál', '\bLvovi\b']
+  pozn: Pán na Blatné, nejvyšší hofmistr Českého království a hejtman Prácheňského kraje († 1486).
+- id: matyas-korvin
+  tvary: [Král Uherský Matthiáš, krále Matthiásse Uherského, králi Mathiássowi, králem Mathiássem Uherským]
+  cs: Matyáš Korvín
+  kategorie: osoby
+  hledat: ['Matyáš']
+  pozn: Uherský král 1458–1490, od roku 1469 i český vzdorokrál.
+- id: vladislav-jagellonsky
+  tvary: [králi Wladislawowi]
+  cs: Vladislav Jagellonský
+  kategorie: osoby
+  hledat: ['Vladislav']
+  pozn: Český král od roku 1471, uherský od roku 1490 († 1516); podle Palackého adresát Naučení.
+- id: fridrich-iii
+  tvary: [cjsaře Fridricha]
+  cs: Fridrich III. Habsburský
+  kategorie: osoby
+  hledat: ['císař\w* Fridrich']
+  pozn: Římský císař († 1493), Palacký ho dobovým číslováním uvádí i jako Fridricha IV.
+- id: racove
+  tvary: [Rácuow]
+  cs: Rácové
+  kategorie: mista
+  hledat: ['\bRác\w*']
+  pozn: Srbové, zvláště ti usazení v jižních Uhrách; v uherském vojsku sloužili jako lehká jízda.
+- id: valasi
+  tvary: [Wlachuow]
+  cs: Valaši
+  kategorie: mista
+  hledat: ['\bValach\w*', '\bValaš\w*']
+  pozn: Wlachowé – románské obyvatelstvo Valašska a Balkánu, ne Italové; ve vojsku nepravidelný lehký lid.

@@ -1,6 +1,6 @@
 # Knihy edice
 
-Katalog knih v `knihy/` (28 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
+Katalog knih v `knihy/` (32 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
 Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání knihy [PRIDANI_KNIHY.md](PRIDANI_KNIHY.md).
 Údaje o knize a skenu jsou závazně v `knihy/<kniha>/kniha.yaml` – při přidání knihy doplň i tento přehled.
 
@@ -89,6 +89,11 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   snímky stran v `raw/seldeneck-neubauer/`, mimo git) a ověřuje se proti rukopisu; sken BLB přes IIIF (Public Domain),
   ID snímku = 2055175 + sken, prázdné listy 96v–100v se vynechávají; kresby šiků jako výřezy `obrazec-<sken>.jpg`.
   Volitelné pole `titul_popisek` v `kniha.yaml` nahrazuje popisek „Titulní list“ u úvodního obrázku (rukopis bez titulu).
+- `vlcek-1490` (Václav Vlček z Čenova, Naučení, jak šikovat jízdní, pěší i vozy, po roce 1490 – **český originál**,
+  `jazyk: cs`, stránkováno; pole `cs` je převod do dnešní češtiny; text podle prvního vydání F. Palackého
+  v Časopise společnosti vlastenského Museum v Čechách 1828, sv. 2: str. 3–11 Palackého úvod, 12–24 Naučení, 25–28 čtyři
+  listy z roku 1478; strana N = sken N; snímky NDK se neukládají, web je načítá ze serveru Krameria podle mapy
+  `sken.id_snimku` (zástupný znak `{id_snimku}`); předloha `raw/vlcek_01.pdf`)
 - `lhor-1569` (Hans Lhor, Kriegs Feldbüchlin von allerlay Schlachtordnungen, Dillingen 1569 – deset knížek tabulek
   čtvercových a trojúhelníkových šiků a odlamování dlouhého pochodového šiku; sken BSB bsb00024636, fol. N r = sken
   2N + 13, úvod `titul`, `venovani-1…5`) má tabulky jako výřezy skenu `tabulka-<sken>.jpg` s popisem (vzor `lochner-1557`);
@@ -118,6 +123,10 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
 Originály podle roku vzniku. Licence skenu je u každé knihy v `kniha.yaml` (`sken.licence`, na webu `sken.paticka`);
 podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
 
+- `vlcek-1490` – Václav Vlček z Čenova, *Naučenj ku králi Wladislawowi, kterak se magj ssikowati gjzdnj, pěssj, i wozy*,
+  po roce 1490, ed. František Palacký, Časopis společnosti vlastenského Museum v Čechách 2, 1828, sv. 2, s. 3–28. Sken:
+  Národní knihovna ČR, [Národní digitální knihovna](https://kramerius5.nkp.cz/uuid/uuid:0bb0af90-8bd0-11dd-a3b6-000d606f5dc6)
+  – volné dílo (tisk); kopie snímků jen pro nekomerční, vědecké, studijní a osobní užití, proto se v projektu neukládají.
 - `seldeneck-1480` – Philipp von Seldeneck, *Kriegsbuch*, rukopis, jihozápadní Německo, konec 15. století. Sken:
   Badische Landesbibliothek Karlsruhe, Cod. Durlach 18, [titleinfo 1609781](https://digital.blb-karlsruhe.de/blbhs/content/titleinfo/1609781)
   – Public Domain Mark 1.0. Text podle kritické edice K. Neubauera (Diss. Heidelberg 1963; digitalizace UB Bielefeld,

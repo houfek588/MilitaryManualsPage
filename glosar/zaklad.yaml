@@ -6001,4 +6001,53 @@ hesla:
   kategorie: jednotky
   hledat: ['\bstandart\w*']
   pozn: 'Standard – velký prapor panovníka nebo vojevůdce, nesený u hlavního voje; u Smytha odlišený od praporů (Ensignes) jednotlivých setnin.'
-
+- id: paveznik
+  cs: pavézník
+  kategorie: jednotky
+  hledat: ['\bpavézn\w*']
+  pozn: 'Pěší bojovník s pavézou; s pavézníky v čele kryjí sudličníky, cepníky a střelce (česká pěchota 15. století).'
+- id: sudlicnik
+  cs: sudličník
+  kategorie: jednotky
+  hledat: ['\bsudličn\w*']
+  pozn: 'Pěší bojovník se sudlicí, řazený za pavézníky.'
+- id: cepnik
+  cs: cepník
+  kategorie: jednotky
+  hledat: ['\bcepní\w*']
+  pozn: 'Pěší bojovník s okovaným válečným cepem, typický pro české vozové vojsko.'
+- id: pistala
+  cs: píšťala
+  kategorie: delostrelectvo
+  hledat: ['\bpíšťal\w*']
+  pozn: 'Lehká ruční palná zbraň 15. století s dlouhou úzkou hlavní; z českého slova se někdy odvozuje název pistole.'
+- id: srubnice
+  cs: srubnice
+  kategorie: delostrelectvo
+  hledat: ['\bsrubnic\w*']
+  pozn: 'Druh lehčího děla 15. století; přesné rozlišení od tarasnice není jisté (ptá se na ně už Palacký).'
+- id: harcovnice
+  cs: harcovnice
+  kategorie: delostrelectvo
+  hledat: ['\bharcovnic\w*']
+  pozn: 'Lehké pohyblivé dělo k harcování (šarvátkám) před vojskem; v 15. století stávalo vedle houfnic.'
+- id: taras
+  cs: taras
+  kategorie: opevneni
+  hledat: ['\btaras(?!nic)\w*']
+  pozn: 'Ochranná stěna nebo násep; u vozové hradby dřevěný štít s podpěrou a střílnou.'
+- id: picovnik
+  cs: pícovník
+  kategorie: sluzba
+  hledat: ['\bpícovn\w*']
+  pozn: 'Voják nebo čeledín vyslaný z ležení pro píci a potraviny; pícovníci bývali snadným cílem přepadu.'
+- id: lebka
+  cs: lebka
+  kategorie: zbrane
+  hledat: ['\blebk\w*']
+  pozn: 'Jednoduchá železná přilba, která kryje temeno hlavy.'
+- id: primeri
+  cs: příměří
+  kategorie: pravo
+  hledat: ['\bpříměří\w*']
+  pozn: 'Dočasné zastavení války ujednané do určitého dne; na rozdíl od míru spor neukončuje.'
