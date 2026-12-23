@@ -1,0 +1,53 @@
+id: 044v
+list: 44 v
+strana: verso
+sken: 106
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: obrazec-0106.jpg
+  popis: |-
+    Míra půl stopy, vytištěná svisle podél levého okraje textu přes celou výšku strany: úzký pruh ohraničený dvěma silnými svislými čarami, příčkami rozdělený na šest stejných dílů. Každý díl je jeden palec (onça), šest palců dává půl stopy, dvanáct celou stopu.
+- typ: odstavec
+  de: |-
+    ESTE ES MEDIO PIE DE MEDIDA GEOmetrica cubica, como parece, tiene doze onças vn pie, y vna onça es doze puntos, vn punto doze actimos, vn actimo doze minutos, se entiende en este medir de pie cubico.
+  cs: |-
+    Toto je půl stopy geometrické krychlové míry, jak je vidět. Stopa má dvanáct palců,[^1] palec je dvanáct bodů, bod dvanáct atomů, atom dvanáct minut; rozumí se v tomto měření krychlovou stopou.
+- typ: nadpis
+  uroven: 2
+  de: CAPITVLO. VIII
+  cs: Kapitola VIII[^2]
+- typ: odstavec
+  de: |-
+    ESTA es la medida de medio pie geometrico cubo, con que se deue medir todo terreno, y dos deste que aqui se figura es vn pie, y ha de tener doze onças todo el, de la medida y suerte que aqui esta. y para la orden de pelear ocupara tres pies cada soldado de costado, poniendose el en medio que ocupe vno con su persona, y los otros dos, vno para cada lado, y de pecho a espalda ha de ocupar siete pies, los tres dellos de vazio entre la filera que esta delante, y el con su persona vno, y los otros tres entre el y la filera que esta detras, que es la tercera: y con esta orden sera todo el esquadron perfeto para pelear. que es regla infalible.
+  cs: |-
+    Toto je míra půl geometrické krychlové stopy, kterou se má měřit každý terén. Dvakrát to, co je zde zobrazeno, je jedna stopa, a ta má mít celkem dvanáct palců té míry a podoby, jaká je zde. V bojovém řádu zabere každý voják {soldado} na šířku tři stopy: sám stojí uprostřed a zabírá svou osobou jednu, zbylé dvě jsou po jedné na každé straně. Od hrudi k zádům má zabrat sedm stop: tři z nich jsou prázdné mezi ním a řadou {filera}, která je před ním, jednu zabírá sám a další tři jsou mezi ním a řadou za ním, která je třetí.[^3] V tomto řádu bude celý šik {esquadron} dokonalý pro boj; to je neomylné pravidlo.
+- typ: odstavec
+  de: |-
+    Figura se que se quiere hazer vn esquadron pequeño, quadro de gente de .2500. picas. Lo primero que ha de hazer el que le quisiere sacar ha de figurar su numero principal con que le quiere hazer, que son los .2500. dichos, como se veen: y començar de la mano derecha, y hazer vn punto a la primera figura, que es .0. y dexar otra figura en medio sin el que es el otro zero hazerle punto al .5. Y porque no ay otra mas atras del .2. se queda sin punto, de suerte que si bien fuessen muchas figuras mas se ha de hazer assi, vna ha de quedar en medio de dos sin punto, y porque .2. no tiene punto acompaña al .5. y se habla assi para sacar la raiz quadra que assi se llama, en, .25. a como cabe. partiendo en si propio seria a .5. porque .5. vezes .5. hazen .25. y saca .5. fuera, como quando se parte, y como en el se vee figurado: figura el partidor tambien que es .5. debaxo de .25. y luego dobla el .5. que salio, que son diez: y figura el vno debaxo del cinco que fue partidor, y el .0. debaxa del .0. que esta sin punto, y porque .100. en .0. no tiene cabida, pone se .0. fuera, y .0. debaxo del vltimo zero, con que se cumplio el partidor, que es .100. y assi salen .50. fileras de a cincuenta
+  cs: |-
+    Představme si, že se má udělat malý šik čtvercový co do mužstva {quadro de gente} z 2 500 pík {picas}.[^4] Kdo ho chce spočítat, musí nejdříve napsat své základní číslo, z něhož ho chce udělat, totiž řečených 2 500, jak je vidět.[^5] Má začít zprava a udělat tečku u první číslice, což je 0, další číslici, totiž druhou nulu, nechat mezi tím bez tečky a udělat tečku u 5. A protože za 2 už dál žádná číslice není, zůstane 2 bez tečky. I kdyby tedy bylo číslic mnohem víc, má se to dělat takto: vždy jedna číslice bez tečky má zůstat mezi dvěma [s tečkou]. A protože 2 tečku nemá, patří k 5. Při dobývání druhé odmocniny,[^6] jak se to nazývá, se pak říká: kolikrát je [číslo] obsaženo ve 25, dělí-li se samo sebou? Bylo by to 5, protože 5 krát 5 dělá 25. Vyneseš tedy 5 ven, jako když se dělí a jak je to tam znázorněno, a dělitele, který je také 5, napíšeš pod 25. Potom zdvojíš vynesenou 5, což je deset; jedničku napíšeš pod pětku, která byla dělitelem, a 0 pod nulu, která je bez tečky. A protože se 100 do 0 nevejde, vynese se ven 0 a [další] 0 se napíše pod poslední nulu, čímž je dělitel úplný, totiž 100. A tak vychází 50 řad po padesáti
+- typ: obrazek
+  soubor: obrazec-0106b.jpg
+  popis: |-
+    Odmocnění čísla 2 500, v tisku vysázené uprostřed předchozí věty: nahoře zbytek 00, pod ním 2500, vpravo za svislou čarou výsledek 50, dole postupní dělitelé 500 a 1 (nejprve 5, pak 100 zapsané šikmo přes dva řádky). Na pravém okraji výřezu jsou začátky slov okolního textu.
+poznamky:
+- n: 1
+  text: |-
+    „Onça“, dvanáctina stopy. Dvanáctkové dělení stopa – onça – punto – „actimo“ (= átomo) – minuto odpovídá italskému „piede, oncia, punto, atomo, minuto“. Velikost stopy autor udává jen vytištěnou mírou; přívlastek „krychlová“ přidává, i když se zde měří pouze délka.
+- n: 2
+  text: |-
+    Číslo kapitoly stojí v tisku až pod popiskem míry, název kapitola nemá.
+- n: 3
+  text: |-
+    Tj. počítáno od řady před ním. Hloubka 7 stop na řadu platí i dále: dvě řady zaberou 14 stop ([[045r|45 r]]).
+- n: 4
+  text: |-
+    Marginálie: *Cuenta y figura de esquadron pequeño de gente.* – Výpočet a obrazec malého šiku [čtvercového co do] mužstva.
+- n: 5
+  text: |-
+    Výpočet je v tisku vložen přímo do řádků textu; edice ho uvádí jako obrázek za odstavcem. Tečky, které autor předepisuje, v sazbě vyznačeny nejsou.
+- n: 6
+  text: |-
+    Postup dobývání odmocniny „na galeru“ (viz poznámku na [[045r|45 r]]): číslo se zprava rozdělí tečkami na dvojice, z první dvojice (25) se určí první číslice (5), její dvojnásobek (10) je začátek dalšího dělitele. 50 × 50 = 2 500, zbytek 0.

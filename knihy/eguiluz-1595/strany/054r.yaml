@@ -1,0 +1,37 @@
+id: 054r
+list: 54 r
+strana: recto
+sken: 125
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: obrazec-0125.jpg
+  popis: >-
+    Šik čtvercový co do plochy se středem z holých pík: velký obdélník s číslem 145 na čele i vzadu a 62 na obou bocích
+    (uvnitř svislých čar obložení). Uvnitř nahoře 14 řad, dole 13 řad, vlevo 11 a vpravo 12 mužů v půlzbroji; vnitřní obdélník
+    z holých pík má 122 mužů v řadě a 35 řad (číslice 2 v číslech 122 a 12 jsou vytištěny obráceně). Sloupce zachycují výpočet z předchozích stran: 9 000 × 3 = 27 000; : 7 = 3 857; odmocnina 62;
+    9 000 : 62 = 145 (zbytek 10); 9 000 − 10 = 8 990; − 4 200 = 4 790; × 3 = 14 370; : 10 = 1 437; : 62 = 23 (zbytek 11);
+    4 790 − 1 437 = 3 353; + 11 = 3 364; 145 − 23 = 122 (v tisku jen 22); 3 364 : 122 = 27 (zbytek 70); 4 200 + 70 = 4 270
+    (v dělení chybně vytištěno 4279); : 122 = 35. Zkouška odmocniny sedmičkou: 6 a 6 nad čarou, 6 a 0 pod ní, výsledek 0.
+- typ: odstavec
+  de: |-
+    Para siempre lo que sale sobrado en la particion del 7. no es nada.
+  cs: |-
+    Platí vždycky, že to, co přebude při dělení sedmi, nic neznamená.
+- typ: nadpis
+  uroven: 3
+  de: QVADRO FORTISSIMO PERFETO de terreno, con dos centros de arcabuzeros y picas secas.
+  cs: Velmi silný a dokonalý šik čtvercový co do plochy, se dvěma středy z arkebuzírů a holých pík
+- typ: odstavec
+  de: |-
+    AVnque atras queda vn esquadron con centro de arcabuzeros, quadro de gente de la hechura que sera este figurado, he querido hazerle aqui quadro de terreno, que es muy diferente en la cuenta y en el armar porque ha de ser de todas naciones vna ensalada, y es de mucha cuenta y estilo, yo lo esplicare todo como conuenga. Sera muy fuerte de gran frente de .41900. soldados en todo: los 19500. Españoles, los .5000. dellos coseletes .7000. picas secas .1500. mosqueteros .6000. arcabuzeros, y los .12000. Italianos: dellos los, 4000. coseletes .4000. picas secas .200. mosqueteros, y .3800. arcabuzeros, y .10400. Alemanes, los. 4000, dellos coseletes .1400. picas secas .200. mosqueteros. 4800. arcabuzeros, y de todo este numero se sacan. 1900. mosqueteros para las guarniciones, y de los .40000. se hara para no ignorar. Multiplicar como se ha dicho por .3. y aquello que sale partir por .7. y de lo que de aqui sale se saca la rayz
+  cs: |-
+    Výše sice už byl šik {esquadron} se středem z arkebuzírů {arcabuzeros}, čtvercový co do mužstva {quadro de gente} a téhož tvaru, jaký bude mít tento nakreslený, ale chtěl jsem ho zde udělat čtvercový co do plochy {quadro de terreno}.[^1] To je při výpočtu i při sestavování velký rozdíl, protože to má být salát ze všech národů a je při něm mnoho počítání a umu; všechno náležitě vysvětlím. Bude velmi silný, o velkém čele {frente}, celkem ze 41 900 vojáků {soldados}. Z toho 19 500 bude Španělů: 5 000 v půlzbroji {coseletes}, 7 000 s holými pikami {picas secas}, 1 500 mušketýrů {mosqueteros} a 6 000 arkebuzírů. Italů bude 12 000: 4 000 v půlzbroji, 4 000 s holými pikami, 200 mušketýrů a 3 800 arkebuzírů. A 10 400 bude Němců: 4 000 v půlzbroji, 1 400 s holými pikami, 200 mušketýrů a 4 800 arkebuzírů.[^2] Z celého tohoto počtu se vyjme 1 900 mušketýrů na obložení {guarniciones} a šik se udělá ze 40 000. Aby se v tom nechybovalo: násobit, jak bylo řečeno, třemi, výsledek dělit sedmi a z toho, co vyjde, se vezme odmocnina,
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *Vn esquadron quadro de terreno grande fortissimo de dos centros y de gran cuenta y estilo, y de tres naciones ensalada.* – Šik čtvercový co do plochy, velký a velmi silný, se dvěma středy, náročný na počítání a um, salát ze tří národů.
+- n: 2
+  text: |-
+    Součty souhlasí u každého národa i celkem: v půlzbroji je 13 000 mužů, holých pík 12 400, arkebuzírů 14 600 (dohromady 40 000) a mušketýrů 1 900.

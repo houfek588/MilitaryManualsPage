@@ -1,0 +1,27 @@
+id: 086v
+list: 86 v
+strana: verso
+sken: 197
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Lo que se contiene en la presente obra.
+  cs: |-
+    Co je obsaženo v tomto díle
+- typ: odstavec
+  de: |-
+    El primero libro contiene las reglas Militares de quanto se conuiene hazer y guardar en el noble exercicio de la Infanteria, desde soldado priuado hasta Maestro de Campo: que es cabeça, caudillo, principio, fin, y justicia ordinaria de vn tercio.
+  cs: |-
+    První kniha obsahuje vojenská pravidla o všem, co je třeba konat a zachovávat ve vznešené službě pěchoty {Infanteria}, od prostého vojáka {soldado} až po mistra ležení {Maestro de Campo}, který je hlavou, vůdcem, začátkem, koncem a řádným soudcem tercia {tercio}.
+- typ: odstavec
+  de: |-
+    El segundo comiença de Maestro de Campo general de vn exercito, que es la llaue y guya del: y lugar Teniente de Capitan general, hasta acabar en el officio de Capitan general. Con vn breue sumario de la caualleria, y orden de batalla aplaçada como se ha de poner, y vna breuissima declaracion de proceder de amistades sobre afrentas, que entre soldados succeden: y otros muchos auisos importantes en la Milicia.
+  cs: |-
+    Druhá začíná generálním mistrem ležení {Maestro de Campo general} vojska {exercito}, který je jeho klíčem a průvodcem a zástupcem {Teniente} generálního kapitána {Capitan general}, a končí úřadem generálního kapitána. Je k ní připojen krátký souhrn o jízdě {caualleria} a o tom, jak se má postavit řád smluvené bitvy {batalla aplaçada},[^1] dále převelice stručný výklad, jak postupovat při smíření {amistades} po pohanách {afrentas}, k nimž mezi vojáky dochází, a mnoho jiných rad důležitých ve vojenství.
+poznamky:
+- n: 1
+  text: |-
+    Výklad o postavení bitvy není v druhé knize, ale v první, v kapitole VIII o šicích (*Orden de batalla aplazada*, [[061v|61 v]]).

@@ -1,0 +1,35 @@
+id: 053r
+list: 53 r
+strana: recto
+sken: 123
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    multiplicacion parta por .7. y de lo que saliere de alli saque la rayz, que seran las fileras, y con ellas parta el principal, y seran los que de alli saldran tantos soldados por filera: y de lo que sobrare de todas las particiones no ay que hazer caso, sino solo deste que es el principal, que sobraron .6. para las vanderas, y se haze entre pantanos o vallones, y assi salen las guarniciones luengas.
+  cs: |-
+    součin ať vydělí sedmi. Z toho, co vyjde, ať vezme odmocninu a to bude počet řad {fileras}. Jimi ať vydělí původní počet, a kolik vyjde, tolik bude vojáků {soldados} v řadě. Na zbytky ze všech těch dělení není třeba brát ohled, jen na zbytek z tohoto hlavního: přebylo 6 mužů k praporům {vanderas}. Takový šik se dělá mezi bažinami nebo údolími, a proto vycházejí obložení {guarniciones} dlouhá.
+- typ: obrazek
+  soubor: obrazec-0123.jpg
+  popis: >-
+    Šik čtvercový co do plochy: čtverec s číslem 74 na čele i vzadu a 31 na obou bocích, po stranách dlouhé svislé čáry
+    obložení. Vlevo výpočet: 2 300 × 3 = 6 900; 6 900 : 7 = 985 (zbytek 5); odmocnina z 985 je 31 (zbytek 24);
+    2 300 : 31 = 74 (zbytek 6). Pod nápisem Prueua en todas (zkouška platná pro všechny) zkouška násobením: 74 × 31 a zbytek 6
+    dají 2 300. Vedle zkouška sedmičkou: 6 a 4 nad čarou, 3 a 4 pod ní, výsledek 4.
+- typ: odstavec
+  de: |-
+    De los .24. que sobraron donde salio la raiz, no se hara caso, que son partes de pies.
+  cs: |-
+    Na 24, které přebyly při odmocnině, se nebere ohled, protože jsou to části stop.
+- typ: nadpis
+  uroven: 3
+  de: QVADRO DE TERRENO con centro de picas secas.
+  cs: Šik čtvercový co do plochy se středem z holých pík
+- typ: odstavec
+  de: |-
+    TIene .9000. soldados con que hazer vn quadro de terreno, y ay .4200 picas secas en estas, y se han de meter en el centro cubiertos de los coseletes, y los .4800. son coseletes .4200. picas secas. Multiplicase todo el numero junto por .3. y parte por siete, salen desta particion .3857. y de aqui sale la rayz con que se parten los .9000. que salen .62. fileras, y con esta particion salen 145. soldados por filera, y sobran .10. para las vanderas, estos .10. se abaxaran de los .9000. principal, y quedan .8990. Y aduierta que no se le oluide este abatir que jamas saldria con la cuenta, y aquellos han de ser coseletes. De suerte, que abaxados los .10. que sobraron de .4800. coseletes, queda en .4790. estos se multiplicaron por .3. y se parte aquella multiplicacion por .10. Porque con este numero, mas que con otro? Porque se han de guarnecer los costados, y se toman los .3. pies que el soldado ocupa de costado, y los .7. que ocupa de pecho a espalda, que son .10. Y salio desta particion de .10. 1437. Estos se parten con las .62. fileras, y salen .23. soldados que
+  cs: |-
+    Má 9 000 vojáků, z nichž má udělat šik čtvercový co do plochy {quadro de terreno}. Je mezi nimi 4 200 holých pík {picas secas} a ty se mají postavit do středu, kryté muži v půlzbroji {coseletes}; 4 800 je tedy mužů v půlzbroji a 4 200 holých pík. Celý počet dohromady se násobí třemi a dělí sedmi. Z tohoto dělení vyjde 3 857 a z toho odmocnina, která dá 62 řad. Tou se dělí 9 000 a vyjde 145 vojáků do řady; 10 přebývá k praporům. Těchto 10 se odečte z původních 9 000 a zůstane 8 990. A ať dá pozor, aby na toto odečtení nezapomněl, protože by mu výpočet nikdy nevyšel; a mají to být muži v půlzbroji. Když se tedy odečte těch 10, kteří přebyli, od 4 800 mužů v půlzbroji, zůstane 4 790. Ti se násobí třemi a součin se dělí 10. Proč právě tímto číslem a ne jiným? Protože se mají obložit boky {costados}, a berou se tedy 3 stopy, které voják zabírá na šířku, a 7 stop, které zabírá od hrudi k zádům, což je dohromady 10. Z tohoto dělení deseti vyšlo 1 437. To se dělí 62 řadami a vyjde 23 vojáků, kteří
+poznamky: []

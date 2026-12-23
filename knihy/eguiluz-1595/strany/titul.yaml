@@ -1,0 +1,51 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 6
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    MILICIA, DISCVRSO, Y REGLA MILITAR, DEL CAPITAN MARTIN DE EGVILVZ, BIZCAYNO.
+  cs: |-
+    Vojenství, rozprava a vojenský řád od kapitána Martína de Eguíluz, Biskajce.[^1]
+- typ: odstavec
+  de: |-
+    Diuidida en dos libros, como se vera al cabo desta obra, donde se pone lo que contienen.
+  cs: |-
+    Rozdělené do dvou knih, jak bude vidět na konci tohoto díla, kde se uvádí jejich obsah.
+- typ: odstavec
+  de: |-
+    DIRIGIDO AL REY DON FELIPE NVESTRO SEÑOR.
+  cs: |-
+    Připsáno králi donu Filipovi, našemu pánu.[^2]
+- typ: obrazek
+  soubor: znak-6.jpg
+  popis: >-
+    Signet antverpského nakladatele Pedra Bellera. V oválu drží ruka vystupující z oblaků okřídlenou Merkurovu hůl
+    (caduceus) ovinutou dvěma hady a spojenou se dvěma zkříženými rohy hojnosti; na prstenci kolem je heslo CONCORDIÆ
+    FRVCTVS – plody svornosti. Ovál je v bohaté kartuši s okřídlenou andělskou hlavou nahoře, dvěma okřídlenými
+    ženskými polopostavami po stranách a lví maskou s ovocem dole. U spodního okraje jsou písmena P a H a drobná
+    značka, patrně A. E. nebo A. Z.
+- typ: odstavec
+  de: |-
+    EN ANVERS, En casa de Pedro Bellero. M. D. XCV.
+  cs: |-
+    V Antverpách, v domě Pedra Bellera. 1595.[^3]
+- typ: odstavec
+  de: |-
+    Con Priuilegio de su Majestad.
+  cs: |-
+    S privilegiem Jeho Veličenstva.
+poznamky:
+- n: 1
+  text: |-
+    *Bizcayno* – původem z Biskajska (Vizcaya) na severu Španělska; v dobovém úzu mohlo slovo označovat Basky vůbec.
+- n: 2
+  text: |-
+    Filip II. (1527–1598), španělský král od roku 1556.
+- n: 3
+  text: |-
+    Pedro Bellero je španělská podoba jména antverpského nakladatele Pierra Bellèra. První vydání vyšlo roku 1592.

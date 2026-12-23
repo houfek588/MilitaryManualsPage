@@ -1,0 +1,47 @@
+id: 030v
+list: 30 v
+strana: verso
+sken: 77
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    primero hablò. Esto de oluidar el nombre, y cambiarla, es muy mala y dañosa costumbre: por tanto es necessario le casen quando le toman, si no tiene memoria, para que no se le oluide. Y este caso. y el de dormirse en la centinela, esta a la discrecion del superior tomarlo como quisiere: pero si a la centinela hallasse la ronda, o el official dormida, no tiene necessidad de juez, ni tomar informacion, en su consciencia esta echarle de la muralla abaxo, o de callarlo, o reprehenderle. Siempre en tales successos, suele auer consideracion en el que halla la falta, segun el lugar y necessidad, pero merece el castigo dicho: y quando menos, se suelen encestar, e inabilitar los tales del seruicio del Rey. En efeto es muy infame, y traydora cosa, el dormir en la posta donde haze centinela el soldado: aquel tal si se halla agrauado de sueño, ha de aguardar a que llegue la primera ronda (si esta lexos del cuerpo de guardia, que no le puedan oyr) y a aquella ronda dezirle, que el se halla agrauado de sueño, y que le haga mudar: y assi lo hara la ronda, o el official, y le mudaran para que vaya a descansar. Y no ay dezir no me toca, si llamare a alguno que le oya de sus compañeros, que es necessario le muden en aquella necessidad que tanta y mas culpa tendria, aquel tal que fuesse llamado: porque el que esta de posta ya ha dicho su necessidad y la falta que haze en dormirse toca a todos los que alli hazen aquella guardia: y assi si aquel se durmiesse, seria castigado justamente aquel que fue llamado y no el que se durmio, porque esta obligado al mismo seruicio. Esto es quando suelen tres, o quatro a vna posta, y estan juntos alli para la hazer.
+  cs: |-
+    promluvil první. Zapomínat heslo {nombre} a zaměňovat je je velmi špatný a škodlivý zvyk. Proto je nutné, aby si je ten, kdo nemá dobrou paměť, při převzetí s něčím spojil,[^1] aby je nezapomněl. Jak naložit s tímto případem i s usnutím na hlídce {centinela}, je na uvážení nadřízeného. Najde-li však obchůzka {ronda} nebo důstojník hlídku spící, nepotřebuje soudce ani vyšetřování: je na jeho svědomí, zda ji shodí z hradby {muralla} dolů, nebo o tom pomlčí, nebo ji pokárá.[^2] Kdo takové provinění objeví, bere obvykle ohled na místo a okolnosti; trest, o němž byla řeč, si však [viník] zaslouží. Přinejmenším bývají takoví vsazeni do koše[^3] a prohlášeni za nezpůsobilé ke královské službě. Věru je to věc velmi hanebná a zrádná, spí-li voják {soldado} na stanovišti {posta}, kde drží hlídku. Přemáhá-li ho spánek, má počkat, až přijde první obchůzka (je-li daleko od hlavní stráže {cuerpo de guardia} a nemohou ho odtud slyšet),[^4] a té obchůzce říci, že ho přemáhá spánek a ať ho dá vystřídat. Obchůzka nebo důstojník to tak udělá a vystřídají ho, aby si šel odpočinout. A zavolá-li některého ze svých druhů, který ho slyší, nesmí ten říci „to se mě netýká“; je nutné, aby ho v té nouzi vystřídali. Ten, koho by zavolal, by totiž měl vinu stejnou, ba větší: muž na stanovišti už svou nouzi oznámil a provinění, kterého se dopustí tím, že usne, se týká všech, kdo tam tu stráž {guardia} drží. Kdyby tedy usnul, byl by právem potrestán ten, kdo byl zavolán, a ne ten, kdo usnul, protože je povinen toutéž službou. To platí, když na jedno stanoviště chodívají tři nebo čtyři a jsou tam kvůli němu pohromadě.
+- typ: odstavec
+  de: |-
+    Siempre los Sargentos mayores han de traer su librillo de memorias consigo, porque no se puede encomendar todo lo que le sucede a la memoria, y es muy segura cosa. Y aduierta el Sargento mayor, que solo del Capitan general, y de su Maestro de campo deue tomar el nombre, que no de otro gouernador, saluo si fuesse el Maestro de campo general, que de los de mas le tomara su ayudante, o el Sargento de la compañia, que fuere de guardia en falta del ayudante, que no todas horas los tienen en presidios, como ay poco que hazer.
+  cs: |-
+    Nejvyšší šikovatelé {Sargentos mayores} mají vždy nosit s sebou zápisník, protože nelze všechno, co se jim přihodí, svěřit paměti, a je to věc velmi spolehlivá. A nejvyšší šikovatel ať pamatuje, že heslo má přijímat jen od generálního kapitána {Capitan general} a od svého mistra ležení {Maestro de campo},[^5] a ne od jiného velitele, ledaže by to byl generální mistr ležení {Maestro de campo general}. Od ostatních je převezme jeho pobočník {ayudante}, nebo není-li pobočník, šikovatel {Sargento} té setniny {compañia}, která je na stráži; v posádkách {presidios} totiž pobočníky nemají v každé době, protože je tam málo práce.
+- typ: odstavec
+  de: |-
+    Deue ordenar el Sargento mayor a la ronda, que si sintiere rumor en la tierra, o en otra parte que se hallare, auise en el primer cuerpo de guardia dello, y no dexe su ronda por ir a ver lo que es aquel rumor, que aquello se remediara del cuerpo de guardia que el auiso.
+  cs: |-
+    Nejvyšší šikovatel má obchůzce nařídit, aby v případě, že ve městě nebo na jiném místě, kde právě bude, uslyší hluk, podala o tom zprávu v nejbližší hlavní stráži a neopouštěla svou obchůzku, aby se šla podívat, co je to za hluk; to už zařídí hlavní stráž, kterou zpravila.
+- typ: odstavec
+  de: |-
+    El Sargento mayor ha de ordenar a los soldados, que estando en la posta de centinela de noche, no dexen passar a nadie a vna parte, ni otra, ni llegar sin que le den el nombre, aunque conozca que es su Capitan, y aun su propio Maestro de Campo: y si a el propio le dexasse entrar porque le conozca,
+  cs: |-
+    Nejvyšší šikovatel má vojákům nařídit,[^6] aby v noci, když stojí na stanovišti na hlídce, nenechali nikoho projít na jednu ani na druhou stranu ani přiblížit se, dokud jim nedá heslo, i kdyby poznali, že je to jejich kapitán {Capitan}, ba i sám jejich mistr ležení. Kdyby ho totiž hlídka pustila dovnitř proto, že ho zná,
+poznamky:
+- n: 1
+  text: |-
+    *Le casen*: doslova „aby je sezdali“, tj. spojili si heslo v mysli s něčím, co se dobře pamatuje.
+- n: 2
+  text: |-
+    Marginálie: *El castigo del que se duerme en la centinela.* – Trest pro toho, kdo usne na hlídce.
+- n: 3
+  text: |-
+    *Encestar*, doslova „vsadit do koše“: patrně zostuzující trest, při němž byl viník vystaven v koši zavěšeném na hradbě.
+- n: 4
+  text: |-
+    Marginálie: *Lo que el soldado que se siente agrauado de sueño ha de hazer, y sus compañeros.* – Co má dělat voják, kterého přemáhá spánek, a co jeho druhové.
+- n: 5
+  text: |-
+    Marginálie: *El estilo que el sargento mayor ha de vsar, y de quien deue tomar el nombre.* – Jak si má nejvyšší šikovatel počínat a od koho má přijímat heslo.
+- n: 6
+  text: |-
+    Marginálie: *Como el Sargento mayor ordenara a los soldados sobre el dar el nombre.* – Co má nejvyšší šikovatel vojákům nařídit o dávání hesla.

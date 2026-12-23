@@ -1,0 +1,52 @@
+id: 052v
+list: 52 v
+strana: verso
+sken: 122
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: QVADRO DE TERRENO perfeto.
+  cs: Dokonalý šik čtvercový co do plochy
+- typ: odstavec
+  de: |-
+    YA se ha mostrado con la orden que se hazen los esquadrones quadros de gente, y condenados por medida de terreno y prolongados, de aqui adelante se proseguira de quadro de terreno, que es lo mas fuerte, y siempre se hallara perfeto, que tanto terreno ocupara de pecho a espalda como de costado, porque lleuara .38. soldados por filera, que ocupan .114. pies, y de fondo .16. fileras que ocupan .112. pies, y mas el terreno de las vanderas, que seran en todo .126. pies de pecho a espalda: y la cuenta deste genero de esquadron, es mas difficultosa: pero yo la platicare que se entienda muy bien Figura se que son .619. coseletes, multiplica se por .3. y lo que sale desto se parte por .7. y salieron .265. y destos se sacara la raiz, que es, 16. fileras, y con estos se parte el principal, que es .609. y salieron .38. soldados por filera, y sobraron .11.
+  cs: |-
+    Už bylo ukázáno, v jakém pořádku se dělají šiky {esquadrones} čtvercové co do mužstva {quadros de gente}, šiky vynucené rozměrem terénu a šiky protáhlé. Odtud dál se bude pokračovat šikem čtvercovým co do plochy {quadro de terreno}, který je nejsilnější a pokaždé vyjde dokonalý: od hrudi k zádům zabere tolik místa jako na šířku. Bude mít 38 vojáků {soldados} v řadě {filera}, kteří zaberou 114 stop, a do hloubky 16 řad, které zaberou 112 stop; k tomu místo pro prapory {vanderas}, takže od hrudi k zádům to bude celkem 126 stop.[^1] Výpočet tohoto druhu šiku je obtížnější, ale já ho předvedu tak, aby se mu dobře rozumělo. Představme si, že je 619 mužů v půlzbroji {coseletes}. Násobí se třemi a výsledek se dělí sedmi; vyšlo 265. Z toho se vezme odmocnina, to je 16 řad, a tím se vydělí původní počet, který je 609.[^2] Vyšlo 38 vojáků do řady a 11 přebylo.
+- typ: obrazek
+  soubor: obrazec-0122.jpg
+  popis: >-
+    Šik čtvercový co do plochy: čtverec s číslem 38 na čele i vzadu a 16 na obou bocích, po stranách svislé čáry obložení.
+    Vlevo výpočet: 619 × 3 = 1 857; 1 857 : 7 = 265 (zbytek 2); odmocnina z 265 je 16 (zbytek 9); 619 : 16 = 38
+    (zbytek 11). Vpravo od toho zkouška sedmičkou: 4 a 3 nad čarou, 2 a 3 pod ní, výsledek 3. Vedle odmocniny stojí
+    poznámka o zbytku 9, přepsaná níže.
+- typ: odstavec
+  de: |-
+    De los 9. que sobran aqui, no ay que hazer caso.
+  cs: |-
+    Na 9, které tu přebývají, není třeba brát ohled.
+- typ: odstavec
+  de: |-
+    Esta es la prueua del .7. pero mejor es multiplicar las fileras con los soldados, como dezir .16. a .38. y añadirle los .11. que sobraron, que ni sobre, ny falte, y quedara buena.
+  cs: |-
+    Toto je zkouška sedmičkou, ale lepší je násobit počet řad počtem vojáků, to jest 16 krát 38, a přičíst 11, kteří přebyli. Když nic nepřebývá ani nechybí, je to dobře.
+- typ: nadpis
+  uroven: 3
+  de: QVADRO DE TERRENO.
+  cs: Šik čtvercový co do plochy
+- typ: odstavec
+  de: |-
+    SAbiendo el estilo de la cuenta con mucha facilidad hara todo esquadron y para que el letor que quiere ser curioso, mas enteramente le aprenda, yo no me cansare de enseñarla en cada quadro, y tambien el estilo de ordenarle para facilmente le hazer, que assi entra mejor en la memoria. Tiene .2300. coseletes, multiplicalos por .3. como se ha dicho, y aquella
+  cs: |-
+    Kdo zná způsob výpočtu, udělá velmi snadno každý šik.[^3] A aby se mu vědychtivý čtenář naučil důkladněji, neomrzí mě vysvětlovat výpočet u každého čtverce a také způsob, jak šik uspořádat, aby se dal snadno postavit; tak se to lépe vštípí do paměti. Má 2 300 mužů v půlzbroji. Násobí je třemi, jak bylo řečeno, a ten
+poznamky:
+- n: 1
+  text: |-
+    Souhlasí: 38 × 3 = 114 a 16 × 7 = 112 stop. Řada praporů zabírá podle autora (list 45 r) místo dvou řad pík, tedy 14 stop; 112 + 14 = 126.
+- n: 2
+  text: |-
+    Chyba tisku (v obou porovnaných exemplářích): má být 619, jak stojí o řádek výš i ve výpočtu (16 × 38 + 11 = 619).
+- n: 3
+  text: |-
+    Marginálie: *Esquadron quadro de terreno con guarniciones a la Romana* – Šik čtvercový co do plochy s obložením po římském způsobu.

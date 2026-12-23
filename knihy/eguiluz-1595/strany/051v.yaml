@@ -1,0 +1,42 @@
+id: 051v
+list: 51 v
+strana: verso
+sken: 120
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    con la cuenta, como lo vera mas adelante, y conuiene aprender a contar. Aduierta el letor, que diziendo en este caso passo, entiende se de .3. pies, y no Geometrico que es de .5. pies. Todos los esquadrones se deuen deshazer por donde se començaron, y tambien por donde se acabaron, segun el sitio se hallare a cuento.
+  cs: |-
+    proti počítání, jak uvidí dále, a je třeba naučit se počítat. Ať si čtenář všimne, že když se zde říká krok {passo}, rozumí se krok o 3 stopách, a ne geometrický, který má 5 stop. Všechny šiky {esquadrones} se mají rozpouštět z té strany, kde se začaly stavět, nebo také z té, kde se dokončily, podle toho, jak to na daném místě vyhoví.
+- typ: obrazek
+  soubor: obrazec-0120.jpg
+  popis: >-
+    Úzký a hluboký šik podle vynuceného terénu: obdélník s číslem 25 na čele i vzadu a 68 na obou bocích, po stranách
+    svislé čáry obložení. Vlevo dělení 1 700 : 25 = 68 beze zbytku a pod ním zkouška sedmičkou: 0 a 5 nad čarou, 4 a 6 pod ní,
+    výsledek 6. (Zrcadlově prosvítají čtverce šiku do kříže z druhé strany listu.)
+- typ: nadpis
+  uroven: 3
+  de: CONDENADO POR TERRENO.
+  cs: Šik vynucený terénem
+- typ: odstavec
+  de: |-
+    TOpa con otra ocasion forçosa donde este terreno es al contrario del passado, ancho de frente, y que es menester ocuparle, como a dezir tiene .240. pies de ancho, que son .80. passos, y no tiene mas de .2800. coseletes picas, y lo ha de ocupar todo: hara lo facilmente, porque la propia regla tiene que la passada, pero quan facil es no lo hallara en el numerato, y es necessario saber esto, porque cada dia se vera en este trance. Esta cuenta haziendola por el terreno, es galana y de prouecho.
+  cs: |-
+    Narazí na jiný nevyhnutelný případ, kdy je terén opakem toho předchozího: má široké čelo {frente} a je třeba ho obsadit.[^1] Řekněme, že je široký 240 stop, což je 80 kroků, a on nemá víc než 2 800 pikenýrů v půlzbroji {coseletes} a má jej zaplnit celý. Udělá to snadno, protože tu platí totéž pravidlo jako v předchozím případě. Jak je to však snadné, to v početní tabulce[^2] nenajde. A vědět to musí, protože se v takové nesnázi octne každý den. Tento výpočet, prováděný podle terénu, je pěkný a užitečný.
+- typ: obrazek
+  soubor: obrazec-0120b.jpg
+  popis: >-
+    Široký šik podle vynuceného terénu: obdélník s číslem 80 na čele i vzadu a 35 na obou bocích, po stranách svislé čáry
+    obložení; vpředu vlevo a vpravo po jednom menším obdélníku bez popisu (patrně rukávy střelců). Vlevo dělení
+    2 800 : 80 = 35 beze zbytku a zkouška s nápisem Prueua de 7. (zkouška sedmičkou): 0 a 0 nad čarou, 3 a 0 pod ní,
+    výsledek 0. Dole nápis Falanges (falangy, tj. pochodové díly) a dvakrát tři odstupňované dvojice čar, jak díly přicházejí za sebou.
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *Vn esquadron que se haze conforme el terreno suple con su cuenta y platica.* – Šik, který se dělá podle toho, co terén dovolí, s výpočtem a cvikem.
+- n: 2
+  text: |-
+    *Numerato* – na listech 22 r a 43 v tak autor nazývá tabulky Catanea z Novary s hotovými výsledky pro šiky od 100 do 20 000 mužů. Šik podle daného terénu v nich není.

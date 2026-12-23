@@ -1,0 +1,56 @@
+id: 003r
+list: 3 r
+strana: recto
+sken: 18
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    infame vicio es, y que mal tenido y castigado entre Soldados honrados: y algunas vezes el jugar mas de lo que pueden los hombres les haze caer en esta maldita liga.
+  cs: |-
+    hanebná je to neřest a jak zle se na ni mezi poctivými vojáky {Soldados} hledí a jak se trestá.[^1] Do této proklaté tlupy lidi někdy přivede to, že hrají o víc, než mohou.
+- typ: odstavec
+  de: |-
+    Traer su persona muy bien armada, que es lo que mas honra y vale, y que mejor parece delante los ministros superiores, y de vestidos conforme tuuiere la paga, y no muchos baules llenos de reputacion, y vazios de vestidos, que es mucho embaraço para caminar marchando, como se vsa el dia de oy. Assi por mar como por tierra, haze tanta ocupacion el bagaje, y mas que todo el exercito junto, y puede suceder notable daño desto, y se puede facilmente todo ello perder, o que le tomen los enemigos, que es grande afrenta para la nacion que le pierde. Y lo peor es, que por el bagaje se auenturasse en el exercito algun daño. Por todas estas causas es muy mala costumbre la de los baules y tanto bagaje, ni se deue de consentir tan mal abuso, y seriale de mucho prouecho al Soldado lleuar el valor de los vestidos sobrados en cosa que abulte poco. Yo como lastimado en este caso puedo bien juzgar, como es, porque por dos vezes lo he perdido, y en cantidad, y quedado me con vn coletico a la Suiça, cruzados los braços sin vna camisa que mudar: y es cierto que lleuaua mas fastidio y ocupacion con aquella ropa guardandola para otro, que con todo mi trabajo, y era causa muchas vezes de hazerme hazer faltas.
+  cs: |-
+    Ať je sám velmi dobře vyzbrojen,[^2] protože to přináší nejvíc cti a ceny a před vyššími představenými to vypadá nejlépe. Oděv ať má podle svého platu a ne mnoho truhlic plných vznešenosti, ale bez šatů, jak je dnes zvykem, protože to při pochodu velmi překáží. Na moři i na souši zaberou zavazadla {bagaje} tolik místa jako celé vojsko {exercito} dohromady, ba víc. Může z toho vzejít značná škoda, vše se může snadno ztratit nebo je mohou vzít nepřátelé, což je pro národ, který o ně přijde, velká pohana. A nejhorší je, že by kvůli zavazadlům mohlo utrpět škodu vojsko. Z toho všeho je zvyk vozit truhlice a tolik zavazadel velmi špatný a takový zlořád se nemá trpět. Vojákovi by velmi prospělo, kdyby hodnotu přebytečných šatů nosil v něčem, co zabere málo místa. Já, který jsem na tom sám utrpěl, mohu dobře posoudit, jaké to je: dvakrát jsem o ně přišel, a bylo toho hodně, a zůstal jsem v kabátci na švýcarský způsob, s rukama zkříženýma a bez jediné košile na převlečení.[^3] A je jisté, že jsem s těmi šaty, které jsem opatroval pro někoho jiného, měl víc mrzutostí a starostí než s celou svou službou a že mě mnohokrát přiměly něco zanedbat.
+- typ: odstavec
+  de: |-
+    El Soldado no ha de ser perezoso, ni dormillon, que es de hombres de poco cuydado, y que se estiman en menos, sino vigilante, y exercitarse en nadar, y jugar las armas, que es virtud, assi pica, como alabarda: espada, daga, y rodela, que para infante estas armas acompañadas son muy buenas, y exercitarse de arcabuz. Y no se pierde nada en saber caualgar bien en vn cauallo, assi a la gineta como a la brida, y de sacar con gracia vna lança y enristrarla, y despues tomarla a meter con buena gracia para quando se le ofrezca, que nunca ha de pensar no lo auer menester: Que aunque no sea sino para quando se ofrecen fiestas de sortija, o de romper lanças, o para algun efeto que se puede ofrecer hazer a cauallo, vltra de que es virtud, es prouechoso. Tambien saber tornear, que es exercicio de Infanteria con que se hazen los hombres agiles, y que pueden caber entre principales caualleros con tales virtudes y gracias.
+  cs: |-
+    Voják nemá být líný ani ospalec,[^4] protože to je vlastnost lidí nedbalých, kteří si sami sebe málo váží, nýbrž bdělý. Má se cvičit v plavání a v zacházení se zbraněmi, což je ctnost: s píkou {pica} i halapartnou {alabarda}, s mečem, dýkou a štítem {rodela}, neboť pro pěšáka {infante} jsou tyto zbraně dohromady velmi dobré, a má se cvičit s arkebuzou {arcabuz}. A nic nezkazí, když bude umět dobře jezdit na koni, jak na způsob a la gineta, tak a la brida,[^5] půvabně vytáhnout kopí {lança}, založit je do háku a potom je zase s půvabem zasunout,[^6] pro případ, že se k tomu naskytne příležitost; ať si nikdy nemyslí, že to nebude potřebovat. I kdyby to bylo jen pro slavnosti, při nichž se jezdí na kroužek[^7] nebo lámou kopí, nebo pro nějaký podnik, který bude třeba vykonat na koni, je to nejen ctnost, ale i užitek. Má také umět pěší turnaj, což je cvičení pěchoty {Infanteria}, při němž lidé získávají mrštnost. S takovými ctnostmi a dovednostmi mohou obstát i mezi předními šlechtici.
+- typ: odstavec
+  de: |-
+    El Soldado ha de ser muy curioso en hazer su guardia muy bien, assi ronda como centinela, que esta es su principal obligacion, y guardarse de cerrar el ojo en ella, que si en tal acto le hallan, està a la discrecion del oficial perdonarle la vida. Y esto lo enseña Yphierates en Corinto, rondando las guardias de aquella Ciudad, que a vno que hallò dormiendo lo dexò
+  cs: |-
+    Voják má velmi pečlivě a dobře konat svou stráž {guardia},[^8] ať obchůzku {ronda}, nebo hlídku {centinela}, protože to je jeho hlavní povinnost, a má se varovat zamhouřit při ní oko. Najdou-li ho při tom, je na uvážení důstojníka, zda mu daruje život. Učí tomu Ífikratés v Korintu: když obcházel stráže toho města a jednoho našel spát, nechal ho tam[^9]
+poznamky:
+- n: 1
+  text: |-
+    Dokončení marginálie z předchozí strany: [*Guardarse ha de tratar*] *con gente ruin.* – [Ať se varuje stýkat se] se špatnými lidmi.
+- n: 2
+  text: |-
+    Marginálie: *Como deue armarse el soldado.* – Jak se má voják vyzbrojit.
+- n: 3
+  text: |-
+    *Coletico a la Suiça* – krátký kabátec (*coleto*, často kožený) švýcarského střihu. Zkřížené ruce tu patrně znamenají bezradnost člověka, který přišel o všechno.
+- n: 4
+  text: |-
+    Marginálie: *No ha de ser perezoso, ni dormir mucho.* – Nemá být líný ani mnoho spát.
+- n: 5
+  text: |-
+    Marginálie: *El soldado las virtudes que deue vsar.* – Jaké ctnosti má voják pěstovat. *A la gineta* se jezdilo v lehkém sedle s krátkými třmeny a pokrčenýma nohama (maurský způsob), *a la brida* v těžkém sedle s dlouhými třmeny a nataženýma nohama.
+- n: 6
+  text: |-
+    Tisk má „despues tomarla a meter“ (v obou srovnaných exemplářích); překlad předpokládá „tornarla a meter“ (znovu zasunout). Kopí se vytahovalo z pouzdra u sedla a po výjezdu se do něj vracelo; *enristrar* = zapřít je o hák na kyrysu.
+- n: 7
+  text: |-
+    *Sortija* – jezdecká hra, při níž jezdec v trysku nabíral kopím zavěšený kroužek.
+- n: 8
+  text: |-
+    Marginálie: *El soldado como sera curioso en su gouierno.* – Jak má být voják pečlivý v tom, co je mu svěřeno.
+- n: 9
+  text: |-
+    Ífikratés, athénský vojevůdce 4. století př. n. l. (tisk má zkomoleně „Yphierates“). Když u Korintu probodl spící stráž, řekl prý: „Zanechal jsem ho takového, jakého jsem ho našel“ (Frontinus, Válečné lsti III, 12, 2).

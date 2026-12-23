@@ -1,0 +1,36 @@
+id: 002r
+list: 2 r
+strana: recto
+sken: 16
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    LIBRO PRIMERO DE DISCVRSO Y REGLA MILITAR.
+  cs: |-
+    První kniha Rozpravy a vojenského řádu
+- typ: odstavec
+  de: |-
+    COMPVESTO POR EL CAPITAN Martin de Eguiluz, Biscaino.
+  cs: |-
+    Složil kapitán {CAPITAN} Martín de Eguíluz, Biskajec.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAPITVLO PRIMERO, DONDE TRATA EL principio del Soldado, y todo lo que deue hazer y guardar en seruicio de su Rey y Señor, para ser perfeto.
+  cs: |-
+    Kapitola první, v níž se pojednává o začátku vojáka {Soldado} a o všem, co má konat a zachovávat ve službě svého krále a pána, aby byl dokonalý
+- typ: odstavec
+  de: |-
+    TODO Español, que assentare su plaça de soldado, para seruir a su Magestad en los libros y listas de su Real sueldo, es su criado desde aquella hora y punto, y promete toda fidelidad y lealtad, hasta ser licenciado de su superior, y ser borrado de la tal lista, sin que haga ningun otro juramento, como lo acostumbra hazer la nacion Alemana, quando sirue a quien le paga, que jura la fidelidad: y cada noche que entran de guardia los soldados, sus oficiales se lo acuerdan, y les hazen parlamento dello, para que se acuerden de cumplir el tal juramento, y de no ser desobedientes, ni traydores al señor a quien siruen. Pero la nacion Española con solo el assiento que haze està obligado seguir la vandera debaxo de que tal assiento hizo, sin ningun otro juramento, y de no la dexar en ningun modo ni tiempo, ni por todos los peligros que se le ofrecieren, sin que tenga licencia por escrito de su superior, que el tal no la dara sino por causa legitima. Y ha de hazer todo lo que le ordenaren sus oficiales en seruicio de su Rey y señor, sin rehusar en cosa ninguna, sino justamente sera castigado de su oficial: porque aquello no es rogarle nada en su particular, sino que le manda en seruicio de su Rey. Y a lo de hazer forçosamente, que no tiene apelacion, pues su Rey le paga toda su vida, sin le despedir, como haze
+  cs: |-
+    Každý Španěl, který se dá zapsat jako voják do knih a seznamů královského žoldu {sueldo}, aby sloužil Jeho Veličenstvu, je od té hodiny a chvíle jeho služebníkem a slibuje veškerou věrnost a oddanost,[^1] dokud ho jeho představený nepropustí a nevyškrtne z toho seznamu. Nečiní přitom žádnou jinou přísahu, jak bývá zvykem u německého národa, když slouží tomu, kdo mu platí: ten přísahá věrnost, a každou noc, kdy vojáci nastupují na stráž {guardia}, jim to jejich důstojníci připomínají a promlouvají k nim o tom, aby pamatovali na splnění té přísahy a nebyli neposlušní ani se nestali zrádci pána, kterému slouží.[^2] Španělský národ je však pouhým zápisem do služby {assiento} povinen následovat prapor {vandera}, pod nímž se dal zapsat, bez jakékoli další přísahy, a neopustit jej žádným způsobem a v žádné době ani pro všechna nebezpečí, která by se naskytla, ledaže má písemné propuštění od svého představeného, a ten je nedá jinak než ze zákonné příčiny. A musí konat vše, co mu jeho důstojníci nařídí ve službě jeho krále a pána, a nic neodmítat, jinak ho jeho důstojník po právu potrestá. Ten ho totiž o nic neprosí pro sebe, nýbrž mu přikazuje ve službě jeho krále. Musí to udělat nutně a bez odvolání, protože jeho král mu platí po celý život a nepropouští ho, jak to dělá
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *Lo que promete el soldado en su assiento.* – Co voják slibuje při svém zápisu do služby.
+- n: 2
+  text: |-
+    Lancknechti skládali přísahu na artikulní list, který jim byl při náboru předčítán.

@@ -1,0 +1,93 @@
+id: 061v
+list: 61 v
+strana: verso
+sken: 140
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Orden de batalla aplazada.
+  cs: Řád smluvené bitvy {batalla aplazada}[^1]
+- typ: odstavec
+  de: |-
+    Soldados .40 U. en todo. 30 U. Infantes. 10 U. Cauallos.
+  cs: |-
+    Vojáků {Soldados} celkem 40 000,[^2] z toho 30 000 pěšáků {Infantes} a 10 000 jezdců.
+- typ: odstavec
+  de: |-
+    Guardese el que la diere no le de el viento por frente, por amor del humo del artilleria y poluora, ni el sol, que es peligroso, que estorua la vista, ni sierre, sino espere al enemigo firme y compuesto: y quando se mejorare sea con passo assentado, sin se turbar.
+  cs: |-
+    Kdo svádí bitvu, ať dbá, aby mu vítr nevál zpředu, kvůli kouři z děl {artilleria} a střelného prachu {poluora}, a aby neměl proti sobě slunce; to je nebezpečné, protože brání ve výhledu. Ať se také [první] nevrhá do útoku, ale čeká na nepřítele pevně a v pořádku. A když postupuje vpřed, ať je to rozvážným krokem a bez zmatku.
+- typ: obrazek
+  soubor: obrazec-0140.jpg
+  popis: |-
+    Schéma bitevního řádu, v tisku otočené o 90°. Vpředu (nahoře) stojí na dvou místech dělostřelectvo, znázorněné skupinami svislých čar. Pod ním je první sled devíti čtyřúhelníků, uprostřed tři šiky pěchoty s čísly 153 (muži v řadě) a 65 (řady, u bočních pruhů obložení), po obou stranách stupňovitě předsunutá jízda. Za ním jsou místa velitelů a zavazadla a vzadu zálohy jízdy a pěchoty a šancíři. Nápisy jsou přepsány v následujícím seznamu, po sledech zleva doprava.
+- typ: seznam
+  de:
+  - 'Artilleria. Artilleria.'
+  - 'Arcab. a cauallo. Italianos.'
+  - 'Herreruelos.'
+  - 'Caualleria lige. Españo. y Alban.'
+  - 'Infanter. Italianos. 153 – 65'
+  - 'Infanter. Allemanes. 153 – 65'
+  - 'Infanter. Españoles. 153 – 65'
+  - 'Hombres de arm.'
+  - 'Caualleria lige. Italianos.'
+  - 'Arcab. a cauallo. Españoles.'
+  - 'Socorro. Caualleria lige.'
+  - 'Teniente general de la caualleria, y comissario general en todo,'
+  - 'Bagaje.'
+  - 'Capitan general del artilleria, cauallos, y pertrechos della.'
+  - 'Maestro de Campo general en todo.'
+  - 'Rey, y General.'
+  - 'Capitan general de caualleria.'
+  - 'Socorro. Infanteria.'
+  - 'Gastadores.'
+  - 'Socorro. Infanteria.'
+  - 'Socorro. Cauale. lig.'
+  - 'Socorro. Caualle. lig.'
+  cs:
+  - 'Dělostřelectvo – dělostřelectvo'
+  - 'Jízdní arkebuzíři: Italové'
+  - 'Rejtaři {Herreruelos}'
+  - 'Lehká jízda: Španělé a Albánci[^3]'
+  - 'Pěchota: Italové, 153 [mužů] – 65 [řad][^4]'
+  - 'Pěchota: Němci, 153 – 65'
+  - 'Pěchota: Španělé, 153 – 65'
+  - 'Kyrysníci'
+  - 'Lehká jízda: Italové'
+  - 'Jízdní arkebuzíři: Španělé'
+  - 'Záloha: lehká jízda'
+  - 'Generálporučík jízdy {caualleria} a generální komisař, pro vše'
+  - 'Zavazadla {Bagaje}'
+  - 'Generální kapitán dělostřelectva, jeho koně a potřeby'
+  - 'Generální mistr ležení {Maestro de Campo general}, pro vše'
+  - 'Král a generál {General}'
+  - 'Generální kapitán {Capitan general} jízdy'
+  - 'Záloha: pěchota {Infanteria}'
+  - 'Šancíři {Gastadores}'
+  - 'Záloha: pěchota'
+  - 'Záloha: lehká jízda'
+  - 'Záloha: lehká jízda'
+- typ: odstavec
+  de: |-
+    Los Gentiles hombres entretenidos cerca la persona del Capitan general, han de seruir armados con sus lanças, y cauallos de guerra, y no se han de apartar de cerca de su persona, y no le han de desamparar jamas: que vltra de que han de pelear en el lugar donde les ordenare el Maestro de Campo general, tambien le han de seruir de lleuar las ordenes que se ofrecieren.
+  cs: |-
+    Šlechtici vydržovaní u osoby generálního kapitána[^5] mají sloužit ve zbroji, s kopími {lanças} a na válečných koních. Nemají se vzdalovat od jeho osoby a nikdy ho nesmějí opustit. Nejenže mají bojovat na místě, které jim určí generální mistr ležení, ale mají mu sloužit i tím, že budou nosit rozkazy, jak bude zapotřebí.
+poznamky:
+- n: 1
+  text: |-
+    *Batalla aplazada* je řádná bitva, k níž se obě strany postaví na smluveném místě a ve smluvený čas, na rozdíl od náhodného střetu.
+- n: 2
+  text: |-
+    Znaménko podobné *U* za číslem je *calderón*, španělská značka pro tisíce: *40 U.* = 40 000.
+- n: 3
+  text: |-
+    *Albaneses*: albánští lehcí jezdci ve španělských službách, týž druh jízdy jako stradioti.
+- n: 4
+  text: |-
+    Každý ze tří šiků vychází z 10 000 mužů postavených do čtverce co do plochy: 10 000 × 3 : 7 = 4 285, odmocnina 65 řad; 10 000 : 65 = 153 mužů v řadě, zbytek 55. Tři šiky tak dávají udaných 30 000 pěšáků.
+- n: 5
+  text: |-
+    *Entretenidos* – šlechtici a zasloužilí vojáci, kteří pobírali plat při osobě velitele, aniž měli vlastní velení, a čekali na jmenování.

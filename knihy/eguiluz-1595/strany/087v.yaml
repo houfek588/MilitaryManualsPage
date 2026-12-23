@@ -1,0 +1,69 @@
+id: 087v
+list: '[87] v'
+strana: verso
+sken: 199
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  de:
+  - |-
+    Cap. V. Trata de la caualleria. fol. 72.
+  - |-
+    Cap. VI. En el qual se trata del cargo de Capitan general. fol. 74
+  - |-
+    Cap. VII. Que comiença a tratar de los pertrechos municiones y bastimentos de vn exercito. fol. 75.
+  - |-
+    Cap. VIII. Del cargo de Proueedor general. fol. 76.
+  - |-
+    Cap. IX. En que se trata del modo de proceder sobre las amistades, y conclusion de la obra. fol. 81.
+  cs:
+  - |-
+    Kap. V. O jízdě {caualleria}. List 72
+  - |-
+    Kap. VI. V níž se pojednává o úřadu generálního kapitána {Capitan general}. List 74[^1]
+  - |-
+    Kap. VII. V níž se začíná pojednávat o vybavení, střelivu a proviantu {bastimentos} vojska {exercito}. List 75
+  - |-
+    Kap. VIII. O úřadu generálního proviantmistra {Proueedor general}. List 76
+  - |-
+    Kap. IX. V níž se pojednává o tom, jak postupovat při smiřování {amistades}, a závěr díla. List 81
+- typ: odstavec
+  de: |-
+    FIN DE LA TABLA.
+  cs: |-
+    Konec obsahu.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    APROVACION.
+  cs: |-
+    Schválení
+- typ: odstavec
+  de: |-
+    HE visto este libro intitulado la Milicia del Capitan Martin de Eguiluz, y todo lo que en el se contiene es vtil y prouechoso, y los discursos que sobre cada cosa haze son al propio de lo que se conuiene praticar en la Milicia, para que se exercite bien, y conozco al Autor desde que començo a seruir a su Magestad, y merece que se le haga la merced que suplica a V. A. por sus seruicios, y entendimiento. En Madrid a siete de Diziembre. 1591.
+  cs: |-
+    Prohlédl jsem tuto knihu nazvanou Vojenství kapitána Martína de Eguíluz. Všechno, co je v ní obsaženo, je užitečné a prospěšné a rozpravy, které vede o každé věci, přesně odpovídají tomu, co je třeba ve vojenství provádět, aby se řádně konalo. Autora znám od doby, kdy začal sloužit Jeho Veličenstvu, a pro své služby a rozum si zaslouží, aby mu byla prokázána milost, o kterou Vaši Výsost[^2] prosí. V Madridu sedmého prosince 1591.
+- typ: odstavec
+  de: |-
+    Luis de Barrientos.
+  cs: |-
+    Luis de Barrientos.[^3]
+- typ: odstavec
+  de: |-
+    ANTVERPIAE, Typis Andreæ Bacxij typographi iurati. 1595.
+  cs: |-
+    V Antverpách, tiskem Andrease Bacxe, přísežného tiskaře. 1595.[^4]
+poznamky:
+- n: 1
+  text: |-
+    K číslům listů viz poznámku na předchozí straně ([[087r|87 r]]).
+- n: 2
+  text: |-
+    Oslovení *V. A.* (Vuestra Alteza) patřilo Královské radě, která jménem krále povolovala tisk knih; milostí je míněno tiskové privilegium.
+- n: 3
+  text: |-
+    Patrně znalec, kterého posouzením knihy pověřila Královská rada; blíže určen není. Schválení je o pět dní starší než [[privilegium-2|královské privilegium]] z 12. prosince 1591.
+- n: 4
+  text: |-
+    Tiráž je v tisku latinsky. *Typographus iuratus* je tiskař, který složil úřední přísahu, a směl proto provozovat živnost.

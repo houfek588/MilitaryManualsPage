@@ -1,0 +1,35 @@
+id: 052r
+list: 52 r
+strana: recto
+sken: 121
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Para hazer la prueua no es menester la de .9. ni .7. sino multiplicar las fileras como salen con la frente, siempre el menor con el mayor, y añadirle si sobro algo en tal particion, y si ajusta esta bien, pero tambien sera la de .7. y es mejor que la de .9. y mas firme.
+  cs: |-
+    Ke zkoušce není třeba ani devítka, ani sedmička: stačí vynásobit počet řad {fileras}, který vyšel, počtem mužů v čele {frente}, vždy menší číslo větším, a přičíst, co při dělení zbylo. Když to souhlasí, je to dobře. Poslouží však i zkouška sedmičkou; ta je lepší a spolehlivější než zkouška devítkou.
+- typ: nadpis
+  uroven: 3
+  de: QVADRO PROLONGADO.
+  cs: Protáhlý šik
+- typ: odstavec
+  de: |-
+    OTro modo de formar esquadron prolongado de frente estrecha que tenga dos tercias mas de fileras que de soldados en cada filera, y de terreno .622. pies de fondo mas que de frente: estos los vsan hazer los Alemanes de ordinario, y estan en grande yerro, porque si es en campo largo que justamente no ocupe el terreno con la frente, y pelea con esquadron de gran frente, es condenado y degollado por mucha gente que tenga: porque con toda la gente que le sobra el de gran frente, mas de aquella que ocupa la frente del prolongado, sigue a enuestir por los costados, que no tiene mas defensa el prolongado que alguna carga del arcabuzeria de sus guarniciones. que es cosa de poco momento llegado a las manos, que la piqueria del esquadron de frente grande lo lleua del primer bote, y su propia arcabuzeria dañara a su esquadron: quanto mas que las dos guarniciones de arcabuzeros del esquadron de gran frente se alargan adelante, y dan la carga por los dos costados al prolongado, y es fuerça que calen las picas por todas dos partes, y por la frente: y es luego fracasado, de suerte que muy gran ventaja haze el de gran frente, que es fuerte y firme. Son .3400. coseletes multiplica por .3. y lo que de aqui sale parte por .9. y salen. 1133. de aqui sale la rayz, que son .33. soldados por filera, y con ellos parte los. 3400. principal, y salen .103. fileras y sobra vn soldado.
+  cs: |-
+    Jiný způsob, jak sestavit protáhlý šik {prolongado} s úzkým čelem: má o dvě třetiny více řad než vojáků {soldados} v každé řadě[^1] a na zemi je o 622 stop hlubší než široký.[^2] Takové šiky obvykle dělají Němci a velmi v tom chybují. Stojí-li totiž takový šik na širokém poli, takže čelem nezaplní celý terén, a bojuje-li proti šiku {esquadron} o velkém čele, je ztracen a pobit, i kdyby měl lidí sebevíc. Šik o velkém čele totiž všemi lidmi, kteří mu přebývají nad ty, jež zaměstná čelo protáhlého šiku, útočí dál na boky {costados} a protáhlý šik nemá jinou obranu než nějakou tu salvu arkebuzírů {arcabuzeria} ze svého obložení {guarniciones}. To má jen malou cenu, dojde-li k boji zblízka: pikenýři {piqueria} šiku o velkém čele je smetou prvním bodnutím a jeho vlastní arkebuzíři budou škodit svému šiku. Navíc se obě obložení arkebuzírů {arcabuzeros} šiku o velkém čele vysunou dopředu a střílejí do protáhlého šiku z obou boků; ten pak musí sklopit píky {picas} na obě strany i dopředu a je hned rozdrcen. Šik o velkém čele má tedy velmi velkou převahu, je silný a pevný. Máme 3 400 mužů v půlzbroji {coseletes}. Násob třemi, výsledek děl devíti a vyjde 1 133. Z toho se vezme odmocnina, to je 33 vojáků do řady, a těmi vyděl původních 3 400. Vyjde 103 řad a jeden voják přebývá.
+- typ: obrazek
+  soubor: obrazec-0121.jpg
+  popis: >-
+    Protáhlý šik: obdélník s číslem 33 na čele i vzadu a 103 na obou bocích (nákres nedodržuje poměr stran), po stranách
+    svislé čáry obložení, vpředu vlevo a vpravo po jednom menším obdélníku bez popisu (patrně rukávy střelců). Vlevo výpočet:
+    3 400 × 3 = 10 200; 10 200 : 9 = 1 133 (zbytek 3); odmocnina z 1 133 je 33 (zbytek 44); 3 400 : 33 = 103 (zbytek 1).
+    Pod tím Prueua del 7. (zkouška sedmičkou): 1 a 5 nad čarou, 5 a 5 pod ní, výsledek 5.
+poznamky:
+- n: 1
+  text: |-
+    Míněno tak, že mužů v řadě je o dvě třetiny méně než řad, tedy asi třetina (33 ku 103).
+- n: 2
+  text: |-
+    Souhlasí: 103 řad po 7 stopách je 721 stop hloubky, 33 mužů po 3 stopách je 99 stop šířky; rozdíl činí 622 stop.

@@ -1,0 +1,62 @@
+id: 076v
+list: 76 v
+strana: verso
+sken: 176
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    son muy de ordinario menester.
+  cs: |-
+    je zapotřebí velmi často.
+- typ: odstavec
+  de: |-
+    Muchas tiendas en el seruicio de las municiones de la artilleria.
+  cs: |-
+    Mnoho stanů pro střelivo dělostřelectva {artilleria}.
+- typ: nadpis
+  uroven: 2
+  de: Cap. VIII. Del cargo de Proueedor general.
+  cs: Kapitola VIII. O úřadu generálního proviantmistra.
+- typ: odstavec
+  de: |-
+    EL Cargo del Proueedor general, es de grande autoridad, cuydado, y trabajo, y tiene necessidad en su officio de muchos hombres muy platicos que los conozca, y que se pueda fiar dellos, porque sino son tales pueden le hazer caer en grandes errores en daño del Rey, en perdicion de su exercito, y destruicion del pays, con la codicia, que es el mayor mal de los de la guerra: estos hombres se llaman comissarios, y es le necessario tener muy buena cuenta con ellos, y le conuiene traer les la mano encima. Ha menester tener mucha cuenta, que no falte en el exercito jamas pan, vino, y carne salada, y queso, azeite, vinagre, que carne fresca se comera donde pudiere.
+  cs: |-
+    Úřad generálního proviantmistra {Proueedor} má velkou vážnost, starost i práci.[^1] Ke svému úřadu potřebuje mnoho velmi zkušených mužů, které zná a na které se může spolehnout. Nejsou-li totiž takoví, mohou ho svou chamtivostí, která je největším zlem válečníků, přivést k velkým omylům ke škodě krále, ke zkáze jeho vojska {exercito} a k zpustošení země. Tito muži se nazývají komisaři; musí na ně dávat velmi dobrý pozor a držet nad nimi pevnou ruku. Má velmi dbát na to, aby ve vojsku nikdy nechyběl chléb,[^2] víno, solené maso, sýr, olej a ocet; čerstvé maso se bude jíst, kde to půjde.
+- typ: odstavec
+  de: |-
+    Ha de lleuar panaderos, y bizcocheros consigo con todo su recaudo.
+  cs: |-
+    Má s sebou vézt pekaře chleba i sucharů se vším, co potřebují.
+- typ: odstavec
+  de: |-
+    Harina en quantidad y no tocar a ella hasta la estrema necessidad.
+  cs: |-
+    Mouku v hojnosti a nesahat na ni až do krajní nouze.
+- typ: odstavec
+  de: |-
+    Bizcocho en mucha cantidad por abundante que se halle el pays, y assi sera seguro que no se vera en la necessidad que Cambises, Rey de Persia, yendo con gruesso exercito contra los Etiopios, que por falta de todo genero de mantenimientos se comian en su exercito los vnos a los otros, y les fue forçado deputar señalados tantos cada dia para que fuessen comidos de los otros.
+  cs: |-
+    Suchary {Bizcocho} ve velkém množství, ať je země jakkoli bohatá. Tak bude mít jistotu, že se neocitne v nouzi jako Kambýsés, král perský, když táhl s velkým vojskem proti Etiopům.[^3] Pro nedostatek proviantu {mantenimientos} všeho druhu se v jeho vojsku jedli navzájem a byli nuceni každý den určit jistý počet těch, které ostatní snědí.
+- typ: odstavec
+  de: |-
+    Vino en cueros, botas de madera, y como se pudiere, que es el mas necessario mantenimiento fuera del pan, y que mas animo da a la gente de guerra, que passan malas noches, mojados, frios, soles, y malos tiempos, y con solo bizcocho, y vino, està la gente de guerra a necessidad sustentada, mejor que con pan, carne y agua: porque el agua corta al hombre que passa trabajos, y valen mas diez mil soldados a qualquier necessidad de los que beuen vino, que quinze mil de los aguados. Esto se està aueriguado cada vno en su persona, que no es menester buscar testos de escritores para lo saber: si bien los Romanos los acostumbrauan a beuer agua en sus exercitos.
+  cs: |-
+    Víno v měších, v dřevěných sudech a jak se dá, protože je to kromě chleba nejpotřebnější potrava a dodává nejvíc odvahy válečnému lidu, který snáší zlé noci, mokro, zimu, žár slunce a nečas. V nouzi se válečný lid uživí samotnými suchary a vínem lépe než chlebem, masem a vodou, protože voda člověka, který snáší námahu, oslabuje. V jakékoli nouzi má větší cenu deset tisíc vojáků {soldados}, kteří pijí víno, než patnáct tisíc těch, kdo pijí vodu. To už každý poznal sám na sobě a není třeba kvůli tomu vyhledávat texty spisovatelů; Římané ovšem své vojáky ve vojscích zvykali pít vodu.
+- typ: odstavec
+  de: |-
+    Ha de lleuar ceuada por donde quiera para las mulas, o cauallos de la artilleria, y cauallos de ministros superiores: y si entrasse en Berberia para todos los animales es necessario lleuar esta prouision.
+  cs: |-
+    Všude má vézt ječmen pro muly nebo koně dělostřelectva a pro koně vyšších úředníků, a kdyby táhl do Berberska, je třeba vézt tuto zásobu pro všechna zvířata.
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *Cargo del Proueedor general, y lo que deue proueer.* – Úřad generálního proviantmistra a co má opatřit.
+- n: 2
+  text: |-
+    Marginálie: *Mantenimientos.* – Potraviny.
+- n: 3
+  text: |-
+    Tažení perského krále Kambýsa II. proti Etiopům (kolem roku 525 př. n. l.) líčí Hérodotos (Dějiny III, 25): vojáci prý losem vybírali každého desátého a snědli ho, načež se král vrátil.

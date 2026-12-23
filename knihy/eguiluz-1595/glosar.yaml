@@ -1,0 +1,246 @@
+# Knižní specifika a přepisy glosáře pro eguiluz-1595 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/es.yaml.
+
+hesla:
+- id: rada
+  tvary: [hilera, hileras, filera, fileras]   # řada mužů vedle sebe („33. soldados por filera“)
+- id: desatka
+  tvary: [esquadra, esquadras]   # oddíl desátníka (cabo de esquadra) ve španělské setnině
+- id: heslo
+  tvary: [nombre]   # noční heslo stráží a obchůzek
+- id: pokladnik
+  tvary: [Tesorero general, Tesorero, Pagador general, Pagador, pagador, pagadores]
+- id: rejtar
+  tvary: [Herreruelo, Herreruelos, herreruelos]
+  pozn: Herreruelos – španělské označení jezdců s pistolemi německého typu (rejtarů).
+
+# --- tvary této knihy u společných hesel ---
+- id: doutnak
+  tvary: [cuerda, cuerdas]   # jen doutnák; provaz ({cuerda} jako trest, 64 v) se neodkazuje
+- id: buben
+  tvary: [caxa, caxas]
+- id: nosic-praporu
+  tvary: [auanderado, auanderados]
+- id: ranhojic
+  tvary: [Cirurjano, Cirurjanos, cirurjano, cirurjanos, Cirurjano mayor]
+- id: prikop
+  tvary: [fosso, fossos]
+- id: bagaz
+  tvary: [bagage, bagages]
+- id: obourucni-mec
+  tvary: [montante, montantes]
+- id: musketyr
+  tvary: [mosqueteria]
+- id: biric
+  tvary: [alguazil, alguaziles]
+- id: holenice
+  tvary: [grebas]
+- id: jineta
+  tvary: [gineton, ginetones]
+- id: naramenice
+  tvary: [espaldarcete, espaldarcetes]
+- id: platove-rukavice
+  tvary: [manoplas]
+- id: kaplan
+  tvary: [Capellan, Capellanes, capellan, Capellan mayor]
+- id: hospodar
+  tvary: [patron, patrones]
+- id: lehengeld
+  tvary: [socorro, socorros]   # jen záloha na žold; posila se neodkazuje
+- id: poplach
+  tvary: [arma, tocar arma]   # jen poplach; zbraň se neodkazuje
+- id: zaloha
+  tvary: [deposito]
+  pozn: Deposito – u Eguíluze arkebuzíři ukrytí uprostřed šiku, které lze vyvést do boje, aniž se šik rozruší.
+- id: bok-siku
+  tvary: [costado, costados]
+- id: krok
+  tvary: [passo, passos]
+- id: pid
+  tvary: [palmo, palmos]
+- id: pluk
+  tvary: [regimiento, regimientos]
+- id: kohout
+  tvary: [serpentina, serpentinas]   # rameno doutnákového zámku; děla téhož jména kniha v kapitolách o šiku nezná
+- id: prachovnicka
+  tvary: [frasquillo, frasquillos]
+- id: falanga
+  tvary: [falanje, falanjes, falanges]
+  pozn: Falanje – u Eguíluze díl pochodového proudu, z něhož se skládá šik, ne makedonský šik.
+
+# --- nová hesla ---
+- id: oblozeni
+  cs: obložení
+  kategorie: jednotky
+  tvary: [guarnicion, guarniciones]
+  pozn: Guarnicion – řady střelců (nebo pikenýrů v půlzbroji) podél boků a čel šiku pík.
+- id: letavy-oddil
+  cs: létavý oddíl
+  kategorie: jednotky
+  tvary: [volante, volantes]
+  pozn: Volante – oddíl vyslaný před hlavní šik, který se do něj za boje vrací.
+- id: protahly-sik
+  cs: protáhlý šik
+  kategorie: jednotky
+  tvary: [quadro prolongado, prolongado]
+  pozn: Quadro prolongado – šik s větším počtem řad než mužů v řadě.
+- id: najezeny-sik
+  cs: naježený šik
+  kategorie: jednotky
+  tvary: [espinado, esquadron espinado]
+  pozn: Espinado – šik, v němž je každý druhý zástup obrácen dozadu.
+- id: hole-piky
+  cs: holé píky
+  kategorie: jednotky
+  tvary: [picas secas, pica seca]
+  pozn: Picas secas – pikenýři bez půlzbroje.
+- id: hlavni-voj
+  cs: hlavní voj
+  kategorie: jednotky
+  tvary: [batalla]
+  pozn: Batalla – prostřední ze tří dílů vojska za pochodu i v bitvě, mezi předvojem a zadním vojem.
+- id: plukovnictvi
+  cs: plukovnictví
+  kategorie: jednotky
+  tvary: [Coronelia, Coronelias, coronelia, coronelias]
+  pozn: Coronelia – útvar pod plukovníkem, starší nebo příležitostná obdoba tercia.
+- id: korseka
+  cs: korseka
+  kategorie: zbrane
+  tvary: [corcesca, corcescas]
+  pozn: Corcesca – dřevcová zbraň s dlouhým středním hrotem a dvěma postranními čepelemi (it. corsesca).
+- id: venablo
+  cs: oštěp (praporečníka)
+  kategorie: zbrane
+  hledat: [oštěp]
+  tvary: [venablo, venablos]
+  pozn: Venablo – lovecký oštěp s širokým listem, který praporečník nosí jako odznak, když nemá v ruce prapor.
+- id: chuzo
+  cs: krátké kopí
+  kategorie: zbrane
+  tvary: [chuço, chuços]
+  pozn: Chuço – krátká dřevcová zbraň s hrotem, u Eguíluze zbraň hlídek.
+- id: prachovnice
+  cs: prachovnice
+  kategorie: zbrane
+  tvary: [frasco, frascos]
+  pozn: Frasco – větší prachovnice s hrubým prachem na náboj; jemný prach na pánvičku je v malé (frasquillo).
+- id: zastupce-velitele
+  cs: zástupce (velitele)
+  kategorie: velitele
+  hledat: [zástupce]
+  tvary: [Teniente, Tenientes, teniente, tenientes, tiniente]
+  pozn: Teniente – kdo úřad vykonává místo jeho držitele; u jízdy poručík.
+- id: ubytovaci-listek
+  cs: ubytovací lístek
+  kategorie: sluzba
+  tvary: [boleta, boletas]
+- id: vyhlaska
+  cs: vyhláška
+  kategorie: pravo
+  tvary: [vando, vandos]
+  pozn: Vando – veřejně vyhlášený rozkaz velitele, jehož přestoupení se trestá.
+- id: zapis-do-sluzby
+  cs: zápis do služby
+  kategorie: zold
+  hledat: [zápis]
+  tvary: [assiento]
+  pozn: Assiento – zapsání do seznamu žoldu; u Španělů nahrazuje přísahu.
+- id: smluvena-bitva
+  cs: smluvená bitva
+  kategorie: sluzba
+  tvary: [batalla aplaçada, batallas aplaçadas, batalla aplazada]
+  pozn: Batalla aplaçada – řádná polní bitva na určeném místě a v určený čas.
+- id: ztracena-hlidka
+  cs: ztracená hlídka
+  kategorie: sluzba
+  tvary: [centinela perdida, centinelas perdidas]
+  pozn: Centinela perdida – hlídka vysunutá nejdál k nepříteli.
+- id: umele-ohne
+  cs: umělé ohně
+  kategorie: delostrelectvo
+  tvary: [fuegos artificiales, fuego artificial, fuegos artificiados]
+  pozn: Fuegos artificiales – zápalné směsi a jejich nádoby (hrnce, koule, věnce) k obraně i zteči.
+- id: suchar
+  cs: suchar
+  kategorie: sluzba
+  tvary: [bizcocho, bizcochos]
+  pozn: Bizcocho – dvakrát pečený trvanlivý chléb pro lodě, pevnosti a pochod.
+- id: delostrelec
+  tvary: [artillero, artilleros]
+- id: naslapny-jezek
+  tvary: [abrojo, abrojos]
+- id: lafeta
+  tvary: [caxas de artilleria, caxa de artilleria]
+- id: proviantmistr
+  tvary: [Proueedor general, proueedor general, Proueedor, Proueedores]
+- id: herold
+  tvary: [faraute, farautes]
+- id: vyzva
+  tvary: [desafio, desafios]
+- id: pohana
+  cs: pohana
+  kategorie: pravo
+  tvary: [afrenta, afrentas]
+  pozn: Afrenta – urážka, která bere čest, dokud není oplacena nebo smířena; v popisu boje znamená nebezpečné střetnutí a neodkazuje se.
+- id: narceni-ze-lzi
+  cs: nařčení ze lži
+  kategorie: pravo
+  tvary: [mentis, mentida, mentidas]
+  pozn: Mentis – slova „lžeš“, nejlehčí ze tří stupňů pohany (dále políček a rána holí).
+- id: smireni
+  cs: smíření
+  kategorie: pravo
+  tvary: [amistades]
+  pozn: Amistades – urovnání sporu mezi vojáky, zpravidla před představeným.
+- id: inzenyr
+  tvary: [ingeniero, ingenieros]
+- id: miner
+  tvary: [minador, minadores]
+- id: slechtic-od-del
+  tvary: [gentil hombre del artilleria, gentiles hombres del artilleria, gentil hombre de la artilleria, gentiles hombres de la artilleria]
+- id: jizdni-arkebuzir
+  tvary: [arcabuzero a cauallo, arcabuzeros a cauallo, arcabuzeros de a cauallo, arcabuzero de a cauallo]
+- id: salva
+  tvary: [ruciada, ruziada, ruciadas]
+- id: stehenice
+  tvary: [cuxote, cuxotes]
+- id: nabijak
+  tvary: [baqueta, baquetas]
+- id: lehka-jizda
+  tvary: [caualleria lijera, cauallos lijeros]
+- id: lehky-jezdec
+  tvary: [cauallo lijero]
+- id: ucetni
+  cs: účetní
+  kategorie: zold
+  tvary: [contador, contadores, Contador, Contadores]
+  pozn: Contador – úředník, který vede seznamy mužstva a účty žoldu.
+- id: operka-kopi
+  cs: opěrka kopí
+  kategorie: zbrane
+  tvary: [cuxa]
+  pozn: Cuxa – opěrka u třmenu nebo sedla, o niž jezdec opírá patku kopí.
+- id: hak-na-kopi
+  cs: hák na kopí
+  kategorie: zbrane
+  tvary: [ristre]
+  pozn: Ristre – hák na prsním plátu, o který se kopí opře při nárazu.
+- id: bubenik
+  tvary: [atambores, Atambores]
+- id: kavalir
+  tvary: [cauallero, caualleros]   # jen v opevnění; jezdec ani šlechtic se neodkazuje
+- id: batterie
+  pozn: Bateria – u Eguíluze postavení děl i samo ostřelování, ale také průlom, který děla ve zdi prorazila a do něhož se jde ztečí.
+- id: stanoviste-jistoty
+  cs: stanoviště jistoty
+  kategorie: sluzba
+  hledat: ['stanovišt\w* jistoty']
+  tvary: [posta del seguro]
+  pozn: Posta del seguro – Eguíluzův název dvojité hlídky vysunuté před tábor, jinde zvané „ztracená hlídka“.
+- id: letava-hlavni-straz
+  cs: létavá hlavní stráž
+  kategorie: sluzba
+  hledat: ['létav\w* hlavní\w* stráž\w*']
+  tvary: [cuerpo de guardia volante]
+  pozn: Cuerpo de guardia volante – noční oddíl postavený mezi šikem a předsunutými hlídkami, který je podporuje.

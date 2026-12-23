@@ -1,0 +1,30 @@
+id: 048v
+list: 48 v
+strana: verso
+sken: 114
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: obrazec-0114.jpg
+  popis: |-
+    Šik čtvercový co do mužstva se středem z holých pík, výpočet a obrazec k textu dvou předchozích stran. Vlevo nahoře odmocnina z 15 185: výsledek 123, zbytek 56 (nad číslem 0 a 007, pod ním dělitelé 12243 a 2). Pod ní zkouška sedmičkou s číslicemi 0 4 / 4 2 / 2 a vedle odmocnina z 6 000: výsledek 77, zbytek 71 (nad číslem 00 a 1171, pod ním dělitelé 747 a 1). Vlevo dole odečítání: „15185 – 56 Coseletes.“ (přebývající pikenýři v půlzbroji), „15129 – 6000 Picas secas.“ (holé píky), „9129 Coseletes.“ (pikenýři v půlzbroji do obložení). Vpravo obrazec: vnitřní čtverec s číslem 77 (holé píky), kolem něj na každé straně 23 (řady pikenýrů v půlzbroji), vně na každé straně 123; po bocích svislé čáry (obložení arkebuzírů) a v rozích čtyři obdélníky (rukávy střelců). Text v pozadí prosvítá zrcadlově z druhé strany listu.
+- typ: nadpis
+  uroven: 3
+  de: QVADRO DE GENTE CON DEPOsito de picas secas, y arcabuzeros, bagaje, y gastadores.
+  cs: Šik čtvercový co do mužstva se zálohou holých pík a arkebuzírů a s úschovou zavazadel a šancířů
+- typ: odstavec
+  de: |-
+    FIgura se que se ofrece entrar a conquistar en forçosa ocasion en Berberia, o en otro qualquier prouincia, sin lleuar ninguna caualleria, y es tierra llana, y el enemigo se halla pujante de caualleria, y el arcabuzeria que sobrare, ni el bagaje no va seguro, y es necessario guardarlo por no perder: forçado sera ponerlo seguro, que es en el anima del esquadron, y orden, y ay muchas picas secas, que para en Berberia son estremadas: y ay tambien mosqueteria, que para alli assi deue de ser, y mucha arcabuzeria, y bagaje, que todo se ha de guardar, y guarnecerlo de coseletes, y requiere se vaya marchando de suerte, que sea seguro, y con facilidad se haga esquadron, que alli no ay otro reparo. Hara se assi, son .20000. infantes en todo los .5000. coseletes .6000. picas secas .9000. arcabuzeros, y .400. mosqueteros que entran en ellos, y el bagaje y gastadores ocupara .70. passos de a .3. pies cada vno de largura, y de anchura .30. passos, que viene a ser el sitio de .900. soldados, y en todo sera la cuenta de .20900. y de toda esta gente se sacan .1500. arcabuzeros con los .400. mosqueteros que se meten con ellos. y estos mosqueteros marchan de la vanguardia con .350. arcabuzeros mas
+  cs: |-
+    Představme si, že je v naléhavé situaci třeba vstoupit na výboj do Berberska[^1] nebo do kterékoli jiné země a že se nevede žádná jízda {caualleria}, kraj je rovinatý a nepřítel je jízdou silný. Arkebuzíři {arcabuzeria}, kteří zbudou, ani zavazadla {bagaje} nejsou v bezpečí a je nutné je chránit, aby se neztratili; bude tedy nezbytné dát je do bezpečí, a to je v jádru šiku {esquadron} a sestavy. Je tu mnoho holých pík {picas secas}, které jsou pro Berbersko výtečné, jsou tu i mušketýři {mosqueteria}, jak to tam má být, a mnoho arkebuzírů a zavazadel. To všechno se má chránit a obložit pikenýry v půlzbroji {coseletes} a vyžaduje to táhnout tak, aby to bylo bezpečné a aby se snadno udělal šik, protože jiná ochrana tam není. Udělá se to takto: je celkem 20 000 pěšáků {infantes}, z toho 5 000 pikenýrů v půlzbroji, 6 000 holých pík a 9 000 arkebuzírů, a mezi ně se počítá 400 mušketýrů. Zavazadla a šancíři {gastadores} zaberou na délku 70 kroků {passos}, každý po 3 stopách, a na šířku 30 kroků, což odpovídá místu pro 900 vojáků {soldados}; celkem to tedy bude počet 20 900.[^2] Z celého tohoto počtu se vyjme 1 500 arkebuzírů i se 400 mušketýry, kteří se k nim přidají.[^3] Tito mušketýři táhnou v předvoji {vanguardia} a s nimi ještě 350 arkebuzírů
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *Esquadron de gente con dos centros fuerte, con su cuenta y platica.* – Pevný šik [čtvercový co do] mužstva se dvěma středy, s výpočtem a praktickým provedením.
+- n: 2
+  text: |-
+    Kontrola: 5 000 + 6 000 + 9 000 = 20 000, mušketýři jsou tedy započteni mezi arkebuzíry. Zavazadla: 210 × 90 stop = 18 900 čtverečních stop; na vojáka připadá 3 × 7 = 21 čtverečních stop, tedy přesně 900 míst.
+- n: 3
+  text: |-
+    Tj. 1 500 střelců včetně 400 mušketýrů: s předvojem jde 400 mušketýrů a 350 arkebuzírů, dohromady 750, polovina z 1 500 (150 řad po 5). Výpočet a obrazec jsou na [[049v|49 v]].

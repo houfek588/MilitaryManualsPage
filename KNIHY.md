@@ -1,6 +1,6 @@
 # Knihy edice
 
-Katalog knih v `knihy/` (34 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
+Katalog knih v `knihy/` (35 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
 Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání knihy [PRIDANI_KNIHY.md](PRIDANI_KNIHY.md).
 Údaje o knize a skenu jsou závazně v `knihy/<kniha>/kniha.yaml` – při přidání knihy doplň i tento přehled.
 
@@ -83,6 +83,12 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
 - `londono-1589` (Sancho de Londoño, Discurso sobre la forma de reduzir la disciplina militar, psáno 1568 –
   **španělský originál**, `jazyk: es`; přívazek téhož svazku s vlastní foliací, list N r = sken N + 44, N v = sken N + 45).
   Valdés i Londoño sdílejí sken BNE R/8454 (CC BY 4.0) a mají náhledy z PDF v `obrazky/`.
+- `eguiluz-1595` (Martín de Eguíluz, Milicia, discurso, y regla militar, Antverpy 1595 – **španělský originál**,
+  `jazyk: es`, foliováno; úřady od vojáka po generálního kapitána, výpočty a nákresy šiků, smiřování sporů). OCR ani
+  přepis neexistuje, `de` je přepis ze skenu. Obrázky stran načítá web z Euskal Memoria Digitala (jen asi 570 × 768 px;
+  12 stran nasnímáno dvakrát, převod drží pole `sken`), výpočty a šiky jsou výřezy `obrazec-<sken>.jpg`. Revize četla
+  hlavně z druhého exempláře (Biblioteca Foral de Bizkaia, PDF 400 dpi v `raw/`, mimo git; 001r = strana PDF 10, dál
+  po jedné): exempláře se místy liší opravami sazby během tisku. Marginálie jsou poznámky „Marginálie: *…* – …“.
 - `seldeneck-1480` (Philipp von Seldeneck, Kriegsbuch – **německý rukopis** konce 15. stol., BLB Karlsruhe,
   Cod. Durlach 18, fol. 78r–116r, foliováno; řády vozové hradby, přísahy, řád pěchoty, polní zřízení jízdy) se
   nepřepisuje z rukopisu, ale z **kritické edice K. Neubauera** (Diss. Heidelberg 1963, digitalizace UB Bielefeld;
@@ -209,6 +215,10 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
   a Francisco de Valdés, *Espeio y deceplina militar*, Brusel, Roger Velpius, 1589 (jeden svazek). Sken: Biblioteca
   Nacional de España, R/8454, [BNE Digital](https://bnedigital.bne.es/bd/es/card?id=8f59af0f-c354-441b-9e9c-3417acb854bf)
   – CC BY 4.0 (atribuce BNE).
+- `eguiluz-1595` – Martín de Eguíluz, *Milicia, discurso, y regla militar*, Antverpy, Pedro Bellero, 1595. Sken: Fundación
+  Sancho el Sabio Fundazioa, Vitoria-Gasteiz, [Euskal Memoria Digitala 043742](https://euskalmemoriadigitala.sanchoelsabio.eus/handle/10357/19)
+  – CC BY-NC-SA 3.0; kontrolní exemplář: Biblioteca Foral de Bizkaia,
+  [b11204734](https://liburutegibiltegi.bizkaia.eus/handle/20.500.11938/69925) – Public Domain Mark 1.0.
 - `smythe-1590` – Sir John Smythe, *Certain Discourses … Concerning the formes and effects of diuers sorts of weapons*,
   Londýn, Richard Johnes, 1590 (STC 22883). Sken: mikrofilm Early English Books v Internet Archive,
   [bim_early-english-books-1641-1700_certain-discourses-c_smythe-sir-john_1590](https://archive.org/details/bim_early-english-books-1641-1700_certain-discourses-c_smythe-sir-john_1590)

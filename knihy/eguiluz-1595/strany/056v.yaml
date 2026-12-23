@@ -1,0 +1,48 @@
+id: 056v
+list: 56 v
+strana: verso
+sken: 130
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    suerte se estan con mucho animo, porque se veen todos los rostros, y los de mas queda firme. El arcabuzeria de las guarniciones buelue a mitad del esquadron las caras.
+  cs: |-
+    způsobu stojí s velkou odvahou, protože si všichni vidí do tváře, a zbytek zůstává pevný.[^1] Arkebuzíři {arcabuzeria} z obložení {guarniciones} se od poloviny šiku {esquadron} obracejí tváří [na druhou stranu].
+- typ: obrazek
+  soubor: obrazec-0130.jpg
+  popis: >-
+    Naježený šik: čtverec s číslem 184 na čele i vzadu a 65 na obou bocích, vlevo svislá čára obložení. Vlevo výpočet: 12 000 krát
+    dvě a půl (násobitel je v tisku rozložen na 2 a zlomek s čitatelem 1, jmenovatel chybí): 24 000 + 6 000 = 30 000; 30 000 : 7 = 4 285 (zbytek 5);
+    odmocnina ze 4 285 je 65 (zbytek 60); 12 000 : 65 = 184 (zbytek 40). U odmocniny zkouška sedmičkou: 4 a 2 nad čarou, 2 a 1
+    pod ní, výsledek 1. U posledního dělení 5 a 1 nad čarou, 2 a 1 pod ní, výsledek 1; správně má být 5 a 2, 2 a 2, výsledek 2.
+    Vpravo dole poznámka o zbytku po dělení sedmi, přepsaná níže.
+- typ: odstavec
+  de: |-
+    De lo que sobro en la particion del 7. no se haze caso, porque son partes de .9. pies y medio, y esto es en todas de quadro de terreno.
+  cs: |-
+    Na to, co přebylo při dělení sedmi, se nebere ohled, protože jsou to části z 9 a půl stopy;[^2] a tak je to u všech [šiků] čtvercových co do plochy {quadro de terreno}.
+- typ: nadpis
+  uroven: 3
+  de: QVADRO DE TERRENO PERFEto de solo vn tercio.
+  cs: Dokonalý šik čtvercový co do plochy z jediného tercia
+- typ: odstavec
+  de: |-
+    ESte sera vn esquadron de quadro de terreno, como si fuesse de vn tercio, solo para pelear esquadron con esquadron con su guarnicion, y sus. 4. mangas, y su mosqueteria puesta en vn lugar, que esté mas comodo, y mejor pueda ofender al enemigo: son .3000. infantes de vn tercio, los 1200. coseletes con los de compañias de arcabuzeros .180. mosqueteres .1620. arcabuzeros, y salen .22. fileras de coseletes, a .54. y mas dos que ocupara la calle de las vanderas, son 24. para la cuenta de las guarniciones de arcabuzeros, y sobraron para las vanderas doze coseletes: aqui se meteran ellas en medio del anima del esquadron, que es a las .11. fileras, y vayan las vanderas con cada falange, las que cupieren: y con el primero que sera la mano derecha .6. coseletes para la guarnicion dellas, y con la vltima parte dellas lo propio, porque se haga de vna vez: y ha de estar el ayudante, o vn Sargento aguardando en el sitio de las vanderas, para que no passen de alli. Y el soldado que no entrare en los falanges, porque sea muy principal y con armas doradas, y con su pica de mil palmos se quede para la retaguardia sin mas replica, quanto mas principal, tanto mas presto, que en esta ocasion a nadie (sea quien se quisiere) le ha de conocer amistad, que aquel no es amigo de su honra y bien, pues viene a estoruarle en tal tiempo. Y con esta resolucion todos le conoceran, que no perdona, y cada vno acudira a
+  cs: |-
+    Toto bude šik čtvercový co do plochy, jako by byl z jednoho tercia {tercio}, jen pro boj šiku proti šiku, se svým obložením a svými 4 rukávy {mangas} a s mušketýry {mosqueteria} postavenými na místě, které je nejvhodnější a odkud mohou nejlépe škodit nepříteli. Je to 3 000 pěšáků {infantes} jednoho tercia: 1 200 v půlzbroji {coseletes}, včetně těch ze setnin {compañias} arkebuzírů {arcabuzeros}, 180 mušketýrů a 1 620 arkebuzírů. Vyjde 22 řad {fileras} mužů v půlzbroji po 54[^3] a k tomu dvě, které zabere ulice praporů {vanderas}; pro výpočet obložení arkebuzírů je jich tedy 24. K praporům přebylo dvanáct mužů v půlzbroji. Prapory se postaví doprostřed, do jádra šiku, totiž za 11. řadu. S každou falangou {falange} ať jdou prapory, kolik se jich vejde, a s první, která bude po pravé ruce, 6 mužů v půlzbroji k jejich obložení. S poslední částí praporů totéž, aby se to udělalo najednou. Pobočník {ayudante} nebo některý šikovatel {Sargento} má čekat na místě praporů, aby nepřešly dál. A voják {soldado}, který by do falang nevstoupil, i kdyby byl velmi vznešený, měl pozlacenou zbroj a píku {pica} dlouhou tisíc pídí {palmos},[^4] ať bez dalších řečí zůstane pro zadní voj {retaguardia}; čím vznešenější, tím dřív. Při této příležitosti totiž nemá nikomu, ať je to kdokoli, prokazovat přátelství: takový člověk není přítelem jeho cti a dobra, když mu přichází překážet v takové chvíli. A z této rozhodnosti všichni poznají, že nikoho nešetří, a každý se dostaví
+poznamky:
+- n: 1
+  text: |-
+    V tisku *los de mas queda firme*, bez shody čísla; může znamenat i „ostatní stojí pevně“.
+- n: 2
+  text: |-
+    7 stop do hloubky a 2½ stopy na šířku, které v naježeném šiku zabírá jeden voják (list 56 r), dávají dohromady 9½.
+- n: 3
+  text: |-
+    Souhlasí: 1 200 × 3 : 7 = 514, odmocnina 22; 1 200 : 22 = 54 a 12 zbývá.
+- n: 4
+  text: |-
+    Nadsázka. Píď má asi 21 cm; skutečná píka měla kolem 25 pídí.

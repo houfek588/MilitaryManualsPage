@@ -1,0 +1,53 @@
+id: eguiluz-1595
+nazev: Vojenství, rozprava a vojenský řád
+nazev_orig: Milicia, discurso, y regla militar
+podtitul: 'Milicia, discurso, y regla militar, del capitan Martin de Eguiluz, Bizcayno. Diuidida en dos libros, como se vera al cabo desta obra, donde se pone lo que contienen.'
+autor: Martín de Eguíluz
+autor_razeni: 'Eguíluz, Martín de'
+autor_zivot: 'biskajský voják a kapitán španělské pěchoty; podle předmluvy sloužil roku 1586 už 24 let (jako voják, šikovatel, praporečník a v jiných úřadech) a knihu psal ve vězení na milánském hradě'
+vydani: 'Antverpy, Pedro Bellero (Pierre Bellère), vytiskl Andreas Bacx, 1595 (první vydání 1592)'
+rok: 1595
+katalog: 'Palau 78701; CCPB 000000302-6'
+rozsah: '[4], 86, [1] listů (*⁴, A–X⁴, Y³), 4°, antikva a kurzíva, tištěné marginálie, číselné příklady a nákresy šiků, na titulu signet Pedra Bellera'
+jazyk: es          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ŠPANĚLSKÝ text a tvary
+jazyk_orig: raně novověká španělština (kastilština)
+popis: >-
+  Příručka zkušeného kapitána španělské pěchoty, sepsaná ve vězení na milánském hradě roku 1586. První kniha
+  probírá povinnosti od prostého vojáka přes desátníka, šikovatele, praporečníka a kapitána po nejvyššího
+  šikovatele a mistra ležení a učí počítat a stavět šiky mnoha druhů s číselnými příklady a nákresy. Druhá
+  kniha popisuje úřady celého vojska: generálního mistra ležení, dělostřelectvo, veedora, pokladníka, jízdu,
+  generálního kapitána i zásobování, a uzavírá ji výklad o smiřování sporů mezi vojáky.
+prekladatel: Přepis ze skenu a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Listy 1–86 jsou foliovány v tisku (list 1 r, na němž začíná předmluva ke čtenáři, číslo nemá); tisk má omylem 9
+  místo 6 a 82 místo 85, edice čísluje správně. Čtyři nečíslované listy na začátku (titul, privilegium, věnování,
+  erb) a poslední nečíslovaný list s obsahem (87) tvoří předsádku a závěr. Digitalizace má 12 stran nasnímaných
+  dvakrát (snímky 24, 28, 44, 57, 87, 151, 153, 164, 167, 170, 175 a 186 opakují následující snímek); vynechávají se.
+zdroj_textu: 'Španělský text je přepsán podle digitalizace Fundación Sancho el Sabio Fundazioa (Euskal Memoria Digitala, 043742) a zrevidován podle ostřejšího skenu druhého exempláře z Biblioteca Foral de Bizkaia (b11204734, Public Domain Mark);'
+
+sken:
+  instituce: Fundación Sancho el Sabio Fundazioa, Vitoria-Gasteiz
+  kratce: Sancho el Sabio
+  portal: euskalmemoriadigitala.sanchoelsabio.eus
+  paticka: 'Sken: Fundación Sancho el Sabio Fundazioa, Vitoria-Gasteiz (CC BY-NC-SA 3.0)'
+  signatura: '043742'
+  id: '043742'
+  url_dilo: https://euskalmemoriadigitala.sanchoelsabio.eus/handle/10357/19
+  url_strana: https://euskalmemoriadigitala.sanchoelsabio.eus/server/applet/libros/JPG/043742/043742_{sken4}.jpg
+  url_obrazek: https://euskalmemoriadigitala.sanchoelsabio.eus/server/applet/libros/JPG/043742/043742_{sken4}.jpg
+  licence: 'CC BY-NC-SA 3.0; originál z fondu Fundación Sancho el Sabio Fundazioa (Vitoria-Gasteiz); tisk 1595 je volné dílo'
+  poznamka: >-
+    Sken = číslo snímku 043742_NNNN.jpg = pořadí strany v pěti PDF knihovny za sebou (50 + 50 + 50 + 50 + 5 stran).
+    List 1 r = sken 14; převod se posouvá o zdvojené snímky, platí proto pole `sken` u strany. Snímky mají asi
+    570 × 768 px, ve větším rozlišení je knihovna nenabízí.
+
+predsadka: [titul, privilegium-1, privilegium-2, venovani-1, venovani-2, venovani-3, erb]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je ŠPANĚLSKY. Pole `de` obsahuje španělský text. OCR ani hotový přepis neexistuje,
+  přepisuje se ze skenu. Podrobné pokyny jsou v zdroje/ZADANI_AGENTUM.md.
+  STRUKTURA: úroveň 1 = titul, privilegium (EL REY), věnování, předmluva, LIBRO PRIMERO, LIBRO SEGUNDO, obsah;
+  úroveň 2 = kapitoly (kniha I: 9, kniha II: 9); úroveň 3 = tištěné mezititulky v kapitole VIII o šicích.
+  TERMINOLOGIE: podle glosar/jazyky/es.yaml a španělských knih edice (Valdés 1589, Londoño 1589, Vega 1569):
+  maestre / maestro de campo = mistr ležení, sargento mayor = nejvyšší šikovatel, guarnicion = obložení.

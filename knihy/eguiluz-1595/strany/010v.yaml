@@ -1,0 +1,44 @@
+id: 010v
+list: 10 v
+strana: verso
+sken: 35
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    el soldado que no obedece, no se deue consentir tenga sueldo, porque es dinero y tiempo perdido, y le es a aquel muy acertado que se vaya a su casa, que en este arte la obediencia es la mas necessaria propiedad, que ha de tener el soldado para ser perfeto.
+  cs: |-
+    u vojáka {soldado}, který neposlouchá, se nemá trpět, aby bral žold {sueldo}, protože jsou to ztracené peníze a ztracený čas. Pro takového je nejlepší, aby šel domů, neboť v tomto umění je poslušnost nejpotřebnější vlastnost, kterou má voják mít, aby byl dokonalý.
+- typ: odstavec
+  de: |-
+    No se ha de desarmar ningun soldado, como se entre de guardia, hasta que su Alferez se desarme, ni el nombre no se darà hasta que esten las puertas serradas, en presidio, ni en campaña, hasta que el Sargento mayor venga a poner las postas, ya muy noche escuro. Y hasta esta hora, no se han de desarmar. Y quando el vuiere de dar el nombre a las postas, no se ha de dar sino a la prima, a la persona propia que la ha de hazer. Y le ha de dexar puesto en la posta, y no de otra manera. Y mire que no se ha de mudar posta ninguna, que el, o el Cabo de esquadra (que en el cuerpo de guardia, donde aquella posta se prouee està) no vaya en persona a le mudar, con el soldado que ha de quedar, en lugar de aquel, que ya ha hecho su quarto: al qual le ha de traer consigo al cuerpo de guardia. Y de alli no salga ninguno, que tenga el nombre para ninguna parte. En el campo estando con exercito, las mas de las noches como estè el enemigo acampado, se suele ofrecer mudar el nombre, por dignos respetos, que assi conuiene: y este dar y tomar el nombre, que es peligroso, es necessario se traspasse muy callando y baxo, porque el darle a la centinela puede ser tan alto que facilmente le oyesse alguna persona del enemigo, que estuuiesse muy cerca escondido, que ha sucedido muchas vezes este caso. Porque el enemigo busca para tales cosas, hombres platicos, sueltos, y de pecho. Por tanto es necessario, gran vigilancia en este caso. Y en lugares de importancia, que es llaue, y seguro del campo, jamas ocupe, sino personas de mucha confiança, y platicos, de que el quede satisfecho, que haran lo que conuiene, y no aura falta.
+  cs: |-
+    Po nástupu na stráž {guardia} se žádný voják nemá odstrojit ze zbroje,[^1] dokud ji neodloží jeho praporečník {Alferez}. Heslo {nombre} se nevydá, dokud nejsou v posádce {presidio} zavřeny brány, a v poli, dokud nepřijde nejvyšší šikovatel {Sargento mayor} rozestavit stanoviště {postas}, když už je tma tmoucí. Až do té hodiny nemají zbroj odkládat. A když má šikovatel vydat heslo stanovištím, nemá se dávat jinak než při první hlídce,[^2] a to přímo té osobě, která ji má držet; a má ho na stanovišti nechat postaveného, a ne jinak. Ať také dbá na to, aby se žádné stanoviště nestřídalo, aniž by šel osobně vystřídat on nebo desátník {Cabo de esquadra} (který je na té hlavní stráži {cuerpo de guardia}, z níž se to stanoviště obsazuje), a to s vojákem, který má zůstat na místě toho, kdo už odbyl svou čtvrť noci; toho má přivést s sebou zpět na hlavní stráž. A odtud ať nikam nevychází nikdo, kdo zná heslo. V poli s vojskem {exercito}, když nepřítel leží v táboře, bývá většinu nocí třeba heslo změnit[^3] z vážných důvodů, protože je to tak vhodné. Toto dávání a přijímání hesla je nebezpečné, a proto se musí předávat velmi tiše a potichu. Může se totiž hlídce {centinela} sdělit tak nahlas, že by je snadno zaslechl někdo od nepřítele, kdo by byl skryt velmi blízko, a to se stalo už mnohokrát, protože nepřítel si na takové věci vybírá muže zkušené, obratné a srdnaté. Proto je v této věci nutná velká bdělost. A na důležitá místa, která jsou klíčem a bezpečím tábora, ať nikdy nestaví nikoho jiného než lidi velmi spolehlivé a zkušené, o nichž je přesvědčen, že udělají, co je třeba, a že nedojde k chybě.
+- typ: odstavec
+  de: |-
+    En el presidio, y donde quiera, en el cuerpo de guardia, donde esta la vandera, no ha de entrar de las postas adentro (donde no tendran nombre de noche por le vezindad de las casas) ninguno, que no sea canocido, saluo que viniesse solo vno que quiera ir al cuerpo de guardia, donde no ha de entrar ninguno, aunque no sea, o que sea conocido, sin que vn official salga a ver quien es, que alli ha de auer nombre: y aquel tal aunque sea del lugar, o enemigo, se deue admitir, porque no puede hazer daño, antes podria suceder venir con algun auiso que importasse: por tanto, se deue dar esta orden a las postas, para que sepan, lo que han de obseruar, y auisar de lo que sintieren.
+  cs: |-
+    V posádce i kdekoli jinde nemá na hlavní stráž, kde je prapor {vandera}, vstoupit přes stanoviště (kde v noci kvůli blízkosti domů nebudou mít heslo) nikdo, kdo není známý,[^4] ledaže by přišel jeden jediný, kdo chce jít na hlavní stráž. Tam však nemá vejít nikdo, ať je známý, nebo ne, aniž by vyšel důstojník podívat se, kdo to je, protože tam už se heslo mít musí. A takový člověk se má pustit, i když je z místa nebo od nepřítele, protože nemůže způsobit škodu; spíš se může stát, že přichází s nějakou důležitou zprávou. Proto se má stanovištím dát tento rozkaz, aby věděla, co mají zachovávat, a aby hlásila, co zpozorují.
+- typ: odstavec
+  de: |-
+    El Sargento, solo deue rondar, y ver lo que passa de sus suldados, sino ay peligro en la tierra, o campo porque yendo solo si algun descuydo
+  cs: |-
+    Šikovatel {Sargento} má konat obchůzku a dívat se, co se děje s jeho vojáky, sám,[^5] není-li ve městě nebo v táboře nebezpečí. Jde-li totiž sám a nějakou nedbalost
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *Como no se ha de desarmar ningun soldado, hasta que su Alferez.* – Jak se žádný voják nemá odstrojit ze zbroje, dokud [to neudělá] jeho praporečník.
+- n: 2
+  text: |-
+    „Prima“ – první ze čtyř nočních hlídek („čtvrtí“, španělsky „quartos“), na něž se noc dělila.
+- n: 3
+  text: |-
+    Marginálie: *Como en el traspassar el nombre serà recatado.* – Jak má být při předávání hesla opatrný.
+- n: 4
+  text: |-
+    Marginálie: *Que en el cuerpo de guardia, no entre nadie de noche.* – Ať na hlavní stráž v noci nikdo nevstupuje.
+- n: 5
+  text: |-
+    Marginálie: *Solo deue de rondar el Sar|gento, por dignos respetos.* – Šikovatel má konat obchůzku sám, z vážných důvodů. (Konec je vytištěn až na 11 r.)

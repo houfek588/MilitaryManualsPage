@@ -1,0 +1,40 @@
+id: 065r
+list: 65 r
+strana: recto
+sken: 147
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    LIBRO SEGVNDO DEL DISCVRSO Y REGLA Militar del Capitan Martin de Eguiluz
+  cs: |-
+    Druhá kniha Rozpravy a vojenského řádu kapitána {Capitan} Martína de Eguíluz
+- typ: nadpis
+  uroven: 2
+  de: |-
+    CAPITVLO PRIMERO, EN QVE se comiença a tratar del cargo de Maestro de Campo general hasta fin del exercito:
+  cs: |-
+    Kapitola první, v níž se začíná pojednávat o úřadu generálního mistra ležení {Maestro de Campo general} a dále až po poslední [úřad] vojska {exercito}[^1]
+- typ: odstavec
+  de: |-
+    LA Persona que ha de hazer bien el officio de Maestro de campo general. deue ser muy cursado en exercitos, y ha de auer visto muchas jornadas: porque el suyo es vn cargo de la importancia y seguro de todo el exercito, assi de caualleria, como de infanteria, y artilleria, y en suma de todo el exercito, y el es la guya y Maestro del, y el ha de dar todas las ordenes que tuuiere de su Rey, o General, que en si (donde ay superior) ninguna orden biua tiene y es derechamente lugartiniente de Capitan General. y como su Capitan General este ausente, queda en su lugar, y conoce de todas las causas y aueriguaciones (como se ha dicho) en grado de apelacion. Este cargo los Romanos lo estimauan en mucho, como es razon, que es de mucha autoridad, credito, y habilidad: al que lo hazia, lo llamauan Metator, Vltra de que el que ha de hazer este officio ha de tener mucha habilidad, para entender lo que en el conuiene hazer, y lo ha de ver todo con sus ojos, y le es forçoso vn ingeniero para que le mida el sitio de todo el exercito, lo que ocupara para hazer el repartimiento de la parte que a cada tercio, regimiento, arrilleria y caualleria, y sitio de la corte general tocare. Ha de tener gran consideration en el poner de las naciones, segun el conceto que de cada vna se tuuiere, los vnos en diferentes partes de los otros. Lo primero, que reparta el sitio del Capitan general, y quando huuiere persona Real, en el se tiene la misma consideration, al mayor primero y mejor, y a su corte: y esto ha de ser en lo mas seguro y mejor, que le ciña la caualleria de la parte cubierta y segura, y de todo lo otro la infanteria, que todo lo ha de serrar y guardar. Luego señalara el quartel del General del arrilleria, y de su gente y
+  cs: |-
+    Kdo má dobře zastávat úřad generálního mistra ležení, musí být ve vojscích velmi zběhlý a mít za sebou mnoho tažení,[^2] protože na jeho úřadu závisí význam i bezpečí celého vojska, jízdy {caualleria}, pěchoty {infanteria} i dělostřelectva {artilleria}, zkrátka vojska jako celku. On je jeho vůdcem a mistrem a on má vydávat všechny rozkazy, které dostane od svého krále nebo generála {General}. Sám od sebe totiž (tam, kde je nad ním představený) nemá žádnou vlastní moc rozkazovat, je však přímým zástupcem generálního kapitána {Capitan General}. Není-li generální kapitán přítomen, zůstává na jeho místě a rozhoduje (jak bylo řečeno) všechny pře a vyšetřování v odvolacím řízení. Římané si tohoto úřadu velmi cenili, a právem, neboť vyžaduje mnoho autority, důvěry a schopností; toho, kdo jej zastával, nazývali *metator*.[^3] Kdo má tento úřad vykonávat, musí být nadto velmi schopný, aby rozuměl všemu, co je v něm třeba dělat, a všechno má vidět na vlastní oči. Nezbytně potřebuje inženýra {ingeniero},[^4] který mu vyměří místo pro celé vojsko, kolik ho zabere, aby mohl rozdělit, jaká část připadne každému terciu {tercio}, pluku {regimiento}, dělostřelectvu a jízdě a kde bude stát generálův dvůr. Velmi má uvážit, jak umístí jednotlivé národy, podle toho, jaké mínění se o každém z nich má, jedny na jiná místa než druhé. Nejprve ať přidělí místo generálnímu kapitánovi;[^5] a je-li přítomna osoba z královského rodu, postupuje se se stejným ohledem: nejvyššímu [se dává] první a nejlepší místo, i jeho dvoru. Má to být to nejbezpečnější a nejlepší místo, aby je z kryté a bezpečné strany obklopovala jízda a ze všech ostatních pěchota, která má vše uzavírat a střežit. Potom vyznačí čtvrť {quartel} generála dělostřelectva, jeho lidí a
+poznamky:
+- n: 1
+  text: |-
+    Kapitola samotná pojednává jen o generálním mistru ležení; slova *hasta fin del exercito* se patrně vztahují na celou druhou knihu, která probírá další úřady vojska.
+- n: 2
+  text: |-
+    Marginálie: *Que partes ha de tener el Maestro de campo General.* – Jaké vlastnosti má mít generální mistr ležení.
+- n: 3
+  text: |-
+    Marginálie: *El nombre que tenia en los Romanos.* – Jaké jméno měl u Římanů. *Metatores* jsou u Vegetia (II, 7) ti, kdo jdou před vojskem a vyměřují místa pro ležení; ke generálnímu mistru ležení je přirovnává už Londoño (1589, list 29 v). Podobné jméno dává Eguíluz na [[067r|listu 67 r]] generálnímu kapitánovi dělostřelectva.
+- n: 4
+  text: |-
+    Marginálie: *Como ha menester vn ingeniero el Maestro de Campo general.* – Jak generální mistr ležení potřebuje inženýra.
+- n: 5
+  text: |-
+    Marginálie: *Como repartira en Campaña el exercito en los alojamientos.* – Jak v poli rozdělí vojsko do ležení.

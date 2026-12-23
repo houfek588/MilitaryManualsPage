@@ -1,0 +1,40 @@
+id: 051r
+list: 51 r
+strana: recto
+sken: 119
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    con la facilidad que vno solo sobran en cada quadro catorze coseletes, cabe a cada vno .4914. soldados, en todos son .19656. para armar de picas, y en cada guarnicion a .375. mosqueteros. y toda la gente son .29656.
+  cs: |-
+    stejně snadno jako jediný čtverec. V každém čtverci přebývá čtrnáct mužů v půlzbroji {coseletes}; na každý připadá 4 914 vojáků {soldados}, celkem jich je k postavení s pikami {picas} 19 656 a v každém obložení {guarnicion} po 375 mušketýrech {mosqueteros}. Všeho lidu je 29 656.[^1]
+- typ: obrazek
+  soubor: obrazec-0119.jpg
+  popis: >-
+    Šik do kříže: čtyři stejné čtvercové šiky nahoře, vlevo, vpravo a dole. Každý má na všech stranách číslo 70, uvnitř kolem dokola 10
+    (deset řad mužů v půlzbroji) a ve vnitřním čtverci 50 (střed z holých pík, 50 × 50); svislé čáry po stranách jsou
+    obložení mušketýrů. Uprostřed kříže je čtverec s nápisem deposito 7000 ar – záloha, 7 000 arkebuzírů. Vlevo výpočty:
+    odmocnina ze 4 914 (vyjde 70, zbytek 14, v tisku nevypsaný), odmocnina z 2 500 (vyjde 50) a její zkouška sedmičkou (0 a 1
+    nad čarou, 1 a 1 pod ní, výsledek 1); pod nimi nápis Picas secas – holé píky.
+- typ: nadpis
+  uroven: 3
+  de: ESQVADRON POR terreno condenado.
+  cs: Šik podle vynuceného terénu
+- typ: odstavec
+  de: |-
+    QVando quisiesse hazer vn esquadron que el terreno conene la gente como ha de caber, mida siempte de manera que le quepa la mayor frente que pudiere, y si lleuasse .1700. coseletes en su tercio, y le sucediesse auer de hazer esquadron dellos en vn terreno que es estrecho de frente, y de fondo luengo, mida la frente con su passo de tres pies, que lo ha de tener muy cursado para de veras, que para de plazer no importa que lo hara a su discrecion, de suerte que cada passo sera de tres pies que ocupara vn soldado de costado. Este terreno tiene de frente .75. pies, que son .25. passos, y tantos soldados cabe, parta con ellos a los .1700. coseletes le salen .68. fileras mire quan facilmente se haze. Por esto no vale el libro del aldea nada para
+  cs: |-
+    Kdyby chtěl udělat šik {esquadron}, u něhož terén lidem předepisuje, jak se na něj mají vejít,[^2] ať vždy měří tak, aby se mu tam vešlo co největší čelo {frente}. Kdyby měl ve svém terciu {tercio} 1 700 mužů v půlzbroji a přihodilo se mu, že z nich musí postavit šik v terénu s úzkým čelem a velkou hloubkou, ať změří čelo svým krokem {passo} o třech stopách. Ten má mít pro vážné případy dobře nacvičený; pro zábavu na tom nesejde, tam to udělá podle svého uvážení. Každý krok tedy bude mít tři stopy, a tolik místa zabere jeden voják na šířku. Tento terén má v čele 75 stop, což je 25 kroků, a vejde se tam právě tolik vojáků. Ať jimi vydělí těch 1 700 mužů v půlzbroji a vyjde mu 68 řad {fileras}. Ať se podívá, jak snadno se to udělá. Proto vesnická kniha[^3] není k ničemu
+poznamky:
+- n: 1
+  text: |-
+    Výpočet souhlasí: 4 × 4 914 = 19 656; čtverec 70 × 70 má 4 900 mužů a 14 zbývá; osm obložení po 375 mušketýrech dává 3 000; s 7 000 arkebuzíry v záloze je celkem 29 656 mužů.
+- n: 2
+  text: |-
+    Marginálie: *Esquadron ordenado y hecho por el terreno.* – Šik sestavený a udělaný podle terénu. *Terreno condenado* je doslova „odsouzený terén“, tedy takový, který si velitel nevybral a jehož rozměr určuje šířku šiku. V obou porovnaných exemplářích stojí *conene*, patrně místo *condene* („odsuzuje, nutí“); možné je i *contiene* („pojme“).
+- n: 3
+  text: |-
+    *El libro del aldea*, doslova „kniha z vesnice“; čtení je jisté (v obou porovnaných exemplářích), smysl ne. Patrně pohrdlivě o příručkách s hotovými čísly, na něž se podle autora nemá spoléhat ten, kdo neumí počítat (listy 22 r a 43 v; srov. *numerato* na další straně).

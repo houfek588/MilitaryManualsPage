@@ -1,0 +1,29 @@
+id: 055v
+list: 55 v
+strana: verso
+sken: 128
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: obrazec-0128.jpg
+  popis: >-
+    Šik čtvercový co do plochy se dvěma středy a celý jeho výpočet. Nákres vpravo dole: vnější obdélník s číslem 307 na čele i vzadu a 130
+    na boku, mezi svislými čarami obložení mušketýrů. Vnější vrstva mužů v půlzbroji má 16 řad vpředu, 16 vzadu a po 15 mužích na
+    bocích; v ní obdélník s nápisem 98 f. a 277 soldados (98 řad po 277 vojácích) – holé píky, 10 řad vpředu, 10 vzadu a po 45 na bocích;
+    ve středu 187 ar (187 arkebuzírů v řadě) a 78 fi. (78 řad). Sloupce vlevo: 40 000 × 3 = 120 000; : 7 = 17 142; odmocnina 130;
+    40 000 : 130 = 307 (zbytek 90); 40 000 − 90 = 39 910; − 13 000 = 26 910; 13 000 × 3 = 39 000; : 10 = 3 900; : 130 = 30;
+    13 000 − 3 900 = 9 100; 307 − 30 = 277; 9 100 : 277 = 32 (zbytek 236); 26 910 + 236 = 27 146; : 277 = 98; 14 600 × 3 = 43 800;
+    : 7 = 6 257; odmocnina 78 (zbytek 173); 14 600 : 78 = 187 (zbytek 14); mezi tím tři zkoušky sedmičkou.
+    Pod nápisem Prueua (zkouška): 307 × 32 = 9 824; 98 × 30 = 2 940; 277 × 20 = 5 540; 90 × 78 = 7 020; 187 × 78 = 14 586;
+    součet s 1 900 (Guarnicion – obložení) a 90 (Sobraron – přebylo) dává 41 900 (Iusta – souhlasí).
+    Vpravo 938 : 3 = 312 (zbytek 2), passos de a pies – kroky po [třech] stopách (číslice v tisku chybí), a 921 : 3 = 307 passos – kroků.
+- typ: odstavec
+  de: |-
+    Aqui van dos fileras de vanderas. Ocupa de pecho a espalda, que es el fondo .938. pies con las dos fileras de vanderas. De frente ocupa .921. pies que por amor de las vanderas ay .17. pies de diferencia, y es poco.
+  cs: |-
+    Zde jdou dvě řady {fileras} praporů {vanderas}. Od hrudi k zádům, tedy do hloubky, zabírá šik i s těmito dvěma řadami praporů 938 stop. V čele {frente} zabírá 921 stop, takže kvůli praporům je rozdíl 17 stop, a to je málo.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Souhlasí: 130 × 7 = 910 stop, dvě řady praporů po 14 stopách přidají 28, celkem 938; čelo má 307 × 3 = 921 stop.

@@ -1,0 +1,36 @@
+id: 049v
+list: 49 v
+strana: verso
+sken: 116
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vanderas, la vna en la vanguardia a .25. fileras, y la otra en retaguardia a las .25. guarnecidas de los .79. coseletes que sobraron.
+  cs: |-
+    praporů {vanderas}, jedna v předvoji {vanguardia} po 25 řadách {fileras} a druhá v zadním voji {retaguardia} rovněž po 25,[^1] obložené 79 pikenýry v půlzbroji {coseletes}, kteří zbyli.
+- typ: obrazek
+  soubor: obrazec-0116.jpg
+  popis: |-
+    Šik čtvercový co do mužstva s dvojím středem, výpočet a obrazec k textu dvou předchozích stran. Vlevo součet 5000 (pikenýři v půlzbroji) + 6000 (holé píky) + 9000 (arkebuzíři) + 900 (místo pro zavazadla) = 20900; „1500 Saco.“ – vyjímám 1 500 [arkebuzírů]; zbývá 19400. Vedle odmocnina z 19 400: výsledek 139, zbytek 79 (nad číslem 00 a 025, dělitelé 12369 a 2). Pod ní odečítání 19400 − 79 = 19321, minus 4921 (zbylí pikenýři v půlzbroji) = 14400; vlevo odmocnina ze 14 400: výsledek 120, zbytek 000 (dělitelé 1224 a 2). Dole 9900 (arkebuzíři a zavazadla) − 1500 = 8400 a odmocnina z 8 400: výsledek 91, zbytek 119 (nad číslem 1 a 0319, dělitelé 981 a 1); pod ní zkouška sedmičkou, jejíž číslice jsou samé nuly. Vpravo obrazec: vnější čtverec po 139 mužích na každé straně, mezi ním a prostředním čtvercem počty pikenýrů v půlzbroji 10 (čelo), 10 (pravý bok), 9 (levý bok) a 9 (týl); prostřední čtverec o straně 120 s počty holých pík 15 (čelo), 15 (vpravo), 14 (vlevo) a 14 (týl); uvnitř čtverec předělený čarou s nápisy „91 f“ a „91 s“ (patrně 91 fileras, řad, a 91 soldados, vojáků). Po bocích svislé čáry označují obložení střelců.
+- typ: nadpis
+  uroven: 3
+  de: ESQVADRON QVADRO DE gente con volante.
+  cs: Šik čtvercový co do mužstva s létavým oddílem
+- typ: odstavec
+  de: |-
+    OFrece se marchar por vn pays, o prouincia sospechoso y oculto, no esta reconocido, y se tiene noticia que el enemigo campea por el, quiere se assegurar e yr reconociendo con sacar vn falange de .18. fileras de a .9. coseletes cada vna, para dar calor a vna compañia de arcabuzeros suelta, que va marchando, y reconociendo alerta .200. passos delante del volante el qual va guarnecido por los costados con arcabuzeria de .3. en .3 Y quando el enemigo diesse de repente en el Capitan de arcabuzeros le ha de socorrer, y se retirara la guarnicion que cayere al lado que se recibe la de
+  cs: |-
+    Naskytne se táhnout krajem nebo zemí, která je podezřelá a skrytá a není prozkoumaná, a je zpráva, že se v ní nepřítel pohybuje v poli. Chceme se zajistit a postupovat s průzkumem tak, že se vyčlení falanga {falange} o 18 řadách po 9 pikenýrech v půlzbroji,[^2] aby byla oporou volné setnině {compañia} arkebuzírů {arcabuzeros}, která táhne a bděle obhlíží kraj 200 kroků {passos} před létavým oddílem {volante}.[^3] Ten je po bocích {costados} obložen arkebuzíry po 3. A kdyby nepřítel znenadání narazil na kapitána {Capitan} arkebuzírů, má mu [létavý oddíl] přispět na pomoc; a stáhne se to obložení {guarnicion} [šiku], které je na straně, kde se přijímá obložení
+poznamky:
+- n: 1
+  text: |-
+    Vpředu vychází 25 řad přesně na konec holých pík (10 řad pikenýrů v půlzbroji + 15 řad holých pík); v týlu je obložení podle obrazce silné jen 9 + 14 = 23 řad. – Kontrola výpočtu v obrazci: 139 × 139 = 19 321, zbytek 79; 5 000 − 79 = 4 921; 120 × 120 = 14 400; 91 × 91 = 8 281, zbytek 119; 9 + 14 + 91 + 15 + 10 = 139. Vše souhlasí.
+- n: 2
+  text: |-
+    18 × 9 = 162 mužů.
+- n: 3
+  text: |-
+    Jak se létavý oddíl za boje vsune zpět do šiku, vykládá [[050r|další strana]]. V nadpisu má tisk slova slitá: „convolante“.

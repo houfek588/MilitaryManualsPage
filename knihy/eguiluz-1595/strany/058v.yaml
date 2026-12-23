@@ -1,0 +1,36 @@
+id: 058v
+list: 58 v
+strana: verso
+sken: 134
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    hasta .7. o .9. soldados de cada filera, por la parte, que fueren acometidos, no los coja desapercebidos sin este reparo, que seria roto el esquadron. Para tales tiempos es muy acertado tener carros para hazer por cada costado vna estacada: y estos, cada vno dellos fuessen tirados de vna filera de arcabuzeros, quando se mejorasse el esquadron, assi para se mejorar, como para enuestir con otro esquadron, y de la parte de fuera de los carros, y de la de dentro vaya el arcabuzeria en su orden de .3. o .5. por filera, para dar la carga de seguro al enemigo: porque ya que la caualleria del enemigo sierre, se cubren con los carros y con el esquadron de picas que esta por dentro: y assi va todo muy seguro y fuerte al tiempo de pelear. Y si esto se hiziesse seria seguro de la vitoria, si bien el enemigo se hallasse mas pujante, porque el arcabuzeria hara mucha operacion, y de seguro.
+  cs: |-
+    až 7 nebo 9 vojáků {soldados} z každé řady {filera} na té straně, kde budou napadeni. Ať je [nepřítel] nezastihne nepřipravené a bez této ochrany, jinak by byl šik {esquadron} proražen. Pro takové chvíle je velmi rozumné mít vozy a udělat z nich na každém boku {costado} hradbu.[^1] Každý z nich by táhla jedna řada arkebuzírů {arcabuzeros}, kdykoli by šik postupoval, ať už proto, aby získal lepší místo, nebo aby zaútočil na jiný šik. Po vnější i vnitřní straně vozů ať jdou arkebuzíři ve svém pořádku po 3 nebo 5 v řadě, aby mohli z bezpečí pálit na nepřítele. Když pak nepřátelská jízda {caualleria} zaútočí, kryjí se vozy a šikem pík {picas}, který je uvnitř, a tak je v čase boje všechno velmi bezpečné a silné. Kdyby se to tak dělalo, bylo by vítězství jisté, i kdyby měl nepřítel převahu, protože arkebuzíři vykonají mnoho, a to z bezpečí.
+- typ: nadpis
+  uroven: 3
+  de: QVADRO DE TERreno fuerte.
+  cs: Silný šik čtvercový co do plochy {QVADRO DE TERreno}
+- typ: odstavec
+  de: |-
+    SI a vn exercito de poca gente se le ofreciesse hallarse en vn llano que tiene tres valles que salen a el, y por todas tres teme ser acometido de mucha gente, deue de hazer tres esquadrones de su exercito, cada vno dellos para su vanda, como aqui sera figurado, y se hallara muy fuerte, y si es de mas naciones que de vna el exercito, en todos tres esquadrones lo reparta, y de cada vno destos esquadrones la gente estara separada para su cabo, y es de .12700. picas: y cabe a cada vno a .4233. y vn soldado mas que lleuara el vno: y entre los esquadrones queda la plaça de lo que en el campo ay: es en quadro terreno, porque ocupe harta frente, y salen .42. fileras de a .100. soldados cada vna, y sobran en cada vna en los dos a .33. y el otro .34. y se guardan las espaldas el vno al otro.
+  cs: |-
+    Kdyby se nepočetné vojsko {exercito} ocitlo na rovině, do níž ústí tři údolí, a obávalo se, že na ně ze všech tří zaútočí velká síla, má se rozdělit do tří šiků,[^2] každý na svou stranu, jak tu bude znázorněno, a bude velmi silné. Je-li ve vojsku více národů než jeden, ať je [velitel] rozdělí do všech tří šiků; v každém z nich bude mužstvo stát odděleně pod svým velitelem. [Vojsko] má 12 700 pík. Na každý šik připadne 4 233 mužů a jeden z nich bude mít o vojáka víc. Mezi šiky zůstane prostranství {plaça} pro všechno, co je v táboře.[^3] Šik je čtvercový co do plochy, aby zaujal dost široké čelo {frente}. Vyjde 42 řad po 100 vojácích a ve dvou šicích zbude po 33 mužích, ve třetím 34; a šiky si navzájem kryjí záda.
+- typ: obrazek
+  soubor: obrazec-0134.jpg
+  popis: |-
+    Tři šiky postavené do trojúhelníku, každý čelem k jednomu údolí: jeden nahoře a dva pod ním vedle sebe. U každého je po delších stranách číslo 100 (vojáků v řadě) a po bocích 42 (řad), na bocích úzké pruhy obložení. Vlevo výpočet: 12 700 : 3 = 4 233 (zbytek 1); 4 233 × 3 = 12 699; 12 699 : 7 = 1 814 (zbytek 1); druhá odmocnina z 1 814 je 42 (zbytek 50); 4 233 : 42 = 100 (zbytek 33). Všechny výpočty jsou správné. Slabý oblouk a zrcadlové písmo prosvítají z druhé strany listu.
+poznamky:
+- n: 1
+  text: |-
+    *Estacada* je obvykle kolová hradba (palisáda), tady přenášená hradba z vozů postavených za sebou.
+- n: 2
+  text: |-
+    Marginálie: *Tres esquadrones quadros de terreno hechos de vno.* – Tři šiky čtvercové co do plochy, utvořené z jednoho.
+- n: 3
+  text: |-
+    *Lo que en el campo ay*: patrně zavazadla, vozy a ostatní neozbrojení lidé vojska; doslova jen „pro to, co je v poli (táboře)“.

@@ -1,0 +1,88 @@
+id: 057v
+list: 57 v
+strana: verso
+sken: 132
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - [Pies., Soldados]
+  - ['230', '76']
+  - ['220', '73']
+  - ['212', '70']
+  - ['180', '60']
+  - ['150', '50']
+  - ['130', '43']
+  - ['120', '40']
+  - ['110', '36']
+  - ['100', '33']
+  - ['90', '30']
+  - ['80', '26']
+  - ['70', '23']
+  - ['60', '20']
+  - ['50', '16']
+  - ['40', '13']
+  - ['30', '10']
+  - ['20', '6']
+  - ['10', '3']
+  - ['1902', '628']
+  cs:
+  - ['Stopy[^1]', Vojáci]
+  - ['230', '76']
+  - ['220', '73']
+  - ['212', '70']
+  - ['180', '60']
+  - ['150', '50']
+  - ['130', '43']
+  - ['120', '40']
+  - ['110', '36']
+  - ['100', '33']
+  - ['90', '30']
+  - ['80', '26']
+  - ['70', '23']
+  - ['60', '20']
+  - ['50', '16']
+  - ['40', '13']
+  - ['30', '10']
+  - ['20', '6']
+  - ['10', '3']
+  - ['1 902', '628']
+- typ: obrazek
+  soubor: obrazec-0132.jpg
+  popis: |-
+    Vpravo trojúhelníkový šik obrácený hrotem dolů: pod nejdelší řadou v čele se řady pík k hrotu postupně zkracují. Nad ním dva prázdné obdélníky bez nápisu, patrně rukávy střelců. Uprostřed půdorys trojúhelníkové pevnůstky se třemi velkými baštami na hrotech a malým čtvercovým výstupkem na pravé straně; nad stranou čela nápis „50. pies“ – 50 stop, uvnitř „fuerte, pies 30“ – pevnost, 30 stop.
+- typ: odstavec
+  de: |-
+    El terreno del triangulo para saber quantos pies es todo, es facilissimo, si la frente tiene de ancho .50. pies, desde la frente por medio hasta la punta abaxo tiene 30. multique por la mitad de .30. los .50. y tantos pies tiene todo el centro.
+  cs: |-
+    Zjistit, kolik stop má celá plocha trojúhelníku, je velmi snadné. Je-li čelo {frente} široké 50 stop a od čela prostředkem dolů až k hrotu je 30 stop, vynásob[^2] těch 50 polovinou z 30, a tolik [čtverečních] stop má celý vnitřek.
+- typ: obrazek
+  soubor: obrazec-0132b.jpg
+  popis: |-
+    Výpočet plochy trojúhelníku se základnou 50 a výškou 30 stop: 50 × 15 = 750, s připsaným „Pies“ – stop. V prvním částečném součinu má tisk omylem 256 místo 250; výsledek 750 je správný.
+- typ: nadpis
+  uroven: 3
+  de: ORDEN A MANERA DE COROna, o circulo tondo globo, como lo llamaron los Macedonios.
+  cs: Šik na způsob koruny neboli kruhu, „kulatý houf“,[^3] jak ho nazývali Makedonci
+- typ: odstavec
+  de: |-
+    A La entrada de vna tierra que se entra por bateria, esta hecho vn fuertezillo en vna plaça que el enemigo le ha de ganar por fuerça de armas, para ser señor de la tierra, y por todas partes ha de ser combatido el fuertezillo, quadro es, y alto .10. pies, donde tendra sus cañones pedreros, y artificios de fuego y mosqueteros: haze se le vna corona en torno, como lo vsauan los Macedonios, nombrandole tondo globo, es para le defender como se aya llegado a bote de pica, que seria destruycion del enemigo si le acometiesse siendo reparado: desta suerte se haze, con medir todo el ruedo como esta figurado por la frente de las fileras en torno, con su passo, que lo tendra en vso, y si no tiene otro medir muy galano, que tres vezes, y vn septimo lo que tiene por la parte de dentro, atrauessado de borde a borde, es todo el ruedo en torno. De suerte que tiene de redondo .600. pies que son .200. passos, y caben .200. soldados por filera, y
+  cs: |-
+    U vstupu do města, do něhož se vniká průlomem {bateria}, je na prostranství postavena malá pevnůstka.[^4] Nepřítel ji musí dobýt silou zbraní, chce-li se stát pánem města, a útočí na ni ze všech stran. Je čtvercová a 10 stop vysoká a [obránce] v ní bude mít kamenná děla {pedreros}, ohňostrojné prostředky a mušketýry {mosqueteros}. Kolem dokola se jí udělá koruna, jak to měli ve zvyku Makedonci, kteří ji nazývali „kulatý houf“. Má ji bránit, až dojde na bodnutí píkou {pica}, a pro nepřítele by byla zkázou, kdyby zaútočil na ni takto chráněnou. Udělá se tak, že se vyměří celý obvod po čele řad {fileras} kolem dokola, jak je znázorněno, a to krokem {passo}, na nějž bude [nejvyšší šikovatel] zvyklý. A když ne, je tu jiný, velmi pěkný způsob měření: třikrát a jedna sedmina toho, co [kruh] měří uvnitř napříč od kraje ke kraji, je celý obvod kolem dokola.[^5] Má tedy v obvodu 600 stop, což je 200 kroků, a v jedné řadě se vejde 200 vojáků {soldados};
+poznamky:
+- n: 1
+  text: |-
+    Tabulka udává pro 18 řad trojúhelníkového šiku šířku ve stopách a počet vojáků, počítá se 3 stopy na muže a zbytek se zanedbává. Oba součty jsou správné.
+- n: 2
+  text: |-
+    V tisku *multique*, tisková chyba místo *multiplique*.
+- n: 3
+  text: |-
+    *Tondo globo*: *tondo* je italsky „kulatý“, *globus* latinsky „koule, houf“; u římských autorů znamená *globus* sevřený houf vojáků. Oporu pro makedonský název autor neuvádí.
+- n: 4
+  text: |-
+    Marginálie: *Esquadron de corona que ciñe vn quadro fuerte, con facil cuenta.* – Šik v podobě koruny, který obepíná čtvercovou pevnost, se snadným výpočtem.
+- n: 5
+  text: |-
+    Tj. obvod kruhu se rovná průměru krát 3 1/7 (přibližná hodnota čísla π).

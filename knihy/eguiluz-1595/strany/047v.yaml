@@ -1,0 +1,30 @@
+id: 047v
+list: 47 v
+strana: verso
+sken: 112
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: obrazec-0112.jpg
+  popis: |-
+    Šik čtvercový co do mužstva z 990 pikenýrů v půlzbroji, ohlášený v textu předchozí strany. Vlevo odmocnina z 990: výsledek 31, zbytek 29 (nad číslem 029, pod ním dělitelé 361). Pod tím „Prueua.“ – zkouška násobením: 31 × 31 = 31 a 93[0], přičten zbytek 29 (zapsaný v řádcích 939 a 2), součet 990. Vpravo obrazec: čtverec s číslem 31 na všech čtyřech stranách, po bocích dvě svislé čáry (obložení arkebuzírů) a v rozích čtyři obdélníky (rukávy střelců). Bledé čáry a zrcadlová čísla 36, 1088 a 1324 prosvítají z druhé strany listu.
+- typ: nadpis
+  uroven: 3
+  de: QVADRO DE GENTE CON centro de picas secas.
+  cs: Šik čtvercový co do mužstva se středem z holých pík
+- typ: odstavec
+  de: |-
+    HAze se vn esquadron, como se figura adelante quadro de gente de .15185. soldados, los .6000. dellos picas secas con solos morriones, que los han de lleuar, que no tienen otra arma defensiua, y .9185. coseletes, con los quales se guarnecen frentes, y costados, y quedan en el centro las picas secas, que todo el parece armado de todas partes que el enemigo le mire: haze se assi, saca se la raiz de todos .15185. juntos, que vienen a ser .123. fileras de a .123. soldados y sobran .56. coseletes para guarnecer las vanderas, estos .56. se han de baxar del numero principal, y quedan en .15129. destos se sacan las .6000. picas secas con que se haze el quadro del centro de .77. fileras, de a .77. soldados, y sobraron .71. que entraran en vna de coseletes al vltimo de las picas secas, que assi viene bien, y restan .9129. coseletes con que se guarnece por todos cabos por los costados de a .23. coseletes en cada filera en cada vno dellos, y por frente, y fondo, a cada .23. fileras de coseletes, y sobran, como es dicho .56. coseletes para las vanderas. Arma se assi la frente de a .123. soldados coseletes cada filera, en .23. fileras de .11. en .11. cada falange son .257. fileras, y dos soldados coseletes mas que entraran en la vltima filera, y esto encomendarselo a quatro Capitanes con sus Sargentos,
+  cs: |-
+    Udělá se šik {esquadron},[^1] jak je dále zobrazen, čtvercový co do mužstva {quadro de gente}, z 15 185 vojáků {soldados}. Z nich je 6 000 holých pík {picas secas} jen s moriony {morriones}, které mají nosit, protože jinou ochrannou zbroj nemají, a 9 185 pikenýrů v půlzbroji {coseletes}, jimiž se obloží čela {frentes} a boky {costados}, zatímco holé píky zůstanou ve středu; tak se celý [šik] zdá obrněný, ať na něj nepřítel hledí z kterékoli strany. Dělá se to takto: dobude se odmocnina ze všech 15 185 dohromady a vyjde 123 řad {fileras} po 123 vojácích a zbude 56 pikenýrů v půlzbroji k obložení praporů {vanderas}. Těchto 56 se má odečíst od základního čísla a zůstane 15 129. Z nich se vezme 6 000 holých pík, z nichž se udělá čtverec středu o 77 řadách po 77 vojácích. Zbude jich 71 a ti vstoupí do jedné řady pikenýrů v půlzbroji na konec za holé píky; tak to dobře vychází. Zbývá 9 129 pikenýrů v půlzbroji, jimiž se šik obloží ze všech stran: na bocích po 23 pikenýrech v půlzbroji v každé řadě na každém z nich a v čele a vzadu vždy po 23 řadách pikenýrů v půlzbroji; a zbude, jak bylo řečeno, 56 pikenýrů v půlzbroji pro prapory.[^2] Čelo po 123 pikenýrech v půlzbroji v každé řadě a ve 23 řadách se staví takto: po 11 v každé falanze {falange} to je 257 řad a ještě dva pikenýři v půlzbroji navíc,[^3] kteří vstoupí do poslední řady. To se svěří čtyřem kapitánům {Capitanes} s jejich šikovateli {Sargentos},
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *Esquadron quadro de gente. con vn centro di picas secas, con su cuenta, y platica.* – Šik čtvercový co do mužstva se středem z holých pík, s výpočtem a praktickým provedením. – Poslední slovo je v tisku rozházené („pla | ica.t“).
+- n: 2
+  text: |-
+    Kontrola: 123 × 123 = 15 129, zbytek 56; 77 × 77 = 5 929, zbytek 71; 9 185 − 56 = 9 129; 23 + 77 + 23 = 123. Obložení má 9 200 míst a zaplní je 9 129 mužů v půlzbroji a 71 přebývajících holých pík. Výpočet s obrazcem je na [[048v|48 v]].
+- n: 3
+  text: |-
+    Kontrola: 23 × 123 = 2 829 = 257 × 11 + 2. Falanga zde znamená pochodový proud po 11 mužích v řadě.
