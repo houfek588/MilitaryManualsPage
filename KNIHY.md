@@ -1,6 +1,6 @@
 # Knihy edice
 
-Katalog knih v `knihy/` (32 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
+Katalog knih v `knihy/` (34 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
 Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání knihy [PRIDANI_KNIHY.md](PRIDANI_KNIHY.md).
 Údaje o knize a skenu jsou závazně v `knihy/<kniha>/kniha.yaml` – při přidání knihy doplň i tento přehled.
 
@@ -106,6 +106,18 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   diglib.hab.de/drucke/240-30-quod-2s) je přepsána přímo ze skenu (OCR neexistuje) a stránkovaná: strana N = sken N + 12
   (`001`–`266`, díly od str. 1, 53 a 217); úvod `titul`, `ctenari`, `venovani-1…4` (hrabatům ze Solmsu), `predmluva-1…6`,
   na konci `rejstrik-1…9`. Obrázky stran HAB načítá web přímo (`…/NNNNN.jpg`, 1024 px); jediný výřez je viněta na str. 52.
+- `gheyn-1608` (Jacob de Gheyn, Waffenhandlung, Haag 1608; KB Den Haag 36 D 1, sken Early European Books v Internet Archive)
+  je obrazová příručka: 14 textových stran a 117 mědirytin, tisk nemá čísla stran. Text `titul`, `predmluva-1…2`,
+  `vyklad-rucnice-1…4`, `vyklad-musketa-1…4`, `vyklad-pika-1…4` je přepsán ze skenu (OCR nepoužitelné); každá rytina je
+  samostatná strana `rucnice-01…42`, `musketa-01…43`, `pika-01…32` (sken = 15, 103, 193 + 2k; sken = strana PDF − 1).
+  Obrázky rytin nejsou výřezy skenu, ale kolorované otisky nizozemského vydání 1607 z Rijksmusea (NG-2016-65-2 až 118,
+  volné dílo); sken haagského exempláře načítá web z Internet Archive.
+- `williams-1590` (Sir Roger Williams, A Briefe discourse of Warre, Londýn 1590 – **anglický originál**, `jazyk: en`,
+  stránkováno; popis španělského vojska ve Flandrech, srovnání zbraní, opevnění a obrana Sluis 1587; na knihu odpovídá
+  `barwick-1594`; sken **prvního vydání** (STC 25732.5, 62 stran) z mikrofilmu Early English Books v Internet Archive,
+  strana N = sken N + 7; `de` sleduje první vydání, `zdroje/tcp/NNNN.txt` je přepis **druhého vydání** „Newly perused“
+  (EEBO-TCP A15466, 56 stran) rozdělený podle stran prvního – liší se pravopisem a jednotlivými slovy; druhý snímek téže
+  sazby (`…_williams-sir-roger_1590`, snímek = sken + 2) je ostřejší)
 - `hohenspach-1577` (Stanislaus Hohenspach, Feldtschreiberey, Heidelberg 1577; SBB Hu 21700, PPN831996242) je
   foliovaná: fol. N r = sken 2N + 19 (`001r`–`036r`), úvod `titul`, `venovani-1…10`, skládaná tabule `wachtzedel`.
   Obrazový server SBB automatické dotazy odmítá, proto jsou skeny stran uloženy v knize (`obrazky/sken-NNNN.jpg`,
@@ -219,6 +231,17 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
   Beschreibung*, Frankfurt nad Mohanem, 1602. Sken: Herzog August Bibliothek Wolfenbüttel, 240.30 Quod. (2),
   [diglib.hab.de/drucke/240-30-quod-2s](https://diglib.hab.de/drucke/240-30-quod-2s/start.htm) – volné dílo (tisk);
   podmínky užití digitalizace viz diglib.hab.de.
+- `gheyn-1608` – Jacob de Gheyn, *Waffenhandlung von den Rören, Musquetten vndt Spiessen*, Haag, prodej Robert de Baudous
+  v Amsterdamu, 1608 (STCN [85008198X](https://data.cerl.org/stcn/85008198X); privilegium datováno 1610). Sken: Koninklijke
+  Bibliotheek, Den Haag, 36 D 1 (Early European Books, ProQuest) v Internet Archive,
+  [ned-kbn-all-00001253-001](https://archive.org/details/ned-kbn-all-00001253-001) – volné dílo (tisk), snímky se neukládají.
+  Obrázky rytin: Rijksmuseum, Amsterdam, NG-2016-65-2 až 118 (*Wapenhandelinghe*, Haag 1607,
+  [data.rijksmuseum.nl](https://data.rijksmuseum.nl/)) – Public Domain Mark 1.0.
+- `williams-1590` – Sir Roger Williams, *A Briefe discourse of Warre*, Londýn, Thomas Orwin, 1590 (STC 25732.5). Sken:
+  mikrofilm Early English Books v Internet Archive,
+  [bim_early-english-books-1475-1640_a-briefe-discourse-of-wa_williams-sir-roger_1590_1](https://archive.org/details/bim_early-english-books-1475-1640_a-briefe-discourse-of-wa_williams-sir-roger_1590_1)
+  – volné dílo; opora přepisu [EEBO-TCP A15466](https://github.com/textcreationpartnership/A15466) (2. vydání, STC 25733) –
+  CC0 1.0.
 - `barret-1598` – Robert Barret, *The Theorike and Practike of Moderne Warres*, Londýn, 1598 (STC 1500; ESTC S100498).
   Sken: mikrofilm Early English Books 1475–1640 v Internet Archive,
   [bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598](https://archive.org/details/bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598)

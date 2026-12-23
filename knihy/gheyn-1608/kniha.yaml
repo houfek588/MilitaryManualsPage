@@ -1,0 +1,61 @@
+id: gheyn-1608
+nazev: 'Zacházení se zbraněmi: ručnice, mušketa a píka'
+nazev_orig: 'Waffenhandlung von den Rören, Musquetten vndt Spiessen'
+podtitul: 'Gestalt nach der ordnung des Hochgebornen Fursten vnd Herrn, Herrn Moritzen Printzen zu Oranien, Graffen zu Nassaw &c. … Figurlichen abgebildet, durch Jacob de Geijn.'
+autor: Jacob de Gheyn
+autor_razeni: 'Gheyn, Jacob de'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 'Jacob (Jacques) de Gheyn II., asi 1565–1629, nizozemský kreslíř a rytec'
+vydani: 'Haag, prodej Robert de Baudous v Amsterdamu, 1608 (německé vydání; privilegium v závěru je datováno 11. února 1610)'
+rok: 1608
+katalog: 'STCN 85008198X; Koninklijke Bibliotheek, Den Haag, 36 D 1'
+rozsah: 'rytý titul, 14 textových stran, 117 mědirytin (42 ručnice, 43 mušketa, 32 píka), 2°'
+jazyk: de
+jazyk_orig: raná nová horní němčina (překlad z nizozemštiny)
+popis: >-
+  Nejslavnější obrazová příručka výcviku pěchoty podle reforem Mořice Oranžského: 117 mědirytin ukazuje krok za
+  krokem zacházení s ručnicí, mušketou a píkou od pochodu přes nabíjení a výstřel po hlídku. Ke každé sérii patří
+  očíslovaný výklad jednotlivých figur a seznam povelů. Německé vydání nizozemské Wapenhandelinghe z roku 1607.
+prekladatel: Přepis ze skenu (bez OCR) a překlad s pomocí LLM, 2026
+strankovani: strany
+strankovani_poznamka: tisk čísla stran nemá; textové strany jsou označeny názvem oddílu a rytiny číslem, které je na nich vyryté
+strany_poznamka: >-
+  Tisk není foliován ani stránkován. Po rytém titulu (sken 9) a předmluvě (skeny 11–12) následují tři oddíly, vždy
+  čtyři strany výkladu a k nim rytiny: ručnice (text 13–16, rytiny 1–42 = skeny 17–99), mušketa (text 101–104,
+  rytiny 1–43 = skeny 105–189) a píka (text 191–194, rytiny 1–32 = skeny 195–257). Rytiny jsou na lícových stranách,
+  prázdné ruby se vynechávají.
+zdroj_textu: >-
+  Německý text je přepsán přímo ze skenu exempláře Koninklijke Bibliotheek v Haagu; OCR archivu je u švabachu
+  nepoužitelné. Reprodukce rytin u stran 1–42, 1–43 a 1–32 pocházejí z ručně kolorovaného exempláře nizozemského vydání
+  z roku 1607 v Rijksmuseu v Amsterdamu (NG-2016-65, volné dílo): figury jsou tytéž, exemplář v Haagu je však až na první
+  rytinu nekolorovaný a opakované kresby (ručnice 28, 33 a 34, mušketa 35) má v drobnostech, hlavně v dlažbě, ryté jinak;
+
+sken:
+  instituce: Koninklijke Bibliotheek, Den Haag / Internet Archive
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Koninklijke Bibliotheek, Den Haag (Early European Books) / Internet Archive; rytiny: Rijksmuseum, Amsterdam (volné dílo)'
+  signatura: 36 D 1
+  id: ned-kbn-all-00001253-001
+  url_dilo: https://archive.org/details/ned-kbn-all-00001253-001
+  url_strana: https://archive.org/details/ned-kbn-all-00001253-001/page/n{sken}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/ned-kbn-all-00001253-001%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Volné dílo (tisk 1608); digitalizace Early European Books (ProQuest) ze sbírky Koninklijke Bibliotheek, zpřístupněno v Internet Archive. Reprodukce rytin: Rijksmuseum, Amsterdam, NG-2016-65-2 až 118, Public Domain Mark 1.0'
+  poznamka: 'Sken = číslo snímku v archivu (IIIF …%24N i strana prohlížeče nN) = strana PDF − 1. Rytina ručnice k = sken 15 + 2k, mušketa k = 103 + 2k, píka k = 193 + 2k.'
+
+predsadka: [titul, predmluva-1, predmluva-2]
+
+poznamky_k_prekladu: |
+  ZDROJ: německý text (de) se přepisuje jen ze skenu (švabach, předmluva kurzívou); OCR archivu je nepoužitelné.
+  Tisk je přeložený z nizozemštiny a místy má nizozemské tvary (niet, Lonten, Forcket, met) – neopravuj je.
+
+  STRUKTURA: úroveň 1 = titul, předmluva, „Kurtzer bericht …“ (výklad k ručnici, mušketě a píce); úroveň 2 = SCHVTZEN a
+  obdobné nadpisy oddílu, „Die wörter deß befehlichs“, „Generall Befehlich“, privilegium, pokyn knihaři; úroveň 3 = číslo rytiny
+  a skupinové nadpisy mezi povely. Jeden očíslovaný odstavec výkladu („Zum 5. …“) = jedna rytina téhož čísla.
+
+  RYTINY: strany rucnice-01–42, musketa-01–43, pika-01–32; nadpis úrovně 3 (de = vyryté číslo, cs = číslo a v hranatých
+  závorkách český povel) a blok obrazek (rucnice-NN.jpg, musketa-NN.jpg, pika-NN.jpg) s popisem.
+
+  TERMINOLOGIE: Rohr / Rhor = ručnice (lehčí doutnáková zbraň bez vidlice, angl. caliver), Schütz = střelec, Musquet = mušketa,
+  Spieß = píka, Spießer = pikenýr, Lonte = doutnák, Han = kohout, Pfanne = pánvička, Schlüssel = spoušť, Lade = pažba,
+  Ladstecken = nabiják, Puluerflasche = prachovnice, Fläschlein / Ladfläschlein = prachovnička, Maß / Ladungsmaß = odměrka,
+  Forcket / Gabel = vidlice, Termin = tempo, Erfassung = úchop, Schiltwacht = hlídka, Befehlswort = povel.

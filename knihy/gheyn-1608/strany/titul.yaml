@@ -1,0 +1,46 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 9
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: WAFFENHANDLVNG VON DEN RÖREN, MVSQVETTEN, VNDT SPIESSEN.
+  cs: |-
+    Zacházení se zbraněmi: s ručnicemi {RÖREN}, mušketami {MVSQVETTEN} a píkami {SPIESSEN}
+- typ: odstavec
+  de: |-
+    Gestalt nach der ordnung des Hochgebornen Fursten vnd Herrn, Herrn Moritzen Printzen zu Oranien, Graffen zu Nassaw &c. Gubernatorn vnd Capitein General vber Geldelandt, Hollandt, Zeelandt, Vtrecht, Oberyssel &c.
+  cs: |-
+    podané podle řádu vysoce urozeného knížete a pána, pana Mořice, prince Oranžského, hraběte Nasavského atd., místodržitele a vrchního velitele vojsk {Capitein General} v Geldern, Hollandu, Zeelandu, Utrechtu, Overijsselu atd.[^1]
+- typ: odstavec
+  de: FIGVRLICHEN ABGEBILDET, DVRCH Jacob de Geijn.
+  cs: V obrazech zpodobnil Jacob de Gheyn.
+- typ: odstavec
+  de: |-
+    Mitt beÿgefugten Schrifftlichen Vndterrichtungen Zum dienst aller vnd ieden Hauptleüthe, vnd befehlichhabere, damit sie aus dieser anzeigung Ihre Junge vnd vnerfahrne Soldaten Zur Volkommenen handtlung derselben Waffen desto besser abrichten könden.
+  cs: |-
+    S připojenými písemnými poučeními k užitku všem hejtmanům a velitelům, aby podle tohoto návodu mohli své mladé a nezkušené vojáky lépe vycvičit k dokonalému zacházení s těmito zbraněmi.
+- typ: odstavec
+  de: '1608'
+  cs: 1608[^2]
+- typ: odstavec
+  de: |-
+    Gedruckt ins Grauen hagen in Hollandt. met priuileg: der Kay:Mayt: des Könings in Franckreich vnd der Ed: M: Herrn Staten general der vereinigten Niederlanden.
+  cs: |-
+    Vytištěno v Haagu v Holandsku, s privilegiem Jeho císařského Veličenstva, krále francouzského a urozených a mocných pánů generálních stavů Spojeného Nizozemí.
+- typ: odstavec
+  de: Ambsterdam bei Robbert de Baudous kupferstecker zu finden.
+  cs: K dostání v Amsterdamu u Robberta de Baudous, rytce.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Titul je celý rytý: nápis stojí v architektonickém rámu, nahoře jsou dva putti s vavřínovými věnci a pochodněmi po stranách velkého znaku se třemi přilbami, na pilířích trofeje zbraní – vlevo přilba, kyrys a píky, vpravo přilba, ručnice, mušketa, vidlice, bandalír a prachovnice.
+- n: 2
+  text: |-
+    Rok 1608 je vyryt na titulu; privilegium na poslední textové straně ([[vyklad-pika-4|výklad k píce 4]]) je však datováno 11. února 1610, takže tento exemplář byl dotištěn nejdříve toho roku. Nizozemský originál *Wapenhandelinghe van Roers, Musquetten ende Spiessen* vyšel v Haagu 1607.
+- n: 3
+  text: |-
+    Robert de Baudous (asi 1575–1659), rytec a vydavatel v Amsterdamu. Řádek o prodeji je vyryt drobnější kurzívou pod hlavním nápisem kartuše, patrně dodatečně.

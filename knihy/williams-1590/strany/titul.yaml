@@ -1,0 +1,35 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 0
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: A Briefe discourse of Warre.
+  cs: Krátká rozprava o válce.[^1]
+- typ: odstavec
+  de: |-
+    Written by Sir Roger Williams Knight; With his opinion concerning some parts of the Martiall Discipline.
+  cs: |-
+    Sepsal Sir Roger Williams, rytíř; s jeho míněním o některých částech válečného umění.[^2]
+- typ: obrazek
+  soubor: znak-0.jpg
+  popis: |-
+    Tiskařský znak Thomase Orwina (dřevořez): v oválném medailonu dvě ruce vystupující z oblaků a spojené v podání, nad nimi hadí hůl (kaduceus) mezi dvěma rohy hojnosti plnými plodů a květů. Po obvodu nápis „BY WISDOME · PEACE / BY PEACE PLENTY.“ (Moudrostí mír, mírem hojnost), dole mezi rukama a rámem „TO“ (snad iniciály tiskaře). Kolem medailonu rám z páskového ornamentu s ratolestmi a kvítky.
+- typ: odstavec
+  de: |-
+    Imprinted at London, by Thomas Orwin, dwelling in Paternoster Row, ouer against the Signe of the Checker. 1590.
+  cs: |-
+    Vytištěno v Londýně u Thomase Orwina, bytem v Paternoster Row naproti domu U Šachovnice, 1590.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Sir Roger Williams (1539/1540–1595) z Penrhosu v Monmouthshiru, velšský profesionální voják. V Nizozemí sloužil nejprve povstalcům, pak čtyři roky španělskému vojsku (sám na str. 29 počítá 22, 18 a 8 měsíců, asi 1574–1578) a pak znovu nizozemským stavům a anglickému sboru; roku 1586 byl povýšen na rytíře a roku 1587 se vyznamenal při obraně Sluis. Tento snímek je první vydání (62 stran); ještě téhož roku vyšlo druhé vydání s poznámkou „Newly perused“ (nově prohlédnuto, 56 stran).
+- n: 2
+  text: |-
+    „Martiall Discipline“ – v 16. století nejen kázeň, ale celé válečné umění a vojenské zřízení.
+- n: 3
+  text: |-
+    Thomas Orwin, londýnský tiskař činný asi v letech 1587–1593. Paternoster Row u katedrály sv. Pavla byla ulicí tiskařů a knihkupců; domy se rozlišovaly znameními, zde šachovnicí („Checker“).

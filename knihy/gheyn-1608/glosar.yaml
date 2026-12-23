@@ -1,0 +1,94 @@
+# Knižní specifika a přepisy glosáře pro gheyn-1608 (3. vrstva – viz GLOSAR.md).
+
+hesla:
+- id: rucnice   # Rohr je zde vždy celá zbraň střelců (Schützen), ne hlaveň; hlaveň = Lauff
+  tvary: [Rohr, Rhor, Rohrs, Rhors, Röhr, Rören]
+  pozn: Rohr (niz. roer, angl. caliver) – lehčí doutnáková palná zbraň střelců, z níž se střílí bez opěrné vidlice; těžší je mušketa.
+- id: hlaven
+  tvary: [Lauff, Lauffs]
+- id: strelec
+  tvary: [Schütz, Schütze, Schützen, Schutzen]
+  pozn: Schütz – pěšák s lehčí doutnákovou ručnicí {Rohr}; na rytinách nosí na rozdíl od mušketýra přilbu.
+- id: pikenyr
+  tvary: [Spiesser, Spießer]
+  pozn: Pěšák s dlouhou píkou; na rytinách v půlzbroji s přilbou.
+- id: rapir
+  tvary: [Rappier, Rappiers]
+  pozn: Rapier – dlouhý úzký meč, postranní zbraň střelce, mušketýra i pikenýra.
+- id: spoust
+  tvary: [Schlüssel, schlüssel, abdruck, drucker]
+- id: prach
+  tvary: [Puluer, Pulver, puluer]
+- id: prachovnice
+  cs: prachovnice
+  kategorie: zbrane
+  tvary: [Puluerflasche, Puluerflaschen, Puluer flasche, Flaschen, Fläschen]
+  hledat: ['\bprachovnic']
+  pozn: Puluerflasche – velká prachovnice zavěšená u boku střelce s prachem pro hlavní nálož.
+- id: prachovnicka
+  tvary: [Fläschlein, Ladfläschlein, ladungfläschlein, ladungs fläsche, ladungs fläschen, ladung fläschlein, fläschlin, ladtfläschlein]
+  hledat: ['\bprachovničk']
+  pozn: Malá prachovnice s jemným zápalným prachem k podsypání pánvičky.
+- id: odmerka
+  cs: odměrka
+  kategorie: zbrane
+  tvary: [Ladungsmassen, Ladungsmaß, Maß, ladungsmasse, puluer massen, Mußquettmassen]
+  hledat: ['\bodměr(ka|ky|ce|ku|kou|ek|kám|kách|kami)\b']
+  pozn: Ladungsmaß (niz. mate) – dřevěné pouzdro na bandalíru s odměřenou dávkou prachu na jeden výstřel; u velké prachovnice odměrka v jejím hrdle.
+- id: vidlice
+  tvary: [Forcket, Forckett, Gabel, Gabell, forket]
+- id: moric-oransky
+  cs: Mořic Oranžský
+  kategorie: osoby
+  tvary: [Moritzen Printzen zu Oranien, Mauritius Printz von Oranien]
+  hledat: ['\bMořic']
+  pozn: Mořic, hrabě Nasavský, od roku 1618 kníže Oranžský (1567–1625), místodržitel nizozemských provincií a reformátor pěchotního výcviku.
+- id: jacob-de-gheyn
+  cs: Jacob de Gheyn
+  kategorie: osoby
+  tvary: [Jacob de Geijn, Iacob de Geyn, Jackobs de Geyn]
+  hledat: ['\bde Gheyn']
+  pozn: Jacob (Jacques) de Gheyn II. (asi 1565–1629), kreslíř a rytec, autor předloh rytin.
+- id: vrchni-velitel-vojsk
+  cs: vrchní velitel vojsk
+  kategorie: velitele
+  tvary: [Capitein General]
+  hledat: ['\bvrchní\w* velitel\w* vojsk']
+  pozn: Capitein General (niz. kapitein-generaal) – vrchní velitel vojsk nizozemské provincie; úřad se obvykle spojoval s místodržitelstvím.
+- id: musketa
+  tvary: [Musquet, Musquett, Musquetten, MVSQVETTEN, Mußquet, Mußquett]
+- id: musketyr
+  tvary: [Musquetier, Musquetiers, Musquettier, Musquettieren, Musquettirer]
+- id: panvicka
+  tvary: [Pfanne, Pfannen, Pfan, Pfänlein, Pfänlin]
+- id: utocna-prilba
+  tvary: [Sturmhut, Sturmhueten, Sturmhüeten]
+  pozn: Sturmhut – otevřená pěchotní přilba; na rytinách morion s hřebenem nebo hruškovitý cabasset.
+- id: povel
+  tvary: [Befehlswörter, befehlwörter, befehlswörter, befelchs wortten, Wörter deß befehlichs, wörter deß befehlichs, Wörter zum befehl, Wörter deß befelchs, General gebott, Generall Gebott, Generall Befehlich]
+- id: vicko-panvicky
+  tvary: [Pfannendeckel, pfannendeckell]
+- id: nabijak
+  tvary: [ladtstecken, Ladtstecken, Ladtstock, ladtstock]
+- id: bandalir
+  tvary: [bandolier, Bandelier]
+- id: koule
+  tvary: [kugell]
+- id: zapalny-prach   # ladtpuluer u mušket 19–20 = prach z prachovničky, ne hlavní nálož
+  tvary: [ladtpuluer]
+- id: dvojzoldner
+  tvary: [DOPPELSOELDNER, Doppelsoeldner]
+- id: uchop
+  cs: úchop
+  kategorie: sluzba
+  tvary: [herfassung, erfassung, fassung]
+  hledat: ['\búchop']
+  pozn: Herfassung – jednotlivé uchopení píky při cvičení, zpravidla jedno tempo.
+- id: pazba   # Lade(n) je zde vždy pažba ruční zbraně, ne lafeta
+  tvary: [Laden, laden, Lade, lade]
+- id: prehmatavani
+  cs: přehmatávání
+  kategorie: sluzba
+  tvary: [spannen]
+  hledat: ['\bpřehm[aá]t', '\brozpínání\w* ruk']
+  pozn: Greiffen, spannen – posouvání píky střídavým hmatem obou rukou bez pevného počtu temp.

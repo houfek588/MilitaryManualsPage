@@ -1,0 +1,57 @@
+id: '005'
+list: '5'
+strana: recto
+sken: 12
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    being not halfe a quarter so manie; where Stewart a Scottish Gentleman with a dozen Horsmen was one of the principallest occasions, by killing the Constable being their Generall.
+  cs: |-
+    který neměl ani půl čtvrtiny jejich počtu? Jednou z nejhlavnějších příčin tu byl Stewart, skotský šlechtic s tuctem jezdců {Horsmen}, tím, že zabil konetábla, který byl jejich generálem {Generall}.[^1]
+- typ: odstavec
+  de: |-
+    At the Battaile of Mocberhay, where the worthie Count Lodowicke of Nassau was ouerthrowne and killed; the Troupes of Spaniards being fearefull to fight, seeing the number of Lodowickes Horsmen, were onlie encouraged to charge resolutelie, by the Oration of Sentia de vela.
+  cs: |-
+    V bitvě u Mookerheide,[^2] kde byl poražen a zabit znamenitý hrabě Ludvík Nasavský, se španělské oddíly {Troupes} bály bojovat, když viděly počet Ludvíkových jezdců. K odhodlanému útoku je povzbudila jedině řeč Sancha de Ávila.
+- typ: odstavec
+  de: |-
+    The shamefull Ouerthrow at Iubeleo, where lesse than 600. Horsmen of Don Iohn de Austria, ouerthrew 15000. against reason, onelie for want of Chiefes to keepe order. The occasion of this charge came through a Captaine of Horsmen, which discouered their disorder of March, and procured the rest to followe, desiring leaue of Octauia Gonzaga his Generall, to charge.
+  cs: |-
+    Hanebná porážka u Gembloux,[^3] kde necelých 600 jezdců dona Juana de Austria porazilo proti všemu očekávání 15 000 mužů, [nastala] jen proto, že chyběli velitelé, kteří by udrželi pořádek. Podnět k tomuto útoku dal jeden kapitán {Captaine} jízdy, který zpozoroval nepořádek v jejich pochodu, přiměl ostatní, aby ho následovali, a požádal svého generála Ottavia Gonzagu o svolení k útoku.
+- typ: odstavec
+  de: |-
+    At Northorne in Freezeland, two or three cowardlie captaines were the cause of the ouerthrow of our Battaile with discouraging words, the Enemies horsmen and vangard being broken.
+  cs: |-
+    U Noordhornu ve Frísku[^4] způsobili dva nebo tři zbabělí kapitáni svými malomyslnými slovy porážku našeho hlavního voje, ačkoli nepřátelská jízda i předvoj {vangard} už byly rozprášeny.
+- typ: odstavec
+  de: |-
+    The mutenous Gauntoys & Iper, did they not giue battaile in our fathers daies vnto a French King, and their Earle of Flanders: and did not this Prince of Parma with lesse than 8000. men conquer them like slaues? onelie because they were void of Chiefes, vnexpert for warres, their braue warlike mindes changed vnto mechanickes.
+  cs: |-
+    A což vzpurní Gentští a Yperští? Nesvedli snad za časů našich otců bitvu s francouzským králem a se svým hrabětem flanderským? A nepodmanil si je snad tento princ z Parmy s necelými 8 000 muži jako otroky?[^5] Jen proto, že neměli velitele, byli nezkušení ve válce a jejich statečná bojovná mysl se změnila v řemeslnickou.
+- typ: odstavec
+  de: |-
+    Also the proud Towne of Antwerpe, which was left in good guard and discipline by the late famous Prince of Orange hauing in it better than 16000. as
+  cs: |-
+    Rovněž tak hrdé město Antverpy, které nedávno zesnulý slavný princ Oranžský[^6] zanechal dobře střežené a v dobré kázni a které mělo přes 16 000 mužů
+poznamky:
+- n: 1
+  text: |-
+    Konetábl Anne de Montmorency (1493–1567) velel u Saint-Denis královskému vojsku a byl tam smrtelně zraněn; za původce rány se pokládal skotský hugenot Robert Stuart.
+- n: 2
+  text: |-
+    Mookerheide („Mocberhay“) u Nijmegenu, 14. dubna 1574. Španělům velel Sancho de Ávila („Sentia de vela“); padl tu Ludvík Nasavský, bratr Viléma Oranžského.
+- n: 3
+  text: |-
+    „Iubeleo“ = Gembloux v Brabantsku, 31. ledna 1578. Místodržitel don Juan de Austria tu porazil vojsko generálních stavů; jeho jízdě velel Ottavio Gonzaga.
+- n: 4
+  text: |-
+    Noordhorn u Groningenu, 30. září 1581. Francisco Verdugo tu porazil stavovské vojsko, v němž pod Johnem Norreysem sloužili Angličané.
+- n: 5
+  text: |-
+    První otázka patrně míří na bitvu u Roosebeke (1382), v níž flanderská města vedená Gentem podlehla francouzskému králi Karlu VI. a flanderskému hraběti Ludvíku z Male; „za časů našich otců“ je pak řečeno volně. Alessandro Farnese (1545–1592), princ a od roku 1586 vévoda z Parmy, dostal Ypry i Gent roku 1584.
+- n: 6
+  text: |-
+    Vilém I. Oranžský, zavražděný v Delftu 10. července 1584. Antverpy se princi z Parmy vzdaly v srpnu 1585.

@@ -1,0 +1,50 @@
+id: '001'
+list: '1'
+strana: recto
+sken: 8
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Experience and Learning must confesse, all Warres are maintained with these three Principalls.
+  cs: |-
+    Zkušenost i učenost musejí uznat, že všechny války udržují tři hlavní věci.[^1]
+- typ: seznam
+  de:
+  - A good Chiefe;
+  - A good Purse;
+  - And good Iustice.
+  cs:
+  - Dobrý velitel;
+  - dobrý měšec;
+  - a dobrá spravedlnost.
+- typ: odstavec
+  de: |-
+    All consists in the Chiefe: where there is a good Chiefe, there is good Iustice; and a braue Chiefe can not want a good Purse, if hee bee second with his Prince or Estate: if their purse faile, a braue Chief will force his Enemies Countreyes to maintaine his action, hauing a good quarrell; with the sufferance of the great God.
+  cs: |-
+    Všechno závisí na veliteli. Kde je dobrý velitel, tam je dobrá spravedlnost; a statečnému veliteli nemůže chybět dobrý měšec, má-li oporu ve svém knížeti nebo stavech.[^2] Selže-li jejich měšec, statečný velitel přinutí země svých nepřátel, aby jeho tažení živily, má-li spravedlivou při[^3] a dopustí-li to veliký Bůh.
+- typ: odstavec
+  de: |-
+    Is he resolute and valiant? All the rest of his Officers and Souldiers will resolue themselues, no coward shall be aduanced; taking alwaies care vnto their words and deedes: assuring themselues, this resolute valiant Man will aduance vs, doo we deserue it: doo we ill, his Honor is such, he will not abide vs.
+  cs: |-
+    Je odhodlaný a udatný? Pak si budou všichni ostatní jeho důstojníci a vojáci jisti, že žádný zbabělec nebude povýšen;[^4] budou stále dbát na svá slova i činy a říkat si: „Tento odhodlaný a udatný muž nás povýší, zasloužíme-li si to; povedeme-li si špatně, jeho čest je taková, že nás u sebe nestrpí.“
+- typ: odstavec
+  de: |-
+    Is he liberall and constant: Then are all that serue vnder him sure to receiue their due, rather more than
+  cs: |-
+    Je štědrý a stálý? Pak mají všichni, kdo pod ním slouží, jistotu, že dostanou, co jim náleží, spíše více než
+poznamky:
+- n: 1
+  text: |-
+    Úvodní věta je v tisku vysázena velkým písmem pod ozdobnou lištou a zastupuje titulek rozpravy. „Purse“ (měšec) = peníze na vedení války, „iustice“ (spravedlnost) = spravedlivé odměňování i trestání.
+- n: 2
+  text: |-
+    „Estate“ (stavy, stát) – Williams myslí na země bez knížete v čele, zvláště na nizozemské stavy (the States).
+- n: 3
+  text: |-
+    „Quarrell“ – příčina sporu, pro niž se válčí; „good quarrell“ = spravedlivá pře (bellum iustum).
+- n: 4
+  text: |-
+    „Will resolue themselues, no coward shall be aduanced“ – čteme „nabudou jistoty, že…“ (srov. na str. 2 „resoluing none shalbe aduanced“). Slova lze oddělit i takto – „také se odhodlají; zbabělec nebude povýšen“. Williams si patrně hraje se slovem *resolute* (odhodlaný).

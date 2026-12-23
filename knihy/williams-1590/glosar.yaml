@@ -1,0 +1,143 @@
+# Výjimky glosáře pro Williamse (1590) – jako u Smytha a Barwicka: company / band = setnina.
+hesla:
+- id: kompanie
+  vynechat: true
+- id: setnina
+  tvary: [company, companie, Companie, Companies, band, bande, bands, foote band, foote bands]
+# Williams popisuje španělské vojsko: Master of the Campe je velitel tercia (maestre de campo), ne polní maršálek.
+- id: polni-marsalek
+  nahradit_tvary: true
+  tvary: [high Marshall, high Marshal, Marshall, Marshal]
+- id: maestro-de-campo
+  cs: maestre de campo
+  kategorie: velitele
+  tvary: [M. del Campo, M. de Campo, Master of the Campe, Masters of the Campe, Master of the Camp, Masters of the Camp, Master del Campo, Master of their Campe, Master of the Camps]
+  hledat: ['\bmaestr\w* de campo']
+  pozn: Master of the Campe (špan. maestre de campo) – velitel španělského tercia; podle Williamse se tak titulovali jen španělští plukovníci a výjimečně zasloužilí velitelé jiných národů.
+# Launtier = polokopiník: Williams (str. 30) „the Launtiers, called by the strangers Light Horsemen, by vs Demilances“.
+- id: kopinik
+  tvary: [Speare man, Speare men, Spearemen, spearemen, spearmen, Northerne Speares]
+  pozn: Speare man, Northerne Speare – lehký jezdec z anglicko-skotského pohraničí s lehkým kopím; Williams ho odlišuje od polokopiníka (Launtier).
+- id: argoletyr
+  tvary: [Hargulatier, Hargulatiers, Hargulutier, Hargulutiers, Hergulutier, Hergulutiers]
+  pozn: Hargulatier (franc. argoulet) – lehký jezdec s ručnicí nebo petrinálem k průzkumu, doprovodu a přepadům.
+- id: pistolnik
+  tvary: [Pistoler, Pistolers]
+- id: polokopinik
+  tvary: [Launtier, Launtiers, Lantier, Lantiers, Demilance, Demilances, Demilaunce, Demilaunces]
+  pozn: Launtier, anglicky demilance – jezdec s kopím a ve zbroji, s jedním koněm; cizinci ho počítali k lehké jízdě. Kyrysník (man at Armes) měl koní pět.
+- id: halapartna
+  tvary: [Holbert, Holberts, Halberd, Halberds, Halbert, Halberts]
+- id: kasemata
+  tvary: [Casamat, Casamats, Casamate, Casamates]
+- id: kontreskarpa
+  tvary: [Counterscarfe, Counterscarffe, Counterskarfe, Counterskarffe, counterscarfe, counterscarffe]
+- id: kavalir
+  tvary: [Caualere, Caualeres, Caualier, Caualiers, Cauilere, Cauileres, cauilere, cauileres]
+- id: kavalgada
+  tvary: [Caualgade, Caualgades]
+- id: tercio
+  tvary: [Tertia, Tertias, Tertiaes]
+# Doplněno po překladu: tvary tohoto tisku a nová hesla.
+- id: generalporucik
+  tvary: [Lieftenant generall, Lieftenants generall, Lieftenant Generall]
+- id: porucik
+  tvary: [Lieftenant, Lieftenants]
+- id: pokladnik
+  tvary: [Threasurer, Treasurer]
+  pozn: Treasurer – vrchní válečný pokladník; vyplácí žold a účty skládá jen generálnímu kapitánovi.
+- id: nejvyssi-sikovatel
+  tvary: [Serieant maior, Serieants maior, Serieant Maior]
+- id: sikovatel
+  tvary: [Serieant, Serieants]
+- id: kvartyrmistr
+  tvary: [Quarter master, Quarter masters]
+- id: zakopmistr
+  tvary: [Trench-master, Trench-masters]
+- id: vozmistr
+  tvary: [Carriage-master, Carriage-masters]
+- id: hadovnice
+  tvary: [Culuering, Culuerings]
+- id: kurtina
+  tvary: [Curten, Curtens]
+- id: inzenyr
+  tvary: [Inginer, Inginers, Engioner, Engioners]
+- id: predprsen
+  tvary: [parpet, parpets]
+- id: lehky-jezdec
+  tvary: [Light Horsmen, light horsmen, Light Horsman, Light Horsemen]
+- id: kyrysnik
+  tvary: [men of Armes, man of Armes]
+- id: kyrys
+  tvary: [curace, curaces]
+- id: arkebuza
+  tvary: [Hargabushe, Hargabushes, Hargubuse, Hargubuses]
+- id: arkebuzir
+  tvary: [Hargabusher, Hargabushers, hargabushier, hargabushiers, Hargubusier, Hargubusiers, Hargabusier, Hargabusiers]
+- id: hlavni-straz
+  tvary: [Cordigard, Cordigards]
+  pozn: Cordigard (franc. corps de garde) – stráž při praporech a její stanoviště; u obléhatelů opevněné postavení u zákopů a baterií.
+- id: prilba
+  tvary: [caske, caskes, head peece, head peeces]
+- id: ztraceny-houf
+  tvary: [forelorne men, forlorne men]
+- id: kastelan
+  tvary: [Castilian]
+  pozn: Castilian (špan. castellano) – velitel španělské posádky v citadele (Antverpy, Gent); ne „Kastilec“.
+- id: tiro
+  cs: nováček
+  tvary: [besonion, besonions, besonio, besonios]
+  pozn: Besonio (špan. bisoño) – nově naverbovaný, nezkušený voják; u Williamse také nadávka zbabělcům.
+- id: stitonos
+  tvary: [targeter, targeters, targetter, targetters]
+  pozn: Targeter – pěšák v půlzbroji se štítem odolným proti střele; hodí se k průzkumu průlomů a krytí střelců.
+- id: dobrovolnik
+  tvary: [aduenturer, aduenturers]
+  pozn: Aduenturer (špan. aventurero) – dobrovolník, který slouží bez žoldu na vlastní náklady.
+- id: vojak-s-pridavkem
+  cs: voják s přídavkem k žoldu
+  kategorie: jednotky
+  tvary: [vantager, vantagers, aduantager, aduantagers]
+  hledat: ['\bvoják\w* s přídavk']
+  pozn: Vantager (špan. aventajado) – zasloužilý nebo urozený voják, který dostává k žoldu přídavek (ventaja).
+- id: guidon
+  cs: guidon
+  kategorie: jednotky
+  tvary: [Guydon, Guydons]
+  hledat: ['\bguidon']
+  pozn: Guydon (franc. guidon) – menší jízdní praporec s vykrojeným koncem, v ordonanční kumpanii prapor lehčích jezdců.
+- id: ordonance
+  cs: ordonanční kumpanie
+  tvary: [companies of Ordinances, Companies of Ordinances, companies of ordinances, Band of Ordinance, Bands of Ordinance]
+  hledat: ['\bordonan[cč]']
+  pozn: Companies of Ordinances (franc. compagnies d'ordonnance) – stálé oddíly těžké jízdy ve Francii a v habsburském Nizozemí.
+- id: bastila
+  cs: bastila
+  kategorie: opevneni
+  tvary: [Bastile, Bastiles, Bastille, Bastilles]
+  hledat: ['\bbastil']
+  pozn: Bastile – samostatné předsunuté dílo oddělené od valu, spojené s pevností jen mostem.
+- id: ponton
+  cs: ponton
+  kategorie: opevneni
+  tvary: [ponton, pontons, Ponton, Pontons]
+  hledat: ['\bponton']
+  pozn: Ponton – výpadní most přes vodní příkop, složený železným kováním a zaháknutý za kontreskarpu.
+- id: kuse
+  tvary: [crosbowe, crosbowes]
+- id: bok   # flanke je u Williamse vždy bok bašty nebo postavení, z něhož se kryje příkop, ne bok šiku
+  tvary: [flanke, flankes, flanks]
+- id: bok-siku
+  vynechat: true
+- id: velitel-zvedu
+  cs: velitel zvědů
+  kategorie: velitele
+  tvary: [Scoutmaster, Scoutmasters]
+  hledat: ['\bvelitel\w* zvěd']
+  pozn: Scoutmaster – důstojník jízdy, který řídí zvědy a průzkum.
+# Pike v jednotném čísle = zbraň, Pikes = zpravidla muži (jako u Smytha 1595).
+- id: pika
+  tvary: [Pike, pike]
+- id: pikenyr
+  nahradit_tvary: true
+  tvary: [Pikes, pikes, armed Pikes, armed pikes, pikeman, pikemen]

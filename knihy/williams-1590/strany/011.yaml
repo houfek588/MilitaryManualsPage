@@ -1,0 +1,42 @@
+id: '011'
+list: '11'
+strana: recto
+sken: 18
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    knowen to bee expert and tried Souldiers of action, of long continuance; or for courtesie to grace their Armies with young Princes, or Nobilitie, or at the least Gentlemen of good qualitie; neither must these contemne the basest Master of their Campe. For all their birth, they must be knowne valiant, and of good discretion. These Noble men are placed Generalls of horsmen, or commaund a Cornet; but they will bee sure to looke, that their vnder Officers shall be expert and knowne men; they shall not choose their owne fauorites & followers: which maketh them to maintein the like discipline, when they come to be expert themselues: for without doubt, none can command so well, as those which haue been commanded.
+  cs: |-
+    neví, že je zkušený a v boji osvědčený voják s dlouhou službou, nebo [se jím stává] ze zdvořilosti, aby se jejich vojsko ozdobilo mladými knížaty, vysokou šlechtou nebo aspoň urozenými muži dobrého postavení. Ani ti však nesmějí pohrdat nejnižším z jejich maestrů de campo {Master of their Campe}. Přes všechen svůj rod musejí být známi jako udatní a rozvážní. Tito šlechtici se dosazují za generály {Generalls} jízdy {horsmen} nebo velí kornetu {Cornet}; dbá se však bedlivě na to, aby jejich nižší důstojníci byli zkušení a známí muži, a nesmějí si vybírat vlastní oblíbence a lidi ze svého průvodu. To je vede k tomu, že udržují stejnou kázeň, když se sami stanou zkušenými; neboť nikdo nepochybně neumí velet tak dobře jako ti, kterým se velelo.
+- typ: odstavec
+  de: |-
+    Their State is gouerned with two sorts of people, Captaine and Clergie. As the Captaines ambitition perswades the King to encrease his warres, to maintaine their estate in wealth and greatnes, so doth the Clergie perswade him also to warres, to maintein their State, against them of Religion. By this meanes the State of Spaine during this gouernment can neuer be without warres, and continuall warres must make expert Souldiers.
+  cs: |-
+    Jejich stát řídí dva druhy lidí, kapitáni {Captaine} a duchovenstvo. Jako ctižádost[^1] kapitánů přemlouvá krále, aby rozmnožoval své války, a oni si tak udrželi bohatství a velikost svého stavu, tak ho k válkám přemlouvá i duchovenstvo, aby si udrželo svůj stav proti těm od Náboženství.[^2] Proto španělský stát za této vlády nikdy nemůže být bez války a z ustavičných válek nutně vzejdou zkušení vojáci.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    The long continuance of their Armie.
+  cs: |-
+    Dlouhé trvání jejich vojska
+- typ: odstavec
+  de: |-
+    This Armie of the Prince of Parma hath beene in action vnbroken, since Charles the fift his troubles against the Germaines. They haue continued in the Lowe Countreyes three and twentie yeares.
+  cs: |-
+    Toto vojsko prince z Parmy je nepřetržitě v boji od nesnází Karla V. s Němci.[^3] V Nizozemí je už 23 let.[^4]
+poznamky:
+- n: 1
+  text: |-
+    V originále tisková chyba „ambitition“ místo „ambition“ (slabika zdvojená na konci řádku).
+- n: 2
+  text: |-
+    „Them of Religion“ – protestanti; podle franc. *ceux de la Religion*, jak se označovali hugenoti.
+- n: 3
+  text: |-
+    Patrně šmalkaldská válka 1546–1547; Williams na str. 12 počítá trvání vojska zhruba na 50 let.
+- n: 4
+  text: |-
+    Od příchodu vévody z Alby v srpnu 1567 do roku 1590.

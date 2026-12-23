@@ -1,0 +1,29 @@
+id: '015'
+list: '15'
+strana: recto
+sken: 22
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    receiue their payes, Into this place he commanded also all his Caualerie with other footmen to come. The mutinous Regiment being viewed with Commissaries, he placed the hosemen in Squadrons round about them, commaunding them to charge them like enemies, vnles they would deliuer the mutiners into his hands. The poore Almaines seeing themselues deceiued, fearing the furie of the horsemen, deliuered vnto him all that hee demaunded. To reuenge their mutinie, and to maintaine discipline, he executed of them 200. Since that time wee cannot learne that the Almaines mutined in the Spanish Armie.
+  cs: |-
+    dostal žold. Na toto místo dal přijít také veškeré své jízdě a dalším pěším {footmen}. Když komisaři vzbouřený pluk {Regiment} prohlédli, rozestavil [vévoda] kolem něj jezdce {horsemen}[^1] v šicích {Squadrons} a přikázal jim, aby na něj udeřili jako na nepřátele, nevydá-li mu vzbouřence do rukou. Ubozí Němci viděli, že byli oklamáni, a ze strachu před zuřivostí jezdců mu vydali všechno, co žádal. Aby ztrestal jejich vzpouru a udržel kázeň, dal jich dvě stě popravit. Od té doby jsme neslyšeli, že by se Němci ve španělském vojsku vzbouřili.
+- typ: nadpis
+  uroven: 2
+  de: Their great Officers in order as they command.
+  cs: Jejich vysocí důstojníci v pořadí, jak velí
+- typ: odstavec
+  de: |-
+    In the absence of the Captaine Generall, the high Marshal or master of the Campe general commandeth all. After him, the Generall of the horsemen: after him, the Generall of the Artillarie: after him, the eldest Master of the Campe: next vnto the Masters del Campo, the Lieftenant generall of the horsemen: after him, the Lieftenant of the Artillarie. These Officers direct the field: for the rest of the Colonells and Officers, none meddle further than his owne particular charge, vnlesse they bee authorised. Although the Threasurer at warres bee an honorable place commanded by no bodie, but by the Captaine generall, hee nor none of the others meddle with the Martiall discipline; I meane the Auditories, Comissaries, Muster masters, & such. Touching the charge and dueties of the Captaine Generall, and the other great Captaines, I referre it vnto the famous warriers which wrote it often before.
+  cs: |-
+    V nepřítomnosti generálního kapitána {Captaine Generall} velí všemu polní maršálek {high Marshal} neboli generální maestre de campo.[^2] Po něm generál jízdy, po něm generál dělostřelectva, po něm služebně nejstarší maestre de campo {Master of the Campe}; hned po maestrech de campo generálporučík {Lieftenant generall} jízdy a po něm poručík {Lieftenant} dělostřelectva. Tito důstojníci řídí pole. Z ostatních plukovníků {Colonells} a důstojníků nikdo nezasahuje do ničeho mimo svůj vlastní úřad, nemá-li k tomu zmocnění. Válečný pokladník {Threasurer} sice zastává čestné místo a nikdo mu neporoučí než generální kapitán, avšak ani on, ani nikdo z ostatních nezasahuje do vojenské kázně; myslím auditory, komisaře, přehlídkové komisaře {Muster masters} a podobné. Pokud jde o úřad a povinnosti generálního kapitána a ostatních velkých vojevůdců, odkazuji na slavné válečníky, kteří o tom často psali už dříve.
+poznamky:
+- n: 1
+  text: |-
+    V tisku chybně „hosemen“ místo *horsemen*.
+- n: 2
+  text: |-
+    Špan. *maestre de campo general* – druhý muž vojska po generálním kapitánovi, odpovědný za ležení, pochod a sešikování celé armády. Williams jej ztotožňuje s anglickým polním maršálkem; nezaměňovat s maestre de campo, velitelem jednoho tercia.

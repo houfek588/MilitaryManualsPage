@@ -1,0 +1,55 @@
+id: '016'
+list: '16'
+strana: verso
+sken: 23
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: What other Officers ought to second their great Officers.
+  cs: Kteří další důstojníci mají být k ruce jejich vysokým důstojníkům
+- typ: odstavec
+  de: |-
+    The office of the Marshall, is painfull and great, for he medleth with the whole affaires of the warres; he hath to serue and to helpe him, the Serieant maior, Quarter masters, Prouosts, & Captaine of the Spions.
+  cs: |-
+    Úřad maršálka {Marshall} je namáhavý a velký, neboť se zabývá všemi válečnými záležitostmi. K službě a pomoci má nejvyššího šikovatele {Serieant maior}, kvartýrmistry {Quarter masters}, profousy {Prouosts} a kapitána vyzvědačů.
+- typ: odstavec
+  de: |-
+    The General of the horsmen hath to serue him, his Lieftenant, Colonels, Captaines, and Scoutmasters.
+  cs: |-
+    Generálovi jízdy slouží jeho poručík {Lieftenant},[^1] plukovníci {Colonels}, kapitáni {Captaines} a velitelé zvědů {Scoutmasters}.
+- typ: odstavec
+  de: |-
+    The Generall of the Artillerie, his Lieftenant, Commissaries of munitions, Gentlemen of the Artillerie, Colonell of Pioners, Trench-masters, and Carriage-masters.
+  cs: |-
+    Generálovi dělostřelectva {Generall of the Artillerie} jeho poručík, muniční komisaři, šlechtici od dělostřelectva,[^2] plukovník zákopníků {Pioners}, zákopmistři {Trench-masters} a vozmistři {Carriage-masters}.
+- typ: odstavec
+  de: |-
+    The Treasurer is chiefe of all the others: hee, the Auditor, Muster-masters, Commissaries aswell for musters, as for victualls, deliuer their accounts onelie vnto the Captaine generall, or to his Deputie authorised by him for the vse of the King. There is also one Secretarie authorised by the King, who lookes into all their dealings, and knowes all the secret onlie that passeth betwixt the King & the Captain general.
+  cs: |-
+    Pokladník {Treasurer} je hlavou všech ostatních [úředníků]. On, auditor {Auditor}, přehlídkoví komisaři {Muster-masters} a komisaři jak pro přehlídky, tak pro potraviny skládají účty pouze generálnímu kapitánovi {Captaine generall} nebo jeho zástupci, kterého k tomu zmocnil pro potřeby krále. Je tu také jeden tajemník zmocněný králem, který dohlíží na všechno jejich jednání a jako jediný zná všechna tajemství, jež si král a generální kapitán vyměňují.
+- typ: odstavec
+  de: |-
+    This Secretarie hath alwaies diuers blankes signed by the King. With those blanks they haue redressed sodainlie many disorders which could not haue bin done, if they had been forced to stay to knowe the Kings pleasure.
+  cs: |-
+    Tento tajemník má vždy několik nevyplněných listů podepsaných králem. S pomocí těchto blanketů[^3] rychle napravili mnoho nepořádků, což by nebylo možné, kdyby museli čekat, až se dozvědí královu vůli.
+- typ: nadpis
+  uroven: 2
+  de: The greatnes of their Generall, and Obeysance vnto his King.
+  cs: Velikost jejich generála a jeho poslušnost vůči králi
+- typ: odstavec
+  de: |-
+    Although the General hath his commission absolute from the King, to alter, to redresse place, & to
+  cs: |-
+    Ačkoli má generál {General} od krále neomezené pověření měnit, napravovat, dosazovat a
+poznamky:
+- n: 1
+  text: |-
+    Druhé vydání má množné číslo „Lieftenants“ (poručíci).
+- n: 2
+  text: |-
+    „Gentlemen of the Artillerie“ (špan. *gentilhombres de la artillería*) – nižší důstojníci dělostřelectva, k ruce jeho generálovi a poručíkovi, dohlížející na děla a jejich obsluhu.
+- n: 3
+  text: |-
+    K tomuto místu se s výslovným odkazem na „16. stranu“ kriticky vrací Humfrey Barwick (1594, list 30r).

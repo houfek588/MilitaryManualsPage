@@ -1,0 +1,196 @@
+id: vyklad-pika-3
+list: výklad k píce 3
+strana: recto
+sken: 193
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    nach der lincken seiten gekehrt hette/ denselben mit der rechten handt am ende für die ander herfassung angreyffen soll.
+  cs: |-
+    obrátil na levou stranu, ji při druhém úchopu {herfassung} uchopit pravou rukou na konci.
+- typ: odstavec
+  de: |-
+    Zum 29. wie er den Spies obgemelter massen zum dritten mahl hinderwerts fellen/ vnd gantz vmbgekehrt stehen soll/ vnd sollen die drey nachfolgenden figuren anzeigen wie einer in dreyen terminen sich selbsten wieder vmbkehren/ vnd wie die 26. figur stehen oder Marchiren soll.
+  cs: |-
+    [[pika-29|Za dvacáté deváté]], jak má píku {Spies} řečeným způsobem za třetí sklopit dozadu a stát úplně obrácen. Tři následující figury ukazují, jak se má třemi tempy {terminen} zase obrátit zpátky a stát nebo pochodovat jako [[pika-26|26. figura]].
+- typ: odstavec
+  de: |-
+    Zum 30. wie er für die erste herfassung den Spies mit der lincken handt weiter erreichen vnd angreiffen/ sich selbsten auch zum wiederumb kehren gefast machen soll.
+  cs: |-
+    [[pika-30|Za třicáté]], jak má při prvním úchopu levou rukou dosáhnout po píce dál a uchopit ji a sám se také připravit k obratu zpátky.
+- typ: odstavec
+  de: |-
+    Zum 31. wie einer wan er sich selbst schon nach der rechten seyten vmbgekehrt wird haben/ den Spies mit der lincken handt vber den kopff heben/ vnnd denselben etwas hinderwerts in der rechten handt erwischen vnnd anfassen soll.
+  cs: |-
+    [[pika-31|Za třicáté první]], jak má ten, kdo se už obrátil na pravou stranu, zvednout píku levou rukou nad hlavu a poněkud vzadu ji zachytit a uchopit pravou rukou.
+- typ: odstavec
+  de: |-
+    Zum 32. wie er zum drittenmahl den Spies wiederumb in die rechte handt auff die schultern abwerts oder eben tragen soll/ oder auch auffwerts/ wan es vonnöhten sein würde.
+  cs: |-
+    [[pika-32|Za třicáté druhé]], jak má za třetí píku zase [vzít] do pravé ruky a nést ji na rameni skloněnou dolů nebo vodorovně, případně i vzhůru, je-li to třeba.
+- typ: odstavec
+  de: |-
+    Demnach sichs befindt/ das der Soldat seinen Spies nicht so woll vnd hurtig herstellen köndte/ er wisse dann zuuor die kunst/ wie er denselben zierlich vnd artlich zu handlen vnd geschickt mit demselben vmbzugehen/ vnd zu herfassen/ so sind zu dessen vnderrichtung etliche wörtlein von gebieth vnd befehlich hierbey gefüget vnd geordnet worden/ sampt einer obseruation vnd anmerckung der terminen/ wie jedesmal der Spies gefast werden muß/ welche alsamptlich mit der zahl auff jede figur/ wie dan auch zur nachrichtung nach einander sich correspondirend befinden/ damit ein jeder Capiteyn, Hauptman/ oder befehlhaber seine newe vnd vnerfahrne Soldaten auff diese manier den handel des Spiesses/ vnd wie man darmit rechtschaffen vmbgehen soll/ soviel jhme von nöhten sein mag/ lernen vnd drauff abrichten könne/ wan sie aber darmit schon woll werden vmbgehen können/ so sollen alsdan die Soldaten geübet vnd abgerichtet werden/ nach den worten deß befelchs so hernacher absonderlichs vnd ohne die terminen auff jhn selbsten gericht vnd gestellet sein.
+  cs: |-
+    Protože se shledává, že voják nedokáže svou píku dost dobře a hbitě postavit, jestliže nejprve nezná umění, jak s ní úhledně a ladně zacházet, obratně ji ovládat a uchopit, bylo zde pro poučení připojeno a uspořádáno několik slov rozkazů a povelů a k nim výklad a vyznačení temp, jak se má píka pokaždé uchopit. To vše se číslem shoduje s každou figurou a pro orientaci jde za sebou, aby každý hejtman {Hauptman}[^1] nebo velitel {befehlhaber} mohl tímto způsobem své nové a nezkušené vojáky naučit a vycvičit v zacházení s píkou a v tom, jak s ní řádně nakládat, v té míře, jakou bude potřebovat. Až s ní však už budou umět dobře zacházet, mají se vojáci cvičit a zdokonalovat podle povelů, které jsou dále sestaveny zvlášť, samy o sobě a bez temp.
+- typ: nadpis
+  uroven: 2
+  de: Wörter des Befehlichs.
+  cs: Povely
+- typ: odstavec
+  de: Mit jhren gebürlichen terminen von der herfassung deß Spiesses.
+  cs: S příslušnými tempy pro uchopení píky.
+- typ: seznam
+  de:
+  - |-
+    1. Den Spies niederstehend/ in dreyen zeiten oder terminen auffwerts traget.
+  - 2. den ersten Termin.
+  - 3. den anderen Termin.
+  - 4. den dritten Termin.
+  cs:
+  - |-
+    [[pika-01|1.]] Píku stojící na zemi neste ve třech dobách čili tempech vzhůru.
+  - '[[pika-02|2.]] první tempo'
+  - '[[pika-03|3.]] druhé tempo'
+  - '[[pika-04|4.]] třetí tempo'
+- typ: nadpis
+  uroven: 3
+  de: Ewern Spies herstellet.
+  cs: Postavte píku k zemi.[^2]
+- typ: seznam
+  de:
+  - 5. den ersten Termin.
+  - 6. den anderen Termin.
+  - 7. den dritten Termin.
+  cs:
+  - '[[pika-05|5.]] první tempo'
+  - '[[pika-06|6.]] druhé tempo'
+  - '[[pika-07|7.]] třetí tempo'
+- typ: nadpis
+  uroven: 3
+  de: Ewern Spies auff die schultern legt.
+  cs: Položte píku na rameno.
+- typ: seznam
+  de:
+  - 8. den ersten Termin.
+  - 9. den anderen Termin.
+  - 10. den dritten Termin.
+  cs:
+  - '[[pika-08|8.]] první tempo'
+  - '[[pika-09|9.]] druhé tempo'
+  - '[[pika-10|10.]] třetí tempo'
+- typ: seznam
+  de:
+  - 11. Abwerts ewern Spies tragt.
+  cs:
+  - '[[pika-11|11.]] Píku neste skloněnou dolů.'
+- typ: nadpis
+  uroven: 3
+  de: Ewern Spies durch die pforten fellet.
+  cs: Sklopte píku k průchodu branou.
+- typ: seznam
+  de:
+  - 12. den ersten Termin.
+  - 13. den anderen Termin.
+  - 14. den dritten Termin.
+  cs:
+  - '[[pika-12|12.]] první tempo'
+  - '[[pika-13|13.]] druhé tempo'
+  - '[[pika-14|14.]] třetí tempo'
+- typ: nadpis
+  uroven: 3
+  de: Ewern Spies herstellet.
+  cs: Postavte píku k zemi.
+- typ: seznam
+  de:
+  - 15. den ersten Termin.
+  - 16. den anderen Termin.
+  - 17. den dritten Termin.
+  cs:
+  - '[[pika-15|15.]] první tempo'
+  - '[[pika-16|16.]] druhé tempo'
+  - '[[pika-17|17.]] třetí tempo'
+- typ: nadpis
+  uroven: 3
+  de: Ewern Spies in dreyen terminen auffwerts traget.
+  cs: Neste píku ve třech tempech vzhůru.
+- typ: seznam
+  de:
+  - |-
+    18. Diese drey termin haben nur eine figur gezeichnet mit numero achtzehen/ dieweil die andere zwo schon zuuorhin angewiesen sint.
+  cs:
+  - |-
+    [[pika-18|18.]] Tato tři tempa mají jen jednu figuru, označenou číslem osmnáct, protože druhé dvě byly ukázány už dříve.[^3]
+- typ: nadpis
+  uroven: 3
+  de: Ewern Spies in einem termin fellet.
+  cs: Sklopte píku jediným tempem.
+- typ: seznam
+  de:
+  - 19. Als in einem termin.
+  - 20. An der Spitzen den Spieß haltet.
+  - 21. Ewern Spies schleyffet.
+  cs:
+  - '[[pika-19|19.]] Totiž jediným tempem.'
+  - '[[pika-20|20.]] Píku držte u hrotu.'
+  - '[[pika-21|21.]] Píku vlečte.'
+- typ: nadpis
+  uroven: 3
+  de: Vnd mit den angriffen ewern Spies fellet.
+  cs: A přehmatáváním píku sklopte.
+- typ: seznam
+  de:
+  - 22. Dis ist man nicht pflichtig in
+  - 23. Dreyen terminen zu verrichten.
+  - 24. Wie dan solchs in dem bericht numero 24. angezeigt worden.
+  - |-
+    25. Gegen dem rechten fueß ewern Spies fellet vnd die wehr von leder zieht.
+  - |-
+    26. Ewern Spies auff die schultern ligend in dreyen terminen hinderwerdts fellet.
+  - 27. ersten Termin.
+  - 28. anderen Termin.
+  - 29. dritten Termin.
+  cs:
+  - '[[pika-22|22.]] Není povinnost provádět to'
+  - '[[pika-23|23.]] ve třech tempech,'
+  - '[[pika-24|24.]] jak bylo uvedeno ve výkladu pod číslem 24.[^4]'
+  - '[[pika-25|25.]] Sklopte píku opřenou o pravou nohu a taste zbraň {wehr}.'
+  - '[[pika-26|26.]] Píku ležící na rameni sklopte ve třech tempech dozadu.'
+  - '[[pika-27|27.]] první tempo'
+  - '[[pika-28|28.]] druhé tempo'
+  - '[[pika-29|29.]] třetí tempo'
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Rechts oder zur rechtenhandt herstelt euch vnd den Spies abwerts tragt.
+  cs: Vpravo čili k pravé ruce se obraťte zpět a píku neste skloněnou dolů.
+- typ: seznam
+  de:
+  - 30. ersten Termin.
+  - 31. anderen Termin.
+  - 32. dritten Termin.
+  cs:
+  - '[[pika-30|30.]] první tempo'
+  - '[[pika-31|31.]] druhé tempo'
+  - '[[pika-32|32.]] třetí tempo'
+- typ: odstavec
+  de: |-
+    Wörter zum befehl/ warnacher die Hauptleuthe vnnd Befehlhabere jhre vnderhabende Soldaten vben sollen/ wan sie so weit erfahren sind/ das sie den Spies handlen vnd woll darmit vmbgehen können/
+  cs: |-
+    Povely {Wörter zum befehl}, podle nichž mají hejtmani a velitelé cvičit své podřízené vojáky, když jsou už tak zkušení, že umějí píku ovládat a dobře s ní zacházet.
+poznamky:
+- n: 1
+  text: |-
+    V předloze dvojice slov téhož významu, „Capiteyn, Hauptman“; v této edici obojí hejtman.
+- n: 2
+  text: |-
+    *Herstellen* zde znamená totéž co *niederstellen* v povelech bez temp: vrátit píku do výchozí polohy, patkou na zem. V povelu před figurou 30 (*herstelt euch*) se vojákovi přikazuje vrátit se do původního směru.
+- n: 3
+  text: |-
+    Ukázány byly na [[pika-02|figurách 2]] a [[pika-03|3]]; figura 18 zachycuje až závěrečnou polohu.
+- n: 4
+  text: |-
+    V předloze je jediná věta rozdělená na tři řádky s čísly 22–24, aby každé z těchto figur odpovídalo jedno číslo; vlastní povel je společný. Srov. [[vyklad-pika-2|výklad]].

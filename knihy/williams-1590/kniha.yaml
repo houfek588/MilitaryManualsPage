@@ -1,0 +1,62 @@
+id: williams-1590
+nazev: Krátká rozprava o válce
+nazev_orig: A Briefe discourse of Warre
+podtitul: 'Written by Sir Roger Williams Knight; With his opinion concerning some parts of the Martiall Discipline.'
+autor: Sir Roger Williams
+autor_razeni: 'Williams, Roger'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: '1539/1540–1595, velšský profesionální voják z Penrhosu (Monmouthshire); sloužil v Nizozemí ve španělském i nizozemském vojsku, bránil Sluis (1587) a bojoval ve Francii na straně Jindřicha IV.'
+vydani: 'Londýn, Thomas Orwin, 1590 (první vydání)'
+rok: 1590
+katalog: 'STC (2nd ed.) 25732.5; Early English Books (mikrofilm)'
+rozsah: '[8], 62 stran, 4°'
+jazyk: en          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ANGLICKÝ text a tvary
+jazyk_orig: raně novověká angličtina
+popis: >-
+  Rozprava jednoho z nejzkušenějších anglických vojáků alžbětinské doby, věnovaná Robertu Devereuxovi, hraběti
+  z Essexu. Williams, který sám sloužil pod španělskými prapory, popisuje zřízení, velitele, žold, pochody a obléhání
+  španělské armády ve Flandrech jako vzor kázně a potom srovnává zbraně: polokopiníky s kyrysníky a pistolníky, mušketu
+  s kalivrem, píku s krátkými zbraněmi a luk s ručnicemi. Uzavírá výkladem o opevnění, o suchém a vodním příkopu a
+  vlastní zprávou o obraně Sluis roku 1587. Lučištníky považuje za nejhorší střelce své doby; opačný názor hájil
+  téhož roku Sir John Smythe a s oběma se později vyrovnával Humfrey Barwick.
+prekladatel: Přepis podle skenu a EEBO-TCP a překlad s pomocí LLM, 2026
+strankovani: strany
+strany_poznamka: >-
+  Titulní list (sken 0; prázdný rub, sken 1, se vynechává), věnování hraběti z Essexu (venovani-1 a venovani-2,
+  sken 2–3), předmluva „To all men of warre in generall“ (ctenari-1 až ctenari-3, sken 4–6; prázdná strana, sken 7,
+  se vynechává). Text je stránkován 1–62: strana N = sken N + 7. Skeny 70–74 jsou prázdné listy a desky.
+zdroj_textu: 'Anglický text je přepsán podle skenu prvního vydání z mikrofilmu Early English Books v Internet Archive; oporou byl ruční přepis druhého, místy pozměněného vydání z téhož roku (EEBO-TCP A15466, CC0);'
+
+sken:
+  instituce: Early English Books / Internet Archive
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Early English Books (mikrofilm) / Internet Archive · text s oporou v EEBO-TCP (CC0)'
+  signatura: 'STC 25732.5 (mikrofilm Early English Books)'
+  id: bim_early-english-books-1475-1640_a-briefe-discourse-of-wa_williams-sir-roger_1590_1
+  url_dilo: https://archive.org/details/bim_early-english-books-1475-1640_a-briefe-discourse-of-wa_williams-sir-roger_1590_1
+  url_strana: https://archive.org/details/bim_early-english-books-1475-1640_a-briefe-discourse-of-wa_williams-sir-roger_1590_1/page/n{sken}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/bim_early-english-books-1475-1640_a-briefe-discourse-of-wa_williams-sir-roger_1590_1%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Volné dílo (tisk 1590); digitalizace mikrofilmu Early English Books, zpřístupněno v Internet Archive; přepis EEBO-TCP A15466 pod CC0 1.0'
+  poznamka: >-
+    Sken = číslo snímku v archivu (IIIF …%24NNN, strana prohlížeče n NNN), počítáno od 0 = titulní list; strana N =
+    sken N + 7. Převod ověřen na číslech, prvních a posledních řádcích všech stran 1–62. Druhý mikrofilm téže sazby
+    (bim_early-english-books-1475-1640_a-briefe-discourse-of-wa_williams-sir-roger_1590) má snímky posunuté o 2
+    (snímek = sken + 2) a sloužil k ověření slabě čitelných míst. Přepis EEBO-TCP A15466 pochází z druhého vydání
+    „Newly perused“ (STC 25733, 56 stran), které se liší pravopisem a jednotlivými slovy.
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je ANGLICKY (Londýn 1590). Pole `de` obsahuje anglický text PRVNÍHO vydání (STC 25732.5,
+  62 stran) podle skenu. Pracovní oporou je zdroje/tcp/NNNN.txt (NNNN = sken) – ruční přepis DRUHÉHO vydání
+  (EEBO-TCP A15466) rozdělený podle stran prvního vydání. Obě vydání se liší hlavně pravopisem, psaním čísel
+  a interpunkcí, místy slovem; platí vždy sken. Významový rozdíl se uvádí v poznámce.
+  Zachovej pravopis tisku (u/v, i/j, koncová -e, doo, bee, hee, Iustice), VV/vv → w, ſ → s; zkratky s vlnovkou
+  rozepiš (takẽ → taken, coũterscarfe → counterscarfe), & ponech. Kurzívu neznač. Vynech čísla stran, živá záhlaví
+  („The Epistle Dedicatorie.“, „To the Reader.“), signatury a kustody.
+
+  STRUKTURA: úroveň 1 = titul, věnování, předmluva „To all men of warre in generall“, úvodní věta na str. 1;
+  úroveň 2 = kurzivní mezititulky v textu. Jiné nadpisy nevymýšlej. Marginálie kniha nemá.
+
+  TERMINOLOGIE: jako u Smythe 1590, Barreta 1598 a Barwicka 1594; zvláštnosti této knihy jsou v knižním glosáři
+  a v zdroje/ZADANI_AGENTUM.md.

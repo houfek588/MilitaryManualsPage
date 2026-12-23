@@ -1,0 +1,42 @@
+id: 048
+list: '48'
+strana: verso
+sken: 55
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    experience requires small discipline. Therefore we are deceiued, to iudge men expert because they carried armes 40. yeres, and neuer in action 3. yeres, during their liues counting all together.
+  cs: |-
+    zkušenosti získá jen málo vojenského umění.[^1] Mýlíme se proto, když lidi pokládáme za zkušené, protože nosili zbraň 40 let, a přitom za celý život, vše dohromady, nebyli v boji ani 3 roky.
+- typ: odstavec
+  de: |-
+    Some will say, what discipline could there be seen in the actions of the Netherlanders and France, counting them ciuil warres: touching the Netherlanders, the world doth knowe their warres dured 23. yeares, without anie peace, putting altogether not 15. months. The warres of France dured 30. yeres: true it is they had often peace, and a long time together: wherefore it cannot be compared vnto the other; notwithstanding, in these actions were imployed all the brauest Nations of Europe, their greatest Captains, Enginers, and Counsellors for warre.
+  cs: |-
+    Někteří řeknou: jaké vojenské umění se dalo vidět v bojích Nizozemců a ve Francii, když je počítáme za občanské války? Pokud jde o Nizozemce, svět ví, že jejich války trvají 23 let[^2] bez míru, který by dal dohromady byť jen 15 měsíců. Války ve Francii trvají 30 let; pravda, tam měli mír často a dlouho v kuse, takže se s těmi prvními srovnat nedají. V těchto bojích však byly nasazeny všechny nejstatečnější národy Evropy, jejich největší vojevůdci, inženýři {Enginers} a váleční rádci.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    What fortifications are best to withstand a royall batterie; and to prooue a wet ditch better than a drie.
+  cs: |-
+    Která opevnění nejlépe odolají královské baterii {batterie}[^3] a důkaz, že vodní příkop je lepší než suchý
+- typ: odstavec
+  de: |-
+    Some will condemne mee for my strange names of fortifications, they ought to pardon me: for my part, I knowe no other names than are giuen by the strangers, because there are fewe or none at all in our language. If a man should call a Casamate a slaughter house, the multitude would thinke I speak of a place to kill biefes, and such matters; if I should call a Cauilere a mount, diuers would aske, what to doo? to place windmills or artillerie; if I should cal a Rampier a wall, they would thinke I lied, vnlesse it were made of lime & stone: therfore as the most languages calls London and Bristow as we do, so is it best
+  cs: |-
+    Někteří mě odsoudí za mé cizí názvy opevnění {fortifications}. Měli by mi prominout: já sám neznám jiné názvy než ty, které dali cizinci, protože v našem jazyce jich je málo nebo vůbec žádné. Kdyby někdo nazval kasematu {Casamate} jatkami,[^4] většina by myslela, že mluvím o místě, kde se poráží dobytek a podobně. Kdybych nazval kavalír {Cauilere} náspem, mnozí by se ptali: „K čemu? Na větrné mlýny, nebo na děla?“ Kdybych nazval val {Rampier} zdí, mysleli by, že lžu, ledaže by byl z vápna a kamene. Tak jako tedy většina jazyků nazývá Londýn a Bristol stejně jako my, je nejlepší,
+poznamky:
+- n: 1
+  text: |-
+    V tisku „age without experience requires small discipline“, doslova „věk bez zkušenosti vyžaduje málo vojenského umění“. „Requires“ tu patrně stojí ve smyslu „acquires“ (získá), nebo jde o tiskovou chybu; obě vydání se shodují.
+- n: 2
+  text: |-
+    Počítáno od příchodu vévody z Alby do Nizozemí roku 1567. Francouzské náboženské války začaly roku 1562, třicet let je tedy zaokrouhleno.
+- n: 3
+  text: |-
+    „Royall batterie“ – ostřelování plnou silou těžkých obléhacích děl, jaké si mohlo dovolit jen vojsko panovníka.
+- n: 4
+  text: |-
+    Slovo casemate si dobová angličtina vykládala jako složeninu ze španělského „casa“ (dům) a „matar“ (zabíjet), proto „slaughter house“ (jatka).
