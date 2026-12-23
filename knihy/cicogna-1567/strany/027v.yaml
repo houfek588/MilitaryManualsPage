@@ -1,0 +1,26 @@
+id: 027v
+list: '27'
+strana: verso
+sken: 69
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    BATTAGLIA QVADRA PERFETTA DI TERRENO, & di gente, di fanti quattro cento. Capitolo XLVII.
+  cs: |-
+    Čtvercový šik {BATTAGLIA QVADRA} dokonalý co do plochy i co do mužstva, o 400 pěšácích {fanti}. 47. kapitola
+- typ: obrazek
+  soubor: obrazec-027v.jpg
+  popis: |-
+    Dokonale čtvercový šik o 400 pěšácích: 20 řad po 20 mužích (kroužky). Dvojité čáry, svislá a vodorovná, ho uprostřed křížem dělí na čtyři čtverce po 100 mužích; každý z nich jednoduché čáry dále dělí na čtyři malé čtverce po 25 mužích (5 × 5). Těch je celkem šestnáct. V průsečíku dvojitých čar stojí písmeno B – prapor. Nápis FRONTE – čelo je na všech čtyřech stranách.
+- typ: odstavec
+  de: |-
+    Questa battaglia quadra perfetta, uorrà spacio di terreno nella sua circonferenza piedi ottocento in circa, cioè passa cento e sessanta.
+  cs: |-
+    Tento dokonale čtvercový šik bude na svém obvodu potřebovat prostor asi osmi set stop {piedi}, to jest sto šedesáti kroků {passa}.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Výpočet souhlasí, připadá-li na každého muže deset stop do hloubky i do šířky: 4 × 20 × 10 = 800 stop. Jen tak je šik čtvercový i co do plochy; viz [[020r|list 20 r]].

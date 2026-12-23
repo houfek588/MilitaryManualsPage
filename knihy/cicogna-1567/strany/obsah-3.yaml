@@ -1,0 +1,57 @@
+id: obsah-3
+list: 'obsah [3]'
+strana: verso
+sken: 15
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - ['S', '']
+  - ['Soldati, di qual natione siano migliori', '64']
+  cs:
+  - ['S', '']
+  - ['Vojáci {Soldati}, ze kterého národa jsou nejlepší', '[[064r|64]]']
+- typ: tabulka
+  de:
+  - ['T', '']
+  - ['Tariffa delle battaglie quadre per ogni faccia', '58. 59. 60']
+  - ['Tariffa di cento fanti in ordinanza', '3']
+  - ['Tariffa di dugento fanti in ordinanza', '3']
+  - ['Tariffa di trecento fanti in ordinanza', '4']
+  - ['Tariffa di quattrocento fanti in ordinanza', '4']
+  - ['Tariffa di cinquecento fanti in ordinanza', '4']
+  - ['Tariffa di seicento fanti in ordinanza', '4']
+  - ['Tariffa di settecento fanti in ordinanza', '5']
+  - ['Tariffa di ottocento fanti in ordinanza', '5']
+  - ['Tariffa di nouecento fanti in ordinanza', '5']
+  - ['Tariffa di mille fanti in ordinanza', '5']
+  - ['Tariffa di mille e cento. Mille e dugento. Mille e trecento. Mille e quattrocento fanti in ordinanza', '6']
+  - ['Tariffa di mille e cinquecento. Mille e seicento. Mille e settecento. Mille e ottocento fanti in ordinanza', '7']
+  - ['Tariffa di mille e nooucento. Due mila. Tre mila. Quattro mila fanti in ordinanza', '8']
+  - ['Tariffa di cinque mila. Sei mila. Sette mila. Otto mila fanti in ordinanza a carte', '9']
+  - ['Tariffa di noue mila. Dieci mila. Vndici mila. Dodici mila fanti in ordinanza', '10']
+  cs:
+  - ['T', '']
+  - ['Tabulka {Tariffa} čtvercových šiků {battaglie quadre} [stejných] na každé straně {faccia}', '[[058r|58]], [[059r|59]], [[060r|60]]']
+  - ['Tabulka pro 100 pěšáků {fanti} v pochodovém šiku {ordinanza}', '[[003v|3]]']
+  - ['Tabulka pro 200 pěšáků v pochodovém šiku', '[[003v|3]]']
+  - ['Tabulka pro 300 pěšáků v pochodovém šiku', '[[004r|4]]']
+  - ['Tabulka pro 400 pěšáků v pochodovém šiku', '[[004r|4]]']
+  - ['Tabulka pro 500 pěšáků v pochodovém šiku', '[[004v|4]]']
+  - ['Tabulka pro 600 pěšáků v pochodovém šiku', '[[004v|4]]']
+  - ['Tabulka pro 700 pěšáků v pochodovém šiku', '[[005r|5]]']
+  - ['Tabulka pro 800 pěšáků v pochodovém šiku', '[[005r|5]]']
+  - ['Tabulka pro 900 pěšáků v pochodovém šiku', '[[005v|5]]']
+  - ['Tabulka pro 1000 pěšáků v pochodovém šiku', '[[005v|5]]']
+  - ['Tabulka pro 1100, 1200, 1300 a 1400 pěšáků v pochodovém šiku', '[[006r|6]]']
+  - ['Tabulka pro 1500, 1600, 1700 a 1800 pěšáků v pochodovém šiku', '[[007r|7]]']
+  - ['Tabulka pro 1900, 2000, 3000 a 4000 pěšáků v pochodovém šiku', '[[008r|8]]']
+  - ['Tabulka pro 5000, 6000, 7000 a 8000 pěšáků v pochodovém šiku, na listu', '[[009r|9]]']
+  - ['Tabulka pro 9000, 10 000, 11 000 a 12 000 pěšáků v pochodovém šiku', '[[010r|10]]']
+- typ: odstavec
+  de: |-
+    IL FINE.
+  cs: |-
+    Konec
+poznamky: []

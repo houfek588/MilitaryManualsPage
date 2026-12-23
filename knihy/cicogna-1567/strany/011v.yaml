@@ -1,0 +1,28 @@
+id: 011v
+list: '11'
+strana: verso
+sken: 37
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: BISSA SEMPLICE.
+  cs: 'Jednoduchý had {BISSA SEMPLICE}'
+- typ: obrazek
+  soubor: obrazec-011v.jpg
+  popis: >-
+    Jednoduchý had: pochodový šik po třech mužích v řadě (kroužky, celkem zhruba 410), který se vine ve čtyřech vodorovných pruzích spojených třemi ohyby. Vlevo nahoře končí kresbou
+    hadí hlavy s otevřenou tlamou, vlevo dole ocasem stočeným do špičky. Podle textu pod obrazcem je každá trojice kroužků (písmen „o“) řada tří pěšáků, T znamená bubeníky a B prapory.
+    První T stojí za druhou řadou od hlavy, dvojice T a B uprostřed hada, v levém ohybu mezi druhým a třetím pruhem.
+- typ: odstavec
+  de: |-
+    Presupponendo, che questa Bissa qui dissegnata sia la piazza, o luogo, doue si farà la mostra, & cosi comincierassi a entrare con l'ordinanza, dou'è la coda della bissa, uoltandosi prima a destra, & poi a sinistra mano, tornando un'altra uolta a destra, & a sinistra, sino che si uedranno le insegne esser uenute giuste nel mezo della Bissa, & che stiino bene: uscendo dipoi fuori dou'è la testa della Bissa, come è qui dissegnato: facendo fare una bella salua d'archibusate, nell'aprir fuora, & distender dell'ordinanza: auuertendo che le lettere o a tre a tre che sono nella Bissa, sono le file de' fanti in ordinanza a tre a tre, & li T, sono tamburi: & dou'è il B, si dinotano le bandiere: onde bisogna intender bene, & seguitare quest'ordine, che non si può far'errore.
+  cs: |-
+    Představme si, že had, který je zde nakreslen, je prostranství {piazza} nebo místo, kde se bude konat přehlídka. S pochodovým šikem {ordinanza} se začne vcházet tam, kde má had ocas. Nejprve se zatočí doprava a potom doleva, znovu doprava a zase doleva,[^1] až je vidět, že prapory {insegne} došly přesně doprostřed hada a stojí dobře. Potom se vyjde ven tam, kde má had hlavu, jak je zde nakresleno, a když se pochodový šik směrem ven rozvírá a roztahuje, dá se vypálit pěkná salva {salua} z arkebuz. Všimněte si, že písmena o, která jsou v hadovi vždy po třech, jsou řady {file} pěšáků {fanti} v pochodovém šiku po třech,[^2] písmena T jsou bubeníci {tamburi} a tam, kde je B, jsou vyznačeny prapory. Tento řád je proto třeba dobře pochopit a držet se ho, pak nelze udělat chybu.
+poznamky:
+- n: 1
+  text: |-
+    Popis souhlasí s obrazcem, sleduje-li se od ocasu vlevo dole: od špičky ocasu se zatočí doprava do spodního pruhu, na jeho konci doleva, v levém ohybu (u písmen T a B) doprava a v posledním ohybu doleva k hlavě.
+- n: 2
+  text: Ve druhé řadě za hlavou chybí v tisku horní kroužek. Opravují to errata na konci knihy („v první řadě chybí muž“); první řadou se tu patrně myslí vnější řádka kroužků podél hada, protože řada hned u hlavy je úplná. Chybu má i druhé vydání (1583).

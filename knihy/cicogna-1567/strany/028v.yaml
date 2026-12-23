@@ -1,0 +1,26 @@
+id: 028v
+list: '28'
+strana: verso
+sken: 71
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    BATTAGLIA QVADRA DI FANTI quattro cento e cinquanta. Capitolo XLVIII.
+  cs: |-
+    Čtvercový šik {BATTAGLIA QVADRA} o 450 pěšácích {FANTI}. 48. kapitola
+- typ: obrazek
+  soubor: obrazec-028v.jpg
+  popis: |-
+    Čtvercový šik o 450 pěšácích, složený ze tří manipulů vedle sebe; každý má 25 řad po šesti mužích (kroužky). Ve třinácté řadě prostředního manipulu stojí na dvou prostředních místech písmena B B – dva prapory. V obrazci je tedy 448 kroužků a dva prapory. Nápisy: vlevo a vpravo FRONTE – čelo (strany o 25 mužích), nahoře a dole FIANCO – bok (strany o 18 mužích).
+- typ: odstavec
+  de: |-
+    Questa battaglia quadra, uorrà spacio di terreno nella sua circonferenza piedi seicento in circa, cioè passa cento e uenti.
+  cs: |-
+    Tento čtvercový šik bude na svém obvodu potřebovat prostor asi šesti set stop {piedi}, to jest sto dvaceti kroků {passa}.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Údaj je zaokrouhlený: při třech stopách na muže a deseti na řadu vychází 2 × (18 × 3 + 25 × 10) = 608 stop.

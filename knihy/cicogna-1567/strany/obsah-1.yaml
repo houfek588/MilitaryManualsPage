@@ -1,0 +1,74 @@
+id: obsah-1
+list: 'obsah [1]'
+strana: verso
+sken: 13
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    TAVOLA DE I CAPITOLI, CHE NELL'OPERA SI CONTENGONO.
+  cs: |-
+    Seznam kapitol, které jsou v díle obsaženy[^1]
+- typ: tabulka
+  de:
+  - ['Archibusi con i suoi fornimenti, in qual parte si faccino perfetti. A carte', '62']
+  - ['Arme di maglia, di piastra d''ogni sorte, doue siano migliori, & chi siano i maestri piu eccellenti, che le fanno', '60']
+  cs:
+  - ['Arkebuzy {Archibusi} s příslušenstvím, kde se dělají nejlepší. Na listu', '[[062v|62]]']
+  - ['Zbroj kroužková {maglia} i plátová všeho druhu, kde je nejlepší a kteří jsou nejznamenitější mistři, kteří ji dělají', '[[061v|60]][^2]']
+- typ: tabulka
+  de:
+  - ['B', '']
+  - ['Battaglia quadra del terreno, e non di gente, di fanti cento', '21']
+  - ['Battaglia quadra di fanti cento e cinquanta', '22']
+  - ['Battaglia quadra di fanti dugento', '23']
+  - ['Battaglia quadra di terreno, & non di gente, di fanti dugento, e cinquanta a carte', '24']
+  - ['Battaglia quadra di fanti trecento', '25']
+  - ['Battaglia quadra di fanti trecento e cinquanta', '26']
+  - ['Battaglia quadra perfetta di terreno, & di gente, di fanti quattrocento', '27']
+  - ['Battaglia quadra di fanti quattrocento e cinquanta', '28']
+  - ['Battaglia quadra di fanti cinquecento', '29']
+  - ['Battaglia a Galera di fanti cinquecento', '30']
+  - ['Battaglia a Molinello di fanti cinquecento e cinquanta', '32']
+  - ['Battaglia a Bissa Viola di fanti seicento', '34']
+  - ['Battaglia a Giglio di fanti seicento e cinquanta', '35']
+  - ['Battaglia a Quadrangulo di fanti settecento', '37']
+  - ['Battaglia a Triangolo di fanti settecento e cinquanta', '40']
+  - ['Battaglia a Forcina di fanti ottocento', '40']
+  - ['Battaglia a Restello di fanti ottocento e cinquanta', '42']
+  - ['Battaglia a Rosa Lunata di fanti nouecento', '44']
+  cs:
+  - ['B', '']
+  - ['Čtvercový šik {Battaglia quadra} co do plochy, a ne co do mužstva, o 100 pěšácích {fanti}', '[[021v|21]]']
+  - ['Čtvercový šik o 150 pěšácích', '[[022v|22]]']
+  - ['Čtvercový šik o 200 pěšácích', '[[023v|23]]']
+  - ['Čtvercový šik co do plochy, a ne co do mužstva, o 250 pěšácích, na listu', '[[024v|24]]']
+  - ['Čtvercový šik o 300 pěšácích', '[[025v|25]]']
+  - ['Čtvercový šik o 350 pěšácích', '[[026v|26]]']
+  - ['Dokonale čtvercový šik co do plochy i co do mužstva o 400 pěšácích', '[[027v|27]]']
+  - ['Čtvercový šik o 450 pěšácích', '[[028v|28]]']
+  - ['Čtvercový šik o 500 pěšácích', '[[029v|29]]']
+  - ['Šik {Battaglia} galéra {Galera} o 500 pěšácích', '[[030v|30]]']
+  - ['Šik mlýnek {Molinello} o 550 pěšácích', '[[032r|32]]']
+  - ['Šik Violův had {Bissa Viola} o 600 pěšácích', '[[034r|34]]']
+  - ['Šik lilie {Giglio} o 650 pěšácích', '[[035v|35]]']
+  - ['Šik čtyřúhelník {Quadrangulo} o 700 pěšácích', '[[037v|37]]']
+  - ['Šik trojúhelník {Triangolo} o 750 pěšácích', '[[039r|40]][^3]']
+  - ['Šik vidlice {Forcina} o 800 pěšácích', '[[040v|40]]']
+  - ['Šik hrábě {Restello} o 850 pěšácích', '[[042r|42]]']
+  - ['Šik půlměsícová růže {Rosa Lunata} o 900 pěšácích', '[[043v|44]][^4]']
+poznamky:
+- n: 1
+  text: |-
+    Obsah je řazen abecedně a odkazuje na listy; jeden list má líc i rub. Čísla jsou ponechána podle tisku, proklik vede na stranu, kde kapitola skutečně začíná.
+- n: 2
+  text: |-
+    Kapitola o zbroji začíná až na [[061v|listu 61 v]]. Na [[060v|listu 60 v]] je jen úvod k celému oddílu o zbraních, který zbroj a její mistry ohlašuje. Druhé vydání (1583) chybu opakuje.
+- n: 3
+  text: |-
+    Šik trojúhelník začíná na [[039r|listu 39 r]]. Tento list má v prvním vydání chybně vytištěné číslo 40, podle něhož je obsah sestaven; druhé vydání číslo listu opravilo, ale odkaz v obsahu nechalo.
+- n: 4
+  text: |-
+    Nadpis a obrazec šiku jsou už na [[043v|listu 43 v]], na [[044r|listu 44 r]] začíná jeho výklad.

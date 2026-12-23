@@ -1,0 +1,66 @@
+id: 008v
+list: '8'
+strana: verso
+sken: 31
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI TRE MILA F. Capitolo 21. TARIFFA.'
+  cs: 'Pochodový šik {ORDINANZA} o 3000 pěšácích. 21. kapitola. Tabulka {TARIFFA}'
+- typ: tabulka
+  de:
+  - ['3000', 'per fila, saranno file', 'auanz.']
+  - ['a 3', '1000', '']
+  - ['a 4', '750', '']
+  - ['a 5', '600', '']
+  - ['a 6', '500', '']
+  - ['a 7', '428', '4']
+  - ['a 8', '375', '']
+  - ['a 9', '333', '3']
+  - ['a 10', '300', '']
+  - ['a 11', '272', '8']
+  - ['a 12', '250', '']
+  cs:
+  - ['3000 [mužů]', 'v řadě {fila} dá řad {file}', 'zbývá [mužů]']
+  - ['po 3', '1000', '']
+  - ['po 4', '750', '']
+  - ['po 5', '600', '']
+  - ['po 6', '500', '']
+  - ['po 7', '428', '4']
+  - ['po 8', '375', '']
+  - ['po 9', '333', '3']
+  - ['po 10', '300', '']
+  - ['po 11', '272', '8']
+  - ['po 12', '250', '']
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI QVATTRO MILA F. Capitolo 22. TARIFFA.'
+  cs: 'Pochodový šik o 4000 pěšácích. 22. kapitola. Tabulka'
+- typ: tabulka
+  de:
+  - ['4000', 'per fila, saranno file', 'auanz.']
+  - ['a 3', '1333', '1']
+  - ['a 4', '1000', '']
+  - ['a 5', '800', '']
+  - ['a 6', '666', '4']
+  - ['a 7', '571', '3']
+  - ['a 8', '500', '']
+  - ['a 9', '444', '4']
+  - ['a 10', '400', '']
+  - ['a 11', '363', '7']
+  - ['a 12', '333', '4']
+  cs:
+  - ['4000 [mužů]', 'v řadě dá řad', 'zbývá [mužů]']
+  - ['po 3', '1333', '1']
+  - ['po 4', '1000', '']
+  - ['po 5', '800', '']
+  - ['po 6', '666', '4']
+  - ['po 7', '571', '3']
+  - ['po 8', '500', '']
+  - ['po 9', '444', '4']
+  - ['po 10', '400', '']
+  - ['po 11', '363', '7']
+  - ['po 12', '333', '4']
+poznamky: []

@@ -1,0 +1,41 @@
+id: titul
+list: '[titul]'
+strana: recto
+sken: 4
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    IL PRIMO LIBRO DEL TRATTATO MILITARE DI GIOVAN MATTHEO CIGOGNA VERONESE;
+  cs: |-
+    První kniha vojenského pojednání Giovana Mattea Cicogny z Verony[^1]
+- typ: odstavec
+  de: |-
+    NEL QVALE SI CONTENGONO VARIE REGOLE, & diuersi modi, per fare con l'ordinanza Battaglie nuoue di fanteria.
+  cs: |-
+    v níž jsou obsažena různá pravidla a rozličné způsoby, jak z pochodového šiku {ordinanza} sestavit nové šiky {Battaglie} pěchoty {fanteria}.
+- typ: odstavec
+  de: |-
+    CON DVE TARIFFE, L'VNA DELLE ORDINANZE, & l'altra delle battaglie quadre perfette per ogni faccia: & molti altri ricordi utilissimi ad ogni buon soldato.
+  cs: |-
+    Se dvěma tabulkami {TARIFFE}, jednou pro pochodové šiky a druhou pro čtvercové šiky {battaglie quadre perfette} dokonale stejné na každé straně {faccia}, a s mnoha dalšími radami velmi užitečnými každému dobrému vojáku {soldato}.
+- typ: odstavec
+  de: |-
+    CON PRIVILEGIO.
+  cs: |-
+    S privilegiem.
+- typ: obrazek
+  soubor: obrazec-titul.jpg
+  popis: |-
+    Tiskařský signet Giovanniho Bariletta: Prozíravost (Prudentia), žena v antickém rouchu s věncem ve vlasech, stojí v krajině s městem a kopci a hledí do ručního zrcadla, které drží v pravé ruce. Po jejím levém boku se vine stuha s latinským heslem, místy skrytým v záhybech: PRVDEN[TIA] NEGOTI[VM] NON FORTV[NA] [D]VCAT – Ať věc řídí prozíravost, ne štěstěna.
+- typ: odstavec
+  de: |-
+    IN VENETIA, Appresso Giouanni Bariletto. M D LXVII.
+  cs: |-
+    V Benátkách {VENETIA}, u Giovanniho Bariletta, 1567.
+poznamky:
+- n: 1
+  text: |-
+    Tisk píše autorovo jméno ve tvaru Cigogna (na portrétu Giovan Matheo Cigogna); edice užívá podobu Cicogna. Druhé vydání (Benátky, Camillo Castelli, 1583) má tentýž titul s jiným signetem.

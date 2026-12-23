@@ -1,0 +1,25 @@
+id: 025v
+list: '25'
+strana: verso
+sken: 65
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: BATTAGLIA QVADRA DI FANTI Trecento. Capitolo XLV.
+  cs: 'Čtvercový šik {BATTAGLIA QVADRA} o 300 pěšácích {FANTI}. 45. kapitola'
+- typ: obrazek
+  soubor: obrazec-025v.jpg
+  popis: >-
+    Obrazec šiku o 300 pěšácích: tři manipuly vedle sebe, každý o pěti mužích na šířku a dvaceti řadách, dohromady 15 × 20 míst.
+    Uprostřed desáté řady prostředního manipulu stojí místo jednoho muže písmeno B (prapor), kroužků je tedy 299. Nápisy: nahoře a dole FIANCO – bok, po obou delších stranách FRONTE – čelo.
+- typ: odstavec
+  de: |-
+    Questa Battaglia Quadra uorrà spacio di terreno nella sua circonferenza, circa piedi quattro cento e ottanta, cioè, Passa nouanta sei.
+  cs: |-
+    Tento čtvercový šik bude na svém obvodu potřebovat prostor asi čtyř set osmdesáti stop {piedi}, to jest devadesáti šesti kroků {Passa}.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Údaj je jen přibližný: počítá-li se jako na [[022v|listu 22 v]] deset stop na řadu a tři na muže, vychází 2 × (20 × 10 + 15 × 3) = 490 stop. V obrazci je 299 mužů, protože jedno místo zabírá prapor.

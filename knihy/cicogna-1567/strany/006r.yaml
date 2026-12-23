@@ -1,0 +1,69 @@
+id: 006r
+list: '6'
+strana: recto
+sken: 26
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI MILLE E CENTO F. Capitolo 11. TARIFFA.'
+  cs: 'Pochodový šik {ORDINANZA} o 1100 pěšácích. 11. kapitola. Tabulka {TARIFFA}'
+- typ: tabulka
+  de:
+  - ['1100', 'per fila, saranno file', 'auanz.']
+  - ['a 3', '366', '2']
+  - ['a 4', '275', '']
+  - ['a 5', '220', '']
+  - ['a 6', '183', '2']
+  - ['a 7', '157', '1']
+  - ['a 8', '137', '4']
+  - ['a 9', '122', '2']
+  - ['a 10', '110', '']
+  - ['a 11', '100', '']
+  - ['a 12', '91', '8']
+  cs:
+  - ['1100 [mužů]', 'v řadě {fila} dá řad {file}', 'zbývá [mužů]']
+  - ['po 3', '366', '2']
+  - ['po 4', '275', '']
+  - ['po 5', '220', '']
+  - ['po 6', '183', '2']
+  - ['po 7', '157', '1']
+  - ['po 8', '137', '4']
+  - ['po 9', '122', '2']
+  - ['po 10', '110', '']
+  - ['po 11', '100', '']
+  - ['po 12', '91', '8']
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI MILLE E DVGENTO F. Capitolo 12. TARIFFA.'
+  cs: 'Pochodový šik o 1200 pěšácích. 12. kapitola. Tabulka'
+- typ: tabulka
+  de:
+  - ['1200', 'per fila, saranno file', 'auanz.']
+  - ['a 3', '400', '']
+  - ['a 4', '300', '']
+  - ['a 5', '240', '']
+  - ['a 6', '200', '']
+  - ['a 7', '171', '3']
+  - ['a 8', '150', '']
+  - ['a 9', '133', '3']
+  - ['a 0', '120', '']
+  - ['a 11', '109', '1']
+  - ['a 12', '100', '']
+  cs:
+  - ['1200 [mužů]', 'v řadě dá řad', 'zbývá [mužů]']
+  - ['po 3', '400', '']
+  - ['po 4', '300', '']
+  - ['po 5', '240', '']
+  - ['po 6', '200', '']
+  - ['po 7', '171', '3']
+  - ['po 8', '150', '']
+  - ['po 9', '133', '3']
+  - ['po 0[^1]', '120', '']
+  - ['po 11', '109', '1']
+  - ['po 12', '100', '']
+poznamky:
+- n: 1
+  text: |-
+    V tisku „a 0“, správně „a 10“ (po deseti); druhé vydání (1583) chybu opravuje.

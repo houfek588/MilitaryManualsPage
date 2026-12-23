@@ -1,0 +1,33 @@
+id: 057r
+list: '57'
+strana: recto
+sken: 125
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    uolta, insino al numero di dieci mila picche. E d'auuertire, che le parole & numeri, che sono nella detta tariffa, tutte da per se chiamiamo caselle, ancor che non sieno diuise da linee di sorte alcuna. Il secondo numero, che è nella sesta casella, è per sapere d'ogni numero in battaglia quadra perfetta, quante file di picche, o fanti, saranno in detta battaglia: E anco da sapere, che in questa casella di cui ragioniamo, si contiene il uero ordine, & piu necessario & facile da intendere, che alcun'altro che ui sia: perche comincia in questo modo estremo, cioè il numero di due file intorno ad una battaglia, che saranno picche quattro: & poi a tre intorno intorno medesimamente, che saranno noue, & cosi quattro gettaranno sedici, & le cinque gettaranno uenti: & cosi il detto ordine di numeri ua moltiplicando uno alla uolta insino al numero di cento file d'ogn'intorno d'una battaglia quadra perfetta: la quale serà in tutto di dieci mila fanti: auuertendoui, che nella faccia antecedente s'è preso errore nel stampare: cioè doue si dice, che non si sogliono far battaglioni di piu numero di mille picche in un corpo solo: uuol dire, di dieci mila picche in un corpo solo. Ma tornando alla dichiaratione della sopradetta casella: dico ch'ella è la casella maestra di questo ordine di tariffa: alla quale ho posto giu nel fondo una lettera N, accioche dall'altre sia conosciuta. I numeri che si ritrouano nella nona casella, dinotano la quantità de' soldati, che si ritrouano nella battaglia quadra della detta casella di mezo. Nell'undecima, & ultima poi, doue sono altri numeri, si dice il numero delle picche, ò fanti, che auanzano fuori delle file della battaglia, le quali sono file rotte. Si puo seruire ancora della presente tariffa in quest'altro modo, cioè per li numeri della prima casella, i quali sono per sapere d'ogni numero di fanti, cioè quando saranno a centenara, ò a migliara, quante file saranno in battaglia quadra perfetta d'ogn'intorno: & quanti anco ne auanzeranno fuori di essa battaglia: si che dalla presente tariffa hauete due strade intelligibili l'una differente dall'altra. Ma accioche ella sia piu facile da interdersi, ui ho posto qui di sotto l'ordine delle prime caselle: le quali, come ho detto, sono in tutto undici: & sono queste.
+  cs: |-
+    až do počtu deseti tisíc pikenýrů {picche}. Je třeba upozornit, že slova a čísla, která jsou v této tabulce {tariffa}, nazýváme každé zvlášť políčkem, třebaže nejsou oddělena žádnými čarami. Druhé číslo, které je v šestém políčku, slouží k tomu, abychom u každého počtu v dokonale čtvercovém šiku {battaglia quadra perfetta} věděli, kolik řad {file} pikenýrů čili pěšáků {fanti} v tomto šiku bude. Je také třeba vědět, že v políčku, o němž mluvíme, je obsažen pravý pořádek, potřebnější a snáze srozumitelný než kterýkoli jiný. Začíná totiž od krajní hodnoty takto:[^1] dvěma řadami [na každé straně] kolem šiku, což budou čtyři pikenýři; potom rovněž třemi kolem dokola, což jich bude devět, a tak čtyři [řady] dají šestnáct a pět jich dá dvacet.[^2] A tak toto pořadí čísel narůstá vždy o jednu až do sta řad na všech stranách dokonale čtvercového šiku, který bude mít celkem deset tisíc pěšáků. Upozorňuji vás přitom, že na předchozí straně se stala chyba v tisku: kde se říká, že se nestavějí bataillony {battaglioni} o větším počtu než tisíc pikenýrů v jediném tělese, má být deset tisíc pikenýrů v jediném tělese. Abych se však vrátil k výkladu zmíněného políčka: říkám, že je to hlavní políčko celého uspořádání této tabulky. Dole pod ně jsem dal písmeno N, aby se poznalo od ostatních. Čísla v devátém políčku označují množství vojáků {soldati}, kteří jsou ve čtvercovém šiku podle onoho prostředního políčka. V jedenáctém a posledním políčku, kde jsou další čísla, se pak udává počet pikenýrů čili pěšáků, kteří zbývají mimo řady šiku; to jsou neúplné řady {file rotte}. Této tabulky se dá použít ještě jiným způsobem, totiž podle čísel v prvním políčku. Ta slouží k tomu, aby se o každém počtu pěšáků, jdou-li do set nebo do tisíců, vědělo, kolik řad dají v šiku dokonale čtvercovém ze všech stran a kolik jich také zbude mimo tento šik. Z této tabulky tak máte dvě srozumitelné cesty, jednu odlišnou od druhé. Aby se jí však dalo snáze porozumět, uvedl jsem vám zde níže pořadí prvních políček. Je jich, jak jsem řekl, celkem jedenáct a jsou to tato:
+- typ: tabulka
+  de:
+  - ['4', 'in', 'Batt.', 'a', 'File', '2', 'sono', 'Picche', '4', 'auanza', '0']
+  cs:
+  - ['4', 'v', 'šiku', 'o', 'řadách', '2', 'je', 'pikenýrů', '4', 'zbývá', '0']
+- typ: odstavec
+  de: |-
+    Le quali, come chiaramente si uede, sono tutte con un poco di spatio separate.
+  cs: |-
+    Jak je jasně vidět, jsou všechna od sebe oddělena malou mezerou.[^3]
+poznamky:
+- n: 1
+  text: |-
+    V tisku „comincia in questo modo estremo“, stejně i ve druhém vydání (1583). Vazba je nejasná; překlad předpokládá, že autor míní nejmenší hodnotu tabulky.
+- n: 2
+  text: |-
+    Chyba předlohy, kterou má i druhé vydání (1583): pět řad po pěti dá dvacet pět mužů, jak správně uvádí tabulka na [[058r|listu 58 r]].
+- n: 3
+  text: |-
+    Příklad ukazuje první řádek tabulky: 4 muži dají šik o dvou řadách po dvou mužích, jsou v něm 4 pikenýři a nezbývá nikdo. První políčko je tedy celkový počet mužů, šesté počet řad, deváté počet mužů v šiku a jedenácté zbytek.

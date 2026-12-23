@@ -1,0 +1,25 @@
+id: 022v
+list: '22'
+strana: verso
+sken: 59
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: BATTAGLIA QVADRA DI FANTI Cento e cinquanta. Capitolo XLII.
+  cs: 'Čtvercový šik {BATTAGLIA QVADRA} o 150 pěšácích {FANTI}. 42. kapitola'
+- typ: obrazek
+  soubor: obrazec-022v.jpg
+  popis: >-
+    Obrazec šiku o 150 pěšácích: tři manipuly vedle sebe, každý o třech mužích na šířku a sedmnácti řadách, dohromady 9 × 17 míst a 150 kroužků.
+    V prostředním manipulu je místo deváté řady písmeno B (prapor). Nápisy: nahoře a dole FIANCO – bok, po obou delších stranách FRONTE – čelo.
+- typ: odstavec
+  de: |-
+    Questa battaglia quadra, uorrà spacio di terreno nella sua circonferenza piedi quattrocento in circa, cioè passa ottantadue.
+  cs: |-
+    Tento čtvercový šik bude na svém obvodu potřebovat prostor asi čtyř set stop {piedi}, to jest osmdesáti dvou kroků {passa}.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Errata na konci knihy opravují 400 stop na 410, což je právě 82 kroků; druhé vydání (1583) chybu ponechalo. Při rozestupech z [[019v|listu 19 v]] (deset stop na řadu, tři stopy na muže v řadě) vychází 2 × (17 × 10 + 9 × 3) = 394 stop. Sedmnáct řad se tu počítá tak, jak přišly z pochodového šiku, i když je jejich strana v obrazci označena jako čelo. Kdyby v tomto čele stálo sedmnáct mužů rameno vedle ramene, jak to pro čelo předpokládá list 19 v, vyšlo by jen 2 × (17 × 3 + 9 × 10) = 282 stop.

@@ -1,0 +1,69 @@
+id: 007v
+list: '7'
+strana: verso
+sken: 29
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI MILLE E SETTECENTO F. Capitolo 17. TARIFFA.'
+  cs: 'Pochodový šik {ORDINANZA} o 1700 pěšácích. 17. kapitola. Tabulka {TARIFFA}'
+- typ: tabulka
+  de:
+  - ['1700', '—', 'auanz.']
+  - ['a 3', '566', '2']
+  - ['a 4', '425', '']
+  - ['a 5', '340', '']
+  - ['a 6', '283', '2']
+  - ['a 7', '242', '6']
+  - ['a 8', '212', '4']
+  - ['a 9', '188', '8']
+  - ['a 10', '170', '']
+  - ['a 11', '154', '6']
+  - ['a 12', '141', '8']
+  cs:
+  - ['1700 [mužů]', '[v řadě dá řad][^1]', 'zbývá [mužů]']
+  - ['po 3', '566', '2']
+  - ['po 4', '425', '']
+  - ['po 5', '340', '']
+  - ['po 6', '283', '2']
+  - ['po 7', '242', '6']
+  - ['po 8', '212', '4']
+  - ['po 9', '188', '8']
+  - ['po 10', '170', '']
+  - ['po 11', '154', '6']
+  - ['po 12', '141', '8']
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI MILLE E OTTOCENTO F. Capitolo 18. TARIFFA.'
+  cs: 'Pochodový šik o 1800 pěšácích. 18. kapitola. Tabulka'
+- typ: tabulka
+  de:
+  - ['1800', '—', 'auanz.']
+  - ['a 3', '600', '']
+  - ['a 4', '450', '']
+  - ['a 5', '360', '']
+  - ['a 6', '300', '']
+  - ['a 7', '257', '1']
+  - ['a 8', '225', '']
+  - ['a 9', '200', '']
+  - ['a 10', '180', '']
+  - ['a 11', '163', '7']
+  - ['a 12', '150', '']
+  cs:
+  - ['1800 [mužů]', '[v řadě dá řad]', 'zbývá [mužů]']
+  - ['po 3', '600', '']
+  - ['po 4', '450', '']
+  - ['po 5', '360', '']
+  - ['po 6', '300', '']
+  - ['po 7', '257', '1']
+  - ['po 8', '225', '']
+  - ['po 9', '200', '']
+  - ['po 10', '180', '']
+  - ['po 11', '163', '7']
+  - ['po 12', '150', '']
+poznamky:
+- n: 1
+  text: |-
+    V tabulkách na této straně jsou místo slov „per fila, saranno file“ jen čárky; záhlaví je doplněno podle ostatních tabulek a druhého vydání (1583).

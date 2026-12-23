@@ -1,0 +1,36 @@
+id: 062v
+list: '62'
+strana: verso
+sken: 135
+sken_jinde:
+  obrazek: https://iiif.archive.org/iiif/gpl_1738065%24144/full/{sirka},/0/default.jpg
+  strana: https://archive.org/details/gpl_1738065/page/n143/mode/1up
+  popis: druhé vydání Benátky 1583, sken 143
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 'DE GLI ARCHIBVSI CON I SVOI FORNIMENTI Cap. LXXI.'
+  cs: 'O arkebuzách {ARCHIBVSI} a jejich příslušenství. 71. kapitola[^1]'
+- typ: odstavec
+  de: |-
+    Fannosi archibusi d'ogni sorte in assaissime parti del mondo, & massime nella Alemagna, & nella Boemia pare che habbiano buonissima fama ogni sorte di canne d'archibusi e grandi, e piccoli, da ruota, & fuoco, & anco buone canne si fanno in Norimbergo. In Spagna ancora se ne fanno d'eccellentissime per scaramuccia. Ma lasciando da parte il dire di questi luoghi forastieri, & lontani; diremo di questi dell'Italia, doue a un bisogno all'improuiso l'huomo se ne potesse subitamente fornire di simil sorte d'armi in gran numero & quantità, per monicione, & fornire alcuna fortezza, ouero esserciti da condurre alla campagna. Nel territorio Bresciano è un luogo detto Gardon, nella Val Trompia: nel qual luogo si fanno assaissimi archibusi buoni, & perfetti d'ogni sorte grandi e piccioli, & da vccellare longhi, & d'ogni altra sorte, che si usi a questi tempi, & se ne fanno anco di dozzinali nel medesimo luogo. Oltre di questo territorio, se ne fanno ancora nelle confine del Friuli in un luogo chiamato la Pontiba, doue sono ualentissimi maestri, che fanno lauori di simil sorte in tutta perfettione eccellentissimi: & si fanno anco in detto luogo archibusoni da caualletto, ouero da posta, come noi uogliamo dire, & canne da vccellare buonissime & da fuoco, & da ruota, & archibusetti da ruota buoni & perfetti.
+  cs: |-
+    Arkebuzy všeho druhu se vyrábějí ve velmi mnoha částech světa, a zejména v Německu a v Čechách mají, jak se zdá, velmi dobrou pověst všechny druhy hlavní {canne} k arkebuzám, velkým i malým, kolečkovým {ruota} i doutnákovým.[^2] Dobré hlavně se vyrábějí i v Norimberku. Také ve Španělsku se dělají znamenité [hlavně], vhodné pro šarvátky {scaramuccia}. Nechme však stranou řeč o těchto cizích a vzdálených místech a řekněme o těch v Itálii, kde by se člověk v náhlé potřebě mohl takovými zbraněmi rychle zásobit ve velkém počtu a množství do zásoby a vybavit jimi některou pevnost {fortezza} nebo vojska {esserciti}, která se mají vést do pole. Na brescijském území je místo zvané Gardone ve Val Trompia.[^3] Vyrábí se tam veliké množství dobrých a dokonalých arkebuz všeho druhu, velkých i malých, dlouhých na lov ptáků i všech jiných, kterých se dnes užívá, a dělají se tam také obyčejné tuctové. Kromě tohoto území se vyrábějí ještě na pomezí Furlanska v místě zvaném Pontebba,[^4] kde jsou velmi schopní mistři, kteří takové práce zhotovují znamenitě a ve vší dokonalosti. Vyrábějí se tam také velké arkebuzy {archibusoni} na kozlík čili, jak říkáme my, poziční,[^5] výborné hlavně na lov ptáků, doutnákové i kolečkové, a dobré a dokonalé krátké arkebuzy {archibusetti} s kolečkovým zámkem.
+poznamky:
+- n: 1
+  text: |-
+    Strana na snímcích římského exempláře prvního vydání chybí; text je podle druhého vydání z roku 1583. Navazuje: kustoda strany 62 r je „De“ a kustoda této strany v druhém vydání „Delle“, tedy začátek nadpisu na [[063r|listu 63 r]].
+- n: 2
+  text: |-
+    „da ruota, & fuoco“ – arkebuzy s kolečkovým zámkem a arkebuzy odpalované hořícím doutnákem. Podle čárky v tisku by se dobrá pověst hlavní mohla týkat jen Čech; čárka před „&“ však v této knize běžně stojí i uvnitř výčtu.
+- n: 3
+  text: |-
+    „Gardon“ – Gardone Val Trompia severně od Brescie, dodnes středisko výroby palných zbraní.
+- n: 4
+  text: |-
+    „la Pontiba“ – Pontebba, tehdy na hranici benátského Furlanska a rakouských Korutan.
+- n: 5
+  text: |-
+    „Archibusoni da caualletto, ouero da posta“ – těžké ruční palné zbraně, z nichž se střílelo z podpěry na pevném stanovišti; patrně odpovídají zhruba hákovnicím.

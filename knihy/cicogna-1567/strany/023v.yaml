@@ -1,0 +1,25 @@
+id: 023v
+list: '23'
+strana: verso
+sken: 61
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: BATTAGLIA QVADRA DI FANTI Dugento. Capitolo XLIII.
+  cs: 'Čtvercový šik {BATTAGLIA QVADRA} o 200 pěšácích {FANTI}. 43. kapitola'
+- typ: obrazek
+  soubor: obrazec-023v.jpg
+  popis: >-
+    Obrazec šiku o 200 pěšácích: tři manipuly vedle sebe, každý o čtyřech mužích na šířku a sedmnácti řadách, dohromady 12 × 17 míst a 200 kroužků.
+    V prostředním manipulu je místo deváté řady písmeno B (prapor). Nápisy: nahoře a dole FIANCO – bok, po obou delších stranách FRONTE – čelo.
+- typ: odstavec
+  de: |-
+    Questa Battaglia Quadra uorrà spacio di terreno nella sua circonferenza, circa piedi quattro cento e uenti, cioè, Passa ottanta quattro.
+  cs: |-
+    Tento čtvercový šik bude na svém obvodu potřebovat prostor asi čtyř set dvaceti stop {piedi}, to jest osmdesáti čtyř kroků {Passa}.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Údaj je zaokrouhlený: počítá-li se jako na [[022v|listu 22 v]] deset stop na řadu a tři na muže, vychází 2 × (17 × 10 + 12 × 3) = 412 stop.

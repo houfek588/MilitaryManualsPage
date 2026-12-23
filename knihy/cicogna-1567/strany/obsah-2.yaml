@@ -1,0 +1,95 @@
+id: obsah-2
+list: 'obsah [2]'
+strana: recto
+sken: 14
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - ['Battaglia a Rampino di fanti nouecento e cinquanta', '45']
+  - ['Battaglia a Labirinto di fanti mille', '46']
+  - ['Battaglia a Diamante di fanti mille e cento', '48']
+  - ['Battaglia a S, di fanti mille e dugento', '49']
+  - ['Battaglia a Scala di fanti mille e trecento', '51']
+  - ['Battaglia a Stella di fanti mille e quattrocento', '52']
+  - ['Battaglia a Croce di fanti mille e cinquecento', '54']
+  - ['Battaglie d''ogni numero di fanteria come si compongano insieme', '16']
+  - ['Bissa semplice in ordinanza', '11']
+  - ['Bissa doppia in ordinanza', '12']
+  cs:
+  - ['Šik {Battaglia} hák {Rampino} o 950 pěšácích {fanti}', '[[045r|45]]']
+  - ['Šik labyrint {Labirinto} o 1000 pěšácích', '[[046v|46]]']
+  - ['Šik démant {Diamante} o 1100 pěšácích', '[[048r|48]]']
+  - ['Šik S o 1200 pěšácích', '[[049v|49]]']
+  - ['Šik žebřík {Scala} o 1300 pěšácích', '[[051r|51]]']
+  - ['Šik hvězda {Stella} o 1400 pěšácích', '[[052v|52]]']
+  - ['Křížový šik {Croce} o 1500 pěšácích', '[[054v|54]]']
+  - ['Šiky z jakéhokoli počtu pěchoty, jak se skládají', '[[016v|16]]']
+  - ['Jednoduchý had {Bissa semplice} v pochodovém šiku {ordinanza}', '[[011v|11]]']
+  - ['Dvojitý had v pochodovém šiku', '[[012r|12]]']
+- typ: tabulka
+  de:
+  - ['C', '']
+  - ['Caraguolo in ordinanza', '12']
+  - ['Capitano, come si dee gouernare, essendo assaltata da i nemici all''improuiso la sua battaglia', '15']
+  - ['Casse da tamburri, doue si lauorano', '63']
+  cs:
+  - ['C', '']
+  - ['Šnek {Caraguolo} v pochodovém šiku', '[[012v|12]]']
+  - ['Kapitán {Capitano}, jak si má vést, když nepřátelé nenadále napadnou jeho šik', '[[015v|15]]']
+  - ['Bubny {tamburri}, kde se vyrábějí', '[[063v|63]]']
+- typ: tabulka
+  de:
+  - ['D', '']
+  - ['Dichiaratione di tutte le Tariffe delle ordinanze', '2']
+  cs:
+  - ['D', '']
+  - ['Výklad ke všem tabulkám {Tariffe} pochodových šiků', '[[002v|2]]']
+- typ: tabulka
+  de:
+  - ['F', '']
+  - ['Fornimenti da caualli in qual parte si trouino migliori', '61']
+  cs:
+  - ['F', '']
+  - ['Výstroj pro koně, kde se najde nejlepší', '[[061r|61]]']
+- typ: tabulka
+  de:
+  - ['L', '']
+  - ['Lame da spade, pugnali, stocchi, & da inastare', '62']
+  cs:
+  - ['L', '']
+  - ['Čepele mečů, dýk {pugnali}, estoků {stocchi} a žerďových zbraní', '[[062r|62]]']
+- typ: tabulka
+  de:
+  - ['M', '']
+  - ['Modelli d''alquante bellissime battaglie', '20']
+  cs:
+  - ['M', '']
+  - ['Vzory několika překrásných šiků', '[[020v|20]]']
+- typ: tabulka
+  de:
+  - ['P', '']
+  - ['Picca, come si deue portare nell''ordinanza', '14']
+  - ['Picche, come si leuano, & abbassano nel serrare, & aprir delle battaglie', '15']
+  - ['Picche, di che misura deono essere', '14']
+  cs:
+  - ['P', '']
+  - ['Píka {Picca}, jak se má nosit v pochodovém šiku', '[[014v|14]]']
+  - ['Píky, jak se zdvihají a sklánějí při svírání a otvírání šiků', '[[015v|15]]']
+  - ['Píky, jakou mají mít míru', '[[015r|14]][^1]']
+- typ: tabulka
+  de:
+  - ['R', '']
+  - ['Regola per mettere all''ordine ogni numero d''ordinanza', '13']
+  - ['Regola, che nelle distanze da huomo a huomo; & da una fila all''altra, nelle battaglie si deue osseruare', '19']
+  - ['Regola della Tariffa delle battaglie quadre per ogni faccia', '56']
+  cs:
+  - ['R', '']
+  - ['Pravidlo, jak uspořádat pochodový šik jakéhokoli počtu', '[[013r|13]]']
+  - ['Pravidlo, které se má v šicích zachovávat u rozestupů mezi muži a mezi řadami {fila}', '[[019r|19]]']
+  - ['Pravidlo k tabulce čtvercových šiků {battaglie quadre} [stejných] na každé straně {faccia}', '[[056v|56]]']
+poznamky:
+- n: 1
+  text: |-
+    Kapitola o míře píky začíná až na [[015r|listu 15 r]]. Druhé vydání (1583) chybu opakuje.

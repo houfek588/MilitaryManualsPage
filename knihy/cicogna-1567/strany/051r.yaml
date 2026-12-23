@@ -1,0 +1,27 @@
+id: 051r
+list: '51'
+strana: recto
+sken: 113
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    BATTAGLIA A SCALA, DI FANTI mille e trecento. Cap. LXIII.
+  cs: |-
+    Šik {BATTAGLIA} žebřík {SCALA} o 1300 pěšácích {FANTI}. 63. kapitola
+- typ: obrazek
+  soubor: obrazec-051r.jpg
+  popis: >-
+    Šik ve tvaru žebříku, muži jsou znázorněni kroužky. Po stranách stojí dvě dlouhé postranice, každá o 44 řadách po devíti mužích, a na obou koncích každé z nich je jeden samostatný muž. Mezi postranicemi jsou čtyři příčky, každá o 14 řadách po devíti mužích, postavených napříč k postranicím.
+    Ve třech prostranstvích mezi příčkami jsou figurky: nahoře pištec, dva praporečníci a bubeník, uprostřed čtyři praporečníci, dole bubeník, dva praporečníci a pištec. Nápisy: vlevo a vpravo podél postranic FRONTE – čelo, nahoře a dole FIANCO – bok.
+- typ: odstavec
+  de: |-
+    Vorrà questa battaglia nella sua circonferenza, piedi 1500. di terreno in circa, cioè Passa trecento.
+  cs: |-
+    Tento šik bude na svém obvodu potřebovat prostor asi 1500 stop {piedi}, to jest tří set kroků {Passa}.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Obrazec souhlasí s nadpisem: 2 × 44 × 9 = 792, 4 × 14 × 9 = 504 a čtyři jednotlivci na koncích, dohromady 1300 mužů.

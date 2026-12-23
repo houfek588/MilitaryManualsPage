@@ -1,0 +1,69 @@
+id: errata
+list: 'errata a tiráž'
+strana: recto
+sken: 142
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Errori occorsi nella stampa.
+  cs: |-
+    Chyby, k nimž došlo v tisku
+- typ: odstavec
+  de: |-
+    Nell'ordinanza a Bissa simplice, nella prima fila manca un'huomo. à car. 11.
+  cs: |-
+    V pochodovém šiku {ordinanza} jednoduchého hada {Bissa} chybí v první řadě {fila} jeden muž. Na listu [[011v|11]].
+- typ: odstavec
+  de: |-
+    Sotto la Battaglia quadra di cento cinquanta; doue dice piedi 400. ha da dire piedi 410. a car. 22.
+  cs: |-
+    Pod čtvercovým šikem {Battaglia quadra} o 150 [pěšácích], kde se píše 400 stop {piedi}, má stát 410 stop. Na listu [[022v|22]].
+- typ: odstavec
+  de: |-
+    Nella figura della battaglia a Galera, mancano 8. huomini; sei de quali uanno tre per ogni lato del Sperone: & gli altri due alla poppe; come si dice nella sua dichiaratione. a car. 30.
+  cs: |-
+    V obrazci šiku {battaglia} galéra {Galera} chybí 8 mužů. Šest z nich patří po třech na každou stranu zobce a další dva na záď, jak se říká ve výkladu. Na listu [[030v|30]].
+- typ: odstavec
+  de: |-
+    Nella dichiaratione della battaglia a Bissa Viola, doue fa mentione del Dottor Viola, dice, dottor dell'una & l'altra legge: uuol dire, Dottor di medicina. a car. 30.
+  cs: |-
+    Ve výkladu šiku Violův had {Bissa Viola}, kde se zmiňuje doktor Viola, se píše „doktor obojího práva“; má stát „doktor medicíny“. Na listu [[034v|30]].[^1]
+- typ: odstavec
+  de: |-
+    A car. 22. Nella descrittione della battaglia di fanti 100. doue dice manipoli di file due, uuol dire, di file undici. Benche in tutte non è occorso l'errore. & è in quattro ò cinque luochi nel fine di detta descrittione.
+  cs: |-
+    Na listu [[022r|22]]. V popisu šiku o 100 pěšácích {fanti}, kde se píše o manipulech {manipoli} po dvou řadách, má stát po jedenácti řadách. K chybě ovšem nedošlo ve všech [výtiscích]; je na čtyřech nebo pěti místech na konci zmíněného popisu.[^2]
+- typ: nadpis
+  uroven: 3
+  de: |-
+    REGISTRO.
+  cs: |-
+    Soupis složek
+- typ: odstavec
+  de: |-
+    * A B C D E F G H I K L M N O P Q.
+  cs: |-
+    * A B C D E F G H I K L M N O P Q.
+- typ: odstavec
+  de: |-
+    Tutti sono Quaderni, eccetto *, & Q, che sono Quinterni.
+  cs: |-
+    Všechny jsou kvaterny, kromě * a Q, což jsou kvinterny.[^3]
+- typ: odstavec
+  de: |-
+    IN VENETIA, Appresso Giouanni Bariletto. M D LXVII.
+  cs: |-
+    V Benátkách {VENETIA}, u Giovanniho Bariletta, 1567.
+poznamky:
+- n: 1
+  text: |-
+    Číslo listu je chybné: doktor Viola se připomíná na [[034v|listu 34 v]]. Druhé vydání (1583) chybu i celá errata přetisklo beze změny.
+- n: 2
+  text: |-
+    Římský exemplář, podle něhož je edice pořízena, má na [[022r|listu 22 r]] u manipulů už všude 11 řad; jen v údaji o stranách šiku na konci popisu je opravené číslo na nesprávném místě. Chyba se tedy zřejmě opravovala ještě během tisku.
+- n: 3
+  text: |-
+    Soupis složek sloužil knihaři. Složky A–P mají ve skutečnosti po čtyřech listech a složky * (předsádka) a Q po šesti. Druhé vydání (1583) proto místo „Quinterni“ správně uvádí „Terni“, tedy složky o třech dvojlistech.

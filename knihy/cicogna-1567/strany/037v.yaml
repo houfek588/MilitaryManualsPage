@@ -1,0 +1,36 @@
+id: 037v
+list: '37'
+strana: verso
+sken: 87
+sken_jinde:
+  obrazek: https://iiif.archive.org/iiif/gpl_1738065%2494/full/{sirka},/0/default.jpg
+  strana: https://archive.org/details/gpl_1738065/page/n93/mode/1up
+  popis: druhé vydání Benátky 1583, sken 93
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    BATTAGLIA A QVADRANGVLO DI fanti seicento. Cap. LIIII.
+  cs: |-
+    Šik {BATTAGLIA} čtyřúhelník {QVADRANGVLO} o 600 pěšácích {fanti}.[^1] 54. kapitola[^2]
+- typ: obrazek
+  soubor: obrazec-037v.jpg
+  popis: |-
+    Šik ve tvaru čtyřúhelníku: velký čtverec o dvaceti čtyřech řadách po čtyřiadvaceti mužích. Uprostřed je volné prostranství pro šest krát šest mužů, na němž stojí dva praporečníci s prapory; čtverec tak má 540 mužů. U každého ze čtyř rohů stojí odděleně malý manipul, pět řad po osmi mužích, dohromady 160 mužů. Celý obrazec má 700 mužů. Nápis FRONTE – čelo je na všech čtyřech stranách. Mezi horními manipuly je vysázeno číslo kapitoly, mezi dolními údaj o potřebném místě.
+- typ: odstavec
+  de: |-
+    Vorrà 1400 piedi di terreno, cioè Passa dugento.
+  cs: |-
+    Bude potřebovat prostor 1400 stop {piedi}, to jest dvou set kroků {Passa}.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Chybný je nadpis, správně má být 700. Tolik mužů udává výklad na [[038r|listu 38 r]] i [[obsah-1|obsah]] prvního vydání a tolik je i kroužků v obrazci: čtverec 540 a čtyři křídla po 40. Zda měl chybu už nadpis z roku 1567, nelze ověřit.
+- n: 2
+  text: |-
+    Strana na snímcích římského exempláře prvního vydání chybí; text je podle druhého vydání z roku 1583.
+- n: 3
+  text: |-
+    Údaje se neshodují: autor počítá krok po pěti stopách, takže 1400 stop je 280 kroků, kdežto 200 kroků je 1000 stop. Které číslo je chybné, z textu nevyplývá.

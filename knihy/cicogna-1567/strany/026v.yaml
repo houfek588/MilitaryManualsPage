@@ -1,0 +1,26 @@
+id: 026v
+list: '26'
+strana: verso
+sken: 67
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    BATTAGLIA QVADRA DI FANTI Trecento e cinquanta. Capitolo XLVI.
+  cs: |-
+    Čtvercový šik {BATTAGLIA QVADRA} o 350 pěšácích {FANTI}. 46. kapitola
+- typ: obrazek
+  soubor: obrazec-026v.jpg
+  popis: |-
+    Čtvercový šik o 350 pěšácích, složený ze tří manipulů po šesti mužích (kroužky), které stojí vedle sebe. Oba krajní manipuly mají 20 řad po šesti mužích, prostřední 18 řad, devět nad prapory a devět pod nimi. Uprostřed prostředního manipulu stojí místo dvou řad písmena B B – dva prapory. Celkem je v obrazci 348 kroužků a dva prapory. Nápisy: vlevo a vpravo FRONTE – čelo (strany o 20 mužích), nahoře a dole FIANCO – bok (strany o 18 mužích).
+- typ: odstavec
+  de: |-
+    Questa Battaglia Quadra uorrà spacio di terreno nella sua circonferenza, circa piedi cinquecento: cioè, Passa cento.
+  cs: |-
+    Tento čtvercový šik bude na svém obvodu potřebovat prostor asi pěti set stop {piedi}, to jest sta kroků {Passa}.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Údaj je zaokrouhlený: při třech stopách na muže a deseti na řadu ([[019v|list 19 v]]) vychází 2 × (18 × 3 + 20 × 10) = 508 stop.

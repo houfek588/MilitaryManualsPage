@@ -1,0 +1,69 @@
+id: 009v
+list: '9'
+strana: verso
+sken: 33
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI SETTE MILA F. Capitolo 25. TARIFFA.'
+  cs: 'Pochodový šik {ORDINANZA} o 7000 pěšácích. 25. kapitola. Tabulka {TARIFFA}'
+- typ: tabulka
+  de:
+  - ['7000', 'per fila, saranno file', 'auanz.']
+  - ['a 3', '2333', '1']
+  - ['a 4', '1750', '']
+  - ['a 5', '1400', '']
+  - ['a 6', '1166', '4']
+  - ['a 7', '1000', '']
+  - ['a 8', '875', '']
+  - ['a 9', '777', '7']
+  - ['a 10', '700', '']
+  - ['a 11', '636', '4']
+  - ['a 12', '583', '4']
+  cs:
+  - ['7000 [mužů]', 'v řadě {fila} dá řad {file}', 'zbývá [mužů]']
+  - ['po 3', '2333', '1']
+  - ['po 4', '1750', '']
+  - ['po 5', '1400', '']
+  - ['po 6', '1166', '4']
+  - ['po 7', '1000', '']
+  - ['po 8', '875', '']
+  - ['po 9', '777', '7']
+  - ['po 10', '700', '']
+  - ['po 11', '636', '4']
+  - ['po 12', '583', '4']
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI OTTO MILA F. Capitolo 26. TARIFFA.'
+  cs: 'Pochodový šik o 8000 pěšácích. 26. kapitola. Tabulka'
+- typ: tabulka
+  de:
+  - ['8000', 'per fila, saranno file', 'auanz.']
+  - ['a 3', '2666', '2']
+  - ['a 4', '2000', '']
+  - ['a 5', '1600', '']
+  - ['a 6', '1333', '2']
+  - ['a 7', '1142', '6']
+  - ['a 8', '1000', '']
+  - ['a 9', '888', '8']
+  - ['a 0', '800', '']
+  - ['a 11', '727', '3']
+  - ['a 12', '666', '8']
+  cs:
+  - ['8000 [mužů]', 'v řadě dá řad', 'zbývá [mužů]']
+  - ['po 3', '2666', '2']
+  - ['po 4', '2000', '']
+  - ['po 5', '1600', '']
+  - ['po 6', '1333', '2']
+  - ['po 7', '1142', '6']
+  - ['po 8', '1000', '']
+  - ['po 9', '888', '8']
+  - ['po 0[^1]', '800', '']
+  - ['po 11', '727', '3']
+  - ['po 12', '666', '8']
+poznamky:
+- n: 1
+  text: |-
+    V tisku „a 0“, správně „a 10“ (po deseti); druhé vydání (1583) chybu opravuje.

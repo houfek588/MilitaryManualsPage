@@ -1,0 +1,66 @@
+id: 008r
+list: '8'
+strana: recto
+sken: 30
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI MILLE E NOVECENTO F. Capitolo 19. TARIFFA.'
+  cs: 'Pochodový šik {ORDINANZA} o 1900 pěšácích. 19. kapitola. Tabulka {TARIFFA}'
+- typ: tabulka
+  de:
+  - ['1900', 'per fila, saranno file', 'auanz.']
+  - ['a 3', '633', '1']
+  - ['a 4', '475', '']
+  - ['a 5', '380', '']
+  - ['a 6', '316', '4']
+  - ['a 7', '271', '3']
+  - ['a 8', '237', '4']
+  - ['a 9', '211', '1']
+  - ['a 10', '190', '']
+  - ['a 11', '172', '8']
+  - ['a 12', '158', '4']
+  cs:
+  - ['1900 [mužů]', 'v řadě {fila} dá řad {file}', 'zbývá [mužů]']
+  - ['po 3', '633', '1']
+  - ['po 4', '475', '']
+  - ['po 5', '380', '']
+  - ['po 6', '316', '4']
+  - ['po 7', '271', '3']
+  - ['po 8', '237', '4']
+  - ['po 9', '211', '1']
+  - ['po 10', '190', '']
+  - ['po 11', '172', '8']
+  - ['po 12', '158', '4']
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI DVE MILA F. Capitolo 20. TARIFFA.'
+  cs: 'Pochodový šik o 2000 pěšácích. 20. kapitola. Tabulka'
+- typ: tabulka
+  de:
+  - ['2000', 'per fila, saranno file', 'auanz.']
+  - ['a 3', '666', '2']
+  - ['a 4', '500', '']
+  - ['a 5', '400', '']
+  - ['a 6', '333', '2']
+  - ['a 7', '285', '5']
+  - ['a 8', '250', '']
+  - ['a 9', '222', '2']
+  - ['a 10', '200', '']
+  - ['a 11', '181', '9']
+  - ['a 12', '166', '8']
+  cs:
+  - ['2000 [mužů]', 'v řadě dá řad', 'zbývá [mužů]']
+  - ['po 3', '666', '2']
+  - ['po 4', '500', '']
+  - ['po 5', '400', '']
+  - ['po 6', '333', '2']
+  - ['po 7', '285', '5']
+  - ['po 8', '250', '']
+  - ['po 9', '222', '2']
+  - ['po 10', '200', '']
+  - ['po 11', '181', '9']
+  - ['po 12', '166', '8']
+poznamky: []

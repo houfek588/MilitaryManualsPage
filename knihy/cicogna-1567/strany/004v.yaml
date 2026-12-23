@@ -1,0 +1,66 @@
+id: 004v
+list: '4'
+strana: verso
+sken: 23
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI CINQVECENTO F. Capitolo quinto. TARIFFA.'
+  cs: 'Pochodový šik {ORDINANZA} o 500 pěšácích. 5. kapitola. Tabulka {TARIFFA}'
+- typ: tabulka
+  de:
+  - ['500', 'per fila, saranno file', 'auanz.']
+  - ['a 3', '166', '2']
+  - ['a 4', '125', '']
+  - ['a 5', '100', '']
+  - ['a 6', '83', '2']
+  - ['a 7', '71', '3']
+  - ['a 8', '62', '4']
+  - ['a 9', '55', '5']
+  - ['a 10', '50', '']
+  - ['a 11', '45', '5']
+  - ['a 12', '41', '8']
+  cs:
+  - ['500 [mužů]', 'v řadě {fila} dá řad {file}', 'zbývá [mužů]']
+  - ['po 3', '166', '2']
+  - ['po 4', '125', '']
+  - ['po 5', '100', '']
+  - ['po 6', '83', '2']
+  - ['po 7', '71', '3']
+  - ['po 8', '62', '4']
+  - ['po 9', '55', '5']
+  - ['po 10', '50', '']
+  - ['po 11', '45', '5']
+  - ['po 12', '41', '8']
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI SEICENTO FANTI. Capitolo sesto. TARIFFA.'
+  cs: 'Pochodový šik o 600 pěšácích {FANTI}. 6. kapitola. Tabulka'
+- typ: tabulka
+  de:
+  - ['600', 'per fila, saranno file', 'auanz.']
+  - ['a 3', '200', '']
+  - ['a 4', '150', '']
+  - ['a 5', '120', '']
+  - ['a 6', '100', '']
+  - ['a 7', '85', '5']
+  - ['a 8', '75', '']
+  - ['a 9', '66', '6']
+  - ['a 10', '60', '']
+  - ['a 11', '54', '6']
+  - ['a 12', '50', '']
+  cs:
+  - ['600 [mužů]', 'v řadě dá řad', 'zbývá [mužů]']
+  - ['po 3', '200', '']
+  - ['po 4', '150', '']
+  - ['po 5', '120', '']
+  - ['po 6', '100', '']
+  - ['po 7', '85', '5']
+  - ['po 8', '75', '']
+  - ['po 9', '66', '6']
+  - ['po 10', '60', '']
+  - ['po 11', '54', '6']
+  - ['po 12', '50', '']
+poznamky: []

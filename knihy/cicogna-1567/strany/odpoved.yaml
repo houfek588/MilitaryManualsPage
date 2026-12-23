@@ -1,0 +1,32 @@
+id: odpoved
+list: 'odpověď autora'
+strana: recto
+sken: 12
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    AL MAGNIFICO, ET VALOROSO CAPITANO, IL S. GIOVANNI SPINELLI.
+  cs: |-
+    Vznešenému a statečnému kapitánu {CAPITANO}, panu Giovannimu Spinellimu
+- typ: odstavec
+  de: |-
+    Hebbi per una uostra di X V. Luglio; una stretta essortatione di mandar fuori la prima parte del libro, la materia del quale nell'animo mio conceputa, io desideraua distinguere in tre parti: & riduttolo poi à perfettione, inuiarlo con ogni riuerenza allo Illustrissimo, & Eccellentissimo Signor Duca di Parma; mio uero, & honorato Signore. Il qual uostro amoreuole conforto ha quello in me potuto, che niuna mia deliberatione hauerebbe hauuto ualor d'operare; percioche egli è uerissimo, che si come io stimai sempre quest'opera di picciola stima, cosi per tale tenendola, sono stato lontano in ogni tempo da pensiero di publicarla. Ma il desiderio di compiacerui, & d'ubbidire a' uostri consigli, come ad amico maggiore, & da me sommamente stimato, al quale io bramo di sodisfare à tutta mia possa, ha tirato à uiua forza l'animo mio à terminare di far quello, à che io son confortato da uoi: cioè di mandar fuori la prima parte, separatamente dall'altre, che già concepute nella mia mente, io ho à gran pena solamente abbozzate, e propostomi di publicarle, ridotte ch'elle siano à perfettione: Auuertendoui però, che à qual si uoglia di queste due cose, che me ne debba seguire, cioè ò biasimo, od honore, uoi tanto, com'io participerete. Et con questo fine, molto raccommandandomi in uostra gratia, & pregandoui à commandarmi, à V. S. bascio la mano.
+  cs: |-
+    Ve Vašem listu z 15. července jsem dostal naléhavou pobídku, abych vydal první část knihy. Její látku, kterou jsem v mysli pojal, jsem si přál rozdělit na tři části,[^1] a až by byla dovedena k dokonalosti, poslat ji se vší úctou nejjasnějšímu a nejvznešenějšímu panu vévodovi parmskému, svému pravému a ctěnému pánu. Toto Vaše laskavé povzbuzení ve mně zmohlo to, co by nedokázalo žádné mé vlastní rozhodnutí. Je totiž svatá pravda, že jsem toto dílo vždy pokládal za málo cenné, a protože jsem je za takové měl, byl jsem v každé době vzdálen myšlence je uveřejnit. Avšak touha vyhovět Vám a poslechnout Vaše rady jako rady staršího přítele, kterého si nejvýše vážím a kterého si přeji uspokojit ze všech svých sil, přiměla mocí mou mysl k rozhodnutí udělat to, k čemu mě povzbuzujete: totiž vydat první část odděleně od ostatních. Ty jsem v mysli už pojal, ale zatím je stěží jen načrtl a umínil jsem si uveřejnit je, až budou dovedeny k dokonalosti. Upozorňuji Vás však, že ať mi z toho vzejde kterákoli z těchto dvou věcí, tedy hana nebo čest {honore}, budete na ní mít stejný podíl jako já. A tím končím, vřele se poroučím do Vaší přízně, prosím Vás, abyste mi rozkazoval, a Vašemu Panství líbám ruku.
+- typ: odstavec
+  de: |-
+    Data in Venetia alli X X. Luglio. M D LXVI.
+  cs: |-
+    Dáno v Benátkách {Venetia} 20. července 1566.
+- typ: odstavec
+  de: |-
+    Di V. S. Minor fratello Giouan Mattheo Cigogna.
+  cs: |-
+    Vašeho Panství mladší bratr Giovan Matteo Cicogna
+poznamky:
+- n: 1
+  text: |-
+    Tištěná kniha je jen první z ohlášených tří částí; další dvě patrně nevyšly.

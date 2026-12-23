@@ -1,0 +1,218 @@
+# Knižní specifika a přepisy glosáře pro cicogna-1567 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/it.yaml. Knižní hesla mají při kolizi tvarů přednost.
+
+hesla:
+# --- Cicognovo rozlišení: ordinanza (v pochodu) × battaglia (k boji)
+- id: pochodovy-sik
+  tvary: [ordinanza, ordinanze, ordinanza semplice]
+  pozn: Ordinanza – mužstvo seřazené k pochodu v dlouhém proudu po třech až dvanácti mužích v řadě; teprve z něj se skládá šik k boji (battaglia). Kniha tyto dva pojmy důsledně rozlišuje.
+- id: sik
+  tvary: [battaglia, battaglie]
+  pozn: Battaglia – sevřená bojová sestava pikenýrů, složená z manipulů pochodového šiku (ordinanza).
+- id: ctvercovy-sik
+  cs: čtvercový šik
+  kategorie: jednotky
+  tvary: [battaglia quadra, battaglie quadre, battaglia quadra perfetta, battaglie quadre perfette, Battaglia Quadra]
+  hledat: ['\bčtvercov\w* šik\w*']
+  pozn: Battaglia quadra – šik o pravoúhlých stranách; „perfetta“ (dokonalý) je jen ten, který má na všech stranách stejně mužů. Cicogna tak nazývá i obdélník.
+- id: ctverec-plochy
+  tvary: [battaglia quadra del terreno, battaglia quadra di terreno, quadra di terreno, quadre di terreno, quadra del terreno]
+- id: tabulka-siku
+  cs: tabulka
+  kategorie: mereni
+  tvary: [tariffa, tariffe]
+  hledat: []
+  pozn: Tariffa – počítací tabulka; udává, kolik řad dá daný počet pěšáků při zvoleném počtu mužů v řadě a kolik jich zbude, nebo jak velký čtvercový šik se z nich složí.
+- id: celo
+  tvary: [testa, fronte, fronti]
+- id: tyl
+  tvary: [coda, choda]
+- id: bok-siku
+  tvary: [fianco, fianchi]
+- id: bok
+  vynechat: true
+- id: strana-siku
+  tvary: [faccia, faccie, facciata]
+- id: prostranstvi
+  tvary: [piazza, piazze]
+- id: plosina
+  vynechat: true
+
+# --- Šiky pojmenované podle tvaru
+- id: had-sik
+  cs: had (šik)
+  kategorie: jednotky
+  tvary: [bissa, bisse, bissa semplice, bissa doppia]
+  hledat: ['\bhad(|a|u|em|i|y|ů|ům|ech)\b']
+  pozn: Bissa – cvičná figura, při níž se pochodový šik vine v hustých záhybech jako had; jednoduchá nebo dvojitá.
+- id: snek
+  tvary: [caraguolo, caraguoli, caragolo, caragoli]
+  pozn: Caragolo – cvičná figura, při níž se pochodový šik stáčí do spirály a zase rozvíjí.
+- id: galera-sik
+  cs: galéra (šik)
+  kategorie: jednotky
+  tvary: [galera]
+  hledat: ['\bšik\w* galér\w*']
+  pozn: Battaglia a galera – šik v podobě veslové galéry se zobcem, zádí a vesly.
+- id: galera
+  vynechat: true
+- id: mlynek-sik
+  cs: mlýnek (šik)
+  kategorie: jednotky
+  tvary: [molinello, mulinello]
+  hledat: ['\bmlýn(ek|k)\w*']
+  pozn: Battaglia a molinello – šik s rameny vybíhajícími z jádra jako křídla větrníku.
+- id: violuv-had
+  cs: Violův had (šik)
+  kategorie: jednotky
+  tvary: [bissa Viola]
+  hledat: ['\bViol\w* had\w*']
+  pozn: Battaglia a bissa Viola – kruhový šik, který autor pojmenoval podle svého přítele doktora Violy.
+- id: lilie-sik
+  cs: lilie (šik)
+  kategorie: jednotky
+  tvary: [giglio]
+  hledat: ['\bšik\w* lili\w*', '\btvaru lili\w*']
+  pozn: Battaglia a giglio – šik v podobě heraldické lilie, erbovního znamení Farnesů.
+- id: ctyruhelnik-sik
+  cs: čtyřúhelník (šik)
+  kategorie: jednotky
+  tvary: [quadrangulo, quadrangolo]
+  hledat: ['\bčtyřúhelník\w*']
+- id: ctyruhelnik
+  vynechat: true
+- id: trojuhelnik
+  tvary: [triangolo]
+- id: vidlice-sik
+  cs: vidlice (šik)
+  kategorie: jednotky
+  tvary: [forcina]
+  hledat: ['\bvidlic\w*']
+- id: hrabe-sik
+  cs: hrábě (šik)
+  kategorie: jednotky
+  tvary: [restello, rastello]
+  hledat: ['\bhráb(ě|í|ím|ích|ěmi)\b']
+- id: ruze-sik
+  cs: půlměsícová růže (šik)
+  kategorie: jednotky
+  tvary: [rosa lunata]
+  hledat: ['\brůž\w*']
+- id: hak-sik
+  cs: hák (šik)
+  kategorie: jednotky
+  tvary: [rampino, rampini]
+  hledat: ['\bhák(|u|em|y|ů|ům|ách)\b']
+- id: labyrint-sik
+  cs: labyrint (šik)
+  kategorie: jednotky
+  tvary: [laberinto, labirinto]
+  hledat: ['\blabyrint\w*']
+- id: demant-sik
+  cs: démant (šik)
+  kategorie: jednotky
+  tvary: [diamante]
+  hledat: ['\bdémant\w*']
+- id: zebrik-sik
+  cs: žebřík (šik)
+  kategorie: jednotky
+  tvary: [scala]
+  hledat: ['\bžebřík\w*']
+- id: hvezda-sik
+  cs: hvězda (šik)
+  kategorie: jednotky
+  tvary: [stella]
+  hledat: ['\bhvězd\w*']
+- id: krizovy-sik
+  tvary: [croce]
+- id: manipul
+  tvary: [manipolo, manipoli, manipuli]
+- id: salva
+  tvary: [salua, salue]
+
+# --- Doplněno po překladu
+- id: ctverec-muzstva
+  tvary: [quadra perfetta di gente, quadre di gente]
+- id: domobrana
+  tvary: [cernide]
+  pozn: Cernide – venkovská domobrana Benátské republiky; poddaní zapsaní k vojenské službě a pravidelně cvičení.
+- id: kapitan
+  pozn: Capitano – velitel kompanie. V obecném a antickém smyslu (velitel vojska) je v překladu „vojevůdce“ bez odkazu.
+- id: neuplne-rady
+  cs: neúplná řada
+  kategorie: jednotky
+  tvary: [file rotte, fila rotta]
+  hledat: ['\bneúpln\w* řad\w*']
+  pozn: File rotte – muži, kteří po rozdělení do řad zbudou a na celou řadu nestačí; zařazují se zpravidla k praporům.
+- id: pikenyr-bez-zbroje
+  cs: pikenýr bez zbroje
+  kategorie: jednotky
+  tvary: [picche secche, picca secca]
+  hledat: ['\bpikenýr\w* bez zbroje']
+  pozn: Picca secca, doslova „suchá píka“ – pikenýr bez půlzbroje; staví se dovnitř šiku.
+- id: patka-piky
+  cs: patka píky
+  kategorie: zbrane
+  tvary: [calzo, calzi, calcio, calci, calzi delle picche]
+  hledat: ['\bpatk\w* pík\w*', '\bpatk\w* pik\b']
+  pozn: Calzo, calcio – spodní, okovaný konec ratiště píky.
+- id: trychtyrek
+  cs: trychtýřek
+  kategorie: zbrane
+  tvary: [pirietta]
+  hledat: ['\btrychtýř\w*']
+  pozn: Pirietta – malá nálevka, jíž se prach plní do prachovnic arkebuzírů.
+- id: celem-sem
+  cs: Čelem sem!
+  kategorie: sluzba
+  tvary: [uolta faccia quà]
+  hledat: ['\bČelem sem']
+  pozn: Volta faccia qua – povel, po němž se šik na místě otočí čelem k šikovateli, takže se z boku stane čelo.
+- id: roztrousene
+  cs: roztroušeně
+  kategorie: sluzba
+  tvary: [alla sfilata]
+  hledat: ['\broztroušen\w*']
+  pozn: Alla sfilata – pochod volně, bez pořádku; protějšek pochodového šiku.
+- id: velka-arkebuza
+  cs: velká arkebuza
+  kategorie: zbrane
+  tvary: [archibusone, archibusoni]
+  hledat: ['\bvelk\w* arkebuz\w*']
+  pozn: Archibusone – těžká arkebuza, z níž se střílelo s oporou (na kozlíku), blízká hákovnici.
+- id: kratka-arkebuza
+  cs: krátká arkebuza
+  kategorie: zbrane
+  tvary: [archibusetto, archibusetti]
+  hledat: ['\bkrátk\w* arkebuz\w*']
+  pozn: Archibusetto – krátká palná zbraň, zpravidla s kolečkovým zámkem.
+- id: pocty
+  cs: počty
+  kategorie: mereni
+  tvary: [abbaco]
+  hledat: []
+  pozn: Abbaco – praktické počítání, jak se učilo v městských školách.
+- id: strelivo-zasoby
+  cs: střelivo a zásoby
+  kategorie: zold
+  tvary: [monitione, monitioni, monicione]
+  hledat: ['\bstřeliv\w* a zásob\w*']
+  pozn: Monitioni – prach, olovo a ostatní válečné potřeby vojska.
+- id: horici-snura
+  vynechat: true
+- id: doutnak
+  tvary: [corda, corde]
+- id: stroj
+  vynechat: true
+- id: predpoli
+  vynechat: true
+- id: prachovnicka
+  vynechat: true
+- id: prachovnice
+  cs: prachovnice
+  kategorie: zbrane
+  tvary: [fiasca, fiasche, fiasco, fiaschi]
+  hledat: ['\bprachovnic\w*']
+  pozn: Fiasca – nádoba na střelný prach, z níž arkebuzír nabíjel hlaveň.
+- id: prapornik
+  tvary: [banderali]

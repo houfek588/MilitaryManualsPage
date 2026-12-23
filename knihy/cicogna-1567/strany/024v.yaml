@@ -1,0 +1,25 @@
+id: 024v
+list: '24'
+strana: verso
+sken: 63
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: BATTAGLIA QVADRA DEL TERRENO, E non di gente, di fanti dugento e cinquanta. Capitolo XLIIII.
+  cs: 'Šik čtvercový co do plochy, a ne co do mužstva {BATTAGLIA QVADRA DEL TERRENO}, o 250 pěšácích {fanti}. 44. kapitola'
+- typ: obrazek
+  soubor: obrazec-024v.jpg
+  popis: >-
+    Obrazec šiku o 250 pěšácích: tři manipuly vedle sebe, každý o pěti mužích na šířku a sedmnácti řadách, dohromady 15 × 17 míst a 250 kroužků.
+    V prostředním manipulu je místo deváté řady písmeno B (prapor). Nápisy: nahoře a dole FIANCO – bok, po obou delších stranách FRONTE – čelo.
+- typ: odstavec
+  de: |-
+    Questa Battaglia Quadra uorrà spacio di terreno nella sua circonferenza, circa piedi seicento e cinquanta, cioè, Passa cento e trenta.
+  cs: |-
+    Tento čtvercový šik {Battaglia Quadra} bude na svém obvodu potřebovat prostor asi šesti set padesáti stop {piedi}, to jest sto třiceti kroků {Passa}.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Údaj je zaokrouhlený: při deseti stopách na muže v obou směrech vychází 2 × (15 × 10 + 17 × 10) = 640 stop.

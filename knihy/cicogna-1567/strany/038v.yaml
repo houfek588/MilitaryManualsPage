@@ -1,0 +1,24 @@
+id: 038v
+list: '38'
+strana: verso
+sken: 88
+sken_jinde:
+  obrazek: https://iiif.archive.org/iiif/gpl_1738065%2496/full/{sirka},/0/default.jpg
+  strana: https://archive.org/details/gpl_1738065/page/n95/mode/1up
+  popis: druhé vydání Benátky 1583, sken 95
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    principio dell'ordinanza, che saranno file cinque, & quella metterla fuori un poco lontano dalla battaglia, a portione, secondo che nel disegno si mostra ad un cantone di quella: & cosi accommodarli tutti quattro ad uno ad uno giustamente, & che stiano bene: ma inanzi che si pongano queste quattro ale alla battaglia, sarà meglio tornare prima doue si lasciarono quelle tre file, & quei quattro huomini, che erano auanzati dell'ordinanza; che sono tutti soldati uentiotto: & questi si accommoderanno intorno intorno alla piazza delle insegne come io ho anco fatto nel disegno, che sono otto per ogni faccia dentro la detta piazza: che cosi essendo accommodata, starà benissimo.
+  cs: |-
+    začátku pochodového šiku {ordinanza}, což bude pět řad {file}.[^1] Ta se postaví ven, kousek od šiku {battaglia}, v náležitém poměru, jak ukazuje nákres, k jednomu jeho rohu. Tak se jeden po druhém přesně umístí všechny čtyři [díly], aby dobře stály. Než se však tato čtyři křídla {ale} k šiku postaví, bude lépe vrátit se nejprve tam, kde se nechaly ony tři řady a čtyři muži, kteří z pochodového šiku zbyli. Je to dohromady dvacet osm vojáků {soldati}. Ti se rozmístí kolem dokola prostranství {piazza} s prapory {insegne}, jak jsem to udělal i na nákresu: uvnitř tohoto prostranství je jich na každé straně {faccia} osm.[^2] Takto uspořádán bude šik stát výborně.
+poznamky:
+- n: 1
+  text: |-
+    Strana na snímcích římského exempláře prvního vydání chybí; text je podle druhého vydání z roku 1583.
+- n: 2
+  text: |-
+    Rohoví muži se počítají ke dvěma stranám: 4 × 8 − 4 = 28. Uvnitř tak zbude pro prapory místo šest krát šest mužů, jak je v [[037v|obrazci]].

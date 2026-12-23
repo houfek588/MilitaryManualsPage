@@ -1,0 +1,72 @@
+id: 007r
+list: '7'
+strana: recto
+sken: 28
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI MILLE E CINQVECENTO F. Capitolo 15. TARIFFA.'
+  cs: 'Pochodový šik {ORDINANZA} o 1500 pěšácích. 15. kapitola. Tabulka {TARIFFA}'
+- typ: tabulka
+  de:
+  - ['1500', '—', 'auanz.']
+  - ['a 3', '500', '']
+  - ['a 4', '375', '']
+  - ['a 5', '300', '']
+  - ['a 6', '250', '']
+  - ['a 7', '214', '2']
+  - ['a 8', '187', '4']
+  - ['a 9', '166', '6']
+  - ['a 10', '150', '']
+  - ['a 11', '136', '4']
+  - ['a 12', '125', '4']
+  cs:
+  - ['1500 [mužů]', '[v řadě dá řad][^1]', 'zbývá [mužů]']
+  - ['po 3', '500', '']
+  - ['po 4', '375', '']
+  - ['po 5', '300', '']
+  - ['po 6', '250', '']
+  - ['po 7', '214', '2']
+  - ['po 8', '187', '4']
+  - ['po 9', '166', '6']
+  - ['po 10', '150', '']
+  - ['po 11', '136', '4']
+  - ['po 12', '125', '4[^2]']
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI MILLE E SEICENTO F. Capitolo 16. TARIFFA.'
+  cs: 'Pochodový šik o 1600 pěšácích. 16. kapitola. Tabulka'
+- typ: tabulka
+  de:
+  - ['1600', '—', 'auanz.']
+  - ['a 3', '533', '1']
+  - ['a 4', '400', '']
+  - ['a 5', '320', '']
+  - ['a 6', '266', '4']
+  - ['a 7', '228', '4']
+  - ['a 8', '200', '']
+  - ['a 9', '177', '7']
+  - ['a 10', '160', '']
+  - ['a 11', '145', '5']
+  - ['a 12', '133', '4']
+  cs:
+  - ['1600 [mužů]', '[v řadě dá řad]', 'zbývá [mužů]']
+  - ['po 3', '533', '1']
+  - ['po 4', '400', '']
+  - ['po 5', '320', '']
+  - ['po 6', '266', '4']
+  - ['po 7', '228', '4']
+  - ['po 8', '200', '']
+  - ['po 9', '177', '7']
+  - ['po 10', '160', '']
+  - ['po 11', '145', '5']
+  - ['po 12', '133', '4']
+poznamky:
+- n: 1
+  text: |-
+    V tabulkách na této straně jsou místo slov „per fila, saranno file“ jen čárky; záhlaví je doplněno podle ostatních tabulek a druhého vydání (1583).
+- n: 2
+  text: |-
+    Chyba v tisku, stejná i ve druhém vydání (1583): 125 × 12 = 1500, nezbývá tedy nikdo.

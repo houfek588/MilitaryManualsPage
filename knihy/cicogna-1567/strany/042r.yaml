@@ -1,0 +1,27 @@
+id: 042r
+list: '42'
+strana: recto
+sken: 95
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    BATTAGLIA A RESTELLO DI FANTI ottocento e cinquanta. Cap. LVII.
+  cs: |-
+    Šik {BATTAGLIA} hrábě {RESTELLO} o 850 pěšácích {FANTI}. 57. kapitola
+- typ: obrazek
+  soubor: obrazec-042r.jpg
+  popis: |-
+    Šik ve tvaru hrábí, muži jsou znázorněni kroužky, vždy po sedmi v řadě. Pět svislých pruhů vedle sebe: dvě krajní křídla po 28 řadách; mezi nimi tělo šiku ze tří manipulů po 21 řadách. Prostřední manipul začíná v čele čtrnácti řadami, pak je prostranství s praporečníkem a za ním sedm řad. Oba sousední manipuly jsou posunuty dozadu, takže před nimi zůstala dvě prostranství, v každém jedno dělo mířící dopředu; před každým dělem stojí jedna řada, která je zakrývá. Úplně vpředu uprostřed jsou tři zbývající muži.
+    Nápisy: nahoře a po obou stranách FRONTE – čelo, dole CODA – týl.
+- typ: odstavec
+  de: |-
+    Questa battaglia uorrà nella sua circonferenza piedi settecento, e settanta di spacio di terreno, cioe Passa cento e cinquanta quattro.
+  cs: |-
+    Tento šik bude na svém obvodu potřebovat prostor sedmi set sedmdesáti stop {piedi}, to jest sto padesáti čtyř kroků {Passa}.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Obrazec souhlasí s nadpisem: křídla 2 × 28 × 7 = 392, tělo šiku 3 × 21 × 7 = 441, dvě řady před děly 14 a tři zbývající muži, dohromady 850. Souhlasí i obvod, počítá-li se podle pravidla na [[019v|listu 19 v]] tři stopy na muže a deset stop na řadu: 2 × (35 × 3 + 28 × 10) = 770 stop.

@@ -1,0 +1,66 @@
+id: 010r
+list: '10'
+strana: recto
+sken: 34
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI NOVE MILA F. Capitolo 27. TARIFFA.'
+  cs: 'Pochodový šik {ORDINANZA} o 9000 pěšácích. 27. kapitola. Tabulka {TARIFFA}'
+- typ: tabulka
+  de:
+  - ['9000', 'per fila, saranno file', 'auanz.']
+  - ['a 3', '3000', '']
+  - ['a 4', '2250', '']
+  - ['a 5', '1800', '']
+  - ['a 6', '1500', '']
+  - ['a 7', '1285', '5']
+  - ['a 8', '1125', '']
+  - ['a 9', '1000', '']
+  - ['a 10', '900', '']
+  - ['a 11', '818', '2']
+  - ['a 12', '750', '']
+  cs:
+  - ['9000 [mužů]', 'v řadě {fila} dá řad {file}', 'zbývá [mužů]']
+  - ['po 3', '3000', '']
+  - ['po 4', '2250', '']
+  - ['po 5', '1800', '']
+  - ['po 6', '1500', '']
+  - ['po 7', '1285', '5']
+  - ['po 8', '1125', '']
+  - ['po 9', '1000', '']
+  - ['po 10', '900', '']
+  - ['po 11', '818', '2']
+  - ['po 12', '750', '']
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI DIECI MILA FANTI. Capitolo 28. TARIFFA.'
+  cs: 'Pochodový šik o 10 000 pěšácích {FANTI}. 28. kapitola. Tabulka'
+- typ: tabulka
+  de:
+  - ['10000', 'per fila, saranno file', 'auanz.']
+  - ['a 3', '3333', '1']
+  - ['a 4', '2500', '']
+  - ['a 5', '2000', '']
+  - ['a 6', '1666', '4']
+  - ['a 7', '1428', '4']
+  - ['a 8', '1250', '']
+  - ['a 9', '1111', '1']
+  - ['a 10', '1000', '']
+  - ['a 11', '909', '1']
+  - ['a 12', '833', '4']
+  cs:
+  - ['10 000 [mužů]', 'v řadě dá řad', 'zbývá [mužů]']
+  - ['po 3', '3333', '1']
+  - ['po 4', '2500', '']
+  - ['po 5', '2000', '']
+  - ['po 6', '1666', '4']
+  - ['po 7', '1428', '4']
+  - ['po 8', '1250', '']
+  - ['po 9', '1111', '1']
+  - ['po 10', '1000', '']
+  - ['po 11', '909', '1']
+  - ['po 12', '833', '4']
+poznamky: []

@@ -1,0 +1,69 @@
+id: 003v
+list: '3'
+strana: verso
+sken: 21
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI CENTO FANTI. Capitolo primo. TARIFFA.'
+  cs: 'Pochodový šik {ORDINANZA} o 100 pěšácích {FANTI}. 1. kapitola. Tabulka {TARIFFA}'
+- typ: tabulka
+  de:
+  - ['100', 'per fila, saranno file', 'auanz.']
+  - ['a 3', '33', '1']
+  - ['a 4', '25', '']
+  - ['a 5', '20', '']
+  - ['a 6', '16', '4']
+  - ['a 7', '14', '2']
+  - ['a 8', '12', '4']
+  - ['a 9', '11', '1']
+  - ['a 10', '10', '']
+  - ['a 11', '9', '1']
+  - ['a 12', '8', '4']
+  cs:
+  - ['100 [mužů]', 'v řadě {fila} dá řad {file}', 'zbývá [mužů]']
+  - ['po 3', '33', '1']
+  - ['po 4', '25', '']
+  - ['po 5', '20', '']
+  - ['po 6', '16', '4']
+  - ['po 7', '14', '2']
+  - ['po 8', '12', '4']
+  - ['po 9', '11', '1']
+  - ['po 10', '10', '']
+  - ['po 11', '9', '1']
+  - ['po 12', '8', '4']
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI DVGENTO FANTI. Capitolo secondo. TARIFFA.'
+  cs: 'Pochodový šik o 200 pěšácích. 2. kapitola. Tabulka'
+- typ: tabulka
+  de:
+  - ['200', 'per fila, saranno file', 'auanz.']
+  - ['a 3', '66', '2']
+  - ['a 4', '50', '']
+  - ['a 5', '40', '']
+  - ['a 6', '33', '2']
+  - ['a 7', '28', '4']
+  - ['a 8', '25', '']
+  - ['a 9', '22', '2']
+  - ['a 0', '20', '']
+  - ['a 11', '18', '2']
+  - ['a 12', '16', '8']
+  cs:
+  - ['200 [mužů]', 'v řadě dá řad', 'zbývá [mužů]']
+  - ['po 3', '66', '2']
+  - ['po 4', '50', '']
+  - ['po 5', '40', '']
+  - ['po 6', '33', '2']
+  - ['po 7', '28', '4']
+  - ['po 8', '25', '']
+  - ['po 9', '22', '2']
+  - ['po 0[^1]', '20', '']
+  - ['po 11', '18', '2']
+  - ['po 12', '16', '8']
+poznamky:
+- n: 1
+  text: |-
+    V tisku „a 0“, správně „a 10“ (po deseti); druhé vydání (1583) chybu opravuje.

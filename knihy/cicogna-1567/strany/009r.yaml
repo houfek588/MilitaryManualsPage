@@ -1,0 +1,72 @@
+id: 009r
+list: '9'
+strana: recto
+sken: 32
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI CINQVE MILA F. Capitolo 23. TARIFFA.'
+  cs: 'Pochodový šik {ORDINANZA} o 5000 pěšácích. 23. kapitola. Tabulka {TARIFFA}'
+- typ: tabulka
+  de:
+  - ['5000', '—', 'auanz.']
+  - ['a 3', '1666', '2']
+  - ['a 4', '1250', '']
+  - ['a 5', '1000', '']
+  - ['a 6', '834', '2']
+  - ['a 7', '714', '2']
+  - ['a 8', '625', '']
+  - ['a 9', '555', '5']
+  - ['a 10', '500', '']
+  - ['a 11', '454', '6']
+  - ['a 12', '416', '8']
+  cs:
+  - ['5000 [mužů]', '[v řadě dá řad][^1]', 'zbývá [mužů]']
+  - ['po 3', '1666', '2']
+  - ['po 4', '1250', '']
+  - ['po 5', '1000', '']
+  - ['po 6', '834[^2]', '2']
+  - ['po 7', '714', '2']
+  - ['po 8', '625', '']
+  - ['po 9', '555', '5']
+  - ['po 10', '500', '']
+  - ['po 11', '454', '6']
+  - ['po 12', '416', '8']
+- typ: nadpis
+  uroven: 2
+  de: 'ORDINANZA DI SEI MILA F. Capitolo 24. TARIFFA.'
+  cs: 'Pochodový šik o 6000 pěšácích. 24. kapitola. Tabulka'
+- typ: tabulka
+  de:
+  - ['6000', '—', 'auanz.']
+  - ['a 3', '2000', '']
+  - ['a 4', '1500', '']
+  - ['a 5', '1200', '']
+  - ['a 6', '1000', '']
+  - ['a 7', '857', '1']
+  - ['a 8', '750', '']
+  - ['a 9', '666', '6']
+  - ['a 10', '600', '']
+  - ['a 11', '545', '5']
+  - ['a 12', '500', '']
+  cs:
+  - ['6000 [mužů]', '[v řadě dá řad]', 'zbývá [mužů]']
+  - ['po 3', '2000', '']
+  - ['po 4', '1500', '']
+  - ['po 5', '1200', '']
+  - ['po 6', '1000', '']
+  - ['po 7', '857', '1']
+  - ['po 8', '750', '']
+  - ['po 9', '666', '6']
+  - ['po 10', '600', '']
+  - ['po 11', '545', '5']
+  - ['po 12', '500', '']
+poznamky:
+- n: 1
+  text: |-
+    V tabulkách na této straně jsou místo slov „per fila, saranno file“ jen čárky; záhlaví je doplněno podle ostatních tabulek a druhého vydání (1583).
+- n: 2
+  text: |-
+    Chyba v tisku, stejná i ve druhém vydání (1583): správně má být 833 řad, 833 × 6 = 4998 a zbývají 2 muži.

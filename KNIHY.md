@@ -1,6 +1,6 @@
 # Knihy edice
 
-Katalog knih v `knihy/` (36 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
+Katalog knih v `knihy/` (37 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
 Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání knihy [PRIDANI_KNIHY.md](PRIDANI_KNIHY.md).
 Údaje o knize a skenu jsou závazně v `knihy/<kniha>/kniha.yaml` – při přidání knihy doplň i tento přehled.
 
@@ -133,6 +133,12 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   chybějí. Druhý exemplář prvního vydání (`…_the-pathwale-to-martiall_styward-thomas_1581`, jen do str. 122) je čistší
   a má opravy sazby během tisku; z něj jsou výřezy šiků `obrazec-<strana>.jpg` a většina tabulí. Dva výřezy (067, 073) mají
   okolní text zakrytý tónem papíru, tabule jsou složené ze dvou půlek.
+- `cicogna-1567` (Giovan Matteo Cicogna, Il primo libro del trattato militare, Benátky 1567 – **italský originál**, `jazyk: it`,
+  foliováno `001r`–`065v`; tabulky pochodových šiků, nošení píky, 28 obrazců šiků s návodem ke složení, italští zbrojíři)
+  má předsádku `titul`, `portret`, `venovani-1…4`, `spinelli-1…2`, `odpoved`, `obsah-1…3` a na konci `errata`. Sken = číslo
+  IIIF snímku od 0; list N r = 2N + 14, od listu 37 je posun menší, protože na snímcích **chybějí strany 36v, 37v, 38v a 62v**.
+  Ty mají `sken_jinde` a text z druhého vydání (Benátky 1583, IA `gpl_1738065`, list N r = 2N + 19). Foliace v tisku je místy
+  chybná. Obě OCR jsou slabé, `de` je přepsáno ze skenu. IIIF archivu odmítá větší šířku, než má snímek (chyba 403).
 - `hohenspach-1577` (Stanislaus Hohenspach, Feldtschreiberey, Heidelberg 1577; SBB Hu 21700, PPN831996242) je
   foliovaná: fol. N r = sken 2N + 19 (`001r`–`036r`), úvod `titul`, `venovani-1…10`, skládaná tabule `wachtzedel`.
   Obrazový server SBB automatické dotazy odmítá, proto jsou skeny stran uloženy v knize (`obrazky/sken-NNNN.jpg`,
@@ -267,6 +273,11 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
   – volné dílo; výřezy obrazců a kontrola čtení podle druhého exempláře
   [bim_early-english-books-1475-1640_the-pathwale-to-martiall_styward-thomas_1581](https://archive.org/details/bim_early-english-books-1475-1640_the-pathwale-to-martiall_styward-thomas_1581);
   opora přepisu [EEBO-TCP A13122](https://github.com/textcreationpartnership/A13122) (2. vydání, 1582) – CC0 1.0.
+- `cicogna-1567` – Giovan Matteo Cicogna, *Il primo libro del trattato militare*, Benátky, Giovanni Bariletto, 1567. Sken:
+  Biblioteca Nazionale Centrale di Roma, digitalizace Google, Internet Archive
+  [bub_gb_lcBbCwuETQgC](https://archive.org/details/bub_gb_lcBbCwuETQgC) – Public Domain Mark 1.0; strany 36v, 37v, 38v a 62v
+  podle vydání Benátky, Camillo Castelli, 1583 (The George Peabody Library), Internet Archive
+  [gpl_1738065](https://archive.org/details/gpl_1738065) – volné dílo.
 - `barret-1598` – Robert Barret, *The Theorike and Practike of Moderne Warres*, Londýn, 1598 (STC 1500; ESTC S100498).
   Sken: mikrofilm Early English Books 1475–1640 v Internet Archive,
   [bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598](https://archive.org/details/bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598)

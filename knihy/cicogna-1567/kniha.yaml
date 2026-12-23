@@ -1,0 +1,57 @@
+id: cicogna-1567
+nazev: První kniha vojenského pojednání
+nazev_orig: Il primo libro del trattato militare
+podtitul: 'nel quale si contengono varie regole, & diuersi modi, per fare con l’ordinanza Battaglie nuoue di fanteria. Con due tariffe, l’una delle ordinanze, & l’altra delle battaglie quadre perfette per ogni faccia: & molti altri ricordi utilissimi ad ogni buon soldato'
+autor: Giovan Matteo Cicogna
+autor_razeni: 'Cicogna, Giovan Matteo'
+autor_zivot: 'veronský voják a spisovatel, činný v 60. letech 16. století; v tisku se podepisuje Giovan Mattheo Cigogna'
+vydani: 'Benátky, Giovanni Bariletto, 1567 (první vydání)'
+rok: 1567
+katalog: 'Cockle 536; Biblioteca Nazionale Centrale di Roma'
+rozsah: '[6], 65, [1] listů, 4°'
+jazyk: it          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ITALSKÝ text a tvary
+jazyk_orig: italština (Benátky, 16. století)
+popis: >-
+  Příručka veronského vojáka o sestavování pěších šiků, věnovaná Ottaviu Farnesovi, vévodovi parmskému. Začíná tabulkami,
+  kolik řad dá při pochodu sto až dvanáct tisíc pěšáků, a výkladem o nošení a sklánění píky. Jádrem knihy jsou obrazce šiků
+  s návodem, jak je z pochodového šiku složit: čtverce, had a šnek, galéra, mlýnek, lilie, vidlice, labyrint, démant,
+  hvězda či kříž. Závěr popisuje, kde se v Itálii vyrábějí nejlepší zbraně a odkud pocházejí nejlepší vojáci.
+prekladatel: Přepis podle skenu a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Prvních šest listů (titul, portrét, věnování, dva dopisy a obsah) číslo nemá. Text má listy 1–65; foliace je v tisku
+  místy chybná (list 36 má číslo 35, list 39 číslo 40, list 63 číslo 65 a list 64 číslo 66), edice čísluje listy správně podle signatur archů. List N r = sken 2N + 14 (listy 1–36), 2N + 13 (37),
+  2N + 12 (38), 2N + 11 (39–62) a 2N + 10 (63–65). V římském exempláři nejsou na snímcích strany 36v, 37v, 38v
+  a 62v; edice je doplňuje podle druhého vydání (Benátky 1583). Poslední list s errata a tiráží je bez čísla.
+zdroj_textu: 'Italský text je přepsán podle skenu prvního vydání (Řím, Biblioteca Nazionale Centrale) v Internet Archive; strany 36v, 37v, 38v a 62v, které na snímcích chybějí, podle vydání z roku 1583 (The George Peabody Library, Baltimore).'
+
+sken:
+  instituce: Biblioteca Nazionale Centrale di Roma (Internet Archive)
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Biblioteca Nazionale Centrale di Roma / Google / Internet Archive (Public Domain Mark 1.0)'
+  signatura: Biblioteca Nazionale Centrale di Roma
+  id: bub_gb_lcBbCwuETQgC
+  url_dilo: https://archive.org/details/bub_gb_lcBbCwuETQgC
+  url_strana: https://archive.org/details/bub_gb_lcBbCwuETQgC/page/n{sken}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/bub_gb_lcBbCwuETQgC%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Public Domain Mark 1.0 (volné dílo); digitalizace Google, exemplář Biblioteca Nazionale Centrale di Roma'
+  poznamka: >-
+    Sken = číslo snímku v archivu (IIIF …%24NNN, strana prohlížeče n NNN), počítáno od 0. Titul = 4, portrét 5, věnování 6–9,
+    Spinelliho dopis 10–11, odpověď 12, obsah 13–15, list 1 r = 16, errata 142, signet 143. Převod ověřen na záhlavích
+    všech listů. Skeny 0–3 a 144–149 jsou desky a prázdné listy.
+    Druhé vydání (Benátky, Camillo Castelli, 1583) je gpl_1738065: list N r = IIIF %24(2N + 19), N v = %24(2N + 20);
+    strana prohlížeče je o jednu nižší. Přetiskuje první vydání stranu po straně.
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK: originál je ITALSKY (Benátky 1567). Pole `de` obsahuje italský text v pravopise tisku (u/v: uogliono, hauere;
+  &; apostrofy l'ordinanza), dlouhé ſ → s, zkratky s vlnovkou rozepsané (quāto → quanto). Vynech záhlaví (LIBRO / PRIMO.),
+  číslo listu, signatury a kustody. Závazný je sken; OCR obou vydání v zdroje/ je jen pomůcka.
+
+  STRUKTURA (podle tisku): úroveň 1 = titul, věnování, oba dopisy, obsah, název knihy na 1 r, errata; úroveň 2 = proemium,
+  výklad k tabulkám (2 v), všechny číslované kapitoly a „Che ad ogni capitano…“ (60 v); úroveň 3 = výklady k obrazcům
+  („Dichiaratione…“).
+
+  TERMINOLOGIE: ordinanza = pochodový šik, battaglia = šik; ostatní v knižním glosáři a zdroje/ZADANI_AGENTUM.md.
