@@ -7,13 +7,13 @@ přepis `de` proti skenu, úplné odkazy do současného glosáře a rozhodnutí
 
 ## Zdroje
 - `de` je z OCR BSB (`zdroje/ocr_bsb/NNNN.txt`, NNNN = číslo skenu ze strany yaml, 4 číslice) opraveného podle skenu.
-- **Sken** (BSB bsb00045899, 2239 × 3725 px): pomocný skript stáhne sken do sdílené mezipaměti a udělá výřez:
-  `python -I C:\Users\houfe\AppData\Local\Temp\claude\8715394c39d65d7a\9fddb762-2bcc-4de7-8882-3687a60eb2f3\scratchpad\fro\sken.py <sken> <y0%> <y1%> <výstup.jpg> [x0% x1%]`
-  (bez procent jen stáhne celý sken a vypíše cestu). Čti po pásech asi 15–20 % výšky; čísla a sporná slova
-  užším výřezem. Server nezatěžuj: každý sken stahuj jen jednou (skript má mezipaměť), nic nestahuj hromadně
-  dopředu.
-- Sloučený glosář knihy je vypsán v `...\scratchpad\fro\glosar.txt` (český termín ← tvary originálu); hledej
-  v něm grepem. Glosář sám needituj.
+- **Sken** (BSB bsb00045899, 2239 × 3725 px): stáhni rovnou výřez, procenta měří server
+  (`pct:x,y,šířka,výška`; `<NNNNN>` = sken na 5 číslic):
+  `curl -sL -o <tvoje-podsložka-scratchpadu>/sNNN_a.jpg "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00045899_<NNNNN>/pct:0,0,100,20/1600,/0/default.jpg"`
+  (celá strana: `full` místo `pct:…`). Čti po pásech asi 15–20 % výšky s malým překryvem, čísla a sporná slova
+  užším výřezem. Server nezatěžuj: stahuj postupně jen to, co právě čteš, nic hromadně dopředu.
+- Sloučený glosář knihy (český termín ← tvary originálu) si vypiš a hledej v něm grepem:
+  `python -I nastroje/glosar_io.py knihy/fronsberger-1564 > <tvoje-podsložka-scratchpadu>/glosar.txt`. Glosář sám needituj.
 
 ## Úkol (strana po straně)
 1. **Přepis `de` proti skenu** řádek po řádku: zbytky OCR (ſ, ꝛc. → etc., å/ů podle tisku, k/tz, ond → vnd, Herz →
@@ -69,5 +69,4 @@ Zpráva `zdroje/kontrola/revize2-R<NN>.md`:
 - oddíl **„Rozhodnutá stará sporná místa“** (co a jak),
 - oddíl **„Sporná místa (k rozhodnutí)“** – nová i přenesená nerozhodnutá, s citací a návrhem CS,
 - oddíl **„Nejistá čtení“**, problémy na hranicích dávek, **návrhy do glosáře** a osoby/místa pro rejstřík.
-Do odpovědi shrnutí do 10 řádků. Pracovní soubory jen ve své podsložce scratchpadu
-(`...\scratchpad\fro\R<NN>\`).
+Do odpovědi shrnutí do 10 řádků. Pracovní soubory jen ve své podsložce scratchpadu.

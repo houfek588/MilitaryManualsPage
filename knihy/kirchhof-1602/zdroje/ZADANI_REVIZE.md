@@ -57,4 +57,4 @@ oprav nebo `{}` odstraň (glosář needituj; návrh do zprávy).
 `python -I nastroje/over_strany.py knihy/kirchhof-1602 <id …> --prisne` – 0 chyb. Zpráva
 `zdroje/kontrola/revize-<X>.md`: co bylo opraveno (s příklady; zvlášť opravy přepisu `de`), oddíl **„Sporná
 místa (k rozhodnutí)“**, oddíl **„Nejistá čtení“**, problémy na hranicích dávek. Do odpovědi shrnutí do 10 řádků.
-Pracovní soubory jen ve své podsložce scratchpadu (`…\scratchpad\kir\R<X>\`); výřezy po dokončení strany smaž.
+Pracovní soubory jen ve své podsložce scratchpadu; výřezy po dokončení strany smaž.

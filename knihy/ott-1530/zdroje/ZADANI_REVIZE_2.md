@@ -9,13 +9,13 @@ odkazy do současného glosáře a rozhodnutí starých sporných míst. Platí 
 ## Zdroje
 - `de` je z OCR BSB (`zdroje/ocr_bsb/NNNN.txt`, NNNN = číslo skenu ze strany yaml, 4 číslice) opraveného podle skenu.
   Mapování: list [N] r = sken 2N − 1, [N] v = sken 2N.
-- **Sken** (BSB bsb00089558, 2358 × 3777 px): pomocný skript stáhne sken do sdílené mezipaměti a udělá výřez:
-  `python -I C:\Users\houfe\AppData\Local\Temp\claude\8715394c39d65d7a\9fddb762-2bcc-4de7-8882-3687a60eb2f3\scratchpad\ott\sken.py <sken> <y0%> <y1%> <výstup.jpg> [x0% x1%]`
-  (bez procent jen stáhne celý sken a vypíše cestu). Čti po pásech asi 15–20 % výšky, čísla a sporná slova
-  užším výřezem. Server nezatěžuj: každý sken stahuj jen jednou (skript má mezipaměť), nic nestahuj hromadně
-  dopředu.
-- Sloučený glosář knihy: `...\scratchpad\ott\glosar.txt` (český termín ← tvary originálu); hledej v něm grepem.
-  Glosář sám needituj, návrhy dej do zprávy.
+- **Sken** (BSB bsb00089558, 2358 × 3777 px): stáhni rovnou výřez, procenta měří server
+  (`pct:x,y,šířka,výška`; `<NNNNN>` = sken na 5 číslic):
+  `curl -sL -o <tvoje-podsložka-scratchpadu>/sNNN_a.jpg "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00089558_<NNNNN>/pct:0,0,100,20/1600,/0/default.jpg"`
+  (celá strana: `full` místo `pct:…`). Čti po pásech asi 15–20 % výšky s malým překryvem, čísla a sporná slova
+  užším výřezem. Server nezatěžuj: stahuj postupně jen to, co právě čteš, nic hromadně dopředu.
+- Sloučený glosář knihy (český termín ← tvary originálu) si vypiš a hledej v něm grepem:
+  `python -I nastroje/glosar_io.py knihy/ott-1530 > <tvoje-podsložka-scratchpadu>/glosar.txt`. Glosář sám needituj, návrhy dej do zprávy.
 - **Paralela:** Fronsperger (`knihy/fronsberger-1564`, právě revidovaný ve 2. kole) z Otta přímo přebírá celé
   pasáže (posádka, dělostřelectvo, služební list zbrojmistra, artikulní list, žold). Pro sporná čtení a terminologii
   najdi paralelní místo grepem v `knihy/fronsberger-1564/strany/*.yaml` a porovnej. Fronspergerův text ale neměň
@@ -82,8 +82,7 @@ Zpráva `zdroje/kontrola/revize2-R<NN>.md`:
 - oddíl **„Rozhodnutá stará sporná místa“** (co a jak),
 - oddíl **„Sporná místa (k rozhodnutí)“** – nová i přenesená nerozhodnutá, s citací a návrhem CS,
 - oddíl **„Nejistá čtení“**, hranice dávky, **návrhy do glosáře**, osoby a místa pro rejstřík.
-Do odpovědi shrnutí do 10 řádků. Pracovní soubory jen ve své podsložce scratchpadu
-(`...\scratchpad\ott\R<NN>\`).
+Do odpovědi shrnutí do 10 řádků. Pracovní soubory jen ve své podsložce scratchpadu.
 
 ## Dávky
 - R01: titul, 002r–009v (sken 1, 3–18)

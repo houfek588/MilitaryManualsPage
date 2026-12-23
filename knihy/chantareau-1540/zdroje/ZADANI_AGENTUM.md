@@ -16,10 +16,10 @@ tam vypadají strany a poznámky, a drž se jejích termínů). **OCR neexistuje
   `titul` (fol. 1 r), `001v` (dedikační kresba), `002r` … `030v`, `031r` … `040v` (skládané tabule; líc =
   rozložený snímek), `041r`. Snímek stránky = pole `sken` (číslo zobrazení Gallica „f“).
 - **Gallica blokuje automatický přístup (Cloudflare) – NEPOUŽÍVEJ ji a nic neobcházej.** Jediný zdroj je PDF
-  `C:\Users\houfe\AppData\Local\Temp\claude\8715394c39d65d7a\9fddb762-2bcc-4de7-8882-3687a60eb2f3\scratchpad\chantareau\zdroj.pdf`
-  (kopie z `raw/`). **Strana PDF = sken + 2.** Obrázek stránky v plném rozlišení (asi 970 × 1536 px, u skládaných
+  celého rukopisu stažené ručně z Gallica (ark:/12148/btv1b10509400n) a uložené v `raw/` (složka není v gitu). Když tam
+  není, požádej o ně uživatele a bez něj sken neověřuj. **Strana PDF = sken + 2.** Obrázek stránky v plném rozlišení (asi 970 × 1536 px, u skládaných
   tabulí asi 1300 × 1024 px) vytáhni do své podsložky scratchpadu:
-  `pdfimages -f <sken+2> -l <sken+2> -j "<zdroj.pdf>" <tvoje-podsložka>/s<sken>` → `s<sken>-000.jpg`
+  `pdfimages -f <sken+2> -l <sken+2> -j "raw/<soubor>.pdf" <tvoje-podsložka>/s<sken>` → `s<sken>-000.jpg`
   a otevři ho Readem. Na detail vyřízni část a zvětši ji (PIL, `Image.LANCZOS`, 2–3×). Hlášku „MiKTeX requires
   Windows 10“ ignoruj.
 - **Disk C: je skoro plný** – dočasné obrázky po použití mazej (jen ve své podsložce scratchpadu).

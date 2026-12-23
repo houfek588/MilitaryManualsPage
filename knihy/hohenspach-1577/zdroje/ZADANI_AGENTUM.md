@@ -16,8 +16,8 @@ sken 2N + 19, N v = sken 2N + 20**; id strany `001r` = fol. 1 r (sken 21) … `0
 Clausi von Hattstatt). Skládaná tabule `wachtzedel` (sken 94). Prázdné strany jsou vynechány.
 
 **Skeny** (obrazový server SBB automatické dotazy odmítá – NEZKOUŠEJ ho):
-- plné rozlišení (šířka 1000 px) z PDF knihovny: `C:\Users\houfe\AppData\Local\Temp\claude\8715394c39d65d7a\9fddb762-2bcc-4de7-8882-3687a60eb2f3\scratchpad\hoh\pdf\iNNN.jpg` (NNN = sken, 3 číslice) – jen ČÍST, nemazat ani neměnit;
-- tytéž strany v knize: `knihy/hohenspach-1577/obrazky/sken-NNNN.jpg` (4 číslice).
+- skeny všech stran jsou uložené v knize: `knihy/hohenspach-1577/obrazky/sken-NNNN.jpg` (4 číslice, sken; šířka 1000 px) –
+  jen ČÍST, nemazat ani neměnit.
 Prohlížej je nástrojem Read; drobné písmo zvětši výřezem (PIL crop + resize ×2) do vlastní podsložky scratchpadu.
 
 **OCR:** `knihy/hohenspach-1577/zdroje/ocr_sbb.txt` – celý text v jednom souboru, **bez dělení na strany**

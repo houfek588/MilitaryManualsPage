@@ -7,8 +7,7 @@ své dávky: věrnost originálu, plynulost češtiny, terminologie, přepis `de
 Nejdřív přečti: `knihy/smythe-1595/zdroje/ZADANI_AGENTUM.md` (pravidla přepisu, bloků, marginálií, errat
 a stahování skenu platí dál), `kniha.yaml`, zprávy překladatelů svých stran `zdroje/kontrola/preklad-*.md`,
 oddíl „Sjednocení“ níže a přehled glosáře `python -I nastroje/glosar_io.py knihy/smythe-1595`.
-Stahuj jen potřebné a dočasné obrázky po použití maž (jen ve své podsložce scratchpadu
-`C:\Users\houfe\AppData\Local\Temp\claude\s\221499830651\scratchpad\sm-R<dávka>`).
+Stahuj jen potřebné a dočasné obrázky po použití maž (jen ve své podsložce scratchpadu).
 
 ## Sjednocení napříč knihou (závazné)
 Platí terminologie z `kniha.yaml` a oddílu „Sjednocení“ v `knihy/smythe-1590/zdroje/ZADANI_REVIZE.md`; navíc:

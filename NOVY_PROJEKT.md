@@ -27,7 +27,7 @@ git init -b main
       jednorázové importy a knižní skripty (`import_md.py`, `import_lavater.py`, `odkazy_strany.py`, `odkazy_rytiny.py`…)
       slouží jen jako vzory pro PRIDANI_KNIHY.md § 5 a § 9. Bez nich v tom návodu vzory smaž nebo nahraď.
 - [ ] `testy/` – testy bez dat (knih, glosáře, `docs/`) se samy přeskočí.
-- [ ] `.github/workflows/` (`pages.yml`, `kontrola.yml`) a `.claude/` (`agents/`, `launch.json` = náhledový server `docs/`).
+- [ ] `.github/workflows/` (`pages.yml`, `kontrola.yml`) a `.claude/` (`agents/`, `skills/`, `launch.json` = náhledový server `docs/`).
 - [ ] `obsah/` (text stránky O projektu – vyměnit, § 4).
 - [ ] Dokumentace: `README.md`, `PRAVIDLA_PREKLADU.md`, `GLOSAR.md`, `PRIDANI_KNIHY.md`, `NOVY_PROJEKT.md`;
       `PROFIL_OBORU.md` a `KNIHY.md` jako šablony k přepsání.

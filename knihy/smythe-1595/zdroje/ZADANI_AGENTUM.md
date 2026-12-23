@@ -85,8 +85,7 @@ tvar z tisku. Německá pravidla OCR a terminologie neplatí – platí `kniha.y
 
 ## Výstup
 - Edituj jen strany své dávky (a obrázky svých skenů); stranu před a za dávkou jen čti.
-- Pomocné soubory a skeny jen ve **vlastní podsložce scratchpadu** `C:\Users\houfe\AppData\Local\Temp\claude\s\221499830651\scratchpad\sm-<dávka>`.
-  Ukládej stranu po straně.
+- Pomocné soubory a skeny jen ve **vlastní podsložce scratchpadu**. Ukládej stranu po straně.
 - Po dokončení: `python -I nastroje/over_strany.py knihy/smythe-1595 <id …> --prisne` (s `PYTHONIOENCODING=utf-8`)
   – 0 chyb; `python -I nastroje/over_glosar_odkazy.py knihy/smythe-1595` – 0 nefunkčních odkazů.
 - Zprávu ulož do `knihy/smythe-1595/zdroje/kontrola/preklad-<dávka>.md`: přehled stran (obsah stručně, kde

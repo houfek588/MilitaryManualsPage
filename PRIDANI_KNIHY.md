@@ -9,6 +9,10 @@ strukturu a nástroje [README.md](README.md). Tady je pořadí kroků a na co si
 
 Na konci je [kontrolní seznam](#kontrolní-seznam).
 
+Agenti pracují se skillem [`edice-knihy`](.claude/skills/edice-knihy/SKILL.md) (v Claude Code `/edice-knihy <odkaz nebo id knihy>`):
+odkazuje na tyto návody, má šablony obou zadání (`assets/`) a přehled, co knize ještě chybí:
+`python -I .claude/skills/edice-knihy/scripts/stav_knihy.py knihy/<kniha>`. Pravidla se mění tady, ne ve skillu.
+
 ---
 
 ## 0. Kniha jen z odkazu na digitalizaci
@@ -28,7 +32,7 @@ není potřeba – originál se přepíše z OCR a skenu, přeloží a zreviduje
 5. **Glosář** zkopírovaný z knihy stejného období (§ 6).
 6. **Zadání agentům** `zdroje/ZADANI_AGENTUM.md` (vzor `knihy/wintzenberger-1588/zdroje/`): zdroj originálu, převod
    snímků, zvláštnosti skenu, struktura, terminologie, kam ukládat zprávy a dočasné soubory.
-7. **Překlad**: agenti `prekladatel` v dávkách po 20–25 stranách souběžně (§ 8), každý se svým podadresářem
+7. **Překlad**: agenti `prekladatel` v dávkách po 15–25 stranách souběžně (§ 8), každý se svým podadresářem
    scratchpadu. Pak hranice dávek, glosář z návrhů ve zprávách, dřevořezy (§ 7).
 8. **Revize**: `zdroje/ZADANI_REVIZE.md` (vzor `knihy/wintzenberger-1588/zdroje/`) se závazným sjednocením termínů
    napříč dávkami a agenti `kontrola-prekladu` nad celou knihou → `stav: zkontrolovano`.

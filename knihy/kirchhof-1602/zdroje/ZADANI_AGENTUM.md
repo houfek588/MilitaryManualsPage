@@ -13,12 +13,17 @@ Herzog August Bibliothek Wolfenbüttel, 240.30 Quod. (2), Frankfurt nad Mohanem 
 poznámkami. **OCR NEEXISTUJE – celý německý text přepisuješ ze skenu.** Strany jsou už založené
 (`strany/<id>.yaml`, `stav: chybi_original`, pole `sken` = číslo snímku HAB; strana N = sken N + 12).
 
-**Výřez skenu** (plné rozlišení 2000 px, bez výřezu písmo spolehlivě nepřečteš):
-`python -I C:\Users\houfe\AppData\Local\Temp\claude\s\869264491343\scratchpad\kir\sken.py <sken> <y0%> <y1%> <vystup.jpg> [x0% x1%]`
-– výstup ukládej do vlastní podsložky scratchpadu (`…\scratchpad\kir\<dávka>\`) a čti nástrojem Read. Stranu čti
-po pásech asi 20–25 % výšky (s malým překryvem); sazba zabírá zhruba x 25–95 % (verso) nebo 5–80 % (recto) –
-nejdřív si stranu prohlédni celou (`0 100`) a pak čti pásy jen přes sazbu, marginálie zvlášť. Skript stahuje skeny
-do sdílené mezipaměti `…\kir\cache\` – tu nemaž ani neměň. Disk je skoro plný: své výřezy po dokončení strany smaž.
+**Výřez skenu** (plné rozlišení 2000 px, bez výřezu písmo spolehlivě nepřečteš; `<NNNNN>` = sken na 5 číslic).
+Sken stáhni jednou do vlastní podsložky scratchpadu a pásy z něj vyřezávej (čísla v `v` = x0, y0, x1, y1 v procentech):
+
+```bash
+curl -s -o sNNN.jpg "https://diglib.hab.de/drucke/240-30-quod-2s/max/<NNNNN>.jpg"
+python -I -c "from PIL import Image; i=Image.open('sNNN.jpg'); w,h=i.size; v=(0,0,100,25); i.crop((w*v[0]//100,h*v[1]//100,w*v[2]//100,h*v[3]//100)).save('sNNN_a.jpg')"
+```
+
+Výřez čti nástrojem Read. Stranu čti po pásech asi 20–25 % výšky (s malým překryvem); sazba zabírá zhruba x 25–95 %
+(verso) nebo 5–80 % (recto) – nejdřív si stranu prohlédni celou a pak čti pásy jen přes sazbu, marginálie zvlášť.
+Skeny a výřezy po dokončení strany smaž.
 
 ## Přepis (pole `de`)
 - Pravopis tisku zachovej (vnd/vnnd, auff, Kriegsleut, Obrist, Fähnlein), ſ → s, ß ponech, u/v a i/j podle tisku,

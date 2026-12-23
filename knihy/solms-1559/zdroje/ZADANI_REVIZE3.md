@@ -11,10 +11,9 @@ Přepis `de` je pro toto kolo konečný. Platí `PRAVIDLA_PREKLADU.md`, `zdroje/
 - **`de` neměň.** Podezřelé čtení (zjevný překlep, vypadlé slovo, nesmyslný tvar) přelož podle smyslu, a je-li
   pro smysl podstatné, dej poznámku; vždy ho uveď ve zprávě v oddílu „Podezřelá místa přepisu“ (strana, citace,
   navrhované čtení).
-- Sloučený glosář knihy (český termín ← tvary originálu): `C:\Users\houfe\AppData\Local\Temp\claude\8715394c39d65d7a\9fddb762-2bcc-4de7-8882-3687a60eb2f3\scratchpad\solms\glosar.txt`
-  – hledej v něm grepem. Glosář needituj, návrhy dej do zprávy.
-- Na disku je málo místa: nevytvářej velké pracovní soubory, scratchpad jen pro drobné poznámky
-  (`...\scratchpad\solms\<dávka>\`).
+- Sloučený glosář knihy (český termín ← tvary originálu) si vypiš a hledej v něm grepem:
+  `python -I nastroje/glosar_io.py knihy/solms-1559 > <tvoje-podsložka-scratchpadu>/glosar.txt`. Glosář needituj, návrhy dej do zprávy.
+- Na disku je málo místa: nevytvářej velké pracovní soubory, scratchpad jen pro drobné poznámky.
 
 ## Úkol (strana po straně)
 1. **Věrnost `cs`**: každou větu porovnej s `de`. Hledej vynechaný nebo přidaný text, posunutý smysl, chybně

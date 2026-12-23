@@ -16,11 +16,15 @@ folio. **OCR NEEXISTUJE – celý německý text přepisuješ ze skenu.** Strany
 `stav: chybi_original`, pole `sken` = číslo snímku SBB, `list` = foliace). Prázdné strany nejsou založeny.
 
 **Skeny** (obrazový server SBB automatické dotazy odmítá – NEZKOUŠEJ ho):
-- originál z PDF knihovny (nejlepší kvalita, šířka 1000 px): `C:\Users\houfe\AppData\Local\Temp\claude\8715394c39d65d7a\9fddb762-2bcc-4de7-8882-3687a60eb2f3\scratchpad\pre\pdf\p-NNN.jpg`, kde **NNN = sken − 1** (3 číslice; sken 47 = p-046.jpg) – jen ČÍST;
-- tytéž strany v knize: `knihy/albrecht-1555/obrazky/sken-NNNN.jpg` (4 číslice, sken).
-- **Výřez ×2** (bez něj písmo spolehlivě nepřečteš): `python -I C:\Users\houfe\AppData\Local\Temp\claude\8715394c39d65d7a\9fddb762-2bcc-4de7-8882-3687a60eb2f3\scratchpad\alb\vyrez.py <sken> <y0%> <y1%> <vystup.jpg> [x0% x1%]`
-  – výstup ukládej do vlastní podsložky scratchpadu (`...\scratchpad\alb\<dávka>\`) a čti nástrojem Read. Stranu
-  čti po pásech asi 20–25 % výšky (s malým překryvem); nadpisy a okraje (marginálie) zvlášť.
+- skeny všech stran jsou uložené v knize: `knihy/albrecht-1555/obrazky/sken-NNNN.jpg` (4 číslice, sken; šířka 1000 px) –
+  jen ČÍST, nemazat ani neměnit.
+- **Výřez ×2** (bez něj písmo spolehlivě nepřečteš; `v` = x0, y0, x1, y1 v procentech strany):
+
+```bash
+python -I -c "from PIL import Image; i=Image.open('knihy/albrecht-1555/obrazky/sken-NNNN.jpg'); w,h=i.size; v=(0,0,100,25); c=i.crop((w*v[0]//100,h*v[1]//100,w*v[2]//100,h*v[3]//100)); c.resize((c.width*2,c.height*2),Image.LANCZOS).save('<tvoje-podsložka-scratchpadu>/sNNN_a.jpg')"
+```
+
+  Výřez čti nástrojem Read. Stranu čti po pásech asi 20–25 % výšky (s malým překryvem); nadpisy a okraje (marginálie) zvlášť.
 
 ## Přepis (pole `de`)
 - Pravidla písma a pravopisu viz kniha.yaml (ſ → s, u/v, i/j podle rukopisu, zkratky rozepiš, iniciálu doplň).

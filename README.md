@@ -77,6 +77,7 @@ testy/                      automatické testy (python -m unittest discover -s t
                             ověření, parita Python↔JS, invarianty docs/
 docs/                       VYGENEROVANÝ web – není v gitu (.gitignore), sestavuje se lokálně i v GitHub Actions; needitovat ručně
 .claude/agents/             specializovaní agenti: prepisovac (volitelný přepis/audit OCR proti skenu), prekladatel, kontrola-prekladu
+.claude/skills/edice-knihy/ skill pro agenty: výtah pravidel, vedení celé knihy, šablony zadání, stav_knihy.py (přehled, co knize chybí)
 .github/workflows/          pages.yml (kontrola, build, testy, nasazení z main), kontrola.yml (totéž bez nasazení na ostatních větvích)
 archiv/                     historické pracovní dokumenty (revize projektu, migrace glosáře)
 raw/                        pracovní podklady mimo git (PDF, snímky edic) – .gitignore

@@ -67,4 +67,4 @@ oprav nebo `{}` odstraň (glosář needituj; návrh do zprávy). Tvar v `{}` mus
 `python -I nastroje/over_strany.py knihy/albrecht-1555 <id …> --prisne` – 0 chyb. Zpráva
 `zdroje/kontrola/revize-R<NN>.md`: co bylo opraveno (s příklady; zvlášť opravy přepisu `de`), oddíl **„Sporná
 místa (k rozhodnutí)“**, oddíl **„Nejistá čtení“**, problémy na hranicích dávek. Do odpovědi shrnutí do 10 řádků.
-Pracovní soubory jen ve své podsložce scratchpadu (`...\scratchpad\alb\R<NN>\`).
+Pracovní soubory jen ve své podsložce scratchpadu.
