@@ -1,0 +1,38 @@
+id: 025v
+list: '25'
+strana: verso
+sken: 60
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Et volendo fare i corni d'archibugieri alla battaglia, si poneranno in forma di quadro, ne gli angoli dalla parte di fuori delle maniche, come vi dimostro nella trigesima figura.
+  cs: |-
+    Mají-li se u šiku {battaglia} udělat i rohy {corni} arkebuzírů {archibugieri}, postaví se do čtverce {quadro} k rohům rukávů {maniche}, na jejich vnější stranu, jak vám ukazuji na třicátém obrazci.
+- typ: nadpis
+  uroven: 3
+  de: Trigesima Figura.
+  cs: Třicátý obrazec
+- typ: obrazek
+  soubor: obrazec-025v.jpg
+  popis: |-
+    Šik s rukávy a rohy arkebuzírů; nadpis obrazce je vysázen uvnitř šiku. Šik má šířku 108 mužů v řadě („Larga huomini 108. per fila.“) a hloubku 46 řad („Lunga file 46.“), v pásu mužů ve zbroji nahoře a dole číslo 7, vlevo 8, vpravo 7. Po stranách jsou dva rukávy („Manica d'archibugieri.“) stejně hluboké jako šik. U jejich vnějších rohů, vpředu i vzadu, stojí čtyři malé čtverce s nápisem „corni.“ – rohy.
+- typ: odstavec
+  de: |-
+    Ancora se si volesse far le maniche alla battaglia, & che in parte d'esse maniche habbiano à seruire per corni, si faranno più lunghe, che la battaglia, come vi dimostro nella figura trigesima prima.
+  cs: |-
+    Kdyby se však u šiku měly udělat rukávy tak, aby zčásti sloužily i jako rohy, udělají se delší, než je hloubka šiku, jak vám ukazuji na jednatřicátém obrazci.
+- typ: nadpis
+  uroven: 3
+  de: Trigesima prima Figura.
+  cs: Jednatřicátý obrazec
+- typ: obrazek
+  soubor: obrazec-025v-b.jpg
+  popis: |-
+    Tentýž šik (108 mužů v řadě, 46 řad; čísla 7, 7, 8 a 7) bez samostatných rohů; nadpis obrazce je uvnitř. Oba rukávy („Manica d'Archibugieri.“) jsou delší než šik a přečnívají jeho čelo i týl.
+- typ: odstavec
+  de: |-
+    Auertendoui Signor Conte, secondo il buon giudicio de periti militari, che il corpo de gli archibugieri, & picche tutti insieme, vorrebbono almeno i due terzi d'archibugieri, & vn terzo di picche, tra armate, & disarmate; &
+  cs: |-
+    Upozorňuji vás, pane hrabě, že podle dobrého úsudku lidí zkušených ve válce má těleso arkebuzírů a pikenýrů dohromady mít nejméně dvě třetiny arkebuzírů a jednu třetinu pikenýrů, ve zbroji i bez zbroje; a

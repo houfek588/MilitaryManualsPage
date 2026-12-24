@@ -1,0 +1,57 @@
+id: cataneo-1571
+nazev: Způsob, jak rychle sestavit moderní šiky
+nazev_orig: Modo di formare con prestezza le moderne battaglie di picche, archibugieri, et cavalleria
+podtitul: 'con tre avisi del modo del marchiare, in modo di dialogo. Di nuouo dato in luce per Girolamo Cataneo Nouarese'
+autor: Girolamo Cataneo
+autor_razeni: 'Cataneo, Girolamo'
+autor_zivot: 'činný asi 1540–1584, vojenský inženýr a spisovatel z Novary, usazený v Brescii'
+vydani: 'Brescia, Vincenzo Sabbio pro bratry Francesca a Pietra Mariu Marchettiovy, 1571'
+rok: 1571
+katalog: 'Getty Research Institute, 1382-890 (svázáno s autorovým Nuovo ragionamento del fabricare le fortezze, Brescia 1571)'
+rozsah: '[4], 30, [1] listů, z toho 3 skládané tabule (listy 16, 20 a 23), 4°'
+jazyk: it          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ITALSKÝ text a tvary
+jazyk_orig: italština (Brescia, 16. století)
+popis: >-
+  Rozhovor hraběte Alberica z Lodronu s mladým hrabětem Sebastianem o tom, jak spočítat a rychle postavit šik pikenýrů.
+  Na jednom příkladu s pěti tisíci pěšáky autor ukazuje výpočet šiku čtvercového co do mužstva i co do plochy, jeho
+  obestavění pikenýry ve zbroji a tři způsoby pochodu, z nichž se šik okamžitě složí. Následují rukávy a rohy arkebuzírů,
+  křídla jízdy a odměření prostoru kroky. Výklad provází 43 obrazců a tabulky poměrů šířky k hloubce.
+prekladatel: Přepis podle skenu a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  První čtyři listy (titul, věnování, obsah) číslo nemají. Text má listy 1–30; listy 16, 20 a 23 jsou skládané tabule potištěné
+  jen po jedné straně. Tabule 23 má v tisku mylně číslo 20 (v tomto exempláři je perem opraveno) a je vevázaná už za listem 20; edice ji řadí
+  za list 22, kam patří podle textu i podle kustody na 22 v. Poslední list s tiráží je bez čísla. Prázdné strany (rub titulu, rub obsahu
+  a ruby tabulí) se vynechávají.
+zdroj_textu: 'Italský text je přepsán podle skenu exempláře Getty Research Institute v Internet Archive (mododiformarecon00cata); OCR archivu sloužilo jen pomocně.'
+
+sken:
+  instituce: Getty Research Institute (Internet Archive)
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Getty Research Institute / Internet Archive'
+  signatura: Getty Research Institute, 1382-890
+  id: mododiformarecon00cata
+  zaklad_id: -1          # stránka v prohlížeči archive.org má číslo n = sken − 1
+  url_dilo: https://archive.org/details/mododiformarecon00cata
+  url_strana: https://archive.org/details/mododiformarecon00cata/page/n{erara_id}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/mododiformarecon00cata%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Volné dílo (tisk 1571); digitalizace Getty Research Institute, zpřístupněno v Internet Archive'
+  poznamka: >-
+    Sken = číslo snímku v archivu (IIIF …%24N, soubor _NNNN.jp2, strana PDF N). Titul = 3, věnování 5–8, obsah 9. List N r = sken 2N + 9
+    (listy 1–15, 17–19 a 24–30), 2N + 11 (listy 21 a 22), rub vždy o jedno víc. Tabule: list 16 = 41, list 20 = 49, list 23 = 51 (pole sken_jinde,
+    protože ve skenu předchází listu 21). Tiráž = 71. Skeny 1–2, 4, 10, 42, 50, 52 a 72–76 jsou desky a prázdné strany.
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK: originál je ITALSKY (Brescia 1571, autor z Novary; severoitalské tvary dui, venirà, adimandare). Pole `de` obsahuje
+  italský text v pravopise tisku (v na začátku slova, u uvnitř: vna, hauere; &; h), ſ → s, vlnovky a zkratky rozepsané. Vynech
+  záhlaví (RAGIONAMENTO / DEL FAR LE BATTAGLIE), číslo listu, signatury a kustody.
+
+  STRUKTURA: úroveň 1 = titul, věnování, obsah, předmluva „Girolamo Cataneo a' lettori“ (1 r), redakční nadpis rozhovoru podle
+  živého záhlaví (2 r); úroveň 3 = tabulky poměrů (4 v) a nadpisy obrazců („Prima figura“). Každá replika rozhovoru je blok `odstavec` a začíná tučným jménem mluvčího.
+
+  TERMINOLOGIE: battaglia = šik, ordinanza = pochodový šik, lunghezza / larghezza šiku = hloubka / šířka, armati = pikenýři ve zbroji,
+  picche secche a disarmati = pikenýři bez zbroje, armare la battaglia = obestavět šik; podrobně zdroje/ZADANI_AGENTUM.md.
+  Kniha cataneo-1574 je anglický překlad jiného autorova spisu (Tavole brevissime, Brescia 1563) o témže předmětu.

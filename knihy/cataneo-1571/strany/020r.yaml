@@ -1,0 +1,43 @@
+id: 020r
+list: '20'
+strana: recto
+sken: 49
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: obrazec-020r.jpg
+  popis: |-
+    Skládaná tabule se čtyřmi obrazci, které ukazují druhý způsob: jak se šik skládá z vojska pochodujícího po kompaniích. Nahoře devatenáctý, pod ním dvacátý, dole vedle sebe jednadvacátý a dvaadvacátý obrazec. Pochod směřuje doprava.
+- typ: nadpis
+  uroven: 3
+  de: 'Decima nona Figura; Ordinanza che marchia Capitano, per Capitano.'
+  cs: 'Devatenáctý obrazec: pochodový šik {Ordinanza}, který pochoduje kapitán {Capitano} za kapitánem'
+- typ: obrazek
+  soubor: obrazec-020r-b.jpg
+  popis: |-
+    Úzký vodorovný pruh přes celou tabuli složený z 19 stejně dlouhých kompanií za sebou. Každá má na obou koncích příčkou oddělené krátké políčko: pikenýry ve zbroji na čele a na konci, mezi nimi pikenýry bez zbroje. Pod pruhem je nápis přeložený v nadpisu.
+- typ: nadpis
+  uroven: 3
+  de: 'Vigesima Figura.'
+  cs: 'Dvacátý obrazec'
+- typ: obrazek
+  soubor: obrazec-020r-c.jpg
+  popis: |-
+    Týchž 19 kompanií při skládání šiku: každá další vystupuje o svou šířku stranou, po pravé ruce pochodu, takže tvoří schody klesající zprava doleva. Krátká políčka na koncích kompanií opět znamenají pikenýry ve zbroji. Bez číslic a nápisů.
+- typ: nadpis
+  uroven: 3
+  de: 'Vigesima prima Figura.'
+  cs: 'Jednadvacátý obrazec'
+- typ: obrazek
+  soubor: obrazec-020r-d.jpg
+  popis: |-
+    Kompanie postavené vedle sebe do šiku: 19 svislých pruhů pikenýrů bez zbroje, nahoře a dole příčný pás pikenýrů ve zbroji. Nad obrazcem „Larga huomini 95. per fila.“ – šířka 95 mužů v řadě, vlevo svisle „Longa file 52.“ – hloubka 52 řad.
+- typ: nadpis
+  uroven: 3
+  de: 'Vigesima seconda Figura.'
+  cs: 'Dvaadvacátý obrazec'
+- typ: obrazek
+  soubor: obrazec-020r-e.jpg
+  popis: |-
+    Hotový šik obestavěný pikenýry ve zbroji: číslice 7 na čele (nahoře), 7 v týlu (dole), 7 na levém a 6 na pravém boku. Nad obrazcem „Larga huomini 108. per fila.“ – šířka 108 mužů v řadě, vlevo svisle „Lunga file 46.“ – hloubka 46 řad.

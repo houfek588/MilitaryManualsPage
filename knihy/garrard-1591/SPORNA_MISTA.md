@@ -5,7 +5,7 @@ Přepis EEBO-TCP (A01504, CC0) ověřený na skenu, překlad a nezávislá reviz
 Všechny strany mají `stav: zkontrolovano` a `overeno_clovekem: false`.
 
 ## Rozhodnutí a sjednocení
-- **Český název** „Umění války“ je překlad titulu; autor edice ho zatím nepotvrdil.
+- **Český název** „Umění války“ je překlad titulu; potvrdil autor edice 2026-12-24.
 - **Stránkování** sleduje tisk, čísla 79 a 80 v něm chybějí. Chybně tištěná čísla (85, 88, 163, 166, 167 místo 87, 90, 165, 168, 171)
   jsou opravena. Vynechány jsou jen prázdné snímky, dvakrát vyfocené dvoustrany a stránky pod složenými tabulemi.
 - **Seznam tiskových chyb** z předtištěných listů je v překladu proveden, `de` zůstává podle tisku a změnu uvádí poznámka.

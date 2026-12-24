@@ -1,0 +1,37 @@
+id: 030r
+list: '30'
+strana: recto
+sken: 69
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    saranno file 37, à fanti 50, per fila di archibugieri; come vi mostro in questa quarantesima seconda figura.
+  cs: |-
+    bude to 37 řad {file} po 50 arkebuzírech {archibugieri}, jak vám ukazuji na tomto dvaačtyřicátém obrazci.
+- typ: nadpis
+  uroven: 3
+  de: Quarantesima seconda Figura.
+  cs: Dvaačtyřicátý obrazec
+- typ: obrazek
+  soubor: obrazec-030r.jpg
+  popis: |-
+    Prostor obsazený arkebuzíry: prázdný ležící obdélník bez nápisů a čísel. Podle textu představuje 37 řad po 50 arkebuzírech.
+- typ: odstavec
+  de: |-
+    Et volendo sapere quanti archibugieri vorranno à douer armare esso sito; si moltiplicarà file 37, con huomini 50, per fila, faranno hnomini 1850, d'archibugieri, & il simile si farà volendo armare esso sito di Caualli; hauendo ridotto la lunghezza, & larghezza di esso sito à piedi, (come di sopra vi ho mostrato) che quel di sopra è piedi 200, in lunghezza, & in larghezza piedi 150; & volendo fare la testa alla lunghezza del sito, si partirà piedi 200, per piedi 5, di larghezza, (come di sopra s'è detto, di voler dare per cauallo piedi 5, di larghezza) ne venirà caualli 40, per fila; & volendo sapere quante file sono, si partirà piedi 150, per piedi 10 (come di sopra si è detto di voler dare per lunghezza, à ciascun cauallo) ne venirà file 15, à caualli 40, per fila, come vi dimostro nella quarantesima terza figura qui sotto.
+  cs: |-
+    Chceme-li vědět, kolik arkebuzírů je k obsazení tohoto prostoru potřeba, vynásobí se 37 řad 50 muži v řadě a vyjde 1850 arkebuzírů.[^1] Podobně se postupuje, má-li se týž prostor obsadit jezdci {Caualli}. Jeho délka a šířka se převedou na stopy {piedi}, jak jsem vám ukázal výše; zmíněný prostor má 200 stop na délku a 150 stop na šířku. Má-li čelo {testa} stát po délce prostoru, vydělí se 200 stop 5 stopami šířky (výše bylo řečeno, že každý kůň má dostat 5 stop do šířky) a vyjde 40 jezdců v řadě. Chceme-li vědět, kolik bude řad, vydělí se 150 stop 10 stopami (které má podle výše řečeného dostat každý kůň do hloubky) a vyjde 15 řad po 40 jezdcích, jak vám ukazuji na třiačtyřicátém obrazci zde dole.
+- typ: nadpis
+  uroven: 3
+  de: Quarantesima terza Figura.
+  cs: Třiačtyřicátý obrazec
+- typ: obrazek
+  soubor: obrazec-030r-b.jpg
+  popis: |-
+    Prostor obsazený jízdou: prázdný ležící obdélník bez nápisů a čísel. Podle textu představuje 15 řad po 40 jezdcích.
+poznamky:
+- n: 1
+  text: V tisku chybně „hnomini“ místo „huomini“.

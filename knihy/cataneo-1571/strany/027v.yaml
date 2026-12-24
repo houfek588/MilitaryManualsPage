@@ -1,0 +1,37 @@
+id: 027v
+list: '27'
+strana: verso
+sken: 64
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    & ancor saperete quanto circonda la circonferentia di tal alloggiamento come nel mio libro di fortificationi assai ne ho detto; con questo ordine si darà il modo di mostrare al buon soldato, tutto quello che deue tenere in saper far le cose sopradette.
+  cs: |-
+    a zjistíte i to, jak velký je obvod takového tábora {alloggiamento}, o čemž jsem dost řekl ve své knize o opevňování.[^1] Tímto postupem se dobrému vojákovi {soldato} ukáže vše, čeho se má držet, aby uměl výše uvedené věci provést.
+- typ: odstavec
+  de: |-
+    Et ponerò adunque che si voglia armare vn sito, ouero vedere quanti huomini vi possano stare in battaglia, hauendosi però prima fatto bene familiare con li passi andanti il passo di msura di piedi 5, & che due passi andanti siano vn passo, & tal sito sia lungo di misura passi andanti 80, che sono di misura passi 40, & largo passi andanti 60. che sono di misura passi 30, come vi mostro nella trigesima sesta figura.
+  cs: |-
+    Dejme tedy tomu, že se má obsadit prostor neboli zjistit, kolik mužů se do něj vejde v šiku {battaglia}. Předtím si ovšem [voják] musí pomocí běžných kroků {passi andanti} dobře osvojit měřený[^2] krok {passo} o 5 stopách {piedi}, přičemž dva běžné kroky dají jeden [měřený] krok. Prostor ať je dlouhý 80 běžných kroků, to jest 40 kroků měřených, a široký 60 běžných kroků, to jest 30 kroků měřených, jak vám ukazuji na šestatřicátém obrazci.
+- typ: nadpis
+  uroven: 3
+  de: Trigesima sesta Figura.
+  cs: Šestatřicátý obrazec
+- typ: obrazek
+  soubor: obrazec-027v.jpg
+  popis: |-
+    Půdorys prostoru, který se má obsadit: prázdný obdélník postavený na výšku. Nahoře „Larga passi 30.“ – šířka 30 kroků, vlevo svisle „Lunga passi 40.“ – délka 40 kroků (měřených, o 5 stopách).
+- typ: odstavec
+  de: |-
+    Et hor volendolo armarlo di picche tra armate, & disarmate; per far questo prima si ha da vedere, quante picche ci vorranno ad armare esso sito tra armate, & disarmate, in questo modo multiplicando i passi 40. della lunghezza, & passi 30, della larghezza, per piedi 5, lunghezza della misura, ne veniranno piedi 200, per la lunghezza; & per la larghezza piedi 150; & volendo far la lunghezza del sito la testa della battaglia, si partiranno piedi 200, per piedi 3,
+  cs: |-
+    Má-li se nyní obsadit pikenýry ve zbroji i bez zbroje, je nejprve třeba zjistit, kolik pikenýrů ve zbroji i bez zbroje dohromady bude k jeho obsazení potřeba, a to takto: 40 kroků délky a 30 kroků šířky se vynásobí 5 stopami, což je délka této míry [kroku], a vyjde 200 stop na délku a 150 stop na šířku. Má-li čelo {testa} šiku stát po délce prostoru, vydělí se 200 stop 3 stopami,
+poznamky:
+- n: 1
+  text: |-
+    Hrabě Alberico tu mluví za autora. Míněna je patrně Cataneova *Opera nuova di fortificare, offendere et difendere* (1564); na jeho starší spisy naráží už [[002r|list 2 r]].
+- n: 2
+  text: V tisku chybně „msura“ místo „misura“.

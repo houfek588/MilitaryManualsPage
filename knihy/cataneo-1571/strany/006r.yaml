@@ -1,0 +1,48 @@
+id: 006r
+list: '6'
+strana: recto
+sken: 21
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - ['5 4/5', 'Come 29 a, 5, cinque volte, e quattro quinti più larga, che lunga, la Battaglia.']
+  cs:
+  - ['5 4/5', '29 ku 5: šik {Battaglia} je pět a čtyři pětiny krát širší než hlubší.[^1]']
+- typ: odstavec
+  de: |-
+    In tutte le sopradette proportioni, di far la Battaglia tanto larga, come lunga, ouero d'inegualità questi dui modi s'ha d'intendere d'huomini non di terreno; perche di terreno, all'vn' e l'altro modo facendo i calcoli, a pieno se ne dara amaestramento.
+  cs: |-
+    Ve všech výše uvedených proporcích {proportioni}, ať se dělá šik stejně široký jako hluboký, nebo šik nerovné proporce, se tyto dva způsoby rozumějí co do mužstva, ne co do plochy; o ploše totiž podám úplné poučení, až budeme u obou způsobů provádět výpočty.
+- typ: odstavec
+  de: |-
+    C. Seb. Signor Conte assai mi pare d'hauerui inteso in quanto alla proportione d'vgualità, & quella d'inegualità, cioè tanto larga, come lunga; ouero più larga, che lunga, intendendo d'huomini, all'vno, & l'altro modo; ma pero haurei à caro che me lo mostraste con essempio.
+  cs: |-
+    **Hrabě Sebastiano.** Pane hrabě, myslím, že jsem vám dost dobře porozuměl, pokud jde o proporci rovnosti a proporci nerovnosti, tedy o šik stejně široký jako hluboký, nebo širší než hlubší, v obou případech co do počtu mužů. Byl bych však rád, kdybyste mi to ukázal na příkladu.
+- typ: odstavec
+  de: |-
+    C. Alb. Molto mi pare cosa honesta, di douerui contentare. Perciò sopra questo ponerò di voler fare vna Battaglia quadra di numero d'huomini, cioè tanti huomini di larghezza, come di lunghezza, & siano fanti 5000. tra picche armate, & disarmate, & per far tal battaglia, si piglierà nelle tauole di sopra, i numeri della proportione di egualità, che sono come, 1 à 1.
+  cs: |-
+    **Hrabě Alberico.** Pokládám za zcela slušné vám vyhovět. Vezmu tedy za příklad, že chci postavit šik čtvercový co do počtu mužů {quadra di numero d'huomini}, to jest s tolika muži do šířky, kolik jich je do hloubky, a že mám 5000 pěšáků {fanti}, pikenýrů ve zbroji {picche armate} i bez zbroje dohromady. K sestavení takového šiku se z výše uvedených tabulek vezmou čísla proporce rovnosti, která jsou 1 ku 1.
+- typ: odstavec
+  de: |-
+    Et volendo far questo si concierà la regola come qui sotto si vede, cioè mettendo prima la proportione d'vgualità per prima, & seconda, & il numero di soldati per la Terza.
+  cs: |-
+    K tomu se sestaví trojčlenka {regola}, jak je vidět zde dole: nejprve se jako první a druhé [číslo] zapíše proporce rovnosti a jako třetí počet vojáků {soldati}.
+- typ: tabulka
+  de:
+  - ['Prima', 'Seconda', 'Terza']
+  - ['1', '1', '5000']
+  cs:
+  - ['První', 'Druhé', 'Třetí']
+  - ['1', '1', '5000']
+- typ: odstavec
+  de: |-
+    Et fatto questo si multiplicarà il numero secondo col numero terzo, di soldati, cioè, 1. con 5000. faranno 5000. & 5000. si partirà per il numero primo, ne venirà pur 5000. & di 5000. si piglierà la sua radice, che sarà, 70. & file 70. d'huomini saranno in lunghezza, & larghezza della battaglia, & auanza, 100. huomini; & huomini 100. si partiranno, per 70. ne venirà 1. & 1. si aggiungerà à 70, faranno 71, di larghezza, & auanza huomini, 30. cosi la battaglia sarà lunga file 70. & larga fanti 71. per fila perche quell'vno, che entra
+  cs: |-
+    Pak se druhé číslo vynásobí třetím, tedy počtem vojáků: 1 krát 5000 je 5000. Těch 5000 se vydělí prvním číslem a vyjde opět 5000. Z 5000 se vezme odmocnina {radice}, která je 70; šik tedy bude mít 70 řad {file} do hloubky a [70 mužů] do šířky a 100 mužů zbude. Těchto 100 mužů se vydělí 70 a vyjde 1; ta se přičte k 70 a šířka bude 71 a zbude 30 mužů. Šik tak bude hluboký 70 řad a široký 71 pěšáků v řadě, protože ta jedna, která vyjde
+poznamky:
+- n: 1
+  text: |-
+    Lunghezza (délka) je v celé knize rozměr šiku od čela k týlu, tedy hloubka (počet řad), larghezza (šířka) počet mužů v řadě.

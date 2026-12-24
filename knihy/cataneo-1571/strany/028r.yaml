@@ -1,0 +1,38 @@
+id: 028r
+list: '28'
+strana: recto
+sken: 65
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    come si è supposto di voler dare à ogni vno di fanti per larghezza piedi 3, ne veniranno fanti 66, per fila di larghezza, & auanza piedi 2, di terreno, di quali non si tiene conto. Et de i piedi 150, si faranno, le file in lunghezza partendo 150, per piedi 7, come si è supposto di dare à ciascun fante per lunghezza, ne venirà file 21; cosi volendo armare il sopradetto sito, gli vorranno file 21, à fanti 66, per fila, tra picche armate, & disarmate; come vi dimostra la figura trigesima settima;
+  cs: |-
+    protože jsme předpokládali, že každý pěšák {fante} dostane do šířky 3 stopy {piedi}. Vyjde 66 pěšáků v řadě {fila} do šířky a zbudou 2 stopy místa, k nimž se nepřihlíží. Ze 150 stop se udělají řady do hloubky: 150 se vydělí 7 stopami, které podle předpokladu dostane každý pěšák do hloubky, a vyjde 21 řad.[^1] K obsazení uvedeného prostoru je tedy potřeba 21 řad po 66 pěšácích, pikenýrech ve zbroji {picche armate} i bez zbroje, jak vám ukazuje sedmatřicátý obrazec.
+- typ: nadpis
+  uroven: 3
+  de: Trigesima settima Figura.
+  cs: Sedmatřicátý obrazec
+- typ: obrazek
+  soubor: obrazec-028r.jpg
+  popis: |-
+    Šik, který vyplní prostor z obrazce 36: prázdný obdélník ležící na delší straně. Nahoře „Larga fanti 66. per fila.“ – šířka 66 pěšáků v řadě (začátek nápisu je v tisku setřelý), vlevo svisle „Lunga file 21.“ – hloubka 21 řad.
+- typ: odstavec
+  de: |-
+    Et volendo vedere, quante picche gli anderanno; si moltiplicarà file 21, con fanti 66, per fila, faranno fanti 1386; & fanti 1386, gli andarà trà picche armate, & disarmate à voler armare esso sito. Et volendo armare ancora detto sito con proportione de gli armati la testa, coda, & i due fianchi, si ponerà che in huomini 1386, gli siano armati 550; & volendo armare la testa, coda, & i due fianchi proportionatamente, si farà in questo modo; si sommarà insieme la lunghezza, & la larghezza della battaglia, cioè 21, con 66, faranno 87, & si conciarà la regola, come qui sotto; & come ancor vi dissi nella dichiaratione della settima figura.
+  cs: |-
+    Chceme-li vědět, kolik pikenýrů se tam vejde, vynásobí se 21 řad 66 pěšáky v řadě a vyjde 1386 pěšáků; tolik pikenýrů ve zbroji i bez zbroje dohromady je k obsazení toho prostoru potřeba. Má-li se v tomto prostoru také poměrně obestavět muži ve zbroji {armati} čelo {testa}, týl {coda} a oba boky {fianchi}, dejme tomu, že mezi 1386 muži je jich ve zbroji 550. K poměrnému obestavění čela, týlu a obou boků se postupuje takto: sečte se hloubka a šířka šiku {battaglia}, tedy 21 a 66, což je 87, a sestaví se trojčlenka {regola}, jak je zde dole a jak jsem vám řekl už při výkladu sedmého obrazce.[^2]
+- typ: tabulka
+  de:
+  - ['Prima', 'Seconda', 'Terza']
+  - ['87', '21', '550']
+  cs:
+  - ['První', 'Druhé', 'Třetí']
+  - ['87', '21', '550']
+poznamky:
+- n: 1
+  text: Zbudou 3 stopy (21 × 7 = 147), o nichž se autor nezmiňuje.
+- n: 2
+  text: Viz [[011v|list 11 v]]; tam se místo počtu řad a mužů sčítají čísla poměru 7 ku 3.

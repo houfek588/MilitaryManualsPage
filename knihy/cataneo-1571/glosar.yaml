@@ -1,0 +1,124 @@
+# Knižní specifika a přepisy glosáře pro cataneo-1571 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/it.yaml. Knižní hesla mají při kolizi tvarů přednost.
+
+hesla:
+- id: pochodovy-sik
+  tvary: [ordinanza, ordinanze]
+  pozn: Ordinanza – mužstvo seřazené k pochodu v dlouhém proudu po několika mužích v řadě; z něj se skládá šik k boji (battaglia).
+- id: sik
+  tvary: [battaglia, battaglie, Battaglia, Battaglie]
+  pozn: Battaglia – podle autora „jednolité těleso dobře seřazených vojáků“ s píkami, na čele, v týlu a po bocích obestavěné muži ve zbroji; arkebuzíři a jízda do něj nepatří.
+- id: ctverec-plochy
+  tvary: [quadra di terreno, battaglia quadra di terreno, Battaglia quadra di terreno]
+  pozn: Quadra di terreno – šik, který má na délku i na šířku stejně místa. Protože muž potřebuje do hloubky 7 stop a do šířky 3, stojí v řadě 2 1/3krát víc mužů, než je řad (poměr 7 ku 3).
+- id: ctverec-muzstva
+  tvary: [quadra d'huomini, battaglia quadra d'huomini, quadra di numero d'huomini, battaglia quadra di numero d'huomini, battaglia quadra di numero di gente, quadre d'huomini]
+  pozn: Quadra d'huomini – šik, který má stejně řad jako mužů v řadě; v terénu je proto asi 2 1/3krát hlubší než širší.
+- id: ctvercovy-sik
+  cs: čtvercový šik
+  kategorie: jednotky
+  tvary: [battaglia quadra, battaglie quadre]
+  hledat: ['\bčtvercov\w* šik\w*']
+  pozn: Battaglia quadra – šik o pravoúhlých stranách; autor rozlišuje čtverec co do mužstva a co do plochy.
+- id: pikenyr-ve-zbroji
+  cs: pikenýr ve zbroji
+  kategorie: jednotky
+  tvary: [armati, picche armate, picca armata, huomini armati, fanti armati, armato]
+  hledat: ['\bpikenýr\w* ve zbroji', '\bmuž\w* ve zbroji']
+  pozn: Picche armate, armati – pikenýři v půlzbroji (corsaletto); stavějí se na čelo, do týlu a na oba boky šiku.
+- id: pikenyr-bez-zbroje
+  cs: pikenýr bez zbroje
+  kategorie: jednotky
+  tvary: [picche secche, picche disarmate, disarmati, picca secca]
+  hledat: ['\bpikenýr\w* bez zbroje']
+  pozn: Picca secca, doslova „suchá píka“, též picca disarmata – pikenýr bez půlzbroje; staví se dovnitř šiku.
+- id: nebojovnici
+  vynechat: true
+- id: obestaveni-siku
+  tvary: [armare la battaglia, armar la battaglia, armare, armano]
+- id: rukav-strelcu
+  cs: rukáv (arkebuzírů)
+  tvary: [manica, maniche, manica d'archibugieri, maniche d'archibugieri]
+- id: roh-strelcu
+  tvary: [corni, corno, corni d'archibugieri]
+  pozn: Corni d'archibugieri – malé oddíly arkebuzírů postavené u rohů šiku, vně rukávů.
+- id: kridlo
+  tvary: [ala, ale]
+  pozn: Ala – oddíl jízdy po boku šiku a jeho rukávů arkebuzírů, blíž kyrysníci, dál lehcí jezdci.
+- id: jizdni-ctverhran
+  cs: čtverhran (jízdy)
+  kategorie: jednotky
+  tvary: [squadrone, squadroni]
+  hledat: ['\bčtverhran\w*']
+  pozn: Squadrone – sevřený pravoúhlý oddíl, u autora zejména jízdy.
+- id: kyrysnik
+  tvary: [huomini d'arme, huomo d'arme]
+- id: jizda
+  tvary: [caualleria, Caualleria, caualli, cauallo]
+- id: pulzbroj
+  tvary: [corsaletto, corsaletti, Corsaletto]
+- id: manipul
+  tvary: [manipolo, manipoli]
+  pozn: Manipolo – díl pochodového šiku, který má tolik řad, kolik jich bude mít šik do hloubky; položením manipulů vedle sebe vznikne šik.
+- id: celo
+  tvary: [testa, fronte]
+- id: tyl
+  tvary: [coda]
+- id: bok-siku
+  tvary: [fianco, fianchi]
+- id: bok
+  vynechat: true
+- id: trojclenka
+  tvary: [regola]
+  pozn: Regola (del tre) – autor zapisuje tři známá čísla jako první, druhou a třetí „věc“; výsledek je druhá krát třetí děleno první.
+- id: bezny-krok
+  cs: běžný krok
+  kategorie: miry
+  tvary: [passo andante, passi andanti]
+  hledat: ['\bběžn\w* krok\w*']
+  pozn: Passo andante – krok při obyčejné chůzi; dva běžné kroky dají jeden měřený krok (passo) o pěti stopách.
+- id: krok
+  tvary: [passo, passi]
+  pozn: Passo – měřený krok o 5 stopách.
+- id: stopa
+  tvary: [piede, piedi]
+  pozn: Piede – stopa o 12 uncích; čtvrtinu její délky autor otiskl jako měřítko na 7 r a 27 r.
+- id: unce
+  tvary: [oncia, oncie]
+  pozn: Oncia – zde délková míra, dvanáctina stopy.
+- id: rytir
+  tvary: [Caualiere, caualiere, caualieri]
+- id: meritko
+  tvary: [scaletta, Scaletta]
+- id: ctvrt-lezeni
+  tvary: [quartiere, quartieri]
+- id: teleso-siku
+  cs: těleso šiku
+  kategorie: jednotky
+  tvary: [corpo della battaglia]
+  hledat: ['\btěles\w* šik\w*']
+  pozn: Corpo della battaglia – šik v užším smyslu, sevřená masa pikenýrů bez arkebuzírů a jízdy; přebyteční muži stojí uvnitř tělesa, nebo mimo ně.
+- id: lodron
+  cs: hrabata z Lodronu
+  kategorie: osoby
+  tvary: [Lodrone, casa di Lodrone]
+  hledat: ['\bLodron\w*']
+  pozn: Šlechtický rod z údolí Chiese na pomezí Brescijska a Tridentska, který dal císaři i Benátkám řadu vojevůdců.
+- id: brembato
+  cs: Ottavio Brembato
+  kategorie: osoby
+  tvary: [Ottavio Brembato, Brembato, Brembata]
+  hledat: ['\bBremba[td]\w*']
+  pozn: Hrabě z bergamského rodu, jemuž autor knihu věnoval v srpnu 1571.
+- id: albani-kardinal
+  cs: kardinál Albani
+  kategorie: osoby
+  tvary: [Albano, Cardinale Albano]
+  hledat: ['\bAlbani\w*']
+  pozn: Patrně Giovanni Gerolamo Albani z Bergama, kardinál od roku 1570; podle věnování byla jeho sestra matkou hraběte Davida Brembata.
+- id: brescia
+  cs: Brescia
+  kategorie: mista
+  tvary: [Brescia]
+  hledat: ['\bBresci\w*']
+  pozn: Lombardské město pod vládou Benátek; Cataneo tam působil a vydával své spisy.

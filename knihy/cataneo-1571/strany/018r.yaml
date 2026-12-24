@@ -1,0 +1,29 @@
+id: 018r
+list: '18'
+strana: recto
+sken: 45
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Et à spalla, à spalla che saranno le file delle picche secche l'vna all'altra; si commetterà à quello ch'è alla coda, che faccia delle file armate che marchiano alla coda delle picche secche, ancor file 95, à fanti 10, per fila d'armati, con la spalla à schena delle picche secche, & fatto questo esse file armate voltino la faccia alla schena delle picche secche, come vi dimostro nella figura decima quinta.
+  cs: |-
+    A až budou řady {file} pikenýrů bez zbroje {picche secche} stát jedny vedle druhých, rameno vedle ramene, uloží se tomu, kdo je na konci {coda}, aby z řad ve zbroji, které pochodují za pikenýry bez zbroje, udělal rovněž 95 řad po 10 pěšácích {fanti} ve zbroji, ramenem k zádům pikenýrů bez zbroje. Když je to hotovo, obrátí se tyto řady ve zbroji čelem k zádům pikenýrů bez zbroje, jak vám ukazuji na patnáctém obrazci.
+- typ: nadpis
+  uroven: 3
+  de: 'Decima quinta Figura.'
+  cs: 'Patnáctý obrazec'
+- typ: obrazek
+  soubor: obrazec-018r.jpg
+  popis: |-
+    Složený šik zatím bez boků: nahoře a dole příčný pás pikenýrů ve zbroji, u obou nápis „File 10. à huomini 95. per fila.“ – 10 řad po 95 mužích v řadě. Mezi nimi 19 svislých pruhů, oddíly pikenýrů bez zbroje. Odpovídá [[014v|desátému obrazci]].
+- typ: odstavec
+  de: |-
+    Oltra di questo quello della testa leuerà file tre d'armati, & armerà vn fianco dei fanti 7, per fila, & quello della coda armerà l'altro, con fanti 6, per fila di armati; come vi dimostro nella figura decima sesta.
+  cs: |-
+    Potom ten, kdo je na čele {testa}, odebere tři řady pikenýrů ve zbroji {armati} a obestaví jimi jeden bok {fianco} po 7 pěšácích v řadě, a ten, kdo je v týlu, obestaví druhý bok po 6 pěšácích ve zbroji v řadě,[^1] jak vám ukazuji na [[018v|šestnáctém obrazci]].
+poznamky:
+- n: 1
+  text: |-
+    Tři řady dají 3 × 95 = 285 mužů. Na bok po 7 mužích je jich při hloubce 46 řad třeba 322, na bok po 6 mužích 276; chybějících 37 doplní 9 mužů, kteří přebudou v týlu, a 28 zbylých z výpočtu na [[014r|listu 14 r]].

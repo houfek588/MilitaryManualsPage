@@ -1,0 +1,32 @@
+id: titul
+list: '[titul]'
+strana: recto
+sken: 3
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    MODO DI FORMARE CON PRESTEZZA LE MODERNE BATTAGLIE DI PICCHE, ARCHIBVGIERI, ET CAVALLERIA;
+  cs: |-
+    Způsob, jak rychle sestavit moderní šiky pikenýrů, arkebuzírů a jízdy
+- typ: odstavec
+  de: |-
+    CON TRE AVISI DEL MODO DEL MARCHIARE; IN MODO DI DIALOGO.
+  cs: |-
+    s trojím poučením o způsobu pochodu, ve formě rozhovoru.
+- typ: odstavec
+  de: |-
+    Di nuouo dato in luce per Girolamo Cataneo Nouarese.
+  cs: |-
+    Nově vydal Girolamo Cataneo z Novary.
+- typ: odstavec
+  de: |-
+    IN BRESCIA, APPRESSO FRANCESCO, ET PIETRO MARIA DE' MARCHETTI FRATELLI. M. D. LXXI.
+  cs: |-
+    V Brescii, u bratří Francesca a Pietra Marii Marchettiových, 1571.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Signet nad údajem o vydání ukazuje delfína ovinutého kolem kotvy. Marchettiové byli nakladatelé; tiskaře jmenuje [[kolofon|tiráž na konci knihy]].

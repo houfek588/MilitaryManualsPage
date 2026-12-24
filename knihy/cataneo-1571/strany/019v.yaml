@@ -1,0 +1,40 @@
+id: 019v
+list: '19'
+strana: verso
+sken: 48
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    d'armati, & auanzano huomini 8, d'armati; & huomini 8, d'armati che auanzano, sono nel corpo della battaglia.
+  cs: |-
+    [všichni] ve zbroji {armati}. Zbude 8 mužů ve zbroji a těchto 8 zbylých mužů ve zbroji stojí uvnitř tělesa šiku {corpo della battaglia}.
+- typ: nadpis
+  uroven: 3
+  de: 'Decima ottaua Figura.'
+  cs: 'Osmnáctý obrazec'
+- typ: obrazek
+  soubor: obrazec-019v.jpg
+  popis: |-
+    Šik s boky zesílenými o jednu řadu: číslice 7 na čele (nahoře), 7 v týlu (dole), 8 na levém a 7 na pravém boku; vnitřní pole je prázdné. Nad obrazcem „Larga huomini 108. per fila.“ – šířka 108 mužů v řadě. Hloubka 46 řad u kresby napsána není.
+- typ: odstavec
+  de: |-
+    C. Seb. Bellissimo, & ingenioso è questo primo modo, Sig. Conte mio, però seguite à gli altri due, che mi struggo come neue al Sole, fino che non mi vengon da voi esplicati.
+  cs: |-
+    **Hrabě Sebastiano.** Překrásný a důmyslný je tento první způsob, pane hrabě. Pokračujte tedy dalšími dvěma, protože taju [touhou] jako sníh na slunci, dokud mi je nevyložíte.
+- typ: odstavec
+  de: |-
+    C. Alb. Veramente che si fattamente m'allegra l'inclination ardente che veggo in voi alle cose grandi, che rendono gli huomini illustri, & immortali che mi liquefarei tutto per sodisfarui in parte, per tanto seguirò al secondo.
+  cs: |-
+    **Hrabě Alberico.** Opravdu mě tak těší vroucí náklonnost, kterou u vás vidím k velkým věcem, jež dělají lidi slavnými a nesmrtelnými, že bych se celý rozplynul, jen abych vám aspoň zčásti vyhověl. Přejdu tedy k druhému.
+- typ: odstavec
+  de: |-
+    Il secondo modo di far la battaglia; prima si deue hauere il calcolo della battaglia nella memoria, come di sopra si è mostrato in quella proportione, che si vorrà fare essa battaglia; Et volendo che l'essercito marchia compagnia per compagnia, come vi dimostro nella figura decima nona.
+  cs: |-
+    Druhý způsob, jak sestavit šik {battaglia}: nejprve je třeba mít v paměti výpočet šiku, jak bylo ukázáno výše, a to v té proporci {proportione}, v jaké ho chceme postavit. A má-li vojsko {essercito} pochodovat kompanie {compagnia} za kompanií, jak vám ukazuji na [[020r|devatenáctém obrazci]], [postupuje se takto].[^1]
+poznamky:
+- n: 1
+  text: |-
+    Věta je v tisku ukončena tečkou, ale zůstala bez přísudku; samotný návod následuje až za tabulí na [[021r|listu 21 r]].

@@ -1,0 +1,54 @@
+id: 023r
+list: '23'
+strana: recto
+sken: 56
+sken_jinde:
+  obrazek: https://iiif.archive.org/iiif/mododiformarecon00cata%2451/full/{sirka},/0/default.jpg
+  strana: https://archive.org/details/mododiformarecon00cata/page/n50/mode/1up
+  popis: sken č. 51 (tabule je v exempláři vevázaná až za listem 20)
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: obrazec-023r.jpg
+  popis: |-
+    Celá skládaná tabule se čtyřmi obrazci třetího způsobu pochodu: nahoře po celé šířce pochodový šik v manipulech (obrazec 25), pod ním tytéž manipuly stupňovitě rozestavené (obrazec 26), dole uprostřed šik složený z manipulů (obrazec 27) a vpravo od něj hotový šik (obrazec 28).
+- typ: nadpis
+  uroven: 3
+  de: Vigesima quinta Figura;
+  cs: Pětadvacátý obrazec[^1]
+- typ: obrazek
+  soubor: obrazec-023r-b.jpg
+  popis: |-
+    Dlouhý úzký pás, pochodový šik rozdělený příčkami na 19 manipulů. První a poslední manipul je bez příček, složený jen z mužů ve zbroji; každý ze 17 manipulů mezi nimi má na obou koncích oddělené políčko, své pikenýry ve zbroji na čele a na konci.
+- typ: nadpis
+  uroven: 3
+  de: Vigesima sesta Figura.
+  cs: Šestadvacátý obrazec[^2]
+- typ: obrazek
+  soubor: obrazec-023r-c.jpg
+  popis: |-
+    Tytéž manipuly při skládání šiku: 19 úzkých obdélníků tvoří schody. V čele je manipul vpravo nahoře a každý další je posunutý o svou šířku stranou, po pravé ruce pochodu. Krajní dva jsou celé z mužů ve zbroji, 17 vnitřních má na obou koncích oddělené políčko pro pikenýry ve zbroji.
+- typ: nadpis
+  uroven: 3
+  de: Vigesima settima Figura.
+  cs: Sedmadvacátý obrazec
+- typ: obrazek
+  soubor: obrazec-023r-d.jpg
+  popis: |-
+    Manipuly už stojí rameno vedle ramene. Vnitřní obdélník je svislými čarami rozdělen na 19 pruhů, vnější pás tvoří pikenýři ve zbroji: nahoře a dole číslo 7 (řady na čele a v týlu), vlevo 8 a vpravo 7 (muži v řadě na bocích).
+- typ: nadpis
+  uroven: 3
+  de: Vigesima ottaua Figura.
+  cs: Osmadvacátý obrazec
+- typ: obrazek
+  soubor: obrazec-023r-e.jpg
+  popis: |-
+    Hotový šik bez vyznačených manipulů: vnější a vnitřní obdélník. Nahoře „Larga huomini 108. per fila.“ – šířka 108 mužů v řadě, vlevo svisle „Lunga file 46.“ – hloubka 46 řad. V pásu mužů ve zbroji stojí nahoře a dole číslo 7, vlevo 8 a vpravo 7.
+poznamky:
+- n: 1
+  text: |-
+    Skládaná tabule má v tisku mylně číslo listu 20, v tomto exempláři perem přepsané na 23. Ve skenu je vevázaná už za listem 20; sem patří podle textu i podle kustody „Vigesima quinta“ na [[022v|listu 22 v]].
+- n: 2
+  text: |-
+    Podle výkladu na [[024r|listu 24 r]] má manipulů být 21: dva celé ve zbroji, osmnáct po pěti mužích v řadě a jeden po třech. Obrazce 25 a 26 jich mají jen 19, tedy o dva vnitřní méně; vnitřek obrazce 27 (18 + 1 = 19 pruhů) s textem souhlasí.

@@ -1,0 +1,63 @@
+id: 004v
+list: '4'
+strana: verso
+sken: 18
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    TAVOLE DELLE PROPORTIONI DI quel tanto, che si vorrà, che habbia la larghezza, alla lunghezza d'huomini la Battaglia.
+  cs: |-
+    Tabulky proporcí, jaké má mít šířka šiku k jeho hloubce co do počtu mužů
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Proportione di egualità;
+  cs: |-
+    Proporce {Proportione} rovnosti
+- typ: tabulka
+  de:
+  - ['', 'Come 1 à, 1, cioè tanto larga, che lunga la Battaglia;']
+  cs:
+  - ['', '1 ku 1, to jest šik {Battaglia} je stejně široký jako hluboký.']
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Proportione di inegualità, cioè la Battaglia più larga che lunga.
+  cs: |-
+    Proporce nerovnosti, to jest šik širší než hlubší
+- typ: tabulka
+  de:
+  - ['', 'Come 2 a, 1, due volte più larga, che lunga la Battaglia.']
+  - ['', 'Come 3 a, 1, cioè tre volte più larga, che lunga, la Battaglia.']
+  - ['', 'Come 4 a, 1, cioè quattro volte più larga, che lunga, la Battaglia.']
+  - ['', 'Come 5 a, 1, cioè cinque volte più larga, che lunga, la Battaglia.']
+  - ['', 'Come 6 a, 1, cioè sei volte più larga, che lunga la Battaglia.']
+  - ['1 1/5', 'Come 6 a, 5, vna volta, e vn quinto più larga che lunga, la Battaglia.']
+  - ['1 1/4', 'Come 5 a, 4, vna volta, e vn quarto più larga, che lunga, la Battaglia.']
+  - ['1 1/3', 'Come 4 a, 3, vna volta, e vn terzo piu larga che lunga, la Battaglia.']
+  - ['1 2/5', 'Come 7 a, 5, vna volta, e dui quinti piu larga, che lunga, la Battaglia.']
+  - ['1 1/2', 'Come 3 a, 2, vna volta, e meza piu larga, che lunga, la Battaglia.']
+  - ['1 3/5', 'Come 8 a, 5, vna volta, e tre quinti piu larga, che lunga la Battaglia.']
+  - ['1 2/3', 'Come 5 a, 3, vna volta, e dui terzi piu larga, che lunga, la Battaglia.']
+  - ['1 3/4', 'Come 7 a, 4, vna volta, e tre quarti piu larga, che lunga la Battaglia.']
+  - ['1 4/5', 'Come 9 a, 5, vna volta, e quattro quinti più larga, che lunga la Battaglia.']
+  - ['2 1/5', 'Come 11 a, 5, due volte, e vn quinto piu larga, che lunga la Battaglia.']
+  cs:
+  - ['', '2 ku 1: šik je dvakrát širší než hlubší.']
+  - ['', '3 ku 1, to jest šik je třikrát širší než hlubší.']
+  - ['', '4 ku 1, to jest šik je čtyřikrát širší než hlubší.']
+  - ['', '5 ku 1, to jest šik je pětkrát širší než hlubší.']
+  - ['', '6 ku 1, to jest šik je šestkrát širší než hlubší.']
+  - ['1 1/5', '6 ku 5: šik je jeden a jednu pětinu krát širší než hlubší.']
+  - ['1 1/4', '5 ku 4: šik je jeden a jednu čtvrtinu krát širší než hlubší.']
+  - ['1 1/3', '4 ku 3: šik je jeden a jednu třetinu krát širší než hlubší.']
+  - ['1 2/5', '7 ku 5: šik je jeden a dvě pětiny krát širší než hlubší.']
+  - ['1 1/2', '3 ku 2: šik je jeden a půl krát širší než hlubší.']
+  - ['1 3/5', '8 ku 5: šik je jeden a tři pětiny krát širší než hlubší.']
+  - ['1 2/3', '5 ku 3: šik je jeden a dvě třetiny krát širší než hlubší.']
+  - ['1 3/4', '7 ku 4: šik je jeden a tři čtvrtiny krát širší než hlubší.']
+  - ['1 4/5', '9 ku 5: šik je jeden a čtyři pětiny krát širší než hlubší.']
+  - ['2 1/5', '11 ku 5: šik je dva a jednu pětinu krát širší než hlubší.']

@@ -1,0 +1,26 @@
+id: 012r
+list: '12'
+strana: recto
+sken: 33
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Figura sertima.
+  cs: |-
+    Sedmý obrazec
+- typ: obrazek
+  soubor: obrazec-012r.jpg
+  popis: |-
+    Téměř pravidelný čtverec s dvěma úzkými svislými pruhy po stranách, v levém číslice 7, v pravém 6: na jednom boku stojí po celé hloubce šiku 7 a na druhém 6 mužů ve zbroji v řadě. Nahoře nápis „Larga Fanti 108. per fila.“ – šířka 108 pěšáků v řadě, uprostřed „Battaglia quadra di terreno.“ – šik čtvercový co do plochy, vlevo svisle „Lunga file 46.“ – hloubka 46 řad, vpravo měřítko „Lunga passi 50.“ – délka 50 kroků.
+- typ: odstavec
+  de: |-
+    Et auanza huomini 2, armati, i quali si aggiungeranno con armati 1400, faranno 1402, & di questi 1402, si armarà la testa, & coda della battaglia; Hor per armar la testa, & coda della battaglia, si caueranno huomini 13, per fila di armati in lunghezza, da huomini 108, per fila in larghezza della battaglia, restarà 95; & huomini 1402, si partiranno per 95, ne venirà file 14, à huomini 95, per fila di armati; & di 14, se ne metterà file 7, alla testa, & altretante alla coda della battaglia, & la battaglia sarà lunga file 46, à huomini 108, per fila, con fanti 7, da vn fianco, & dall'altro fanti 6, per fila di armati in lunghezza, & 7, file alla testa, & altretante alla coda d'armati, in larghezza, & auanza huomini 27, d'armati, iquali si accommoderanno come vi ho mostrato nella figura quarta, & come vi dimostro nelle figure ottaua,
+  cs: |-
+    A zbudou 2 muži ve zbroji {armati}. Ti se přičtou k 1400 mužům ve zbroji, dá to 1402 a z těchto 1402 se obestaví čelo {testa} a týl {coda} šiku {battaglia}. K obestavění čela a týlu se od 108 mužů v řadě {fila} do šířky šiku odečte 13 mužů ve zbroji v řadě, kteří stojí po celé hloubce [na bocích]; zůstane 95. Pak se 1402 mužů vydělí 95 a vyjde 14 řad po 95 mužích ve zbroji. Z těchto 14 řad se jich 7 postaví na čelo a stejně tolik do týlu šiku. Šik bude hluboký 46 řad po 108 mužích v řadě, se 7 pěšáky {fanti} ve zbroji v řadě na jednom boku {fianco} a 6 na druhém po celé hloubce a se 7 řadami mužů ve zbroji na čele a stejně tolika v týlu po celé šířce. Zbude 27 mužů ve zbroji.[^1] Ti se umístí, jak jsem vám ukázal na [[008v|čtvrtém obrazci]] a jak vám ukazuji na [[012v|osmém]]
+poznamky:
+- n: 1
+  text: |-
+    Správně zbude 72 mužů, protože 14 krát 95 je 1330 a do 1402 chybí 72. V tisku jsou zřejmě přehozené číslice; na [[018v|listu 18 v]] autor sám uvádí 72.

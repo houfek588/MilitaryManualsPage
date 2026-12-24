@@ -366,7 +366,7 @@ V.strana = id => {
     <button type="button" class="tl" id="prepinac-sken" aria-pressed="${skenZap}">${skenZap ? 'Skrýt sken' : 'Zobrazit sken'}</button></div>${sekce}${nav}
     <div class="strana-layout"><div class="ctecka">${zahlaviSloupcu}${obsah}</div>
     <aside class="sken-panel"><a href="${skenUrl(p)}" target="_blank" rel="noopener"><img src="${skenObr(p, 700)}" alt="Sken ${folio(p)}" loading="lazy" onerror="this.alt='Náhled skenu není dostupný (offline?)'"></a>
-    <p class="m">${p.sj ? `Strana v hlavním skenu chybí – náhled: ${esc(p.sj.popis)}.` : `Náhled skenu (${esc(M.sken.kratce || M.sken.instituce)}, ${esc(M.sken.id)}, sken ${p.sken}).`} <a href="${skenUrl(p)}" target="_blank" rel="noopener">Otevřít na ${esc(M.sken.portal || 'webu knihovny')} ↗</a></p></aside></div>${nav}`;
+    <p class="m">${p.sj ? `Strana v hlavním skenu chybí nebo není na svém místě – náhled: ${esc(p.sj.popis)}.` : `Náhled skenu (${esc(M.sken.kratce || M.sken.instituce)}, ${esc(M.sken.id)}, sken ${p.sken}).`} <a href="${skenUrl(p)}" target="_blank" rel="noopener">Otevřít na ${esc(M.sken.portal || 'webu knihovny')} ↗</a></p></aside></div>${nav}`;
 };
 
 V.strany = () => {

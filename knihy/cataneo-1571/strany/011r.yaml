@@ -1,0 +1,29 @@
+id: 011r
+list: '11'
+strana: recto
+sken: 31
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - ['Prima', 'Seconda', 'Terza']
+  - ['7', '3', '5000']
+  cs:
+  - ['První', 'Druhé', 'Třetí']
+  - ['7', '3', '5000']
+- typ: odstavec
+  de: |-
+    Il medesimo ordine si tenerà in ogni altra proportione di battaglia, che si vorrà fare piu larga, che lunga d'huomini, hor si moltiplicarà 3, seconda, con 5000, Terza faranno 15000, & 15000, si partirà per 7, prima ne venirà 2142, & auanza 6, delqual 6, non se ne tiene conto; hor di 2142, si piglierà la sua radice, che sarà 46, & auanza 26, & 26, che auanza ancor esso non se ne tiene conto, come ancor s'è detto; & 46, radice di 2142, si è la lunghezza della battaglia, la sua larghezza, sarà partendo huomini 5000, per 46, lunghezza ne venirà huomini 108, per fila di larghezza della battaglia, & auanza huomini 32, i quali saranno fuora della battaglia, come si è detto nella battaglia quadra d'huomini; cosi la battaglia sarà lunga file 46, larga huomini 108, per fila, come vi dimostro qui nella figura sesta;
+  cs: |-
+    Stejně se bude postupovat u každé jiné proporce {proportione} šiku {battaglia}, který má být co do mužů širší než hlubší. Nyní se vynásobí druhé číslo, 3, třetím, 5000, a dá to 15000. Těch 15000 se vydělí prvním číslem, 7; vyjde 2142 a zbude 6, k čemuž se nepřihlíží. Z 2142 se vezme odmocnina {radice}, která je 46, a zbude 26; ani k tomuto zbytku 26 se nepřihlíží, jak už bylo řečeno. Odmocnina z 2142, tedy 46, je hloubka šiku. Šířku dostaneme, když se 5000 mužů vydělí hloubkou 46: vyjde 108 mužů v řadě {fila} do šířky šiku a zbude 32 mužů, kteří budou mimo šik, jak bylo řečeno u šiku čtvercového co do mužstva {battaglia quadra d'huomini}. Šik tak bude hluboký 46 řad a široký 108 mužů v řadě, jak vám ukazuji zde na šestém obrazci;
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Figura sesta.
+  cs: |-
+    Šestý obrazec
+- typ: obrazek
+  soubor: obrazec-011r.jpg
+  popis: |-
+    Téměř pravidelný čtverec: šik má v terénu stejnou šířku i hloubku, ačkoli v řadě stojí víc mužů, než je řad. Nahoře nápis „Larga Fanti 108. per fila.“ – šířka 108 pěšáků v řadě, uprostřed „Battaglia quadra di terreno.“ – šik čtvercový co do plochy, vlevo svisle „Lunga file 46.“ – hloubka 46 řad, vpravo měřítko „Lunga passi 50.“ – délka 50 kroků.

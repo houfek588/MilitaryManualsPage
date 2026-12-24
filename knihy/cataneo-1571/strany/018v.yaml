@@ -1,0 +1,24 @@
+id: 018v
+list: '18'
+strana: verso
+sken: 46
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: 'Decima sesta Figura.'
+  cs: 'Šestnáctý obrazec'
+- typ: obrazek
+  soubor: obrazec-018v.jpg
+  popis: |-
+    Hotový šik, ze všech stran obestavěný pikenýry ve zbroji: v pásech kolem prázdného vnitřního pole stojí číslice 7 na čele (nahoře), 7 v týlu (dole), 7 na levém a 6 na pravém boku. Nad obrazcem „Larga huomini 108. per fila.“ – šířka 108 mužů v řadě, vlevo svisle „Lunga file 46.“ – hloubka 46 řad.
+- typ: odstavec
+  de: |-
+    Et auanzano armati 72, i quali si accommodaranno ne gli angoli della battaglia, con quello ordine come vi ho dimostrato nella dechiaratione della figura quarta, & come vi dimostro nella decima settima figura.
+  cs: |-
+    Zbude 72 pikenýrů ve zbroji {armati};[^1] ti se rozestaví v rozích šiku {battaglia} tak, jak jsem vám ukázal ve výkladu [[008v|čtvrtého obrazce]] a jak vám ukazuji na [[019r|sedmnáctém obrazci]].
+poznamky:
+- n: 1
+  text: |-
+    Z 2000 pikenýrů ve zbroji stojí 598 na bocích a 1330 (14 řad po 95) na čele a v týlu, zbývá jich tedy 72. Na [[012r|listu 12 r]] je u téhož výpočtu vytištěno 27, zřejmě přehozenými číslicemi.

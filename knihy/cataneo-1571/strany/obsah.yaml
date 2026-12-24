@@ -1,0 +1,60 @@
+id: obsah
+list: '[obsah]'
+strana: recto
+sken: 9
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    TAVOLA DELLE COSE CHE SI CONTIENE NELLA PRESENTE OPFRA.
+  cs: |-
+    Přehled věcí obsažených v tomto díle[^1]
+- typ: odstavec
+  de: |-
+    Dalla prima carta, sino alla quarta, si ritroua il Proemio à i Lettori, che dichiara l'intentione dell'Autore di ciò che si deue trattare nell'opra.
+  cs: |-
+    Od [[001r|prvního listu]] až po [[004r|čtvrtý]] je předmluva ke čtenářům, která vysvětluje autorův záměr, o čem se má v díle pojednat.
+- typ: odstavec
+  de: |-
+    Dalla 4, sino alla 6, carta, si trouerà i numeri proportionali, di quello che si deue fare la Battaglia la larghezza, alla lunghezza.
+  cs: |-
+    Od [[004v|listu 4]] až po [[006r|list 6]] se najdou poměrná čísla, podle nichž se má určit šířka šiku {Battaglia} vůči jeho hloubce.
+- typ: odstavec
+  de: |-
+    Dalla 6, alla 9, carta, si trouerà l'ordine che si deue tenere nel fare vna Battaglia quadra d'huomini, con l'armare essa Battaglia.
+  cs: |-
+    Od [[006r|listu 6]] po [[009r|list 9]] se najde postup, jak sestavit šik čtvercový co do mužstva {Battaglia quadra d'huomini} a jak jej obestavět {armare} [pikenýry ve zbroji].
+- typ: odstavec
+  de: |-
+    Dalle 10, sino alla 15, carta, si ritrouerà l'ordine che si deue tenere nel fare vna battaglia, che sia più larga, che lunga d'huomini col suo armarla.
+  cs: |-
+    Od [[010v|listu 10]] až po [[015r|list 15]] se najde postup, jak sestavit šik, který je co do mužstva širší než hlubší, i s jeho obestavěním.
+- typ: odstavec
+  de: |-
+    Dalle 16, sino alla 22, carta, si ritrouerà l'ordine di fare le battaglie con prestezza.
+  cs: |-
+    Od [[016r|listu 16]] až po [[022r|list 22]] se najde postup, jak sestavovat šiky rychle.
+- typ: odstavec
+  de: |-
+    Dalle 22, fina à 27, carte, si tratta di fare le battaglie con prestezza; con le sue maniche, & corni d'Archibugieri; & ancora le sue Ale d'huomini d'arme, & caualli leggieri.
+  cs: |-
+    Od [[022r|listu 22]] do [[027r|listu 27]] se pojednává o rychlém sestavování šiků s jejich rukávy {maniche} a rohy {corni} arkebuzírů {Archibugieri} a také s křídly {Ale} kyrysníků {huomini d'arme} a lehkých jezdců {caualli leggieri}.
+- typ: odstavec
+  de: |-
+    Dalle 27, fina à 31, carta, si trattarà di armare vn sito, con prestezza, con li passi andanti.
+  cs: |-
+    Od [[027r|listu 27]] do listu 31[^2] se bude pojednávat o tom, jak rychle obsadit prostor s pomocí běžných kroků {passi andanti}.
+- typ: odstavec
+  de: |-
+    IL FINE.
+  cs: |-
+    Konec.
+poznamky:
+- n: 1
+  text: |-
+    V nadpisu má tisk chybně „OPFRA“ místo „OPERA“. Rozsahy listů jsou v tisku jen přibližné. Vlastní předmluva končí už na [[002r|listu 2 r]], kde začíná rozhovor; výklad o rychlém sestavování šiků začíná na [[015r|listu 15 r]].
+- n: 2
+  text: |-
+    Text končí na [[030v|listu 30 v]]; list 31 by byl nečíslovaný list s [[kolofon|tiráží]].

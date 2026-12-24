@@ -1,0 +1,35 @@
+id: 022r
+list: '22'
+strana: recto
+sken: 55
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Vigesima quarta Figura.
+  cs: Čtyřiadvacátý obrazec
+- typ: obrazek
+  soubor: obrazec-022r.jpg
+  popis: |-
+    Půdorys šiku co do plochy téměř čtvercového: velký obdélník a v něm menší, pás mezi nimi jsou pikenýři ve zbroji. Nahoře „Larga huomini 108. per fila.“ – šířka 108 mužů v řadě, vlevo svisle „Lunga file 46.“ – hloubka 46 řad. V horním a dolním pásu stojí číslo 7 (řady na čele a v týlu), v levém 8 a v pravém 7 (muži v řadě na bocích).
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Ne gli angoli, ouero à i due fianchi della battaglia: detto assai del secondo modo, di fare la battaglia con prestezza, seguirò il terzo modo.
+  cs: |-
+    [to jest] v rozích, nebo na obou bocích {fianchi} šiku {battaglia}.[^1] O druhém způsobu, jak rychle postavit šik, bylo řečeno dost; přejdu ke třetímu.
+- typ: odstavec
+  de: |-
+    C. Seb. Illustriss. Signor Conte, assai mi par di hauer inteso l'ordine del primo, & secondo modo; vi prego non mancate di mostrarmi il terzo modo, del far marchiare, & far la battaglia con prestezza.
+  cs: |-
+    **Hrabě Sebastiano.** Nejjasnější pane hrabě, myslím, že jsem postup prvního i druhého způsobu dost dobře pochopil. Prosím vás, abyste mi neopomněl ukázat i třetí způsob, jak pochodovat a rychle postavit šik.
+- typ: odstavec
+  de: |-
+    C. Alb. Signor Conte, l'ordine del terzo modo, è quando si fà marchiare lo essercito manipolo per manipolo, con li suoi armati alla testa, & coda, di ogni particolar manipolo; con vn manipolo tutto di armati, che marchia alla testa de i manipoli, che hanno i disarmati nel mezo, il quale
+  cs: |-
+    **Hrabě Alberico.** Pane hrabě, třetí způsob je ten, že se vojsko {essercito} nechá pochodovat manipul {manipolo} za manipulem a každý jednotlivý manipul má na čele {testa} i na konci {coda} své pikenýry ve zbroji {armati}. V čele manipulů, které mají uprostřed pikenýry bez zbroje {disarmati}, pochoduje jeden manipul složený jen z mužů ve zbroji. Tento
+poznamky:
+- n: 1
+  text: |-
+    Věta navazuje na text [[021r|listu 21 r]], přerušují ji obrazce 23 a 24. Jde o 72 mužů ve zbroji, kteří zbyli uvnitř šiku: v rozích stojí na [[021v|obrazci 23]], na bocích na obrazci 24.

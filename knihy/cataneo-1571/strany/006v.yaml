@@ -1,0 +1,26 @@
+id: 006v
+list: '6'
+strana: verso
+sken: 22
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    70, in 100, se aggiungerà à 70, fanno fanti 71, per fila di larghezza; ma acciò meglio mi possiate intendere, vi lo venirò mostrando con figure, dellequali questa sarà la prima.
+  cs: |-
+    při dělení 100 číslem 70, se přičte k 70, a to dá 71 pěšáků {fanti} v řadě {fila} do šířky. Abyste mi však lépe porozuměl, budu vám to postupně ukazovat na obrazcích, z nichž tento je první.
+- typ: nadpis
+  uroven: 3
+  de: Prima figura.
+  cs: První obrazec
+- typ: obrazek
+  soubor: obrazec-006v.jpg
+  popis: |-
+    Obdélník postavený na výšku, asi dvakrát hlubší než širší. Nahoře v něm stojí „Larga fanti 71. per fila“ – šířka 71 pěšáků v řadě, uprostřed „Battaglia quadra di numero di gente.“ – šik čtvercový co do počtu mužstva, vlevo svisle „Lunga file 70.“ – hloubka 70 řad. Vpravo je svislé měřítko o pěti dílech, první díl je rozdělen na deset kroků: „Scaletta lunga passi 50. à passi 10, per ogni diuisione.“ – měřítko dlouhé 50 kroků, po 10 krocích na každý díl.
+- typ: odstavec
+  de: |-
+    Et gli huomini 30, che auanzano fuora del corpo della battaglia si teneranno per seruitio d'essa battaglia, & tal battaglia quadra di numero d'huomini, si potrà fare con piu facile modo; cioè pigliare la radice de 5000, simplicemente, che sarà 70, & con 70, si partirà fanti 5000, ne venirà fanti 71, &
+  cs: |-
+    Těch 30 mužů, kteří zbudou mimo těleso šiku {corpo della battaglia}, se ponechá šiku {battaglia} k službám. Takový šik čtvercový co do počtu mužů {quadra di numero d'huomini} lze sestavit i snazším způsobem: prostě se vezme odmocnina {radice} z 5000, která je 70, a 5000 pěšáků se vydělí 70. Vyjde 71 pěšáků a

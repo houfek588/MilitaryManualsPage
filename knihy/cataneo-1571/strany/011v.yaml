@@ -1,0 +1,39 @@
+id: 011v
+list: '11'
+strana: verso
+sken: 32
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    & auanza huomini 32, i quali non sono nel corpo della battaglia, come di sopra si è detto.
+  cs: |-
+    a zbude 32 mužů, kteří nejsou v tělese šiku {corpo della battaglia}, jak bylo řečeno výše.
+- typ: odstavec
+  de: |-
+    C. Seb. Signor Conte, molto mi sono allegrato nell'animo, hauendo con facilità inteso di fare la battaglia più larga, che lunga, in ogni proportione; ma appresso mi sarebbe sommamente caro sapere l'ordine che si tiene in armarla.
+  cs: |-
+    **Hrabě Sebastiano.** Pane hrabě, v duchu mě velmi potěšilo, že jsem snadno porozuměl, jak postavit šik {battaglia} širší než hlubší v každé proporci {proportione}. Nanejvýš bych však dále stál o to vědět, jak se postupuje při jeho obestavění.
+- typ: odstavec
+  de: |-
+    C. Alb. Non posso mancare di sodisfare al vostro gentile, & honesto desidero; però dell'armare la battaglia d'inegualità, cioè più larga che lunga d'huomini, & con facilità ve lo dimostro; Supponemo di voler armarà essa battaglia, la testa, coda, & i due fianchi proportionatamente, secondo la proportione, che ha la larghezza alla lunghezza di essa battaglia; essendo adunque la battaglia la larghezza alla lunghezza, come, 7, à 3, si sommarà 7, con 3, faranno 10; & sarà, come, 10 à 3, poi si vederà in huomini 5000, quanti armati gli saranno, & pongo che gli sia huomini 2000, armati di corsaletto, come di sopra si è detto in armare la battaglia quadra di numero d'huomini; oltra di questo si partirà huomini armati 2000, in due parti proportionali, come 10, à 3, l'vna per armare i due fianchi, & l'altra per armare la testa, & coda della battaglia; conciando la regola come qui sotto si vede, prima, 10, seconda, 3, terza, 2000.
+  cs: |-
+    **Hrabě Alberico.** Nemohu nevyhovět vašemu laskavému a slušnému přání, a tak vám snadno ukážu, jak obestavět {armare} šik nerovné proporce, to jest co do mužů širší než hlubší. Předpokládejme, že chceme tomuto šiku obestavět čelo {testa}, týl {coda} a oba boky {fianchi} poměrně podle proporce, jakou má jeho šířka k hloubce. Protože je tedy u tohoto šiku šířka k hloubce jako 7 ku 3, sečte se 7 a 3, dá to 10 a bude to jako 10 ku 3. Pak se zjistí, kolik bude mezi 5000 muži mužů ve zbroji {armati}. Předpokládám, že jich v půlzbroji {corsaletto} je 2000, jak bylo výše řečeno při obestavění šiku čtvercového co do počtu mužů {battaglia quadra di numero d'huomini}. Těchto 2000 mužů ve zbroji se potom rozdělí na dvě poměrné části, jako 10 ku 3,[^1] jednu k obestavění obou boků, druhou k obestavění čela a týlu šiku. Trojčlenka {regola} se sestaví, jak je vidět zde dole: první 10, druhé 3, třetí 2000.
+- typ: tabulka
+  de:
+  - ['Prima', 'Seconda', 'Terza']
+  - ['10', '3', '2000']
+  cs:
+  - ['První', 'Druhé', 'Třetí']
+  - ['10', '3', '2000']
+- typ: odstavec
+  de: |-
+    Poi si multiplicarà 3, seconda con 2000. terza, ne venirà 6000; & 6000, si partirà, per 10, prima, ne venirà huomini armati di corsaletto 600; & huomini 600, saranno per armare i due fianchi; & cauando 600, da 2000, restaranno huomini armati 1400, i quali sono per armare la testa & coda della battaglia; hor si partirà huomini armati 600, per la lunghezza della battaglia, cioè per 46, ne venirà huomini 13, per fila di lunghezza; & di 13, se ne metterà 7, per fila, à vn fianco, & all'altro 6, in lunghezza per fila, come vi dimostro nella seguente settima figura.
+  cs: |-
+    Pak se vynásobí druhé číslo, 3, třetím, 2000, a vyjde 6000. Těch 6000 se vydělí prvním číslem, 10, a vyjde 600 mužů v půlzbroji. Těchto 600 mužů bude k obestavění obou boků. Odečte-li se 600 od 2000, zůstane 1400 mužů ve zbroji, kteří jsou k obestavění čela a týlu šiku. Nyní se 600 mužů ve zbroji vydělí hloubkou šiku, to jest 46, a vyjde 13 mužů v řadě {fila} po celé hloubce. Z těchto 13 se jich po celé hloubce postaví 7 v řadě na jeden bok a 6 na druhý, jak vám ukazuji na následujícím [[012r|sedmém obrazci]].
+poznamky:
+- n: 1
+  text: |-
+    Přesně vzato je 10 ku 3 poměr všech 2000 mužů ve zbroji k 600 určeným pro boky. Obě části samy, 1400 a 600 mužů, jsou k sobě jako 7 ku 3, tedy jako šířka šiku k hloubce.

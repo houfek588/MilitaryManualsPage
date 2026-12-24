@@ -1,0 +1,44 @@
+id: 029v
+list: '29'
+strana: verso
+sken: 68
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Che sono file 21, à huomini 66, per fila, con file 7, alla testa, & fanti 6, per fila al fianco sinistro d'armati.
+  cs: |-
+    To je 21 řad {file} po 66 mužích, se 7 řadami mužů ve zbroji {armati} na čele {testa} a se 6 pěšáky {fanti} ve zbroji v řadě na levém boku {fianco}.
+- typ: odstavec
+  de: |-
+    Ancora si potrà armare solo la testa d'huomini 550, armati, partendo 550, per file 66, d'huomini, ne venirà file 8, di armati, da ponere alla testa della battaglia; come vi mostro nella figura quarantesima prima qui sotto.
+  cs: |-
+    Lze také 550 muži ve zbroji obestavět jen čelo: 550 se vydělí 66 muži v řadě a vyjde 8 řad mužů ve zbroji, které se postaví na čelo šiku {battaglia}, jak vám ukazuji na jednačtyřicátém obrazci zde dole.
+- typ: nadpis
+  uroven: 3
+  de: Quarantesima prima figura.
+  cs: Jednačtyřicátý obrazec
+- typ: obrazek
+  soubor: obrazec-029v.jpg
+  popis: |-
+    Šik obestavěný jen na čele: ležící obdélník, nahoře po celé šířce pás s číslem 8 (osm řad mužů ve zbroji). Nahoře „Larga fanti 66. per fila.“ – šířka 66 pěšáků v řadě, vlevo svisle „Lunga file 21.“ – hloubka 21 řad.
+- typ: odstavec
+  de: |-
+    Et huomini 22, che auanzano, si poneranno doue meglio s'appresentarà occasione al perito soldato.
+  cs: |-
+    Zbývajících 22 mužů se postaví tam, kde to zkušený voják {soldato} uzná za nejvhodnější.
+- typ: odstavec
+  de: |-
+    C. Seb. Signor Conte, di armare vn sito di picche armate, & disarmate, molto mi hauete sodisfatto; Ma però vi prego che ancor mi mostrate l'ordine, che si tiene in armar tal sito d'archibugieri, ouerò di Caualli.
+  cs: |-
+    **Hrabě Sebastiano.** Pane hrabě, výkladem o tom, jak obsadit prostor pikenýry ve zbroji {picche armate} i bez zbroje, jste mě velmi uspokojil. Prosím vás však, abyste mi ukázal i to, jak se postupuje, má-li se týž prostor obsadit arkebuzíry {archibugieri} nebo jezdci {Caualli}.
+- typ: odstavec
+  de: |-
+    C. Alb. Signor Conte, volendo armare vn sito d'archibugieri, ouerò di Caualli, si multiplicarà la lunghezza, & larghezza d'esso sito per piedi 5; ponendo come di sopra la lunghezza passi 40, & la larghezza passi 30, che fanno piedi 200, per lunghezza, & per larghezza piedi 150; Et per sapere quante file, & quanti archibugieri per fila gli vorranno, si partirà 200, & 150, per 4, piedi (perche di sopra si è detto di voler dare piedi 45, per lungo, & altretanto per largo à ogni archibugiero) cosi partendo 200, per 4, ne venirà 50; & partendo 150, per 4, ne viene 37, l'auanzo si lassa andare; & volendo fare la testa doue è più lungo il sito che largo,
+  cs: |-
+    **Hrabě Alberico.** Pane hrabě, má-li se prostor obsadit arkebuzíry nebo jezdci, vynásobí se jeho délka i šířka 5 stopami {piedi}. Vezměme jako výše délku 40 kroků {passi} a šířku 30 kroků; to dělá 200 stop na délku a 150 stop na šířku. Abychom věděli, kolik řad a kolik arkebuzírů v řadě je potřeba, vydělí se 200 i 150 čtyřmi stopami (protože výše bylo řečeno, že každý arkebuzír má dostat 45 stop[^1] do hloubky a tolikéž do šířky). Dělí-li se 200 čtyřmi, vyjde 50, a dělí-li se 150 čtyřmi, vyjde 37; zbytek se pomine. Má-li čelo stát po délce prostoru, která je větší než jeho šířka,
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba, má být 4 stopy, jak se stanovuje na [[027r|listu 27 r]] a jak se tu i počítá.
