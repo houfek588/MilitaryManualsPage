@@ -1,0 +1,80 @@
+id: '357'
+list: '357'
+strana: recto
+sken: 378
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    by those which were charged with the receite and carryage from the shyps, and keeping the garners of the same.
+  cs: |-
+    ti, kdo odpovídali za jejich příjem a odvoz z lodí a za správu sýpek.
+- typ: odstavec
+  de: |-
+    The Brew houses, horse myls, Garners, and store houses for this charge, beeing furnished with implements and necessaries, and in good order of repration at the entrance into seruice, are so to be maintained and kept, in and by all things, except casualtie of the Enemy. And to be deliuered at the departure from seruice, in as good order and furniture of all things, as they were receiued, without any other allowance then for carryage of Beere to the pettie Victuallers, as hath beene, and is at Barwicke accustomed.
+  cs: |-
+    Pivovary, koňské mlýny, sýpky a skladiště pro tuto službu, které jsou při nástupu do služby vybaveny nářadím a potřebami a jsou v dobrém stavu, se tak mají ve všem všudy udržovat a zachovávat, vyjma škod od nepřítele. Při odchodu ze služby se mají odevzdat v tak dobrém stavu a se vším vybavením, jak byly převzaty, bez jakéhokoli jiného příspěvku než za rozvoz piva drobným zásobovatelům {pettie Victuallers}, jak bylo a je v Berwicku zvykem.
+- typ: odstavec
+  de: |-
+    If there should be demaunded any greater price for Maulte, then must the Beere be smaller, and the water the Brewers freende for gayne to maintaine this charge.
+  cs: |-
+    Kdyby se za slad žádala vyšší cena, musí být pivo slabší a voda musí sládkovi přátelsky pomoci k zisku, aby tuto službu udržel.
+- typ: odstavec
+  de: |-
+    And for that I haue considered, the great charges of the appurtenances before declared, I haue rated both kindes of Beere by the Tunne in proporcion, and howe allowance is founde for the maintenance of the same.
+  cs: |-
+    A protože jsem uvážil velké náklady na příslušenství uvedené výše, rozpočetl jsem oba druhy piva na tun a [ukazuji], jak se získají prostředky na jejich udržování.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Double Beere in proporcion by the Tunne.
+  cs: |-
+    Rozpočet dvojitého piva na tun
+- typ: tabulka
+  de:
+  - ['[For euery Tunne]', '[Price]']
+  - ['To euery Tunne in Mault, x. Bushelles and a halfe allowance, for waste in the Garners, at xiij shillings iiij. pence the quarter.', xvij s. vj d.]
+  - ['In Wheate one Bushell,', ij s. vj d.]
+  - ['In Oates halfe a Bushell,', v d.]
+  - ['In Hoppes vij pound, at xx s. for a hundreth.', xv d.]
+  - ['Wood and Coales, to euery Tunne', xx d]
+  - ['Repration of the Houses, implements, necessaries, and waste of Caske,', ij s. ij d.]
+  - ['Mayntenaunce of men for the sayd charge, allowed of euery Tunne,', iij s. iiij d.]
+  - ['Maintenance of horse to the Mylles, and Cartes for carriage of prouision,', xiiij d.]
+  cs:
+  - ['[Na každý tun]', '[Cena]']
+  - ['Na každý tun: sladu 10 bušlů a půl [bušlu] jako náhrada za úbytek v sýpkách, po 13 šilincích 4 pencích za kvartr', '17 šilinků 6 pencí']
+  - [Pšenice 1 bušl, '2 šilinky 6 pencí']
+  - [Ovsa půl bušlu, '5 pencí']
+  - ['Chmele 7 liber, po 20 šilincích za cent', '15 pencí']
+  - [Dřevo a uhlí na každý tun, '20 pencí']
+  - ['Opravy budov, nářadí, potřeby a opotřebení sudů', '2 šilinky 2 pence']
+  - ['Vydržování mužů v této službě, počítané z každého tunu', '3 šilinky 4 pence']
+  - [Vydržování koní k mlýnům a k vozům pro dovoz zásob, '14 pencí']
+- typ: odstavec
+  de: |-
+    So haue yee the Tunne of double Beere at xxx s.
+  cs: |-
+    Tak máš tun dvojitého piva za 30 šilinků.[^1]
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Strong Beere in proportion by the Tunne.
+  cs: |-
+    Rozpočet silného piva na tun
+- typ: tabulka
+  de:
+  - ['[For euery Tunne]', '[Price]']
+  - ['To euery Tunne in Mault, two quarters and three peckes allowance for waste in the Garners', xxviij s.]
+  cs:
+  - ['[Na každý tun]', '[Cena]']
+  - ['Na každý tun: sladu 2 kvartry a 3 pecky[^2] jako náhrada za úbytek v sýpkách', '28 šilinků']
+poznamky:
+- n: 1
+  text: |-
+    Součet souhlasí: 360 pencí, tj. 30 šilinků. Souhlasí i ceny jednotlivých položek (slad 20 pencí a pšenice 30 pencí za bušl).
+- n: 2
+  text: |-
+    *Peck* – čtvrtina bušlu, asi 9 litrů. Tabulka pokračuje na [[358|str. 358]].

@@ -1,0 +1,28 @@
+id: '270'
+list: '270'
+strana: verso
+sken: 289
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    The proportion of a twofold campe.
+  cs: |-
+    Rozvržení dvojitého ležení {campe}
+- typ: odstavec
+  de: |-
+    IN this proportion the greatest part of the armie is placed in the one halfe, with the Generals lodging: The market place noted thus. M. The place for munition at the one side, and that for victuals at the other. The place for cattel is thus marked. C The place for artificers is thus, A. As by this figure appeareth, being enuironed with souldiers lodgings.
+  cs: |-
+    V tomto rozvržení je největší část vojska {armie} umístěna v jedné polovině spolu s generálovým {Generals} obydlím. Tržiště je označeno takto: M.[^1] Místo pro munici {munition} je na jedné straně a místo pro potraviny na druhé. Místo pro dobytek je označeno C, místo pro řemeslníky A, jak je vidět na tomto obrazci; [vše] je obklopeno obydlími vojáků.
+- typ: obrazek
+  soubor: obrazec-270.jpg
+  popis: |-
+    Půdorys obdélníkového ležení. Obvod tvoří val s děly na všech čtyřech stranách a s malými baštami v rozích, z nichž každá má dvě děla.
+    V horní polovině leží vojsko: dvě řady po dvanácti dlouhých pruzích, mezi nimiž vede svisle *The Generalles waye* (generálova ulice) a napříč *The ouerthwarte waye* (příčná ulice). Ve středu stojí velký stan s nápisem *The Generales Lodginge* (generálovo obydlí).
+    Pod ním je *The market place* (tržiště), vlevo písmeno V a *prouision of victuales* (zásoba potravin), vpravo *prouision of Armor* (zásoba zbroje). Níže jsou dva obdélníky: *priuate & publike Artificers* (soukromí a veřejní řemeslníci) s písmenem A a *A place for Cattell. C* (místo pro dobytek). Středem dolní poloviny vede ke vstupu *The Market waye* (tržní ulice). Po stranách a dole lemují celek obdélníky, obydlí vojáků.
+poznamky:
+- n: 1
+  text: |-
+    Písmeno pod nápisem *The market place* v obrazci vypadá spíše jako A než jako M. Místo pro munici je v něm nadepsáno jako zásoba zbroje.

@@ -1,0 +1,32 @@
+id: '109'
+list: '109'
+strana: recto
+sken: 114
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    To embattaile 500. men in a quadrant proportion.
+  cs: |-
+    Jak sešikovat 500 mužů do čtvercového tvaru {quadrant proportion}
+- typ: odstavec
+  de: |-
+    According to the worthinesse of the Captaine, the greater is his charge, as one Captaine to haue charge of 500. men vnder one Ensigne, the which if any Caualliere of the order would bring into quadrant battaile, hee must place 16 Pikes in front, making 4. rankes quadrant, placing his halberds in the midst with the Ensigne, so hath hee in the bodie of the battaile 250. men, his shot to be placed in the front and Rereward 110. and in the flanks of the battaile in the 8. winges 140. the which beeing discharged may discharge & retire, whereby to be rescued by the rest. They may in this proportion March any way vnto them needefull, bee it either to trauaile, or else to win grounds by any aduantage.
+  cs: |-
+    Čím je kapitán {Captaine} zdatnější, tím větší má velení; tak může jeden kapitán velet 500 mužům pod jedním praporem {Ensigne}. Chce-li je některý kavalír {Caualliere} řádu[^1] uvést do čtvercového šiku {battaile}, musí do čela {front} postavit 16 pik {Pikes} a udělat čtverec o 4 řadách {rankes} [na každé straně], halapartníky {halberds} s praporem doprostřed. Tak má v tělese šiku 250 mužů. Střelce {shot} má postavit takto: do čela a do zadního voje {Rereward} 110, na boky {flanks} šiku do 8 křídel {winges} 140.[^2] Ti mohou, jsou-li napadeni,[^3] vystřelit a ustoupit, aby je podpořili ostatní. V tomto tvaru mohou pochodovat kterýmkoli směrem potřebují, ať už k přesunu, nebo aby s nějakou výhodou získali terén.
+- typ: obrazek
+  soubor: obrazec-109.jpg
+  popis: |-
+    Čtvercový šik pro 500 mužů. Uprostřed čtverec 16 × 16: 192 pikenýrů ve čtyřech řadách na každé straně a uvnitř 50 halapartníků (dvakrát osm řad po třech a po jednom muži nad praporem a pod ním) kolem velkého vlajícího praporu s písmeny D (buben) a F (píšťala). Před čelem a za týlem stojí po 55 střelcích v pěti řadách po jedenácti, celkem 110. Po stranách je šikmo rozestavěno osm křídel, čtyři krajní po 15 a čtyři vnitřní po 20 střelcích, dohromady 140.
+poznamky:
+- n: 1
+  text: |-
+    Patrně kavalír svatého Jiří; zvláštní řád takových vybraných vojáků Garrard navrhuje na [[074|str. 74]]. Styward má prostě „chceš-li je uvést“.
+- n: 2
+  text: |-
+    Součet textu souhlasí: 250 + 110 + 140 = 500. V obrazci střelci přesně odpovídají, v tělese šiku je však zakresleno jen 192 pikenýrů a 50 halapartníků, tedy 242 mužů; do 250 zbývá osm, snad praporečník, hudebníci a důstojníci. Text i obrazec jsou ze Stywarda (1581, str. 90–91), obrazec patrně z téhož štočku.
+- n: 3
+  text: |-
+    V tisku stojí „beeing discharged may discharge“ (když vystřelili, mohou vystřelit). Styward má „beeing charged“ (jsou-li napadeni) a tak se to tu překládá.

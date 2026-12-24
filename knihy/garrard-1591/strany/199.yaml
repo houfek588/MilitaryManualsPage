@@ -1,0 +1,33 @@
+id: '199'
+list: '199'
+strana: recto
+sken: 216
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    howe this battell and all other of like qualitie are to be directed, read the Chapter following, which is intituled A notable discourse of sundrie obseruations to be had in memorie of Captaines, Collonels, Sergeant Maiors, &c. whereby a discreet leader may learne what he hath to accomplish in all sortes of battels and encounters whatsoeuer.
+  cs: |-
+    jak se má řídit tento šik {battell} i všechny ostatní podobného druhu, přečti si následující kapitolu. Jmenuje se Pozoruhodná rozprava o rozličných pozorováních, která mají mít v paměti kapitáni {Captaines}, plukovníci {Collonels}, nejvyšší šikovatelé {Sergeant Maiors} atd.[^1] Rozvážný velitel se z ní může naučit, co má vykonat ve všech druzích bitev a jakýchkoli střetech.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Diuers proportions of new inuented squadrons.
+  cs: |-
+    Rozličné tvary nově vynalezených šiků
+- typ: odstavec
+  de: |-
+    This battell following hath beene vsed of the Spaniards, marching alongst the side of a riuer, two squares, and a triangle battell of pikes, flanked with shot, empaled on the front, rereward and left flanke with 7 rankes of pikes, the forlorne hope in the front, & their horsemen on the left wing, in this sort.
+  cs: |-
+    Následující šik používali Španělé při pochodu podél řeky. Jsou to dva čtverce {squares} a trojúhelníkový šik pikenýrů {pikes}, po bocích chráněné střelci {shot}. Vpředu, vzadu a na levém boku {flanke} jsou obestavěny {empaled} 7 řadami {rankes} pikenýrů. Ztracený houf {forlorne hope} je v čele {front} a jízda {horsemen} na levém křídle {wing}, a to takto.
+- typ: obrazek
+  soubor: obrazec-199.jpg
+  popis: |-
+    Schéma pochodového šiku z rámečků; čelo je nahoře. Vpravo teče řeka, která kryje pravý bok. Vpředu stojí ztracený houf: 15 houfů střelců (s) ve tvaru trojúhelníku, v pěti řadách od jednoho po pět. Za ním pás pikenýrů s číslem 7, který ohraničuje šik vpředu, vlevo a vzadu a na straně k řece je otevřený.
+    Uvnitř stojí vedle sebe dva čtverce pikenýrů s praporem (E) a za nimi trojúhelník pikenýrů, jehož dvě šikmé strany lemují střelci. Vlevo vně šiku jsou tři houfy jízdy, odpředu argoletýři (∗), lehcí jezdci (△) a kopiníci (□).
+poznamky:
+- n: 1
+  text: |-
+    Kapitola začíná na [[203|str. 203]]; do té doby následují další obrazce šiků.

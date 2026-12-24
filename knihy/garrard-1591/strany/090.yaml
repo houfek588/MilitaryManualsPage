@@ -1,0 +1,37 @@
+id: 090
+list: '90'
+strana: verso
+sken: 95
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: obrazec-090.jpg
+  popis: |-
+    Čtvercový šik sta mužů o devíti zástupech a dvanácti řadách. V rozích stojí čtyři oddíly po 12 s (střelci), další dvě s jsou uprostřed předních a zadních pikenýrů, celkem 50. Pikenýři (p) jsou ve čtyřech částech: 11 vpředu, 11 vzadu a po 9 na obou bocích, celkem 40. Uprostřed 10 b (halapartníci) kolem E – praporu a D F – bubnu a píšťaly. Nad šikem S – šikovatel, pod ním L – poručík a C – kapitán.
+- typ: odstavec
+  de: |-
+    Likewise you must instruct them from three to march fiue in ranke, to the intent when neede serueth to ioyne vnto other bands. In thus marching, place halfe your shot before the other in the rereward.
+  cs: |-
+    Rovněž je musíš naučit přejít z pochodu po třech na pochod po pěti v řadě {ranke}, aby se v případě potřeby mohli připojit k jiným setninám {bands}. Při takovém pochodu postav polovinu střelců {shot} dopředu, druhou do zadního voje {rereward}.
+- typ: obrazek
+  soubor: obrazec-090-b.jpg
+  popis: |-
+    Pochodový sloupec po pěti v řadě, vysazený po pravém okraji strany. Nahoře nápis The Voward – předvoj, pod ním L – poručík a C – kapitán. Shora 5 řad s (25 střelců), 4 řady p (20 pikenýrů), 12 b (halapartníci) kolem E – praporu a D F – bubnu a píšťaly, 4 řady p (20) a 5 řad s (25). Dole S – šikovatel a nápis The rereward – zadní voj.
+- typ: odstavec
+  de: |-
+    To augment from three vnto fiue.
+  cs: |-
+    Jak rozšířit [řadu] ze tří na pět.[^1]
+- typ: odstavec
+  de: |-
+    Also you may practise them to march seuen in ranke, placing your halberds in the Rereward with your Ensigne, the which maketh a iust quadrant, placing your shot in the wings and rereward as appeareth following.
+  cs: |-
+    Můžeš je také cvičit v pochodu po sedmi v řadě. Halapartníky {halberds} postav do zadního voje k praporu {Ensigne}, což dá pravidelný čtverec {quadrant}, a střelce postav na křídla {wings} a do zadního voje, jak je vidět dále.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Popisek pod obrazcem pochodu po pěti. Obrazec má 102 mužů, o dva halapartníky víc než sto.
+- n: 2
+  text: |-
+    Viz první obrazec na [[091|str. 91]]. Pravidelný čtverec tvoří jen pikenýři a halapartníci s praporem: 7 řad po sedmi.

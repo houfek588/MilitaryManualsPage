@@ -1,0 +1,40 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 0
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    THE ARTE OF WARRE.
+  cs: |-
+    Umění války
+- typ: odstavec
+  de: |-
+    Beeing the onely rare booke of Myllitarie profession: drawne out of all our late and forraine seruices, by William Garrard Gentleman, who serued the King of Spayne in his warres fourteene yeeres, and died Anno. Domini. 1587.
+  cs: |-
+    Vzácná a svého druhu jediná kniha o vojenském povolání, čerpaná ze všech našich nedávných i zahraničních tažení. [Napsal ji] William Garrard, šlechtic, který čtrnáct let sloužil španělskému králi v jeho válkách a zemřel léta Páně 1587.[^1]
+- typ: odstavec
+  de: |-
+    Which may be called, the true steppes of warre, the perfect path of knowledge, and the playne plot of warlike exercises: as the Reader heereof shall plainly see expressed.
+  cs: |-
+    Lze ji nazvat pravými kroky války, dokonalou cestou poznání a jasným nákresem válečných cvičení, jak v ní čtenář uvidí zřetelně vyloženo.
+- typ: odstavec
+  de: |-
+    Corrected and finished by Captaine Hichcock. Anno. 1591.
+  cs: |-
+    Opravil a dokončil kapitán {Captaine} Hitchcock,[^2] léta 1591.
+- typ: odstavec
+  de: |-
+    AT LONDON, Printed for Roger Warde, dwelling at the signe of the Purse in the Olde-balie. Anno. M. D. XCI.
+  cs: |-
+    V Londýně, vytištěno pro Rogera Warda, bytem ve znamení Měšce v [ulici] Old Bailey, léta 1591.
+poznamky:
+- n: 1
+  text: |-
+    Na horním okraji exempláře je rukopisné jméno, patrně podpis dávného majitele (snad „Arth: Ahlburgh“, čtení nejisté). K tisku nepatří.
+- n: 2
+  text: |-
+    Robert Hitchcock (v tisku „Hichcock“), anglický voják a autor spisu *A Pollitique Platt* z roku 1580. Napsal také předmluvu na [[ctenari-1|následujících stranách]].

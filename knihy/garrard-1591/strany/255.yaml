@@ -1,0 +1,46 @@
+id: '255'
+list: '255'
+strana: recto
+sken: 274
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    The order how to encampe an armie, and to accommodate the same according to the situation of the ground.
+  cs: |-
+    Pořádek, jak vojsko {armie} utábořit a přizpůsobit [ležení] poloze terénu
+- typ: odstavec
+  de: |-
+    In respect that no resolute rule can be giuen to the marching of an armie, since that the same so often alters and changes, according to the quality of the ground, the quantity for distance, or neere vrging march of the enimie, & diuersitie in minde of the Marshall or Generall. I will therefore proceede to speake of the lodging of the Campe, of his situation, forme, compasse, and fortification, and the commodities and orders which be thereunto necessarie. First touching the situation, I say, that being in a plaine farre from hils, it is necessarie to haue a riuer or such quantitie of water, as the same may commodiously nourish a whole armie, and the Cauallarie: and prouide that from the adioyning woods, if there be any, you may fetch al sort of wood and fewell for the necessitie of the armie: and that likewise prouision be had of hay and straw for the horsemen, for these be the things that an armie cannot carrie about with it. When prouision is made of these necessaries, the armie must be so well fortified as the enimy cannot raise the same.
+  cs: |-
+    Protože pro pochod vojska[^1] nelze dát žádné pevné pravidlo, neboť se velmi často mění a obměňuje podle povahy terénu, velikosti vzdálenosti, naléhavě blízkého pochodu nepřítele a rozdílného úmyslu maršálka {Marshall} nebo generála {Generall}, přistoupím k ubytování ležení {Campe}, k jeho poloze, tvaru, obvodu a opevnění {fortification} a k výhodám a pořádkům, které jsou k tomu nutné. Nejprve k poloze: je-li [vojsko] na rovině daleko od kopců, je nutné mít řeku nebo takové množství vody, které může pohodlně napájet celé vojsko i jízdu {Cauallarie}. Postarej se, abys z přilehlých lesů, jsou-li tam jaké, mohl přivážet všechno dříví a palivo pro potřeby vojska a aby bylo rovněž zásobení senem a slámou pro jízdu {horsemen}. To jsou totiž věci, které vojsko nemůže vozit s sebou. Jakmile jsou tyto potřeby zajištěny, musí být vojsko tak dobře opevněno, aby je nepřítel nemohl [z ležení] vypudit.[^2]
+- typ: odstavec
+  de: |-
+    The greatnes and circuite of the lodgings must not be so great, that the same may be an impediment, that a man cannot at all times vse succour and defence when neede doth require: neither ought it to be so little that the armie cannot haue al his commodities & necessarie places for victuals, and for merchants which follow the armie. Touching the forme & fashion of the campe, the same must be such as these portratures following make shew, accommodating the same neuerthelesse to the situation of the ground.
+  cs: |-
+    Velikost a obvod ubytování nesmějí být tak velké, aby překážely tomu, aby se v kteroukoli dobu dala poskytnout pomoc a obrana, když to nouze vyžaduje. Nemá však být ani tak malé, aby vojsko nemohlo mít všechno své pohodlí a nutná místa pro potraviny a pro kupce, kteří vojsko následují. Pokud jde o tvar a podobu ležení, musí být takové, jaké ukazují následující vyobrazení, ale přizpůsobené poloze terénu.
+- typ: odstavec
+  de: |-
+    In the portrature is described and drawne all the quarters, with their places, the lodgings for the Generall, and the wayes to issue out, wherein for further instruction, I will somewhat delate, but he that is more curious, let him reade Ieronemo Cataneo his example, out of whom I tooke this.
+  cs: |-
+    Na vyobrazení[^3] jsou popsány a nakresleny všechny čtvrti {quarters} s jejich místy, obydlí generála a cesty, kterými se vychází ven. Pro další poučení se o tom trochu rozepíšu, ale kdo je zvídavější, ať si přečte příklad Girolama Catanea, od něhož jsem to převzal.[^4]
+- typ: odstavec
+  de: |-
+    If it chance that an armie must lodge amongst mountaines in a ground full of hils, & diuersly situated, as in vales, croupes of mountaines, riuers, woods, caues, & such inequalities: If the Marshal be a man of experience in the wars, and know how to lodge an army, he may serue his turne therwith greatly, & with smal labor fortifie his camp & lodgings. But aboue all things he must be careful that he do not plant himself in such a place, that the same
+  cs: |-
+    Stane-li se, že se vojsko musí ubytovat mezi horami v terénu plném kopců a rozmanitě položeném, jako v údolích, na horských hřbetech, u řek, v lesích, u jeskyní a na podobných nerovnostech, může toho maršálek, je-li zkušený ve válkách a umí-li vojsko ubytovat, velmi dobře využít a s malou prací své ležení {camp} a ubytování opevnit. Nade všechno však musí dbát, aby se neusadil na takovém místě, které
+poznamky:
+- n: 1
+  text: |-
+    Strana je v exempláři silně rozpitá. Slova *marching*, *neere vrging march* (naléhavě blízkého pochodu) a *lodging* (ubytování) jsou čtena podle obrysu písmen a smyslu.
+- n: 2
+  text: |-
+    *Raise the same* – patrně „zrušit ležení“, tedy donutit vojsko, aby je opustilo.
+- n: 3
+  text: |-
+    Jde o obrazce na [[259|str. 259]], [[260|260]] a [[261|261]], vysvětlivky k nim jsou na [[258|str. 258]].
+- n: 4
+  text: |-
+    Girolamo Cataneo (Cattaneo), italský vojenský spisovatel a pevnostní stavitel z Novary. Anglický výbor z jeho díla vyšel v Londýně v roce 1574.

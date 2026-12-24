@@ -1,0 +1,60 @@
+id: garrard-1591
+nazev: Umění války
+nazev_orig: The Arte of Warre
+podtitul: 'Beeing the onely rare booke of Myllitarie profession: drawne out of all our late and forraine seruices, by William Garrard Gentleman, who serued the King of Spayne in his warres fourteene yeeres, and died Anno. Domini. 1587. Which may be called, the true steppes of warre, the perfect path of knowledge, and the playne plot of warlike exercises. Corrected and finished by Captaine Hichcock. Anno. 1591.'
+autor: 'William Garrard; dokončil Robert Hitchcock'
+autor_razeni: 'Garrard, William'
+autor_zivot: 'zemřel 1587, anglický šlechtic; podle titulního listu sloužil čtrnáct let ve válkách španělského krále. Dílo opravil a dokončil kapitán Robert Hitchcock, vydal je autorův příbuzný Thomas Garrard'
+vydani: 'Londýn, [John Charlewood a William Howe?] pro Rogera Warda, 1591'
+rok: 1591
+katalog: 'STC (2nd ed.) 11625; ESTC S105703; Early English Books 1475–1640 (mikrofilm)'
+rozsah: '[8], 78, 81–368 stran a 7 skládaných dřevořezových tabulí, 4°'
+jazyk: en          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ANGLICKÝ text a tvary
+jazyk_orig: raně novověká angličtina
+popis: >-
+  Obsáhlá anglická příručka vojenství v šesti knihách, řazená podle hodností: prostý voják, desátník a kaprál s vojenskými
+  zákony; šikovatel, praporečník, poručík a výcvik setniny; kapitán, plukovník a nejvyšší šikovatel se šikováním velkých
+  sborů; velitel jízdy, velitel zvědů, polní maršálek, pochod a ležení; zbrojmistr, opevňování, obléhání a obrana pevností; pokladník,
+  proviantmistr, rada a generál. Doplňuje ji rozpočet zásob posádky a přes osmdesát obrazců šiků, ležení a pevností,
+  z toho sedm na skládaných tabulích.
+prekladatel: Přepis podle skenu a EEBO-TCP a překlad s pomocí LLM, 2026
+strankovani: strany
+strankovani_poznamka: 'titulní list, věnování, seznam tiskových chyb, předmluva a skládané tabule čísla stran nemají'
+strany_poznamka: >-
+  Úvod tvoří titulní list (sken 0), věnování hraběti z Essexu (sken 2–4), seznam tiskových chyb (sken 5) a předmluva
+  kapitána Hitchcocka (sken 6–7). Text je stránkován 1–78 a 81–368; strany 79 a 80 nikdy nevyšly (list L4 byl vyřazen) a text
+  na sebe navazuje. Strany 85, 88, 163, 166 a 167 mají v tisku chybná čísla (87, 90, 165, 168, 171), strany 102, 176, 260 a 261 číslo nemají; edice je
+  označuje správným pořadím. Sedm skládaných tabulí (tab-01 až tab-07) je zařazeno na konci stejně jako ve skenu; na místa, kam podle
+  tisku patří, vedou odkazy z textu.
+zdroj_textu: 'Anglický text vychází z ručního přepisu EEBO-TCP (A01504, CC0), ověřeného a doplněného podle skenu mikrofilmu Early English Books 1475–1640 v Internet Archive (exemplář Huntington Library);'
+
+sken:
+  instituce: Early English Books 1475–1640 / Internet Archive
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Early English Books (mikrofilm) / Internet Archive · text podle EEBO-TCP (CC0)'
+  signatura: 'STC 11625 (mikrofilm Early English Books 1475–1640, exemplář Huntington Library)'
+  id: bim_early-english-books-1475-1640_the-arte-of-warre_garrard-wm_1591
+  url_dilo: https://archive.org/details/bim_early-english-books-1475-1640_the-arte-of-warre_garrard-wm_1591
+  url_strana: https://archive.org/details/bim_early-english-books-1475-1640_the-arte-of-warre_garrard-wm_1591/page/n{sken}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/bim_early-english-books-1475-1640_the-arte-of-warre_garrard-wm_1591%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Volné dílo (tisk 1591); digitalizace mikrofilmu Early English Books, zpřístupněno v Internet Archive; přepis EEBO-TCP A01504 pod CC0 1.0'
+  poznamka: >-
+    Sken = číslo snímku v archivu (IIIF …%24NNN, strana prohlížeče n NNN), počítáno od 0 = titulní list.
+    Strana N = sken N + 7 (str. 1–78), N + 5 (81–129), N + 7 (130–139), N + 9 (140–184), N + 11 (185–186),
+    N + 13 (187–188), N + 15 (189–192), N + 17 (193–252), N + 19 (253–286), N + 21 (287–368); tabule = sken 391–397.
+    Vynechané snímky: 1 a 390 (prázdné), 135–136 a 147–148 (zdvojené), 194–195, 198–199, 202–203, 208–209, 270–271 a 306–307
+    (složené tabule přes text, který je celý na sousedních snímcích).
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je ANGLICKY (Londýn 1591), sazba „black letter“, nadpisy a jména antikvou. Pole `de` vychází z ručního
+  přepisu EEBO-TCP (zdroje/tcp/NNNN.txt, NNNN = sken) téhož vydání a exempláře; mezery […] a sporná místa se doplňují ze skenu.
+  Zachovej pravopis tisku (u/v, i/j, koncová -e, -ie), VV/vv → w, ſ → s; zkratky rozepiš (cōmon → common, ye s nadepsaným e → the,
+  yt → that), & ponech. Kurzívu neznač. Vynech čísla stran, živé záhlaví „The art of Warre.“, signatury a kustody.
+
+  STRUKTURA: úroveň 1 = titul, věnování, seznam chyb, předmluva, začátky šesti knih a příloha o zásobách (str. 353); úroveň 2 = úřady
+  a oddíly; úroveň 3 = dílčí nadpisy a nadpisy obrazců. Marginálie jsou poznámky.
+
+  TERMINOLOGIE: jako u Stywarda 1581, Barreta 1598 a Williamse 1590; zvláštnosti jsou v knižním glosáři a v zdroje/ZADANI_AGENTUM.md.

@@ -1,0 +1,36 @@
+id: '195'
+list: '195'
+strana: recto
+sken: 212
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    The proportion of a battell out of M. Digges Stratioticos.
+  cs: |-
+    Tvar šiku {battell} z knihy *Stratioticos* pana Diggese[^1]
+- typ: odstavec
+  de: |-
+    Master Digges in his third booke, intituled Stratioticos, hath imbattelled an army of 30000. footmen and 6000. horsemen. which he for an excellent forme of imbattelling figures thus.
+  cs: |-
+    Pan Digges ve své třetí knize, nazvané *Stratioticos*, sešikoval vojsko {army} o 30 000 pěších {footmen} a 6000 jezdcích {horsemen} a jako výborný způsob šikování ho zobrazuje takto.
+- typ: obrazek
+  soubor: obrazec-195.jpg
+  popis: |-
+    Schéma celého vojska z rámečků se značkami podle klíče na [[187|str. 187]]; čelo je nahoře. Zcela vpředu volní střelci (s), za nimi ztracený houf: 18 houfů střelců ve třech řadách po 5, 6 a 7, nad první řadou číslo 10 (deset mužů v řadě). V obou předních rozích stojí po dvou dělech a u nich houf pikenýrů obklopený střelci.
+    Hlavní část je po stranách a vzadu orámována pásem pikenýrů, nadepsaným 7. V prvním čele stojí osm bataillonů po 30 v řadě, každý se 7 řadami pikenýrů a 780 muži s krátkými zbraněmi (+). V druhém čele je pět bataillonů po 40 v řadě, každý se 6 řadami pikenýrů a 1760 muži s krátkými zbraněmi; na pátý nezbylo místo a je naznačen jen úzkým proužkem u pravého okraje.
+    Na každém křídle je 24 houfů střelců v šesti řadách po čtyřech a vně nich tři houfy jízdy: 1250 argoletýrů (∗, 50 v řadě a 25 řad), 990 lehkých jezdců (△, 30 v řadě) a 750 polokopiníků (□, 30 v řadě a 25 řad). Dole pětkrát nápis „Cariages.“ – vozy: třikrát za středem a po jednom u obou zadních rohů.
+- typ: odstavec
+  de: |-
+    First as you may behold, he hath diuided the Armie into two Fronts or faces, & hath separated them into 8. battaillons, euery of them hauing 30. in a ranke, and 33. rankes: They are armed in the front with 7. ranks of pikes, all the rest of the short weapons, as swords and targets, halberds, billes, or such like. Euery battaillon containeth 1000. men lacking 10. and are placed 3. or 4. paces one from another.
+  cs: |-
+    Nejprve, jak vidíš, rozdělil vojsko na dvě čela {Fronts} čili tváře a [první] rozčlenil na 8 bataillonů {battaillons}, z nichž každý má 30 mužů v řadě {ranke} a 33 řad. Vpředu jsou vyzbrojeny 7 řadami pik {pikes}, všichni ostatní krátkými zbraněmi {short weapons}, jako jsou meče a štíty {targets}, halapartny {halberds}, sudlice {billes} a podobně. Každý bataillon má 1000 mužů bez deseti[^2] a stojí 3 nebo 4 kroky {paces} od sebe.
+poznamky:
+- n: 1
+  text: |-
+    Leonard a Thomas Diggesovi, *Stratioticos* (Londýn 1579). Dílo má tři knihy a o vojsku pojednává třetí; název patří celému dílu, ne jen jí. V této edici není, a proto Garrardovo podání s ním nebylo porovnáno.
+- n: 2
+  text: |-
+    30 × 33 = 990. Sedm řad po třiceti dává 210 pikenýrů, zbývá tedy 780 mužů s krátkými zbraněmi, jak uvádí obrazec.

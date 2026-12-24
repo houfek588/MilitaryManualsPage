@@ -1,0 +1,33 @@
+id: tab-05
+list: skládaná tabule 5
+strana: recto
+sken: 395
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    The Battell in Figure, shewing how euerie Weapon should be placed to fight
+  cs: |-
+    Bitevní šik {Battell} na obrazci, který ukazuje, jak má být každá zbraň postavena k boji[^1]
+- typ: obrazek
+  soubor: tab-05.jpg
+  popis: |-
+    Dřevořez jednoho šiku připraveného k bitvě v kopcovité krajině. Čelo je vlevo, týl vpravo.
+    Uprostřed je velký čtverec pikenýrů, jedenáct řad se vztyčenými píkami. Napříč řadami vlají ve dvou pásech prapory, šest vlevo a šest vpravo, mezi nimi je velitel na koni a u něho z obou stran skupinky halapartníků nebo sudličníků.
+    Na každém křídle, nahoře a dole, stojí dva houfy střelců s puškami na rameni a mezi nimi dvojice mužů, patrně bubeník s pištcem. Pátý houf střelců, v pěti řadách, kryje týl. Před čelem a za týlem pikenýrů stojí jednotliví důstojníci: vpředu muži s mečem a štítem, vzadu halapartníci, bubeník a pištec.
+    Jízda je předsunutá na obou křídlech. Vždy vpředu houf bez kopí s korouhví, za ním trubač na koni, z jehož trubky visí praporec, houf lehčích kopiníků, opět trubač na koni a nakonec houf těžších jezdců s kopími na krytých koních.
+    Vlevo před šikem střílí pět děl směrem k nepříteli; kolem leží sudy s prachem, hromádky koulí a nabijáky a u děl je dělostřelec. Vpravo za šikem uzavírají postavení vozy: pět stojí samostatně, za nimi je hradba z devíti naložených vozů postavených jeden za druhým.
+- typ: odstavec
+  de: |-
+    Place this battell at 193 folio, at this marke ∗∗∗∗∗
+  cs: |-
+    Tento šik vlož na stranu 193 k této značce ∗∗∗∗∗[^2]
+poznamky:
+- n: 1
+  text: |-
+    Tabule patří k výkladu o uspořádání šiků před bojem na [[189|str. 189]] až [[193|193]]. Souhlasí děla před čelem, předsunutá jízda i vozy za posledním šikem. Text předpokládá až deset takových šiků za sebou, vyobrazen je jeden. Týž obrazec má Styward (1581, skládaná tabule 9).
+- n: 2
+  text: |-
+    Pokyn knihaři souhlasí: pět hvězdiček je v tisku pod koncem výkladu na [[193|str. 193]].

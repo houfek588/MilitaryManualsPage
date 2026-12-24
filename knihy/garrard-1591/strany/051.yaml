@@ -1,0 +1,52 @@
+id: '051'
+list: '51'
+strana: recto
+sken: 58
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    the chief of the orders, who hath place in the field in many things as principall next to the Generall, who hath the chiefe gouernment in pitching the campe, and dislodging.
+  cs: |-
+    hlavou všeho řádu, v poli zaujímá v mnoha věcech první místo hned po generálovi {Generall} a má hlavní řízení při zakládání a rušení ležení {campe}.
+- typ: odstavec
+  de: |-
+    Briefly from the General downward, it is the greatest charge and burden that is in the armie, and therfore it is requisite that he haue good knowledge and remembrance of all the orders whereby the warres is to be gouerned, and that he be of good practise and experience, and duly obeyed.
+  cs: |-
+    Zkrátka, od generála dolů je to největší úřad a břemeno, jaké ve vojsku {armie} je. Proto je třeba, aby dobře znal a měl v paměti všechny řády, jimiž se má válka řídit, aby byl v praxi zběhlý a zkušený a aby byl náležitě poslouchán.
+- typ: odstavec
+  de: |-
+    But such cases as are capital and of great importance, should be heard and determined by the Generall and his iudges: It sufficeth that God is the knower and determiner, and next vnto him his deputies vpon earth: who failing to do iustice, either for zeale, loue, or hatred, shal yeeld account thereof before the diuine iudge, and this law cannot be auoided by vs, but we shalbe cited and called by way of appeale.
+  cs: |-
+    Ale případy hrdelní a velmi závažné má vyslechnout a rozhodnout generál se svými soudci. Stačí, že je zná a rozhoduje Bůh a hned po něm jeho zástupci na zemi. Nevykonají-li spravedlnost, ať ze zaujetí, lásky, nebo nenávisti, vydají z toho počet před božským Soudcem. Tomuto zákonu se nemůžeme vyhnout, nýbrž budeme předvoláni a povoláni cestou odvolání.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Briefe notes of other meane offices, as Drums, Fifes, Surgeans, and the Clarke of the Band.
+  cs: |-
+    Stručné poznámky o jiných menších úřadech, jako jsou bubeníci {Drums}, pištci {Fifes}, ranhojiči {Surgeans} a písař setniny {Clarke of the Band}
+- typ: odstavec
+  de: |-
+    Drums and Fifes must be chosen of able qualities and personage, secret and ingenious, skilfull in the sound and vsing of their instruments, which must warne as the mouth of a man to all intentes of seruice, diligent in times conuenient to instrust souldiers in the same, that none by ignorance neglect their duties. These be oftentimes sent on messages, importing charge, which of necessitie require languages, sometimes to summon or command the enemies to render, sometimes carrie ransomes, or redeeme, or conduct prisoners. Many other thinges to them do appertaine, as before is rehearsed, &c.
+  cs: |-
+    Bubeníci a pištci se musí vybírat z lidí schopných a dobré postavy, mlčenlivých a důvtipných, zběhlých ve zvucích a v užívání svých nástrojů, které musí jako lidská ústa dávat znamení ke všem úkonům služby. Ve vhodnou dobu mají vojáky pilně učit těmto znamením, aby nikdo z nevědomosti nezanedbal svou povinnost. Často bývají vysíláni s důležitými vzkazy, k nimž je nutně třeba znát jazyky:[^1] někdy mají vyzvat nebo vybídnout nepřátele, aby se vzdali, jindy nosí výkupné nebo vykupují či doprovázejí zajatce. Náleží jim mnoho dalších věcí, jak bylo řečeno výše, atd.
+- typ: odstavec
+  de: |-
+    A chyrurgion is necessary to be had in euerie band, who ought to be an honest man, sober, and of good counsell, skill in his science, able to heale and cure all kind of sores, wounds, & griefes: to take a bullet out of the flesh and bone, and to slake the fire of the same, and that he haue all his tooles and instrumentes with other necessarie stuffe, as oyles, balmes, salues, stepres, roulers, bolsters, splenters, and all other things to the science belonging, which also ought to haue courage for his patient, and allowed stuffe, he shall readily imploy his industrie vpon the sore and wounded, and not intermedling with others, to his own charge noisome. Such be placed with the ensigne, and lodged neere
+  cs: |-
+    Každá setnina {band} musí mít ranhojiče. Má to být muž poctivý, střízlivý a dobré rady, zběhlý ve svém umění, který dokáže hojit a léčit všechny druhy vředů, ran a neduhů, vyjmout kulku z masa i z kosti a uhasit její oheň.[^2] Má mít všechny své nástroje a náčiní i jiné potřebné věci, jako oleje, balzámy, masti, obklady,[^3] obinadla, vycpávky, dlahy a vše ostatní, co k tomu umění patří. Má mít také odvoz[^4] pro svého pacienta a povolenou výbavu. Má ochotně vynakládat svou píli na nemocné a raněné a nezaplétat se do jiných věcí, které by byly na škodu jeho vlastnímu úřadu. Ranhojiči mají místo u praporu {ensigne} a jsou ubytováni blízko
+poznamky:
+- n: 1
+  text: |-
+    Bubeník sloužil také jako posel mezi nepřátelskými vojsky; proto se od něho žádala znalost jazyků a mlčenlivost.
+- n: 2
+  text: |-
+    Podle tehdejší představy střelná rána pálila a byla otrávená prachem; „oheň kulky“ je zánět a horkost v ráně.
+- n: 3
+  text: |-
+    V tisku „stepres“, stejně jako u Stywarda (1581, str. 40); slovo se nepodařilo doložit. Podle sousedství mastí a obinadel snad zkomolené *stupes*, obklady z koudele nebo látky namočené v léku.
+- n: 4
+  text: |-
+    V tisku *courage for his patient*, doslova „odvahu pro svého pacienta“; patrně chyba místo *carriage* (odvoz, povoz).

@@ -1,0 +1,60 @@
+id: 081
+list: '81'
+strana: recto
+sken: 86
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    rather then for the regard of riches, statelie houses, liuings, and such like, but rather prefer prudent pollicie, courage, valor and approued experience before such base benefites, whereby hee may attaine to the lawrell Crowne, wherewith diuers mightie conquerors haue their heades adorned: That hee may be an example to the reproch of such as lewdlie spend their daies in idlenes, prodigalitie, lust and obloquie.
+  cs: |-
+    spíše než [aby to činil] kvůli[^1] bohatství, honosným domům, statkům a podobně. Ať dává před tak nízkými výhodami přednost rozvážnému důvtipu, odvaze, udatnosti a osvědčené zkušenosti. Tak může dosáhnout vavřínového věnce, jímž mají ozdobeny hlavy mnozí mocní dobyvatelé, a být příkladem k hanbě těm, kdo neřestně tráví své dny v zahálce, marnotratnosti, chlípnosti a špatné pověsti.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    The order of trayning Footemen, necessarie to be obserued of all Sergeants, Lieutenants, and Cauallieres of the band.
+  cs: |-
+    Řád výcviku pěchoty {Footemen}, který mají zachovávat všichni šikovatelé {Sergeants}, poručíci {Lieutenants} a kavalíři setniny {Cauallieres of the band}
+- typ: odstavec
+  de: |-
+    For that the ignorance and decay of Armes in the beginning of this age, and in these partes of Europe haue brought great confusion to diuers, which haue rawlie and rashlie professed the same, to the hazard of their liues and countrie: And for that Mustering and trayning of souldiers to make them expert to seruice is one of the greatest errors hath bin committed: therefore I haue thought good to borrow out of Master Stywards Booke of Martial discipline, his maner and forme of trayning, which I find in him set downe in more plaine and exquisite maner, according to the moderne vse, then of any that hath hitherto written so particularlie either in our owne tongue, or in any other forraine language, wherein the Authour doth merite great commendations, whether the same proceedes of his owne experience, or that he hath drawne it out of other mens trauailes.
+  cs: |-
+    Nevědomost a úpadek zbraní na počátku tohoto věku a v těchto částech Evropy uvedly do velkého zmatku mnohé, kdo se [válečnému řemeslu] věnovali nezkušeně a zbrkle, na nebezpečí svého života i své země. A v přehlídkách {Mustering} a výcviku vojáků, které je mají připravit ke službě, se dělá jedna z největších chyb. Proto jsem uznal za dobré vypůjčit si z knihy pana Stywarda o vojenském umění[^2] jeho způsob a podobu výcviku. Shledávám totiž, že ji podle dnešního užívání vykládá jasněji a dokonaleji než kdokoli, kdo o tom dosud tak podrobně psal, ať v našem vlastním jazyce, nebo v kterémkoli cizím. Autor si za to zaslouží velikou chválu, ať to pochází z jeho vlastní zkušenosti, nebo to čerpal z prací jiných lidí.
+- typ: odstavec
+  de: |-
+    But first before I enter into particulars, I thinke it good to set downe, what Charecters I meane to vse in these discriptions, that they may bee the better vnderstood, together with other notes appertaining to these present directions.
+  cs: |-
+    Než však přejdu k jednotlivostem, pokládám za dobré nejprve uvést, jaké znaky hodlám v těchto popisech užívat, aby se jim lépe rozumělo, spolu s dalšími poznámkami, které k těmto naučením patří.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    The Letters and Charecters.
+  cs: |-
+    Písmena a znaky
+- typ: tabulka
+  de:
+  - ['[Letter]', '[for]', '[Letter]', '[for]']
+  - ['C', 'Captaines.', 's', 'Hargabusiers.']
+  - ['L', 'Lieutenants.', 'a', 'Archers.']
+  - ['S', 'Sergeants.', 'b', 'Halberdiers.']
+  - ['D', 'Drums.', 'p', 'Pikes.']
+  - ['F', 'Fiftes.', 'h', 'Horsemen.']
+  cs:
+  - ['[Písmeno]', '[Význam]', '[Písmeno]', '[Význam]']
+  - ['C', 'kapitáni {Captaines}', 's', 'arkebuzíři {Hargabusiers}']
+  - ['L', 'poručíci', 'a', 'lučištníci {Archers}']
+  - ['S', 'šikovatelé', 'b', 'halapartníci {Halberdiers}']
+  - ['D', 'bubeníci {Drums}', 'p', 'pikenýři {Pikes}']
+  - ['F', 'pištci {Fiftes}[^3]', 'h', 'jezdci {Horsemen}']
+poznamky:
+- n: 1
+  text: |-
+    Strany 79 a 80 tisk nemá; text str. 78 zde souvisle pokračuje.
+- n: 2
+  text: |-
+    Thomas Styward, *The Pathwaie to Martiall Discipline* (Londýn 1581). Garrard odtud až po [[092|str. 92]] a dále přejímá zčásti doslova jeho výklad o zbraních (Styward, s. 43–45) a o výcviku sta mužů (s. 66–76).
+- n: 3
+  text: |-
+    *Fiftes* je zkomolené *fifes*, píšťaly či pištci; stejně má slovo Styward (1581, s. 39 a 43). V klíči chybí písmeno E, které stojí v sázených obrazcích uprostřed halapartníků nad písmeny D a F a označuje patrně praporečníka nebo prapor (*Ensigne*).

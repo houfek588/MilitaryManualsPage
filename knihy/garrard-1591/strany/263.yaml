@@ -1,0 +1,41 @@
+id: '263'
+list: '263'
+strana: recto
+sken: 282
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    side of this maine streete are the lodgings assigned for the leaders or gouernors of euery regiment, and their officers: euery space being 30 pace brode and 170 long. A is for the Captaine of the launces, B for the Captaine of men at armes, and C for the Captaine of the lighthorsmen. Likewise D E F for the leaders of the three principall regiments of footmen, the which you may distinguish with the vsuall names, vaward, battel, & reregarde, calling the vaward that which lieth next the Generals tent, and aunswereth to the Launces: the battell that which answereth to the men at armes: & the rereward the other against the light horsemen.
+  cs: |-
+    straně[^1] této hlavní ulice jsou obydlí určená vůdcům neboli velitelům každého pluku {regiment} a jejich důstojníkům. Každý prostor je 30 kroků {pace} široký a 170 dlouhý. A je pro kapitána {Captaine} kopiníků {launces}, B pro kapitána kyrysníků {men at armes} a C pro kapitána lehkých jezdců {lighthorsmen}. Podobně D, E, F pro vůdce tří hlavních pěších pluků, které můžeš rozlišit obvyklými názvy předvoj {vaward}, hlavní voj {battel} a zadní voj {reregarde}. Předvojem nazvi ten, který leží nejblíž generálovu stanu a odpovídá kopiníkům, hlavním vojem ten, který odpovídá kyrysníkům, a zadním vojem ten třetí, naproti lehkým jezdcům.
+- typ: odstavec
+  de: |-
+    Euerie of these principall Regiments you may againe diuide into fiue smaller Regiments by streetes of ten pace brode, running North and South, so haue you 15 lesse Regiments in the foote Campe, and 5 a peece in euery of the horse Campe, and euerie of these Regiments are 100 pace brode, & 170 pace in length, and shall containe euerie of them of footemen 2000. of men at Armes 300. of Lances 400. of light horsemen 500. with their Collonels, Captaines, Officers, &c.
+  cs: |-
+    Každý z těchto hlavních pluků můžeš dále rozdělit na pět menších pluků ulicemi širokými deset kroků, které vedou od severu k jihu. Tak budeš mít v pěším ležení {Campe} 15 menších pluků a v každém jízdním ležení po 5. Každý z těchto pluků je 100 kroků široký a 170 kroků dlouhý a pojme 2000 pěších {footemen}, 300 kyrysníků, 400 kopiníků nebo 500 lehkých jezdců {light horsemen}[^2] s jejich plukovníky {Collonels}, kapitány, důstojníky a dalšími.
+- typ: odstavec
+  de: |-
+    These Collonels & Captaines of men at armes, may be lodged at the head of their Regiments, as you may behold in the camp: These marked with G are for the Collonel of footemen, H for the Captain of light horsemen, I for the Captaine of men at armes, and K for the Captaine of the Lances. So remaine their Regiments of 100 pace brode, and 150 pace long for lodging of the souldiers, which may by small streetes of fiue pace brode, be diuided into as many spaces as there are seuerall bands in euerie Regiment, and then the harbinger of euerie band must set downe the officers and souldiers of their bands.
+  cs: |-
+    Tito plukovníci a kapitáni kyrysníků mohou být ubytováni v čele svých pluků, jak můžeš vidět na [plánu] ležení. [Místa] označená G jsou pro plukovníka {Collonel} pěchoty, H pro kapitána lehkých jezdců, I pro kapitána kyrysníků a K pro kapitána kopiníků. Pro ubytování vojáků tak jejich plukům zůstává [plocha] 100 kroků široká a 150 kroků dlouhá. Tu lze malými ulicemi širokými pět kroků rozdělit na tolik prostorů, kolik je v každém pluku jednotlivých setnin {bands}, a potom musí kvartýrmistr {harbinger} každé setniny rozmístit důstojníky a vojáky své setniny.
+- typ: odstavec
+  de: |-
+    These last diuision of bands I haue omitted, because in so smal a plat it would breede but confusion, and the thing being of it self most plaine, it should be tedious to rest longer thereupon This only I would wish the Marshal or campemaster to obserue, that his shot be lodged toward the outside of the camp, that they may be always ready at the ring of the camp vpon any alarme, the which he may do by diuiding the vttermost seuen regiments into halfe, as you see by the pricked lines, leauing the seuen spaces marked with L for the 7000 shot, & the other noted with M for 7000 pikes, al the other regiments marked with N, shalbe the lodgings of the 16000 short weapons.
+  cs: |-
+    Toto poslední dělení na setniny jsem vynechal, protože na tak malém plánu by způsobilo jen zmatek, a protože je věc sama o sobě zcela jasná, bylo by únavné se u ní déle zdržovat. Jen bych si přál, aby maršálek {Marshal} neboli polní mistr[^3] dbal na to, aby jeho střelci {shot} byli ubytováni k vnější straně ležení, a tak byli při každém poplachu {alarme} vždy pohotově u obvodu ležení. To může udělat tak, že rozdělí sedm krajních pluků napůl, jak vidíš podle tečkovaných čar. Sedm prostorů označených L ponechá 7000 střelcům a druhé, označené M, 7000 pikenýrům {pikes}. Všechny ostatní pluky, označené N, budou obydlím 16 000 mužů s krátkými zbraněmi.[^4]
+poznamky:
+- n: 1
+  text: |-
+    Podle plánu na [[266|str. 266]] leží tento pruh po obou stranách hlavní ulice: A, B, C na straně jízdy a D, E, F na straně pěchoty.
+- n: 2
+  text: |-
+    Počty souhlasí s předchozí stranou: 15 × 2000 = 30 000 pěších, 5 × 300 = 1500 kyrysníků, 5 × 400 = 2000 kopiníků a 5 × 500 = 2500 lehkých jezdců.
+- n: 3
+  text: |-
+    *Marshal or campemaster* – dva názvy pro týž úřad, polního maršálka.
+- n: 4
+  text: |-
+    *Short weapons* – halapartny, sudlice a podobné zbraně. Sedm pluků po 2000 mužích dá 7000 střelců a 7000 pikenýrů, zbylých osm pluků 16 000 mužů.

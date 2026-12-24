@@ -1,0 +1,32 @@
+id: tab-01
+list: skládaná tabule 1
+strana: recto
+sken: 391
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    A Collonels charge in twofold wise, the pikes crost for the defence of horse.
+  cs: |-
+    Velení plukovníka {Collonels} ve dvojnásobném {twofold} [šiku], s píkami {pikes} zkříženými k obraně proti jízdě[^1]
+- typ: obrazek
+  soubor: tab-01.jpg
+  popis: |-
+    Obranný šik plukovníka proti jízdě, vyřezaný v písmenech. Uprostřed stojí na výšku postavený obdélník se zkosenými rohy, obrácený na všechny čtyři strany: písmena každé strany jsou natočena k jejímu okraji. Po obvodu trčí píky, zkřížené jedna přes druhou.
+    Na každé straně stojí na kraji řada samých pikenýrů (p s dlouhou čarou píky), směrem dovnitř tři řady, v nichž se pikenýři střídají se střelci (písmeno se zvlněným ocáskem), pak tři řady samých střelců a nejblíž ke středu opět řady pikenýrů, vpředu a vzadu sedm, po bocích tři.
+    Vnitřní obdélník tvoří halapartníci nebo sudličníci (B): dvě řady po jedenácti vpředu, tři vzadu a po bocích po třech zástupech, dohromady 163. Obklopují pět praporů s různým vzorem: šikmý kříž, dva se šikmými pruhy, vlnovky a čtvrcený se čtverečky. Mezi nimi stojí čtyřikrát D F – buben a píšťala, sedmkrát C – kapitán a nápisy Sergeants – šikovatelé a Surgions – ranhojiči. Pod nimi je nápis The Coronells place – místo plukovníka.
+    Vně šiku stojí volní střelci: vpředu a vzadu po 4 řadách po 14, na každém boku dva houfy 4 × 14 a v každém rohu šikmý houf 4 × 5, dohromady 416.
+- typ: odstavec
+  de: |-
+    Place this battell at 184 folio, at this marke ∗
+  cs: |-
+    Tento šik vlož na stranu 184 k této značce ∗[^2]
+poznamky:
+- n: 1
+  text: |-
+    Tabule patří k oddílu o šikování velení plukovníka na [[184|str. 184]] a 185. Týž obrazec má už Styward (1581, skládaná tabule 2); tisk Garrardovy knihy se liší jen vysázeným nadpisem a pokynem dole. Písmena vysvětluje klíč na [[081|str. 81]], kde *b* znamená halapartníky; Styward jím značí sudličníky.
+- n: 2
+  text: |-
+    Pokyn knihaři. *Folio* tu znamená stranu, ne list. Jedna hvězdička je v tisku skutečně pod posledním řádkem [[184|str. 184]], takže pokyn souhlasí. V digitalizovaném exempláři jsou však všechny tabule zařazeny až na konci knihy.

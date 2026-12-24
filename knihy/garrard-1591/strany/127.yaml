@@ -1,0 +1,51 @@
+id: '127'
+list: '127'
+strana: recto
+sken: 132
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    by the Conte Iulio de Tiene.
+  cs: |-
+    hrabě Giulio Thiene.[^1]
+- typ: odstavec
+  de: |-
+    For which respect it is conuenient he take the platforme of euery walled towne in that state, and with due measured distance therein, must note & make the proportion of the walles, bulwarkes, the mounts, rockes, gates, ditches, the market places with their bignes, the principall streetes with their circumstances, specially whether there bee any hanging or high hill or ground, that vpon any side is opposite of a iust space and reasonable distance, from whence according to sufficient consideration and examination therein, artillarie or any other engine may offend and endomage the same.
+  cs: |-
+    Z toho důvodu je vhodné, aby si pořídil půdorys každého opevněného města v onom státě a v náležitě odměřených vzdálenostech v něm zaznamenal a rozvrhl zdi, bašty {bulwarkes}, kavalíry {mounts}, tvrze,[^2] brány, příkopy {ditches} a tržiště s jejich velikostí i hlavní ulice s jejich okolím. Zvláště [ať uvede], zda je na některé straně v přiměřeném a dostatečném odstupu naproti [městu] nějaký převýšený nebo vysoký kopec či terén, z něhož by podle dostatečného uvážení a prověření mohlo dělostřelectvo {artillarie} nebo jiný stroj město ohrožovat a poškozovat.
+- typ: odstavec
+  de: |-
+    Hee must set out likewise, whether the bulwarkes, walles or rocks be weake or strong, old or new, repaired or ruinous, rampiers, or otherwise, if their situation lie hie or low, on marish ground, sand, grauell, or rockes, or vpon auncient buildings or ruines. Likewise let him discribe towards what part of the world they stand, whether East, West, South or North: If they will suffer or bee in danger to bee myned, to bee battered, to bee assaulted with ladders, or with any other manifest or secret expugnation, and vpon what side and place.
+  cs: |-
+    Musí také uvést, zda jsou bašty, zdi nebo tvrze slabé či pevné, staré či nové, opravené či rozpadlé, vyztužené zemními valy {rampiers}, nebo jinak, zda leží vysoko či nízko, na bažinaté půdě, písku, štěrku nebo skále, nebo na starých stavbách či troskách. Ať rovněž popíše, ke které světové straně jsou obráceny, zda k východu, západu, jihu nebo severu, a zda je lze podkopat minami, rozstřílet, napadnout pomocí žebříků {ladders} nebo jiným zjevným či tajným způsobem dobývání, a na které straně a místě.
+- typ: odstavec
+  de: |-
+    Hee must set downe notice if there bee fountains or cesternes, if great ryuers or floodes, and if the said water bee possible to bee taken away, stopt, or infected of the enimie: and must aduertise what remedie may bee vsed to the contrarie.
+  cs: |-
+    Musí zaznamenat, zda jsou tam studny nebo cisterny, velké řeky nebo proudy a zda může nepřítel tuto vodu odvést, zastavit nebo otrávit. A musí uvést, jak se tomu dá čelit.
+- typ: odstavec
+  de: |-
+    Moreouer hee must consider in what ayre those Cities stand, if in whoat or cold, drie or moist, or rather mixt and temperate, & if the places be apt to be kept & defended: If the ayre wil suffer that victuales, munitions, and souldiers will bee conserued, or otherwise.
+  cs: |-
+    Dále musí uvážit, v jakém ovzduší ta města leží, zda v horkém či studeném, suchém či vlhkém, nebo spíše smíšeném a mírném, a zda se dají ta místa udržet a hájit. [Ať uvede], zda ovzduší dovolí, aby se potraviny, munice {munitions} a vojáci uchovali, či nikoli.
+- typ: odstavec
+  de: |-
+    What store of victuales is in ech Towne or Fortresse, or the countrie adioining, and whether there bee fit commoditie to carie and recarie the same by water or by land. And if the place bee vpon the sea coast, whether it bee a hauen Towne or fisher towne, what depth the barre is of at the ebbe and full, the capacitie of the harbour, and what stoare of vessels belong to the same, together with the disposition of the sea faring men, the goodnes of the shippes, both for swift saile and fight, how they are stoard with ordinance and munitions, and armde with netting, grates and feightes &c.
+  cs: |-
+    [Ať zjistí], jaká zásoba potravin je v každém městě nebo pevnosti {Fortresse} či v okolní krajině a zda je vhodná příležitost dovážet je a odvážet po vodě nebo po souši. Leží-li místo na mořském pobřeží, [ať uvede], zda je to přístavní, nebo rybářské město, jak hluboká je mělčina při ústí přístavu[^3] za odlivu a za přílivu, jak je přístav prostorný a kolik plavidel k němu patří, jací jsou tamní námořníci, jak dobré jsou lodě pro rychlou plavbu i pro boj a jak jsou zásobeny děly {ordinance} a municí a vyzbrojeny sítěmi, mřížemi a bojovými zástěnami[^4] atd.
+poznamky:
+- n: 1
+  text: |-
+    Tisk *Conte Iulio de Tiene*; patrně Giulio Thiene z vicentského šlechtického rodu. Bližší údaj o jeho podílu na zdokonalení buzoly se nepodařilo ověřit.
+- n: 2
+  text: |-
+    V tisku *rockes*, v dalším odstavci *rocks*. Podle souvislosti (stojí mezi baštami, zdmi a branami a mohou být „nové“ či „opravené“) nejde o skály, ale patrně o doslovně převzaté italské *rocca*, tvrz či hrad ve městě.
+- n: 3
+  text: |-
+    V tisku *barre*, písčitý práh pod hladinou při vjezdu do přístavu; jeho hloubka určuje, jak velké lodě mohou vplout.
+- n: 4
+  text: |-
+    *Feightes* (*fights*) – zástěny z plachtoviny nebo prken, které za boje kryly posádku na palubě; sítě a mříže nad palubou bránily nepříteli vniknout na loď.

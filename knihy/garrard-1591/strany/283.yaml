@@ -1,0 +1,44 @@
+id: '283'
+list: '283'
+strana: recto
+sken: 302
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Generall, not to aduenture to set any thing on fire, vnlesse that the enemie be inuaded and encountered withall, and then without delay, all matters layd apart, to annoy the enemie by hys skill what he may. And that he doo not burne or wast any Corne-houses or other thing that may any wayes profit the Campe. And that to his knowledge he shall not hurt or hinder any poore creature or aged person that he may well spare, but extend mercy and pittie on them.
+  cs: |-
+    generála {Generall} neodváží nic zapálit, leda když je nepřítel napaden a dojde s ním ke střetu. Tehdy má bez odkladu, všechno ostatní stranou, škodit nepříteli svou dovedností, jak jen může. [Přísahá také,] že nespálí ani nezničí žádné sýpky nebo jiné věci, které by mohly být vojsku jakkoli ku prospěchu, a že vědomě neublíží ani neuškodí žádnému ubohému stvoření nebo starému člověku, které může dobře ušetřit, ale prokáže jim milosrdenství a soucit.
+- typ: odstavec
+  de: |-
+    Hys Office is, to make and carry with the Campe all sorts of arteficiall fire-works, and Engines of fire to endomage the enemie.
+  cs: |-
+    Jeho úřadem je zhotovovat a vozit s vojskem všechny druhy umělých ohňů {fire-works} a ohnivých strojů, aby nepříteli způsobil škodu.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Certaine generall notes of fortification, necessarie for a singuler souldiour or ingenior to knowe.
+  cs: |-
+    Několik všeobecných zásad opevňování {fortification}, které potřebuje znát vynikající voják nebo inženýr {ingenior}
+- typ: odstavec
+  de: |-
+    ALthough many Authours haue in long discourses written of fortifications, neuerthelesse, for that it seemes vnto me a thing necessary to be vnderstood of a Souldiour, at leastwise of hym, which by way of merite, meanes to obtaine recompence of such Captaine Generals, as be famous professors of thys honourable discipline, I therefore resolue with my selfe, to declare my opinion, but onely in generall and not in particuler, which I leaue to those that be Maisters of this warlike Architecture.
+  cs: |-
+    O opevňování už psalo mnoho autorů v dlouhých pojednáních. Zdá se mi to však věc, které musí rozumět voják, aspoň ten, kdo chce svými zásluhami dojít odměny od generálních kapitánů {Captaine Generals}, kteří jsou slavnými znalci této čestné nauky. Proto jsem se rozhodl vyložit své mínění, avšak jen všeobecně, a ne do podrobností. Ty přenechávám těm, kdo jsou mistry tohoto válečného stavitelství.
+- typ: odstavec
+  de: |-
+    Thys arte for the most part, is grounded vppon the knowledge how to accomodate all things with a requisite forme, agreeable to the situation of the ground where one determines to fortifie. The which ought to be made with Trenches, and conuenient workmanshyp, well flanked, and the circute of the ground wythin, as neere as is possible, large on euery side, and so towards the manifest oppositions of the enemies, there ought to be planted and made round and sharpe corners. The meanes howe to doe the same, is to leaue them beneath in the Ditch as they bee, and from the midst vpwarde rounded or pared, for aboue where they be most easily battered, they be round, to the intent they may be the stronger, and beneath sharpe, which may be very well defended from the shotte, which the enemie cannot lay so low, as if the angle were round beneath, and thys is the best order that may be vsed touching the sharp corners of Bulwarks.
+  cs: |-
+    Toto umění se z větší části zakládá na tom, umět všechno uspořádat v náležitém tvaru, který se shoduje s polohou terénu, kde se člověk rozhodne opevnit. [Opevnění] se má dělat s příkopy[^1] a s náležitým provedením, má být dobře kryté z boků a obvod plochy uvnitř má být pokud možno na všech stranách prostorný. Směrem ke zjevným postavením nepřítele se pak mají stavět a dělat zaoblené a ostré rohy.[^2] Dělá se to tak, že se rohy dole v příkopu {Ditch} nechají takové, jaké jsou, a od poloviny nahoru se zaoblí nebo seříznou. Nahoře, kde je lze nejsnáze rozstřílet, jsou zaoblené, aby byly pevnější, a dole ostré. Tam je lze velmi dobře uchránit před střelbou, kterou nepřítel nedokáže zamířit tak nízko,[^3] jako kdyby byl úhel dole zaoblený. To je nejlepší způsob, jakého lze užít, pokud jde o ostré rohy bašt {Bulwarks}.
+poznamky:
+- n: 1
+  text: |-
+    Tisk má *Trenches*, slovo, které jinde v knize znamená zákopy. Zde a na [[284|str. 284]] (*Scarpe of the wall or the Trenches*) jde o příkop pevnosti, o několik řádků níže *Ditch*.
+- n: 2
+  text: |-
+    Tj. rohy, které jsou dole ostré a nahoře zaoblené, jak vysvětluje následující věta.
+- n: 3
+  text: |-
+    Srovnání v závěru věty je v originále nejasné; patrně se míní, že ostrá hrana u dna příkopu je skrytá a střelba ji nezasáhne.

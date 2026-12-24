@@ -1,0 +1,49 @@
+id: '295'
+list: '295'
+strana: recto
+sken: 316
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    satis-faction of the Reader, I haue drawne out diuers fashions, which seeme to be most commodious, most sure, and most easie, as in the sundry portratures of thys Booke dooth appeare.
+  cs: |-
+    uspokojení čtenáře nakreslil různé způsoby, které se zdají být nejpohodlnější, nejbezpečnější a nejsnazší, jak je vidět na jednotlivých vyobrazeních v této knize.
+- typ: odstavec
+  de: |-
+    But aboue all he must prouide, that in the Trenches there be places to plant the bodie of the watch assured: and in such sort as they may be able to giue succoure one to another.
+  cs: |-
+    Nade vše se však musí postarat, aby v zákopech {Trenches} byla místa, kde se bezpečně postaví hlavní stráž {bodie of the watch}, a to tak, aby si [stráže] mohly navzájem přijít na pomoc.
+- typ: odstavec
+  de: |-
+    Likewise there ought to be issues or passages to goe out of them, as you may behold by thys figure.
+  cs: |-
+    Rovněž mají být v zákopech východy nebo průchody, jimiž se z nich dá vyjít, jak můžeš vidět na tomto obrazci.
+- typ: obrazek
+  soubor: obrazec-295.jpg
+  popis: |-
+    Dva nákresy bez nápisů a písmen. Vlevo přibližovací zákop v klikaté čáře: šest ramen s vyznačeným hrazením a se šrafovaným násypem na straně k nepříteli; v ohybech jsou ramena proti sobě posunutá, takže mezi nimi zůstávají mezery, patrně východy a místa pro hlavní stráž, o nichž mluví text. Čáry mezi rameny snad naznačují směr postupu nebo krytí. Vpravo půdorys napadené části pevnosti položený na bok: dvě bašty s oušky spojené svislou kurtinou, před nimi šrafovaný příkop s nerovným vnějším okrajem a za kurtinou druhá, vnitřní obranná čára s dvěma šrafovanými výstupky v rozích a obdélníkovým dílem uprostřed.
+- typ: odstavec
+  de: |-
+    Thys doone, you must choose a place to plant your Artillarie, with Gabions, Wooll-packs, and other Engines proper to those affayres, and carefully take order and foresee, that the Maister Gunner, and Cunstable of the Artillarie, and other inferiour Officers, haue experience and good knowledge herein.
+  cs: |-
+    Když je to hotovo, musíš vybrat místo, kde postavíš své dělostřelectvo {Artillarie} se šancovními koši {Gabions}, žoky vlny a jinými zařízeními, která se k těmto věcem hodí. Pečlivě nařiď a dohlédni, aby vrchní dělostřelec {Maister Gunner}, konstábl {Cunstable} dělostřelectva[^1] a ostatní nižší důstojníci měli v tom zkušenost a dobré znalosti.
+- typ: odstavec
+  de: |-
+    Accomodate thicke boardes or tymber close together, where the battery is planted, for the Artillarie to run vpon: and foresee that those planckes, yeelde a certaine fall and discending to towards the Cannones, to the intent that after they bee recueled, they may be the more easily brought againe into theyr places. By this meanes the peeces shall remaine assured from running and sincking into the grounde in wette and rainie weather.
+  cs: |-
+    Tam, kde je postavena baterie {battery}, polož těsně vedle sebe silná prkna nebo trámy, aby po nich dělostřelectvo jezdilo. Dbej, aby tato prkna měla určitý spád a svažovala se směrem ke kanonům {Cannones},[^2] aby se po zpětném nárazu daly snáze přivést zpátky na místo. Tak budou děla {peeces} zajištěna, že se za mokrého a deštivého počasí nerozjedou a nezaboří do země.
+- typ: odstavec
+  de: |-
+    Diuers are of opinion, that the Artillarie ought not to bee planted any further distance of from the Fortresse, more then one hundred and fyftie pases, if the situation of the grounde will permitte.
+  cs: |-
+    Někteří soudí, že dělostřelectvo se nemá stavět dál od pevnosti {Fortresse} než sto padesát kroků {pases}, dovolí-li to poloha země.
+poznamky:
+- n: 1
+  text: |-
+    *Cunstable of the Artillarie* – zde nižší velitel dělostřelců podřízený vrchnímu dělostřelci; nejde o vysokého hodnostáře zvaného konetábl.
+- n: 2
+  text: |-
+    Míněn je spád dopředu, k ústím děl, takže děla po výstřelu sama sjíždějí zpět k šancovním košům.

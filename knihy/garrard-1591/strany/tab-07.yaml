@@ -1,0 +1,69 @@
+id: tab-07
+list: skládaná tabule 7
+strana: recto
+sken: 397
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    The plat for incamping.
+  cs: |-
+    Plán ležení {incamping}[^1]
+- typ: obrazek
+  soubor: tab-07.jpg
+  popis: |-
+    Půdorys čtvercového ležení. Uprostřed stojí velký kruhový stan s praporkem, stan generála. Dvě široké ulice se u něho kříží a dělí ležení na čtyři stejné čtvrti; vlevo a vpravo vedou po mostech přes příkop.
+    Kolem stanu je šest okruhů obydlí a tržišť, oddělených ulicemi s nápisem WAYE – ulice, a úplně vně podél příkopu pás pro děla. Každý okruh je širokými ulicemi rozdělen na čtyři díly ve tvaru úhelníku. Nápisy běží po obvodu z jednoho dílu do druhého, takže se věta čte teprve v celém okruhu; v tabulce níže jsou sestaveny a přeloženy. V dolní části jsou místo nápisů obrázky obyvatel: jezdci s kopím, kupec se soumarem, muži u sudů, pikenýři a arkebuzíři.
+    Po obvodu stojí děla namířená přes příkop, tři na každé straně každé čtvrti, a mezi nimi v dolní polovině leží sudy s prachem, koule a nabijáky a chodí dělostřelci. V rozích vybíhají do příkopu čtyři zaoblené bašty se strážemi, koulemi a sudy; z každé míří podél příkopu dvě děla. Děl je dohromady 32.
+- typ: tabulka
+  de:
+  - ['[Place]', '[Inscription]']
+  - ['[The outermost ring, along the trench]', THE SLAWTER HOVSES AND PLACES OF DEFENCE FOR THE ARTILERYE]
+  - ['[The second ring]', THE LODGINGES OF THOSE THAT HATHE THE CHARGE OF THE ARTILERYE]
+  - ['[The third ring]', A LODGINGE APOINTED FOR THE ARGWBVSIERS]
+  - ['[The fourth ring]', A LODGINGE FOR THE PICKES]
+  - ['[The fift ring]', 'MARCHANTS, VICTVALERS, MERCHANTS, VICTVALERS, MERCHANTS, VICTVALERS']
+  - ['[The sixt ring]', THE LODGINGE APOINTED FOR THE LAWNCIS]
+  - ['[The innermost ring, about the tent]', THE LODGINGE FOR THE MEN OF ARMES]
+  - ['[Between the rings]', WAYE]
+  - ['[The street on the left]', THE BROADE WAYE PASSE 30 d]
+  - ['[The street below]', THE BROADE WAYE PASSES 30 d]
+  - ['[The streets above and on the right]', MARCHANTS ARTIFICERS AND VICTVALERS]
+  - ['[The trench]', THE TRNCHE 80 PASSIS IN BREADTHE AND 20 PASSIS IN DEPTHE]
+  cs:
+  - ['[Místo]', '[Nápis]']
+  - ['[Vnější okruh podél příkopu]', 'kasematy {SLAWTER HOVSES}[^2] a obranná místa pro dělostřelectvo {ARTILERYE}']
+  - ['[Druhý okruh]', 'obydlí těch, kdo mají na starosti dělostřelectvo']
+  - ['[Třetí okruh]', 'obydlí určené pro arkebuzíry {ARGWBVSIERS}']
+  - ['[Čtvrtý okruh]', 'obydlí pro pikenýry {PICKES}']
+  - ['[Pátý okruh]', 'kupci, markytáni {VICTVALERS}, kupci, markytáni, kupci, markytáni']
+  - ['[Šestý okruh]', 'obydlí určené pro kopiníky {LAWNCIS}']
+  - ['[Vnitřní okruh kolem stanu]', 'obydlí pro kyrysníky {MEN OF ARMES}']
+  - ['[Mezi okruhy]', ulice]
+  - ['[Ulice vlevo]', 'široká ulice, 30 kroků[^3]']
+  - ['[Ulice dole]', 'široká ulice, 30 kroků']
+  - ['[Ulice nahoře a vpravo]', 'kupci, řemeslníci a markytáni']
+  - ['[Příkop]', 'příkop {TRNCHE},[^4] 80 kroků na šířku a 20 kroků do hloubky']
+- typ: odstavec
+  de: |-
+    Place this battell 168 follio at this marke ∗∗∗∗∗∗∗
+  cs: |-
+    Tento šik vlož na stranu 168 k této značce ∗∗∗∗∗∗∗[^5]
+poznamky:
+- n: 1
+  text: |-
+    Tabule patří k výkladu o ležení, který končí na [[268|str. 268]] slovy „jak ukazuje tento obrazec“. Týž plán má Styward (1581, skládaná tabule 6). V tabulce jsou nápisy sestaveny do souvislých vět; slova *a lodginge* ve třetím a čtvrtém okruhu začínají na plánu dvakrát.
+- n: 2
+  text: |-
+    *Slawter hovses*, doslova jatky: dobový anglický výraz pro kasematy, krytá postavení, z nichž se střílelo do příkopu.
+- n: 3
+  text: |-
+    Za číslem 30 stojí u obou ulic znak podobný písmenu d s křížkem na dříku; patrně zkratka, jejíž význam se nepodařilo určit.
+- n: 4
+  text: |-
+    V tisku chybně *trnche* místo *trenche*. Hloubka 20 kroků je při kroku po pěti stopách (asi 30 metrů) na polní příkop sotva myslitelná.
+- n: 5
+  text: |-
+    Pokyn knihaři má chybné číslo strany. Správně je 268: tam stojí v tisku *Heere place the Plat of incamping, at this marke* a sedm hvězdiček. Slovo *battell* (šik) je tu použito jen ustáleně, jde o plán ležení.

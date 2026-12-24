@@ -1,0 +1,37 @@
+id: 085
+list: '85'
+strana: recto
+sken: 90
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    To teach and trayne Souldiers to march in Ranckes, Squares, battailes, &c.
+  cs: |-
+    Jak vojáky učit a cvičit v pochodu v řadách {Ranckes}, čtvercích {Squares}, šicích {battailes} atd.
+- typ: odstavec
+  de: |-
+    First, for that one hundreth is the least number that a Captaine can haue in charge, I wil therefore begin with 100. setting your weapons in this order following: that is, twentie fiue shot, next your shot twentie Pykes, then tenne Halberds to gard the Ensigne, and next your Halberds other twentie Pykes, and then your other fiue and twentie shotte, the which beeing thus placed may be brought to those proportions here set downe, greatlie auailable to diuers seruices.
+  cs: |-
+    Protože sto je nejmenší počet, jaký může mít kapitán {Captaine} pod velením, začnu tedy se stem mužů. Zbraně rozestav v tomto pořadí: pětadvacet střelců {shot}, za střelci dvacet pikenýrů {Pykes}, potom deset halapartníků {Halberds} na ochranu praporu {Ensigne}, za halapartníky dalších dvacet pikenýrů a potom druhých pětadvacet střelců.[^1] Když jsou takto rozestaveni, lze je převést do útvarů zde uvedených, které jsou velmi užitečné při rozličných službách.
+- typ: obrazek
+  soubor: obrazec-085.jpg
+  popis: |-
+    Setnina na pochodu po třech v řadě, sloupec písmen po pravém okraji strany. Nahoře nápis The Voward – předvoj, pod ním L – poručík a C – kapitán. Shora 4 řady s (12 arkebuzírů), 4 řady a (12 lučištníků), 7 řad p (21 pikenýrů), 10 b (halapartníci) kolem E – praporu a D F – bubnu a píšťaly, dalších 7 řad p (21), 4 řady a (12) a 5 řad s (15). Dole S – šikovatel a nápis The rereward – zadní voj. Celkem 35 řad.
+- typ: odstavec
+  de: |-
+    When the souldiers are taught to march three in a ranke right forth, you shall bring them in this proportion of a ring, otherwise called a Limasson: & although it is not of any force, it is necessarie to traine the vnperfect, also by bringing them in close compasse togither, they may better heare and vnderstand any preceptes touching their charge, spoken by the Captain or any other officers, as oft as is meete. This figure folowing of the ring is not of force, because the Ensigne lieth open to the enimies without gard of Pikes.
+  cs: |-
+    Když se vojáci naučí pochodovat po třech v řadě přímo vpřed, převeď je do tohoto útvaru kruhu {ring}, jinak zvaného limasson.[^2] Třebaže nemá žádnou sílu, je potřebný k výcviku nezkušených. Když je také shromáždíš těsně dohromady, mohou lépe slyšet a pochopit všechny pokyny o svých povinnostech, které jim kapitán nebo jiní důstojníci podle potřeby dávají. Kruh na následujícím obrazci[^3] nemá sílu proto, že prapor je vystaven nepřátelům bez ochrany pik.
+poznamky:
+- n: 1
+  text: |-
+    Obrazec se s textem úplně neshoduje: vpředu má 24 střelců (arkebuzírů a lučištníků), vzadu 27 a pikenýrů dvakrát 21, dohromady s halapartníky 103 muže.
+- n: 2
+  text: |-
+    Z francouzského *limaçon*, hlemýžď. Název tu platí pro kruh; šnek v užším smyslu je na [[088|str. 88]].
+- n: 3
+  text: |-
+    Viz [[086|str. 86]].

@@ -1,0 +1,52 @@
+id: '332'
+list: '332'
+strana: verso
+sken: 353
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    THE SIXT BOOKE OF MILITARIE DIRECTIONS, INTREATING OF the office of the high Treasurer, the Master of the victualles and Purueyour, of the muster Master, of the warlike Counsellours, and of the generall Captayne or Lieuetenant of an Armie, &c.
+  cs: |-
+    Šestá kniha vojenských naučení, která pojednává o úřadu vrchního pokladníka {high Treasurer}, proviantmistra {Master of the victualles},[^1] přehlídkového komisaře {muster Master}, válečných radů {warlike Counsellours} a generálního kapitána {generall Captayne} neboli poručíka vojska {Armie}[^2] atd.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    And first, Of the office of the high Treasurer.
+  cs: |-
+    A nejprve o úřadu vrchního pokladníka
+- typ: odstavec
+  de: |-
+    The office of the high Treasurer is of great reputation, and hath committed to his charge, the payment of the Collonelles, Captaynes, and all other Officers. He ought in the beginning, to receiue from the Generall, the true number both of horsemen and footemen within the Campe or Army, & by perfect compunction to make a booke, how much is due euery month, to euery Collonell, Captayne, and other officers, aswell for themselues as their bandes.
+  cs: |-
+    Úřad vrchního pokladníka požívá velké vážnosti a je mu svěřeno vyplácení plukovníků {Collonelles}, kapitánů {Captaynes} a všech ostatních důstojníků.[^3] Na začátku má dostat od generála {Generall} pravdivý počet jízdy {horsemen} i pěchoty {footemen} v ležení {Campe} čili ve vojsku a přesným výpočtem[^4] pořídit knihu, kolik každý měsíc náleží každému plukovníkovi, kapitánovi a ostatním důstojníkům, jak pro ně samé, tak pro jejich setniny {bandes}.
+- typ: odstavec
+  de: |-
+    The Treasurer ought to make his proportion of paye well known to the General, wherby the Generall may accordingly make prouision, that money be not wanting to pay the Souldiours. He ought in like sorte to make allowance (when neede shall be) to the Master of the Ordenance, for supplying his store of Municion as he shal see cause, by reason of consuming the old, or any important seruice to be done.
+  cs: |-
+    Pokladník má dát svůj rozpočet žoldu {paye} generálovi dobře na vědomí, aby se generál mohl podle toho zařídit a nechyběly peníze na výplatu vojáků. Stejným způsobem má v případě potřeby poskytnout peníze zbrojmistrovi {Master of the Ordenance} na doplnění jeho zásoby munice, uzná-li to za důvodné, protože se stará spotřebovala nebo protože se má vykonat nějaká důležitá služba.
+- typ: odstavec
+  de: |-
+    Hee must conferre with the muster Master, to see howe the bandes be furnished, what Souldiours be slayne, when and howe many, and how and when supplyed: deliuering pay to euery Collonell or Captayne accordingly, keeping theyr warrants or notes of their handes for his discharge.
+  cs: |-
+    Musí se domlouvat s přehlídkovým komisařem, aby viděl, jak jsou setniny vybaveny, kteří vojáci padli, kdy a kolik jich bylo a jak a kdy se [mužstvo] doplnilo. Podle toho má vydávat žold každému plukovníkovi nebo kapitánovi a ponechat si jejich potvrzení nebo vlastnoruční zápisy jako doklad k vyúčtování.
+- typ: odstavec
+  de: |-
+    At the pay day he must conferre with the master of the Ordenance, to se whether he haue any bils from the Captaines or Collonels, for any powder or other Municion receiued, and to deduct so much in theyr wages.
+  cs: |-
+    V den výplaty se musí domluvit se zbrojmistrem, aby viděl, zda nemá nějaké účty od kapitánů nebo plukovníků za prach nebo jinou munici, kterou dostali, a tolik jim srazit ze žoldu.
+poznamky:
+- n: 1
+  text: |-
+    Tisk uvádí dva názvy, *Master of the victualles* a *Purueyour*; oba znamenají proviantmistra. O obou pojednává jediná kapitola na [[333|str. 333]].
+- n: 2
+  text: |-
+    Poručíkem se zde nemíní důstojník setniny, nýbrž zástupce panovníka, který velí vojsku místo něho.
+- n: 3
+  text: |-
+    Kapitola o pokladníkovi se většinou doslova shoduje se Stywardem (1581, str. 10–11). Garrard vynechal odstavec o penězích pro proviantmistra, pozměnil pokyn ke dni výplaty a přidal odstavec o aritmetice na str. 333.
+- n: 4
+  text: |-
+    V tisku zde i na str. 333 *compunction*; Styward má na témže místě správné *computation*, výpočet.

@@ -1,0 +1,64 @@
+id: '187'
+list: '187'
+strana: recto
+sken: 200
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    The Characters to be vsed in proportions of greater Squadrons.
+  cs: |-
+    Znaky užívané v obrazcích větších šiků {Squadrons}
+- typ: odstavec
+  de: |-
+    But to touch more at large greater numbers, both how they are ranged and battelled, wherein the Sergeant Maior generall of an armie is called to vse his office, I do here according to my promise set downe sundrie proportions of diuers kinds, for the better vnderstanding whereof, it is requisite to carrie in minde the signification of these Characters.
+  cs: |-
+    Abych však obšírněji promluvil o větších počtech, jak se řadí a šikují, při čemž je k výkonu svého úřadu povolán nejvyšší šikovatel {Sergeant Maior generall} celého vojska {armie}, předkládám zde podle svého slibu rozmanité tvary různého druhu. K jejich lepšímu porozumění je třeba mít na paměti význam těchto znaků.
+- typ: tabulka
+  de:
+  - ['These Characters', 'Signifie']
+  - ['S', 'Shot.']
+  - ['☌ or this P', 'Pikes.']
+  - ['+ or this H', 'Halberds.']
+  - ['E', 'Ensignes.']
+  - ['□', 'Launces.']
+  - ['△', 'Light horsemen.']
+  - ['∗', 'Argoletteares.']
+  cs:
+  - ['Tyto znaky', 'Znamenají']
+  - ['S', 'střelci {Shot}']
+  - ['☌[^1] nebo toto P', 'pikenýři {Pikes}']
+  - ['+ nebo toto H[^2]', 'halapartníci {Halberds}']
+  - ['E', 'prapory {Ensignes}']
+  - ['□', 'kopiníci {Launces}']
+  - ['△', 'lehcí jezdci {Light horsemen}']
+  - ['∗', 'argoletýři {Argoletteares}']
+- typ: nadpis
+  uroven: 2
+  de: |-
+    A Quadrant or twofold battell of 2000. men.
+  cs: |-
+    Čtvercový {Quadrant} čili dvojnásobný šik {twofold battell} z 2000 mužů[^3]
+- typ: odstavec
+  de: |-
+    The form of this battel following which represents a quadrant, hath bene often vsed as very profitable of many Italians, wel experienced & of great authoritie in the field: it is as it doth appeare, flanked & enuironed with two great bodies or sleeues of Hargabusiers, the which containe in number for ech flank 380. men, & in the Voward 100. and in the Rereward 140. which shot are to be carried about the battel very commodiously for seruice, and as they shall seeme otherwise to be imployed by the Sergeant Maior. In the bodie of the battell are 800. pikes, 200. Halberds or Bils, and ten Ensignes, hauing to euery Ensigne 200. men, the which to be brought to this forme, you must place 45. in rank for the breadth, and 22. in ranke for the length. The Captaines, Lieutenants and Sergeants, as appeareth by this figure in the heart of the battel, & although this manner or forme giueth scope to mooue which way they list, yet I hold it best not to suffer them to stir much: and the litle mouing which is to be granted to them, must not be ouer hastie but in pace, sloe, sober & well measured, vnlesse he hath to set againe the like battel of the enimie, for then the last rankes must be somewhat quicker in stirring. And to bring tenne thousand or twentie thousand to this order readily, they must in setting forward, march with maniples,
+  cs: |-
+    Tvar následujícího šiku, který představuje čtverec, často a s velkým užitkem používali mnozí Italové, muži velmi zkušení a v poli velice vážení. Jak je vidět, je po bocích chráněn a obklopen dvěma velkými oddíly čili rukávy {sleeues} arkebuzírů {Hargabusiers}. Na každém boku {flank} jich je 380, v předvoji {Voward} 100 a v zadním voji {Rereward} 140.[^4] Tyto střelce lze kolem šiku velmi pohodlně vodit k boji nebo je jinak použít, jak nejvyšší šikovatel uzná za vhodné. V těle šiku je 800 pikenýrů, 200 halapartníků nebo sudličníků {Bils} a deset praporů, přičemž na každý prapor připadá 200 mužů. Abys je uvedl do tohoto tvaru, musíš postavit 45 mužů v řadě {rank} na šířku a 22 na délku.[^5] Kapitáni {Captaines}, poručíci {Lieutenants} a šikovatelé {Sergeants} jsou, jak ukazuje obrazec, v srdci šiku. A ačkoli tento způsob či tvar dává volnost pohybovat se kterýmkoli směrem, mám přece za nejlepší nedovolit jim mnoho pohybu. I ten malý pohyb, který jim lze povolit, nesmí být příliš spěšný, nýbrž krokem pomalým, klidným a dobře odměřeným, leda by se [velitel] měl postavit proti stejnému šiku nepřítele; pak se totiž poslední řady musí pohybovat o něco rychleji. A má-li se do tohoto pořádku pohotově uvést deset nebo dvacet tisíc mužů, musí při vykročení pochodovat v manipulech {maniples},
+poznamky:
+- n: 1
+  text: |-
+    V tisku kroužek s krátkou čárkou, zjednodušený obraz muže s píkou.
+- n: 2
+  text: |-
+    Na [[178|str. 178]] znamená H jezdce. Tentýž klíč je vytištěn i pod [[tab-02|skládanou tabulí 2]], tam ale stojí „or this B“ s vysvětlením, že tyto znaky nahrazují starší, v nichž bylo H místo B.
+- n: 3
+  text: |-
+    Dvě hvězdičky v tisku označují místo pro [[tab-02|skládanou tabuli 2]] „A two-fold battell of 2000 men“. Text je převzat ze Stywarda (1581, s. 113).
+- n: 4
+  text: |-
+    Součet souhlasí: 2 × 380 + 100 + 140 = 1000 střelců, s 800 pikenýry a 200 halapartníky tedy 2000 mužů.
+- n: 5
+  text: |-
+    45 × 22 = 990; z tisíce pikenýrů a halapartníků tak deset mužů zbývá, jak Garrard sám uvádí na [[192|str. 192]].

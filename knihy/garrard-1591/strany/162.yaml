@@ -1,0 +1,33 @@
+id: '162'
+list: '162'
+strana: verso
+sken: 171
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    it in some part a side, then multiplying the said quadrant roote by 7. you shal haue the number of souldiers, which doth enter by rankes, then multiplying the same roote by 3. you may find the number of the rankes, which beeing done, if you multiplie the number of that which amounteth by 21. & the product shall shew the number of those souldiers which are not to be placed in main battail, which may serue in many profitable vses, and thus this quadrant battaile may bee formed.
+  cs: |-
+    ji někam stranou. Vynásobíš-li pak řečenou druhou odmocninu {quadrant roote} 7, dostaneš počet vojáků, kteří vstoupí do [jedné] řady {rankes}; vynásobíš-li tutéž odmocninu 3, zjistíš počet řad. Když je to hotovo a vynásobíš 21 to, co [při odmocňování] zbude,[^1] součin ukáže počet těch vojáků, kteří se do hlavního šiku {main battail} nepostaví a mohou posloužit k mnoha prospěšným účelům. Tak lze tento čtvercový {quadrant} šik sestavit.
+- typ: odstavec
+  de: |-
+    Tartaglie Bresciano in his booke of Martiall inuentions, giues rule to forme the same perfectly in other sort. In the which it is necessarie to make quadrate the number 49. that is to multiply it in it selfe, which will make 2401. & this 2401. hee shal multiply by the number of souldiers hee would put in battaile, & shall deuide the product by the number of 100. and of the product hee shal after take the square roote, the which roote wil bee the number of souldiers which shall enter into ranks, & shal deuide with the said roote the quotient already mentioned, which ought to bee put in battail, & that which shal arise is the number of the ranks and the surpluse which doth arise in this last quotient, are the souldiers which remaine out of the square, the which are otherwise to bee emploied. But to frame the square of men, there is nothing to bee done, but to take the square roote from the number of souldiers, and the same roote will bee the number of souldiers which must enter into rank, and the selfe same roote wil bee the number of the ranks, this beeing done hee must force himselfe to maintaine and keepe them in due order and iust square.
+  cs: |-
+    Tartaglia z Brescie[^2] dává ve své knize o válečných vynálezech pravidlo, jak jej dokonale sestavit jiným způsobem. Podle něj je nutné umocnit na druhou číslo 49, to jest vynásobit je sebou samým, což dá 2401. Těchto 2401 [šikovatel] vynásobí počtem vojáků, které chce do šiku postavit, a součin vydělí číslem 100.[^3] Z výsledku pak vytáhne druhou odmocninu a ta bude počtem vojáků, kteří vstoupí do [jedné] řady. Touto odmocninou vydělí již zmíněný počet [mužů], který má být do šiku postaven, a co vyjde, je počet řad. Zbytek při tomto posledním dělení jsou vojáci, kteří zůstanou mimo čtverec a použijí se jinak. K sestavení šiku čtvercového co do mužstva {square of men} však není třeba nic než vytáhnout druhou odmocninu z počtu vojáků. Tato odmocnina bude počtem vojáků, kteří mají vstoupit do řady, a táž odmocnina bude i počtem řad. Když je to hotovo, musí se snažit udržet je v náležitém pořádku a přesném čtverci.
+- typ: odstavec
+  de: |-
+    To obserue good order, hauing made proclamation that euery one shall keepe his place, beeing assisted by the 4. Corporals and the Sergeant Maiors of the Regiments in their quarters: Hee must diligently ryde heere and there about the squadrons, vsing certain manifest & knowne signes, wherin order must bee taken openly & not priuely, to the intent they may be credited & obeied of those that know the manner of this obseruation: for by declaring the same secreetly & priuately, it is vneasilie & very hardly executed of certain ambitious and ignorant persons, which are accustomed to make profession that they are not to bee commanded more of this man then of that, and do replie in contraries, wheras they ought to employ themselues to nothing more then obedience, without hauing respect to any other particular profit
+  cs: |-
+    Aby se zachoval dobrý pořádek, dá [nejvyšší šikovatel] nejprve vyhlásit, že má každý držet své místo. Pak musí za pomoci čtyř [polních] kaprálů a nejvyšších šikovatelů {Sergeant Maiors} pluků {Regiments} v jejich úsecích pilně jezdit sem a tam kolem šiků {squadrons} a užívat přitom určitých zřetelných a známých znamení. O nich se musí rozhodnout veřejně, a ne potají, aby jim ti, kdo znají způsob tohoto pravidla, věřili a poslouchali je. Jsou-li totiž oznámena tajně a soukromě, jen neochotně a velmi těžko je plní někteří ctižádostiví a nevědomí lidé, kteří mají ve zvyku prohlašovat, že jim jeden nemá co poroučet víc než druhý, a odmlouvají, ačkoli se nemají věnovat ničemu víc než poslušnosti, bez ohledu na jakýkoli jiný osobní zisk
+poznamky:
+- n: 1
+  text: |-
+    V tisku *that which amounteth*, „to, co vyjde“; výpočet však vychází, jen rozumí-li se tím zbytek po odmocnění. Např. 2200 mužů : 21 = 104, zbude 16; odmocnina je 10, zbude 4. V řadě bude 70 mužů, řad 30 (2100 mužů) a mimo šik zůstane 4 × 21 + 16 = 100. Poměr 7 : 3 odpovídá prostoru 3 stop na muže v řadě a 7 stop do hloubky: strany měří shodně 210 stop. Stejně nejasné znění má Styward (1581, str. 22).
+- n: 2
+  text: |-
+    Niccolò Tartaglia z Brescie (asi 1499–1557), matematik. Pravidlo vychází z jeho spisu *Quesiti et inventioni diverse* (1554, list 46 r).
+- n: 3
+  text: |-
+    Správně má být 1000, jak mají Tartaglia i Styward (1581, str. 23). Např. 3500 × 2401 : 1000 = 8403, odmocnina 91 je počet mužů v řadě a 3500 : 91 dá 38 řad se zbytkem 42 mužů. Při dělení stem by v řadě stálo 289 mužů a řad by bylo jen 12.

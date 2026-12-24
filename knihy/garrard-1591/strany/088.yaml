@@ -1,0 +1,35 @@
+id: 088
+list: '88'
+strana: verso
+sken: 93
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    A D. or a Snaile.
+  cs: |-
+    Déčko čili šnek {Snaile}[^1]
+- typ: obrazek
+  soubor: obrazec-088.jpg
+  popis: |-
+    Setnina stočená do spirály. Dole vlevo začíná (vzhůru nohama) nápisem the vowarde – předvoj, vpravo nahoře uvnitř končí nápisem the rerewarde – zadní voj. Tvoří ji 13 řad po třech p na čarách, které znázorňují píky (39 pikenýrů), střídavě s řadami s (arkebuzíři); s je celkem 50, zbylí stojí ve skupině pod praporem. Uprostřed je kreslený prapor s písmeny D F – buben a píšťala, obklopený 10 b (halapartníci).
+- typ: nadpis
+  uroven: 2
+  de: |-
+    How to traine souldiers and bring them to the vse of their weapon.
+  cs: |-
+    Jak cvičit vojáky a naučit je užívat zbraně
+- typ: odstavec
+  de: |-
+    After you haue taught your company to martch three in a rancke right forth, likewise to keepe their order in Limasson or Ring, in S. or D. you shall command your officers to teach them how to vse their weapons. First deuide your shot from your pikes and Halberds, causing a marke to be set vpon the water, whereby you shall the better perceiue where the bullet falleth or striketh. Then cause your drumme to go before, and your shot to follow single, teaching them how to hold their peeces, and to put pouder in the pan, the match in the cocke, how to couch and giue fire the better to bolden them: and that those haue experience to discharge at the marke, and euerie one for to follow his loadsman. This done, cast them all about round, and bring them to the place where they began, then afterward teach them to charge with bullet.
+  cs: |-
+    Když svou setninu {company} naučíš pochodovat po třech v řadě {rancke} přímo vpřed a také udržet pořádek v limassonu čili kruhu {Ring}, v esíčku nebo v déčku, přikaž svým důstojníkům, aby ji učili užívat zbraně. Nejprve odděl střelce {shot} od pikenýrů {pikes} a halapartníků {Halberds} a dej na vodu umístit terč, abys lépe viděl, kam kule dopadá nebo zasahuje. Pak ať jde napřed buben {drumme} a střelci za ním po jednom. Uč je, jak držet ručnice, sypat prach na pánvičku, vkládat doutnak {match} do kohoutu {cocke}, jak přiložit a vypálit, aby nabyli odvahy; a ti, kdo už mají zkušenost, ať vystřelí na terč. Každý má následovat svého předáka {loadsman}. Potom je všechny stoč dokola a přiveď na místo, kde začali, a nato je uč nabíjet kulí.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Výklad k déčku je na [[087|str. 87]]. Stejný obrazec, jen pootočený, má Styward (1581, s. 70); písmen pro mužstvo je v něm 99. Kapitán, poručík a šikovatel v obrazci vyznačeni nejsou.
+- n: 2
+  text: |-
+    Nováčci tedy zprvu cvičí jen s prachem na pánvičce a kulí nabíjejí až potom. Odstavec i jeho pokračování na další straně Garrard převzal ze Stywarda (1581, s. 71).

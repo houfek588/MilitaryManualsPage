@@ -1,0 +1,82 @@
+id: '358'
+list: '358'
+strana: verso
+sken: 379
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - ['[For euery Tunne]', '[Price]']
+  - ['In Wheat two Bushels,', v s.]
+  - ['In Oates one Bushell,', x d.]
+  - ['In Hoppes viij pound and a halfe,', xviij d.]
+  - [Wood and Coale to euery Tunne., ij s. vj.]
+  - ['Reprations of the Houses, implements, necessaries, and waste of Caske,', iij s. iiij d.]
+  - ['Mayntenance of men for the sayde charge, allowed of euery Tunne,', v s.]
+  - ['Mayntenaunce of Horse to the Mylles, and Cartes for carriage of prouision,', xxij d.]
+  cs:
+  - ['[Na každý tun]', '[Cena]']
+  - [Pšenice 2 bušly, '5 šilinků']
+  - [Ovsa 1 bušl, '10 pencí']
+  - [Chmele 8½ libry, '18 pencí']
+  - [Dřevo a uhlí na každý tun, '2 šilinky 6 [pencí]']
+  - ['Opravy budov, nářadí, potřeby a opotřebení sudů', '3 šilinky 4 pence']
+  - ['Vydržování mužů v této službě, počítané z každého tunu', '5 šilinků']
+  - [Vydržování koní k mlýnům a k vozům pro dovoz zásob, '22 pence']
+- typ: odstavec
+  de: |-
+    So yee haue the Tun of stronge Beere as appeareth, at xlviij s.
+  cs: |-
+    Tak máš tun silného piva, jak je vidět, za 48 šilinků.[^1]
+- typ: odstavec
+  de: |-
+    The proportion for 600, common souldiours a yeere in double Beere, after the order of this booke, 456, Tunne in hogsheades.
+  cs: |-
+    Podíl 600 prostých vojáků na rok v dvojitém pivu je podle řádu této knihy 456 tunů v hogsheadech.[^2]
+- typ: odstavec
+  de: |-
+    The proportion for foure hundred, greater allowance a yeere in strong Beere after the order of this booke, three hundred foure Tunne Barrell, Summa 760. Tunn in Hogshead Barrell.
+  cs: |-
+    Podíl čtyř set [vojáků] s větší dávkou na rok v silném pivu je podle řádu této knihy 304 tuny v barelech. Úhrnem 760 tunů v hogsheadech a barelech.
+- typ: odstavec
+  de: |-
+    By these proportions of Beere. is considered for Wood and coale, three score sixteene pound ten pence. Repration of the appurtenaunces, and the waste of the Caske, C l. ij s. iiij d. ob. For mayntenaunce of ii, Clarkes, iiii. Brewers, one Myller, ii. Cooperes, and iiii Labourers, one hundred Lii. pound, i. s. viii d Mayntenance of Horse to the Mylles, and Cartes for cariage of prouision: beside, yeeste and graynes. Liiij. pound, ix s. vij d. ob. So haue yee for mayntenaunce of the saide charge; three hundereth foure score two pound, fourteene shillings six pence, founde in the rate and price of Beere.
+  cs: |-
+    V těchto podílech piva se počítá na dřevo a uhlí 76 liber 10 pencí; na opravy příslušenství a opotřebení sudů 100 liber 2 šilinky 4½ pence; na vydržování 2 písařů {Clarkes}, 4 sládků, 1 mlynáře, 2 bednářů a 4 nádeníků 152 liber 1 šilink 8 pencí; na vydržování koní k mlýnům a k vozům pro dovoz zásob, nehledě na kvasnice a mláto,[^3] 54 liber 9 šilinků 7½ pence. Tak máš na udržování této služby 382 liber 14 šilinků 6 pencí,[^4] získaných ze sazby a ceny piva.
+- typ: odstavec
+  de: |-
+    And more by the petty victuallers, for carriage of Beere at xvj, d the Tunne, vsed of custome, L. pound, xiij shillings x, d.
+  cs: |-
+    A k tomu od drobných zásobovatelů {petty victuallers} za rozvoz piva po 16 pencích za tun, jak je zvykem, 50 liber 13 šilinků 10 pencí.
+- typ: odstavec
+  de: |-
+    Summa for maintenance of the Brew-houses, and the appurtenances, as appeareth, foure hundreth xxxiij l. viij s. iiij d
+  cs: |-
+    Úhrnem na udržování pivovarů a příslušenství, jak je vidět, 433 liber 8 šilinků 4 pence.
+- typ: odstavec
+  de: |-
+    And there appeareth also by the sayde proportions, wheate, store of Corne and Hoppes, will serue the same as followeth.
+  cs: |-
+    Z řečených podílů je také vidět, jaká zásoba pšenice, obilí a chmele k tomu postačí, a to takto:
+- typ: odstavec
+  de: |-
+    In Mault for double Beere, at ten bushelles the Tunnne, six hundereth three score and ten quarters, two bushelles and a halfe: allowance for waste, xxviij quarters & a halfe. In Mault for strong beere at two quarters the Tunne, vi, hundereth viij. quarters two bushelles and a halfe: allowance for waste xxx quarters iij bushels. – Summa in Mault 1237. quarters and a halfe.
+  cs: |-
+    Sladu na dvojité pivo po 10 bušlech na tun 670 kvartrů[^5] 2½ bušlu, náhrada za úbytek 28½ kvartru. Sladu na silné pivo po 2 kvartrech na tun 608 kvartrů 2½ bušlu, náhrada za úbytek 30 kvartrů 3 bušly. – Úhrnem sladu 1237½ kvartru.
+poznamky:
+- n: 1
+  text: |-
+    Součet i s 28 šilinky za slad na [[357|str. 357]] souhlasí: 576 pencí, tj. 48 šilinků.
+- n: 2
+  text: |-
+    *Hogshead* – velký sud, čtvrtina tunu; podle počtů na [[365|str. 365]] má zde 60 vinných galonů, asi 230 litrů. Spotřeba souhlasí: 600 vojáků po půl galonu denně vypije za rok 109 500 galonů, tedy 456¼ tunu po 240 galonech, a 400 vojáků 304 tuny. *Barrell* – menší sud, zde patrně o 40 galonech.
+- n: 3
+  text: |-
+    Rozumí se patrně, že prodej kvasnic a mláta (vyslazeného zrna ke krmení) přináší další příjem, který v částce započten není.
+- n: 4
+  text: |-
+    Součet čtyř položek souhlasí, stejně jako úhrnných 433 liber 8 šilinků 4 pence s rozvozem piva.
+- n: 5
+  text: |-
+    Správně 570: 456¼ tunu po 10 bušlech dá 570 kvartrů 2½ bušlu. Tištěný úhrn 1237½ kvartru vychází právě s 570, takže *six* (šest) je tisková chyba místo *fiue* (pět). Tři pecky na tun by u silného piva daly na úbytek jen 28½ kvartru; tištěných 30 kvartrů 3 bušly odpovídá zaokrouhlené ceně 28 šilinků na [[357|str. 357]].

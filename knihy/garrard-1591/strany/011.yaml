@@ -1,0 +1,58 @@
+id: '011'
+list: '11'
+strana: recto
+sken: 18
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    The Captaine is to set downe by the Generals appointment, the summe of all their paies, and the difference therein, according to euery mans weapon and qualitie. But to speake of other directions, and Militarie obseruations.
+  cs: |-
+    Kapitán {Captaine} má podle generálova {Generals} nařízení stanovit výši žoldu {paies} všech a rozdíly v něm podle zbraně a postavení každého muže. Promluvme však o jiných pokynech a vojenských zásadách.
+- typ: odstavec
+  de: |-
+    A Footman that is a Souldier, ought aboue all thinges to bee obedient to his Captaine, and Officers, and neuer abandon his Ensigne, nor bee absent from his companie without leaue or speciall let. In his march he ought to be modest, ready in his rancke, obserue a long distance in his Laumbande, and keepe an equall stay in his Alta.
+  cs: |-
+    Pěšák {Footman}, který je vojákem, má především poslouchat svého kapitána a důstojníky, nikdy neopouštět svůj prapor {Ensigne} a nevzdalovat se od své setniny {companie} bez dovolení nebo bez zvláštní překážky. Na pochodu má být ukázněný a pohotový ve své řadě {rancke}, při „Laumbande“[^1] dodržovat dlouhý odstup a při zastavení {Alta}[^2] stát stejně [jako ostatní].
+- typ: odstavec
+  de: |-
+    If wordes of aduertisement do passe ouer from rancke to rancke alongst the marching band, let him deliuer those words plainly and with diligence, which the Captaine giues ouer to be pronounced from mouth to mouth, as to Passe Parole appertaines.
+  cs: |-
+    Předávají-li se podél pochodující setniny {band} z řady do řady slova upozornění, ať je vyřizuje jasně a pečlivě, tak jak je kapitán posílá, aby šla od úst k ústům, jak náleží k *passe parole*.[^3]
+- typ: odstavec
+  de: |-
+    If the enemie cause sodaine Arme, let his Bale en Bouche, and his match in the Cocke shew his readie good will either to receiue repulse, or giue charge.
+  cs: |-
+    Vyvolá-li nepřítel náhlý poplach, ať voják s kulí v ústech[^4] a s doutnákem {match} v kohoutu {Cocke} ukáže svou pohotovou ochotu buď vydržet nápor, nebo sám zaútočit.
+- typ: odstavec
+  de: |-
+    If either for pleasure in a Muster, or in any other shew in sport or earnest, his company be commaunded to discharge certain volies of shot, or a Salua, he must either hold his Peece sidelong the ranckes, whilest he doth prepare the same, or with the end higher then their heads, and discharge ouer the toppes of the formost ranckes, for feare of hurting his companions: which rule they ought to obserue, and thereunto be constrained, vppon paine of seuere punishment.
+  cs: |-
+    Má-li jeho setnina ať pro potěšení při přehlídce {Muster}, nebo při jiné podívané, v žertu či doopravdy vypálit několik salv {volies} nebo slavnostní salvu {Salua}, musí ručnici při přípravě držet buď stranou podél řad, nebo s koncem výš, než jsou hlavy ostatních, a vystřelit nad hlavami předních řad, aby neporanil své druhy. Toto pravidlo mají zachovávat a mají k němu být přinuceni pod přísným trestem.
+- typ: odstavec
+  de: |-
+    If any enterprise be made in the night, let him not only keepe his match close from open shew, or falling sparkes, but be vigilant and keep silence, to the intent that through his negligence and noise their actions be not discouered.
+  cs: |-
+    Koná-li se nějaký podnik v noci, ať nejen doutnák skrývá, aby nebyl vidět a aby z něho nepadaly jiskry, ale ať je i bdělý a zachovává ticho, aby jeho nedbalost a hluk neprozradily, co [vojáci] dělají.
+- typ: odstavec
+  de: |-
+    If he keepe Sentinell, and haue the watch word, let him giue eare diligently to all rumours, noyses, and view warely all suspected places, to the intent if he heare any trampling, neying of Horses, or approching enemy (which hee may the more easily hear by making a hole in the ground, and laying his eare to the same) or that he doth see the twinckling light of matches, or perceiue any other presumption of the enemie, hee may either by discharging his Peece, and crying S. George, Arme, Arme, giue warning to the next Corpes of guard, that the enemie doth
+  cs: |-
+    Drží-li hlídku {Sentinell} a má-li heslo {watch word}, ať pilně naslouchá všem zvukům a šramotům a ostražitě pozoruje všechna podezřelá místa. Uslyší-li dupot, ržání koní nebo blížícího se nepřítele (což uslyší snáze, když udělá do země díru a přiloží k ní ucho), nebo uvidí-li kmitavé světlo doutnáků či zpozoruje jinou známku nepřítele, může výstřelem z ručnice a voláním „Svatý Jiří, do zbraně, do zbraně!“[^5] varovat nejbližší hlavní stráž {Corpes of guard}, že se nepřítel
+poznamky:
+- n: 1
+  text: |-
+    Slovo *Laumbande* se nepodařilo doložit. Stojí zde proti slovu *Alta* (zastavení), jde tedy patrně o povel k pochodu nebo o vykročení, snad zkomolené z italského *avanti* či *l’avante*. Garrard ho užívá ještě na [[059|str. 59]].
+- n: 2
+  text: |-
+    *Alta* – z italštiny nebo španělštiny (*alto*), zastavení pochodu, „stát!“.
+- n: 3
+  text: |-
+    Passe parole – zpráva nebo povel, který si vojáci předávají ústně od řady k řadě.
+- n: 4
+  text: |-
+    V tisku francouzsky *Bale en Bouche*. Střelci měli v ústech připravené kule, aby mohli rychleji nabíjet.
+- n: 5
+  text: |-
+    Svatý Jiří byl patronem Anglie a jeho jméno anglickým válečným pokřikem.

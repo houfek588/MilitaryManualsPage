@@ -1,0 +1,65 @@
+id: '043'
+list: '43'
+strana: recto
+sken: 50
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    iustice, and not for Souldiers.
+  cs: |-
+    od soudu, a ne vojáci.
+- typ: odstavec
+  de: |-
+    46 Item whosoeuer standeth within or without the campe or barres, to watch or scout, and doth his dutie so euill, that thorow his negligence, the enemy setteth vpon the campe at vnawares, he shall die.
+  cs: |-
+    46. Dále, kdo stojí na hlídce nebo na zvědách uvnitř či vně ležení {campe} nebo závor a koná svou povinnost tak špatně, že nepřítel jeho nedbalostí ležení nečekaně napadne, má zemřít.
+- typ: odstavec
+  de: |-
+    47 Item he that vnder colour of doing the duetie of a scout or spie, perceiuing the enemies haue assaulted the campe, and he with such faining lieth still, shall die for it.
+  cs: |-
+    47. Dále, kdo pod záminkou, že koná povinnost zvěda {scout} nebo vyzvědače {spie}, zpozoruje, že nepřátelé napadli ležení, a s touto přetvářkou zůstane nečinně ležet, má za to zemřít.
+- typ: odstavec
+  de: |-
+    48 Item he that shall forsake the defence, in generall or particular, of the batterie of the trench, of the passage of a bridge, or other like to him committed, but lightly, not forced goeth away, shalbe for so offending, punished with death.
+  cs: |-
+    48. Dále, kdo opustí celou obranu nebo její jednotlivou část, která mu byla svěřena, ať je to baterie {batterie} v zákopu {trench}, přechod přes most nebo něco podobného, a odejde lehkovážně, aniž byl donucen, má být za takové provinění potrestán smrtí.
+- typ: odstavec
+  de: |-
+    49 Item whosoeuer entring into a Citie taken by force, followeth not his ensigne whither soeuer it shall go, vntil the Generall make proclamation, that euerie man shall take booties: And if the general cause no such proclamation, to be made, & that souldiers make spoile, he shall incurre the paine of death, and if proclamation be made that they shall cease from taking praies and booties, and after licence giuen if they giue not ouer, they shall fall into the same punishment.
+  cs: |-
+    49. Dále, kdo při vstupu do města dobytého útokem nenásleduje svůj prapor {ensigne}, kamkoli půjde, dokud generál {Generall} nedá vyhlásit, že si každý smí brát kořist, [budiž potrestán]. A jestliže generál nic takového vyhlásit nedá, a vojáci přesto plení, propadají trestu smrti. A je-li vyhlášeno, že mají přestat brát lup a kořist, a oni po [předchozím] dovolení neustanou, propadají témuž trestu.
+- typ: odstavec
+  de: |-
+    50 Item whosoeuer seeing the ensigne, vnder the which he warreth in fraies or fight, by chance be fallen in the hands of the enemies, if he be there present, and doe not his indeuour to recouer it, and when it is cowardly lost, to punish the souldiers which haue suffered it to be cowardly lost, with death.
+  cs: |-
+    50. Dále, kdo vidí, že prapor, pod nímž bojuje, v potyčce nebo v boji náhodou padl do rukou nepřátel, je při tom přítomen a nevynasnaží se jej získat zpět, [budiž potrestán]; a byl-li ztracen zbaběle, mají být vojáci, kteří dopustili, aby byl zbaběle ztracen, potrestáni smrtí.
+- typ: odstavec
+  de: |-
+    51 Item, he that shall flee from the battaile, being in the face and front of the enemies, or shall go slowly and slackly to ioyne, and a front with them, in case it be to fight a field battaile, or in anie skirmish what soeuer, shalbe punished with death.
+  cs: |-
+    51. Dále, kdo uprchne z bitvy, když stojí tváří v tvář nepříteli, nebo kdo půjde pomalu a liknavě, aby se s ním střetl a postavil se mu, ať už se má bojovat v polní bitvě nebo v jakékoli šarvátce {skirmish}, má být potrestán smrtí.
+- typ: odstavec
+  de: |-
+    52 Item he that shall faine himselfe sick, to auoid the fighting of the enemie, or because he would not goe to anie other enterprise to vse his handes, but (I meane) there for to rob, for to such affaires they will be ready inough, shalbe cruelly punished.
+  cs: |-
+    52. Dále, kdo by předstíral nemoc, aby se vyhnul boji s nepřítelem nebo aby nemusel jít na jiný podnik, kde by měl přiložit ruku k dílu – leda, myslím, že by šlo o loupení, neboť k takovým věcem budou ochotni dost[^1] –, má být krutě potrestán.
+- typ: odstavec
+  de: |-
+    53 Item whosoeuer seeing his generall, or his captaine, or other coronell, and officer of the campe, in the hand of the enemies, and succoureth him not with all his power, and may doe it, not respecting any danger, shall suffer death.
+  cs: |-
+    53. Dále, kdokoli by viděl svého generála, svého kapitána {captaine} nebo jiného plukovníka {coronell} či důstojníka ležení v rukou nepřátel a nepřispěl mu vší svou silou bez ohledu na jakékoli nebezpečí, ačkoli to může udělat, má podstoupit smrt.
+- typ: odstavec
+  de: |-
+    45 Item he that shall rob or spoile the people of the countrie or subiectes or vassels of the prince he serueth, shall die.
+  cs: |-
+    45. Dále,[^2] kdo by okradl nebo oloupil lid země či poddané nebo vazaly knížete, jemuž slouží, má zemřít.
+poznamky:
+- n: 1
+  text: |-
+    Větná vazba předlohy je volná. Rozumíme jí jako výjimce: kdo předstírá nemoc, vyhýbá se každému podniku kromě loupení.
+- n: 2
+  text: |-
+    V tisku chybně 45; podle pořadí má být 54.

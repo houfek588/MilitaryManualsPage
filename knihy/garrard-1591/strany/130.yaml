@@ -1,0 +1,40 @@
+id: '130'
+list: '130'
+strana: verso
+sken: 137
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    A rule to set any number of Souldiers in aray.
+  cs: |-
+    Pravidlo, jak seřadit jakýkoli počet vojáků do pochodového šiku {aray}[^1]
+- typ: odstavec
+  de: |-
+    The footemen beeing brought into the place where they are to bee put in aray: First you must foresee, that it bee fit for the purpose, and so capable, that the aray may commodiously turne on the right and the left hand, as much as may bee: neuerthelesse according to the number of the souldiers you haue, afterwardes proceede in this sort.
+  cs: |-
+    Když je pěchota {footemen} přivedena na místo, kde má být seřazena do pochodového šiku, musíš nejprve dbát, aby bylo k tomu účelu vhodné a tak prostorné, že se pochodový šik bude moci co nejpohodlněji otáčet doprava i doleva, vždy však podle počtu vojáků, které máš. Potom postupuj takto.
+- typ: odstavec
+  de: |-
+    First the Pikes must bee drawen by themselues on one side together with the Ensignes, and vpon the other side all the Hargabuziers, somewhat aloofe off distant from the pikes, beeginning to make the hargabuziers march, so many in a ranke as you list, parting them neuerthelesse according to their number: You may put them from 3. to 12. in a ranke, for it is not often seene that more then a leuen is put in a ranke, how great soeuer the number of the footmen bee, neither in troath ought they to bee more then a leuen, for when they passe a leuen or twelue they are not to bee accompted an aray, but rather a battaile.
+  cs: |-
+    Nejprve se musí pikenýři {Pikes} odvést sami pro sebe na jednu stranu spolu s prapory {Ensignes} a na druhou stranu všichni arkebuzíři {Hargabuziers}, kousek opodál od pikenýrů. Začni tím, že arkebuzírům dáš pochodovat, po kolika v řadě {ranke} chceš, rozděl je však podle jejich počtu. Můžeš jich postavit od 3 do 12 v řadě, ale[^2] nevídá se často, že by se jich v řadě stavělo víc než jedenáct, ať je počet pěšáků jakkoli velký, a vpravdě by jich víc než jedenáct ani být nemělo. Překročí-li totiž jedenáct nebo dvanáct, nepočítá se to už za pochodový šik, ale spíš za šik {battaile}.
+- typ: odstavec
+  de: |-
+    Hauing then placed the number of the Hargabuziers you shal thinke good of, to bee in a ranke, you shall cause them to march in good proportion, sending foorth one ranke after another, the Sergeant standing still on one side, causing them to passe before him, iudging by eye-sight from ranke to ranke of all the Souldiers one by one, whether they bee right in lyne, obserue distance, and whether they doe moue foorth of their order and aray, for this is the beautie and importance of an aray.
+  cs: |-
+    Když pak určíš, kolik arkebuzírů má podle tvého uznání být v řadě, dáš jim pochodovat v dobrém poměru a pošleš jednu řadu za druhou. Šikovatel {Sergeant} přitom stojí na jedné straně a nechává je procházet před sebou. Očima posuzuje řadu po řadě všechny vojáky jednoho po druhém, zda jdou v přímce, dodržují rozestupy a nevybočují ze svého pořadí a pochodového šiku, neboť v tom je krása i význam pochodového šiku.
+- typ: odstavec
+  de: |-
+    Moreouer, the Sergeant hauing speciall respect to accommodate and place at the head of the aray, all the Corporals or Lancia Spezzata which carie Calliuers, placing next vnto them the best and the best furnished Souldiers, putting a Drumme behinde the second ranke, that is to say, before the third, placing at the taile of the aray the best and best armed, to the intent the aray may shew the better, forasmuch as when they are deuided into aray, the hargabuziers from the Pikes, and that they turne their faces, then the backe part is made the
+  cs: |-
+    Šikovatel má mimoto zvláště dbát, aby do čela {head} pochodového šiku zařadil a postavil všechny kaprály {Corporals} nebo lance spezzate {Lancia Spezzata}, kteří nosí kalivry {Calliuers}. Hned za ně postaví nejlepší a nejlépe vystrojené vojáky a za druhou řadu, to jest před třetí, zařadí bubeníka {Drumme}. Na konec {taile} pochodového šiku postaví ty nejlepší a nejlépe vyzbrojené, aby pochodový šik lépe vypadal. Když jsou totiž v pochodovém šiku arkebuzíři odděleni od pikenýrů a obrátí se čelem vzad, stane se ze zadní části
+poznamky:
+- n: 1
+  text: |-
+    Celý oddíl až na [[133|str. 133]] je překladem 33. kapitoly Cicognova vojenského pojednání (Giovan Matteo Cicogna, *Il primo libro del trattato militare*, Benátky 1567, listy 13 r – 14 r). Garrard svůj zdroj nejmenuje; navíc má halapartníky u praporů ([[131|str. 131]]) a zadržování řad halapartnou i povel k zastavení v úzkém průchodu ([[132|str. 132]] a [[133|133]]).
+- n: 2
+  text: |-
+    Podle seznamu tiskových chyb má být *but* místo *for*.

@@ -1,0 +1,30 @@
+id: '001'
+list: '1'
+strana: recto
+sken: 8
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    THE FIRST BOOKE OF MILITARIE DIRECTIONS, In the which is set out how a good Souldiour, Disnier, and Corporall, ought to behaue themselues in warres: Togither with the Martiall Lawes of the field, and other necessarie Notes and Offices,
+  cs: |-
+    První kniha vojenských naučení, v níž je vyloženo, jak se má ve válce chovat dobrý voják, desátník {Disnier} a kaprál {Corporall}, spolu s vojenskými zákony platnými v poli a jinými potřebnými poznámkami a úřady
+- typ: nadpis
+  uroven: 2
+  de: |-
+    And first what is to be required, and necessarie to be obserued in a priuate Souldier.
+  cs: A nejprve co se má požadovat od prostého vojáka a co musí zachovávat
+- typ: odstavec
+  de: |-
+    The platforme of a Fortresse, by how much more it is planted vpon a sure foundation, by so much more it is perticipant of a firme and forceable perfection: which reason duelie considered it ought to lead euery man so to rule himselfe in all his affaires, as he may be both apt to receiue, and able to performe all vertuous & valerous actions. Therfore he that desires to become a Souldier of assured good quality, to the intent he may be able to perseuer in each enterprise, beare out euery brunt stoutly, and serue sufficiently, he ought to haue a strong body, sound, free from sicknesse, & of a good complexion: So shall hee bee able to resist the continuall toile and trauaile, which of necessitie hee must dailie take, as continual and extreame cold in the winter, immoderate heate in the Sommer, in marching in the day, keeping sentinell in the night, and in his cold Cabben, in secret ambushes, and in Trenches, where perchance hee shall stand a number of houers in the water and myre vp to the knees: and besides vpon Bulwarkes, breaches in espials, in Sentinels, perdues, and such like, when occasion requires
+  cs: |-
+    Čím jistější je základ, na němž je rozvržena pevnost {Fortresse}, tím pevnější a odolnější je její dokonalost. Kdo tento důvod náležitě uváží, toho má vést k tomu, aby se ve všech svých věcech řídil tak, že bude schopen přijmout i vykonat každý ctnostný a statečný čin. Kdo se tedy chce stát vojákem opravdu dobrých vlastností, aby dokázal vytrvat v každém podniku, statně snést každý nápor a dostatečně sloužit, má mít silné tělo, zdravé, prosté nemocí a dobré tělesné povahy.[^1] Tak odolá ustavičné dřině a námaze, kterou musí nevyhnutelně den co den podstupovat: stálému a krutému chladu v zimě, nesmírnému horku v létě, na pochodu ve dne, na hlídce {sentinell} v noci, ve své studené boudě, v tajných léčkách {ambushes} a v zákopech {Trenches}, kde snad bude stát mnoho hodin ve vodě a v blátě až po kolena, a kromě toho na baštách {Bulwarkes}, v průlomech {breaches}, na výzvědách, na ztracených hlídkách {Sentinels, perdues}[^2] a podobně, kdykoli si to okolnosti žádají
+poznamky:
+- n: 1
+  text: |-
+    Complexion – v dobové medicíně tělesná povaha daná poměrem čtyř šťáv, ne barva pleti.
+- n: 2
+  text: |-
+    Tisk má mezi slovy čárku (*in Sentinels, perdues*), jde však patrně o jeden výraz, francouzské *sentinelles perdues*.

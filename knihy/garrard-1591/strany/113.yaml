@@ -1,0 +1,41 @@
+id: '113'
+list: '113'
+strana: recto
+sken: 118
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    These bands of Archers be brought to seruice by the Callieuers afore them.
+  cs: |-
+    Tyto setniny {bands} lučištníků {Archers} přivádějí do boje kalivrníci {Callieuers}, kteří jsou před nimi[^1]
+- typ: odstavec
+  de: |-
+    These bands of Archers beeing brought to seruice by the Hargabuziers, although the hargabuziers bee accompted to be of greater force then they bee of, and the Archers not now so much vsed in the field as they haue bin, yet hauing light shaftes made to shot 12. or 14. scoore, may keepe their place, shooting al together ouer the heads of the hargabuziers, to the gauling, blemishing, and great annoy of the enemie.
+  cs: |-
+    Tyto setniny lučištníků přivádějí do boje arkebuzíři {Hargabuziers}. Ačkoli se arkebuzíři pokládají za účinnější, než jsou oni,[^2] a lučištníků se už v poli neužívá tolik jako dříve, přece, mají-li lehké šípy zhotovené ke střelbě na dvanáctkrát nebo čtrnáctkrát dvacet [kroků],[^3] mohou držet své místo a střílet všichni najednou přes hlavy arkebuzírů, k trápení, škodě a velkému sužování nepřítele.
+- typ: obrazek
+  soubor: obrazec-113.jpg
+  popis: |-
+    Lučištníci z tiskařských písmen „a“: pět plných řad po 16 mužích (80), před nimi a za nimi po dvou skupinkách po čtyřech, které stojí střídavě. Celkem 96 lučištníků. Obrazec nemá nápisy.
+- typ: odstavec
+  de: |-
+    These two bands following discharge by rankes and returne to the Rereward, and charge againe, who beeing placed fiue in a ranke like to two hornes, are to bee brought to skirmish in like proportion to this figure. The fronts or voward hauing discharged, the one retyreth on the left hand, the other on the right hand vnto the Rereward, & there to charge againe euery one a fresh, following his loadsman to seruice.
+  cs: |-
+    Tyto dvě následující setniny střílejí po řadách {rankes}, vracejí se do zadního voje {Rereward} a znovu nabíjejí. Postavené po pěti v řadě jako dva rohy se mají uvést do šarvátky {skirmish} v tom tvaru, jaký má tento obrazec. Když čela {fronts} čili předvoj {voward} vystřelí, jedna [setnina] ustupuje po levé ruce, druhá po pravé, až do zadního voje. Tam každý znovu nabije a následuje svého předáka {loadsman} do boje.
+- typ: obrazek
+  soubor: obrazec-113-b.jpg
+  popis: |-
+    Dvě setniny střelců rozestavené jako dva rohy, které se nahoře téměř dotýkají a dole se obloukem rozcházejí doleva a doprava. Pochodují po pěti v řadě. Nad čelem každého rohu je nápis „The voward“ – předvoj; z levého nápisu zbyl jen konec. Štoček je místy setřený a mužů se nedá přesně dopočítat; podle čistšího otisku u Stywarda má každý roh 22 řad po pěti, tedy 110 střelců, oba dohromady 220.
+poznamky:
+- n: 1
+  text: |-
+    Nadpis je u Stywarda (1581, str. 97) popisek obrazce s lučištníky; tisk ho tu vysadil jako nadpis. Proto mluví o kalivrnících, kdežto Garrardův text o arkebuzírech. Míní se střelci z druhého obrazce na [[112|str. 112]].
+- n: 2
+  text: |-
+    Místo „accompted to be of greater force then they bee of“ je dvojznačné: „než jsou lučištníci“, nebo „než ve skutečnosti jsou“.
+- n: 3
+  text: |-
+    Score = dvacet; dostřel je tedy 240 až 280 kroků. Jednotku tisk neuvádí.

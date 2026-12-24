@@ -1,0 +1,32 @@
+id: tab-04
+list: skládaná tabule 4
+strana: recto
+sken: 394
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    The Battell in forme of a Moone, being of great force for the night.
+  cs: |-
+    Šik {Battell} v podobě půlměsíce {Moone}, v noci velmi silný[^1]
+- typ: obrazek
+  soubor: tab-04.jpg
+  popis: |-
+    Dřevořez nočního šiku. Tabule je otočena podle nadpisu, takže postavy leží hlavami doprava; vzpřímeně stojí, otočí-li se o čtvrt otáčky proti směru hodinových ručiček. Pravý okraj je na snímku oříznutý.
+    Uprostřed je velký, téměř uzavřený kruh pěších s vchodem u horního okraje. Vnější vrstvu tvoří pikenýři, kterým píky trčí ven, za nimi směrem dovnitř stojí muži s halapartnami nebo sudlicemi a na vnitřním okraji věnec praporů. V prázdném středu je jízdní velitel s kopím a kolem něho asi čtrnáct děl na kolech, namířených od středu i ke vchodu; druhý jezdec stojí ve vchodu.
+    Kolem kruhu je volný prostor, v němž stojí důstojníci: vlevo i vpravo po šesti mužích s mečem a kulatým štítem, nahoře a dole po čtyřech mužích s halapartnami a podobnými zbraněmi.
+    Po obvodu stojí šest houfů arkebuzírů s puškami na rameni: nahoře a dole po jednom obdélníkovém, v rozích čtyři trojúhelníkové, obrácené šikmou stranou ke kruhu.
+- typ: odstavec
+  de: |-
+    Place this battell at 189 folio, at this marke ∗∗∗∗
+  cs: |-
+    Tento šik vlož na stranu 189 k této značce ∗∗∗∗[^2]
+poznamky:
+- n: 1
+  text: |-
+    Tabule patří k oddílu o tělese šiku stavěného v noci, který začíná na [[188|str. 188]] a pokračuje na [[189|str. 189]]. S textem souhlasí pořadí zbraní od středu: dělostřelectvo, prapory, krátké zbraně a na obvodu pikenýři ve zbroji, i samostatné oddíly arkebuzírů kolem. Týž obrazec má Styward (1581, skládaná tabule 3).
+- n: 2
+  text: |-
+    Pokyn knihaři souhlasí: čtyři hvězdičky jsou v tisku na [[189|str. 189]] na konci tohoto oddílu.

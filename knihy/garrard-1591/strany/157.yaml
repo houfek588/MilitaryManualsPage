@@ -1,0 +1,41 @@
+id: '157'
+list: '157'
+strana: recto
+sken: 166
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    These 4. bee vnder the Sergeant Maior generall, to appoint, set order, and make battaile and battailes, and to guide euery particular person therein, according to their degree and office, and as the necessitie of the same shall require, to instruct and reforme, whose commaundements all Captaines and souldiers with their officers must obey, but in march, approch, Canuisado, skirmish, retraite, watch, ward, or what other seruice by them shal bee commaunded, whose authoritie likewise is such, as if any resist, they shall by the Prouost Martiall bee punished as Rebels, of what calling or degree soeuer they bee.
+  cs: |-
+    Tito čtyři jsou podřízeni nejvyššímu šikovateli {Sergeant Maior generall}. Mají určovat, pořádat a sestavovat šik {battaile} i šiky a vést v nich každou jednotlivou osobu podle její hodnosti a úřadu a poučovat a napravovat, jak to bude vyžadovat potřeba. Jejich příkazů musí poslouchat všichni kapitáni {Captaines} a vojáci i s jejich důstojníky, jako[^1] na pochodu, při přiblížení [k nepříteli], kamisádě {Canuisado}, šarvátce {skirmish}, ústupu, hlídce, stráži nebo v jakékoli jiné službě, kterou nařídí. Jejich pravomoc je rovněž taková, že kdo by se jim vzepřel, toho potrestá profous {Prouost Martiall} jako vzbouřence, ať je jakéhokoli stavu či hodnosti.
+- typ: odstavec
+  de: |-
+    Two of these are appointed to the placing and ordering of shot, and the other two for the embattelling of the Pikes and Halberdes, who according to their worthines if death happeneth, are to succeede the Sergeant Maior.
+  cs: |-
+    Dva z nich jsou určeni k rozestavování a pořádání střelců {shot}, druzí dva k šikování pikenýrů {Pikes} a halapartníků {Halberdes}. Podle své zásluhy mají v případě úmrtí nastoupit na místo nejvyššího šikovatele.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    The Office appertaining to the Sergeant Maior generall.
+  cs: |-
+    Úřad, který náleží nejvyššímu šikovateli
+- typ: odstavec
+  de: |-
+    Dew order and politike proportion, by how much they bee necessarie in all humane affaires, by so much more the weightie office of the Sergeant Maior generall is to bee had in estimation, for vpon his charge & aucthoritie doth depend only the good ordering of all causes, but also the forme, fashion, and execution of the most principall matters, for the readie and expedient seruice of the armie. And likewise of ech other assemblie that is made, through occasion of defence or offence, of what number of souldiers soeuer, the which if this worthy Officer should want, can neuer bee brought to passe and performed, in such requisite sort as is conuenient: Since that he is that person neutrall, who doth keepe together in accord the Captaines, other Officers and souldiers, manie times abused by their particular companie, charge, and offices, more then is honest or conuenient. And in effect it is hee that holdes a iust and equall ballance amongst the souldiers of euery in the Armie. Prouided alwaies that it bee in those warlike affaires that are subiect to order, how to keepe and obserue the same, and such like matters, and not in those things that appertaine to iustice, and the rest of the office of the Marshal generall of the field, as I meane to touch in the discourse of his Office.
+  cs: |-
+    Čím je náležitý řád a důvtipné uspořádání nutnější ve všech lidských záležitostech, tím víc si je třeba vážit závažného úřadu nejvyššího šikovatele. Na jeho péči a pravomoci totiž závisí nejen[^2] dobré uspořádání všech věcí, ale také podoba, způsob a provedení těch nejdůležitějších, aby vojsko {armie} mohlo sloužit pohotově a účelně. Totéž platí o každém jiném shromáždění, které se svolá k obraně nebo k útoku, ať má jakýkoli počet vojáků. Kdyby tento ctihodný důstojník chyběl, nikdy by se nedalo uskutečnit a provést tak, jak je třeba a jak se sluší. On je totiž tou nestrannou osobou, která udržuje ve svornosti kapitány, ostatní důstojníky a vojáky, kteří se svou vlastní setninou {companie}, pravomocí a úřady mnohdy dávají strhnout ke zneužití víc, než je čestné a vhodné.[^3] A vskutku je to on, kdo drží spravedlivou a stejnou váhu mezi vojáky každé [setniny][^4] ve vojsku. Vždy ovšem jen v těch válečných záležitostech, které podléhají řádu a týkají se toho, jak jej udržovat a zachovávat, a v podobných věcech, ne však v těch, které náležejí ke spravedlnosti a k ostatním povinnostem polního maršálka {Marshal generall of the field}, jak se o tom hodlám zmínit ve výkladu o jeho úřadu.
+poznamky:
+- n: 1
+  text: |-
+    V tisku *but in march*; podle seznamu tiskových chyb má být *as in*. Stejně *But in march* má už Styward (1581, str. 29), od něhož Garrard oddíl přejímá.
+- n: 2
+  text: |-
+    V tisku jen *doth depend only*; podle pokračování *but also* chybí slovo *not*.
+- n: 3
+  text: |-
+    V tisku *manie times abused by their particular companie, charge, and offices*; doslova „mnohdy zneužívaní svou zvláštní setninou, pravomocí a úřady“. Smysl je nejistý.
+- n: 4
+  text: |-
+    V tisku *the souldiers of euery in the Armie*; jedno slovo vypadlo, patrně *band* nebo *companie*.

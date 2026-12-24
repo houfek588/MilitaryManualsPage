@@ -1,0 +1,45 @@
+id: 049
+list: '49'
+strana: recto
+sken: 56
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    92 Item if a Regiment, or band, shall by mutinies or otherwise incurre the lawes of the field, it is requisite and necessary, for that all shall not be put to death, that euerie mans name be taken and put into a bagge, and that the tenth lot should be executed: The which although euerie man do not feele, yet neuerthelesse he shall feare the euent.
+  cs: |-
+    92. Dále, proviní-li se pluk {Regiment} nebo setnina {band} vzpourou {mutinies} nebo jinak proti polním zákonům {lawes of the field}, je potřebné a nutné, aby nebyli usmrceni všichni, zapsat jméno každého muže, vložit je do pytle a každý desátý los popravit.[^1] I když to nepocítí každý, přesto se každý bude bát, jak to dopadne.
+- typ: odstavec
+  de: |-
+    93 Item at such times as the General or captain doth muster, traine, or faine any battaile, skirmish, assault, or other warlike encounter, if anie souldier doth either negligently or wittingly, hurt, maime, or kill his companion with powder, bullet, or meanes so euer, such a one shall seuerely, and exemplarly be puby what nished accordingly.
+  cs: |-
+    93. Dále, když generál {General} nebo kapitán {captain} koná přehlídku {muster}, cvičí nebo předvádí naoko nějakou bitvu, šarvátku {skirmish}, útok {assault} či jiný válečný střet a některý voják přitom z nedbalosti nebo vědomě zraní, zmrzačí nebo zabije svého druha prachem, kulkou nebo jakýmkoli jiným prostředkem, má být za to přísně a pro výstrahu potrestán.[^2]
+- typ: odstavec
+  de: |-
+    94 Item that ech corporal, and other officer, shal haue either in written hand or print, these martiall lawes, and this booke, wherein a priuate souldier is instructed, bought and prouided at the charges of the whole squadron out of their paie, to the end that it being continually repeated to the souldiers, no man may plead ignorance, but receiue condigne punishment according to his offence.
+  cs: |-
+    94. Dále, každý kaprál {corporal} a jiný důstojník má mít buď psané, nebo tištěné tyto vojenské zákony a tuto knihu, v níž se dává poučení prostému vojákovi. Mají být koupeny a opatřeny na náklady celého družstva[^3] z jeho žoldu {paie}, aby se vojákům neustále opakovaly a nikdo se nemohl vymlouvat na neznalost, nýbrž dostal náležitý trest podle svého provinění.
+- typ: odstavec
+  de: |-
+    95 Item that euery captain, lieutenant, ensigne-bearer, sergeant or corporall, so often as their bands, squadrons, and souldiers enter into ward, shall appoint the clarke of the band or some one that can read, once in the day or in the night, to read vnto the companie (that must attentiuely giue eare) not only these martiall lawes heere set downe, but also all the course of my directions belonging to a priuate souldier, Corporall, &c. contained in this booke, for their instructions, vnder paine of open punishment by the Generall, or Marshall.
+  cs: |-
+    95. Dále, každý kapitán, poručík {lieutenant}, praporečník {ensigne-bearer}, šikovatel {sergeant} nebo kaprál má, kdykoli jejich setniny, družstva a vojáci nastoupí stráž, určit písaře setniny {clarke of the band} nebo někoho, kdo umí číst, aby jednou ve dne nebo v noci četl setnině (která musí pozorně naslouchat) nejen tyto zde sepsané vojenské zákony, ale i celý sled mých naučení pro prostého vojáka, kaprála atd., obsažených v této knize, k jejich poučení, a to pod veřejným trestem od generála nebo polního maršálka {Marshall}.
+- typ: odstavec
+  de: |-
+    96 Item that the foresaid officers after one twelue monethes seruice, wherein the souldier hath had sufficient experience, & is inured in these preceptes and directions, they shall euen as the schoolemaister doth the children, call euery one particularly to account, & examine them seuerely heerein, and to esteeme those for old and perfect souldiers, that know these lawes and their dutie by heart, and at their fingers endes, and the rest Bisonians and fresh-water souldiers, that are ignorant, although they haue serued seuen yeares, yea & to place them in the most seruile seruices. And if there be any that maliciously or disdainfully persist in their blunt ignorance, either to disarme them, and discharge
+  cs: |-
+    96. Dále, výše řečení důstojníci mají po dvanácti měsících služby, za nichž voják nabyl dostatečné zkušenosti a těmto předpisům a naučením přivykl, povolat každého jednotlivě k počtu, tak jak to dělá učitel s dětmi, a přísně ho z nich vyzkoušet. Za staré a dokonalé vojáky mají pokládat ty, kdo tyto zákony a svou povinnost znají zpaměti a mají je v malíčku, a ostatní, kteří je neznají, za nováčky {Bisonians} a sladkovodní vojáky,[^4] i kdyby sloužili sedm let, ba mají je zařadit k nejpodřadnějším službám. A kdyby někteří zlovolně nebo pohrdavě setrvávali ve své hrubé nevědomosti, mají je buď odzbrojit a propustit,
+poznamky:
+- n: 1
+  text: |-
+    Decimace, trest převzatý z římského vojska.
+- n: 2
+  text: |-
+    Podle seznamu tiskových chyb má být *be punished* místo *be by what*. Slova „by what“ sazeč vložil doprostřed slova „punished“; patří patrně o řádek výš, *or by what meanes soeuer* (nebo jakýmkoli prostředkem).
+- n: 3
+  text: |-
+    *Squadron* zde znamená družstvo jednoho kaprála, ne šik.
+- n: 4
+  text: |-
+    Fresh-water souldier – posměšné označení nezkušeného nováčka, patrně podle námořníka, který ještě neplul po moři.

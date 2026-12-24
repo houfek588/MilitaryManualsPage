@@ -1,0 +1,28 @@
+id: '101'
+list: '101'
+strana: recto
+sken: 106
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    To bring the first march of 5. in a ranke into a quadrant proportion, you must deuide your long weapons into three parts, placing foure in ranke, your halbers and Ensigne in the midst, and ioyned close togither fall out to be 12. quadrant euerie way, your shot placed in the wings readie to skirmish, in the bodie of the battaile are 120. pikes, thirtie halberds, and in the wings 140. shot, in the rereward thirtie shot, thus is the number at the sodaine brought to strength.
+  cs: |-
+    Chceš-li první pochod po 5 v řadě {ranke} uvést do čtvercového tvaru {quadrant proportion}, musíš dlouhé zbraně rozdělit na tři části po čtyřech v řadě, halapartníky {halbers} a prapor {Ensigne} doprostřed. Těsně spojeny dají čtverec o 12 [mužích] na každou stranu. Střelci {shot} stojí na křídlech {wings}, připraveni k šarvátce {skirmish}. V tělese šiku {battaile} je 120 pikenýrů {pikes} a třicet halapartníků, na křídlech 140 střelců a v zadním voji {rereward} třicet střelců.[^1] Tak se z tohoto počtu rázem stane silný útvar.
+- typ: obrazek
+  soubor: obrazec-101.jpg
+  popis: |-
+    Čtvercový šik tří set mužů z tiskařských písmen. Nahoře nápis „The Voward.“ (předvoj), L (poručík) a C (kapitán). Těleso 12 × 12 tvoří 120 pikenýrů (p) a uvnitř 22 halapartníků (b) kolem praporu, bubnu a píšťaly (E D F). Na každém křídle stojí 60 střelců (s, 12 řad po pěti), vzadu tři S (šikovatelé) a 33 střelců ve třech řadách po jedenácti. Zadní voj nápisem označen není.
+- typ: odstavec
+  de: |-
+    Sometimes augment your rankes from fiue to seuen, so 44. rankes containes 300. men, which are to be ioyned vnto other numbers, and to be brought to force.
+  cs: |-
+    Někdy rozšiř řady z pěti na sedm [mužů]; 44 řad pak obsahuje 300 mužů,[^2] které lze připojit k jiným počtům a sestavit v silný útvar.
+poznamky:
+- n: 1
+  text: |-
+    Součet z textu (120 + 30 + 140 + 30) dává 320 mužů, ne tři sta. Tabulka na [[083|str. 83]] počítá na 300 mužů 150 střelců, takže na křídla by jich při třiceti v zadním voji připadlo 120, a tolik jich tam má i obrazec. Úhrnem je v něm 295 mužů. Styward (1581, str. 82) udává na křídlech 150 střelců.
+- n: 2
+  text: |-
+    Přesně 44 × 7 = 308; Garrard číslo zaokrouhluje, nebo jde o tiskovou chybu. Styward (1581, str. 82) má 308. Obrazec je na [[102|str. 102]] vlevo; má 44 řad, z nichž některé nejsou plné, a 298 mužů (124 pikenýrů, 26 halapartníků a 148 střelců).

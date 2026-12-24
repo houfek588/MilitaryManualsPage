@@ -1,0 +1,52 @@
+id: '040'
+list: '40'
+strana: verso
+sken: 47
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    looseth his hand, if otherwise he seeketh reuenge, then by law he looseth his life.
+  cs: |-
+    přijde o ruku. Hledá-li pomstu jinak, přijde podle zákona o život.
+- typ: odstavec
+  de: |-
+    25 Item if any souldier be warned to watch and ward, and he do not come, he shall be punished at the discretion of the captaine: but if any souldier be sommoned to watch, and hee appeare, and after the watchword giuen, & the watch set, he departeth and leaueth the watch, such a one shall without mercie be punished with the losse of his life: neither shall any man set an other to watch in his place without the leaue of the Captaine, vpon paine of his life.
+  cs: |-
+    25. Dále, je-li některý voják vyzván na stráž a hlídku a nepřijde, má být potrestán podle uvážení kapitána {captaine}. Je-li však některý voják povolán na hlídku, dostaví se a poté, co bylo dáno heslo {watchword} a hlídka postavena, odejde a hlídku opustí, má být bez milosti potrestán ztrátou života. Nikdo také nesmí bez kapitánova dovolení postavit na hlídku místo sebe jiného, a to pod trestem ztráty života.
+- typ: odstavec
+  de: |-
+    26 Item that no souldier or souldiers draw his or their swords, or vse any other kind of weapon, with violence to do hurt within or without the Campe, during the time of the warres, vpon paine of death. It hath lately beene vsed with more fauor of life, as such an offender to loose his hand: but it is the discretion of the Lord chiefe Generall, in whose hands lyeth both the life and death of the offenders after their arrainment and iust condemnation.
+  cs: |-
+    26. Dále, žádný voják ani vojáci nesmějí po dobu války uvnitř ležení {Campe} ani mimo ně násilně tasit meč nebo užít jakékoli jiné zbraně, aby někomu ublížili, a to pod trestem smrti. V poslední době se [ten zákon] užíval s větším ohledem na život, totiž tak, že takový provinilec přišel o ruku; to však závisí na uvážení pana nejvyššího generála {Generall}, v jehož rukou je po obžalobě a spravedlivém odsouzení život i smrt provinilců.
+- typ: odstavec
+  de: |-
+    27 Item, the like law is against the officer & officers of any band in the campe, if he strike any souldier without such occasion, as is permitted him in the articles to do, otherwise he may defend himselfe.
+  cs: |-
+    27. Dále, stejný zákon platí proti důstojníkovi či důstojníkům kterékoli setniny {band} v ležení, udeří-li některého vojáka bez takové příčiny, pro jakou mu to artikule dovolují; jinak se smí bránit.[^1]
+- typ: odstavec
+  de: |-
+    28 Item that no person or persons presume to be mustered, or to take wages before he be sworne to bee faithfull, and truely to serue his Prince in those warres present, vpon paine of death.
+  cs: |-
+    28. Dále, nikdo ať se pod trestem smrti neopováží dát se zapsat při přehlídce nebo přijmout žold {wages}, dokud neodpřisáhne, že bude věrný a že bude v této nynější válce poctivě sloužit svému knížeti.
+- typ: odstavec
+  de: |-
+    29 Item that the Harold at armes shal proclaime & publish al that the Generall shall giue him in charge, in the place & places where he is commanded, and not to adde or diminish any part or parcell thereof vpon paine of death.
+  cs: |-
+    29. Dále, herold {Harold at armes} má provolat a vyhlásit vše, co mu generál uloží, na tom místě a na těch místech, kde mu to bude nařízeno, a pod trestem smrti k tomu nic nepřidat ani z toho nic neubrat.
+- typ: odstavec
+  de: |-
+    30 Item, there shal no souldiers or other men, procure or stir vp any quarrell with any stranger, that is of any other nation and such as serue vnder one head and Lord with them, neither in their gaming or otherwise, vpon paine of the losse of his life.
+  cs: |-
+    30. Dále, vojáci ani jiní muži nesmějí vyvolat nebo podnítit spor s žádným cizincem, tj. s příslušníkem jiného národa, který s nimi slouží pod týmž velitelem a pánem, ať při hře, nebo jinak, a to pod trestem ztráty života.
+- typ: odstavec
+  de: |-
+    31 Item, there shall no souldier or other person, being in Campe or march, take away any thing from any man being their friend, by violence or deceipt, as their victuals or other necessaries, vpon paine of the losse of his life.
+  cs: |-
+    31. Dále, žádný voják ani jiná osoba nesmí v ležení nebo na pochodu násilím či podvodem vzít cokoli tomu, kdo je jejich přítelem, například potraviny nebo jiné potřebné věci, a to pod trestem ztráty života.
+poznamky:
+- n: 1
+  text: |-
+    Podmět není v tisku určen („he may defend himselfe“). Podle větné stavby jde spíš o důstojníka: bez dovolené příčiny bít nesmí, ale bránit se může. Možný je i výklad, že se smí bránit neprávem udeřený voják. U Stywarda (1581, str. 52) dodatek chybí.

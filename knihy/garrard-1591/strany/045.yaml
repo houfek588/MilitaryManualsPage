@@ -1,0 +1,57 @@
+id: '045'
+list: '45'
+strana: recto
+sken: 52
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    to bodie, by the licence of his Generall, shall suffer death.
+  cs: |-
+    muže proti muži s dovolením svého generála {Generall}, má podstoupit smrt.
+- typ: odstavec
+  de: |-
+    63 Item he that should dare be so bold as to play with false cardes and dice, or should vse in play anie priuy falshood, theft or deceit in any wise, shalbe punished.
+  cs: |-
+    63. Dále, kdo by se odvážil být tak smělý, že by hrál s falešnými kartami a kostkami, nebo by ve hře použil jakýkoli tajný podvod, krádež či klam, má být potrestán.
+- typ: odstavec
+  de: |-
+    64 Item he that of presumption should passe out of his place into another, either before the battell or in marching, should out of order make hast to go before, to be the first that should come to the lodging of the campe, or in marching should goe out of his rancke from one battaile to an other, or he that doth not obserue the order of marching, shall die.
+  cs: |-
+    64. Dále, kdo by z opovážlivosti přešel ze svého místa na jiné, ať před bitvou, nebo na pochodu, kdo by mimo pořadí spěchal napřed, aby přišel první do tábořiště {campe}, kdo by na pochodu vystoupil ze své řady {rancke} a přešel z jednoho šiku {battaile} do druhého nebo kdo nezachovává pochodový pořádek, má zemřít.
+- typ: odstavec
+  de: |-
+    65 Item he that shall taske or ransom vpon his host or lodger, or vpon any other that is not his lawfull prisoner by good order of warre, and that he is lawfully taken, the ransome excell not the articles of agreement, that there be a iust ransome set, vpon paine of punishment.
+  cs: |-
+    65. Dále, kdo by uložil dávku nebo výkupné svému hostiteli či tomu, u koho je ubytován, nebo komukoli jinému, kdo není podle řádného válečného práva jeho zákonným zajatcem, [má být potrestán]. A je-li někdo zajat zákonně, nemá výkupné přesáhnout artikule o dohodě[^1] a má být stanoveno spravedlivé výkupné, a to pod trestem.
+- typ: odstavec
+  de: |-
+    66 Item he that shall enter in, or goe forth by any other gate, streete or way, then that which shalbe accustomed, into the citie, pales, or list or fort, where the campe is lodged, that is going ouer the walles, or vnder some breach, and not by the ordinarie gate, let him fall into the paine of death.
+  cs: |-
+    66. Dále, kdo by vcházel do města, palisád, ohrazení nebo pevnosti, kde vojsko leží, nebo z nich vycházel jinou branou, ulicí či cestou než tou, která je obvyklá, to jest přes hradby nebo nějakým průlomem {breach} pod nimi, a ne řádnou branou, propadá trestu smrti.
+- typ: odstavec
+  de: |-
+    67 Item whosoeuer doth not immediately retire, when hee shall heare the trumpet or drum, sound the retreat, either of a set battaile, or of a skirmishe or batterie, or of anie other fight, or should goe in or come forth of the citie, when the assault is giuen to the walles thereof, shall die.
+  cs: |-
+    67. Dále, kdokoli ihned neustoupí, když uslyší trubku nebo buben {drum} znít k ústupu, ať z řádné bitvy, nebo ze šarvátky {skirmishe}, od baterie {batterie} či z jakéhokoli jiného boje, nebo kdo by vešel do města či z něho vyšel, když se vede útok {assault} na jeho hradby, má zemřít.
+- typ: odstavec
+  de: |-
+    68 Item he that speaketh, or calleth, or crieth aloud, amongst the ordinance, or in the battaile, or in anie place where silence needeth, except he were a head, or other officer, or sergeant, commanding some new order, shall die.
+  cs: |-
+    68. Dále, kdo by mluvil, volal nebo křičel nahlas u dělostřelectva {ordinance}, v šiku nebo na jakémkoli místě, kde je potřeba ticha, ledaže by to byl velitel nebo jiný důstojník či šikovatel {sergeant}, který vydává nějaký nový rozkaz, má zemřít.
+- typ: odstavec
+  de: |-
+    69 Item hee that shall commit anie thing whatsoeuer it be, whereby it may be coniectured, that it is against the prince, and domageable to the generall and the campe, shall die.
+  cs: |-
+    69. Dále, kdo by se dopustil čehokoli, z čeho by se dalo usoudit, že je to proti knížeti a na škodu generálovi a ležení, má zemřít.
+- typ: odstavec
+  de: |-
+    70 Item drums and fifes must oft sound and exercise their instrumentes, warning as the mouth of man, to all pointes of seruice: so must souldiers diligently learne and obserue the meaning of the same, that none plead ignorance, neglecting their dueties to seruice appertaining. Also sometimes they shall receiue from the higher officers or captaines, secret commandementes by word of mouth, the which must withall diligence be
+  cs: |-
+    70. Dále, bubeníci {drums} a pištci {fifes} musí často hrát a cvičit na své nástroje a vyzývat jimi jako lidskými ústy ke všem úkonům služby. Vojáci se zase musí pilně učit význam těchto znamení a dbát na ně, aby se nikdo nemohl vymlouvat na neznalost, když zanedbá povinnosti, které ke službě patří. Někdy také dostanou od vyšších důstojníků nebo kapitánů {captaines} tajné rozkazy ústně; ty musí se vší pílí
+poznamky:
+- n: 1
+  text: |-
+    Articles of agreement – předem sjednaná úmluva mezi válčícími stranami o zajatcích a výši výkupného. Věta je v tisku zkrácená a její vazba porušená; úplnější znění má Styward (1581, str. 59).

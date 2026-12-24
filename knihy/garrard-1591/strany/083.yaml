@@ -1,0 +1,76 @@
+id: 083
+list: '83'
+strana: recto
+sken: 88
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Halberdeares or Bill-men.
+  cs: |-
+    Halapartníci {Halberdeares} nebo sudličníci {Bill-men}
+- typ: odstavec
+  de: |-
+    These bee gards vnto Captaines & Ensignes, which be most times chosen gentlemen of experience, or Cauallieres of the squadre, who as occasion serueth, giue orders to the numbers in aray, and the enemie approching to giue an onset, certain of them bee appointed to aduance and maintaine the receit of them: whose discreete leading and valiant courage doth much comfort the rest to follow the same. These Cauallieres bee armed with corselets, and bee placed in the hart of the battail, vsuallie called the slaughter of the field, or execution of the same, who commonlie doe not fight but in verie great extremitie.
+  cs: |-
+    Jsou strážci kapitánů {Captaines} a praporů {Ensignes}. Většinou to bývají vybraní zkušení šlechtici nebo kavalíři družstva {Cauallieres of the squadre}, kteří podle potřeby dávají rozkazy mužstvu v sešikovaném pořadí {aray}. Když se nepřítel přibližuje k útoku, bývají někteří z nich určeni, aby vystoupili vpřed a jeho nápor zadrželi; jejich rozvážné vedení a udatná odvaha velmi povzbuzují ostatní, aby je následovali. Tito kavalíři jsou vyzbrojeni půlzbrojemi {corselets} a stojí v srdci šiku {battail}. Obvykle se jim říká „záhuba bojiště“ čili „pobíjení v poli“[^1] a zpravidla nebojují, leda ve velmi velké nouzi.
+- typ: odstavec
+  de: |-
+    Because there is great alteration and deuision of weapons, I meane to note vnto you the iust numbers to euerie hundreth at this present vsed, which shall greatly profit to the making of your battailes, from 100. vnto 1500.
+  cs: |-
+    Protože se zbraně a jejich rozdělení velmi mění, hodlám ti zaznamenat přesné počty na každou stovku, jak se užívají nyní. Velmi ti to prospěje při sestavování šiků od 100 do 1500 mužů.
+- typ: tabulka
+  de:
+  - ['Men.', 'Pikes.', 'Halberds & Targets of proofe.', 'Shot.']
+  - ['100', '40', '10', '50']
+  - ['200', '80', '20', '100']
+  - ['300', '120', '30', '150']
+  - ['400', '160', '40', '200']
+  - ['500', '200', '50', '250']
+  - ['600', '240', '60', '300']
+  - ['700', '280', '70', '350']
+  - ['800', '320', '80', '400']
+  - ['900', '340', '90', '450']
+  - ['1000', '400', '100', '500']
+  - ['1100', '440', '110', '550']
+  - ['1200', '480', '120', '600']
+  - ['1300', '520', '130', '650']
+  - ['1400', '560', '140', '700']
+  - ['1500', '600', '150', '750']
+  cs:
+  - ['Mužů', 'Pikenýrů {Pikes}', 'Halapartníků a mužů s odolnými štíty {Targets}', 'Střelců {Shot}']
+  - ['100', '40', '10', '50']
+  - ['200', '80', '20', '100']
+  - ['300', '120', '30', '150']
+  - ['400', '160', '40', '200']
+  - ['500', '200', '50', '250']
+  - ['600', '240', '60', '300']
+  - ['700', '280', '70', '350']
+  - ['800', '320', '80', '400']
+  - ['900', '340[^2]', '90', '450']
+  - ['1000', '400', '100', '500']
+  - ['1100', '440', '110', '550']
+  - ['1200', '480', '120', '600']
+  - ['1300', '520', '130', '650']
+  - ['1400', '560', '140', '700']
+  - ['1500', '600', '150', '750']
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Of Mustering and Training.
+  cs: |-
+    O přehlídkách {Mustering} a výcviku
+- typ: odstavec
+  de: |-
+    A Band or Companie being furnished with Officers, Souldiers, Armour, Weapons and Munitions, as aforesaid: In times conuenient resort whollie together, to some ground necessarie, to muster, march and
+  cs: |-
+    Setnina {Band} čili kompanie, vybavená důstojníky, vojáky, zbrojí, zbraněmi a municí {Munitions}, jak bylo řečeno, se má ve vhodnou dobu celá shromáždit na nějakém místě k tomu potřebném, aby konala přehlídku, pochodovala a
+poznamky:
+- n: 1
+  text: |-
+    *The slaughter of the field, or execution of the same* – ustálené anglické označení sudličníků a halapartníků; má je i Styward (1581, s. 45). Větu lze vztáhnout i na místo uprostřed šiku, kde stojí.
+- n: 2
+  text: |-
+    Správně má být 360: všechny ostatní řádky mají na sto mužů 40 pikenýrů, 10 halapartníků a 50 střelců, takto však řádek dává jen 880 mužů. Stejnou chybu má Styward (1581, s. 43).

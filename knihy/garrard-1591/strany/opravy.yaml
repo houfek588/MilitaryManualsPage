@@ -1,0 +1,82 @@
+id: opravy
+list: seznam tiskových chyb
+strana: verso
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Faultes escaped.
+  cs: |-
+    Přehlédnuté chyby
+- typ: seznam
+  de:
+  - 'In the Epistle to the Reader, page 1. line 5. for foure, reade fewe.'
+  - 'Page 28. line 30. for espion, reade espiall.'
+  - 'Page 42. line 28. for lost, reade loose.'
+  - 'Page 49. line 12. for be by what, reade be punished.'
+  - 'Page 52. line 36. for them, read then.'
+  - 'Page 68. line 7. for reseruing, reade receiuing.'
+  - 'Page 130. line 12. for for, read but.'
+  - 'Page 131. line 35. for the standerd bearer, read the Ensigne.'
+  - 'Page 132. line 15. for where, read with.'
+  - 'Page 133. line 36. for it, reade is.'
+  - 'Page 143. line 1. for more bent, be more bent.'
+  - 'Page 157. line 6. for but in, reade as in.'
+  - 'Page 164. line 25. for reseruing, reade receiuing.'
+  - 'Page 184. line 23. for be rest, reade the rest.'
+  - 'Page 191. line 12. for from the, read from them the.'
+  - 'Page 191. line 30. for rendies, reade order.'
+  - 'Page 215. line 26. for commit, reade commit errour.'
+  - 'Page 234. line 28. for would, reade would haue.'
+  - 'Page 239. line 22. for must yet, read must yet haue.'
+  - 'Page 253. line 13. for 10500. read 10000.'
+  - 'Page 267. line 2. for out some, reade out of some.'
+  - 'Page 272. line 7. for of, reade at.'
+  - 'Page 272. line 15. for the word, read the wood.'
+  - 'Page 276. line 17. for where, reade vnto.'
+  - 'Page 304. line 7. for band, reade Proclamation.'
+  - 'Page 317. line 12. for Chausse traps, read gall traps.'
+  - 'Page 329. line 22. for Counscarpe, reade Counterscarpe.'
+  - 'Page 352. line 19. for gracious, reade glorious.'
+  - 'Page 352. line 25, for iustice to, reade iustice is to.'
+  - 'Page 360. line 22. for seruice, read warres.'
+  - 'Page 363. line 22. for of this, reade after this.'
+  cs:
+  - '[[ctenari-1|V předmluvě ke čtenáři, strana 1]], řádek 5: místo „foure“ (čtyři) čti „fewe“ (málo).'
+  - '[[028|Strana 28]], řádek 30: místo „espion“ (špeh) čti „espiall“ (vyzvědač).'
+  - '[[042|Strana 42]], řádek 28: místo „lost“ (ztracený) čti „loose“ (volný, samostatný).'
+  - '[[049|Strana 49]], řádek 12: místo „be by what“ (zkomolená sazba) čti „be punished“ (být potrestán).'
+  - '[[052|Strana 52]], řádek 36: místo „them“ (jim) čti „then“ (než).'
+  - '[[068|Strana 68]], řádek 7: místo „reseruing“ (vyhrazuje) čti „receiuing“ (přijímá).'
+  - '[[130|Strana 130]], řádek 12: místo „for“ (neboť) čti „but“ (ale).'
+  - '[[131|Strana 131]], řádek 35: místo „the standerd bearer“ (praporečník) čti „the Ensigne“ (prapor).'
+  - '[[132|Strana 132]], řádek 15: místo „where“ (kde) čti „with“ (s).'
+  - '[[133|Strana 133]], řádek 36: místo „it“ (to) čti „is“ (je).'
+  - '[[143|Strana 143]], řádek 1: místo „more bent“ (více odhodláni) [čti] „be more bent“ (být více odhodláni).'
+  - '[[157|Strana 157]], řádek 6: místo „but in“ (ale při) čti „as in“ (jako při).'
+  - '[[164|Strana 164]], řádek 25: místo „reseruing“ (vyhrazuje) čti „receiuing“ (přijímá).'
+  - '[[184|Strana 184]], řádek 23: místo „be rest“ (být ostatní) čti „the rest“ (ostatní).'
+  - '[[191|Strana 191]], řádek 12: místo „from the“ (od) čti „from them the“ (od nich).'
+  - '[[191|Strana 191]], řádek 30: místo „rendies“ (slovo bez významu) čti „order“ (pořádek).'
+  - '[[215|Strana 215]], řádek 26: místo „commit“ (dopustit se) čti „commit errour“ (dopustit se chyby).'
+  - '[[234|Strana 234]], řádek 28: místo „would“ (chtěl bych) čti „would haue“ (chtěl bych mít).'
+  - '[[239|Strana 239]], řádek 22: místo „must yet“ (musí ještě) čti „must yet haue“ (musí ještě mít).'
+  - '[[253|Strana 253]], řádek 13: místo 10 500 čti 10 000.'
+  - '[[267|Strana 267]], řádek 2: místo „out some“ (z nějakého, bez předložky) čti „out of some“ (z nějakého).'
+  - '[[272|Strana 272]], řádek 7: místo „of“ (z) čti „at“ (u).'
+  - '[[272|Strana 272]], řádek 15: místo „the word“ (slovo) čti „the wood“ (les).'
+  - '[[276|Strana 276]], řádek 17: místo „where“ (kde) čti „vnto“ (k).'
+  - '[[304|Strana 304]], řádek 7: místo „band“ (patrně staré „ban“, vyhlášení) čti „Proclamation“ (vyhláška).'
+  - '[[317|Strana 317]], řádek 12: místo „Chausse traps“ čti „gall traps“ (v obou případech nášlapní ježci).'
+  - '[[329|Strana 329]], řádek 22: místo „Counscarpe“ (zkomolenina) čti „Counterscarpe“ (kontreskarpa).'
+  - '[[352|Strana 352]], řádek 19: místo „gracious“ (milostivý) čti „glorious“ (slavný).'
+  - '[[352|Strana 352]], řádek 25: místo „iustice to“ (spravedlnost [činit]) čti „iustice is to“ (spravedlnost znamená [činit]).'
+  - '[[360|Strana 360]], řádek 22: místo „seruice“ (služba) čti „warres“ (války).'
+  - '[[363|Strana 363]], řádek 22: místo „of this“ (tohoto) čti „after this“ (podle tohoto [řádu]).[^1]'
+poznamky:
+- n: 1
+  text: |-
+    Pod seznam připsal čtenář exempláře rukou ještě dvě opravy, které k tisku nepatří: *in the firste leafe of the epistle the laste line for mynde reade shoulde / for Garrarde reade Gerarde* – na prvním listu věnování v posledním řádku místo *mynde* čti *shoulde*, místo *Garrarde* čti *Gerarde*.

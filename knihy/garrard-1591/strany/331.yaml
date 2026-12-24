@@ -1,0 +1,29 @@
+id: '331'
+list: '331'
+strana: recto
+sken: 352
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    The proportion of the Fortresse, which may be deuided into 5. 6. 7. 8. 9. 10. or more Bulwarks at the Ingeniours discretion.
+  cs: |-
+    Rozvržení pevnosti {Fortresse}, která se může podle uvážení inženýra {Ingeniours} rozdělit na 5, 6, 7, 8, 9, 10 nebo více bašt {Bulwarks}
+- typ: obrazek
+  soubor: obrazec-331.jpg
+  popis: |-
+    Půdorys pevnosti nového způsobu. Text mluví o pěti až deseti baštách, obrazec má jen čtyři, v rozích protáhlého kosočtverce. Kurtiny (tečkovaný pás) se uprostřed lomí dovnitř, bašty mají zapuštěné boky krytá rameny. Uvnitř každé bašty je malý špičatý útvar a za jejím hrdlem šrafovaný lichoběžník, patrně kavalíry; lichoběžníky spojují tečkované oblouky. Kolem hradby leží světlý pás, tedy patrně suchý příkop a kontregarda, a kolem něho široký vodní příkop kreslený vlnkami, ohraničený čarou kontreskarpy. Přes příkop vede vlevo dole most k bráně v kurtině. Vpravo dole je zvětšená podrobnost s nápisem „Forme of the Canonieres“ (tvar dělových střílen): zalomený kus zdi s ústupem, v němž je kryté dělové postavení boku.
+- typ: odstavec
+  de: |-
+    The Diametre of 5. Bulwarkes, is 360. fadome, of 6. 439. of 7. 518. of 8. 597. of 9. 676. of 10. 755. which beeing enuyroned with three circles one within another, distant 36. fadome eache from other, and that of 5. Bulwarkes deuided into 10. equall partes, that of 6. into 12. 7. into 14. 8. into 16. 9. into 18. 10. into 20. the 1. 3. 5. 7. 9. &c. is the angle of the Bulwarke, the 2. 4. 6. 8. 10. the corner of the innerward bending of the Curtine, the first circle allots out the Canonieres and poynts of the Sholders, the 2. the angles of the Bulwarkes, the 3. the angles or poyntes of the Countergarde, and so proceeding Geometrically, bring the Bulwarkes, sholders, Curtines, dry ditch, Countergarde, wet Ditch, and Counterscarpe, in lyke forme to this foresayd Figure.
+  cs: |-
+    Průměr [pevnosti] o 5 baštách je 360 sáhů,[^1] o 6 439, o 7 518, o 8 597, o 9 676, o 10 755.[^2] Obklopí se třemi kruhy, jeden v druhém, vzdálenými od sebe 36 sáhů. Kruh pro 5 bašt se rozdělí na 10 stejných dílů, pro 6 na 12, pro 7 na 14, pro 8 na 16, pro 9 na 18 a pro 10 na 20. [Body] 1, 3, 5, 7, 9 atd. jsou úhly bašt, body 2, 4, 6, 8, 10 rohy, v nichž se kurtina {Curtine} lomí dovnitř. První kruh určuje dělové střílny {Canonieres} a hroty ramen {Sholders}, druhý úhly bašt, třetí úhly čili hroty kontregardy {Countergarde}. Takto postupuj geometricky dál a uveď bašty, ramena, kurtiny, suchý příkop {ditch}, kontregardu, vodní příkop a kontreskarpu {Counterscarpe} do podoby výše uvedeného obrazce.
+poznamky:
+- n: 1
+  text: |-
+    Sáh (*fadome*) má šest anglických stop, asi 1,8 m.
+- n: 2
+  text: |-
+    Řada roste pravidelně o 79 sáhů na každou další baštu.

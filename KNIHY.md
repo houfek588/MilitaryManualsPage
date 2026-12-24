@@ -1,6 +1,6 @@
 # Knihy edice
 
-Katalog knih v `knihy/` (39 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
+Katalog knih v `knihy/` (40 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
 Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání knihy [PRIDANI_KNIHY.md](PRIDANI_KNIHY.md).
 Údaje o knize a skenu jsou závazně v `knihy/<kniha>/kniha.yaml` – při přidání knihy doplň i tento přehled.
 
@@ -149,6 +149,13 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   (`001`–`185`), úvod `titul`, `venovani`, `predmluva-tiskare-1…6`, `predmluva-1…12`, na konci `rejstrik` (sken 210). Tisk má chybná
   čísla stran (37 jako 78, 129 jako 117). Ohňostrojné předpisy (s. 122–128) jsou přeložené, ale bez nezávislé revize, viz
   `SPORNA_MISTA.md`.
+- `garrard-1591` (William Garrard, dokončil Robert Hitchcock, The Arte of Warre, Londýn 1591 – **anglický originál**, `jazyk: en`;
+  šest knih řazených podle hodností od vojáka po generála, výcvik a šiky, ležení, dělostřelectvo, pevnosti a rozpočet zásob posádky)
+  je stránkovaná `001`–`078` a `081`–`368` (strany 79 a 80 nikdy nevyšly), úvod `titul`, `venovani-1…3`, `opravy`, `ctenari-1…2`,
+  na konci skládané tabule `tab-01…07`. Čísla 85, 88, 163, 166 a 167 jsou v tisku chybná. Převod na sken se mění od N + 5 do N + 21,
+  protože mikrofilm má zdvojené snímky a tabule vložené mezi stranami; úplný je v `sken.poznamka`. Text vychází z EEBO-TCP A01504
+  (`zdroje/tcp/NNNN.txt`, NNNN = sken), mezery jsou dočtené ze skenu. Velké části jsou převzaté ze Stywarda, Du Bellaye a Cicogny,
+  které v edici jsou také; srovnání pomáhá u porušených vět (viz `SPORNA_MISTA.md`).
 - `hohenspach-1577` (Stanislaus Hohenspach, Feldtschreiberey, Heidelberg 1577; SBB Hu 21700, PPN831996242) je
   foliovaná: fol. N r = sken 2N + 19 (`001r`–`036r`), úvod `titul`, `venovani-1…10`, skládaná tabule `wachtzedel`.
   Obrazový server SBB automatické dotazy odmítá, proto jsou skeny stran uloženy v knize (`obrazky/sken-NNNN.jpg`,
@@ -294,6 +301,10 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
 - `junghans-1611` – Adam Junghans von der Olnitz, *KriegsOrdnung, zu wasser vnd Landt*, Kolín nad Rýnem, Wilhelm Lützenkirchen, 1611.
   Sken: Bayerische Staatsbibliothek München, exemplář Staatliche Bibliothek Regensburg, 999/Philos.2265,
   [bsb11111013](https://www.digitale-sammlungen.de/de/view/bsb11111013) – NoC-NC 1.0; OCR knihovny v `knihy/junghans-1611/zdroje/ocr_bsb/`.
+- `garrard-1591` – William Garrard, *The Arte of Warre*, Londýn, pro Rogera Warda, 1591 (STC 11625; ESTC S105703). Sken: mikrofilm
+  Early English Books 1475–1640 v Internet Archive,
+  [bim_early-english-books-1475-1640_the-arte-of-warre_garrard-wm_1591](https://archive.org/details/bim_early-english-books-1475-1640_the-arte-of-warre_garrard-wm_1591)
+  – volné dílo; přepis [EEBO-TCP A01504](https://github.com/textcreationpartnership/A01504) – CC0 1.0.
 - `barret-1598` – Robert Barret, *The Theorike and Practike of Moderne Warres*, Londýn, 1598 (STC 1500; ESTC S100498).
   Sken: mikrofilm Early English Books 1475–1640 v Internet Archive,
   [bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598](https://archive.org/details/bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598)

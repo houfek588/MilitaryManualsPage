@@ -1,0 +1,59 @@
+id: tab-02
+list: skládaná tabule 2
+strana: recto
+sken: 392
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    A two-fold battell of 2000 men.
+  cs: |-
+    Dvojnásobný šik {two-fold battell} z 2000 mužů[^1]
+- typ: obrazek
+  soubor: tab-02.jpg
+  popis: |-
+    Dřevořez dvojnásobného šiku. Tabule je otočena podle nadpisu, takže postavy leží hlavami doprava; vzpřímeně stojí, otočí-li se o čtvrt otáčky proti směru hodinových ručiček. Vlevo je proto na boku i klíč znaků, přepsaný v tabulce níže.
+    Uprostřed je velký obdélník pikenýrů, delší stranou vodorovně, s píkami trčícími na všechny strany. Uvnitř stojí menší obdélník halapartníků nebo sudličníků a v jeho středu prapory složené do kříže, s krokvemi, pruhy, půlměsícem, šikmým křížem a kosočtverci.
+    Kolem pikenýrů stojí odděleně čtyři houfy arkebuzírů s puškami na rameni: dva dlouhé nahoře a dole, dva krátké vlevo a vpravo. Uličky mezi dlouhými houfy a pikenýry hlídají po třech důstojníci s mečem a kulatým štítem, v rozích stojí ještě tři halapartníci. Další jednotliví důstojníci, většinou s halapartnou, jsou vně dlouhých houfů, čtyři nahoře a čtyři dole.
+    V levém horním a pravém dolním rohu jsou po třech dělech na kolech.
+- typ: odstavec
+  de: |-
+    These Characters are to vsed in the place of the other, where this letter H was placed for B as here you may see.
+  cs: |-
+    Těchto znaků se má užívat místo oněch druhých, kde bylo položeno toto písmeno H místo B, jak zde můžeš vidět.[^2]
+- typ: tabulka
+  de:
+  - [These Characters, Signifie]
+  - [S, Shot.]
+  - [☌ or this P, Pikes.]
+  - [+ or this B, Halberds.]
+  - [E, Ensignes.]
+  - [□, Launces.]
+  - [△, Light horsemen.]
+  - [∗, Argoletteares.]
+  cs:
+  - [Tyto znaky, Znamenají]
+  - [S, 'střelci {Shot}']
+  - [☌ nebo toto P, 'pikenýři {Pikes}']
+  - [+ nebo toto B, 'halapartníci {Halberds}']
+  - [E, 'prapory {Ensignes}']
+  - [□, 'kopiníci {Launces}']
+  - [△, 'lehcí jezdci {Light horsemen}']
+  - [∗, 'argoletýři {Argoletteares}']
+- typ: odstavec
+  de: |-
+    Place this battell at 187 folio, at this marke ∗∗
+  cs: |-
+    Tento šik vlož na stranu 187 k této značce ∗∗[^3]
+poznamky:
+- n: 1
+  text: |-
+    Tabule patří k oddílu na [[187|str. 187]]. Text tam udává 800 pikenýrů, 200 halapartníků nebo sudličníků s deseti prapory a 1000 arkebuzírů: 380 na každém boku, 100 v předvoji a 140 v zadním voji. Tomu odpovídají dva dlouhé houfy po bocích a dva krátké vpředu a vzadu; děla text u tohoto šiku neuvádí. Týž obrazec má Styward (1581, skládaná tabule 8), ovšem bez klíče.
+- n: 2
+  text: |-
+    V tisku vypadlo slovo *be* (*are to be vsed*). Oprava nahrazuje klíč na [[187|str. 187]], kde má halapartníky znamenat *H*; tím písmenem se však na [[178|str. 178]] značí jezdci.
+- n: 3
+  text: |-
+    Pokyn knihaři souhlasí: dvě hvězdičky jsou v tisku pod sazbou [[187|str. 187]].
