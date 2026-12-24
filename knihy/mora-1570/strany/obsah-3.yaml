@@ -1,0 +1,88 @@
+id: 'obsah-3'
+list: 'obsah [3], dopis a seznam chyb'
+strana: recto
+sken: 19
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    LIBRO QVARTO.
+  cs: |-
+    Kniha čtvrtá
+- typ: tabulka
+  de:
+  - ['CON che ordine si possa leuare una pianta, & liuellare ogni distanza & altezza, con saper l''aere, che tra queste misure nasce. cap. 1.', '219']
+  - ['Con che ordine si deue un Capitano generale ridurre ad uno assedio di una città, & fortificarsi sotto essa. cap. 2.', '225']
+  - ['Come si carichino l''artiglierie, & si facciano le sue monitioni; & quali siano i materiali, che in esse entrano. cap 3.', '235']
+  - ['Con che ordine si debbano condurre l''artiglierie sotto un luogo per batterlo; & da qual parte elle si pongano. cap. 4.', '139']
+  - ['Con che ordine si deue fare una mina; & per qual cagione quella di Mont''Alcino non hebbe effetto. cap. 5.', '245']
+  - ['Hauendo il Capitano generale conquistata una città, con che ordine la deue guardare, per assicurarsi da ribellioni, & tradimenti. cap. 6.', '249']
+  cs:
+  - ['Kapitola I. Jakým způsobem lze sejmout půdorys {pianta} a zaměřit každou vzdálenost a výšku a poznat vzdušnou vzdálenost, která mezi těmito měrami vzniká[^1]', '[[219|219]]']
+  - ['Kapitola II. Jakým způsobem má generální kapitán {Capitano generale} přistoupit k obléhání {assedio} města {città} a opevnit se před ním', '[[226|225]][^2]']
+  - ['Kapitola III. Jak se nabíjejí děla {artiglierie}, jak se k nim vyrábí střelivo a jaké látky do něho přicházejí', '[[236|235]]']
+  - ['Kapitola IV. Jakým způsobem se mají děla přivézt k místu, které se má ostřelovat, a na kterou stranu se mají postavit', '[[239|139]][^3]']
+  - ['Kapitola V. Jakým způsobem se má udělat mina {mina} a proč neměla účinek mina u Montalcina', '[[247|245]]']
+  - ['Kapitola VI. Jakým způsobem má generální kapitán střežit město, které dobyl, aby se zajistil proti vzpourám a zradám', '[[250|249]][^4]']
+- typ: odstavec
+  de: |-
+    IL FINE DELLA TAVOLA DE' CAPITOLI.
+  cs: |-
+    Konec seznamu kapitol.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    AL MOLTO MAGNIFICO S. CAVALLIERE, il S. Marc'Antonio Fiubbi, Academico Storditi, mio signore. DOMENICO MORA.
+  cs: |-
+    Velectěnému panu rytíři Marc’Antoniu Fiubbimu, členu Akademie Storditi, mému pánu, Domenico Mora
+- typ: odstavec
+  de: |-
+    SI come è tenuto ogni Caualliere Academico, mentre si truoui lontano dalla patria, di dare auiso di se, & conto delle sue attioni alli Signori Academici: cosi non sono uoluto restare di far loro sapere col mezo di uostra signoria, poiche sono ubligato, quanto io m'affatico per far cosa, che grata gli sia. Ma perche potrebbono marauigliarsi, che essendo giti tanti generosi cauallieri à questa guerra di Francia, sia io rimaso come otioso in queste parti: la supplico, che uoglia con quella solita prudenza & eloquenza, che suole usare nell'honoratissime sue imprese, scusarmi con esso loro; facendogli sapere, cio non esser proceduto da me, ma dal non esserne stato richiesto; quantunque io habbia ben tre uolte offerte cose di molto uantaggio & utile nel mestiere di guerra. La onde non mi parendo giusto, che io debba giouare à chi non uuole, & seruire à chi non cura la mia seruitù, son restato; sapendo, che Golia non fu ucciso da un Re, ma da un pastore; ne essere stato difeso & mantenuto l'honor di Dio da Imperatori & Duchi, ma da simplici pescatori. Hor potendo molti dire, che io non operando altro, rimarrò nel grado, che mi truouo: di cio appagato & contento, rispondo, che non conosco huomo in terra, che possa fare un caualliere piu honorato di quello, che lo fanno i meriti suoi, & per tanto non ho uoluto mancare d'andarui con gli scritti miei, & specialmente per compiacere all'Illustrissimo, & Eccellentissimo mio S. il S. Duca di Parma, (si come potrei fare personalmente anchora) accio sia conosciuto, se a qualche impresa poteua essere atto; benche habbia taciuto quello, che non è honesto, che io ponga in luce, per giustissime cagioni. Si degni adunque, come studiosissimo Caualliere, uedere questa particella per hora, & far fede alli S. Academici della sua qualità, riseruandomi à migliore occasione di sodisfare all'obligo mio, & al desiderio, che ho di mostrare à V. S. quanto io l'osserui, mosso dalla cognitione de gl'infiniti meriti suoi. Mi ami dunque, si come io amo lei, con tenermi nel numero de suoi amici & seruitori, & nella gratia de miei S. Academici; a' quali pregando lunga & felice uita, con ogni riuerenza mi raccomando. Di Venetia il XXIII. di Giugno. M D LXIX.
+  cs: |-
+    Každý rytíř naší Akademie, který je daleko od vlasti, je povinen podávat pánům akademikům {Academici} zprávu o sobě a účet ze svých činů. Protože jsem tím zavázán i já, nechtěl jsem opomenout dát jim prostřednictvím Vaší Milosti vědět, jak se namáhám, abych udělal něco, co by jim bylo milé. Mohli by se však divit, že jsem zůstal v těchto krajích jakoby v nečinnosti, když do této francouzské války[^5] odešlo tolik šlechetných rytířů {cauallieri}. Snažně Vás proto prosím, abyste mě u nich se svou obvyklou rozvahou a výmluvností, jaké užíváte ve svých velmi čestných podnicích, omluvil. Dejte jim vědět, že to nevzešlo ode mne, ale z toho, že mě o to nikdo nepožádal, třebaže jsem hned třikrát nabídl věci velmi výhodné a užitečné pro válečné řemeslo. A protože mi nepřipadalo spravedlivé, abych prospíval tomu, kdo nechce, a sloužil tomu, kdo o mou službu nestojí, zůstal jsem. Vím přece, že Goliáše nezabil král, nýbrž pastýř, a že čest {honor} Boží nehájili a neudrželi císařové a vévodové, nýbrž prostí rybáři. Mnozí teď možná řeknou, že nebudu-li dělat nic jiného, zůstanu v postavení, v jakém jsem. Odpovídám jim, že jsem s ním spokojen a že na zemi neznám člověka, který by dokázal udělat rytíře ctihodnějším, než jakým ho dělají jeho vlastní zásluhy. Nechtěl jsem proto opomenout vydat se tam [aspoň] se svými spisy, zvláště abych vyhověl svému nejjasnějšímu a nejvznešenějšímu pánu, panu vévodovi z Parmy (jak bych to mohl učinit ještě i osobně), aby se poznalo, zda jsem se k nějakému podniku mohl hodit. Z velmi spravedlivých důvodů jsem ovšem zamlčel to, co se nesluší vynášet na světlo. Račte tedy, jako nanejvýš učený rytíř, zatím si prohlédnout tuto částečku a dosvědčit pánům akademikům její jakost. Splnění své povinnosti si nechávám na lepší příležitost, stejně jako svou touhu ukázat Vaší Milosti, jak si Vás vážím, veden poznáním Vašich nekonečných zásluh. Mějte mě tedy rád, jako mám já rád Vás, a zachovejte mě v počtu svých přátel a služebníků i v přízni mých pánů akademiků, jimž přeji dlouhý a šťastný život a s veškerou úctou se poroučím. V Benátkách {Venetia} 23. června 1569.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Errori Corretti.
+  cs: |-
+    Chyby a opravy[^6]
+- typ: tabulka
+  de:
+  - ['Cart. 46.', 'Vers. 32.', 'come è sauissimo', 'come sauissimo']
+  - ['47.', '8.', 'pericoloso', 'pericolo']
+  - ['49.', '19.', 'de gl''iImperii', 'de gl''Imperii']
+  - ['51.', '9.', 'ferfermamente', 'fermamente']
+  - ['', '16.', 'uengono', 'uengano']
+  - ['56.', '29.', 'trouare piu nobile sarà possibile che', 'trouarlo piu nobile, il che sarà possibile:']
+  - ['', '36.', 'gouernaer', 'gouernare']
+  - ['104.', '36.', 'riuscirono', 'riusciranno']
+  cs:
+  - ['Strana [[046|46]]', 'řádek 32', '*come è sauissimo* (jak je velmi moudrý)', '*come sauissimo* (jako velmi moudrý)']
+  - ['[[047|47]]', '8', '*pericoloso* (nebezpečný)', '*pericolo* (nebezpečí)']
+  - ['[[049|49]]', '19', '*de gl’iImperii* (přebytečné i)', '*de gl’Imperii* (říší)']
+  - ['[[051|51]]', '9', '*ferfermamente* (zdvojená slabika)', '*fermamente* (pevně)']
+  - ['', '16', '*uengono* (vznikají)', '*uengano* (aby vznikaly)']
+  - ['[[056|56]]', '29', '*trouare piu nobile sarà possibile che* (najít urozenějšího bude možné, že)', '*trouarlo piu nobile, il che sarà possibile:* (najít ho urozenějšího, což bude možné:)']
+  - ['', '36', '*gouernaer* (přehozená písmena)', '*gouernare* (řídit)']
+  - ['[[104|104]]', '36', '*riuscirono* (osvědčili se)', '*riusciranno* (osvědčí se)']
+poznamky:
+- n: 1
+  text: |-
+    *Aere* („vzduch“) je u Mory přímá vzdálenost vzduchem od vrcholu výšky k dělům, viz [[219|stranu 219]] a výklad na [[225|straně 225]].
+- n: 2
+  text: |-
+    I v této části obsahu jsou některá čísla stran nižší než skutečná; odkazy vedou na skutečný začátek kapitoly: 225 → 226, 235 → 236, 245 → 247, 249 → 250.
+- n: 3
+  text: |-
+    Chyba tisku: kapitola IV začíná na straně 239.
+- n: 4
+  text: |-
+    Nadpis v textu označuje tuto kapitolu omylem jako „VII. a poslední“; čtvrtá kniha jich má šest.
+- n: 5
+  text: |-
+    Patrně třetí hugenotská válka (1568–1570), do níž na jaře 1569 táhla na pomoc králi Karlu IX. italská vojska vyslaná papežem Piem V.
+- n: 6
+  text: |-
+    Edice opravy do italského textu nevnáší, na dotčených stranách na ně upozorňuje poznámkami. Řádky se počítají bez živého záhlaví.

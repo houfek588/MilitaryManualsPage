@@ -1,0 +1,47 @@
+id: '119'
+list: '119'
+strana: recto
+sken: 139
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    battaglia, tanto numero faranno per ogni uerso, facendo 126. uia 126 15876. l'auanzo del quale numero, per esser poco, non si considererà.
+  cs: |-
+    šiku {battaglia} budou mít na každou stranu právě tolik mužů, totiž 126krát 126, což je 15 876. Ke zbytku z tohoto počtu se nebude hledět, protože je malý.
+- typ: odstavec
+  de: |-
+    Volendo poi il capitano formare una battaglia di numero perfetto & per noue figure con 16000. fanti; l'ordinanza sarà di soldati 14. per fila, & à file 126. per noue uolte la troncherà. che tanto faranno per ogni uerso, quando saranno ordinati nel corpo della battaglia.
+  cs: |-
+    Chce-li kapitán {capitano} z 16 000 pěšáků {fanti} utvořit šik dokonalý co do mužstva {di numero} a z devíti dílů {figure}, bude pochodový šik {ordinanza} mít 14 vojáků {soldati} v řadě {fila} a devětkrát se přetne po 126 řadách.[^1] Tolik jich bude na každou stranu, až budou uspořádáni v tělese šiku.
+- typ: odstavec
+  de: |-
+    Ma perche mi pare, questo numero douer bastare ad ordinare ogni grande essercito: ho determinato di non passar piu oltre, desideroso di uenire al particolare delle forme, che si debbano dare à gli esserciti nel tempo di combattere, secondo l'occasioni. Hor trouandosi il capitano 16000. fanti da ridurre in un corpo di battaglia per 12. figure, l'ordinanza sua s'accommoderà di soldati 11. per fila; & à file 125. si troncherà per 12. uolte nel raccostarla in battaglia. per ilche di terreno sarà quadrata, facendo 11. uia 12. 132. & 125. uia 132. 16500. ilquale auanzo per essere una sol fila, di alcun pregiudicio non sarà in numero tale.
+  cs: |-
+    Protože se mi zdá, že tento počet stačí k uspořádání každého velkého vojska {essercito}, rozhodl jsem se nejít dál; rád bych přešel k jednotlivým tvarům, které se mají vojskům v čas boje podle příležitosti dávat. Má-li nyní kapitán uspořádat do tělesa šiku 16 000 pěšáků z 12 dílů, bude pochodový šik mít 11 vojáků v řadě a při sesazování do šiku se dvanáctkrát přetne po 125 řadách.[^2] Tak bude čtvercový co do plochy {di terreno}: 11krát 12 je 132 a 125krát 132 je 16 500. Tento přebytek je jen jediná řada a při takovém počtu nebude nijak na škodu.[^3]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Come risegnando il Capitano la sua compagnia, la porrà ridurre in battaglia senza troncare l'ordinanza. Cap. XX.
+  cs: |-
+    Kapitola XX. Jak může kapitán při přehlídce své kompanie uspořádat ji do šiku, aniž přetne pochodový šik[^4]
+- typ: odstavec
+  de: |-
+    POICHE il capitano è tenuto dopò l'hauer fatta la sua compagnia con quell'ordine, che un uero soldato è ubligato di fare, & à douerla porre in ordinanza & in battaglia per mostrare l'eccellenza di quella al suo signore: egli non deue restare in alcun modo, quando alla presenza di esso giugnerà con la sua compagnia, di porli, col troncare l'ordinanza in battaglia prestissimamente facendo una salua d'archibugiate à fila per fila. Et cio deue egli fare per non si ritrouar modo, che piu facilmente riduca ogni numero di soldati in un corpo perfetto di battaglia. la quale operatione dimostrerà due cose à fauore del capitano: la prima, che al Principe suo farà conoscere, quanto sia la sufficienza sua in ordinargli con prestezza, (cosa di non poca consideratione degna) & la seconda, che trouandosi nella prima giunta i soldati suoi in un corpo di battaglia, stando poi lo
+  cs: |-
+    Když kapitán sestavil svou kompanii {compagnia} tak řádně, jak je pravý voják povinen, musí ji také postavit do pochodového šiku a do šiku, aby jejímu pánu ukázal, jak je výborná. Přijde-li se svou kompanií před něj, nesmí tedy v žádném případě opomenout postavit ji přetnutím pochodového šiku co nejrychleji do šiku a dát při tom vypálit salvu z arkebuz řadu po řadě. Má to udělat takto, protože není způsob, který by snáze uspořádal jakýkoli počet vojáků do dokonalého tělesa šiku. Tento výkon ukáže dvě věci ve prospěch kapitána. Za prvé dá svému panovníkovi poznat, jak dovede vojáky rychle uspořádat, což je věc hodná nemalé pozornosti. Za druhé budou jeho vojáci hned po příchodu v tělese šiku, a až se pak začne
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *16000. di nu. per 9. figure.* – 16 000 [mužů] co do mužstva, z devíti dílů.
+- n: 2
+  text: |-
+    Marginálie: *16000. di ter. per 12. fig.* – 16 000 [mužů] co do plochy, z dvanácti dílů.
+- n: 3
+  text: |-
+    Výpočet žádá o 500 mužů víc, než kolik jich je, tedy téměř čtyři řady po 132 mužích, nikoli jedinou.
+- n: 4
+  text: |-
+    V nadpisu je zřejmě tisková chyba, *porrà* místo *potrà* („bude moci“).

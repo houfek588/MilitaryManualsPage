@@ -1,0 +1,56 @@
+id: 'titul'
+list: 'titulní list'
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    IL SOLDATO
+  cs: |-
+    Voják
+- typ: odstavec
+  de: |-
+    DI M. DOMENICO MORA, BOLOGNESE, GENTILHVOMO GRISONE, ET CAVALLIERE ACADEMICO STORDITI:
+  cs: |-
+    pana Domenica Mory z Boloně, graubündenského šlechtice[^1] a rytíře Akademie Storditi {ACADEMICO STORDITI},
+- typ: odstavec
+  de: |-
+    NEL QVALE SI TRATTA DI tutto quello, che ad un uero Soldato, & nobil Caualliere si conuiene sapere, & essercitare nel mestiere dell'arme.
+  cs: |-
+    v němž se pojednává o všem, co má pravý voják {Soldato} a urozený rytíř znát a provozovat ve válečném řemesle.
+- typ: odstavec
+  de: |-
+    ET QVESTA, SECONDO L'ORDINE DA NOI posto è la quarta Gioia congiunta all'Anella della nostra Collana Historica.
+  cs: |-
+    A toto je podle pořadí, které jsme stanovili, čtvrtý klenot připojený ke článkům našeho Historického náhrdelníku.[^2]
+- typ: odstavec
+  de: |-
+    ALL'ILLVSTRISSIMO, ET ECCELLENTISSIMO Signor, il Signor Duca di Parma, Piacenza, & Castro, Gran Confaloniere di Santa Chiesa.
+  cs: |-
+    Nejjasnějšímu a nejvznešenějšímu pánu, panu vévodovi z Parmy, Piacenzy a Castra, velkému gonfaloniérovi svaté Církve.[^3]
+- typ: odstavec
+  de: |-
+    CON PRIVILEGI.
+  cs: |-
+    S privilegii.
+- typ: odstavec
+  de: |-
+    IN VINETIA APPRESSO GABRIEL GIOLITO DI FERRARII. M D L X X.
+  cs: |-
+    V Benátkách, u Gabriela Giolita de’ Ferrari, 1570.[^4]
+poznamky:
+- n: 1
+  text: |-
+    *Gentilhuomo Grisone* – šlechtic z Graubündenu (Grigioni), země Šedých lig v dnešním východním Švýcarsku; Mora pocházel z Boloně, titul tedy byl patrně udělený.
+- n: 2
+  text: |-
+    *Collana historica* („Historický náhrdelník“) byla ediční řada nakladatele Giolita, kterou vedl Tommaso Porcacchi. Italské překlady antických dějepisců v ní tvořily „články“ či „kroužky“ (*anella*), k nim se připojovaly „klenoty“ (*gioie*), doplňkové svazky, patrně hlavně o válečnictví. Porcacchi s tímto obrazem pracuje i ve [[porcacchi-2|svém věnování]].
+- n: 3
+  text: |-
+    Ottavio Farnese (1524–1586), vnuk papeže Pavla III. *Gonfaloniere*, doslova „korouhevník“, byl čestný titul světského ochránce a vojevůdce Církve.
+- n: 4
+  text: |-
+    Údaj o nakladateli stojí na podstavci tiskařského signetu: fénix vzlétá z plamenů nad urnou s písmeny G G F (Gabriel Giolito de’ Ferrari), na páskách má latinské heslo SEMPER EADEM (Stále táž) a italské DE LA MIA MORTE ETERNA VITA I VIVO (Ze své smrti žiji věčným životem). Text knihy vytiskl už roku 1569 Giovanni Griffio; Giolito vydal hotové archy s novým úvodem.

@@ -1,0 +1,35 @@
+id: '193'
+list: '193'
+strana: recto
+sken: 213
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Fondamenti dell'una & dell'altra Cortina, & della Controscarpa.
+  cs: Základy jedné i druhé kurtiny {Cortina} a kontreskarpy {Controscarpa}
+- typ: obrazek
+  soubor: obrazec-193.jpg
+  popis: |-
+    Půdorys dvou úseků základového zdiva; šrafování značí zdivo. Vlevo první způsob: silná vnější zeď (vlevo), za ní tenčí vnitřní zeď, mezi nimi tři prázdné prostory protiminy a čtyři rovné opěrné pilíře, které vybíhají doprava, tedy dovnitř pevnosti. Vpravo zrcadlově druhý způsob: vnější zeď je vpravo a čtyři pilíře vybíhají doleva; ke konci se obloukem zužují do špičky, jak popisuje [[192|strana 192]]. Obrázek nemá nápisy ani míry a základ kontreskarpy, uvedený v nadpisu, zvlášť neukazuje.
+- typ: odstavec
+  de: |-
+    Hor fatto che haurà l'Ingegniero i fondamenti, sopra quello tirerà le corde, se saranno dibisogno, con fare dirupare il terreno secondo la proportione de gli alzati & delle scarpe loro: & compartirà esso con questo ordine. Due braccia di esso darà per la ritirata della scarpa, & un'altro seruirà per edificarui sopra la cortina: & il resto, che saranno tre braccia, lascierà per la contramina. Il cui ordine da seruarsi dimostrano le disotto notate funi.
+  cs: |-
+    Jakmile inženýr {Ingegniero} položí základy, natáhne nad nimi šňůry, bude-li jich třeba, a dá odkopat zeminu podle poměru zdvihu zdí a jejich svahu {scarpe}. Základ pak rozdělí takto: dva lokty {braccia} dá na ustoupení svahu, další loket poslouží k tomu, aby se na něm postavila kurtina {cortina}, a zbytek, totiž tři lokty, nechá pro protiminu {contramina}.[^1] Pořádek, jakého se má držet, ukazují níže nakreslené provazy.[^2]
+- typ: nadpis
+  uroven: 3
+  de: Altezza delle funi come si faccia per ridurre la Fortezza à perfettione.
+  cs: Jak se určuje výška provazů, aby se pevnost {Fortezza} dovedla k dokonalosti
+- typ: obrazek
+  soubor: obrazec-193-b.jpg
+  popis: |-
+    Vytyčení profilu zdí napjatými provazy. Na základní čáře stojí dva vysoké, nahoře zašpičatělé kůly; na každém jsou nad sebou připevněny dvě vodorovné desky, horní kratší a dolní delší. Od desek běží provazy dolů k zemi, kde vyznačují sklon svahu, a jiné vedou rovnoběžně do hloubky obrazu a udávají líc a hrany budoucí zdi. U konců provazů jsou drobné šipky, patrně kolíky nebo hřeby, jimiž jsou uchyceny. Vlevo je nižší profil se svahem jen na pravé straně, snad kontreskarpa; vpravo vyšší, snad kurtina: provazy jsou nad deskami uvázány ke kůlu uzlem s volnými konci a sbíhají k zemi po obou jeho stranách, vlevo šikmo, vpravo téměř svisle. Obrázek nemá nápisy ani míry.
+poznamky:
+- n: 1
+  text: |-
+    Součet 2 + 1 + 3 odpovídá šířce základu šest loktů, uvedené na [[192|straně 192]].
+- n: 2
+  text: |-
+    *Funi* – provazy napjaté na kůlech s příčnými deskami. Při stavbě předem vyznačují sklon, tloušťku a výšku zdi, takže zedníci stavějí podle nich.

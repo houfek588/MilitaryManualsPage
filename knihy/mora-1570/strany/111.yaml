@@ -1,0 +1,70 @@
+id: '111'
+list: '111'
+strana: recto
+sken: 131
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    si troncherà per sei uolte à file 54. che questo num. daranno.
+  cs: |-
+    šestkrát se přetne po 54 řadách {file}; tolik jich pak bude [na každou stranu].
+- typ: odstavec
+  de: |-
+    Se per 3. figure si uorranno porre in ordinanza soldati 3000. per battagliargli di terreno: l'ordinanza sua sarà di soldati 19. per fila: & si troncherà per tre uolte à file 53. che raccostati in battaglia alla testa & coda, saranno 3. uia 19. 57. & perche si troncherà à file 53. moltiplicheranno 53. uia 57. 3021. all'auanzo de' quali non si deue por cura.
+  cs: |-
+    Má-li se 3000 vojáků {soldati} ze 3 dílů {figure} postavit do pochodového šiku {ordinanza} tak, aby se z nich utvořil šik co do plochy {di terreno}, bude pochodový šik mít 19 vojáků v řadě a třikrát se přetne po 53 řadách.[^1] Sesazeni do šiku {battaglia} budou mít na čele {testa} i v týlu {coda} 3krát 19, což je 57, a protože se přetíná po 53 řadách, dá to násobením 53krát 57, což je 3021. O to, co přesahuje, se netřeba starat.
+- typ: odstavec
+  de: |-
+    Trouandosi il capitano soldati 5200. con obligo di douerli quadrare di tre figure, l'ordinanza sua metterà di soldati 24. per fila: & troncando à file 72. raccostandoli in battaglia, questo numero faranno per ogni uerso. & questa è la ragione. sono 24. soldati per fila: & perche à 72. file si tronca per tre uolte, uengono alla testa raggiunte insieme 3. uia 24. 72. & tanti sono per fianco, per essersi troncato à tante file. onde moltiplicandoli, fanno 72. uia 72. 5184.
+  cs: |-
+    Má-li kapitán {capitano} 5200 vojáků a uloženo postavit je do čtverce ze tří dílů, bude pochodový šik mít 24 vojáků v řadě.[^2] Přetne ho po 72 řadách a sesadí do šiku; tolik jich pak bude na každou stranu. Důvod je tento: v řadě je 24 vojáků, a protože se třikrát přetíná po 72 řadách, vyjde po spojení dílů na čele 3krát 24, což je 72. Tolik jich je i na boku {fianco}, protože se přetínalo po tolika řadách. Násobením to dá 72krát 72, což je 5184.
+- typ: odstavec
+  de: |-
+    Se questo numero di terreno si uorrà quadrare, l'ordinanza sua si metterà di soldati 25. per fila; & si troncherà per tre uolte à file 69. che faranno 69. uia 75. 5175.
+  cs: |-
+    Má-li se tento počet postavit do čtverce co do plochy, bude pochodový šik mít 25 vojáků v řadě a třikrát se přetne po 69 řadách.[^3] Dá to 69krát 75, což je 5175.
+- typ: odstavec
+  de: |-
+    Hor se per sei figure si farà risolutione di por questo numero di soldati in battaglia: l'ordinanza sua si metterà di soldati 12. per fila: la quale troncandola per sei uolte à file 72. perfettamente si ridurrà in battaglia.
+  cs: |-
+    Rozhodne-li se postavit tento počet vojáků do šiku ze šesti dílů, bude pochodový šik mít 12 vojáků v řadě.[^4] Když se šestkrát přetne po 72 řadách, dokonale se uspořádá do šiku.
+- typ: odstavec
+  de: |-
+    Quando di terreno per sei figure si uoranno battagliare: l'ordinanza sua sarà di soldati 13. per fila; & si troncherà per sei uolte à file 66. per ilche posti in battaglia, moltiplicandoli, faranno alla testa 6. uia 13. 78. & cosi faranno per coda per esser tali alla testa, & per fianco uengono ad essere file 66. siche fanno 66. uia 78. 5148. & con quest'ordine di terreno sono quadrati.
+  cs: |-
+    Mají-li se postavit do šiku co do plochy ze šesti dílů, bude pochodový šik mít 13 vojáků v řadě a šestkrát se přetne po 66 řadách.[^5] Postaveni do šiku budou mít násobením na čele 6krát 13, což je 78, a stejně tolik v týlu, protože tolik jich je na čele. Na boku vyjde 66 řad. Dá to tedy 66krát 78, což je 5148, a tímto způsobem jsou postaveni do čtverce co do plochy.
+- typ: odstavec
+  de: |-
+    Per noue figure uolendosi porre in battaglia questa gente, & di numero perfetto, l'ordinanza sua sarà di soldati 8. per fila; & si troncherà per noue uolte, raccostandoli insieme à file 72. che quadrati, tanto faranno per ogni uerso.
+  cs: |-
+    Má-li se toto mužstvo postavit do šiku z devíti dílů a dokonale co do mužstva {di numero}, bude pochodový šik mít 8 vojáků v řadě, devětkrát se přetne po 72 řadách a díly se sesadí k sobě.[^6] Po sesazení do čtverce jich tolik bude na každou stranu.
+- typ: odstavec
+  de: |-
+    Ma se di terreno per noue figure quadrare si uorranno: l'ordinanza sua si deue porre di soldati 9. per fila; & si deono troncare per noue uolte à file 64. che posti in battaglia, faranno alla testa 9. uia 9. 81. & perche si tronca à file 64. tanti saranno per fianco, facendo 64. uia 81. 5184.
+  cs: |-
+    Mají-li se však postavit do čtverce co do plochy z devíti dílů, má pochodový šik mít 9 vojáků v řadě a devětkrát se přetnout po 64 řadách.[^7] Postaveni do šiku budou mít na čele 9krát 9, což je 81, a protože se přetíná po 64 řadách, tolik jich bude na boku, totiž 64krát 81, což je 5184.
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *3000. di ter. per 3. fig.* – 3000 [mužů] co do plochy, ze tří dílů.
+- n: 2
+  text: |-
+    Marginálie: *5200. di num. per 3. figure.* – 5200 [mužů] co do mužstva, ze tří dílů.
+- n: 3
+  text: |-
+    Marginálie: *5200. di ter. per 3. figure.* – 5200 [mužů] co do plochy, ze tří dílů.
+- n: 4
+  text: |-
+    Marginálie: *5200. di num. per 6. figure.* – 5200 [mužů] co do mužstva, ze šesti dílů.
+- n: 5
+  text: |-
+    Marginálie: *5200. di ter. per 6. figure.* – 5200 [mužů] co do plochy, ze šesti dílů.
+- n: 6
+  text: |-
+    Marginálie: *5200. di num. per 9. figure.* – 5200 [mužů] co do mužstva, z devíti dílů.
+- n: 7
+  text: |-
+    Marginálie: *5200. di ter. per 9. fig.* – 5200 [mužů] co do plochy, z devíti dílů.

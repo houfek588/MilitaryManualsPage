@@ -1,0 +1,68 @@
+id: '109'
+list: '109'
+strana: recto
+sken: 129
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    uolte à file 41. per ilche raccostati in battaglia, faranno alla testa & coda soldati 48. onde moltiplicandoli, saranno 41. uia 48. 1968.
+  cs: |-
+    po 41 řadách {file}. Sesazeni do šiku {battaglia} budou mít na čele {testa} i v týlu {coda} 48 vojáků {soldati}. Násobením to dá 41krát 48, což je 1968.
+- typ: odstavec
+  de: |-
+    Quando bisogni al capitano con l'ordinanza à 5. per fila porre una battaglia di 3600. soldati, egli è tenuto à far troncare l'ordinanza sua per 12. figure, & che ciascuna di loro sia di file 60. che formata la battaglia, tal numero sommeranno per ogni uerso, facendo 60. uia 60. 3600.
+  cs: |-
+    Potřebuje-li kapitán {capitano} z pochodového šiku {ordinanza} po 5 v řadě postavit šik o 3600 vojácích, musí dát pochodový šik přetnout na 12 dílů {figure}, z nichž každý bude mít 60 řad.[^1] Po utvoření šiku jich tolik bude na každou stranu, totiž 60krát 60, což je 3600.
+- typ: odstavec
+  de: |-
+    Mentre che si uoglia unire in un corpo di battaglia questo numero di 3600. & di terreno, si porrà l'ordinanza di soldati 21. per fila, & per tre uolte si troncherà à file 57. che posti in battaglia, faranno 57. uia 63. 3591.
+  cs: |-
+    Má-li se tento počet 3600 spojit do tělesa šiku co do plochy {di terreno}, bude pochodový šik mít 21 vojáků v řadě a třikrát se přetne po 57 řadách.[^2] Postaveni do šiku dají 57krát 63, což je 3591.
+- typ: odstavec
+  de: |-
+    Perche questo numero di fanti si puo ridurre in un corpo solo di battaglia per sei figure anchora: dico, che uolendolo fare il capitano, porrà l'ordinanza sua di soldati 10. per fila: & troncando à file 60. per ciascuna figura, gli raccosterà in quadro, che tanto sommeranno per ogni uerso, facendo come disopra.
+  cs: |-
+    Tento počet pěšáků {fanti} lze uspořádat do jediného tělesa šiku také ze šesti dílů. Chce-li to kapitán udělat, postaví pochodový šik po 10 vojácích v řadě, každý díl přetne po 60 řadách a sesadí je do čtverce {quadro}.[^3] Tolik jich bude na každou stranu a výpočet je stejný jako výše.
+- typ: odstavec
+  de: |-
+    Se per noue figure si uorrà ordinare di terreno, l'ordinanza sua si metterà di soldati 7. per fila: & si troncherà à file 59. onde raccostati in quadro, faranno 59. uia 63. 3617.
+  cs: |-
+    Má-li se postavit co do plochy z devíti dílů, bude pochodový šik mít 7 vojáků v řadě a přetne se po 59 řadách.[^4] Sesazeni do čtverce dají 59krát 63, což je 3617.[^5]
+- typ: odstavec
+  de: |-
+    Se di tre figure quadrare si uorranno di numero perfetto, l'ordinanza sua sarà di soldati 20. per fila; & à 60. file si troncherà: che raccostati insieme, sarà fatta la battaglia.
+  cs: |-
+    Mají-li se postavit do dokonalého čtverce co do mužstva {di numero} ze tří dílů, bude pochodový šik mít 20 vojáků v řadě a přetne se po 60 řadách.[^6] Jakmile se sesadí k sobě, je šik hotov.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Ordinanze & battaglie di soldati 325. 3000. 5200. Cap. XVII.
+  cs: |-
+    Kapitola XVII. Pochodové šiky a šiky o 325, 3000 a 5200 vojácích
+- typ: odstavec
+  de: |-
+    BENCHE molte siano l'imperfettioni, che nel porre battaglie si scuoprono nell'essercitarle; essendogliene molte, che di poca leuatura sono in questo nostro ordine, non intendo intorno ad esse affaticarmi, ma solo ricordare al capitano, che mentre egli si risoluerà di porre una battaglia per sei, ò dodici tronchi, auertisca, che in questi due ordini ponendo l'insegne nel mezzo dell'ordinanza delle picche, elleno del continuo resteranno alla coda della battaglia, & che percio gli fa bisogno, nel porre l'ordinanza accommodare in mezzo al secondo ò terzo tronco delle
+  cs: |-
+    Při cvičení ve stavění šiků se objeví mnoho nedokonalostí. Protože však mnohé z nich mají v tomto našem uspořádání jen malý význam, nehodlám se jimi namáhat. Chci jen kapitánovi připomenout toto: rozhodne-li se postavit šik ze šesti nebo dvanácti oddílů {tronchi}, ať má na paměti, že postaví-li při těchto dvou uspořádáních prapory {insegne} doprostřed pochodového šiku pík, zůstanou vždy v týlu šiku. Proto je třeba, aby při stavění pochodového šiku umístil doprostřed druhého nebo třetího oddílu
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *3600. di num. per 12. figu.* – 3600 [mužů] co do mužstva, z dvanácti dílů.
+- n: 2
+  text: |-
+    Marginálie: *3600. di ter. per 3. figure:* – 3600 [mužů] co do plochy, ze tří dílů.
+- n: 3
+  text: |-
+    Marginálie: *3600. di nu. per 6. figure.* – 3600 [mužů] co do mužstva, ze šesti dílů.
+- n: 4
+  text: |-
+    Marginálie: *3600. di ter. per 9. figure.* – 3600 [mužů] co do plochy, z devíti dílů.
+- n: 5
+  text: |-
+    Chyba tisku nebo výpočtu: 59 × 63 = 3717. Počtu 3600 je bližší 57 řad (57 × 63 = 3591), jak je výše u tří dílů.
+- n: 6
+  text: |-
+    Marginálie: *3600. di nu. per 3. fig.* – 3600 [mužů] co do mužstva, ze tří dílů.

@@ -1,0 +1,69 @@
+id: 'obsah-1'
+list: 'obsah [1]'
+strana: recto
+sken: 17
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    TAVOLA DE' CAPITOLI, CHE SI CONTENGONO NELLA PRESENTE OPERA.
+  cs: |-
+    Seznam kapitol obsažených v tomto díle
+- typ: tabulka
+  de:
+  - ['Quali huomini si possono chiamar Soldati & Cauallieri d''honore. cap. 1.', 'car. 1']
+  - ['Qual legge si conuenga ad un bene ordinato essercito, & di che dignità sia il ministro di essa rispetto a'' soldati. cap. 2.', '5']
+  - ['Le considerationi, che deue hauere il Principe innanzi che cominci una guerra; & quante cose ella richieda. cap. 3.', '15']
+  - ['Il Gouernatore & Capitan generale di essercito di che qualità deue essere, & qual sia il suo ufficio. cap. 4.', '21']
+  - ['Il Capitan Generale della caualleria di che qualità deue essere, & qual sia l''ufficio suo. cap. 5', '27']
+  - ['Luogotenente del Capitan generale di caualleria di che qualità deue essere. cap. 6.', 'car. 31']
+  - ['Colonnelli di caualleria di che qualità deono essere, & qual sia il loro ufficio. cap. 7.', 'car. 35']
+  - ['Capitani, & altri ufficiali, & soldati di caualleria quali arme debbano usare; & i loro ufficij. cap. 8.', '37']
+  - ['Il Capitan generale dell''artiglieria di che qualità deue essere, & qual sia l''ufficio suo. cap. 1.', '40']
+  cs:
+  - ['Kapitola I. Které muže lze nazývat vojáky {Soldati} a rytíři cti {Cauallieri d''honore}', '[[001|1]]']
+  - ['Kapitola II. Jaký zákon přísluší dobře spořádanému vojsku {essercito} a jakou důstojnost má jeho vykonavatel vůči vojákům', '[[006|5]][^1]']
+  - ['Kapitola III. Co má panovník uvážit, než začne válku, a co všechno válka vyžaduje', '[[016|15]]']
+  - ['Kapitola IV. Jaký má být guvernér {Gouernatore} a generální kapitán {Capitan generale} vojska a jaký je jeho úřad', '[[021|21]]']
+  - ['Kapitola V. Jaký má být generální kapitán jízdy {caualleria} a jaký je jeho úřad', '[[028|27]]']
+  - ['Kapitola VI. Jaký má být poručík {Luogotenente} generálního kapitána jízdy', '[[032|31]]']
+  - ['Kapitola VII. Jací mají být plukovníci {Colonnelli} jízdy a jaký je jejich úřad', '[[035|35]]']
+  - ['Kapitola VIII. Jaké zbraně mají používat kapitáni {Capitani}, další důstojníci a vojáci jízdy a jaké jsou jejich úřady', '[[038|37]]']
+  - ['Kapitola I. Jaký má být generální kapitán dělostřelectva {artiglieria} a jaký je jeho úřad', '[[041|40]][^2]']
+- typ: nadpis
+  uroven: 3
+  de: |-
+    LIBRO SECONDO.
+  cs: |-
+    Kniha druhá
+- typ: tabulka
+  de:
+  - ['LVOGOTENENTE & Capitan generale delle fanterie di che qualità deue essere. cap. 2.', 'car. 45']
+  - ['Di che qualità deue essere il Mastro di campo, & qual sia l''ufficio suo. cap. 3.', '49']
+  - ['Il Sargente generale di che qualità deue essere, & qual sia il carico suo. cap. 4.', '53']
+  - ['Di che qualità deue essere il Capitano, & qual sia il suo carico. cap. 5.', '55']
+  - ['Quanti Vfficiali è tenuto di fare il Capitano nella sua compagnia, & quello, che essi hanno da operare. cap. 6.', '61']
+  - ['Di che qualità deono essere i Soldati da eleggersi per il Capitano nel fare una compagnia; & come si debbano ordinare con l''armi loro, & operarle. cap. 7.', '63']
+  - ['Con che ordine è tenuto il Capitano di fare la sua compagnia, armare i Soldati, & scriuerli a ruolo. cap. 8.', '71']
+  - ['Come il Capitano debba gouernare la sua compagnia, & castigare i Soldati & le', '']
+  cs:
+  - ['Kapitola II. Jaký má být poručík a generální kapitán pěchoty {fanterie}', '[[046|45]]']
+  - ['Kapitola III. Jaký má být mistr ležení {Mastro di campo} a jaký je jeho úřad', '[[050|49]]']
+  - ['Kapitola IV. Jaký má být nejvyšší šikovatel {Sargente generale} a jaký je jeho úkol', '[[053|53]]']
+  - ['Kapitola V. Jaký má být kapitán a jaký je jeho úřad', '[[056|55]]']
+  - ['Kapitola VI. Kolik důstojníků má kapitán ve své kompanii {compagnia} ustanovit a co mají dělat', '[[061|61]]']
+  - ['Kapitola VII. Jací mají být vojáci, které si kapitán vybírá, když staví kompanii, jak je uspořádat s jejich zbraněmi a jak se zbraněmi zacházet', '[[067|63]][^3]']
+  - ['Kapitola VIII. Jakým pořádkem má kapitán sestavit svou kompanii, vyzbrojit vojáky a zapsat je do soupisky {ruolo}', '[[072|71]]']
+  - ['Kapitola IX. Jak má kapitán řídit svou kompanii a trestat vojáky a', '']
+poznamky:
+- n: 1
+  text: |-
+    Čísla stran v obsahu jsou často o jednu nižší než skutečná. Odkazy vedou na stranu, kde kapitola opravdu začíná; na této straně obsahu se liší: 5 → 6, 15 → 16, 27 → 28, 31 → 32, 37 → 38, 40 → 41, 45 → 46, 49 → 50, 55 → 56, 71 → 72.
+- n: 2
+  text: |-
+    Touto kapitolou začíná už [[041|druhá kniha]]; nadpis „Kniha druhá“ měl stát před ní.
+- n: 3
+  text: |-
+    Chyba tisku: kapitola VII začíná na straně 67.

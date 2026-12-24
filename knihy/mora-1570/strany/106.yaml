@@ -1,0 +1,66 @@
+id: '106'
+list: '106'
+strana: verso
+sken: 126
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    uolte si troncherà l'ordinanza à file 36. & quadrati, tanto faranno per ogni uerso, facendo 36. uia 36. 1296.
+  cs: |-
+    se pochodový šik {ordinanza} šestkrát přetne po 36 řadách {file}; sesazeni do čtverce budou mít muži na každou stranu právě tolik, neboť 36krát 36 je 1296.
+- typ: odstavec
+  de: |-
+    Et di terreno, per tre figure s'accommoderà l'ordinanza sua di soldati 13. per fila, & à fila 33. si troncherà per tre uolte, raccostandoli in quadro. che in questo modo moltiplicheranno 33. uia 39. 1287.
+  cs: |-
+    A co do plochy {di terreno} se ze tří dílů {figure}[^1] sestaví takto: pochodový šik bude mít 13 vojáků v řadě, třikrát se přetne po 33 řadách a díly se sesadí do čtverce. Tak vyjde násobením 33krát 39, tedy 1287.
+- typ: odstavec
+  de: |-
+    Mentre il capitano si trouerà astretto dalla necessità à porre soldati 2300. in ordinanza, à 4. per fila, si risoluerà unirla in battaglia per 12. tronchi, facendo ciascuno di loro di file 48. che posti in battaglia, cosi faranno per ogni uerso, cioè 48. uia 48. 2304.
+  cs: |-
+    Bude-li kapitán {capitano} nucen postavit 2300 vojáků do pochodového šiku po 4 v řadě, rozhodne se spojit je do šiku {battaglia} z 12 oddílů {tronchi},[^2] z nichž každý bude mít 48 řad. Postaveni do šiku budou mít tolik mužů na každou stranu, tedy 48krát 48, což je 2304.
+- typ: odstavec
+  de: |-
+    Se di tre figure di numero si uorranno quadrare; l'ordinanza loro sarà di soldati 16. per fila, troncandoli per tre uolte à file 48. che cosi essendo, 48. soldati faranno per ogni uerso quadrati che saranno.
+  cs: |-
+    Mají-li se postavit do čtverce co do mužstva {di numero} ze tří dílů, bude jejich pochodový šik mít 16 vojáků v řadě a třikrát se přetne po 48 řadách. Po sesazení do čtverce jich tak bude na každou stranu 48.[^3]
+- typ: odstavec
+  de: |-
+    Per sei figure uolendo quadrare 2300. fanti, l'ordinanza sua si porrà ad 8. per fila, troncandoli & raccostandoli per sei uolte à file 48. & per ogni uerso cosi facendo, si ritroueranno in battaglia quadrata di numero per mezzo della sua moltiplicatione.
+  cs: |-
+    Chce-li postavit 2300 pěšáků {fanti} do čtverce ze šesti dílů, postaví se pochodový šik po 8 v řadě, šestkrát se přetne po 48 řadách a díly se sesadí. Tak se podle násobení ocitnou v šiku, který je na každou stranu čtvercový co do mužstva.[^4]
+- typ: odstavec
+  de: |-
+    Questo numero se quadrar si uorrà di terreno, & per tre figure: si porrà l'ordinanza sua di soldati 17. per fila; & si troncherà à file 45. onde raggiunti in battaglia, sommeranno alla testa 3. uia 17. 51. & perche si troncherà à file 45. moltiplicandoli faranno 45. uia 50. 2295. & con questo ordine tal numero in un corpo solo di battaglia si potrà ridurre.
+  cs: |-
+    Má-li se tento počet postavit do čtverce co do plochy a ze tří dílů, bude mít pochodový šik 17 vojáků v řadě a přetne se po 45 řadách. Spojeni do šiku dají na čele {testa} 3krát 17, tedy 51, a protože se šik přetíná po 45 řadách, vyjde násobením 45krát 50, tedy 2295.[^5] Tímto způsobem lze takový počet uspořádat do jediného tělesa šiku.
+- typ: nadpis
+  uroven: 2
+  de: Ordinanze & battaglie di soldati 225. 900. 2000. & 3600. Cap. XVI.
+  cs: Kapitola XVI. Pochodové šiky a šiky o 225, 900, 2000 a 3600 vojácích
+- typ: odstavec
+  de: |-
+    PER essere il ragionamento di quest'ordine di por battaglia cosa molto noiosa per coloro, che non per imparare, ma per dilettatione leggono i libri: dico, che non meno è di fastidio à me lo scriuere; ma che astretto dalla necessità, sono sforzato, uolendo ridurre à perfettione il Soldato, di prendere questa fatica, la quale nel uero è à me di tedio non poco: nondimeno seguiterò, quantunque io sia per fuggire molte cose, che intorno à questa materia potrei dire. Trouandosi dunque il capitano
+  cs: |-
+    Výklad o tomto způsobu stavění šiků je velmi nudný pro ty, kdo nečtou knihy pro poučení, ale pro potěšení. Přiznávám, že mě to psaní obtěžuje neméně; chci-li však svého *Vojáka* dovést k dokonalosti, nutnost mě nutí vzít na sebe tuto práci, která mě opravdu nemálo unavuje. Přesto budu pokračovat, i když vynechám mnohé, co bych k této látce mohl říci. Má-li tedy kapitán[^6]
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *1300. di ter. per 3. figure.* – 1300 [mužů] co do plochy, ze tří dílů.
+- n: 2
+  text: |-
+    Marginálie: *2300. di num. per 12. figu.* – 2300 [mužů] co do mužstva, z dvanácti dílů.
+- n: 3
+  text: |-
+    Marginálie: *2300. di num. per 3. fig.* – 2300 [mužů] co do mužstva, ze tří dílů.
+- n: 4
+  text: |-
+    Marginálie: *2300. di num. per 6. figure.* – 2300 [mužů] co do mužstva, ze šesti dílů.
+- n: 5
+  text: |-
+    Marginálie: *2300. di terre. per 3. figure.* – 2300 [mužů] co do plochy, ze tří dílů. V tisku je chybně „45. uia 50.“; součin 2295 odpovídá 45 × 51.
+- n: 6
+  text: |-
+    Marginálie: *225. di num. per 3. figure.* – 225 [mužů] co do mužstva, ze tří dílů.

@@ -1,0 +1,71 @@
+id: '114'
+list: '114'
+strana: verso
+sken: 134
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    per sei figure, il capitano uolendoli ridurre in un corpo di battaglia con quest'ordine lo potrà fare, dando l'ordinanza de soldati 11. per fila, troncandoli & raccostandoli per sei uolte à file 61. Et fatta la battaglia, sommeranno 66. uia 61. 4026.
+  cs: |-
+    ze šesti dílů {figure}.[^1] Chce-li je kapitán {capitano} takto uspořádat do tělesa šiku {battaglia}, může to udělat tak, že jim dá pochodový šik {ordinanza} po 11 vojácích {soldati} v řadě {fila}, šestkrát je přetne po 61 řadách a sesadí. Po postavení šiku to dohromady dá 66krát 61, což je 4026.
+- typ: odstavec
+  de: |-
+    Hauendosi soldati 7000. posti con l'ordinanza di 7. per fila, si ridurranno in battaglia con l'ordine di 12. figure, le quali raggiunte insieme, faranno 7. uia 12. 84. & perche ad 84. file si deue troncare l'ordinanza, tanto numero faranno anchora per cortina, si come per coda, per essere tali alla testa. onde 84. uia 84. 7056.
+  cs: |-
+    Je-li 7000 vojáků postaveno do pochodového šiku po 7 v řadě, uspořádají se do šiku z 12 dílů.[^2] Díly spojené k sobě dají 7krát 12, což je 84, a protože se pochodový šik má přetnout po 84 řadách, bude jich tolik i po délce boku a v týlu {coda}, protože tolik jich je na čele {testa}. Dá to 84krát 84, což je 7056.
+- typ: odstavec
+  de: |-
+    Per tre figure uolendo il capitano quadrare tal numero & di terreno, porrà l'ordinanza sua di soldati 29. per fila, con la quale ageuolmente quadrare si potranno, facendo ogni tronco di file 79. Et posti in battaglia, faranno 87. uia 79. 6873. con l'auanzo de' quali si faranno due fianchi alla battaglia.
+  cs: |-
+    Chce-li kapitán postavit takový počet do čtverce ze tří dílů a co do plochy {di terreno}, postaví pochodový šik po 29 vojácích v řadě; tak se snadno postaví do čtverce, bude-li mít každý oddíl {tronco} 79 řad.[^3] Postaveni do šiku dají 87krát 79, což je 6873, a z toho, co přebude, se vytvoří dva boky {fianchi} šiku.
+- typ: odstavec
+  de: |-
+    Mentre che si uoglia questo numero di soldati porre in battaglia per sei figure, & di numero perfetto: l'ordinanza sua si metterà à 14. per fila, & si troncherà per sei uolte à file 84. che questo medesimo numero faranno per ogni uerso, quadrati che saranno.
+  cs: |-
+    Má-li se tento počet vojáků postavit do šiku ze šesti dílů a dokonale co do mužstva {di numero}, bude pochodový šik mít 14 mužů v řadě a šestkrát se přetne po 84 řadách.[^4] Týž počet bude po sesazení do čtverce na každou stranu.
+- typ: odstavec
+  de: |-
+    Volendosi questo numero ordinare per 12. figure in un corpo solo di battaglia, facilmente si potrà fare dandosi all'ordinanza de soldati 7. per fila: troncandoli & raccostandoli poi in battaglia ad 84. file, & tanto sommeranno per ogni uerso dopò l'esser quadrati, facendo 84. uia 84. 7056.
+  cs: |-
+    Má-li se tento počet uspořádat do jediného tělesa šiku z 12 dílů, lze to snadno udělat tak, že se pochodovému šiku dá 7 vojáků v řadě, potom se přetnou po 84 řadách a sesadí do šiku.[^5] Tolik jich bude po sesazení do čtverce na každou stranu, totiž 84krát 84, což je 7056.
+- typ: odstavec
+  de: |-
+    Di noue figure uolendoli quadrare di terreno, l'ordinanza sua si metterà di soldati 10. per fila, & per noue uolte si troncheranno a file 78. che raccostati in battaglia, faranno 78. uia 90. 7028.
+  cs: |-
+    Mají-li se postavit do čtverce co do plochy z devíti dílů, bude pochodový šik mít 10 vojáků v řadě a devětkrát se přetnou po 78 řadách.[^6] Sesazeni do šiku dají 78krát 90, což je 7028.[^7]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Ordinanze & battaglie di diuersi numeri di Soldati, si come il margine dimostra. Cap. XIX.
+  cs: |-
+    Kapitola XIX. Pochodové šiky a šiky o různých počtech vojáků, jak je uvádí okraj [stran]
+- typ: odstavec
+  de: |-
+    NON E' dubbio, che molti sono i numeri, che in corpi di battaglia unire si possono con uarie sorti di forme & maniere: ma conoscendo io, che a coloro, i quali
+  cs: |-
+    Není pochyb, že je mnoho počtů, které lze spojit do těles šiku v různých tvarech a různými způsoby. Vím však, že těm, kdo se
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *4000. di ter. per 6. figure.* – 4000 [mužů] co do plochy, ze šesti dílů.
+- n: 2
+  text: |-
+    Marginálie: *7000. di num. per 12. figu.* – 7000 [mužů] co do mužstva, z dvanácti dílů.
+- n: 3
+  text: |-
+    Marginálie: *7000. di ter. per 3. fig.* – 7000 [mužů] co do plochy, ze tří dílů.
+- n: 4
+  text: |-
+    Marginálie: *7000. di num. per 6. figure.* – 7000 [mužů] co do mužstva, ze šesti dílů.
+- n: 5
+  text: |-
+    Marginálie: *7000. di terre. per 12. figu.* – 7000 [mužů] co do plochy, z dvanácti dílů. Podle textu a výpočtu jde o čtverec co do mužstva (84 × 84), správně tedy *di num.* Odstavec opakuje výpočet z druhého odstavce této strany.
+- n: 6
+  text: |-
+    Marginálie: *7000. di terre. per 9. figure.* – 7000 [mužů] co do plochy, z devíti dílů.
+- n: 7
+  text: |-
+    Chyba tisku nebo výpočtu: 78 × 90 = 7020.

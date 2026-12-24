@@ -1,0 +1,40 @@
+id: '107'
+list: '107'
+strana: recto
+sken: 127
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    soldati 225. posti in ordinanza à cinque per fila, egli è tenuto, uolendola quadrare per tre figure, à troncargli à file 15. per ciascheduna. che in questo modo raccostati, faranno per ogni uerso soldati 15. onde moltiplicheranno 15. uia 15. 225. & perfettamente quadrati saranno.
+  cs: |-
+    225 vojáků {soldati} postavených do pochodového šiku {ordinanza} po pěti v řadě {fila} a chce-li je postavit do čtverce ze tří dílů {figure}, musí každý díl přetnout po 15 řadách. Takto sesazeni budou mít na každou stranu 15 vojáků. Násobením to dá 15krát 15, což je 225, a budou v dokonalém čtverci.
+- typ: odstavec
+  de: |-
+    Volendo poi quadrargli di terreno, si porrà l'ordinanza sua di soldati sei per fila: & per ciascuna figura si troncherà per sei uolte à file 12. che raccostati in quadro, faranno alla testa & coda soldati 18. & per il fianco in lunghezza soldati 12. per ilche multiplicheranno 12. uia 18. 216.
+  cs: |-
+    Mají-li se postavit do čtverce co do plochy {di terreno}, bude pochodový šik mít šest vojáků v řadě a na jednotlivé díly se šestkrát přetne po 12 řadách.[^1] Sesazeni do čtverce {quadro} budou mít na čele {testa} i v týlu {coda} 18 vojáků a po délce boku {fianco} 12 vojáků. Násobením to dá 12krát 18, což je 216.
+- typ: odstavec
+  de: |-
+    Se questo numero si trouerà il capitano posto con l'ordinanza di soldati cinque per fila, & che un solo terzo sia d'archibugieri: egli la deue troncare per sei uolte à file 30. che raggiunti insieme, il numero di 30. soldati per ogni uerso sommeranno, facendo 30. uia 30. 900. benche nel disegno l'ordinanza sia posta solamente di soldati 3. per fila per minore ingombro della figura, come si uede.
+  cs: |-
+    Má-li kapitán {capitano} tento počet[^2] postavený do pochodového šiku po pěti vojácích v řadě a je-li z nich jen třetina arkebuzírů {archibugieri}, má ho šestkrát přetnout po 30 řadách. Spojeni k sobě dají na každou stranu 30 vojáků, totiž 30krát 30, což je 900. Na nákresu je však pochodový šik postaven jen po 3 vojácích v řadě, aby obrazec zabral méně místa, jak je vidět.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Essempio di battaglia per sei figure di due terzi di picche, & d'un terzo d'archibugieri con l'ale sue
+  cs: |-
+    Příklad šiku ze šesti dílů, ze dvou třetin pikenýrů a z jedné třetiny arkebuzírů, i s křídly
+- typ: obrazek
+  soubor: obrazec-107.jpg
+  popis: |-
+    Šik sázený z písmen, složený ze šesti dílů po třech vojácích v řadě, tedy celkem z 18 vodorovných zástupů. Křídla nahoře a dole tvoří po třech zástupech arkebuzírů (a), každý o 17 písmenech. Mezi nimi stojí 12 zástupů pikenýrů (p) po 16 písmenech; ve dvou prostředních zástupech stojí jen po 14 pikenýrech a uprostřed mezi nimi je prapor (B). Čelo v tisku označeno není; podle řazení dílů je na straně.
+poznamky:
+- n: 1
+  text: |-
+    Marginálie: *225. di terre per 3. figure.* – 225 [mužů] co do plochy, ze tří dílů. V textu je chybně „per sei uolte“; výpočtu i marginálii odpovídají tři přetnutí (3 × 6 = 18).
+- n: 2
+  text: |-
+    Marginálie: *900. di num. per 3. figure.* – 900 [mužů] co do mužstva, ze tří dílů. „Tímto počtem“ se tedy míní 900 mužů. Podle textu má být „ze šesti dílů“ (6 × 5 = 30); marginálie je zřejmě zaměněna s první marginálií na [[108|straně 108]].

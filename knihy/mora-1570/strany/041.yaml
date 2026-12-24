@@ -1,0 +1,35 @@
+id: '041'
+list: '41'
+strana: recto
+sken: 61
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: IL SOLDATO DI M. DOMENICO MORA, BOLOGNESE. Libro secondo,
+  cs: Kniha druhá
+- typ: odstavec
+  de: |-
+    Il quale contiene cio, che particolarmente à tutti gli Vfficiali della fanteria appartiene; il far battaglie, ordinare esserciti, fargli combattere & alloggiare, con l'orationi & forme d'esserciti fatte da Cesare & da Pompeio nella giornata di Farsaglia.
+  cs: |-
+    Obsahuje to, co přísluší zvláště všem důstojníkům pěchoty {fanteria}: jak stavět šiky {battaglie}, řadit vojska {esserciti}, vést je do boje a ubytovat je v ležení, spolu s proslovy a sestavami vojsk, které užili Caesar a Pompeius v bitvě {giornata} u Farsálu.[^1]
+- typ: nadpis
+  uroven: 2
+  de: Il Capitan generale dell'artiglieria di che qualità deue essere, & qual sia l'ufficio suo. Cap. I.
+  cs: Kapitola I. Jaký má být generální kapitán dělostřelectva a jaký je jeho úřad
+- typ: odstavec
+  de: |-
+    HAVENDO i nostri predecessori conosciuto, l'huomo essere animale rationale & pratticabile, ma in atto per se solo alla sua conseruatione, fecero deliberatione di persuadergli l'abbandonare le grotte & i seluaggi luoghi per innanzi habitati da loro, & douersi ritirare ne gli ameni, fruttiferi & diletteuoli, ne' quali uiuessero quietamente & paceficamente, souenendosi l'un l'altro; poscia che eglino sofficienti non sono à se medesimi. laonde ragunati in diuerse parti uiueuano commodamente bene. Le quali unioni furono da loro chiamate Città, si come espone Platone; dicendo, la Città altra cosa non essere, che una adunatione d'huomini, nella quale le persone l'una con l'altra s'aiutano: & in tal maniera discacciano il bisogno, che uiuono bene. Ma perche erano alcune unioni d'huomini, che uiuendo sceleratamente & senza alcuna uirtù, predauano l'altrui fatiche & sostanze, disturbando le città quiete & pacefiche con continui furti & insidie usategli: furono gli offesi costretti à difendersi con l'arme: & uedendo di non potere attendere ad altra cosa per le continue offese, che fatte gli erano, considerando essi come doueuano liberarsi da una tanta inquietudine, giudicarono cio non si poter fare
+  cs: |-
+    Když naši předkové poznali, že člověk je tvor rozumný a společenský, ale sám o sobě se zachovat nedokáže,[^2] rozhodli se lidi přesvědčit, aby opustili jeskyně a divoká místa, která předtím obývali, a odebrali se do míst líbezných, úrodných a příjemných, kde by žili v klidu a míru a navzájem si pomáhali, protože sami sobě nestačí. Shromáždili se tedy na různých místech a žilo se jim pohodlně a dobře. Taková společenství nazvali městy {Città}, jak vykládá Platón: říká, že město není nic jiného než shromáždění lidí, v němž jedni druhým pomáhají a tím zahánějí nouzi, takže žijí dobře.[^3] Byla však i některá společenství lidí, kteří žili zločinně a bez jakékoli ctnosti, loupili plody cizí práce a cizí majetek a rušili klidná a mírumilovná města neustálými krádežemi a úklady. Napadení byli nuceni bránit se zbraněmi. A když viděli, že se pro ustavičné útoky nemohou věnovat ničemu jinému, uvažovali, jak se z tak velkého neklidu vysvobodit, a usoudili, že to nelze udělat
+poznamky:
+- n: 1
+  text: |-
+    U Farsálu v Thesálii porazil 9. srpna 48 př. n. l. Caesar vojsko Pompeiovo.
+- n: 2
+  text: |-
+    V tisku je „in atto“ odděleně; smysl vyžaduje *inatto* (nezpůsobilý). Stejně je slovo vysázeno i na [[044|straně 44]].
+- n: 3
+  text: |-
+    Patrně volně podle Platónovy *Ústavy* II, 369b–c: obec vzniká proto, že nikdo z nás není soběstačný.

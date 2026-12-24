@@ -1,0 +1,57 @@
+id: mora-1570
+nazev: Voják
+nazev_orig: Il soldato
+podtitul: 'Nel quale si tratta di tutto quello, che ad un uero Soldato, & nobil Caualliere si conuiene sapere, & essercitare nel mestiere dell''arme'
+autor: Domenico Mora
+autor_razeni: 'Mora, Domenico'
+autor_zivot: 'narozen v Bologni kolem 1540, zemřel po 1595, boloňský voják, později ve službách polských králů; na titulním listu se nazývá „gentilhuomo Grisone“'
+vydani: 'Benátky, Giovanni Griffio, 1569; titulní vydání s novým úvodem Benátky, Gabriel Giolito de'' Ferrari, 1570'
+rok: 1570
+katalog: 'Getty Research Institute, 9927534600001551'
+rozsah: '[16], 254 stran, 4°'
+jazyk: it          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ITALSKÝ text a tvary
+jazyk_orig: italština (Benátky, 16. století)
+popis: >-
+  Italská příručka o všem, co má umět „pravý voják a urozený rytíř“, ve čtyřech knihách. První knihu tvoří spor o přednost zbraní
+  a věd, vojenský zákon, příprava války a velitelé vojska a jízdy. Druhá probírá dělostřelectvo, hodnosti pěchoty, stavbu kompanie a její šikování
+  s mnoha výpočty a obrazci, bitvu u Farsálu, pochod, ležení a polní bitvu. Třetí je věnována stavbě a obraně pevností, čtvrtá
+  zaměřování plánů, obléhání, dělům, prachu, minám a správě dobytého města.
+prekladatel: Přepis podle skenu a překlad s pomocí LLM, 2026
+strankovani: strany
+strankovani_poznamka: 'titul, věnování, obsah a vyobrazení jezdce čísla stran nemají'
+strany_poznamka: >-
+  Úvod nemá čísla stran: titulní list, Morovo věnování vévodovi Ottaviu Farnesemu, Porcacchiho věnování markýzi Lodovicu Malaspinovi, obsah
+  s dopisem Marcu Antoniu Fiubbimu a opravami tisku, celostranné vyobrazení jezdce. Text má strany 1–254. Strany 128 a 152 mají v tisku chybná
+  čísla (120 a 251); edice je označuje správným pořadím. Prázdný rub titulního listu se vynechává.
+  Strany 236–239 a 247–250 (střelný prach, nabíjení děl a miny) zatím nejsou přepsané ani přeložené.
+zdroj_textu: 'Italský text je přepsán podle skenu exempláře Getty Research Institute v Internet Archive (ilsoldato00mora); OCR archivu sloužilo jen pomocně.'
+
+sken:
+  instituce: Getty Research Institute (Internet Archive)
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Getty Research Institute / Internet Archive'
+  signatura: Getty Research Institute, 9927534600001551
+  id: ilsoldato00mora
+  zaklad_id: -1          # stránka v prohlížeči archive.org má číslo n = sken − 1
+  url_dilo: https://archive.org/details/ilsoldato00mora
+  url_strana: https://archive.org/details/ilsoldato00mora/page/n{erara_id}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/ilsoldato00mora%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Volné dílo (tisk 1570); digitalizace Getty Research Institute, zpřístupněno v Internet Archive'
+  poznamka: >-
+    Sken = číslo snímku v archivu (IIIF …%24N, soubor _NNNN.jp2, strana PDF N). Titul = 5, věnování 7–8 a 9–16, obsah 17–19, jezdec 20.
+    Strana N = sken N + 20 v celé knize. Skeny 1–4, 6 a 275–278 jsou desky a prázdné strany.
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK: originál je ITALSKY (Benátky 1569/1570). Pole `de` obsahuje italský text v pravopise tisku: tiskař sází u i na začátku slova
+  (uero, uolte, uno), V jen ve verzálkách; &, h (huomo, hauere), ſ → s, vlnovky a zkratky rozepsané. Vynech živé záhlaví (LIBRO / PRIMO.), čísla
+  stran, signatury a kustody. Kurzívu neznač.
+
+  STRUKTURA: úroveň 1 = titul, věnování, obsah, dopis, začátky čtyř knih; úroveň 2 = kapitoly; úroveň 3 = nadpisy obrazců („Essempio …“).
+  Marginálie u výpočtů šiků (str. 104–119) jsou poznámky.
+
+  TERMINOLOGIE: battaglia = šik, giornata = (polní) bitva, ordinanza = pochodový šik, figura = díl pochodového šiku, tronco = oddíl,
+  quadra di numero / di terreno = čtvercový co do mužstva / co do plochy, belluardo = bašta, caualliere v pevnosti = kavalír; podrobně
+  zdroje/ZADANI_AGENTUM.md.

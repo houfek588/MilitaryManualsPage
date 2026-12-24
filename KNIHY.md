@@ -1,6 +1,6 @@
 # Knihy edice
 
-Katalog knih v `knihy/` (41 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
+Katalog knih v `knihy/` (42 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
 Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání knihy [PRIDANI_KNIHY.md](PRIDANI_KNIHY.md).
 Údaje o knize a skenu jsou závazně v `knihy/<kniha>/kniha.yaml` – při přidání knihy doplň i tento přehled.
 
@@ -144,6 +144,11 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   Foliováno `001r`–`030v`, úvod `titul`, `venovani-1…4`, `obsah`, na konci `kolofon`. Listy 16, 20 a 23 jsou skládané tabule jen
   s lícem; list 23 má v tisku mylně číslo 20 a ve skenu je vevázaný za listem 20, proto má `sken: 56` (řazení za 22 v) a `sken_jinde`
   na snímek 51. Sken N r = 2N + 9, u listů 21 a 22 2N + 11. OCR archivu je použitelné, ale plete číslice (3 za 5 nebo 7).
+- `mora-1570` (Domenico Mora, Il soldato, Benátky 1569/1570 – **italský originál**, `jazyk: it`; čtyři knihy o vojákovi a velitelích,
+  šikování pěchoty, pevnostech a obléhání, obrazce šiků z písmen a dřevoryty pevností) je titulní vydání: text vytiskl 1569 Griffio (tiráž na
+  s. 254), Giolito k němu 1570 přidal nový úvod. Strany `001`–`254`, úvod `titul`, `venovani-1…2`, `porcacchi-1…8`, `obsah-1…3`, `jezdec`.
+  Sken strany N = N + 20. Strany 128 a 152 mají v tisku čísla 120 a 251, kapitola XII druhé knihy číslo XI, čísla stran v obsahu často nesedí.
+  **Strany 236–239 a 247–250 (střelný prach, nabíjení, miny) chybějí** (`stav: chybi_original`): model je odmítl zpracovat, čekají na ruční překlad.
 - `isaba-1594` (Marcos de Isaba, Cuerpo enfermo de la milicia española, Madrid 1594 – **španělský originál**, `jazyk: es`,
   dokončil a vydal Miguel Guerrero de Caseda) je přepsána ze skenu exempláře sevillské univerzitní knihovny v Internet Archive;
   OCR archivu je špatné a slouží jen jako pomůcka. Foliace, `sken` = číslo snímku od 0: list N r = 2N + 32 do listu 99 r (230), od 99 v (235)
@@ -304,6 +309,9 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
   Brescia, Vincenzo Sabbio pro Francesca a Pietra Mariu Marchettiovy, 1571. Sken: Getty Research Institute, Internet Archive
   [mododiformarecon00cata](https://archive.org/details/mododiformarecon00cata) – volné dílo; přepis ze skenu, OCR z archivu
   v `knihy/cataneo-1571/zdroje/ocr_ia/`.
+- `mora-1570` – Domenico Mora, *Il soldato*, Benátky, Giovanni Griffio, 1569, vydané s novým úvodem u Gabriela Giolita de' Ferrari, 1570.
+  Sken: Getty Research Institute, Internet Archive [ilsoldato00mora](https://archive.org/details/ilsoldato00mora) – volné dílo; přepis
+  ze skenu, OCR z archivu v `knihy/mora-1570/zdroje/ocr_ia/`.
 - `isaba-1594` – Marcos de Isaba, *Cuerpo enfermo de la milicia española*, Madrid, Guillermo Druy, 1594. Sken: Biblioteca de la
   Universidad de Sevilla, A Res. 10/5/07, v Internet Archive ([ARes10507](https://archive.org/details/ARes10507), Public Domain Mark 1.0);
   přepis ze skenu, OCR z archivu v `knihy/isaba-1594/zdroje/ocr_ia/`.

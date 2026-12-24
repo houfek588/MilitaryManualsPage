@@ -1,0 +1,33 @@
+id: '200'
+list: '200'
+strana: verso
+sken: 220
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    uenendo al particolare del Caualliere, dico, che egli si stenderà, come il resto della Cortina; ma che la piazza sua si farà, che resti almeno di braccia 42. & se gli faranno le cannoniere poi, come quelle de belluardi; auertendo però l'ingegniero di non si scordare in niun modo à questi fondamenti lasciarli lo spacio, per poterli fare la contromina co' suoi controforti proportionabili, esponendosi questi Cauallieri piu al tiro nemico, che ogni altro membro, che nelle fortezze entrino. Siche ordinerà il fondamento delli scaloni & del resto del Caualliero, si come quì è mostrato.
+  cs: |-
+    přistupuji k podrobnostem o kavalíru. Povede v jedné linii se zbytkem kurtiny {Cortina}, ale jeho plošina {piazza} se má udělat tak, aby na ni zbylo alespoň 42 loktů {braccia}.[^1] Střílny {cannoniere} se v něm pak udělají jako v baštách {belluardi}. Inženýr {ingegniero} však nesmí v žádném případě zapomenout nechat v těchto základech místo, aby v nich mohl zřídit protiminu {contromina} s přiměřenými opěrnými pilíři {controforti}, protože kavalíry jsou nepřátelské střelbě vystaveny víc než kterákoli jiná část pevnosti. Základ nástupních ramp {scaloni}[^2] a ostatních částí kavalíru tedy uspořádá tak, jak je ukázáno zde.
+- typ: nadpis
+  uroven: 3
+  de: Essempio del fondamento del Caualliere.
+  cs: Příklad základu kavalíru
+- typ: obrazek
+  soubor: obrazec-200.jpg
+  popis: |-
+    Půdorys základů kavalíru a přilehlé kurtiny; vnější strana je nahoře, vnitřek pevnosti dole, šrafování značí zdivo. Nahoře probíhá v celé šířce zeď kurtiny s krátkými pilíři obrácenými dovnitř. Uprostřed, v čele kavalíru, je za ní druhá, tenčí zeď; mezi oběma leží řada prázdných políček protiminy a dovnitř vybíhá osm pilířů; v obou krajních rozích jsou zčásti šrafované trojúhelníky, jejichž význam text nevysvětluje. Každý bok kavalíru tvoří rohový kus u kurtiny a dva samostatné bloky zdiva s pilíři dovnitř, mezi nimiž zůstávají dvě mezery (podle [[201|zdvihu na straně 201]] místa střílen). Vzadu uzavírá kavalír slabší zeď s pěti nízkými výstupky. K zadním rohům se šikmo připojují obě nástupní rampy, vyznačené dvojicemi čtvercových pilířků spojených čarami. Obrázek nemá nápisy ani míry.
+- typ: odstavec
+  de: |-
+    Hor questo Caualliero si farà in fronte di braccia 72. in lunghezza, & i fianchi di 50. & si eleuerà in altezza sopra la cortina braccia sette almeno, facendo la larghezza de gli scaloni di cinque braccia. Et con quest'ordine il Caualliere haurà tutte quelle parti, che se li conuengono. Et accio il tutto sia meglio inteso, ho determinato di porre in essempio l'alzato di quello dalla parte di dentro, auertendo però, che il suo parapetto sia accommodato con quell'ordine & misura, che si farà quello del Belluardo, che sarà di grossezza almeno braccia noue, come quì si uede.
+  cs: |-
+    Tento kavalír se udělá v čele 72 loktů dlouhý a v bocích {fianchi} 50 a nad kurtinu se zvedne alespoň o sedm loktů; nástupní rampy budou široké pět loktů. Tak bude mít kavalír všechny části, které mu náležejí. Aby se to vše lépe pochopilo, rozhodl jsem se uvést jako příklad jeho zdvih z vnitřní strany. Je však třeba dbát, aby se jeho předprseň {parapetto} upravila týmž způsobem a v téže míře jako předprseň bašty, totiž aby byla silná alespoň devět loktů, jak je zde vidět.
+poznamky:
+- n: 1
+  text: |-
+    Míra patrně platí od čela dozadu: z boku dlouhého 50 loktů zbude po odečtení předprsně silné 9 loktů 41, s předprsní 8 loktů, jakou má kurtina, právě 42.
+- n: 2
+  text: |-
+    *Scaloni*, doslova „velká schodiště“ – podle vyobrazení široké šikmé nájezdy na klenutých obloucích.

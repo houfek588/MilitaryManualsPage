@@ -1,0 +1,29 @@
+id: '219'
+list: '219'
+strana: recto
+sken: 239
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: IL SOLDATO DI M. DOMENICO MORA BOLOGNESE. Libro quarto,
+  cs: Kniha čtvrtá
+- typ: odstavec
+  de: |-
+    Il quale contiene, come si leuino piante di Citttà; liuelli una distanza, & altezza; si fortifichi sotto uno assedio; s'operino l'artiglierie; si facciano le munitioni, batterie, ò mine; & conquistato un luogo, come si guardi.
+  cs: |-
+    Obsahuje to, jak se snímají půdorysy {piante} měst, jak se zaměřuje vzdálenost a výška, jak se opevnit při obléhání {assedio}, jak se používají děla {artiglierie}, jak se vyrábí střelivo, vede ostřelování {batterie} nebo kladou miny {mine} a jak se střeží dobyté místo.
+- typ: nadpis
+  uroven: 2
+  de: Con che ordine si possa leuare una pianta, & liuellare ogni distanza & altezza, con saper l'aere, che tra queste misure nasce. Cap. I.
+  cs: Kapitola I. Jakým způsobem lze sejmout půdorys a zaměřit každou vzdálenost a výšku a poznat vzdušnou vzdálenost, která mezi těmito měrami vzniká[^1]
+- typ: odstavec
+  de: |-
+    NON ESSENDO cosa credibile, ne ragioneuole, che alcuno Principe giamai deliberasse di esseguire una guerra contro qualsiuoglia fortezza prima ch'egli non hauesse la perfetta cognitione, che intorno all'acquisto di quella gli facesse mestiero; non ho uoluto mancare percio anch'io di ragionare principalmente del modo, che puo tenere l'Ingegniero nel leuare la pianta di qualsiuoglia luogo & sito per seruigio del suo Signore; accio che conoscendo la sua qualità, non gli sia difficile il trouar modo, che atto sia all'espugnatione di quello. onde dico, che egli non solamente deue leuare la pianta della circonferenza della muraglia, con sapere la distanza, che nasce da un belluardo all'altro, & l'altezza di ciascheduna muraglia, & si delle cortine, de cauallieri, de belluardi, come etiandio delle piazze loro: cosi in modo alcuno non mancherà di prendere la larghezza delle fosse del terrapieno, & di tutti i membri, che nelle fortificationi entrano; procurando di riconoscere, qual sia il luogo piu auantaggioso per condurui l'artiglierie, uolendolo battere;
+  cs: |-
+    Není uvěřitelné ani rozumné, že by se některý panovník kdy rozhodl vést válku proti jakékoli pevnosti {fortezza} dřív, než by dokonale znal vše, čeho je k jejímu dobytí třeba. Proto ani já nechci opomenout vyložit především způsob, jakým může inženýr {Ingegniero} ve službě svého pána sejmout půdorys {pianta} kteréhokoli místa a polohy. Pozná-li totiž jeho povahu, nebude pro něj těžké najít způsob, jak je dobýt. Říkám tedy, že nemá sejmout jen půdorys celého obvodu hradby {muraglia} a znát vzdálenost od jedné bašty {belluardo} ke druhé a výšku každé zdi, a to jak kurtin {cortine}, kavalírů a bašt, tak i jejich plošin {piazze}. Rozhodně nesmí opomenout ani šířku příkopů {fosse}, zemního náspu {terrapieno} a všech částí, z nichž se opevnění {fortificationi} skládají. Ať se také snaží zjistit, kam bude nejvýhodnější dovézt děla {artiglierie}, bude-li chtít místo ostřelovat,
+poznamky:
+- n: 1
+  text: |-
+    *Aere* („vzduch“) je u Mory přímá vzdálenost vzduchem od vrcholu výšky k dělům, tedy přepona pravoúhlého trojúhelníku, jehož odvěsnami jsou výška a vzdálenost její paty. Vysvětluje to na konci kapitoly, [[225|strana 225]].

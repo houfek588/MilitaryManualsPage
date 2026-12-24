@@ -1,0 +1,30 @@
+id: '220'
+list: '220'
+strana: verso
+sken: 240
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    & che battuto, sia facile da potersi assalire, & prendere. Le qual cose tutte mentre che siano sauiamente considerate & essercitate, innanzi che l'huomo si ponga alla fattione; torneranno di non poca utilità per il facitore dell'impresa. ilche uolendo l'ingegniero perfettamente esseguire, leuando la pianta, seruerà quest'ordine, riducendola in carta con le sue proportionate misure. In prima egli procurerà di salire sopra qualche eleuatione, che il luogo signoreggi, come sopra una torre, la quale scuopra tutta la circonferenza: & quiui stando, si porrà una forma della disegnata bossola in piano perfetto, con l'orologio nel mezzo, che dimostri la Tramontana, come quì disegnata si uede.
+  cs: |-
+    a kde se po ostřelování dá snadno napadnout a dobýt. Zváží-li se a provede-li se to všechno moudře, ještě než se člověk pustí do akce, přinese to tomu, kdo podnik povede, nemalý užitek. Chce-li to inženýr {ingegniero} při snímání půdorysu {pianta} udělat dokonale, bude se držet následujícího postupu a půdorys převede na papír v úměrných mírách. Nejprve se pokusí vystoupit na nějakou vyvýšeninu, která místo ovládá, například na věž {torre}, odkud uvidí celý obvod. Tam postaví do dokonale vodorovné polohy nakreslenou buzolu {bossola}, která má uprostřed kompas[^1] ukazující sever {Tramontana}, tak jak je zde vyobrazena.
+- typ: nadpis
+  uroven: 3
+  de: Essempio della Bossola per leuare una pianta.
+  cs: Příklad buzoly pro snímání půdorysu
+- typ: obrazek
+  soubor: obrazec-220.jpg
+  popis: |-
+    Dřevoryt větrné růžice o 32 směrech: osm černých a osm bílých paprsků vychází z prázdného kruhu uprostřed, kam přijde střelka, a mezi nimi stojí u vnějšího kruhu šestnáct černých klínů. Růžice je natočena severem doleva a písmena jdou po směru hodinových ručiček: T (Tramontana, sever, označený šipkou) vlevo, G (Greco, severovýchod) vlevo nahoře, L (Levante, východ, označený křížkem) nahoře, S (Scirocco, jihovýchod) vpravo nahoře, O (Ostro, jih) vpravo, GA (Garbino, jihozápad) vpravo dole, P (Ponente, západ) dole, M (Maestro, severozápad) vlevo dole.
+- typ: odstavec
+  de: |-
+    Trouata la parte di Tramontana, si comincierà da quella à disegnare in un foglio la pianta, senza far mentione di alcuna misura, seruando tale ordine. Posto caso, che un belluardo uenga giustamente sotto la linea del uento di tramontana; disegnando esso nel foglio, gli farà per ricordo la lettera, T. Dopò senza muouere alcuna cosa, riguarderà la linea di
+  cs: |-
+    Když se najde sever, začne se od něj na list kreslit půdorys, zatím bez udání jakýchkoli měr, a to následovně. Dejme tomu, že některá bašta {belluardo} leží přesně na čáře severního větru {uento}. Inženýr ji nakreslí na list a pro paměť k ní připíše písmeno T. Potom, aniž čímkoli pohne, se podívá, kam čára
+poznamky:
+- n: 1
+  text: |-
+    *Orologio* jsou doslova hodiny. Kapesní sluneční hodiny měly magnetickou střelku, aby se daly nařídit k severu, a jejich jméno se přenášelo i na samotný kompas.
