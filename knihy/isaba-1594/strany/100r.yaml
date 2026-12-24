@@ -1,0 +1,36 @@
+id: 100r
+list: '100'
+strana: recto
+sken: 236
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    platicada entre soldados de buen entendimiento y es esta.
+  cs: |-
+    o němž se hovoří mezi vojáky {soldados} dobrého rozumu, a to tento:
+- typ: odstavec
+  de: |-
+    Que si vn tercio de Españoles tiene quinze vanderas, y de enfermedad, o de heridas, o otras ocasiones, el tiempo ha consumido de tres partes la vna desta gente, y que las vanderas esten casi yguales en tener cinquenta, o ciento menos de sus dozientos y cinquenta que de numero tiene señalado, que se reformassen las cinco vanderas, o seys, poniendo en las otras que quedan el numero dicho. Y estos Capitanes reformados ser de los nombrados para traer gente de España, para poner en cumplimiento el tercio: y venidos estos, dar tantos al capitan que el entrego su compañia quando fue en España destos soldados visoños que trae, y el que le restituya los que le dio: y quando el tercio estê tan falto que todos se metan, como se ha dicho entre los platicos, euitando el menor numero de capitanes y officiales que pueda auer, pues desta forma se quitara tambien mucho gasto que se da, sustentando capitanes y officiales.
+  cs: |-
+    Má-li španělské tercio {tercio} patnáct praporů {vanderas} a čas z něho nemocemi, ranami nebo jinými příhodami strávil jednu třetinu lidí a prapory jsou na tom zhruba stejně, takže každému chybí padesát nebo sto mužů do dvou set padesáti, které má stanoveny, mělo by se pět nebo šest praporů rozpustit[^1] a zbývající doplnit na řečený počet.[^2] A tito kapitáni {Capitanes} bez velení {reformados} ať patří k těm, kteří jsou jmenováni, aby přivedli lidi ze Španělska a tercio doplnili. Až přijdou, má kapitán z nováčků {visoños}, které přivádí, dát tomu, komu předal svou setninu {compañia}, když odjížděl do Španělska, tolik lidí, [kolik mu předal], a ten ať mu vrátí ty, které od něho dostal.[^3] A je-li tercio tak neúplné, ať se [nováčci] všichni vloží, jak bylo řečeno, mezi zkušené a ať je kapitánů a důstojníků co nejméně,[^4] protože tím se odstraní i velké výdaje, které jdou na vydržování kapitánů a důstojníků.
+- typ: odstavec
+  de: |-
+    Los Capitanes que han traydo esta tal gente, se tendra esta orden con ellos: Si el numero de los Capitanes viejos està lleno, mandarles boluer en España, y que esten a vista del Consejo de Guerra con algun honroso entretenimiento, pues tambien se lo auian de dar aca, aunque no tengan compañias,
+  cs: |-
+    S kapitány, kteří takové lidi přivedli, se naloží takto. Je-li počet starých kapitánů plný, ať se jim přikáže vrátit se do Španělska a být na očích válečné radě {Consejo de Guerra} s nějakým čestným vydržovacím platem {entretenimiento}, vždyť by jim ho museli dávat i tady, i když nemají setniny,
+poznamky:
+- n: 1
+  text: |-
+    *Reformar* – rozpustit jednotku a její mužstvo převést do jiných.
+- n: 2
+  text: |-
+    Plné tercio o 15 praporech po 250 mužích má 3 750 mužů; po ztrátě třetiny jich zbude 2 500, tedy přesně deset plných praporů, a rozpustí se pět. Chybí-li každému praporu sto mužů, zbude 2 250, tedy devět praporů, a rozpustí se šest. Schodek padesáti mužů by odpovídal jen třem rozpuštěným praporům.
+- n: 3
+  text: |-
+    Místo je nejasné. Patrně jde o výměnu: kapitán se vrátí s nováčky, předá je tomu, kdo převzal jeho vojáky, a dostane své staré vojáky zpět.
+- n: 4
+  text: |-
+    Tisk má *euitando el menor numero … que pueda auer*, doslova „vyhýbajíce se co nejmenšímu počtu“. Zdůvodnění, že se tím ušetří za jejich vydržování, však žádá opak; patrně se tu smísilo „vyhnout se zbytečným kapitánům“ a „mít jich co nejméně“.

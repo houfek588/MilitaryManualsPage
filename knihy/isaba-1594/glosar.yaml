@@ -1,0 +1,198 @@
+# Knižní specifika a přepisy glosáře pro isaba-1594 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/es.yaml. Názvosloví navazuje na eguiluz-1595.
+
+hesla:
+# --- tvary této knihy u společných hesel ---
+- id: rada
+  tvary: [hilera, hileras, filera, fileras]   # řada mužů vedle sebe
+- id: desatka
+  tvary: [esquadra, esquadras]   # oddíl desátníka (cabo de esquadra)
+- id: kastelan
+  tvary: [castellano, castellanos, alcayde, alcaydes, alcaide, alcaides]   # velitel hradu; národ (Castellano) se neodkazuje
+- id: pokladnik
+  tvary: [Tesorero, Tesoreros, tesorero, tesoreros, Pagador, Pagadores, pagador, pagadores]
+- id: poplach
+  tvary: [arma]   # jen poplach (tocar arma, salir al arma); zbraň se neodkazuje
+- id: musketyr
+  tvary: [mosqueteria]
+- id: biric
+  tvary: [alguazil, alguaziles, Alguazil, Alguaziles]
+- id: doutnak
+  tvary: [cuerda, cuerdas]
+- id: buben
+  tvary: [caxa, caxas]
+  nahradit_tvary: true   # atambor je u Isaby zpravidla bubeník, viz níže
+- id: bubenik
+  tvary: [atambor, atambores]
+- id: nosic-praporu
+  tvary: [auanderado, auanderados]
+- id: furyr
+  tvary: [furiel, furieles]
+- id: bagaz
+  tvary: [vagaje, vagajes]
+- id: jineta
+  pozn: Gineta / jineta – krátké kopí se střapcem pod hrotem, odznak hodnosti; u Isaby znamená úřad šikovatele.
+- id: mistr-lezeni
+  tvary: [Maesse de campo, maesse de campo, Maesses de campo, maesses de campo, Maessos de campo, maessos de campo, Maesse de Campo General]
+- id: delostrelec
+  tvary: [artillero, artilleros]
+- id: vyzva
+  tvary: [desafio, desafios]
+
+# --- nová hesla ---
+- id: priplatek
+  cs: příplatek
+  kategorie: zold
+  tvary: [ventaja, ventajas]
+  pozn: Ventaja – trvalý přídavek k žoldu za zásluhy; Isaba žádá, aby se odebral těm, kdo si ho nevysloužili. „Výhoda“ se neodkazuje.
+- id: vydrzovaci-plat
+  cs: vydržovací plat
+  kategorie: zold
+  hledat: ['vydržovací\w* plat\w*']
+  tvary: [entretenimiento, entretenimientos]
+  pozn: Entretenimiento – plat, který král nebo generální kapitán přiznal zasloužilému muži bez úřadu a bez místa v setnině.
+- id: vydrzovany
+  cs: vydržovaný
+  kategorie: zold
+  hledat: ['vydržovan\w+']
+  tvary: [entretenido, entretenidos]
+  pozn: Entretenido – voják nebo důstojník bez velení, který pobírá zvláštní plat a je k ruce veliteli.
+- id: ucetni
+  cs: účetní
+  kategorie: zold
+  tvary: [contador, contadores, Contador, Contadores]
+  pozn: Contador – královský úředník, který vede seznamy mužstva a účty žoldu.
+- id: komisar
+  cs: komisař
+  kategorie: zold
+  tvary: [comissario, comissarios, Comissario, Comissarios, comisario, comisarios]
+  pozn: Comissario – královský zmocněnec, který vede naverbovanou setninu z místa verbování na místo nalodění a obstarává jí ubytování.
+- id: verbovaci-list
+  cs: verbovací list
+  kategorie: zold
+  hledat: ['verbovací\w* list\w*']
+  tvary: [conduta, condutas, conducta, conductas]
+  pozn: Conduta – královo pověření kapitána, aby postavil setninu.
+- id: novacek
+  cs: nováček
+  kategorie: sluzba
+  tvary: [bisoño, bisoños, visoño, visoños]
+  pozn: Bisoño – nezkušený, čerstvě naverbovaný voják (protějšek soldado viejo / platico).
+- id: zapis-do-sluzby
+  cs: zápis do služby
+  kategorie: zold
+  hledat: [zápis]
+  tvary: [assiento, assientos]
+  pozn: Assiento – zapsání do seznamu žoldu; u Španělů nahrazuje přísahu.
+- id: vyhlaska
+  cs: vyhláška
+  kategorie: pravo
+  tvary: [vando, vandos]
+  pozn: Vando – veřejně vyhlášený rozkaz velitele, jehož přestoupení se trestá.
+- id: ztracena-hlidka
+  cs: ztracená hlídka
+  kategorie: sluzba
+  hledat: ['ztracen\w+ hlíd\w+']
+  tvary: [centinela perdida, centinelas perdidas]
+  pozn: Centinela perdida – hlídka vysunutá nejdál k nepříteli.
+- id: hlavni-voj
+  cs: hlavní voj
+  kategorie: jednotky
+  tvary: [batalla]
+  pozn: Batalla – prostřední ze tří dílů vojska mezi předvojem a zadním vojem; „bitva“ se neodkazuje.
+- id: zastupce-velitele
+  cs: zástupce (velitele)
+  kategorie: velitele
+  hledat: [zástupce]
+  tvary: [Teniente, Tenientes, teniente, tenientes]
+  pozn: Teniente – kdo úřad vykonává místo jeho držitele, například zástupce kastelána; u jízdy poručík.
+
+# --- doplněno po překladu (návrhy ze zpráv zdroje/kontrola/preklad-*.md) ---
+- id: janicar
+  tvary: [Genizaro, Genizaros, genizaro, genizaros, Geniçaro, Geniçaros, Genizara, Geniçara, ianiçaro, ianiçaros]
+- id: sancovni-kos
+  tvary: [ceston, cestones, cestos]
+- id: prikop
+  tvary: [fosso, fossos]
+- id: desatnik
+  tvary: [cabo desquadra, cabos desquadra]
+- id: rejtar
+  tvary: [Herreruelo, Herreruelos, herreruelo, herreruelos]
+  pozn: Herreruelos – španělské označení jezdců s pistolemi německého typu (rejtarů).
+- id: prvni-list
+  tvary: [primera plana]
+  pozn: 'Primera plana – první list soupisu setniny; Isaba do něj počítá sedm zvlášť placených míst: dva bubeníky, pištce, furýra, kaplana, barbíře a nosiče praporu.'
+- id: obourucni-mec
+  tvary: [montante, montantes]
+- id: posadka
+  tvary: [guarnicion, guarniciones, pressidio, pressidios]
+- id: beranidlo
+  tvary: [ariete, arietes, arjete, arjetes]
+- id: oblehaci-vez
+  tvary: [bastida, bastidas]
+- id: lebka
+  tvary: [casquete, casquetes]
+- id: puklir
+  tvary: [broquel, broqueles]
+- id: prostranstvi
+  vynechat: true   # plaça je u Isaby místo ve vojsku, náměstí nebo pevnost, ne prostranství v šiku
+- id: misto-ve-vojsku
+  cs: místo (ve vojsku)
+  kategorie: zold
+  hledat: ['\bmíst(?:o|a|u|em|ech|ům|y)?\b']
+  tvary: [plaça, plaças]
+  pozn: Plaça – zapsané a placené místo vojáka v soupisu setniny; „mrtvé místo“ bere žold bez muže. Náměstí a pevnost se neodkazují.
+- id: urednik-zoldu
+  cs: úředník žoldu
+  kategorie: zold
+  hledat: ['úřed\w+ žoldu']
+  tvary: [officiales del sueldo, oficiales del sueldo, ministros del sueldo, official del sueldo]
+  pozn: Officiales del sueldo – souhrnně veedor, účetní, pokladník a jejich podřízení.
+- id: dustojnik-bez-veleni
+  cs: důstojník bez velení
+  kategorie: velitele
+  hledat: ['důstoj\w+ bez velení', 'bez velení']
+  tvary: [reformado, reformados]
+  pozn: Reformado – důstojník, jehož setnina byla zrušena, takže slouží dál bez velení, často v řadách.
+- id: valecna-rada
+  cs: válečná rada
+  kategorie: velitele
+  hledat: ['válečn\w+ rad\w*']
+  tvary: [Consejo de guerra, Consejos de guerra, Consejo de Guerra, consejo de guerra]
+  pozn: Consejo de guerra – v Madridu královský úřad pro vojenské věci, ve vojsku porada u generálního kapitána.
+- id: mistokral
+  cs: místokrál
+  kategorie: velitele
+  tvary: [Virrey, Virreyes, virrey, virreyes, Visorrey, Visorreyes, visorrey, visorreyes]
+  pozn: Virrey – králův zástupce a zpravidla i generální kapitán v Neapoli, na Sicílii a v jiných královstvích.
+- id: korregidor
+  cs: korregidor
+  kategorie: pravo
+  tvary: [Corregidor, Corregidores, corregidor, corregidores]
+  pozn: Corregidor – králem jmenovaný správce a soudce španělského města.
+- id: prispevek-na-vylohy
+  cs: příspěvek na výlohy
+  kategorie: zold
+  hledat: ['příspěv\w+ na výlohy']
+  tvary: [ayuda de costa, ayudas de costa]
+  pozn: Ayuda de costa – jednorázová peněžitá výpomoc nad řádný žold.
+- id: ubytovaci-listek
+  cs: ubytovací lístek
+  kategorie: sluzba
+  tvary: [boleta, boletas]
+- id: prachovnice
+  cs: prachovnice
+  kategorie: zbrane
+  tvary: [frasco, frascos]
+  pozn: Frasco – prachovnice s hrubým prachem na náboj; jemný prach na pánvičku je v malé (frasquillo).
+- id: ochranna-straz
+  cs: ochranná stráž
+  kategorie: sluzba
+  hledat: ['ochrann\w+ stráž\w*']
+  tvary: [saluaguardia, saluaguardias]
+  pozn: Saluaguardia – voják (nebo listina), který chrání obec či statek před vlastním vojskem.
+- id: plukovnictvi
+  cs: plukovnictví
+  kategorie: jednotky
+  tvary: [Coronelia, Coronelias, coronelia, coronelias]
+  pozn: Coronelia – útvar pod plukovníkem, starší nebo cizí obdoba tercia.

@@ -1,0 +1,34 @@
+id: 054v
+list: '54'
+strana: verso
+sken: 141
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: el maesse de campo la muestra de cada compañia de su tercio cada mes.
+  cs: |-
+    mistr ležení {maesse de campo} každý měsíc vědět o přehlídce {muestra} každé setniny {compañia} svého tercia {tercio}.
+- typ: odstavec
+  de: |-
+    El maesse de campo tomara todos estos papeles juntos, y hara el numero de los que son con los demas officiales que ay en su tercio, y apartados de la infanteria, los embiara al general con vna relacion de lo que cada capitan por su firma promete tener: y por esta manera sabra el Gouernador, y Capitan general lo que ay en cada tercio, y quando se offrecera el pagamento, sabra cierto y verdadero el dinero que es menester sin faltar ni sobrar vn real.
+  cs: |-
+    Mistr ležení vezme všechny tyto papíry dohromady a spočítá, kolik je [mužů] i s ostatními důstojníky, kteří jsou v jeho terciu a vedou se odděleně od pěchoty {infanteria}.[^1] Papíry pošle generálovi {general} se zprávou o tom, co každý kapitán {capitan} svým podpisem zaručuje, že má. Tímto způsobem se guvernér a generální kapitán {Capitan general} dozví, co v každém terciu je, a až dojde k vyplácení, bude jistě a pravdivě vědět, kolik peněz je třeba, aniž by jediný real[^2] chyběl nebo přebýval.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Capitulo X. De como se ha de pagar la infanteria, y se siga la orden que el autor pone, pues se ve llanamente que es vtil al seruicio de su Magestad, y remedio del notable daño que hazen Comissarios y Alguaziles.
+  cs: |-
+    Kapitola X. O tom, jak se má vyplácet pěchota a že se má dodržovat řád, který autor předkládá, protože je jasně vidět, že prospívá službě Jeho Veličenstva a že je lékem na značnou škodu, kterou působí komisaři a biřici
+- typ: odstavec
+  de: |-
+    EN EL pagamento desta infanteria aura esta orden, pues ya se ha despedido y euitado della tanta forma y manera de tantos engaños y mentiras como ha tenido acuestas, que el general teniendo el dinero junto, y el tiempo llegado de la paga, auisara al maesse de campo, o cabeça que tiene la tal gente a cargo, le embie la informacion o relacion que cada
+  cs: |-
+    Při vyplácení této pěchoty bude platit tento řád, neboť už jsme ji zbavili a uchránili všech těch způsobů tolika podvodů a lží, které nesla na zádech. Až bude mít generál peníze pohromadě a nadejde čas výplaty, vyzve mistra ležení nebo velitele, který má tento lid na starosti, aby mu poslal údaje či zprávu, kterou mu každý
+poznamky:
+- n: 1
+  text: |-
+    *Apartados de la infanteria* se patrně vztahuje k důstojníkům tercia, kteří nepatří k žádné setnině; gramaticky lze věc vztáhnout i k papírům, které má mistr ležení poslat odděleně.
+- n: 2
+  text: '*Real* – stříbrná mince v hodnotě 34 maravedí.'

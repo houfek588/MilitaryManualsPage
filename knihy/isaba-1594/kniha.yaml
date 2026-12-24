@@ -1,0 +1,49 @@
+id: isaba-1594
+nazev: Nemocné tělo španělského vojenství
+nazev_orig: Cuerpo enfermo de la milicia española
+podtitul: 'Cuerpo enfermo de la milicia española, con discursos y auisos, para que pueda ser curado, vtiles y de prouecho. Compuesto por el Capitan Marcos de Isaba Castellano de Capua: acabado por el Teniente Miguel Guerrero de Casedà.'
+autor: Marcos de Isaba (dokončil Miguel Guerrero de Caseda)
+autor_razeni: 'Isaba, Marcos de'
+autor_zivot: 'španělský kapitán a kastelán hradu v Capui; podle dopisu králi v této knize vstoupil do vojska, když mu ještě nebylo plných dvacet let, sloužil čtyřicet let a zemřel v šedesáti. Rukopis dokončil a vydal jeho zástupce Miguel Guerrero de Caseda.'
+vydani: 'Madrid, Guillermo Druy (Guillermo Drouy), 1594, nákladem Miguela Guerrera de Caseda'
+rok: 1594
+katalog: 'OCLC 928257479'
+rozsah: '[16], 151, [1] listů, 4°, antikva, tiráž na posledním listu; dřevořezy: erby Pedra de Velasco a Miguela Guerrera, sv. Jakub na koni, figurální iniciály'
+jazyk: es          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ŠPANĚLSKÝ text a tvary
+jazyk_orig: raně novověká španělština (kastilština)
+popis: >-
+  Kritika a návrh nápravy španělského vojska Filipa II. z pera veterána tercií. Isaba popisuje vojsko jako nemocné
+  tělo: nekázeň, nezasloužené příplatky, podvody pokladníků a účetních, řádění komisařů při verbování, hru v kostky
+  a jmenování nezkušených kapitánů. Ve 22 kapitolách navrhuje, jak vyplácet žold, vybírat kapitány a mistra ležení,
+  odměňovat a trestat, a srovnává španělské zvyklosti s antikou i s osmanským vojskem.
+prekladatel: Přepis ze skenu a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Listy 1–151 jsou foliovány v tisku. Šestnáct listů předsádky (titul, schválení, erby, errata, privilegium, obsah,
+  věnování, dopis králi, předmluva a omluva čtenářům) a poslední list s tiráží čísla nemají. Mezi listy 99 r a 99 v
+  jsou v digitalizaci čtyři snímky vložených výstavních lístků z 20. století; do edice nepatří.
+zdroj_textu: 'Španělský text je přepsán podle skenu exempláře Biblioteca de la Universidad de Sevilla (A Res. 10/5/07) v Internet Archive.'
+
+sken:
+  instituce: Biblioteca de la Universidad de Sevilla (Internet Archive)
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Biblioteca de la Universidad de Sevilla / Internet Archive (Public Domain Mark 1.0)'
+  signatura: A Res. 10/5/07
+  id: ARes10507
+  url_dilo: https://archive.org/details/ARes10507
+  url_strana: https://archive.org/details/ARes10507/page/n{sken}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/ARes10507%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Public Domain Mark 1.0 (volné dílo); exemplář a digitalizace Biblioteca de la Universidad de Sevilla'
+  poznamka: >-
+    Sken = číslo snímku v archivu (IIIF …%24NNN, strana prohlížeče n NNN), počítáno od 0. Titul = 2, předmluva 14–29,
+    list 1 r = 34. Do listu 99 r platí N r = 2N + 32, od listu 99 v (235) a 100 r (236) N r = 2N + 36, protože snímky
+    231–234 jsou vložené výstavní lístky. Tiráž = 340. Širší obrázek, než je originál, server odmítá (403).
+
+predsadka: [titul, aprobace, erb, errata, privilegium-1, privilegium-2, obsah-1, obsah-2, venovani-1, venovani-2, dopis-1, dopis-2, predmluva-01, predmluva-02, predmluva-03, predmluva-04, predmluva-05, predmluva-06, predmluva-07, predmluva-08, predmluva-09, predmluva-10, predmluva-11, predmluva-12, predmluva-13, predmluva-14, predmluva-15, predmluva-16, ctenari-1, ctenari-2, ctenari-3, ctenari-4]
+
+poznamky_k_prekladu: |
+  JAZYK A ZDROJ: originál je ŠPANĚLSKY. Pole `de` obsahuje španělský text v pravopise tisku. OCR z archivu
+  (zdroje/ocr_ia/, jméno souboru = číslo skenu) je špatné, závazný je sken. Pokyny jsou v zdroje/ZADANI_AGENTUM.md.
+  STRUKTURA: úroveň 1 = titul, části předsádky a název díla na 1 r; úroveň 2 = všech 22 číslovaných kapitol.
+  TERMINOLOGIE: podle glosar/jazyky/es.yaml a španělských knih edice (Eguíluz 1595, Londoño 1589, Valdés 1589).

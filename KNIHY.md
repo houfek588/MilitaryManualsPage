@@ -1,6 +1,6 @@
 # Knihy edice
 
-Katalog knih v `knihy/` (37 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
+Katalog knih v `knihy/` (38 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
 Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání knihy [PRIDANI_KNIHY.md](PRIDANI_KNIHY.md).
 Údaje o knize a skenu jsou závazně v `knihy/<kniha>/kniha.yaml` – při přidání knihy doplň i tento přehled.
 
@@ -139,6 +139,11 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   IIIF snímku od 0; list N r = 2N + 14, od listu 37 je posun menší, protože na snímcích **chybějí strany 36v, 37v, 38v a 62v**.
   Ty mají `sken_jinde` a text z druhého vydání (Benátky 1583, IA `gpl_1738065`, list N r = 2N + 19). Foliace v tisku je místy
   chybná. Obě OCR jsou slabé, `de` je přepsáno ze skenu. IIIF archivu odmítá větší šířku, než má snímek (chyba 403).
+- `isaba-1594` (Marcos de Isaba, Cuerpo enfermo de la milicia española, Madrid 1594 – **španělský originál**, `jazyk: es`,
+  dokončil a vydal Miguel Guerrero de Caseda) je přepsána ze skenu exempláře sevillské univerzitní knihovny v Internet Archive;
+  OCR archivu je špatné a slouží jen jako pomůcka. Foliace, `sken` = číslo snímku od 0: list N r = 2N + 32 do listu 99 r (230), od 99 v (235)
+  a 100 r (236) N r = 2N + 36, protože snímky 231–234 jsou vložené výstavní lístky. Vlastní errata knihy (strana `errata`) se
+  nepromítají do `de`, jen do `cs` a poznámek.
 - `hohenspach-1577` (Stanislaus Hohenspach, Feldtschreiberey, Heidelberg 1577; SBB Hu 21700, PPN831996242) je
   foliovaná: fol. N r = sken 2N + 19 (`001r`–`036r`), úvod `titul`, `venovani-1…10`, skládaná tabule `wachtzedel`.
   Obrazový server SBB automatické dotazy odmítá, proto jsou skeny stran uloženy v knize (`obrazky/sken-NNNN.jpg`,
@@ -278,6 +283,9 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
   [bub_gb_lcBbCwuETQgC](https://archive.org/details/bub_gb_lcBbCwuETQgC) – Public Domain Mark 1.0; strany 36v, 37v, 38v a 62v
   podle vydání Benátky, Camillo Castelli, 1583 (The George Peabody Library), Internet Archive
   [gpl_1738065](https://archive.org/details/gpl_1738065) – volné dílo.
+- `isaba-1594` – Marcos de Isaba, *Cuerpo enfermo de la milicia española*, Madrid, Guillermo Druy, 1594. Sken: Biblioteca de la
+  Universidad de Sevilla, A Res. 10/5/07, v Internet Archive ([ARes10507](https://archive.org/details/ARes10507), Public Domain Mark 1.0);
+  přepis ze skenu, OCR z archivu v `knihy/isaba-1594/zdroje/ocr_ia/`.
 - `barret-1598` – Robert Barret, *The Theorike and Practike of Moderne Warres*, Londýn, 1598 (STC 1500; ESTC S100498).
   Sken: mikrofilm Early English Books 1475–1640 v Internet Archive,
   [bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598](https://archive.org/details/bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598)

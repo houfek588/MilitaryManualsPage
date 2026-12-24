@@ -1,0 +1,53 @@
+id: 052r
+list: '52'
+strana: recto
+sken: 136
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    la Real cedula se manda: la qual en suma contiene esto.
+  cs: |-
+    královským listem přikazuje. Ten ve zkratce obsahuje toto:
+- typ: odstavec
+  de: |-
+    Que entendida la confusion, y poca verdad, y el engaño grande que ay, ansi en lo de la hazienda, como en la gente de guerra por los officiales della, como por los pagadores, y desseando se entierren y quiten tantos abusos ruynes, y costumbres de que su Magestad es notablemente desseruido: Es su Real voluntad acrecentarles el sueldo, en la forma que se ha apuntado, con las penas y castigos que aqui se señalan.
+  cs: |-
+    Jeho Veličenstvo se dozvědělo o zmatku, nedostatku pravdy a velkém podvodu, které ve financích i u válečného lidu působí jeho důstojníci i pokladníci {pagadores}, a přeje si, aby se pohřbilo a odstranilo tolik ničemných zlořádů a zvyků, jež mu značně škodí. Je proto jeho královskou vůlí zvýšit jim žold {sueldo} způsobem, který už byl uveden,[^1] s pokutami a tresty, které se tu stanoví:
+- typ: odstavec
+  de: |-
+    1 Que ningun capitan sea osado en su compañia por el ni por otro consentir se passe ninguna plaça, o hazer fe della, sino de justos los que son soldados y siruen, so pena de la vida.
+  cs: |-
+    1. Žádný kapitán {capitan} se neopováží ve své setnině {compañia} sám ani skrze jiného dopustit, aby prošlo nějaké místo {plaça},[^2] ani je dosvědčit, leda po právu za ty, kdo jsou vojáky {soldados} a slouží, pod trestem smrti.
+- typ: odstavec
+  de: |-
+    2 Que ningun capitan tenga criado en nombre de soldado, so pena de la vida.
+  cs: |-
+    2. Žádný kapitán nesmí mít sluhu vedeného jako vojáka, pod trestem smrti.
+- typ: odstavec
+  de: |-
+    3 Que ningun capitan passe atambor, ni pifaro, ni ninguno de la primera plana que le de prouecho, so pena de la vida.
+  cs: |-
+    3. Žádný kapitán nesmí nechat projít bubeníka {atambor}, pištce {pifaro} ani nikoho z prvního listu {primera plana},[^3] z něhož by měl prospěch, pod trestem smrti.
+- typ: odstavec
+  de: |-
+    4 Que ningun capitan en fe, o relacion que hiziere diga mas ni menos de los soldados y gente que tiene, so pena de la vida.
+  cs: |-
+    4. Žádný kapitán nesmí v osvědčení nebo hlášení, které podá, uvést víc ani méně vojáků a lidí, než má, pod trestem smrti.
+- typ: odstavec
+  de: |-
+    5 Que ningun capitan trastrueque paga, ni quite sueldo, tanto echarselo el en la bolsa, como
+  cs: |-
+    5. Žádný kapitán nesmí zaměňovat výplaty ani brát žold, ať už aby si ho strčil do vlastního měšce, nebo ho
+poznamky:
+- n: 1
+  text: |-
+    O zvýšení žoldu kapitánům a vojákům mluví autor v předchozích kapitolách.
+- n: 2
+  text: |-
+    *Passar plaça* – uvést při přehlídce muže, který ve skutečnosti neslouží, a brát na jeho „místo“ (*plaça*) žold.
+- n: 3
+  text: |-
+    Isaba k němu počítá sedm míst ([[045r|45 r]]); podle [[030v|30 v]] to jsou dva bubeníci, pištec, furýr, kaplan, barbíř a nosič praporu.

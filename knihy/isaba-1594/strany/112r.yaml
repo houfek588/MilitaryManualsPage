@@ -1,0 +1,34 @@
+id: 112r
+list: '112'
+strana: recto
+sken: 260
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Hercules, que en estas teniendo su guarnicion como tienen, no aura desorden gouernando los gouernadores su gente como de ellos se espera.
+  cs: |-
+    Ercole.[^1] Mají-li tyto pevnosti svou posádku {guarnicion}, jako ji mají, nebude v nich nepořádek, budou-li guvernéři svůj lid řídit tak, jak se od nich očekává.
+- typ: odstavec
+  de: |-
+    He querido dar auiso a vuestra Magestad desto porque no es possible, que vna vez o otra sobre estos puntillos de entrar y salir la armada de vuestra Real Magestad, no aya rompimiento, y para escusar esto, y que libremente vuestra Magestad pueda correr toda la posta, sin entrebalo alguno, trato desta materia de mas siendo la fuerça de Leorna importante assi mesmo en la dicha isla se hazen todas las balas de la artilleria, que es materia de grandissima importancia, porque tomando vna trabesia al armada, y estando estos que tienen a su cargo la dicha fuerça, si a caso se quisiessen poner en estas cerimonias como cada dia acaece, y yo he visto passando por alli con galeras, con facilidad podrian perecer que salido de Napoles, o de islas de Capria, o Ponce van a esperarse a Gaeta, y de alli si vienen a la parte de Poniente, se alargan de tierra por amor de la playa Romana, y hallando trabesia, no tienen otro reparo Leorna, o Elua, hasta llegar a Orbitelo, o Puerto Hercules, y por el consiguiente si vienen de Poniente para yr a
+  cs: |-
+    Chtěl jsem o tom Vaše Veličenstvo zpravit, protože není možné, aby kvůli těmto malicherným sporům o cti při vplouvání a vyplouvání loďstva Vašeho královského Veličenstva jednou nedošlo k roztržce. Pojednávám o této věci proto, aby se tomu předešlo a aby Vaše Veličenstvo mohlo svobodně a bez jakéhokoli přerušení projet celou trasu od zastávky k zastávce. A nejen že je důležitá pevnost Livorno, ale na řečeném ostrově se také vyrábějí všechny koule pro dělostřelectvo {artilleria},[^2] a to je věc nesmírně důležitá. Zastihne-li totiž loďstvo příčný vítr[^3] a ti, kdo mají řečenou pevnost na starosti, by si snad chtěli zakládat na těchto obřadnostech, jak se denně stává a jak jsem sám viděl, když jsem tudy plul s galérami, mohlo by snadno zahynout. Když totiž lodě vyplují z Neapole nebo od ostrovů Capri či Ponza, čekají na sebe v Gaetě. Plují-li odtud na západ, drží se kvůli Římskému pobřeží[^4] daleko od země, a zastihne-li je příčný vítr, nemají jiné útočiště [než] Livorno nebo Elbu, dokud nedoplují do Orbetella nebo Porta Ercole.[^5] A stejně tak plují-li ze západu na
+poznamky:
+- n: 1
+  text: |-
+    Orbetello a Porto Ercole patřily k pevnostem na toskánském pobřeží (*Stato dei Presidi*), které si Filip II. ponechal, když roku 1557 udělil Sienu Cosimovi I.; spravoval je neapolský místokrál. V Piombinu byla španělská posádka.
+- n: 2
+  text: |-
+    Elba je proslulá ložisky železné rudy; „řečený ostrov“ je tedy Elba, nikoli Livorno, které leží na pevnině.
+- n: 3
+  text: |-
+    *Trabesia* (*travesía*) – vítr vanoucí kolmo k pobřeží, který tlačí loď na břeh.
+- n: 4
+  text: |-
+    *Playa Romana* – nízké pobřeží Lazia mezi Terracinou a ústím Tibery, bez dobrých přístavů.
+- n: 5
+  text: |-
+    V tisku spojka chybí (*no tienen otro reparo Leorna, o Elua*). Orbetello a Porto Ercole leží na cestě z Gaety blíž než Elba a Livorno, pořadí přístavů je tedy v předloze nejasné.

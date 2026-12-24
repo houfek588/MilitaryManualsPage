@@ -1,0 +1,29 @@
+id: 029v
+list: '29'
+strana: verso
+sken: 91
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  pokracovani: true
+  de: |-
+    vsança de los capitanes del Turco y Sofi, y lo que son, y la esperança que tienen los Capitanes de nuestro tiempo que siruen al Rey nuestro señor en estos Estados y Reynos, y armadas, y se vera quan diferentemente caminan y lo mal que hazen su officio por las razones y causas que se an introduzido, siendo tan anexas de lo bueno y virtuoso: las quales las tienen proprias y naturales.
+  cs: |-
+    zvyklosti kapitánů Turka a Sofího a jací jsou, a naději, kterou mají kapitáni naší doby, kteří slouží králi, našemu pánu, v těchto državách a královstvích a v loďstvech; a ukáže se, jak rozdílnou cestou kráčejí a jak špatně konají svůj úřad z důvodů a příčin, které se zavedly a jsou tak cizí[^1] všemu dobrému a ctnostnému, a oni je mají za vlastní a přirozené
+- typ: odstavec
+  de: |-
+    NO ay ningun capitan de los de agora, que haziendo bien o mal su quenta, no diga que ha de llegar su paga de cada mes a cien escudos y algunos a mas. El Alferez a cinquenta, o sesenta. El Sargento a veynte y cinco, o treynta: pues como puede ser esto no dandosele de sueldo a vn Capitan mas de quarenta escudos: al Alferez quinze: y al Sargento ocho. Va el negocio desta manera, que cada official tiene seys, quatro, tres moços que le siruen, y el dia de la muestra passan por soldados, aprouechanse de aquellas plaças y pagas. Y en vna compañia ay otros quinze, y en muchas veynte que se passan a cabos y soldados, que a cada vno destos se les quita vn escudo: lo qual (consentir estos, ni los demas criados de los officiales en la lista para dar aquel prouecho, y que tengan nombre
+  cs: |-
+    Mezi dnešními kapitány {capitan} není ani jeden, který by, ať počítá dobře nebo špatně, neříkal, že jeho měsíční výplata musí vynést sto escudos[^2] a některým i víc. Praporečníkovi {Alferez} padesát nebo šedesát, šikovateli {Sargento} dvacet pět nebo třicet. Jak je to možné, když se kapitánovi nedává větší žold {sueldo} než čtyřicet escudos, praporečníkovi patnáct a šikovateli osm? Chodí to tak, že každý důstojník má šest, čtyři nebo tři pacholky, kteří mu slouží a v den přehlídky {muestra} projdou jako vojáci {soldados}, a on má z těch míst {plaças} a výplat užitek. A v setnině {compañia} je dalších patnáct a v mnohých dvacet [pacholků], kteří se nechají projít desátníkům a vojákům, a každému z nich se [za to] strhne jedno escudo.[^3] A to (trpět v seznamu tyto lidi i ostatní sluhy důstojníků, aby z nich plynul onen užitek, a aby nesli jméno
+poznamky:
+- n: 1
+  text: |-
+    V tisku *anexas* („připojené, spjaté“), patrně sazečská chyba; tatáž věta na [[029r|29 r]] má *agenas* („cizí“) a jen to dává smysl.
+- n: 2
+  text: |-
+    *Escudo* – zlatá mince a účetní jednotka, v níž se počítal měsíční žold.
+- n: 3
+  text: |-
+    Jde o pacholky desátníků a vojáků, zapsané jako vojáci. Že se escudo strhává jim, a ne jejich pánům, potvrzuje [[030v|30 v]]: *lo que quitan a los moços* („co strhnou pacholkům“).

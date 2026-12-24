@@ -1,0 +1,162 @@
+id: errata
+list: errata
+strana: verso
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: ERRATAS.
+  cs: Chyby tisku
+- typ: odstavec
+  de: Pagina. Linea. Por Diga.
+  cs: Strana, řádek, místo, čti.[^1]
+- typ: seznam
+  de:
+  - |-
+    Hoja. 1. pag. 2. lin 2. proptecion, diga, proteccion, lin. 6. y Dea, dig. Idea.
+  - |-
+    fol. 2. pag. 1. lin 21. acarbar, dig. acabar. lin. 15. dereno, cumplidos, dig. dera no cumplidos.
+  - fol. 2. pa. 2. li. 4. nados dig. nado.
+  - fol. 1. pa. 1. li. 17. proptetor, dig. protector.
+  - fol. 4. pa. 2. li. 9. Vropa, dig. Europa.
+  - fol. 5. pa. 1. lin. 3. tenga, dig. tenian.
+  - fol. 6. pa. 2. li. 3. Califa Egito, dig. Califa de Egito.
+  - |-
+    fo. 8. pa. 2. lin 4. Nurbega, d. Nuruega. lin, 21. Christianos, dig. Christianas. antep. Assi, diga Asia.
+  - fol. 1. pag. lin. 11. espirituales, di. Españolas,
+  - fol. 12. pa. 1. li. 5. lo, di. los
+  - fol. 1. p. 2. lin. 12. destincto. dig. instincto.
+  - fol. 3. pa. 2. lin. 9. veniendo. dig. viniendo,
+  - |-
+    fol. 4. pag. 13. que el que, dig. que el que, lin. 14. milicia. Pienese, dig. milicia tiniese.
+  - fol. 5. pag. 1. vlti. Historias las, dig. Historias que las,
+  - 'fol. 5. pa. 4. soldados: y. di. soldados, que.'
+  - |-
+    fol. 6. pag. 1. lin. 20. cauallos diestros, en. di. cauallos, diestros en.
+  - fo. 6. pag. 2. lin. 20. Heracho, dig. Heraclio
+  - fol. 8. pa. 1. lin. 11. de. dig. del. lin. 14. afrentes. dig afrentas,
+  - |-
+    fol. 8. pa. 2. lin. 14. saluo por, dig saluo mejor, lin. 16. España, dig. Española,
+  - fol. 9. pag. 1. lin. 23. Rabena, dig Rauena.
+  - fol. 9. pag. 1. vlti. en presas, dig empresas.
+  - |-
+    fol. 9. pag. 2. lin. 12. Abrano, dig. Aluiano. lin. 24. numero, dig. maestro.
+  - fol. 10. pag. 1. lin. 7. descercola, dig. de Serezola.
+  - |-
+    fol. 11. pag. 1. lin. 11. a Zan baxa, dig. Azam Baxá. lin. 17. estime, diga estima.
+  - |-
+    fol. 21. pag. 1. lin 4. dig diligencias, no fue possible traerlos al verdadero conocimiento: y ansi.
+  - |-
+    fol. 12. pag. 1. lin. 14. tornò. dig. tornaron. lin. 16. este. dig â este.
+  - fol. 12. pag. 2. lin. 6. tenida. dig. temida
+  - |-
+    fol. 13. pag. 2. lin. 3, en teniendo. dig. teniendo lin. 4. memoria a que, di. memoria que.
+  - |-
+    fol. 14. pa. 2. lin. 2. à Brain dig. Abrain lin. 10. procu- dig lo procu-
+  - fol. 15. pag. 1. lin. 18. acta dig. apta
+  - fol. 15. pag. 2. lin. 4. puede, dig. pueda.
+  - fol. 1. pag. 1. li. 21. lin, 22. de tener, dig. en tener,
+  - fol. 17. pag. 2. lin. 8. esperança, dig.
+  - |-
+    fol. 18. pag. 1. lin. 14. cerrarles, dig. Serralles, li, 22. corto de piscueço, dig. cortos de pescueço.
+  - fol. 19. pag. 2. lin. 3. acta dig. apta. fo.
+  - |-
+    fol. 141. pa. 1. lin. 14. meto, dig. metiò lin. 18. en cauallero, dig. cauallero. pen. casto, dig. gasto.
+  - fol. 142. pag 1. li. 4. poco de, dig. poco que de.
+  - |-
+    fol. 142. pag. 2. lin 9. tiene obligacion, es. dig. tiene, obligacion es.
+  - |-
+    151. pag. 2. lin. 1. auenturarse, dig. ya que, linea. 13. le dara, diga. darle.
+  cs:
+  - |-
+    List 1, strana 2, řádek 2: místo „proptecion“ čti „proteccion“ [ochrana]; řádek 6: místo „y Dea“ [a bohyně] čti „Idea“.
+  - |-
+    List 2, strana 1, řádek 21: místo „acarbar“ čti „acabar“ [dokončit]; řádek 15: místo „dereno, cumplidos“ čti „dera no cumplidos“ [ještě nedovršených].[^2]
+  - 'List 2, strana 2, řádek 4: místo „nados“ čti „nado“ [konec slova inclinado, nakloněný].'
+  - |-
+    List 1, strana 1, řádek 17: místo „proptetor“ čti „protector“ [ochránce].
+  - 'List 4, strana 2, řádek 9: místo „Vropa“ čti „Europa“.'
+  - 'List 5, strana 1, řádek 3: místo „tenga“ čti „tenian“ [měli].'
+  - |-
+    List 6, strana 2, řádek 3: místo „Califa Egito“ čti „Califa de Egito“ [egyptský chalífa].
+  - |-
+    List 8, strana 2, řádek 4: místo „Nurbega“ čti „Nuruega“ [Norsko]; řádek 21: místo „Christianos“ čti „Christianas“ [křesťanské]; předposlední řádek: místo „Assi“ čti „Asia“.
+  - |-
+    List 1, strana [neuvedena], řádek 11: místo „espirituales“ [duchovní] čti „Españolas“ [španělské].
+  - 'List 12, strana 1, řádek 5: místo „lo“ čti „los“.'
+  - 'List 1, strana 2, řádek 12: místo „destincto“ čti „instincto“ [pud].'
+  - |-
+    List 3, strana 2, řádek 9: místo „veniendo“ čti „viniendo“ [přicházeje].
+  - |-
+    List 4, strana 13: místo „que el que“ čti „que el que“;[^3] řádek 14: místo „milicia. Pienese“ čti „milicia tiniese“.
+  - |-
+    List 5, strana 1, poslední řádek: místo „Historias las“ čti „Historias que las“ [historie, že].
+  - 'List 5, strana 4: místo „soldados: y“ [vojáci: a] čti „soldados, que“ [vojáci, že].'
+  - |-
+    List 6, strana 1, řádek 20: místo „cauallos diestros, en“ [cvičené koně, v] čti „cauallos, diestros en“ [koně, zběhlí v].
+  - |-
+    List 6, strana 2, řádek 20: místo „Heracho“ čti „Heraclio“ [Herakleios].
+  - |-
+    List 8, strana 1, řádek 11: místo „de“ čti „del“; řádek 14: místo „afrentes“ čti „afrentas“ [potupy].
+  - |-
+    List 8, strana 2, řádek 14: místo „saluo por“ čti „saluo mejor“ [s výhradou lepšího]; řádek 16: místo „España“ čti „Española“ [španělská].
+  - 'List 9, strana 1, řádek 23: místo „Rabena“ čti „Rauena“ [Ravenna].'
+  - |-
+    List 9, strana 1, poslední řádek: místo „en presas“ čti „empresas“ [podniky].
+  - |-
+    List 9, strana 2, řádek 12: místo „Abrano“ čti „Aluiano“ [Alviano]; řádek 24: místo „numero“ [počet] čti „maestro“ [mistr].
+  - |-
+    List 10, strana 1, řádek 7: místo „descercola“ čti „de Serezola“ [u Ceresole].
+  - |-
+    List 11, strana 1, řádek 11: místo „a Zan baxa“ čti „Azam Baxá“ [Azam paša]; řádek 17: místo „estime“ čti „estima“ [váží si].
+  - |-
+    List 21, strana 1, řádek 4: čti „diligencias, no fue possible traerlos al verdadero conocimiento: y ansi“ [(přes velké) úsilí nebylo možné přivést je k pravému poznání, a tak].[^4]
+  - |-
+    List 12, strana 1, řádek 14: místo „tornò“ [obrátil se] čti „tornaron“ [obrátily se]; řádek 16: místo „este“ čti „â este“.
+  - |-
+    List 12, strana 2, řádek 6: místo „tenida“ [držená] čti „temida“ [obávaná].
+  - |-
+    List 13, strana 2, řádek 3: místo „en teniendo“ čti „teniendo“; řádek 4: místo „memoria a que“ čti „memoria que“.
+  - |-
+    List 14, strana 2, řádek 2: místo „à Brain“ čti „Abrain“ [Ibrahim]; řádek 10: místo „procu-“ čti „lo procu-“ [začátek slov lo procuraron, usilovali o to].
+  - 'List 15, strana 1, řádek 18: místo „acta“ čti „apta“ [způsobilá].'
+  - |-
+    List 15, strana 2, řádek 4: místo „puede“ [může] čti „pueda“ [aby mohl].
+  - 'List 1, strana 1, řádek 21, řádek 22: místo „de tener“ čti „en tener“.[^5]'
+  - 'List 17, strana 2, řádek 8: místo „esperança“ čti [oprava chybí].[^6]'
+  - |-
+    List 18, strana 1, řádek 14: místo „cerrarles“ [zavřít jim] čti „Serralles“ [serály]; řádek 22: místo „corto de piscueço“ čti „cortos de pescueço“ [krátkého krku].
+  - 'List 19, strana 2, řádek 3: místo „acta“ čti „apta“ [způsobilá].'
+  - |-
+    List 141, strana 1, řádek 14: místo „meto“ čti „metiò“ [konec slova prometiò, slíbil]; řádek 18: místo „en cauallero“ čti „cauallero“ [rytíř]; předposlední řádek: místo „casto“ [cudný] čti „gasto“ [výdaj].
+  - 'List 142, strana 1, řádek 4: místo „poco de“ čti „poco que de“ [málo, co z].'
+  - |-
+    List 142, strana 2, řádek 9: místo „tiene obligacion, es“ čti „tiene, obligacion es“.
+  - |-
+    [List] 151, strana 2, řádek 1: místo „auenturarse“ [odvážit se] čti „ya que“ [když už]; řádek 13: místo „le dara“ [dá mu] čti „darle“ [dát mu].
+- typ: odstavec
+  de: Iuan Vazquez del Marmol.
+  cs: Juan Vázquez del Mármol.[^7]
+poznamky:
+- n: 1
+  text: |-
+    V tisku je soupis souvislý odstavec; tady je kvůli přehlednosti rozdělen podle listů. Míchají se v něm dvě řady: nečíslované listy předsádky a číslované listy 1–151. Strana 1 je líc, strana 2 rub. Čísla listů a řádků bývají chybná. Česká znění v hranatých závorkách doplnil překlad.
+- n: 2
+  text: |-
+    Oprava se týká slov *debaxo vanderano, cumplidos* v [[dopis-1|dopise králi]]: správně *debaxo vandera no cumplidos veinte años*, „pod prapor, když mu ještě nebylo plných dvacet let“.
+- n: 3
+  text: |-
+    Chybné i opravené znění je v tisku stejné a „strana 13“ neexistuje; patrně je míněn řádek 13 na rubu listu 4 ([[004v|4 v]]). Tam v našem exempláři stojí *milicia. Tienese*, nikoli *Pienese*.
+- n: 4
+  text: |-
+    Číslo listu je chybné, oprava patří na list [[012r|12 r]].
+- n: 5
+  text: |-
+    Číslo listu je chybné, oprava patří na list [[017r|17 r]].
+- n: 6
+  text: Za slovem *dig.* (čti) oprava vypadla a hned následuje další položka.
+- n: 7
+  text: |-
+    Juan Vázquez del Mármol – královský korektor knih, který úředně srovnával výtisk se schváleným rukopisem a podepisoval soupis chyb.

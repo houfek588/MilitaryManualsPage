@@ -1,0 +1,50 @@
+id: 034r
+list: '34'
+strana: recto
+sken: 100
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    tienen en yr a la Corte, donde assisten los generales, lleuando informaciones, cartas y recaudos para los de los Consejos, y Secretarios, en que sean parte para que se les de lo que no han seruido ni merecen, las quales cosas son estas.
+  cs: |-
+    projevují, když chodí ke dvoru, kde generálové {generales} sídlí, a nosí členům rad a tajemníkům osvědčení, dopisy a doklady, aby jim dopomohli k tomu, co si nevysloužili a nezasluhují.[^1] Jsou to tyto věci:
+- typ: odstavec
+  de: |-
+    1 No se ha de auentajar vn soldado, porque de vn arcabuzazo que tiro mato vn enemigo, aunque lo vea todo el mundo.
+  cs: |-
+    1. Voják {soldado} nemá dostat příplatek za to, že jednou vystřelil z arkebuzy a zabil nepřítele, i kdyby to viděl celý svět.
+- typ: odstavec
+  de: |-
+    2 Por assistir, trabaxar, escaramuçar, y estar en la trinchera el tiempo que le toca, o salir al arma estando en campaña, basta su sueldo ordinario.
+  cs: |-
+    2. Za to, že je přítomen, pracuje, účastní se šarvátek, stráví v šanci {trinchera} čas, který na něj připadá, nebo v poli vyrazí na poplach {arma}, stačí jeho obyčejný žold {sueldo}.
+- typ: odstavec
+  de: |-
+    3 Por guardias extraordinarias, escoltas, centinelas perdidas, o otros seruicios que en tal ocasion se offrecen su sueldo ordinario.
+  cs: |-
+    3. Za mimořádné stráže {guardias}, doprovody, ztracené hlídky {centinelas perdidas} nebo jiné služby, které se při takové příležitosti naskytnou, [stačí] jeho obyčejný žold.
+- typ: odstavec
+  de: |-
+    4 Porque vn soldado sin orden arremeta a vna bateria, reconozca y mire el sitio puestos, y fortificacion del enemigo, y dè clara informacion no merece premio, antes castigo.
+  cs: |-
+    4. Když voják bez rozkazu vyrazí ztečí na průlom {bateria},[^2] prozkoumá a prohlédne nepřátelovo postavení, stanoviště a opevnění a podá o nich jasnou zprávu, nezaslouží odměnu, ale spíše trest.
+- typ: odstavec
+  de: |-
+    5 Porque vn soldado salga vnido en escaramuça en campaña o bateria peleando como los otros, su sueldo ordinario.
+  cs: |-
+    5. Když voják vyrazí společně s ostatními do šarvátky {escaramuça} v poli nebo na průlom a bojuje jako jiní, [náleží mu] obyčejný žold.
+- typ: odstavec
+  de: |-
+    6 Estando vn campo a vista de otro, y vn soldado saliere fuera de la guardia sin licencia,
+  cs: |-
+    6. Když leží jedno vojsko na dohled druhému a voják vyjde bez dovolení před stráž {guardia}
+poznamky:
+- n: 1
+  text: |-
+    Sporné místo. *La Corte* znamená jinde v knize dvůr královský ([[064r|64 r]]) a [[081v|81 v]] jej od generálů výslovně odlišuje. Zde jsou buď míněny dvory, u nichž sídlili místokrálové a generální kapitáni, například v Neapoli, nebo v tisku před *donde* vypadlo „nebo“ („ke dvoru [nebo tam], kde generálové sídlí“).
+- n: 2
+  text: |-
+    *Bateria* – postavení děl i jejich ostřelování; zde průlom, který děla ve zdi prorazila a na nějž se útočí ztečí.

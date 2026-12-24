@@ -1,0 +1,38 @@
+id: 063v
+list: '63'
+strana: verso
+sken: 159
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    dessean echar de casa, o anteponerlo como se ha dicho.
+  cs: |-
+    si přejí dostat z domu nebo povýšit, jak bylo řečeno.
+- typ: odstavec
+  de: |-
+    Este soldado visto se capitan, conoce el poco merecer de su persona, atribuye aquella merced de la compañia al alferez que le han dado: y desta manera le da tanta mano, que el tiempo que le dura el leuantar la compañia, destruye la tierra con cohechos, contribuciones, y robos, y al tiempo que se viene a dar algun dinero, no solamente roba gran cantidad de plaças: pero quita al soldado como visoño la mitad de lo que le dan.
+  cs: |-
+    Když se tento voják {soldado} vidí kapitánem {capitan}, uvědomuje si, jak málo si to zaslouží, a milost, že dostal setninu {compañia}, přičítá praporečníkovi {alferez}, kterého mu dali. A tak mu dává takovou volnost, že po celou dobu, kdy se setnina verbuje, ničí praporečník kraj úplatky, kontribucemi a loupežemi. A když dojde na to, že se mají rozdávat nějaké peníze, nejen že ukradne velký počet míst {plaças},[^1] ale ještě vojákovi, protože je nováček {visoño}, vezme polovinu toho, co mu dávají.
+- typ: odstavec
+  de: |-
+    Demandado al capitan que porque consiente aquello? Responde mañana me reformaran, y quiero me hallar si puedo con algun golpe de dinero para yr a pretender a la Corte que se me haga alguna merced.
+  cs: |-
+    Zeptají-li se kapitána, proč to trpí, odpoví: „Zítra mě zbaví velení[^2] a já chci mít, bude-li to možné, pořádnou hromádku peněz, abych mohl jít ke dvoru a ucházet se o nějakou milost.“
+- typ: odstavec
+  de: |-
+    Y si al alferez se le dize algo, dize que por importunacion de aquella persona de Consejo, o Secretario tomo aquella vandera, y que esta harto ya de ser alferez, y que ya la quiere dexar, ê yr a la Corte antes que se muera, quien le ha de ayudar, que por via de la guerra no quiere nada, que ha de contentar a muchos, quiere pretender alguna renta sobre las alcaualas, o carnecerias de su tierra: y llega a tanto la
+  cs: |-
+    A řekne-li se něco praporečníkovi, odpoví, že onen prapor {vandera} přijal na naléhání té osoby z rady nebo tajemníka, že už má dost toho být praporečníkem a že už ho chce opustit a jít ke dvoru, dříve než zemře ten, kdo mu má pomoci. Cestou války prý nic nechce, protože by musel uspokojit mnoho lidí; chce se ucházet o nějaký důchod z alcabaly[^3] nebo z masných krámů ve svém kraji. A jeho nestoudnost dojde
+poznamky:
+- n: 1
+  text: |-
+    Praporečník si nechal žold za zapsané vojáky, kteří ve skutečnosti nesloužili.
+- n: 2
+  text: |-
+    V tisku *me reformaran*: setnina se rozpustí, mužstvo se převede do jiných a kapitán přijde o místo.
+- n: 3
+  text: |-
+    *Alcabala* – kastilská královská daň z prodeje; důchod zajištěný jejím výnosem byl obvyklou podobou královské odměny.

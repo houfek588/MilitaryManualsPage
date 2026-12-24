@@ -1,0 +1,35 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 2
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    CVERPO ENFERMO DE LA MILICIA ESPAÑOLA, con Discursos y auisos, para que pueda ser curado, vtiles y de prouecho.
+  cs: |-
+    Nemocné tělo španělského vojenství, s rozpravami a radami, jak je lze vyléčit, užitečnými a prospěšnými
+- typ: odstavec
+  de: |-
+    Compuesto por el Capitan Marcos de Isaba Castellano de Capua: Acabado por el Teniente Miguel guerrero de Casedà, à cuyo cargo estuuo el Castillo de la ciudad de Capua.
+  cs: |-
+    Složil kapitán {Capitan} Marcos de Isaba, kastelán {Castellano} v Capui,[^1] dokončil zástupce {Teniente} Miguel Guerrero de Cáseda, který měl na starosti hrad města Capuy.
+- typ: odstavec
+  de: |-
+    El qual dessea el seruicio de su Magestad, la quietud y reposo de sus subditos y vassallos, y el acrecentamiento y reputacion y buena diciplina desta valerosa nacion.
+  cs: |-
+    Ten touží po službě Jeho Veličenstvu, po klidu a míru jeho poddaných a vazalů a po vzrůstu, dobré pověsti a dobré kázni tohoto statečného národa.
+- typ: odstavec
+  de: CON PREVILEGIO.
+  cs: S privilegiem.
+- typ: odstavec
+  de: Impresso en Madrid, en casa de Guillermo Druy. En este Año de 1594.
+  cs: Vytištěno v Madridu, v domě Guillerma Druye,[^2] tohoto roku 1594.
+poznamky:
+- n: 1
+  text: |-
+    Hrad v Capui severně od Neapole patřil k pevnostem španělského Neapolského království. Guerrero byl Isabovým zástupcem a podle privilegia i jeho švagrem.
+- n: 2
+  text: Guillermo Druy (též Drouy, v tiráži *Drui*) – madridský tiskař.

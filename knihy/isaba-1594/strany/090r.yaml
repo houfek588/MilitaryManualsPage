@@ -1,0 +1,39 @@
+id: 090r
+list: '90'
+strana: recto
+sken: 212
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    clerigos, y frayles, y todos los que fueren de orden sacra han de ser respectados, y tenidos en el lugar para lo que fueron nombrados y escogidos.
+  cs: |-
+    kněží, mniši a všichni, kdo mají svěcení, mají být v úctě a v takové vážnosti, jaká náleží místu, k němuž byli jmenováni a vyvoleni.
+- typ: odstavec
+  de: |-
+    13 Entederan los soldados del Capitan que qualquiera violencia, fuerça, robo, y muerte que intentaren o hizieren, que el es el fiscal y juez para conocer el delito, sin dar tiempo a apelaciones ni modos por donde se alargue el castigo.
+  cs: |-
+    13. Vojáci {soldados} se od kapitána {Capitan} dozvědí, že při každém násilí, znásilnění, loupeži a zabití, o něž by se pokusili nebo jichž by se dopustili, je žalobcem i soudcem, který má zločin vyšetřit, on sám, a nedá čas na odvolání ani na způsoby, jimiž se trest oddaluje.
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Modos y terminos que el Capitan ha de tener con sus soldados.
+  cs: |-
+    Jak si má kapitán počínat a jak se chovat ke svým vojákům
+- typ: odstavec
+  de: |-
+    TEndra por costumbre el capitan, ya que su persona no entre de guardia algunas vezes por algun defecto, ver entrar su compañia, y llegara al cuerpo de guardia, y dira amorosamente si ha visto alguna fealdad algun soldado en venir mal armado, traer mal la pica, no guardar la ordenança, el Alferez, o Sargentos si eran la causa por priesa de caminar, y luego reconocera las armas si estan desenclauadas, si faltan caxas a los arcabuzes y mosquetes, como no entraron tantos con morriones, entender de donde procede este daño, dar remedio luego en ello, en que nadie estè, ni sirua sin las armas que le pagan. Vera luego las picas que vengan derechas, acompañadas con su color, los hierros amolados y limpios con sus puntas, loando alegremente al soldado que dello se preciare, y dando vna
+  cs: |-
+    Kapitán bude mít ve zvyku, že když někdy pro nějakou překážku sám nenastoupí na stráž {guardia}, podívá se na nástup své setniny {compañia}. Dojde k hlavní stráži {cuerpo de guardia} a laskavě řekne, zda si u některého vojáka všiml něčeho nepěkného: že přišel špatně vyzbrojen, že špatně nesl píku {pica} nebo nedodržel pořadí, anebo zda to způsobili praporečník {Alferez} či šikovatelé {Sargentos} spěšným pochodem. Hned nato prohlédne zbraně, zda nemají vypadlé hřeby,[^1] zda arkebuzám {arcabuzes} a mušketám {mosquetes} nechybějí pažby[^2] a proč jich tolik nenastoupilo v morionech {morriones}. Zjistí, odkud ta závada pochází, a hned zjedná nápravu, aby nikdo nestál ani nesloužil bez zbraní, za které mu platí. Potom se podívá na píky, zda jsou rovné, opatřené svou barvou,[^3] s hroty nabroušenými, čistými a špičatými. Vojáka, který si na tom zakládá, s radostí pochválí a tomu, kdo o ni nedbá, udělí
+poznamky:
+- n: 1
+  text: |-
+    *Desenclauadas*, doslova „zbavené hřebů“ – patrně uvolněné nýty a hřebíky na zbroji nebo na pažbách.
+- n: 2
+  text: |-
+    *Caxa* znamená buben, schránu i pažbu ručnice; u arkebuz a mušket jde o pažbu.
+- n: 3
+  text: |-
+    *Acompañadas con su color* – patrně míní natřená ratiště; výklad není jistý.

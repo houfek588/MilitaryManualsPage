@@ -1,0 +1,33 @@
+id: 086r
+list: '86'
+strana: recto
+sken: 204
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    (aunque sean a su costa de hazienda) las remedie y disimule, con vna reprehension al soldado, acordandole lo que le dixo en el primero parlamento, y poniendole la honra delante, y esto ha de ser muy encarecido, y si no se enmendare, y tornare a tropeçar, no se passe sin castigo.
+  cs: |-
+    (i kdyby ho to mělo stát vlastní peníze) napraví a přejde. Vojáka {soldado} ať pokárá, připomene mu, co mu řekl v první řeči, a postaví mu před oči čest. A má to říci velmi důrazně. A jestliže se voják nepolepší a klopýtne znovu, ať to neprojde bez trestu.
+- typ: odstavec
+  de: |-
+    Ha de tener conuersacion y platica familiar el capitan con quatro o seys soldados de su compañia mas que con los otros: y destos ha de estar informado ser soldados de su natural, y tambien hombres de buena vida ha se de aprouechar de la amistad destos, para que guien y alumbren a los demas, en que se precien honradamente, aconsejandolos con mucho amor y gracia porque lo hagan. No se ha de seruir dellos como se haze y es costumbre de capitanes oy dia de chismas, y recaudos. y mentiras, por estar en su gracia, diziendole mil embustes, y vellaquerias por que estè mal con todos, y estè bien con ellos.
+  cs: |-
+    Kapitán {capitan} se má se čtyřmi nebo šesti vojáky své setniny {compañia} stýkat a rozmlouvat důvěrněji než s ostatními. A má mít o nich zjištěno, že jsou to vojáci od přirozenosti[^1] a také lidé řádného života. Jejich přátelství má využít k tomu, aby vedli ostatní a svítili jim příkladem, aby si zakládali na cti, a s velkou láskou a vlídností jim k tomu radili. Nemá jich užívat, jak to kapitáni dnes dělají a mají ve zvyku, ke klepům, donáškám a lžím, jimiž si získávají jeho přízeň, když mu napovídají tisíc výmyslů a ničemností, aby byl zadobře s nimi, a se všemi ostatními ve zlém.
+- typ: odstavec
+  de: |-
+    Por el camino que hiziere, hasta donde se vuiere de embarcar, ha se de acordar que es Christiano, y tal muestra han de oler y sentir del sus soldados. y en esto del camino gran cuenta con ellos, y con su casa: de manera que dê el menos trabajo a los huespedes que se pueda: y crea cierto que en este particular el capitan no tiene ninguna escusa, que en su mano està que sus soldados no cohechen, ni rescaten, ni traten mal los vezinos, y ser parte en que lo que se les diere, sea con amor y voluntad por los de las tierras,
+  cs: |-
+    Na cestě, kterou půjde až tam, kde se má nalodit, má pamatovat, že je křesťan, a jeho vojáci to z něho mají cítit a poznat. A na té cestě ať bedlivě dohlíží na ně i na vlastní domácnost, aby hospodářům[^2] působil co nejmenší útrapy. A ať jistě věří, že v této věci nemá kapitán žádnou omluvu. V jeho rukou je, aby jeho vojáci nevymáhali úplatky ani výkupné[^3] a nezacházeli s obyvateli zle, a má se přičinit, aby to, co se jim dá, dávali místní s láskou a dobrovolně,
+poznamky:
+- n: 1
+  text: |-
+    *De su natural* znamená „od přirozenosti“ i jinde v knize, srov. [[138v|138 v]] (*de su natural, son guerreros*). Méně pravděpodobný je výklad „z jeho rodného kraje“, třebaže *su natural* má tento význam na [[084r|84 r]].
+- n: 2
+  text: |-
+    *Huespedes* – obyvatelé, v jejichž domech byli vojáci cestou povinně ubytováni.
+- n: 3
+  text: |-
+    *Cohechar*, *rescatar* – brát od obcí a hospodářů peníze za to, že je vojáci ušetří; srov. [[057r|57 r]].

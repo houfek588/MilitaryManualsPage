@@ -1,0 +1,41 @@
+id: 032r
+list: '32'
+strana: recto
+sken: 96
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    general haziendo su quenta por lo que estos informan, como ministros de la hazienda da algun credito, aunque tambien conoce su mal viuir, y la poca verdad y grande engaño de que vsan, y no satisfecho dellos, corre su memoria y diminuye alguna cantidad menos de lo que le an dicho los Contadores: pero va muy engañado, porque cierto si en esto no ay enmienda quien tuuiere a cargo esta gente, cada y quando que pensare hazer vn effecto si tomare las listas y viere en aquel pagamento tres mil soldados, haga quenta y caudal de mil y quinientos, porque todo lo demas, es burla y trampa, como habla este capitulo atras en el proceder de muestras y pagas, ansi por los capitanes como por los pagadores.
+  cs: |-
+    generál {general} si dělá svůj počet podle toho, co mu tito lidé hlásí, a protože jsou správci financí, trochu jim věří, ačkoli zná i jejich špatný život, jak málo pravdy a jak velikého podvodu užívají. A není s nimi spokojen, projde to v paměti a z toho, co mu účetní {Contadores} řekli, něco ubere. Velmi se však mýlí. Nedojde-li v tom totiž k nápravě, ať ten, komu budou tito lidé svěřeni, kdykoli pomyslí na nějakou akci, vezme do ruky seznamy a uvidí v oné výplatě tři tisíce vojáků {soldados}, počítá věru jen s patnácti sty a na víc nespoléhá. Všechno ostatní je šprým a šalba, jak tato kapitola výše praví o tom, co se při přehlídkách {muestras} a výplatách děje jak ze strany kapitánů {capitanes}, tak pokladníků {pagadores}.
+- typ: odstavec
+  de: |-
+    Para euitar esto, y que viuan todos como Christianos y buenos vassallos, ha de mandar vuestra Magestad crecer el sueldo a la gente de guerra desta manera.
+  cs: |-
+    Aby se tomu zabránilo a aby všichni žili jako křesťané a dobří poddaní, má Vaše Veličenstvo poručit zvýšit válečnému lidu žold {sueldo} takto:[^1]
+- typ: tabulka
+  de:
+  - ['Al Capitan ochenta escudos', '80.']
+  - ['Al Alferez quarenta.', '40.']
+  - ['Al Sargento veynte.', '20.']
+  - ['Al cabo de esquadra diez.', '10.']
+  - ['Al coselete seys.', '6.']
+  - ['Al arcabuzero quatro.', '4.']
+  - ['Al mosquetero siete.', '7.']
+  - ['Atambores y pifano lo que se les da.', '']
+  cs:
+  - ['Kapitánovi osmdesát escudos', '80']
+  - ['Praporečníkovi {Alferez} čtyřicet', '40']
+  - ['Šikovateli {Sargento} dvacet', '20']
+  - ['Desátníkovi {cabo de esquadra} deset', '10']
+  - ['Pikenýrovi v půlzbroji {coselete} šest', '6']
+  - ['Arkebuzírovi {arcabuzero} čtyři', '4']
+  - ['Mušketýrovi {mosquetero} sedm', '7']
+  - ['Bubeníkům {Atambores} a pištci, co se jim dává [dosud]', '']
+poznamky:
+- n: 1
+  text: |-
+    Částky jsou v escudech měsíčně. Podle [[029v|29 v]] bral kapitán dosud 40, praporečník 15 a šikovatel 8 escudos; Isaba tedy navrhuje kapitánův žold zdvojnásobit a u obou nižších důstojníků zvýšit dvaapůlkrát i víc. Že jde o měsíční částky, vyplývá ze srovnání s 29 v.

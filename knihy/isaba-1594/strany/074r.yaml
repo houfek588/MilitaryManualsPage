@@ -1,0 +1,38 @@
+id: 074r
+list: '74'
+strana: recto
+sken: 180
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    soldados ladrones, y no hombres que tienen sueldo y siruen a Principe grande.
+  cs: |-
+    zlodějští vojáci {soldados}, a ne muži, kteří berou žold {sueldo} a slouží velkému knížeti.
+- typ: odstavec
+  de: |-
+    Y ansi en la guerra de Rodas de Vngria, y Trasiluania, mal fuera de los fuertes, o esquadrones se tomaron Genizaros presos, como dezir en corredurias, o cosas desta manera que nuestra gente haze por la campaña de ordinario.
+  cs: |-
+    A tak ve válce o Rhodos, v Uhrách a v Sedmihradsku[^1] byli janičáři {Genizaros} stěží kdy zajati mimo pevnosti nebo šiky {esquadrones}, například při výpadech nebo podobných věcech, které náš lid v poli běžně podniká.
+- typ: odstavec
+  de: |-
+    6 Estan tan diestros en obedecer que en la furia de la batalla, no discrepan vn punto: pues tal muestra dieron en tiempo de Selin contra el Sofi, que con la mano auierta que el proprio Turco les hizo señal, entendieron lo que auian de hazer disparando vna furia de escopeteria grande, contra la caualleria Persiana, que los metieron en huyda y rota: Y en la retirada de Viena en tiempo de Soliman, bastô su buen entendimiento y obediencia a saluar toda la retaguardia, y persona del Turco que se vido en grandissimo trabaxo.
+  cs: |-
+    6. V poslouchání jsou tak zběhlí, že se ani v zuřivosti bitvy neodchýlí o vlas. Ukázali to v době Selimově proti Sofímu:[^2] když jim sám Turek dal znamení otevřenou rukou, pochopili, co mají dělat, a vypálili na perskou jízdu {caualleria} tak prudkou a mohutnou salvu z ručnic, že ji obrátili na útěk a rozprášili. A při ústupu od Vídně v době Sulejmanově[^3] stačil jejich dobrý rozum a poslušnost k záchraně celého zadního voje {retaguardia} i osoby Turka, který se ocitl v převeliké tísni.
+- typ: odstavec
+  de: |-
+    Tienen otra cosa buena los Genizaros que el duelo tan vsado y honrado entre nosotros, alli no tiene entrada, ni es conocido: y es de manera, que aunque esten todos veynte mil juntos, o separados por tercios, o compañias: dexemos como se ha dicho el respecto que tienen a todo genero de officio y soldado de mas paga: pero entre soldados comunes, si por alguna cosa
+  cs: |-
+    Janičáři mají ještě jednu dobrou věc: souboj, u nás tak obvyklý a ctěný, tam nemá přístup, ani ho neznají. Platí to, ať je všech dvacet tisíc pohromadě, nebo jsou rozděleni po terciích {tercios} či setninách {compañias}. Ponechme stranou úctu, kterou, jak bylo řečeno, mají ke každému úřadu a k vojákovi s větším žoldem; ale když se mezi obyčejnými vojáky kvůli nějaké věci
+poznamky:
+- n: 1
+  text: |-
+    Sulejman I. dobyl Rhodos roku 1522; do Uher a Sedmihradska táhla osmanská vojska v 16. století opakovaně. Tisk má *Rodas de Vngria* bez čárky, jde však o různá válčiště.
+- n: 2
+  text: |-
+    Sultán Selim I. porazil perského šáha Ismáíla I. roku 1514 u Čaldiranu; rozhodla palba janičářů a děl proti perské jízdě.
+- n: 3
+  text: |-
+    Sulejman I. oblehl Vídeň na podzim 1529 a v říjnu od ní bez úspěchu odtáhl.

@@ -1,0 +1,33 @@
+id: 123v
+list: '123'
+strana: verso
+sken: 283
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    porque si no va nsi se hazen cada dia mil agrauios sin justicia a los innocentes.
+  cs: |-
+    protože jinak se nevinným denně děje tisíc bezpráví a křivd.
+- typ: odstavec
+  de: |-
+    El Capitan de Campaña haga su oficio, corra y assegure los caminos, y no sirua de almotacen, ni componedor de las villas y en lugar de las vacas y carneros, leña, y feno, y ceuada, gallinas, y gansos, vino y saluaguardias que da por el Maesse de campo, trayga los fugetiuos ladrones robadores de caminos, y los que hazen ausencia de sus vanderas, y en esto se ocupe: Y ansi los soldados tendran temor en no salir sin licencia de sus aloxamientos, y las villas y lugares viuiran seguros, quietos y pacificos en sus lauores y trabajos de los campos, y venido el tiempo cogeran sus frutos, y proueeran el exercito, y estara todo abundante, y el Maesse de campo no tendra mano a essas poquedades en que mira y se emplea. Y el Sargento mayor hara su oficio sin passion, procurando lo que deue, siendo amigo de todos, y alumbrando al Maesse de campo de lo que no entendiere tener por algun enojo: y desta manera yra todo bien. Y para mas claridad, de que manera se ha de entretener el: es justo señarle el sueldo que a de tener el Maesse de campo, que necessidad ò codicia, no se aparte para que viua mal. Y ansi mismo las partes del Sargento mayor se tocaran con el sueldo que se le a de dar.
+  cs: |-
+    Barachel {Capitan de Campaña} ať koná svůj úřad, objíždí a zajišťuje cesty a nedělá tržního dozorce[^1] ani vyjednavače výkupného po městech. A místo krav a skopců, dříví, sena a ječmene, slepic a hus, vína a ochranných stráží {saluaguardias}, které dává jménem mistra ležení {Maesse de campo},[^2] ať přivádí uprchlíky, zloděje, lupiče z cest a ty, kdo se vzdalují od svých praporů {vanderas}, a tím ať se zabývá. Vojáci {soldados} se pak budou bát vycházet bez dovolení ze svých ležení {aloxamientos} a města i vsi budou žít bezpečně, klidně a pokojně při svých pracích a námahách na polích. Až přijde čas, sklidí své plodiny a zásobí vojsko {exercito}, všeho bude hojnost a mistr ležení nebude mít prsty v těch malichernostech, na které hledí a jimiž se zabývá. A nejvyšší šikovatel {Sargento mayor} bude konat svůj úřad bez předpojatosti a starat se o to, co má; bude přítelem všech a mistru ležení objasní, co by snad pro nějakou rozmrzelost nechápal.[^3] Tak půjde všechno dobře. A aby bylo jasnější, z čeho má mistr ležení žít, je spravedlivé určit žold {sueldo}, který má mít, aby ho nouze nebo chamtivost nesvedly k špatnému životu. Rovněž se pojedná o vlastnostech nejvyššího šikovatele a o žoldu, který se mu má dávat.
+- typ: odstavec
+  de: |-
+    El Maesse de campo venido a la guerra, no a de
+  cs: |-
+    Mistr ležení, který přijde do války, nemá
+poznamky:
+- n: 1
+  text: |-
+    *Almotacén* – městský úředník, který na trhu dohlížel na míry, váhy a ceny potravin.
+- n: 2
+  text: |-
+    V tisku je dohromady *queda por*; čteme *que da por el Maesse de campo*, protože podle [[121r|listu 121 r]] barachel „dává a staví“ do vsí ochranné stráže a vybírá za ně dávky pro mistra ležení. Možné je i *queda por* („zůstává mistru ležení“).
+- n: 3
+  text: |-
+    Vazba *de lo que no entendiere tener por algun enojo* je v předloze porušená; překlad podává pravděpodobný smysl.

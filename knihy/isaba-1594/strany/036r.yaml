@@ -1,0 +1,44 @@
+id: 036r
+list: '36'
+strana: recto
+sken: 104
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    hombres de buen entendimiento como a tal juyzio me remito.
+  cs: |-
+    lidí dobrého rozumu; takovému soudu se podrobuji.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Capitulo VII. Que declara el autor se reforme el sueldo y crezca el numero desta infanteria, atajando lo que los officiales de la hazienda hazen, y lo que los capitanes consienten y para que se destierre la gran copia de ventajas y entretenimientos de que se dan sin merecimiento, y preualezca verdad en la milicia y a menos costa de hazienda y prouecho del Rey nuestro señor.
+  cs: |-
+    Kapitola VII. O tom, že má být podle autorova výkladu napraven žold a vzrůst počet této pěchoty, že se má učinit přítrž tomu, co dělají finanční úředníci a co kapitáni trpí, aby se vypovědělo veliké množství příplatků a vydržovacích platů, které se dávají bez zásluhy, a aby ve vojenství převládla pravda, s menšími výdaji pokladny a k prospěchu krále, našeho pána
+- typ: odstavec
+  de: |-
+    PRIMERAMENTE se reformaran los treynta escudos ordinarios que ay en las compañias: Ansi mismo el tercio de arcabuzeros, y las ventajas de cabos que se acrecientan por el numero que toca a cada compañia.
+  cs: |-
+    Předně se zruší[^1] oněch třicet obyčejných escudos, které jsou v setninách {compañias},[^2] a rovněž třetina arkebuzírů {arcabuzeros} a příplatky {ventajas} desátníků, jichž přibývá podle počtu lidí, který na každou setninu připadá.
+- typ: odstavec
+  de: |-
+    Ansi mismo las plaças de la primera plana pues estos tienen sueldo por la forma que se ha dicho.
+  cs: |-
+    Rovněž místa {plaças} z prvního listu {primera plana},[^3] protože tito lidé mají žold {sueldo} tak, jak bylo řečeno.
+- typ: odstavec
+  de: |-
+    No ha de auer ventaja ni entretenimiento particular, sino la paga como se ha acrecentado,
+  cs: |-
+    Nemá být žádný zvláštní příplatek ani vydržovací plat {entretenimiento}, nýbrž jen výplata, jak byla zvýšena,
+poznamky:
+- n: 1
+  text: |-
+    *Reformar* znamenalo v dobové vojenské řeči také „zrušit, rozpustit“ (setninu, úřad, plat). Že Isaba míní zrušení, plyne z dalšího odstavce, podle něhož nemá být žádný zvláštní příplatek.
+- n: 2
+  text: |-
+    Patrně třicet escudos měsíčně, které každá setnina rozdělovala na příplatky svým vojákům. Také „třetinou arkebuzírů“ jsou míněny vyšší výplaty, ne muži sami; srov. [[030r|30 r]].
+- n: 3
+  text: |-
+    Tj. zvláštní platy bubeníků, pištce, furýra a dalších; viz [[030v|30 v]].

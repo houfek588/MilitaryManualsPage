@@ -1,0 +1,62 @@
+id: 095r
+list: '95'
+strana: recto
+sken: 222
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Las causas porque el soldado ha de ser auentajado, y aunque ordinarias se ponen aqui.
+  cs: |-
+    Příčiny, pro které má voják dostat příplatek; uvádějí se tu, třebaže jsou obvyklé[^1]
+- typ: odstavec
+  de: |-
+    1 EL soldado ha de ser auentajado quando con orden reconoce estando sobre tierra fuerte, la hondura o anchura de vn fosso.
+  cs: |-
+    1. Voják {soldado} má dostat příplatek, když při obléhání pevného města na rozkaz prozkoumá hloubku nebo šířku příkopu {fosso}.
+- typ: odstavec
+  de: |-
+    2 El soldado ha de ser auentajado quando con orden mata o toma vna centinela de los enemigos.
+  cs: |-
+    2. Voják má dostat příplatek, když na rozkaz zabije nebo zajme nepřátelskou hlídku {centinela}.
+- typ: odstavec
+  de: |-
+    3 El soldado ha de ser auentajado quando con licencia con vn impetu sube por vna muralla de los enemigos, y trae alguna vandera, o algun prisionero.
+  cs: |-
+    3. Voják má dostat příplatek, když s dovolením prudkým útokem vyleze na nepřátelskou hradbu {muralla} a přinese prapor {vandera} nebo přivede zajatce.
+- typ: odstavec
+  de: |-
+    4 El soldado se ha de auentajar si en el asalto fue el primero de la escala.
+  cs: |-
+    4. Vojákovi se má přiznat příplatek, byl-li při zteči první na žebříku.
+- typ: odstavec
+  de: |-
+    5 El soldado se ha de auentajar si fue el primero que entro dentro de la tierra que defendian los enemigos.
+  cs: |-
+    5. Vojákovi se má přiznat příplatek, vnikl-li první do města, které nepřátelé hájili.
+- typ: odstavec
+  de: |-
+    6 El soldado ha de ser auentajado si despues de entrados en la tierra guardo alguna puente, o boca de calle, o puerta por donde los enemigos pudieran hazer daños a los amigos.
+  cs: |-
+    6. Voják má dostat příplatek, jestliže po vniknutí do města střežil most, ústí ulice nebo bránu, kudy by nepřátelé mohli škodit vlastním lidem.
+- typ: odstavec
+  de: |-
+    7 El soldado ha de ser auentajado si saluo algun templo que no fuesse desualixado, o profanado.
+  cs: |-
+    7. Voják má dostat příplatek, jestliže zachránil nějaký chrám, aby nebyl vyloupen nebo znesvěcen.
+- typ: odstavec
+  de: |-
+    8 El soldado ha de ser auentajado si en este asalto de tierra guardo algunas donzellas, o religiosas que no fuessen forçadas, o hecha alguna violencia.
+  cs: |-
+    8. Voják má dostat příplatek, jestliže při takové zteči města ochránil panny nebo řeholnice, aby nebyly znásilněny nebo aby se jim nestalo jiné násilí.
+- typ: odstavec
+  de: |-
+    9 El soldado ha de ser auentajado si con licencia de sus mayores salio en desafio con vn enemigo, y lo vencio, o mato, o truxo preso.
+  cs: |-
+    9. Voják má dostat příplatek, jestliže s dovolením svých představených vyšel na souboj {desafio} s nepřítelem a přemohl ho, zabil nebo přivedl jako zajatce.
+poznamky:
+- n: 1
+  text: |-
+    Seznam je protějškem dvanácti bodů na listech [[034r|34 r]]–[[035r|35 r]]: tam Isaba za podobné činy vykonané bez rozkazu nebo dovolení příplatek odpírá a žádá trest, zde je odměňuje, stanou-li se na rozkaz nebo s dovolením.

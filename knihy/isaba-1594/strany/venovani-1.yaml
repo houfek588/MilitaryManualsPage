@@ -1,0 +1,29 @@
+id: venovani-1
+list: věnování 1
+strana: recto
+sken: 10
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: CARTA DEDICATORIA.
+  cs: Věnování
+- typ: obrazek
+  soubor: drevorez-010.jpg
+  popis: |-
+    Velká figurální iniciála D ze slova DON. V oblouku písmene zdobeného klenoty sedí v paprsčité záři Panna Maria se svatozáří a šátkem na hlavě a drží na klíně nahé Ježíšátko. Rohy a okraje čtvercového rámu vyplňují listové úponky.
+- typ: odstavec
+  de: |-
+    A DON Pedro de Velasco, de el Real Consejo de guerra de su Majestad y Capitan de su guardia Española de a pie y a cauallo, y Comendador de Villahermosa, de la orden de Santiago.
+  cs: |-
+    Donu Pedrovi de Velasco, členu královské válečné rady {Consejo de guerra} Jeho Veličenstva, kapitánovi {Capitan} jeho španělské stráže {guardia} pěší i jízdní a komturovi ve Villahermose z řádu svatého Jakuba.[^1]
+- typ: odstavec
+  de: |-
+    AVNQVE EL Capitan Marcos de Ysaba (mientras viuio) tuuo gran credito, y su libro à sido estimado de personas (que le tienen grandissimo) no me atreuiera à ponerle en las manos de V. m. si con la aprouacion que del à hecho,
+  cs: |-
+    Ačkoli měl kapitán Marcos de Isaba za svého života velkou vážnost a jeho knihu měly v ceně osoby, které samy požívají vážnosti převeliké, neodvážil bych se ji vložit do rukou Vaší Milosti, kdyby mi schválením, které jí udělila,
+poznamky:
+- n: 1
+  text: |-
+    Řád svatého Jakuba (Santiago) – španělský rytířský řád. Komtur (*comendador*) měl důchody z některé řádové komendy; Villahermosa ležela v kraji Campo de Montiel v La Manche.

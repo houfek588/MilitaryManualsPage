@@ -1,0 +1,27 @@
+id: dopis-1
+list: dopis králi 1
+strana: recto
+sken: 12
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: Señor.
+  cs: Pane[^1]
+- typ: odstavec
+  de: |-
+    EL ANIMO y voluntad que desde mi niñez tuue desseandolo continuar auiendolo heredado de mis passados, que todos murieron en el Real seruicio de V. Magestad, y vltimamente el Capitan Marcos de Isaba, que los dos seruimos juntos a V. Magestad (hasta que murio en mis braços) y a esta causa y auiendo sido yo su oficial y hechura suya por lo que del aprendi, podia auenturarme como me auenture a sacar a luz y acarbar este cuerpo enfermo, que en mi poder quedo començado por el, a cabo de tanto discurso de soldado, que puedo dezir nacio en la guerra, pues puso su nombre debaxo vanderano, cumplidos veinte años, y murio de sesenta: de manera que son quarenta los que residio en ella, y tan continuos que lo puedo contar por vno de los perfetos professos que le han seruido y respetado, auiendo passado tantos trabajos heridas y miserias, con tanta constancia, como es notorio, assi en el tiempo de pobre soldado, como en los oficios y cargos que en ella tuuo que si no fuera por lo mucho que merecen el valor y partes del dicho Capitan
+  cs: |-
+    Od dětství jsem měl odvahu a vůli [sloužit] a toužil jsem v tom pokračovat, protože jsem to zdědil po svých předcích, kteří všichni zemřeli v královské službě Vašeho Veličenstva, naposledy kapitán {Capitan} Marcos de Isaba. Sloužili jsme Vašemu Veličenstvu oba spolu, dokud mi nezemřel v náručí. Z té příčiny, a protože jsem byl jeho důstojníkem a jeho výtvorem tím, co jsem se od něho naučil, mohl jsem se odvážit, jak jsem se i odvážil, vydat na světlo a dokončit[^2] toto nemocné tělo. Zůstalo v mých rukou, jím započaté, na konci tak dlouhé vojenské dráhy, že o něm mohu říci, že se narodil ve válce. Dal totiž zapsat své jméno pod prapor {vandera}, když mu ještě nebylo plných dvacet let,[^3] a zemřel v šedesáti, takže v ní pobyl čtyřicet let, a to tak nepřetržitě, že ho mohu počítat mezi dokonalé zasvěcence, kteří Vašemu Veličenstvu sloužili a ctili je.[^4] Prošel tolika útrapami, zraněními a bídou, a s takovou stálostí, jak je všeobecně známo, v době, kdy byl chudým vojákem {soldado}, i v úřadech a hodnostech, které ve válce zastával. A kdyby nebylo toho, jak mnoho zasluhují statečnost a přednosti řečeného kapitána
+poznamky:
+- n: 1
+  text: Oslovení krále Filipa II., jemuž je dopis určen.
+- n: 2
+  text: '[[errata|Errata]] opravují *acarbar* na *acabar* (dokončit).'
+- n: 3
+  text: |-
+    Tisk má *debaxo vanderano, cumplidos veinte años*. [[errata|Errata]] opravují na *debaxo vandera no cumplidos veinte años*, podle čehož Isaba vstoupil do vojska dříve, než dovršil dvacet let.
+- n: 4
+  text: |-
+    *Que le han seruido* – zájmeno se vztahuje patrně ke králi, mohlo by však znamenat i vojenství. *Professo* je ten, kdo složil řeholní sliby; přeneseně člověk, který se povolání zcela zasvětil.

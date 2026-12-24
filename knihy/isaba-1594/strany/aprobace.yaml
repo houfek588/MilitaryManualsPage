@@ -1,0 +1,37 @@
+id: aprobace
+list: schválení a taxa
+strana: verso
+sken: 3
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: APROVACION.
+  cs: Schválení
+- typ: odstavec
+  de: |-
+    EL libro compuesto por el Capitan Marcos de Isaba, Castellano de Capua, presentado por el Teniente Miguel Guerrero de Casedà, à cuyo cargo estuuo el castillo de la ciudad de Capua, que me remitio el Real Consejo de guerra, he visto y me a parecido bien, para el recuerdo de que en algunas cosas la Milicia torne à la buena diciplina que solia tener, y se podra imprimir por el tiempo que su Magestad fuere seruido, y al dicho Teniente Miguel Guerrero de Casedà, por el cuydado que a tenido de guardar y acabar obra tan prouechosa, y ser tan buen soldado, sera justo que en lo que huuiere lugar su Magestad le honre y haga merced. Fecha en S. Lorenço, a 14. de Mayo, del año de mil y quinientos y nouenta y tres.
+  cs: |-
+    Knihu, kterou složil kapitán {Capitan} Marcos de Isaba, kastelán {Castellano} v Capui, a předložil zástupce {Teniente} Miguel Guerrero de Cáseda, který měl na starosti hrad města Capuy, a kterou mi poslala královská válečná rada {Consejo de guerra}, jsem prohlédl. Líbí se mi, protože připomíná, že by se vojenství mělo v některých věcech vrátit k dobré kázni, kterou mívalo. Může být tištěna po dobu, jakou Jeho Veličenstvo uzná za vhodnou. A protože řečený zástupce Miguel Guerrero de Cáseda pečlivě opatroval a dokončil dílo tak prospěšné a je tak dobrým vojákem {soldado}, bude spravedlivé, aby ho Jeho Veličenstvo, kde to bude možné, poctilo a prokázalo mu milost. Dáno v San Lorenzu[^1] 14. května roku tisícího pětistého devadesátého třetího.
+- typ: odstavec
+  de: Don Pedro de Velasco.
+  cs: Don Pedro de Velasco.[^2]
+- typ: odstavec
+  de: |-
+    YO Alonso de Vallejo secretario de camara del Rey nuestro señor, de los que residen en su Consejo, doy fee que auiendo se visto por los señores del, vn libro que se intitula Cuerpo enfermo de la milicia Española, compuesto por el Capitan Marcos de Ysaba, acabado por Miguel Guerrero de Cassedá, que con su licencia fue impresso, le tassaron a tres marauedis y medio cada pliego en papel: y mandaron questa tassa se pusiesse al principio de cada volumen del dicho libro, para que no se lleue mas de al dicho precio: Y para que dello conste de mandamiento de los dichos señores del consejo, a pedimiento del dicho Miguel Guerrero, di esta fee. Fecha en Madrid, a seys dias del mes de Iunio de mil y quinientos y nouenta y quatro años.
+  cs: |-
+    Já, Alonso de Vallejo, komorní tajemník krále, našeho pána, z těch, kteří úřadují při jeho Radě, dosvědčuji, že páni z Rady prohlédli knihu nazvanou Nemocné tělo španělského vojenství, kterou složil kapitán Marcos de Isaba, dokončil Miguel Guerrero de Cáseda a která byla s jejich svolením vytištěna. Stanovili její cenu na tři a půl maravedí za každý arch na papíře[^3] a nařídili, aby tato taxa byla otištěna na začátku každého svazku řečené knihy, aby se za ni nebralo víc než řečená cena. A aby o tom byl doklad, vydal jsem z rozkazu řečených pánů z Rady a na žádost řečeného Miguela Guerrera toto osvědčení. Dáno v Madridu šestého dne měsíce června roku tisícího pětistého devadesátého čtvrtého.
+- typ: odstavec
+  de: Alonso de Vallejo.
+  cs: Alonso de Vallejo.
+poznamky:
+- n: 1
+  text: |-
+    San Lorenzo de El Escorial, klášter a palác Filipa II. severozápadně od Madridu.
+- n: 2
+  text: |-
+    Člen královské válečné rady a kapitán španělské stráže. Guerrero mu knihu připsal ([[venovani-1|věnování]]) a dal otisknout i jeho [[erb|erb]].
+- n: 3
+  text: |-
+    Taxa je nejvyšší prodejní cena, kterou v Kastilii určovala Královská rada podle počtu archů. Maravedí byla drobná početní jednotka; stříbrný real měl 34 maravedí. Kniha má 168 listů ve čtvrtce, tedy asi 42 archů, a nesvázaný výtisk by stál přibližně 147 maravedí.

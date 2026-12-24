@@ -1,0 +1,54 @@
+id: 095v
+list: '95'
+strana: verso
+sken: 223
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    10 El soldado ha de ser auentajado si con orden fue a reconocer la bateria, y bien vista y mirada trae entera relacion al General.
+  cs: |-
+    10. Voják {soldado} má dostat příplatek, jestliže šel na rozkaz prozkoumat průlom {bateria},[^1] dobře si ho obhlédl a prohlédl a přinesl generálovi {General} úplnou zprávu.
+- typ: odstavec
+  de: |-
+    11 El soldado ha de ser auentajado si en el asalto de la tierra mataron al alferez, y el alço la vandera en alto y siguio la victoria.
+  cs: |-
+    11. Voják má dostat příplatek, jestliže při zteči města zabili praporečníka {alferez} a on pozvedl prapor {vandera} do výše a šel dál za vítězstvím.
+- typ: odstavec
+  de: |-
+    12 El soldado ha de ser auentajado y antepuesto de su capitan quando entrado en la tierra, sigue a su capitan, o las vanderas que vee que van tras los enemigos no acordandose del interes.
+  cs: |-
+    12. Voják má dostat příplatek a jeho kapitán {capitan} mu má dát přednost, když po vniknutí do města následuje svého kapitána nebo prapory, které vidí postupovat za nepřítelem, a nemyslí na kořist.[^2]
+- typ: odstavec
+  de: |-
+    13 El soldado ha de ser auentajado quando en campaña por orden va al campo de los enemigos, y trae vna informacion verdadera a su General.
+  cs: |-
+    13. Voják má dostat příplatek, když v poli na rozkaz jde do nepřátelského tábora a přinese svému generálovi pravdivou zprávu.
+- typ: odstavec
+  de: |-
+    14 El soldado ha de ser auentajado quando se ofrece ocasion de batalla si va en la vanguardia, aduertir y guiar a los demas guarden la orden, y tomen algun puesto que alcancen la victoria.
+  cs: |-
+    14. Voják má dostat příplatek, když dojde k bitvě a on jde v předvoji {vanguardia}, upozorňuje ostatní a vede je k tomu, aby zachovávali pořádek a zaujali stanoviště, z něhož dosáhnou vítězství.
+- typ: odstavec
+  de: |-
+    15 El soldado ha de ser auentajado quando se hallare sitiado, y viere que los demas andan tristes y medrosos, y el los animare y esforçare.
+  cs: |-
+    15. Voják má dostat příplatek, když se ocitne v obležení, vidí, že ostatní jsou sklíčení a bázliví, a povzbudí je a dodá jim odvahy.
+- typ: odstavec
+  de: |-
+    16 El soldado ha de ser auentajado quando en vna tierra se halla cercado, y que el como valiente asiste y defiende el lugar y puesto que le ha tocado.
+  cs: |-
+    16. Voják má dostat příplatek, když je obležen v městě a statečně setrvá a hájí místo a stanoviště, které na něj připadlo.
+- typ: odstavec
+  de: |-
+    17 El soldado ha de ser auentajado quando viere o sintiere que el Gouernador de la tierra sitiada anda en conciertos secretos con los enemigos, y en este caso se le da licencia a el y a los demas, para que le puedan prender o matar.
+  cs: |-
+    17. Voják má dostat příplatek, když uvidí nebo vycítí, že guvernér obleženého města je v tajném dorozumění s nepřáteli; v takovém případě se jemu i ostatním dovoluje, aby ho zajali nebo zabili.
+poznamky:
+- n: 1
+  text: |-
+    *Bateria* – postavení děl i jejich ostřelování; zde spíše průlom, který děla ve zdi prorazila, stejně jako u čtvrtého bodu na listu [[034r|34 r]].
+- n: 2
+  text: |-
+    *Interes* – vlastní prospěch; při dobytí města plenění.

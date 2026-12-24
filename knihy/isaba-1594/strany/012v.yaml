@@ -1,0 +1,29 @@
+id: 012v
+list: '12'
+strana: verso
+sken: 57
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    trances, batallas, empresas muy antiguas, y de otras modernas: pudiera dezir desta nacion, donde yo me he hallado en algunas que se han offrecido en mi tiempo: pero porque no parezca aficion, no las traygo a memoria, y tambien por no ser necessarias; por ser esta gente tan conocida y tenida en los dos mundos.
+  cs: |-
+    střetnutích, bitvách a podnicích tohoto národa, velmi starých i jiných, novějších, bych mohl vyprávět a některých, které se udály za mého času, jsem se sám zúčastnil. Aby to však nevypadalo jako zaujatost, nepřipomínám je, a také proto, že to není nutné: tito lidé jsou v obou světech známí a budí v nich strach.[^1]
+- typ: odstavec
+  de: |-
+    En lo que se ha de mirar mucho, es procurar que siempre se conserue el numero que en este libro se señala, aya en los Reynos y partes que se dize, con aquella diciplina y obediencia, que tambien se diran a su tiempo, pues muchos menos desta tassa an alcançado grandes y señaladas victorias, y no solo esto, pero mucha reputacion y nombre.
+  cs: |-
+    Na co se však má velmi dbát, je snaha, aby se vždy zachovával počet, který se v této knize stanoví, a aby byl v královstvích a krajích, o nichž se tu mluví, s onou kázní a poslušností, o nichž se také v pravý čas promluví. Vždyť mnohem méně lidí, než činí tato míra, dosáhlo velkých a znamenitých vítězství, a nejen to, ale i velké vážnosti a jména.
+- typ: odstavec
+  de: |-
+    Tampoco diminuyo y deshago la caualleria, porque sin ella es de ninguna fuerça y substancia la guerra que se hiziere: pero en la edad nuestra es tan diferente el pelear, y tan ordinarias las ocasiones a la gente de a pie y tan importante que se conserue vn esquadron della, que quando se aya de leuantar, o reforçar alguna caualleria, se ha de procurar no se deshaga la Infanteria y se ha de mirar mucho en que no dexen sus vanderas, ni se deminuya el numero por verse a cauallo, huyendo de los assaltos y escaramuças y trincheras, hurtando por los caminos y lugares censos y villajes, dessollando los huespedes, y otros daños que hazen
+  cs: |-
+    Nechci tím ani zlehčovat a zavrhovat jízdu {caualleria}, protože bez ní nemá válka, která by se vedla, žádnou sílu ani podstatu. V našem věku se však bojuje tak odlišně, pěšímu lidu se naskýtá tolik příležitostí a je tak důležité zachovat z něj jeden šik {esquadron}, že když se má verbovat nebo posílit nějaká jízda, je třeba se snažit, aby se tím nerozpadla pěchota {Infanteria}. A je třeba velmi dbát, aby muži neopouštěli své prapory {vanderas} a aby jejich počet neubýval jen proto, že se chtějí vidět na koni a utíkají od ztečí, šarvátek {escaramuças} a šanců {trincheras}, kradou po cestách a osadách, dvorcích[^2] a vesnicích, odírají hostitele a působí jiné škody,
+poznamky:
+- n: 1
+  text: Errata opravují *tenida* na *temida* („obávaná“).
+- n: 2
+  text: |-
+    *Censos* tu a na [[056v|56 v]] stojí ve výčtu míst, kudy vojáci táhnou; běžný význam „pozemkové platy“ se nehodí. Patrně jde o slovo, které si vojáci přinesli z Nizozemí: valonsky *cense* je dvorec, statek.

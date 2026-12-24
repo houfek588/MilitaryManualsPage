@@ -1,0 +1,38 @@
+id: 005r
+list: '5'
+strana: recto
+sken: 42
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    los preceptos de la milicia con execucion, pudiera ser que Roma no fuera tanto como fue.
+  cs: |-
+    dodrželi předpisy vojenství, Řím by se možná nestal tím, čím byl.[^1]
+- typ: odstavec
+  de: |-
+    Alexandre Magno no huuiera ganado este nombre, si la gente que saco de Macedonia no fuera sustentada y pagada, y muy obediente a las leyes y preceptos de la milicia, teniendo mas a memoria y esperança en la gente de a pie antigua y ordinaria que auia seguido a su padre Felipo en las guerras de Grecia, que no en la gente de a cauallo, y la demas de su exercito: los quales con su valor y fuerça deshizo a tan potentissimo Rey, como fue Dario, venciendo tantas naciones, y conociendo tantos generos de hombres, hasta entonces en el mundo poco conocidos.
+  cs: |-
+    Alexandr Veliký by si toto jméno nezískal, kdyby lid, který vyvedl z Makedonie, nebyl vydržován, placen a velmi poslušný zákonů a předpisů vojenství. Více myslel na starý a stálý pěší lid, který šel do řeckých válek už s jeho otcem Filipem, a víc v něj doufal než v jízdu a ostatní část svého vojska {exercito}. S jejich statečností a silou porazil tak nesmírně mocného krále, jakým byl Dareios,[^2] přemohl mnoho národů a poznal mnoho druhů lidí, do té doby ve světě málo známých.
+- typ: odstavec
+  de: |-
+    Que diremos de los Griegos, Atenienses, Lacedemonios, Tebanos, y otra sin finitud de Republicas y Senados, sino que con diciplina y obediencia (aunque con gastos grandes) sustentaron vandas de gente de a pie, experta y diestra, por donde alcançaron grandes victorias, en tierra y en la mar deshizieron muchas armadas, y sustentaron muchos años, y casi conquistaron toda la Asia.
+  cs: |-
+    Co povíme o Řecích, Athéňanech, Lakedaimoňanech, Thébanech a nesčetných dalších republikách a senátech, než že v kázni a poslušnosti (i když s velkými výdaji) vydržovali oddíly zkušeného a obratného pěšího lidu? Díky nim dosáhli velkých vítězství, na souši i na moři porazili mnohá vojska a loďstva, udrželi se mnoho let a dobyli téměř celou Asii.
+- typ: odstavec
+  de: |-
+    Romanos, mas que todos los del mundo, sustentaron exercitos y legiones, ansi en la Africa como en Asia, y Europa, y por alcançar honra y fama, nunca mostraron mala cara al gasto que se offrecia en sus exercitos: antes dizen sus Historias las nobles
+  cs: |-
+    Římané více než kdokoli na světě vydržovali vojska a legie {legiones} v Africe, v Asii i v Evropě, a aby dosáhli cti a slávy, nikdy se nemračili na výdaje, které jejich vojska vyžadovala. Jejich dějiny naopak říkají, že[^3] vznešené
+poznamky:
+- n: 1
+  text: |-
+    Patrně narážka na Hannibala, kterému byla po vítězství u Kann (216 př. n. l.) vytýkána váhavost, protože hned netáhl na Řím (Livius, 22, 51).
+- n: 2
+  text: |-
+    Dareios III., poslední perský král z rodu Achaimenovců; Alexandr ho porazil u Issu (333 př. n. l.) a u Gaugamél (331 př. n. l.).
+- n: 3
+  text: |-
+    Errata opravují *Historias las* na *Historias que las*; překlad se řídí opravou.
