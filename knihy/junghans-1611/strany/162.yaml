@@ -1,0 +1,89 @@
+id: '162'
+list: '162'
+strana: verso
+sken: 186
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - - Rottmeister.
+    - ''
+  - - Adam N. von N.
+    - ''
+  - - Adrian N. von N.
+    - ist gestorben den N. Peter von N. an seine statt kommen.
+  - - Bastian N. von N.
+    - ''
+  - - Dietrich N. von N.
+    - ''
+  - - Dauid N. von N.
+    - ''
+  - - Abraham N. von N.
+    - ist drey wochen zu Hauß gewest.
+  - - Cornelius N. von N.
+    - ''
+  cs:
+  - - Rotmistr {Rottmeister}
+    - ''
+  - - Adam N. z N.
+    - ''
+  - - Adrian N. z N.
+    - zemřel dne N.; na jeho místo přišel Peter z N.
+  - - Bastian N. z N.
+    - ''
+  - - Dietrich N. z N.
+    - ''
+  - - Dauid N. z N.
+    - ''
+  - - Abraham N. z N.
+    - byl tři týdny doma
+  - - Cornelius N. z N.
+    - ''
+- typ: odstavec
+  de: |-
+    Dergleichen werden die Rottregister gehalten / so man Commiß außtheilet / vnd nit allein Geldt oder Commiß / sondern auch Puluer / Loht / Zündstricke / vnd was man Rottenweiß begert vnd haben wil.
+  cs: |-
+    Takto se vedou rotní rejstříky {Rottregister}, když se rozděluje komis {Commiß}, a to nejen peníze nebo komis, ale i střelný prach {Puluer}, olovo[^1], doutnáky {Zündstricke} a cokoli, co se po rotách {Rottenweiß} žádá a co chtějí mít.
+- typ: nadpis
+  uroven: 3
+  de: Folget weiter.
+  cs: Následuje dále
+- typ: odstavec
+  de: |-
+    So nun ein Hauptmann ferrn nach Gelde reysen muß oder lang darauff wartet / vnd sampt allen aufflauffden vnkösten mit Confoyen sicher vber zubringen / viel verzehrt vnd außgeben wird / vnd darnach den Kriegsleuten abgezogen muß werden / so muß der Munsterschreiber die Summa aller vnköst wissen / vnd darnach rechnung machen / wie viel von jedem Gülden vngelt abzuziehen kompt / Dieses muß alles in die Regel des abzehens gesetzt werden.
+  cs: |-
+    Musí-li tedy hejtman {Hauptmann} pro peníze daleko cestovat nebo na ně dlouho čekat, a se všemi narůstajícími výlohami na jejich bezpečné převezení s doprovodem {Confoyen} se mnoho spotřebuje a vydá, což se potom musí srazit válečníkům {Kriegsleuten}, musí přehlídkový písař {Munsterschreiber} znát součet všech výloh a podle něj vypočítat, kolik poplatku[^2] připadá ke stržení z každého zlatého. To vše se musí zapsat do řádku pro srážky.
+- typ: odstavec
+  de: |-
+    Item / Es soll auch ein Munsterschreiber alle Register in feine / richtige Regelen setzen / vnd wo sichs schicken wil / fein linien darzwischen ziehen / vnd gemeiniglich die Namen mit grossen Buchstaben schreiben / so hat ein jeder Schrifftgelerter einen ordentlichen verstandt darinnen.
+  cs: |-
+    Dále má také přehlídkový písař všechny rejstříky {Register} psát v pěkných, správných řádcích, kde se to hodí, vést mezi nimi úhledné linky a jména psát zpravidla velkými písmeny. Každý, kdo se v písmu vyzná, se v nich pak řádně orientuje.
+- typ: odstavec
+  de: |-
+    Dieweil auch jmmer ein Register auß dem anderen kreucht / so soll man bey einem jeden Namen die Zal der Ziffern schreiben / vom ersten biß zum letzten / so weiß man balde wo eines jeden Namen stehet / hinden oder vornen / diß weiset ein Register in das ander / so man die gegen einander verlieset / sonderlich wo mann die Knechte durch einander bezalt / das eben so schier der letzte von erst kömpt / als der förderste / Wann mann sie aber nach dem Register einen nach dem andern vom anfang biß zum ende ruffet / vnnd bezalt / so hat es gute wege.
+  cs: |-
+    Protože také vždy jeden rejstřík leze z druhého, má se u každého jména psát pořadové číslo od prvního do posledního. Hned se tak ví, kde čí jméno stojí, zda vzadu, nebo vpředu. Tak jeden rejstřík odkazuje na druhý, když se čtou proti sobě, zvláště když se knechti {Knechte} vyplácejí na přeskáčku, takže poslední přijde na řadu zrovna tak brzy jako ten nejpřednější. Volají-li se však a vyplácejí jeden po druhém podle rejstříku od začátku do konce, jde to bez potíží.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Eine abrechnung mit Kriegsvolck / so der Herr abdancken wil / vnd die Knechte vngleich gedienet haben / vnd der Hauptman gern wissen wolt / was einem jeden zukeme / vnd bey dem Herrn het / sie sein alte oder newe Knechte.
+  cs: |-
+    Zúčtování s válečným lidem {Kriegsvolck}, když ho chce pán propustit a knechti nesloužili stejně dlouho a hejtman by rád věděl, kolik komu přísluší a co má kdo u pána, ať jsou to staří, nebo noví knechti
+- typ: nadpis
+  uroven: 3
+  de: Doppelsöldner.
+  cs: Dvojžoldnéři {Doppelsöldner}
+- typ: odstavec
+  de: |-
+    Junghans von N. hat von anfang gedienet / biß auff den 27. Jan. Anno 86. ist bezalt biß auff 5. Monat / da jhm noch restiren. – 19. fl.
+  cs: |-
+    Junghans z N. sloužil od začátku až do 27. ledna léta 86[^3]; je vyplacen až na 5 měsíců, které mu ještě zbývají. – 19 zlatých
+poznamky:
+- n: 1
+  text: Tisk má „Loht“ (Loth), tedy olovo na kule.
+- n: 2
+  text: |-
+    Tisk má „vngelt“, poplatek nebo daň; zde podíl na výlohách stržený z každého zlatého žoldu. „Regel“ znamená v této pasáži řádek; „abzehens“ stojí v tisku místo „abziehens“.
+- n: 3
+  text: Tj. 1586. Datum 27. ledna 1586 je v celém vzoru dnem zúčtování.

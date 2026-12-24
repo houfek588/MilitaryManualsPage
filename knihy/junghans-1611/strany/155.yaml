@@ -1,0 +1,247 @@
+id: '155'
+list: '155'
+strana: recto
+sken: 179
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Munster Rolla / Doppelsöldner.
+  cs: 'Přehlídková rolle {Munster Rolla}: dvojžoldnéři {Doppelsöldner}'
+- typ: tabulka
+  de:
+  - - Hauptmans Tauffnamen
+    - iij.
+    - Jacob von N.
+    - ij.
+  - - Fendrichs Tauffnamen
+    - iij.
+    - Mattheis von N.
+    - ij.
+  - - Leutenampts Tauffnamen
+    - iij.
+    - Lucas von N.
+    - ij.
+  - - Feldtwebels Tauffnamen
+    - iij.
+    - Hans von N.
+    - ij.
+  - - Schreibers Tauffnamen
+    - iij.
+    - Christoff von N.
+    - ij.
+  - - Spielleut verbesserung
+    - ij.
+    - Jacob von N.
+    - j.
+  - - Hans von N.
+    - ij.
+    - ''
+    - ''
+  - - ''
+    - ''
+    - 12. Solde der Personen Tauffnamen.
+    - 24½. vbersolde.
+  cs:
+  - - Hejtmanovo {Hauptmans} křestní jméno
+    - '3'
+    - Jacob z N.
+    - '2'
+  - - Praporečníkovo {Fendrichs} křestní jméno
+    - '3'
+    - Mattheis z N.
+    - '2'
+  - - Poručíkovo {Leutenampts} křestní jméno
+    - '3'
+    - Lucas z N.
+    - '2'
+  - - Šikovatelovo {Feldtwebels} křestní jméno
+    - '3'
+    - Hans z N.
+    - '2'
+  - - Písařovo {Schreibers} křestní jméno
+    - '3'
+    - Christoff z N.
+    - '2'
+  - - Přilepšení hudebníků
+    - '2'
+    - Jacob z N.
+    - '1'
+  - - Hans z N.
+    - '2'
+    - ''
+    - ''
+  - - ''
+    - ''
+    - 12 žoldů na křestní jména osob
+    - 24½ přeplatku {vbersolde}[^1]
+- typ: nadpis
+  uroven: 3
+  de: Munster Rolla / Muschketierer.
+  cs: 'Přehlídková rolle: mušketýři {Muschketierer}'
+- typ: tabulka
+  de:
+  - - Jungkhans von N.
+    - j.
+    - Philips von N.
+    - j.
+  - - Bastian von N.
+    - j.
+    - Hans von N.
+    - j.
+  - - Juncker Hans von N.
+    - j.
+    - Cersting von N.
+    - j.
+  - - Adam von N.
+    - j.
+    - Gödert von N.
+    - j.
+  - - Hans von N.
+    - j.
+    - Hennicke von N.
+    - j.
+  - - Thomas von N.
+    - j.
+    - Hans von N.
+    - j.
+  - - ''
+    - ''
+    - 12. Sölde der Personen Tauffnamen.
+    - 12. vbersölde.
+  cs:
+  - - Jungkhans z N.
+    - '1'
+    - Philips z N.
+    - '1'
+  - - Bastian z N.
+    - '1'
+    - Hans z N.
+    - '1'
+  - - Junkr {Juncker} Hans z N.
+    - '1'
+    - Cersting z N.
+    - '1'
+  - - Adam z N.
+    - '1'
+    - Gödert z N.
+    - '1'
+  - - Hans z N.
+    - '1'
+    - Hennicke z N.
+    - '1'
+  - - Thomas z N.
+    - '1'
+    - Hans z N.
+    - '1'
+  - - ''
+    - ''
+    - 12 žoldů na křestní jména osob
+    - 12 přeplatků
+- typ: nadpis
+  uroven: 3
+  de: Munster Rolla / Schützen.
+  cs: 'Přehlídková rolle: střelci {Schützen}'
+- typ: tabulka
+  de:
+  - - Peter von N.
+    - j.
+    - xv. batzen.
+    - Christoff von N.
+    - j.
+    - ''
+  - - Hans von N.
+    - j.
+    - xv. batzen.
+    - Hans von N.
+    - j.
+    - ''
+  - - Clauß von N.
+    - j.
+    - xv. batzen.
+    - Caspar von N.
+    - j.
+    - ''
+  - - Barbart von N.
+    - j.
+    - xv. batzen.
+    - Hans von N.
+    - ''
+    - xv. batzen.
+  - - Melcher von N.
+    - j.
+    - ''
+    - Daniel von N.
+    - ''
+    - xv. batzen.
+  - - Hans von N.
+    - j.
+    - ''
+    - Andreas von N.
+    - ''
+    - xv. batzen.
+  - - ''
+    - ''
+    - ''
+    - 12. Solde der Personen.
+    - 6½. vbersolde.
+    - ''
+  cs:
+  - - Peter z N.
+    - '1'
+    - 15 bacenů {batzen}
+    - Christoff z N.
+    - '1'
+    - ''
+  - - Hans z N.
+    - '1'
+    - 15 bacenů
+    - Hans z N.
+    - '1'
+    - ''
+  - - Clauß z N.
+    - '1'
+    - 15 bacenů
+    - Caspar z N.
+    - '1'
+    - ''
+  - - Barbart z N.
+    - '1'
+    - 15 bacenů
+    - Hans z N.
+    - ''
+    - 15 bacenů
+  - - Melcher z N.
+    - '1'
+    - ''
+    - Daniel z N.
+    - ''
+    - 15 bacenů
+  - - Hans z N.
+    - '1'
+    - ''
+    - Andreas z N.
+    - ''
+    - 15 bacenů
+  - - ''
+    - ''
+    - ''
+    - 12 žoldů na osoby
+    - 6½ přeplatku[^2]
+    - ''
+- typ: odstavec
+  de: |-
+    Solche form vnd weise fortan / werden alle Munsterregeister gestellet / es sey ein Fendelein schwach oder starck. Nun muß ein Munsterschreiber neben diesem haben Zalregister vnd Lückenregeister / jedes besonder / vnd gar eigentlich auffschreiben / wann auch eine Lucke ledig wird / die verstirbet / verschlagen / verurlaubet / oder mit einem Schelm entlauffen / vnnd andere Kriegsleute new ankommen / die sollen an die statt in gleiche Besoldung vnd Eydt gesetzt werden / als wann sie mit gemunstert werden / vnnd ob gleich die Lücke oder statt zehen mal ledig würde / so soll doch allezeit der erste Namen bleiben / vnd den vorzug haben / so lang / biß man auffs newe wider Munstert / vnnd die alten Register weg thut. Vnnd es soll auch allezeit ein Musterschreiber
+  cs: |-
+    Tímto způsobem se dál sestavují všechny přehlídkové rejstříky {Munsterregeister}, ať je praporec slabý, nebo silný. Kromě toho musí mít přehlídkový písař {Munsterschreiber} ještě výplatní rejstřík {Zalregister} a rejstřík mezer, každý zvlášť, a zapisovat velmi přesně. Když se uvolní nějaká mezera {Lucke}, protože někdo zemře, je zabit[^3], propuštěn nebo uteče jako padouch, a přijdou noví válečníci {Kriegsleute}, mají být dosazeni na to místo do stejného žoldu {Besoldung} a přísahy {Eydt}, jako by prošli přehlídkou s ostatními. A i kdyby se ta mezera neboli místo uvolnila desetkrát, má přece vždycky zůstat první jméno a mít přednost tak dlouho, dokud se znovu nekoná přehlídka a staré rejstříky {Register} se neodloží. A přehlídkový písař má také vždycky
+poznamky:
+- n: 1
+  text: |-
+    Položky dávají 30 přeplatků. Součtu 24½ odpovídá, čteme-li 2½ místo 3 (pětkrát), 1½ místo 2 u pěti jmen vpravo a ½ u posledního: polovina se v dobových účtech psala přeškrtnutým posledním j a sazeč čárky patrně vynechal. U poručíka a šikovatele to potvrzuje [[156|s. 156]]: na křestní jméno tam připadá 14 zl., tedy 3½ žoldu (1 na jméno a 2½ přeplatku).
+- n: 2
+  text: |-
+    Tištěné položky dávají 9 přeplatků a sedmkrát 15 bacenů (1 zl., tj. ¼ žoldu), dohromady 10¾. Čteme-li i tady j jako půl, berou střelci se žoldem na jméno 1¾, 1½ nebo 1¼ žoldu, přesně podle součtů na [[152|s. 152]]. Přeplatků je pak 6¼, tisk má 6½.
+- n: 3
+  text: |-
+    V tisku „verschlagen“, patrně chyba za „erschlagen“ jako na [[164|s. 164]]; doslova by šlo o muže, který se někam zatoulal.

@@ -1,0 +1,49 @@
+id: '065'
+list: '65'
+strana: recto
+sken: 89
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Zum fünffzehenden / Wer einen versiegelten Brieff von dem Schultheisen haben wil / es sey ein Vrtheil oder Kundschafftbrieff / oder ein schrifftlich Zeugnuß der ist dem Schultheiß einen Gülden schüldig / vnd dem Gerichtsschreiber / was er auff einen Bogen Pappir schreiben kan / ein halben Gülden.
+  cs: |-
+    Za patnácté: kdo chce mít od rychtáře {Schultheisen} zpečetěný list, ať rozsudečný, nebo svědecký, nebo písemné osvědčení, je rychtáři povinen jeden zlatý {Gülden} a soudnímu písaři {Gerichtsschreiber} za to, co dokáže napsat na jeden arch papíru, půl zlatého.
+- typ: odstavec
+  de: |-
+    Zum sechszehenden / Da man dem Schultheiß etwas auff Recht in seine gewalt zu verwahren geb vnd einleget / Es sey Gelt / Gut oder Kleinoten / vnd ander habhafftig Gut / welches der Schultheiß bewaren vnd widerstellen sol / so ist dem Schultheiß von demselbigen der zehende Pfennig verfallen / von Rechts wegen / Wird er aber verwarlost vnnd verloren / so ist der Schultheiß schüldig den Partheyen / die es ins Gericht eingelegt haben / solches zubezahlen. Imfall aber / da es dem Schultheiß durch den Feindt abgenommen / oder mit dem seinem Haab vnd Gut verbrente / vnd im Fewer verdörbe / so ist der Schultheiß nichts schüldig zuzahlen.
+  cs: |-
+    Za šestnácté: když se rychtáři něco svěří a složí do jeho moci k soudní úschově, ať peníze, statek nebo klenoty a jiný movitý majetek, který má rychtář uchovat a zase vrátit, připadá z toho rychtáři po právu desátý peníz. Bude-li to však[^1] zanedbáno a ztraceno, je rychtář povinen to stranám, které to do soudu {Gericht} složily, zaplatit. Kdyby to však rychtáři vzal nepřítel nebo by to shořelo spolu s jeho jměním a statkem a zkazilo se v ohni, není rychtář povinen nic platit.
+- typ: odstavec
+  de: |-
+    Zum siebenzehenden / Vnd welcher von dem Schultheissen ein offentlich Recht begeren wil / der sol dem Schultheissen geben von einem Reichstage einen Ducaten / dem Gerichtsschreiber einen halben Ducaten / dem Gerichteswebel einen Gülden / vnd jedem Gerichtsman einen dicken Pfennig / allen denen / die zum Keyserlichen Rechten gehören / den andern vnd dritten Gerichtstag eben so wol / als den ersten.
+  cs: |-
+    Za sedmnácté: kdo chce od rychtáře žádat veřejný soud {Recht}[^2], má dát rychtáři za jeden soudní den[^3] jeden dukát {Ducaten}, soudnímu písaři půl dukátu, soudnímu šikovateli jeden zlatý a každému přísedícímu {Gerichtsman} jeden tlustý peníz {dicken Pfennig}, všem, kdo k císařskému soudu náležejí, a to druhý a třetí soudní den stejně jako první.
+- typ: odstavec
+  de: |-
+    Zum achtzehenden / Ob etwan in solchen Gerichtshändeln were was vergessen / vnd nicht gemelt worden / vnd doch dem Keyserlichen Rechten dienstlich gewesen / vnnd die gemeinen Kriegßleut oder die verordneten Richter besser bedacht / vnd vor gut erkenneten / das sol dem Schultheissen vnd dem Obersten zuuor behalten seyn / darzu dem Kläger vnd Beklagten ohne schaden vnd nachtheil.
+  cs: |-
+    Za osmnácté: kdyby se snad v těchto soudních věcech na něco zapomnělo a nebylo to uvedeno, a přece by to císařskému soudu sloužilo a prostí válečníci nebo ustanovení přísedící by to lépe uvážili a uznali za dobré, má to být vyhrazeno rychtáři a plukovníkovi {Obersten}, a k tomu bez škody a újmy pro žalobce i obžalovaného.
+- typ: nadpis
+  uroven: 2
+  de: Folgen die sieben Vmbfragen / wie zum Recht gehöret /
+  cs: Následuje sedm otázek přísedícím {Vmbfragen}, jak k soudu náležejí
+- typ: odstavec
+  de: |-
+    vnd wann der Schultheiß mit den Gerichtsleuten versamlet ist / so sollen sie in freyem Felde / oder sonst auff ebenem / freyem / offentlichem Platz / vnder dem blawen Himmel / die Gerichtsbencke setzen / vnd mit drey Drummeln vmbschlagen lassen / das ein jeder auff seiner Wacht / vnd wo er hin bescheiden ist / bleiben sol / der nit zum Rechten gefordert / oder darfür zuschaffen hat / welche aber nichts zuverrichten haben / vnd wollen dem Kriegßordentlichen Mallafitz zusehen oder hören / sol jhnen vngewehrt sein. Alsdann sol der Schultheiß sampt den Richtern anfangen zu acht Vhren / nit langsamer oder früer / vnd das Keyserliche / Göttliche Recht anfahen / mitteln vnd enden / wie es Gott vnd die Gerechtigkeit erfordert.
+  cs: |-
+    Když je rychtář se soudními přísedícími {Gerichtsleuten} shromážděn, mají postavit soudní lavice v širém poli nebo jinak na rovném, volném, veřejném místě pod modrým nebem a dát třemi bubny vyhlásit, že každý, kdo není k soudu povolán nebo před ním nemá co činit, má zůstat na své stráži {Wacht} a tam, kam je určen. Těm však, kdo nemají žádnou povinnost a chtějí hrdelnímu soudu {Mallafitz} podle válečného řádu přihlížet nebo naslouchat, se to nemá bránit. Potom má rychtář spolu s přísedícími začít v osm hodin, ne později ani dříve, a císařské a božské právo zahájit, vést i skončit, jak to vyžaduje Bůh a spravedlnost.
+- typ: nadpis
+  uroven: 3
+  de: Zum ersten.
+  cs: Za prvé
+poznamky:
+- n: 1
+  text: V tisku „Wird er“, nejspíš tiskovou chybou za „Wird es“.
+- n: 2
+  text: |-
+    Fronsberger (1564) má v témž článku „gastrecht“, hostinské právo, tj. mimořádný soud na žádost strany; „offentlich Recht“ je snad nedorozumění nebo úprava sazeče.
+- n: 3
+  text: |-
+    V tisku „von einem Reichstage“, chybou za „Rechtstage“ (soudní den); Fronsberger (1564) má „von einem jeglichen Rechts tage“ a tisk sám dále mluví o druhém a třetím „Gerichtstag“.

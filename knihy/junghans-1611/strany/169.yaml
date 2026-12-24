@@ -1,0 +1,60 @@
+id: '169'
+list: '169'
+strana: recto
+sken: 193
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    man auch / wie starck ein jeder reytet nur einen Namen schreiben / als des Herrn namen / vnd der Knecht nit / So wird auch die Besoldung vberein vnd gleich gemacht / auff ein Pferdt wie auff das ander / ohn allein / was die Obersten / Rittmeister / Hauptleute / Fendrich vnd Leytenampt für Vortel gelt haben / das wird einem jeden bey seine Besoldung gesetzt vnd vor allen dingen / so viel ein Rittmeister Pferde bewirbet / so hat er von jedem Pferde einen Gülden.
+  cs: |-
+    také potřeba psát, ať má kdo koní, kolik chce, víc než jediné jméno, totiž jméno pána, a pacholků ne. Také žold {Besoldung} se dělá jednotný a stejný, na jednoho koně jako na druhého, kromě toho, co mají plukovníci {Obersten}, rytmistři {Rittmeister}, hejtmani {Hauptleute}, praporečník {Fendrich} a poručík {Leytenampt} jako příplatek {Vortel gelt}; ten se každému připíše k jeho žoldu. A především, kolik koní rytmistr naverbuje, tolik má zlatých, z každého koně jeden.
+- typ: odstavec
+  de: |-
+    Weiter / so wird allewege auff 12. Reysige Pferde ein Stallklöpper auff die Pöst zu reyten / gut gemacht / auch 4. Wagenpferde / Der Postklöpper hat gantze Besoldung / aber die Wagenpferde nur halbe Besoldung / nemlich 4. in einem Wagen / gelten / 2. in gantze besoldung vnd 1. in einer Karr / gelten 1. ein gantze besoldung.
+  cs: |-
+    Dále se vždy na 12 jezdeckých koní uznává jeden stájový klepr {Stallklöpper} k ježdění poštou a také 4 vozoví koně. Poštovní klepr {Postklöpper} má celý žold, ale vozoví koně jen poloviční: čtyři ve voze platí za dva celé žoldy a 1[^1] v káře platí za jeden celý žold.
+- typ: odstavec
+  de: |-
+    Mann soll auch vor allen dingen / ehe das Munsterregister beschlossen wird / der Obersten vnd Hauptleute Pferde erstlich schreiben / darnach der vornembsten Herrn / vnd deren vom Adel fornen an / noch einander setzen / als dann hinden nach die gemeine Reutterey vnd Einspenniger / vnd diese Rechnung machen / das auff jedes Blat 100. pferde kommen / auff jede seite 50. so hat man ein gantze Fahne Reuter / 300. Pferde auff drey Blettern / ob es schon nicht eben zutrifft / so kan man von den Einspennigern darzu setzen / damit es eben 50. werden / Dann weil eben sonst breuchlich ist / das allwege vber 50. Pferde einem Rottmeister gesetzt wird / der für die gantze Rotte sprechen muß / mit Gelt einnemen / auff die Wacht schicken / Darnach muß man auff jede 50. Pferde eigentliche Rechnung machen / so hat man gerichte Sachen / wann man sol Bezahlung geben / so werden nur eine 50. Pferde nach den andern geruffen / vnd bezalt / was eines jeden Besoldung anlanget / Vnd dem Munsterschreiber wird auch ein Klöpper gut gethan / ob er keinen hat / so hat er doch die Besoldung darauff / hat er dann mehr Pferde / so bekompt er eben so wol seine Besoldung darauff / wie andere Hoffleute / können aber die Obersten vnd die fürnembsten vom Adel durch bringen / das sie von den Reyssigen Pferden etliche in Kutschwägen spannen / neben dem Heerwagen / das gehet die Munsterolla nichts an / gibt auch dem Munsterschreiber nichts zuschaffen.
+  cs: |-
+    Než se přehlídkový rejstřík {Munsterregister} uzavře, mají se především nejdřív zapsat koně plukovníků a hejtmanů, potom se mají dopředu po sobě psát koně nejpřednějších pánů a šlechticů a teprve za nimi obecná jízda a jednokoní jezdci {Einspenniger}. A má se to vypočítat tak, aby na každý list přišlo 100 koní, na každou stranu 50; pak je celá korouhev {Fahne} jezdců {Reuter}, 300 koní, na třech listech. Kdyby to přesně nevycházelo, lze přidat z jednokoních jezdců, aby jich bylo právě 50. Je totiž jinak obvyklé, že nad 50 koňmi se vždy ustanoví rotmistr {Rottmeister}, který musí mluvit za celou rotu {Rotte}, být při přijímání peněz a vysílat na stráž {Wacht}. Potom se musí na každých 50 koní udělat přesný výpočet; má se pak hotová věc: když se má vyplácet, volá se jen jedna padesátka koní po druhé a zaplatí se, kolik činí čí žold. I přehlídkovému písaři {Munsterschreiber} se uznává jeden klepr {Klöpper}; i když žádného nemá, má na něj přece žold. Má-li víc koní, dostává na ně svůj žold stejně jako ostatní dvořané {Hoffleute}.[^2] Dokážou-li však plukovníci a nejpřednější ze šlechty prosadit, že některé z jezdeckých koní zapřáhnou vedle válečného vozu {Heerwagen} do kočárů, přehlídkové rolle {Munsterolla} se to netýká a přehlídkovému písaři to také nedělá starosti.
+- typ: nadpis
+  uroven: 3
+  de: Munsterregister.
+  cs: Přehlídkový rejstřík
+- typ: tabulka
+  de:
+  - - Der Oberste /
+    - 36. Pferde vnder dem Sattel.
+  - - ''
+    - 12. in dem Wagen.
+  - - ''
+    - 3. Postkläpper.
+  - - Der Rittmeister /
+    - 30. Pferde vnder dem Sattel.
+  - - ''
+    - 10. im Wagen.
+  - - ''
+    - 2. Postklöpper.
+  cs:
+  - - Plukovník {Oberste}
+    - 36 koní pod sedlem
+  - - ''
+    - 12 ve voze
+  - - ''
+    - 3 poštovní klepři
+  - - Rytmistr {Rittmeister}
+    - 30 koní pod sedlem
+  - - ''
+    - 10 ve voze
+  - - ''
+    - 2 poštovní klepři
+poznamky:
+- n: 1
+  text: |-
+    Podle s. 170–171, kde se dva koně v káře počítají za jeden celý žold, má stát „2“; tisková chyba.
+- n: 2
+  text: „Hoffleute“, tj. najatí jezdci (viz [[168|s. 168]]).

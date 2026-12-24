@@ -1,0 +1,188 @@
+id: '032'
+list: '32'
+strana: verso
+sken: 56
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Namen vnd last / wie folgt.
+  cs: Jména a lasty {last}, jak následuje
+- typ: tabulka
+  de:
+  - - Des Capitains Schiff genant vnser Liebe Frawen von der Seulen.
+    - '300.'
+  - - Die Englische Liebde
+    - '180.'
+  - - S. Andreas der Schott
+    - '150.'
+  - - Das Schiff vom Crucifix
+    - '159.'
+  - - Vnser liebe Fraw der port
+    - '55'
+  - - Conceptio von carassa
+    - '70.'
+  - - Vnser liebe fraw von gnaden
+    - '64.'
+  - - Die Conception Capitillo
+    - '60.'
+  - - S. Hieronymus
+    - '55.'
+  - - Vnser liebe Fraw der Gnaden
+    - '57.'
+  - - S. Franciscus Austerus geburt
+    - '75.'
+  - - Vnser liebe fraw von Guadalappa /
+    - '70.'
+  - - S. Franciscus
+    - '70.'
+  - - Conceptione von castre
+    - '70.'
+  - - Der Heilige Geist
+    - '75.'
+  - - Vnser liebe fraw von Fresneda
+    - '70.'
+  - - Dreyfaltigkeit
+    - ''
+  - - Vnser liebe fraw von Castro
+    - ''
+  - - S. Andree.
+    - ''
+  - - Conception von Valenacede /
+    - ''
+  - - Das Schiff Zomaribo
+    - ''
+  cs:
+  - - loď hejtmanova {Capitains}, zvaná Naše milá Paní na sloupu[^1]
+    - '300'
+  - - Anglická láska[^2]
+    - '180'
+  - - Svatý Ondřej Skot
+    - '150'
+  - - loď Krucifix
+    - '159'
+  - - Naše milá Paní Přístavní
+    - '55'
+  - - Početí z Carassy
+    - '70'
+  - - Naše milá Paní Milostná
+    - '64'
+  - - Početí Capitillo
+    - '60'
+  - - Svatý Jeroným
+    - '55'
+  - - Naše milá Paní Milostná
+    - '57'
+  - - Narození svatého Františka Austera[^3]
+    - '75'
+  - - Naše milá Paní Guadalupská
+    - '70'
+  - - Svatý František
+    - '70'
+  - - Početí z Castra
+    - '70'
+  - - Duch svatý
+    - '75'
+  - - Naše milá Paní z Fresnedy
+    - '70'
+  - - Trojice
+    - ''
+  - - Naše milá Paní z Castra
+    - ''
+  - - Svatý Ondřej
+    - ''
+  - - Početí z Valenacede
+    - ''
+  - - loď Zomaribo[^4]
+    - ''
+- typ: odstavec
+  de: |-
+    Diese Arma hat 21. Schiff / als Pataches vnd Zabres / vnd seind darinn gewest 479. Soldaten / 574. Schiffleut 91. stück Geschütz / 4505. kugelen / 66. centner Puluer / 20. centner bley / 13. centner lunten.
+  cs: |-
+    Toto loďstvo má 21 lodí, totiž patašů {Pataches} a zaber {Zabres}. Bylo v nich 479 vojáků, 574 lodníků, 91 děl {Geschütz}, 4505 koulí, 66 centů {centner} střelného prachu {Puluer}, 20 centů olova a 13 centů doutnáku {lunten}.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Nun seind vier grosse Gallions / genant Galliaces auß Neapolis / darüber ist Oberster gewest Don Hugo de Moncado.
+  cs: |-
+    Nyní jsou tu čtyři velké galeony {Gallions}, zvané galeasy {Galliaces}, z Neapole; jejich vrchním velitelem byl don Hugo de Moncada
+- typ: seznam
+  de:
+  - Des Capitains Galliasse / heist S. Lorentz.
+  - Die andere Patrona.
+  - Die 3. Galliasse Girona.
+  - Die 4. Galliasse Neapolitana.
+  cs:
+  - Hejtmanova galeasa {Galliasse} se jmenuje Svatý Vavřinec.
+  - 'Druhá: Patrona.'
+  - 'Třetí galeasa: Girona.'
+  - 'Čtvrtá galeasa: Napolitana.'
+- typ: odstavec
+  de: |-
+    In diesen 4. Galliassen seind 875. soldaten / 468. Schiffleut gewest / 100. stück grob Geschütz / 10000. kuglen / 448. centner Puluer / 61. centner Bley / 8. centner Lunten.
+  cs: |-
+    V těchto 4 galeasách bylo 875 vojáků, 468 lodníků, 100 těžkých děl, 10000 koulí, 448 centů střelného prachu, 61 centů olova a 8 centů doutnáku.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Noch vier Galleen auß Portugall / darüber Oberster ist gewest Capitain Jacob de Medraue.
+  cs: |-
+    Ještě čtyři galéry {Galleen} z Portugalska; jejich vrchním velitelem byl hejtman Diego de Medrano[^5]
+- typ: seznam
+  de:
+  - Die gallere / genandt Capitaine.
+  - Die gallere Princesse. Diana vnnd Bazana.
+  cs:
+  - Galéra zvaná Capitana.
+  - Galéry Princesa, Diana a Bazana.
+- typ: odstavec
+  de: |-
+    In diesen 4. galleen seind gewest. 362 Saldaten / vnd 362. Schiffleut / 20. stück Geschütz. 1200. Kugln / 60. centner Puluer / 20. centner Bley / 26. centner Lunten.
+  cs: |-
+    V těchto 4 galérách bylo 362 vojáků a 362 lodníků,[^6] 20 děl, 1200 koulí, 60 centů střelného prachu, 20 centů olova a 26 centů doutnáku.
+- typ: odstavec
+  de: |-
+    Also das in dieser Armada seind 130. Schiff / welche alle seind geladen gewest mit 57868. last. In dieser Armada. 9295. Soldaten / 8052. Schiffleut / machen 27375. personen Freywilligers auff jhr eigene kosten 124. Jhre diener. 455. 2441. stück grob Geschütz / darunder seind allerley auß metallen / 1497. vnd 934. von Eiser / 23090. kuglen / 5175. centner Puluer / 238. centner Bley / 1151. centner Lunten / Viel süß Wasser / Hültze Schüsseln / Schalen zur prouision / Leuchten / kleine grosse Lampen / Nägel / Ochsenheut vor reparation der Schiffe / wo sie durchschossen würden. Viel Tartschen von Wachs / auch viel Kertzen von Vnschlit Viel Secke klein vnnd groß / einer ellen lang.
+  cs: |-
+    V tomto loďstvu {Armada} je tedy 130 lodí, které dohromady nesly 57868 lastů.[^7] Bylo v něm 9295 vojáků a 8052 lodníků; to dělá 27375 osob.[^8] Dobrovolníků na vlastní náklady 124, jejich sluhů 455. Těžkých děl 2441, z toho 1497 všelijakých z kovu[^9] a 934 ze železa; 23090 koulí, 5175 centů střelného prachu, 238 centů olova a 1151 centů doutnáku.[^10] [Dále] mnoho sladké vody, dřevěné mísy, misky na stravu, lucerny, malé i velké lampy, hřebíky a volské kůže na opravu lodí, kdyby byly prostřeleny. Mnoho voskových pochodní,[^11] také mnoho lojových svíček. Mnoho pytlů, malých i velkých, loket {ellen} dlouhých.
+- typ: seznam
+  de:
+  - 5000. par newer Schuh.
+  - 11000. par gemeine Schuh.
+  cs:
+  - 5000 párů nových bot.
+  - 11000 párů obyčejných bot.
+poznamky:
+- n: 1
+  text: Patrně Nuestra Señora del Pilar, zaragozská Panna Maria na sloupu.
+- n: 2
+  text: |-
+    „Liebde“ zde zřejmě překládá španělské „caridad“, tedy láska k bližnímu, milosrdenství.
+- n: 3
+  text: |-
+    Tisk „S. Franciscus Austerus geburt“ je zkomolený. Novodobý seznam lodí Armady má na tomto místě La Concepción Francisco de Latero, tedy loď Početí [Panny Marie] rozlišenou jménem majitele – podobně jako „Johannis empfengnuß / Del cano“ na [[029|s. 29]].
+- n: 4
+  text: |-
+    Obě jména jsou zkomolená. Novodobý seznam lodí Armady tu má La Concepción de Valmeseda (Valmaseda v Biskajsku) a La Concepción de Somanila.
+- n: 5
+  text: |-
+    Tisk zde „Jacob de Medraue“, na [[034|s. 34]] „Diego de Mediane“ (Diego je španělská podoba jména Jakub).
+- n: 6
+  text: |-
+    Stejný počet vojáků i lodníků je podezřelý, snad jde o opakování téhož čísla v sazbě.
+- n: 7
+  text: |-
+    Udané součty eskadr dávají 56757 lastů, s vypsanými pataši (1580) by bylo 58337. Lodí je podle jednotlivých oddílů 131.
+- n: 8
+  text: |-
+    9295 a 8052 je jen 17347. Patrně má být 19295 vojáků; to by s lodníky dalo 27347. Součet počtů udaných u jednotlivých oddílů je 17157 vojáků (s opravou 278 na 2780 na [[031|s. 31]] pak 19659) a 8070 lodníků.
+- n: 9
+  text: |-
+    „Metall“ – dělový kov, tedy bronz. 1497 a 934 je dohromady 2431, o deset méně než udaných 2441; součet po eskadrách je 2334.
+- n: 10
+  text: |-
+    Součty po eskadrách: 124645 koulí, 4523 centů prachu, 1848 centů olova, 1070 centů doutnáku. Udaných 23090 koulí by stačilo sotva na samu kastilskou eskadru (23040), patrně tedy vypadla číslice (snad 123090). Také u olova nejspíš chybí tisícovka (1238).
+- n: 11
+  text: |-
+    Tisk „Tartschen“ (pavézy); u vosku jde nejspíš o „Tortschen“ – pochodně.

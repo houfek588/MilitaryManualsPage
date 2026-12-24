@@ -1,0 +1,124 @@
+id: '150'
+list: '150'
+strana: verso
+sken: 174
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    deren auch etliche gezeichnet / auch ein jeder Krießgs erfahrner selbest anzuordnen weiß / so will ich mit diesen wenigen den titulum von der Exercitijs beschliessen.
+  cs: |-
+    jsou některé z nich i nakresleny a každý, kdo je zkušený ve válce, je také sám umí zařídit, chci tímto málem kapitolu o cvičeních uzavřít.
+- typ: odstavec
+  de: |-
+    Es dienen aber solche Exercitia darzu / das der Kriegsman vff mancherley weise / vnd wie es die nohtturfft erfordert / sich in ordnung begeben / vnd zun treffen nach gelegenheit sich fertig machen kan: vnd mag solches alles nuhrt mit wenig worten zu wege gebracht werden / da man ausserhalb diesem sonstet grosse mühe vnd arbeit / ja auch gefahr außstehen muß vnd sindt solche Worte.
+  cs: |-
+    Tato cvičení {Exercitia} slouží k tomu, aby se válečník {Kriegsman} dokázal mnoha způsoby a podle potřeby postavit do šiku {ordnung} a podle okolností se připravit ke střetnutí {treffen}. A toho všeho se dá dosáhnout jen několika slovy, kdežto bez nich je třeba podstoupit velkou námahu a práci, ba i nebezpečí. Ta slova jsou:
+- typ: seznam
+  de:
+  - Machet reyen /
+  - Machet glieder /
+  - Gar rechts vmb /
+  - Gar lincks vmb /
+  - Her stelt euch /
+  - Lincks öffnet die reyen /
+  - Lincks schliesset die reyen /
+  - Rechts öffnet die reyen /
+  - Lincks öffnet die reyen /
+  - Für sich schliesset die reyen /
+  - Hinder sich schliesset die reyen /
+  - Vor sich schliesset die glidt /
+  - Hinder sich schliesset die glid
+  - Für sich öffnet die gliedt /
+  - Hinder sich öffnet die glidt /
+  - Rechts doppelt die reyen /
+  - Lincks doppelts die reyen /
+  - Rechts kehret die glidt /
+  - Halb rechts vmb /
+  - Halb lincks vmb /
+  - Lincks kehret die glidt /
+  - Rechts kehret die reyen /
+  - Lincks kehret die reyen /
+  - Vnnd also auch mit den schwencken /
+  - Item Chargiret Reyen weise /
+  - Chargiret Glieder weise /
+  - Chargiret a flanck /
+  - Chargiret poursueta /
+  - Chargiret in retrette /
+  - Item Saluiret durch die glieder /
+  - Saluiret durch die reyen /
+  - Vnd was der Exercitien mehr seyn / vnd jhre besondere nahmen haben.
+  cs:
+  - Utvořte zástupy {reyen}!
+  - Utvořte řady {glieder}!
+  - Vpravo čelem vzad!
+  - Vlevo čelem vzad!
+  - Do původního postavení!
+  - Vlevo rozestupte zástupy!
+  - Vlevo semkněte zástupy!
+  - Vpravo rozestupte zástupy!
+  - Vlevo rozestupte zástupy![^1]
+  - Vpřed semkněte zástupy!
+  - Vzad semkněte zástupy!
+  - Vpřed semkněte řady!
+  - Vzad semkněte řady!
+  - Vpřed rozestupte řady!
+  - Vzad rozestupte řady!
+  - Vpravo zdvojte {doppelt} zástupy!
+  - Vlevo zdvojte zástupy!
+  - Vpravo převraťte řady!
+  - Vpravo vbok!
+  - Vlevo vbok!
+  - Vlevo převraťte řady!
+  - Vpravo převraťte zástupy!
+  - Vlevo převraťte zástupy!
+  - A stejně tak i se zatáčením {schwencken}.
+  - 'Dále: Palte za pochodu {Chargiret} po zástupech![^2]'
+  - Palte za pochodu po řadách!
+  - Palte za pochodu do flanky {flanck}!
+  - Palte za pochodu při pronásledování!
+  - Palte za pochodu při ústupu!
+  - 'Dále: Palte na místě {Saluiret} skrze řady!'
+  - Palte na místě skrze zástupy!
+  - A co je cvičení dalších a mají své zvláštní názvy.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    19. Folgt weiter / von der Musterschreiberey / so einem jeden Hauptman vnd Oberkeit / auch den Musterschreibern / zuwissen / dienstlich ist /
+  cs: |-
+    19. Následuje dále o přehlídkovém písařství, jehož znalost je užitečná každému hejtmanovi {Hauptman} a vrchnosti {Oberkeit} i přehlídkovým písařům {Musterschreibern}
+- typ: odstavec
+  de: |-
+    ITtem Ein Feldtherr begeret ein Feldtlein Knecht zu werben / von einem Hauptman / vnd gemustert ins Feldt zu lieffern / das soll 300. Mann starck seyn / dergestalt vnd also:
+  cs: |-
+    Dále, válečný pán {Feldtherr} žádá od hejtmana, aby naverboval praporec knechtů {Knecht}[^3] a po přehlídce ho dodal do pole. Ten má mít 300 mužů, a to takto:
+- typ: seznam
+  de:
+  - 82. Doppelsöldner / mit Harnisch vnd langen Spiessen.
+  - 18. Hellbartirer / mit Harnisch vnd Hellebarten.
+  - 14. Doppelsöldner mit Harnisch vnd Schlachtschwerdten
+  - 42. Muschketierer oder Gabelschützen / mit Muschketen.
+  - 144. Gemeiner Schützen / mit langen Perschröhren.
+  - 300. Mann.
+  cs:
+  - |-
+    82 dvojžoldnéřů {Doppelsöldner} ve zbroji {Harnisch} a s dlouhými píkami {langen Spiessen}.
+  - 18 halapartníků ve zbroji a s halapartnami {Hellebarten}.
+  - 14 dvojžoldnéřů ve zbroji a s obouručními meči {Schlachtschwerdten}.
+  - 42 mušketýrů {Muschketierer} neboli střelců s vidlicí, s mušketami.
+  - 144 obyčejných střelců {Schützen} s dlouhými ručnicemi[^4].
+  - 300 mužů.
+poznamky:
+- n: 1
+  text: |-
+    Povel se v tisku opakuje; podle pořadí by na tomto místě mělo být „Vpravo semkněte zástupy“ (Rechts schliesset die reyen).
+- n: 2
+  text: |-
+    „Chargiret“ a „Saluiret“ překládáme podle výkladu na [[148|s. 148]] a [[149|149]]. Slova „a flanck“, „poursueta“ a „in retrette“ jsou zkomolené francouzské výrazy pro flanku (bok), pronásledování a ústup.
+- n: 3
+  text: V tisku chybně „Feldtlein“ místo „Fendtlein“.
+- n: 4
+  text: |-
+    V tisku „Perschröhren“: patrně dlouhé ručnice, jakých se užívalo i k lovu (Pirschrohr). Na [[151|s. 151]] mají titíž střelci „Herrenrohr“.

@@ -1,0 +1,61 @@
+id: '119'
+list: '119'
+strana: recto
+sken: 143
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Rechnung vnd vberschlagung der Hackenschützen / in sonderliche theil geordnet werden.
+  cs: |-
+    výpočet a odhad střelců z hákovnic {Hackenschützen} rozdělen na zvláštní díly.
+- typ: odstavec
+  de: |-
+    Es werden auch vnder den Landtßknechten Schlachtordnungen / mit oder durch den Igel mit gesenckten Spiessen geschrenckt / Creutzweiß oder durch den Dreyangel / vbereinander geschrenckt / vnnd dermassen beschlossen gemacht / das wider Roß noch Mann vor den spitzen der Spießeisen einbrechen oder dringen mag / darunter vnd ein auch Schützen getheilt vnnd geführt werden.
+  cs: |-
+    Mezi lancknechty {Landtßknechten} se stavějí také bitevní šiky {Schlachtordnungen} na způsob ježka {Igel}, v nichž se sklopené píky {Spiessen} zkříží: kladou se přes sebe buď do kříže, nebo do trojúhelníku {Dreyangel} a šik se uzavře tak, že před hroty píkových želez nemůže dovnitř vniknout ani se protlačit kůň ani muž. Mezi ně se rozdělí a zařadí i střelci {Schützen}.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    16. Ein Vnderricht / mit Arkoley vnnd grobem Geschütz vmb zugehen / vnd mit mancherley Fewerwerck / gegen dem Feinde zugebrauchen.
+  cs: |-
+    16. Poučení, jak zacházet s dělostřelectvem {Arkoley} a těžkými děly a jak užívat rozličných ohňostrojů {Fewerwerck} proti nepříteli
+- typ: odstavec
+  de: |-
+    ERstlich / So ein Herr wil ein Zeughauß mit gutem Geschütz recht zieren vnd bestellen / so muß er haben einen guten Büchsenmeister / der den Büchsengiessern alle Sachen recht angeben kan mit Giessen / fassen / vnd aller bereitschafft zu machen / biß sie auch die Räder vnd gute starcke Wägen kommen / ein jedes Stück nach seiner gelegenheit / wie es sein soll / in Vestung oder zu Felde / wann man die gegen dem Feinde bedarff / das man nur fort zeugt damit.
+  cs: |-
+    Předně: chce-li pán zbrojnici {Zeughauß} řádně vyzdobit a opatřit dobrými děly, musí mít dobrého puškaře {Büchsenmeister}, který umí litcům děl {Büchsengiessern} správně zadat všechny věci, jak mají děla lít, osazovat do lafet a zhotovit veškerou výstroj, až se dostanou na kola a dobré silné vozy,[^1] každé dělo podle svého určení, jak má být, v pevnosti {Vestung} nebo v poli, aby se s nimi, až jich bude proti nepříteli potřeba, mohlo rovnou vytáhnout.
+- typ: odstavec
+  de: |-
+    Zum anderen / wil man Stück giessen / sie seindt groß oder klein / so soll der Giesser allewege nemen / sechs Centner Glockenspeiß / vnnd fünff Centner Kupffer / ein Centner Zinn / so gehet von den zwölff Centnern einer abe / aber es wirdt ein gute Metall darauß / etliche nemen auch Gallhundt vnd Bleyweiß darunter / so werden die Stück fein Goltfarb.
+  cs: |-
+    Za druhé: chtějí-li se lít děla, ať velká, nebo malá, má litec pokaždé vzít šest centů zvonoviny {Glockenspeiß}, pět centů mědi a jeden cent cínu; z těch dvanácti centů jeden ubude, ale vznikne z toho dobrý kov. Někteří k tomu přidávají ještě galmej[^2] a olovnatou bělobu, a pak jsou děla pěkně zlatové barvy.
+- typ: odstavec
+  de: |-
+    Zum dritten / So muß man haben zwölfferley Stück vnnd Geschütz / Das erste soll heissen ein Scharffetinlein / das soll drey Centner wiegen / vnnd ein pfundt Eysen schiessen / vnd soll sieben werck schuh lang sein / vnnd bey dem Puluersack drey Kugeln dick / vnd bey dem Mundtloch zwo Kugelen dick sein / vnnd mit Halb Kugelschwer guten Schlangenpuluer geladen werden.
+  cs: |-
+    Za třetí: je třeba mít dvanáct druhů děl. První se má jmenovat serpentina {Scharffetinlein}: má vážit tři centy a střílet jednu libru železa, má být sedm dílenských stop {werck schuh} dlouhá, u prachového pytle {Puluersack} tři koule tlustá a u ústí {Mundtloch} dvě koule tlustá[^3] a nabíjet se má dobrým kulverinovým prachem {Schlangenpuluer}[^4] o váze poloviny koule.
+- typ: odstavec
+  de: |-
+    Das ander Stück / soll heissen ein Falckenetlein / das soll fünff Centner wiegen / vnd ein pfundt Eysen schiessen / sieben werckschuh lang / bey dem Puluersack drey / vnd bey dem Mundtloch zwo Kugeln dick seyn / mit halb kugelschwer geladen werden.
+  cs: |-
+    Druhé dělo se má jmenovat falkonet {Falckenetlein}: má vážit pět centů a střílet jednu libru železa, být sedm dílenských stop dlouhé, u prachového pytle tři a u ústí dvě koule tlusté a nabíjet se prachem o váze poloviny koule.
+- typ: odstavec
+  de: |-
+    Das dritte Stück / heist ein Feldschlange / vnnd soll drey pfundt Eysen
+  cs: |-
+    Třetí dělo se jmenuje polní kulverina {Feldschlange} a má střílet tři libry
+poznamky:
+- n: 1
+  text: |-
+    V tisku „biß sie auch die Räder … kommen“; „auch“ je patrně tisková chyba za „auff“ (na kola).
+- n: 2
+  text: |-
+    Tisk má zřetelně „Gallhundt“; patrně zkomolené „Galmey“ (galmej, zinková ruda), výklad je nejistý.
+- n: 3
+  text: |-
+    Tloušťka se udává v průměrech koule; míní se patrně vnější průměr hlavně, ne síla její stěny.
+- n: 4
+  text: Prach určený pro dlouhá děla, kulveriny („Schlangen“).

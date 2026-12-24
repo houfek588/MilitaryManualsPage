@@ -1,0 +1,207 @@
+id: '160'
+list: '160'
+strana: verso
+sken: 184
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - - Blasius von N.
+    - '136.'
+    - Brosius von N.
+    - '246.'
+  - - Benignus von N.
+    - '153.'
+    - Basilius von N.
+    - '259.'
+  cs:
+  - - Blasius z N.
+    - '136'
+    - Brosius z N.
+    - '246'
+  - - Benignus z N.
+    - '153'
+    - Basilius z N.
+    - '259'
+- typ: nadpis
+  uroven: 3
+  de: C. Das dritte blat.
+  cs: C. Třetí list
+- typ: tabulka
+  de:
+  - - Conradt von N.
+    - '9.'
+    - Cunibertus von N.
+    - '98.'
+  - - Christoff von N.
+    - '8.'
+    - Chrysostomus von N.
+    - '111.'
+  - - Christianus von N.
+    - '19.'
+    - Cornelius von N.
+    - '113.'
+  - - Cleophas von N.
+    - '15.'
+    - Carl von N.
+    - '109.'
+  - - Crispinus von N.
+    - '21.'
+    - Caspar von N.
+    - '97.'
+  - - Clauß von N.
+    - '44.'
+    - Cyprianus von N.
+    - '291.'
+  - - Calixtus von N.
+    - '64.'
+    - Curdt von N.
+    - '290.'
+  - - Cyriacus von N.
+    - '27.'
+    - Cristoff von N.
+    - '197.'
+  - - Clemens von N.
+    - '72.'
+    - Clauß von N.
+    - '162.'
+  cs:
+  - - Conradt z N.
+    - '9'
+    - Cunibertus z N.
+    - '98'
+  - - Christoff z N.
+    - '8'
+    - Chrysostomus z N.
+    - '111'
+  - - Christianus z N.
+    - '19'
+    - Cornelius z N.
+    - '113'
+  - - Cleophas z N.
+    - '15'
+    - Carl z N.
+    - '109'
+  - - Crispinus z N.
+    - '21'
+    - Caspar z N.
+    - '97'
+  - - Clauß z N.
+    - '44'
+    - Cyprianus z N.
+    - '291'
+  - - Calixtus z N.
+    - '64'
+    - Curdt z N.
+    - '290'
+  - - Cyriacus z N.
+    - '27'
+    - Cristoff z N.
+    - '197'
+  - - Clemens z N.
+    - '72'
+    - Clauß z N.
+    - '162'
+- typ: odstavec
+  de: |-
+    Also vnd dergleichen / mag man so viel bletter im Register ordiniren / als Buchstaben im A. B. C. seind / hernach die zal der Bletter / durch das gantze Buch setzen / gleich als wie ein Statt vnd Gerichtsbüchern / vnd ist ein allgemeine form vnd weiß.
+  cs: |-
+    Takto a podobně lze v rejstříku {Register} uspořádat tolik listů, kolik je písmen v abecedě, a potom listy v celé knize očíslovat, stejně jako v městských a soudních knihách.[^1] Je to všeobecně užívaná podoba a způsob.
+- typ: nadpis
+  uroven: 2
+  de: Register / wie man soll Rottenweiß außtheilen.
+  cs: Rejstřík, jak se má rozdělovat po rotách {Rottenweiß}
+- typ: tabulka
+  de:
+  - - Ewaldt N. von N. Rottmeister / seindt 8 in der Rotte.
+    - |-
+      8. Königs thaler / 100. pfundt Fleisch 18. reyhen Brodt / 168 maß Bier / 16. pfundt Käß / 16. pfundt Butter / 48. ellen Tuchs / den N. Aprilis genommen / auff sein gantze Rotte / Anno.
+    - ''
+  - - Hans N. von N. Rottmeister seindt 7. in der Rotte.
+    - 7. Reichsthaler.
+    - auff sein gantze Rotte genommen / den N. Aprilis / Anno
+  - - ''
+    - 63. pfundt Fleisch.
+    - ''
+  - - ''
+    - 14. reyen Brodt.
+    - ''
+  - - ''
+    - 147. maß Bier.
+    - ''
+  - - ''
+    - 14. pfundt Käß.
+    - ''
+  - - ''
+    - 14. pfundt Butter.
+    - ''
+  - - ''
+    - 21. pfundt Speck.
+    - ''
+  - - Dietrich N. von N. Rotmeister / seindt 5. in der Rotte.
+    - 5. Gülden.
+    - auff sein gantze Rotte genommen / den N. May / Anno
+  - - ''
+    - 45. pfundt Fleisch.
+    - ''
+  - - ''
+    - 10. reyen Brodt.
+    - ''
+  - - ''
+    - 10. pfundt Butter.
+    - ''
+  - - ''
+    - 39. ellen Tuchs.
+    - ''
+  cs:
+  - - Ewaldt N. z N., rotmistr {Rottmeister}; v rotě {Rotte} je jich 8
+    - |-
+      8 královských tolarů, 100 liber masa, 18 řad chleba[^2], 168 mázů {maß}[^3] piva, 16 liber sýra, 16 liber másla, 48 loktů sukna převzal dne N. dubna na celou svou rotu léta [N.]
+    - ''
+  - - Hans N. z N., rotmistr; v rotě je jich 7
+    - 7 říšských tolarů
+    - převzal na celou svou rotu dne N. dubna léta [N.]
+  - - ''
+    - 63 liber masa
+    - ''
+  - - ''
+    - 14 řad chleba
+    - ''
+  - - ''
+    - 147 mázů piva
+    - ''
+  - - ''
+    - 14 liber sýra
+    - ''
+  - - ''
+    - 14 liber másla
+    - ''
+  - - ''
+    - 21 liber slaniny
+    - ''
+  - - Dietrich N. z N., rotmistr; v rotě je jich 5
+    - 5 zlatých
+    - převzal na celou svou rotu dne N. května léta [N.]
+  - - ''
+    - 45 liber masa
+    - ''
+  - - ''
+    - 10 řad chleba
+    - ''
+  - - ''
+    - 10 liber másla
+    - ''
+  - - ''
+    - 39 loktů sukna
+    - ''
+poznamky:
+- n: 1
+  text: |-
+    V tisku „ein Statt vnd Gerichtsbüchern“, správně patrně „in Statt- vnd Gerichtsbüchern“.
+- n: 2
+  text: |-
+    Řada (Reihe) chleba je počet bochníků nebo žemlí spečených v řadě k sobě; vychází tu zpravidla dvě řady na muže. Přesný počet kusů autor neuvádí.
+- n: 3
+  text: |-
+    Vychází tu 21 mázů na muže, tedy tři denně na týden; stejnou denní dávku uvádí autor na [[133|s. 133]].

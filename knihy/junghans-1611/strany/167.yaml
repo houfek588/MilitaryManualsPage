@@ -1,0 +1,93 @@
+id: '167'
+list: '167'
+strana: recto
+sken: 191
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - - Wilhelm von N. der 10. namen im Register
+    - 14. fl. Frantz von N. auff die Besoldung gut gethan / den N. Anno
+  - - Hans von N. ist der 16. namen im Register
+    - 12. fl. Heinrich von N. vnterhalten / den N. Anno
+  - - ''
+    - Lorentz von N. zum andernmal auff diesen nahmen gut gethan.
+  - - Simon von N. ist der 18. namen im Regist.
+    - 12. fl. Ludwig von N. vnterhalten / den N. Anno
+  - - Conrad von N. ist der 22. namen im Register.
+    - |-
+      12. fl. Caspar von N. vnterhalten / den N. Anno auff die Besoldung gut gethan.
+  - - ''
+    - Adam von N. zum andernmall auff die Besoldung vnterhalten.
+  - - Christoff von N. ist der 28. namen im Register.
+    - 12. fl. Peter von N. vnterhalten / den N. Anno
+  - - ''
+    - Paulus von N. zum andernmal auff die Besoldung gut gethan.
+  cs:
+  - - Wilhelm z N., 10. jméno v rejstříku {Register}
+    - 14 zl. Frantz z N. uznán na ten žold {Besoldung} dne N. léta [N.]
+  - - Hans z N. je 16. jméno v rejstříku
+    - 12 zl. Heinrich z N. přijat do služby dne N. léta [N.]
+  - - ''
+    - Lorentz z N. jako druhý uznán na toto jméno
+  - - Simon z N. je 18. jméno v rejstříku
+    - 12 zl. Ludwig z N. přijat do služby dne N. léta [N.]
+  - - Conrad z N. je 22. jméno v rejstříku
+    - |-
+      12 zl. Caspar z N. přijat do služby dne N. léta [N.], uznán na ten žold
+  - - ''
+    - Adam z N. jako druhý přijat na ten žold
+  - - Christoff z N. je 28. jméno v rejstříku
+    - 12 zl. Peter z N. přijat do služby dne N. léta [N.]
+  - - ''
+    - Paulus z N. jako druhý uznán na ten žold
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Wie man die newen Namen hinden in das Zalregister nach einander schreiben sol / mit der Besoldung / wie sie in dem Lücken Register stehen.
+  cs: |-
+    Jak se mají nová jména zapisovat jedno po druhém dozadu do výplatního rejstříku {Zalregister}, s žoldem, jak stojí v rejstříku mezer {Lücken Register}
+- typ: tabulka
+  de:
+  - - den 3. Martij / Anno
+    - Michael von N. einen Monat soldt empfangen / den N. Anno
+    - 18. fl.
+  - - den 9. Martij / Anno
+    - Daniel von N. einen Monat soldt bekommen / den N. Anno
+    - 16. fl.
+  - - den 12. Martij / Anno
+    - Herman von N. einen Monat soldt kriegen.
+    - 10. fl.
+  - - den 22. Martij / Anno
+    - Zacharias von N. einen Monat soldt empfangen.
+    - 12. fl.
+  - - den 25. May / Anno
+    - Andreas von N. einen Monat soldt empfangen.
+    - 14. fl.
+  - - den 28. May / Anno
+    - Lampert von N. einen Monat soldt bekommen.
+    - 10. fl.
+  cs:
+  - - dne 3. března léta [N.]
+    - Michael z N. dostal žold za jeden měsíc dne N. léta [N.]
+    - 18 zl.
+  - - dne 9. března léta [N.]
+    - Daniel z N. dostal žold za jeden měsíc dne N. léta [N.]
+    - 16 zl.
+  - - dne 12. března léta [N.]
+    - Herman z N. dostal žold za jeden měsíc
+    - 10 zl.
+  - - dne 22. března léta [N.]
+    - Zacharias z N. dostal žold za jeden měsíc
+    - 12 zl.
+  - - dne 25. května léta [N.]
+    - Andreas z N. dostal žold za jeden měsíc
+    - 14 zl.
+  - - dne 28. května léta [N.]
+    - Lampert z N. dostal žold za jeden měsíc
+    - 10 zl.
+- typ: nadpis
+  uroven: 3
+  de: Ende der Register vber Fußvolck.
+  cs: Konec rejstříků pro pěchotu {Fußvolck}

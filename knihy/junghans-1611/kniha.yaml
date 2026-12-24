@@ -1,0 +1,62 @@
+id: junghans-1611
+nazev: Válečný řád na vodě i na souši
+nazev_orig: 'KriegsOrdnung, zu wasser vnd Landt'
+podtitul: 'Kurtzer vnd Eigentlicher Vnderricht, aller Kriegshändel, so geübet werden vnd im brauch sein, sampt nützlichen darbey angezogenen Bericht, Schlachtordnungen zu machen …'
+autor: Adam Junghans von der Olnitz
+autor_razeni: 'Junghans, Adam'   # klíč abecedního řazení v Knihovně (příjmení, jméno)
+autor_zivot: 'činný na konci 16. století; podle titulního listu bývalý velitel a přehlídkový písař (Musterschreiber)'
+vydani: 'Kolín nad Rýnem, Wilhelm Lützenkirchen, 1611 (podle titulu čtvrté vydání, rozšířené)'
+rok: 1611
+katalog: 'BVB BV012972988'
+rozsah: '[10] listů, 185 stran, [1] strana rejstříku, 4°'
+jazyk: de
+jazyk_orig: raná nová horní němčina
+popis: >-
+  Příručka z praxe najímaného vojska, kterou sepsal bývalý velitel a přehlídkový písař Adam Junghans: úřady u jízdy
+  i pěchoty, císařský služební list, soupis španělské Armady z roku 1588, artikulní list, hrdelní právo, právo
+  dlouhých pík a stanné právo, bitevní šiky, dělostřelectvo a ohňostroje, zásobování pevnosti, cvičení
+  s mušketou a píkou a vzory přehlídkových a výplatních rejstříků i průvodních listů.
+prekladatel: Přepis z OCR a skenu a překlad s pomocí LLM, 2026
+strankovani: strany
+strankovani_poznamka: úvodní listy a rejstřík čísla nemají
+strany_poznamka: >-
+  Úvod tvoří deset nestránkovaných listů: titulní list (sken 5), věnovací verše (sken 6), předmluva tiskaře Wilhelma
+  Lützenkirchena (skeny 7–12) a předmluva autora (skeny 13–24). Text je stránkován 1–185: strana N = sken N + 24.
+  Následuje rejstřík titulů (sken 210); skeny 1–4 a 211–214 jsou vazba a prázdné listy.
+zdroj_textu: >-
+  Německý text vychází z OCR Bavorské státní knihovny (bsb11111013) a je strana po straně opraven podle skenu
+  exempláře Státní knihovny v Řezně (999/Philos.2265).
+
+sken:
+  instituce: Bayerische Staatsbibliothek München
+  kratce: BSB
+  portal: digitale-sammlungen.de
+  paticka: 'Sken: Bayerische Staatsbibliothek München; exemplář Staatliche Bibliothek Regensburg (NoC-NC 1.0)'
+  signatura: 'Regensburg, Staatliche Bibliothek, 999/Philos.2265'
+  id: bsb11111013
+  url_dilo: https://www.digitale-sammlungen.de/de/view/bsb11111013
+  url_strana: https://www.digitale-sammlungen.de/de/view/bsb11111013?page={sken}
+  url_obrazek: https://api.digitale-sammlungen.de/iiif/image/v2/bsb11111013_{sken5}/full/{sirka},/0/default.jpg
+  licence: 'No Copyright – Non-Commercial Use Only (NoC-NC 1.0); digitalizace: Bayerische Staatsbibliothek München'
+  poznamka: 'Strana N = sken N + 24. Skeny 1–4 a 211–214 jsou desky a prázdné strany.'
+
+predsadka: [titul, venovani, predmluva-tiskare-1, predmluva-tiskare-2, predmluva-tiskare-3, predmluva-tiskare-4, predmluva-tiskare-5, predmluva-tiskare-6, predmluva-1, predmluva-2, predmluva-3, predmluva-4, predmluva-5, predmluva-6, predmluva-7, predmluva-8, predmluva-9, predmluva-10, predmluva-11, predmluva-12]
+
+poznamky_k_prekladu: |
+  ZDROJ ORIGINÁLU: OCR BSB (zdroje/ocr_bsb/NNNN.txt, NNNN = sken) je jen pomůcka – pravidelně plete ſ/f, ck/k, tz/k,
+  ß/f, ü/u, n/u a rozhazuje sloupce a tabulky. Rozhoduje sken. Zachovej pravopis tisku (vnd/vnnd, auff, Kriegsleut,
+  Proffoß, Munsterschreiber, Arkoley), rozepiš zkratky (vñ → vnd, ē → en/em, dz → das, ꝛc. → etc., Herꝛ → Herr).
+  Vynech živé záhlaví („Kriegs Ordnung“ / „Adam Junckhans.“, „Vorrede an den Leser“), čísla stran, signatury a kustody.
+
+  STRUKTURA: úroveň 1 = titul, obě předmluvy, velké oddíly (Hauptleute/Rittmeister Befelch s. 1, „Folget was eines
+  jeden Ampt“ s. 5, Kayserliche Bestallung s. 22, Schifforddinantz s. 28, artikulní list, hrdelní právo, Spießrecht,
+  Standrecht, číslované oddíly 10.–23., závěr „Zum Beschluß“, Register); úroveň 2 = kapitoly a úřady uvnitř oddílu,
+  řeči a odpovědi velitelů; úroveň 3 = drobné mezinadpisy („Antwort.“, „Frage.“, „Zum ersten.“, „Weiter.“).
+  Číslo oddílu sázené nad nadpisem patří do nadpisu („12. Folgen nun etliche …“).
+
+  TERMINOLOGIE: podle glosáře. Oberst/Oberster = plukovník (velitel celého vojska = vrchní velitel), Oberkeit =
+  vrchnost, Hauptman = hejtman, Fendlin/Fendlein = praporec, Fahne Reuter = korouhev jezdců, Geschwader = švadrona,
+  Kriegsleute = válečníci, Landsknecht = lancknecht, Musterung = přehlídka, Musterschreiber/Munsterschreiber =
+  přehlídkový písař, Munsterrolla = přehlídková rolle, Lückenregister = rejstřík mezer, Lücke = mezera (uvolněné
+  místo v rejstříku), Lauffgelt = běžné, Gliedt = řada (vedle sebe), Reye/Rotte = zástup (za sebou), Vmbstandt = kruh
+  přihlížejících, Vorsprecher = řečník, Vrtheil = rozsudek, Schelm = padouch, Item = „Dále“ (bez dvojtečky).

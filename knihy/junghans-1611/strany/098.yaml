@@ -1,0 +1,51 @@
+id: 098
+list: '98'
+strana: verso
+sken: 122
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Vrkundtlich Mandat Vand Beweiß oder Zeugnuß / eines gantzen Fendleins Knechte / vber solche verlauffene Schelme /
+  cs: |-
+    Listinný mandát a důkaz neboli svědectví[^1] knechtů {Knechte} celého praporce {Fendleins} o takových uprchlých padouších,
+- typ: odstavec
+  de: |-
+    so man der Oberkeit oder dem Feldtherrn zu stellen muß / mit eines jeden Petschier vnd vnderzeigneter Handt bekräfftiget / ob der berüchtigen einer wol nach langer weile / mit erdachter gefinantzter Vrsach kommen / vnd sich entschüldigen wolt bey der Oberkeit / ohne befindtlich seyn der Kriegsleute / so jhn gescholten hetten / darnach vnd daruon mag man Copey vnd Abschrifften machen / an die Galgen vnd Pranger zu schlagen / dan man darff keine Siegel oder vnderzeichnete Handt mit an Galgen schlagen / nur den Eingang mit Hauptmans vnd Befelchhabers Namen / vnd hernach die Scheltwort. Wil man sie in andern Fürstenthumben auch schelten vnnd an Galgen schlagen / so muß es mit derselben Herrschafft vorwissen geschehen / wo nicht / jhnen zu straffen oder zu dulden heimstellen.
+  cs: |-
+    který se musí předložit vrchnosti {Oberkeit} nebo válečnému pánu {Feldtherrn}, stvrzený pečetí a vlastnoručním podpisem každého z nich – pro případ, že by snad některý z rozhlášených po dlouhé době přišel s vymyšleným a nastrojeným důvodem a chtěl se u vrchnosti ospravedlňovat v nepřítomnosti válečníků {Kriegsleute}, kteří ho [za padoucha] prohlásili. Podle něho lze pak pořídit kopie a opisy, které se přibíjejí na šibenice a pranýře; na šibenici totiž není třeba přibíjet pečeti ani podpisy, jen úvod se jménem hejtmana {Hauptmans} a velitelů {Befelchhabers} a potom slova hany. Mají-li být takto prohlášeni a přibiti na šibenici i v jiných knížectvích, musí se to stát s vědomím tamní vrchnosti; pokud ne, je třeba ponechat na ní, zda je potrestá, nebo strpí.
+- typ: odstavec
+  de: |-
+    ICh N. N. von N. Hauptman / beneben mir N. N. von N. Fendrich / N. N. von N. Leytenampt / N. N. von N. Feldtwebel / N. N. von N. Führer / N. N. von N. vnd N. N. von N. beyde gemeine Webel / hernach die Gefreyeten / adel vnd vnadel / in summa alle gemeine Kriegsleute sämptlichen / Thun kundt vnnd fügen hiemit zu wissen / Das hierunden beschriebene mit Namen / vnserm gnedigsten Churf. vnnd Herrn / etc. auß dem Felde von vnserm Fendlein entlauffen seind / als Ehr vnd Eydtvergessene / Trewlose / Meineidige / Feldtflüchtige Schem vnd Diebe / vnd jhrer Churf. Gn. das Gelt auß dem Beutel enttragen / vnnd nicht gethan / wie redlichen Kriegsleuten gebürt vnd woll anstehet. Dieweil sie in offentlichem Keyserlichem Rechten / mit dem Strang zum Todte verurtheilt seindt / vnnd der Stab vber sie zerbrochen ist / so seindt sie forthin nicht wirdig noch wehrt / im Lande zu leiden / bey frommen Leuten zu wohnen / oder mit einem redlichen Mann auß einer Kanne zu trincken / viel weniger in versamlung ehrlicher vnd redlicher Kriegsleut / in Feldtzügen oder Besatzungen / weder zu Wasser noch zu Lande / sondern wo sie angetroffen werden / soll man jhnen nemen was sie haben / hernachmals gehören sie an einen dürren vnd keinen grünen Baum zu hangen. Zu mehrer glaubhafftiger Vrkundt / mit eines jeden gewönlichem Petschafft / neben vnderschriebener Handt bekräfftiget.
+  cs: |-
+    Já N. N. z N., hejtman, a se mnou N. N. z N., praporečník {Fendrich}, N. N. z N., poručík {Leytenampt}, N. N. z N., šikovatel {Feldtwebel}, N. N. z N., vůdce {Führer}, N. N. z N. a N. N. z N., oba obecní šikovatelé {gemeine Webel}, dále svobodníci {Gefreyeten}, urození i neurození, zkrátka všichni obecní válečníci společně, oznamujeme a dáváme tímto na vědomí, že níže jmenovitě zapsaní utekli našemu nejmilostivějšímu kurfiřtu a pánu atd. z pole od našeho praporce jako cti a přísahy zapomenulí, věrolomní, křivopřísežní, z pole zběhlí padouši[^2] a zloději, odnesli Jeho kurfiřtské Milosti peníze z měšce a nezachovali se, jak se na poctivé válečníky sluší a patří. Protože byli veřejným císařským právem odsouzeni k smrti provazem a byla nad nimi zlomena soudní hůl {Stab}, nejsou napříště hodni ani důstojni, aby byli trpěni v zemi, bydleli mezi řádnými lidmi nebo pili s poctivým mužem z jedné konvice, tím méně [aby byli] ve shromáždění bezúhonných a poctivých válečníků na polních taženích {Feldtzügen} nebo v posádkách {Besatzungen}, na vodě ani na souši. Kde však budou zastiženi, má se jim vzít, co mají, a potom mají být oběšeni na suchém, a ne na zeleném stromě. Pro větší hodnověrnost této listiny stvrzeno obvyklou pečetí a vlastnoručním podpisem každého z nás.
+- typ: nadpis
+  uroven: 3
+  de: Der Schelmen Namen.
+  cs: Jména padouchů.[^3]
+- typ: tabulka
+  de:
+  - - N. N. von N.
+    - N. N. von R.
+  - - N. N. von N.
+    - N. N. von N.
+  - - N. N. von N.
+    - N. N. von N.
+  cs:
+  - - N. N. z N.
+    - N. N. z N.
+  - - N. N. z N.
+    - N. N. z N.
+  - - N. N. z N.
+    - N. N. z N.
+poznamky:
+- n: 1
+  text: |-
+    V tisku „Vand“ (patrně za „Vnnd“, „a“) a níže „vnderzeigneter“ (za „vnderzeichneter“) – tiskové chyby. Nadpis přechází v tisku bez předělu do následujícího odstavce.
+- n: 2
+  text: V tisku „Schem“ (za „Schelm“) – tisková chyba.
+- n: 3
+  text: |-
+    Vzor listiny: „N. N. z N.“ stojí místo jména a původu (nebo bydliště) zběha. V prvním řádku pravého sloupce je v tisku „von R.“, nejspíš záměna podobných liter R a N.

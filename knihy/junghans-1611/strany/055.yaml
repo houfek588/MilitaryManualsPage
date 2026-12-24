@@ -1,0 +1,50 @@
+id: '055'
+list: '55'
+strana: recto
+sken: 79
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Mutter am Stamm des Creutzes befahl / darbey solt jhr leben vnnd sterben / Trew vnd Ehr / Gut vnd Blut / Haut vnd Haar lassen vnd auffsetzen / vnd sollets euch lassen befohlen seyn / auß der rechten Hand in die lincke Hand / da euch beyde Arm abgeschossen oder gehawen wurden / solt jhrs in den Mund nemen / ist keine Hülff noch Rettung da / so verwickelt euch darein / vnd befehlet euch Gott / darine zusterben vnd zuerstechen lassen / als ein ehrlicher Mann / so habet jhr ewerem Ampt vor Gott vnd der Welt genug gethan.
+  cs: |-
+    matku poručil na kmeni kříže. Při něm máte žít i zemřít, nechat a nasadit pro něj věrnost a čest, statek a krev, kůži i vlasy, mít ho ve svém opatrování a [brát ho] z pravé ruky do levé. Kdyby vám byly ustřeleny nebo usekány obě paže, máte ho vzít do úst. Není-li pomoci ani záchrany, zaviňte se do něj a poručte se Bohu, abyste v něm zemřel a dal se probodnout jako čestný muž. Pak jste svému úřadu {Ampt} před Bohem i před světem učinil zadost.
+- typ: odstavec
+  de: |-
+    Dieweil dann ewer Ehr / Trawen vnd Glauben / darauff stehet so wollet jr dasselbe auch nicht vor geringe achten / an lose leichtfertige Diener lassen / oder befehlen sondern selbest bewaren So versehe ich mich auch / die redlichen Kriegsleut werden mit vnuerzagtem Hertzen bey euch stet vnnd fest halten / weil das Fendlin fleucht / vnd ein stück an der stangen ist / auch sampt euch in den Todt gehen / biß alles vber einen hauffen an der Wahlstatt liget / Gott geb euch glück darzu.
+  cs: |-
+    Protože na něm tedy stojí vaše čest, důvěra a víra, nemějte ho za nic nepatrného a nenechávejte ani nesvěřujte ho nespolehlivým, lehkovážným sluhům, nýbrž ho opatrujte sám. Očekávám také, že poctiví válečníci budou s neohroženým srdcem stále a pevně držet při vás, dokud praporec {Fendlin} vlaje a dokud je z něj na žerdi kus, a že s vámi půjdou i na smrt, dokud nebude všechno ležet na bojišti na jedné hromadě. Bůh vám k tomu dej štěstí.
+- typ: odstavec
+  de: |-
+    Wann nun ein Fendrich das Fedlein in seine Hände bekommen hat / sol ers mit allem fleiß bewahren vnnd bewachen lassen / besser als seinen eigen Leib / stets bey seinem Läger haben / vnnd keine nacht daruon bleiben / ohne vorwissen des Hauptmans / Er soll auch daruon nicht gehen / er soll es zuuor dem Führer oder dem Vnderfendrich befehlen / so von den Gefreyten darauff zu warten / bescheiden ist.
+  cs: |-
+    Když tedy praporečník {Fendrich} dostane praporec do svých rukou, má ho se vší pílí opatrovat a dávat střežit lépe než vlastní tělo, mít ho stále u svého lože[^1] a bez vědomí hejtmana {Hauptmans} od něj nezůstat ani jednu noc pryč. Nemá od něj také odcházet, dokud ho předtím nesvěří vůdci {Führer} nebo podpraporečníkovi {Vnderfendrich}, který je ze svobodníků {Gefreyten} určen, aby na něj dohlížel.
+- typ: odstavec
+  de: |-
+    Item Er sol auch nicht leichtfertig damit vmbgehen / in ander Leut Losament tragen jederman befühlen noch besehen lassen / auch nicht hin ins Feld werffen / vnd daruon lauffen / jederman lassen jeckerey damit treiben / vor dem Feinde in Stürmen oder Schlachten sol ers selbest tragen / vnd nicht auß den Henden nemen lassen / viel lieber das Leben verlieren / Dann mancher Kriegsman weiß noch verstehet nicht / was das Fendlin anlanget / vermeinent / es sey Daffend / vnd nichts mehr / wan es an ein außreissen gehet / so mag mans hinwerffen / vnd auch mit lauffen / ist nichts angelegen / oder mag einen langen Spieß daruor in die Feuste nemen.
+  cs: |-
+    Dále s ním také nemá zacházet lehkovážně, nosit ho do ubytování {Losament} jiných lidí a dávat každému osahávat a prohlížet; nemá ho ani pohodit v poli a odběhnout od něj a nechat každého, aby si s ním tropil bláznovství. Před nepřítelem, při útocích {Stürmen} nebo v bitvách, ho má nést sám a nedat si ho vzít z rukou, raději přijít o život. Mnohý válečník totiž neví ani nechápe, co praporec znamená. Myslí si, že je to taft a nic víc: když dojde na útěk, že ho lze odhodit a utíkat s ostatními, že na tom nezáleží, anebo že místo něj může vzít do pěstí dlouhou píku {Spieß}.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Folget weiter / wie ein Hauptmann die gemeinen Befelchhaber den gemeynen Knechten anzeigen vnnd vermeldet.
+  cs: |-
+    Následuje dále, jak hejtman představuje a oznamuje prostým knechtům {Knechten} nižší velitele {Befelchhaber}
+- typ: nadpis
+  uroven: 2
+  de: Leytenampt.
+  cs: Poručík {Leytenampt}
+- typ: odstavec
+  de: |-
+    ALso lieben Kriegsleut / nach dem jhr hier entgegen den Erbarn vnd Mannhafften N. N. von N. vor meinem Leytenampt ordinirn vnd setzen wil / welcher neben mir euch führen vnd vorstehen sol helffen / vnd in meinem abwesen an meine statt alle Sachen vnnd Befelch verrichten / als were ich selbest bey der Hand / vnd ist mein beger / jr wollet jn daruor erkennen / auff vnd annemen / allen gehorsam leisten / als mir selbest.
+  cs: |-
+    Nuže, milí válečníci, chci[^2] zde přítomného počestného a udatného N. N. z N. ustanovit a dosadit za svého poručíka. Ten má vedle mne pomáhat vás vést a být vám v čele a v mé nepřítomnosti vyřizovat na mém místě všechny věci a rozkazy, jako bych byl sám při ruce. Žádám si, abyste ho za takového uznali a přijali a prokazovali mu veškerou poslušnost jako mně samému.
+poznamky:
+- n: 1
+  text: |-
+    „Läger“ zde znamená lože, nocležiště praporečníka, ne ležení celého vojska. V tisku na začátku odstavce stojí „Fedlein“ místo „Fendlein“.
+- n: 2
+  text: |-
+    V tisku „nach dem jhr“, tiskovou chybou za „nach dem ich“; mluví hejtman.

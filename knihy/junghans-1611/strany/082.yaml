@@ -1,0 +1,91 @@
+id: 082
+list: '82'
+strana: verso
+sken: 106
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Parthey / einen zween oder drey Gerichtsleute zum Beystandt in seinen Raht nemen.
+  cs: |-
+    strana, vzít do své rady na pomoc jednoho, dva nebo tři přísedící {Gerichtsleute}.
+- typ: nadpis
+  uroven: 3
+  de: Der Schultheiß.
+  cs: Rychtář {Schultheiß}
+- typ: odstavec
+  de: Es sey euch ein Vorsprecher vergünnet / wie recht ist.
+  cs: Budiž vám povolen řečník {Vorsprecher}, jak je po právu.
+- typ: nadpis
+  uroven: 3
+  de: Der Beklagte.
+  cs: Obžalovaný
+- typ: odstavec
+  de: |-
+    Herr Schultheiß / Ich bitte vergünnet mir einen Vorsprecher auß dem Rechten / der mir das Wort redet / vnd meine entsüldigung vorbringet.
+  cs: |-
+    Pane rychtáři, prosím, povolte mi z přísedících soudu řečníka, který by za mě mluvil a přednesl mé ospravedlnění.
+- typ: nadpis
+  uroven: 3
+  de: Der Schultheiß.
+  cs: Rychtář
+- typ: odstavec
+  de: Ja / es sey euch ein Vorsprecher erlaubet.
+  cs: Ano, budiž vám řečník dovolen.
+- typ: nadpis
+  uroven: 3
+  de: Weiter.
+  cs: Dále
+- typ: odstavec
+  de: |-
+    Alsdann sollen die Vorsprecher / so Kläger vnd Beklagter gebetten vnd außgedinget haben / nicht auffstehen ohn erlaubnuß / bey straff eines Gülden.
+  cs: |-
+    Řečníci, které si žalobce a obžalovaný vyprosili a vymínili, pak nemají vstát bez dovolení, pod pokutou jednoho zlatého {Gülden}.
+- typ: nadpis
+  uroven: 3
+  de: Nemlich also sprechen.
+  cs: Mají totiž mluvit takto
+- typ: odstavec
+  de: |-
+    Herr Schultheiß / wolt jhr mir vergönnen auffzustehen / vnd dem Proffosen sein Wort fürzubringen?
+  cs: |-
+    Pane rychtáři, dovolíte mi vstát a přednést slovo za profouse {Proffosen}?
+- typ: nadpis
+  uroven: 3
+  de: Deß Beklagten Vorsprecher.
+  cs: Řečník obžalovaného
+- typ: odstavec
+  de: |-
+    Herr Schultheiß / wolt jr mir verlauben auffzustehen / vnnd dem guten Gesellen sein Wort zuthun / ins Recht einzubringen / nach erforderung seiner notturfft.
+  cs: |-
+    Pane rychtáři, dovolíte mi vstát, vést slovo tohoto dobrého druha {guten Gesellen} a přednést je k soudu, jak to jeho potřeba žádá?
+- typ: nadpis
+  uroven: 2
+  de: Wie sich ein jeder Vorsprecher ins Recht eindingen soll.
+  cs: Jak si má každý řečník u soudu vymínit své výhrady
+- typ: odstavec
+  de: |-
+    HErr Schultheiß vnd jr Richter / ich wil mich in das Göttliche / Keyserliche Recht auß vnd eingedinget haben / vnd alles auß vnd eingedinget haben / vnd alles außgenommen / was jm zum Rechten gedeyen oder nicht gedeyen möge. Das auch meine Wort keine krafft oder macht haben sollen / vom ersten zum andern / vom andern zum dritten / vnd so lange biß sein Mund selber ja darzu spricht.
+  cs: |-
+    Pane rychtáři a vy, přísedící {Richter}, chci si u božského císařského soudu vymínit a vyhradit a mít vymíněno, vyhrazeno a vyňato všechno,[^1] co mu [zastupovanému] může být u soudu k prospěchu nebo k neprospěchu. Také ať má slova nemají platnost ani moc, od prvního k druhému, od druhého ke třetímu, a to tak dlouho, dokud k tomu jeho vlastní ústa neřeknou ano.
+- typ: odstavec
+  de: |-
+    Im fall / da der gute Gesell nicht genug mit mir verwahrt würde sein / das ich jhm Sachen nicht nach notturfft in das Recht bringen köndte / so soll er mit meinem willen macht haben / einen anderen Vorsprecher an meine statt auß dem Rechten zu nemen / der jm seine Sachen kan besser vnd füglicher ins Recht bringen / doch außgenommene meinen Ehren vnd Erben ohne schaden vnd nachtheil.
+  cs: |-
+    Kdyby dobrý druh nebyl mnou dost zajištěn, protože bych nedokázal jeho věc přednést k soudu, jak je třeba, má mít s mým souhlasem moc vzít si místo mě z přísedících soudu jiného řečníka, který jeho věc umí přednést lépe a příhodněji; avšak s výhradou, že to nebude ke škodě a újmě mé cti ani mých dědiců.
+- typ: odstavec
+  de: |-
+    Hiemit beger ich Raht / Sprach vnd vmbfrage / wie dann das Göttliche / Keyserlich Recht vermag vnd außweist.
+  cs: |-
+    Tím žádám o radu, rozmluvu a dotazování {vmbfrage}, jak božské císařské právo dovoluje a ukazuje.
+- typ: odstavec
+  de: |-
+    Item / so ein Vorsprecher von wegen seiner Parthei woll beystandt nemen in seinen Raht auß dem Rechten / allein nicht mehr als drey / es were jm dann durch ein Vmbfrage erkant / Hat er nicht genug / so mag er auß
+  cs: |-
+    Dále, chce-li řečník jménem své strany vzít do své rady pomocníky z přísedících soudu, [smí], avšak ne více než tři, ledaže by mu to bylo přiznáno dotázáním přísedících. Nemá-li dost, smí si z
+poznamky:
+- n: 1
+  text: |-
+    V tisku se slova „auß vnd eingedinget haben/vnd alles“ opakují, zřejmě omylem sazeče.

@@ -1,0 +1,180 @@
+id: '033'
+list: '33'
+strana: recto
+sken: 57
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Man hat auch alles drin / was dienet das Geschütz zu führen / insonderheit zur not 20. Carthaunen aufs Land zu füren / auch 21. Feldstück / mit 3500. kugeln / welches in die vorige nicht begriffen seind.
+  cs: |-
+    Na lodích je také všechno, co slouží k převážení děl {Geschütz}, zvláště k tomu, aby se v případě potřeby dalo dopravit na pevninu 20 kartoun {Carthaunen}, a také 21 polních děl s 3500 koulemi {kugeln}, které nejsou zahrnuty v předchozím počtu.
+- typ: odstavec
+  de: |-
+    Auch ein grosse anzal Flachs / Werck / man führet auch in kasten Fendlin / darin die figur Christi steht gemahlet vnser lieben Frawen Bild / vnnd des Catholischen Königs Wapen. Damit man das Geschütz ans Land mag füren / darzu seind mit genommen in die schiff 40. Maulesel / mit Karren / Rädern / groß vnd klein / weit geleit / vnd das enge / alles dienlich zu solchem werck
+  cs: |-
+    Také je tu velké množství lnu a koudele. V truhlách se vezou i praporce {Fendlin}, na nichž je namalována postava Krista, obraz Naší milé Paní a erb katolického krále. Aby se děla dala dopravit na pevninu, bylo k tomu vzato na lodě 40 mezků s kárami a koly, velkými i malými, na široký i úzký rozchod, vše, co se k takové práci hodí.
+- typ: odstavec
+  de: |-
+    Das jenige so in der Armada beschrieben ist / füret man noch besonder / 7000 Rhor / 5000. Moscetten / mit aller zugehör / 10000. Spieß / 1000. Partisanen vnd Helleparten / 6000. Halbe Spieß / im fall es nötig ist zu Lande zu streiten / oder aber Stett zu belegeren vnd einzunemen / ist alle Rüstung da bereitet / in aller fürsichtigkeit.
+  cs: |-
+    Kromě toho, co je v loďstvu {Armada} sepsáno, se veze ještě zvlášť 7000 ručnic, 5000 mušket {Moscetten} se vším příslušenstvím, 10000 pík {Spieß}, 1000 partyzán {Partisanen} a halaparten {Helleparten} a 6000 půlpík {Halbe Spieß}. Pro případ, že by bylo třeba bojovat na zemi nebo obléhat a dobývat města, je tu se vší prozíravostí připravena všechna výzbroj.
+- typ: odstavec
+  de: |-
+    Bey dieser Armada seind gewesen 700. schantzengräber / sein auch lange Gabeln / alles zur notturfft / vnd schif / genant Vrcas / von 300. vnnd 700. last / in die 25. gewesen.
+  cs: |-
+    U tohoto loďstva bylo 700 zákopníků {schantzengräber}; jsou tu také dlouhé vidlice[^1] a vše potřebné. A lodí zvaných urky {Vrcas}, od 300 do 700 lastů {last}, bylo na 25.
+- typ: odstavec
+  de: Pataches von 70. vnd 100. last / solches zu führen.
+  cs: Pataše {Pataches} od 70 do 100 lastů, aby to vše převážely.
+- typ: odstavec
+  de: |-
+    Von den 130. schiffen seind 20. Carauelen / zu dienst der Armada / noch 10. frigetes schiff / jedes von 6. Riemen zur noth / was man dann zuthun gehabt / gewest.
+  cs: |-
+    Ze 130 lodí je 20 karavel {Carauelen} ke službě loďstvu. K tomu bylo ještě 10 lodí fregat,[^2] každá o 6 veslech, pro případ potřeby, kdyby bylo co na práci.
+- typ: nadpis
+  uroven: 2
+  de: Kurtze Summaria / der gantzen Armada des Catholischen Königs.
+  cs: Krátký souhrn celého loďstva katolického krále
+- typ: tabulka
+  de:
+  - - Soldaten auß Castilien
+    - '16933'
+  - - Auß Portugal
+    - '2000'
+  - - Waghälß
+    - '8052'
+  - - Der Waghälß diener
+    - '465'
+  - - Schützenmeister
+    - '267'
+  - - Doctores / Wundtärtzt / sampt jhren Dienern
+    - '163'
+  - - Allerley Geistliche Priester vnd Ordens leuth
+    - '180'
+  - - Edelleut vnd Diener des Hertzogen Hoff
+    - '22'
+  - - Ein General Procurator mit seinen Officianten / 17. Personen
+    - ''
+  - - Gerichts personen
+    - '19'
+  cs:
+  - - vojáci z Kastilie
+    - '16933'
+  - - z Portugalska
+    - '2000'
+  - - odvážlivci[^3]
+    - '8052'
+  - - sluhové odvážlivců
+    - '465'
+  - - střelmistři[^4]
+    - '267'
+  - - doktoři a ranhojiči se svými sluhy
+    - '163'
+  - - všelijací duchovní, kněží a řeholníci
+    - '180'
+  - - šlechtici a služebníci z vévodova dvora
+    - '22'
+  - - generální prokurátor[^5] se svými úředníky, 17 osob
+    - ''
+  - - soudní osoby
+    - '19'
+- typ: odstavec
+  de: |-
+    Also gerechnet / das alle Personen so bey dieser Armada gewest seindt / die man speisen müssen / strecket sich in die 30693.
+  cs: |-
+    Podle toho se počet všech osob, které u tohoto loďstva byly a které bylo třeba živit, vyšplhal na 30693.[^6]
+- typ: nadpis
+  uroven: 3
+  de: Proffiandt.
+  cs: Proviant {Proffiandt}
+- typ: tabulka
+  de:
+  - - Zwey gebacken Brot / genand biscot /
+    - 11000. Centner
+  - - Wein /
+    - 14170. Barilles.
+  - - Gesaltzen Fleisch
+    - 6000. Centner
+  - - Käse
+    - 3423. Centner
+  - - Gesaltzene Fisch
+    - 8000. Centner
+  - - Reiß
+    - 3000. Centner
+  - - Bone vnd Erbsen
+    - 6320. Centner
+  - - Oly
+    - '11398.'
+  - - Essig
+    - 13087. Anobas
+  - - Pfeiffen mit süssem Wasser
+    - '11870.'
+  cs:
+  - - dvakrát pečený chléb, zvaný biskot {biscot}
+    - 11000 centů {Centner}
+  - - víno
+    - 14170 sudů[^7]
+  - - solené maso
+    - 6000 centů
+  - - sýr
+    - 3423 centů
+  - - solené ryby
+    - 8000 centů
+  - - rýže
+    - 3000 centů
+  - - boby a hrách
+    - 6320 centů
+  - - olej
+    - 11398[^8]
+  - - ocet
+    - 13087 arrob
+  - - pipy[^9] se sladkou vodou
+    - '11870'
+- typ: odstavec
+  de: Also das die Prouision sich erstreckt für 6. Monat
+  cs: Zásoby tedy stačí na 6 měsíců.
+- typ: nadpis
+  uroven: 2
+  de: Nun folgen der Obersten Namen.
+  cs: Nyní následují jména velitelů
+- typ: seznam
+  de:
+  - |-
+    Don Alphonse Martin de leue / ist Oberster Capitein vber die vom Hertzogthumb Meyland gewesen.
+  - |-
+    Der Hertzog von Medina Sidonia / ist Oberster vber die gantze Armada gewesen.
+  cs:
+  - |-
+    Don Alonso Martínez de Leiva[^10] byl nejvyšším hejtmanem nad těmi z vévodství milánského.
+  - Vévoda z Medina Sidonia byl vrchním velitelem nad celým loďstvem.
+poznamky:
+- n: 1
+  text: |-
+    „Lange Gabeln“ – účel tisk neuvádí; mohlo jít o vidlice k podpírání mušket, nebo o nářadí zákopníků.
+- n: 2
+  text: |-
+    „Frigetes“ – fregata zde znamená malé rychlé veslové plavidlo (španělský výkaz mluví patrně o felukách), ne pozdější velkou válečnou loď.
+- n: 3
+  text: |-
+    „Waghälß“ zřejmě překládá španělské „aventureros“, tj. urození dobrovolníci na vlastní útraty. Číslo 8052 však na [[032|s. 32]] patří lodníkům, kdežto dobrovolníků je tam 124 a jejich sluhů 455 (zde 465). Tisk tu tedy patrně spojil dvě položky v jednu.
+- n: 4
+  text: |-
+    „Schützenmeister“ – vedle lodníků a vojáků nejspíš puškaři, tj. obsluha děl.
+- n: 5
+  text: |-
+    Na [[034|s. 34]] je to „Bertranus de Pedrosa, Procurator General“; „Procurator“ patrně zkresluje španělské „proveedor“, tj. nejvyšší zásobovatel.
+- n: 6
+  text: |-
+    Vypsané položky (i se 17 osobami prokurátora) dávají jen 28118. Vynechána je zřejmě některá skupina, snad veslaři galeas a galér.
+- n: 7
+  text: „Barilles“ – sudy; objem tisk neudává.
+- n: 8
+  text: |-
+    Míra v tisku chybí; patrně táž jako u octa, tj. arroba. „Anobas“ je tisková chyba za „arrobas“: španělská míra, u tekutin zhruba 12–16 litrů.
+- n: 9
+  text: |-
+    „Pfeiffen“ – španělské „pipas“, velké sudy na víno a vodu o několika stech litrech.
+- n: 10
+  text: Tisk „Alphonse Martin de leue“.

@@ -1,0 +1,41 @@
+id: '004'
+list: '4'
+strana: verso
+sken: 28
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Herrn vnd Junckherrn / jeden nach seinem Standt vnd ansehen Verordne / doch das er auch sein selbs nit vergesse / Der einlosierten Namen vnd zahl der Pferd macht er an die Losement / ist es aber im Felt / so theilt er auch die Losement nach gelegenheit auß / Wan man nun das Läger oder Quartier eingenommen / vnd er seine Losement außgetheilet hat / so gehet er vor dasselbe etwas hinauß / damit wan die Reuter oder jhre Trosser oder Voreutter kommen / er sie in jr Quartier vnd Losement weissen könne / vnd sie nit lang vmbfragen / vnd sich dardurch verhindern dorffen. Es erfordert sich / das jeder Hauptman auch sein eigen Caplan habe / der ein gelehrter Christlicher Mensch sey / vnd täglich / wo es gesein mag / in seines Hauptmans Quartier seinen Reuttern ein Predig thue / vnd das Wort Gottes verkündige / sie zu Gottes forcht / der gerechtigkeit / vnd frombkeit weise / jhre Vntügend vnd Laster straffe / sie in aller Christenlicher Zucht bericht vnd erbawe / dann Christenliche Zucht vnd Gottes forcht zert einen Kriegsman eben so woll / als zu vnsern zeiten ein Geistliche Ordens Person / es ist im eben als dem / der all stundt dem Todt die haut nachträgt / Sein Ampt erfordert auch / das er sich zu denen welche geschossen gestochen oder sonst Wund oder in ander Kranckheit vnd Todtsnöhten gefallen vnd kommen sein / verfüge / vnd jnen tröstlichen zusprech / wie dann die notturfft eines jeden sterbenden Christlichen Menschen erfordert.
+  cs: |-
+    pány a junkry {Junckherrn}, pro každého podle jeho stavu a vážnosti; ať však nezapomene ani na sebe. Na ubytování {Losement} vyznačí jména ubytovaných a počet koní; je-li se však v poli, rozdělí i tam ubytování podle možností. Když je pak ležení {Läger} nebo kvartýr {Quartier} zabrán a on své ubytování rozdělil, vyjde kousek před ně, aby mohl jezdce {Reuter}, jejich trénní sluhy {Trosser} nebo předjezdce[^1], až přijedou, odkázat do jejich kvartýru a ubytování a aby se nemuseli dlouho vyptávat a tím se zdržovat. Je třeba, aby měl každý hejtman {Hauptman} i vlastního kaplana {Caplan}, učeného křesťanského člověka, který by denně, kde je to možné, v hejtmanově kvartýru jeho jezdcům kázal a zvěstoval slovo Boží, vedl je k bázni Boží, spravedlnosti a zbožnosti, káral jejich nectnosti a neřesti a vyučoval a vzdělával je ve vší křesťanské kázni. Neboť křesťanská kázeň a bázeň Boží zdobí válečníka {Kriegsman} stejně jako za našich časů duchovní osobu řeholní: je na tom přece jako ten, kdo každou hodinu nosí svou kůži za smrtí. Jeho[^2] úřad také vyžaduje, aby docházel k těm, kdo byli postřeleni, pobodáni nebo jinak raněni nebo upadli do jiné nemoci a smrtelné tísně, a útěšně k nim promlouval, jak to potřebuje každý umírající křesťan.
+- typ: nadpis
+  uroven: 2
+  de: Der Reysigen Hauptleuth Schreiber.
+  cs: Písař {Schreiber} jízdních hejtmanů
+- typ: odstavec
+  de: |-
+    JEder Reysiger Hauptman oder Rittmeister hat auch sein eigen Schreiber / dessen Ampt ist das er die Muster / Soldt / vnd Zalregister seiner Reuter richtig / vnd in guter Ordnung halte / vnnd sich sonst in des Rittmeisters / (bey welchem er frey Fütter vnd Mahl hat) geschäfften vnd notturfft willig gebrauchen lasse. Wann man bezalt / hat er woll auff / vnd zu zusehen / das er nit veruortheilt werde / oder jm an der Müntz abgange / dann es felt offtmahls viel vnrichtigkeit vor / besonders wan etwan jhrer etliche neben einem auff der Rayen halten / vnd einer dem andern schüldig ist / vnd derwegen einander das Geldt vorbehalten / etc. da heißt es nach dem alten Sprichwort / wer die Augen nit will auffthun / der thue den Beutel auff.
+  cs: |-
+    Každý jízdní hejtman neboli rytmistr {Rittmeister} má také vlastního písaře. Jeho úřadem je vést správně a v dobrém pořádku přehlídkové, žoldové a výplatní rejstříky {Zalregister} svých jezdců a jinak se ochotně dát upotřebit v záležitostech a potřebách rytmistra, u něhož má zdarma píci i stravu. Když se platí, musí dobře dávat pozor, aby nebyl ošizen nebo mu na minci něco nescházelo, neboť často dochází k mnoha nesrovnalostem, zvláště když jich vedle jednoho stojí v zástupu {Rayen}[^3] několik, jeden druhému dluží a proto si navzájem peníze zadržují atd. Tu platí podle starého přísloví: Kdo nechce otevřít oči, ať otevře měšec.
+- typ: nadpis
+  uroven: 2
+  de: Feldtrommetter vnder den Reysigen.
+  cs: Polní trubač u jízdy {Reysigen}
+- typ: odstavec
+  de: |-
+    ES wird auch vnder jedem Fahnen oder Geschwader Reutter / zum wenigsten ein Trommetter gebraucht / welcher des Blasens wol geübt sein solle / vnd wiß vnd könne rechten Vnderscheid halten Also / wan man des Morgens sich auffmuntern vnd die Pferdt füttern / darnach Sattlen vnd dann zu Pferdt auffsitzen vnd anziehen soll / auch so Feind vorhanden / Lärmen / oder so man mit den Feinden treffen soll / hat alles sein vnderscheid am Trommeten / darnach sich die Reuter wissen zu richten / vnd
+  cs: |-
+    Pod každou korouhví {Fahnen} neboli švadronou {Geschwader} jezdců se také užívá nejméně jeden trubač {Trommetter}, který má být v troubení dobře cvičený a znát a umět správně rozlišovat [signály]: když se má ráno vstávat a krmit koně, potom sedlat a pak nasednout a vytáhnout, také když je nepřítel nablízku, poplach {Lärmen}, nebo když se má s nepřáteli svést střetnutí, to všechno má při troubení své rozdíly, podle nichž se jezdci umějí řídit a
+poznamky:
+- n: 1
+  text: |-
+    V tisku Voreutter (Vorreuter): jezdci vyslaní napřed, aby se poptali po ubytování.
+- n: 2
+  text: |-
+    Rozumí se kaplanův. Odstavec přechází od furýra ke kaplanovi bez nového nadpisu.
+- n: 3
+  text: |-
+    V tisku „auff der Rayen halten“; patrně jezdci, kteří při výplatě stojí v zástupu za jedním a peníze se vydávají společně. Totéž poučení opakuje [[172|s. 172]]; přesný smysl je nejistý.

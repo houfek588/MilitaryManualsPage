@@ -1,0 +1,202 @@
+id: '030'
+list: '30'
+strana: verso
+sken: 54
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - - Die Patacha Elisabethe
+    - 70. last.
+  - - Die Patache Michael von suse
+    - '71.'
+  - - Die Patache Steffane
+    - 96. last.
+  cs:
+  - - pataš {Patacha} Alžběta
+    - 70 lastů {last}
+  - - pataš Michal ze Suse[^1]
+    - '71'
+  - - pataš Štěpán
+    - 96 lastů
+- typ: odstavec
+  de: machen 6577. last.
+  cs: To dělá 6577 lastů.[^2]
+- typ: odstavec
+  de: |-
+    Dieser schiffung seindt in der zahl 10. vnd 4. Patachen / darinn seind gewest / 1937. Soldaten / 873. Schiffleut / 238. stücken grob geschütz / 11900. Kuglen darzu / 477. centner puluer / 140. centner bley / 89. centner lunten für die schützen.
+  cs: |-
+    V tomto loďstvu je počtem 10 lodí a 4 pataše. Bylo v nich 1937 vojáků, 873 lodníků, 238 těžkých děl {grob geschütz}, 11900 koulí {Kuglen} k nim, 477 centů {centner} střelného prachu {puluer}, 140 centů olova a 89 centů doutnáku {lunten} pro střelce {schützen}.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Nun folget die Schiffung vnnd Armada auß Castilien / darüber zu gebieten hat / Don Diego Flores de Valdis.
+  cs: |-
+    Nyní následuje lodní výprava a loďstvo {Armada} z Kastilie, jemuž velí don Diego Flores de Valdés
+- typ: nadpis
+  uroven: 3
+  de: Die Namen dero Schiff vnd Lasten.
+  cs: Jména lodí a jejich lasty
+- typ: tabulka
+  de:
+  - - Die Gallion S. Christoffel / ist des Capitains. Oberster schiff.
+    - 700. last.
+  - - S. Johans Baptiste Gallion
+    - 750. last.
+  - - S. Peters Gallion
+    - 530. last.
+  - - S. Johanns Gallion
+    - 530. last.
+  - - S. Jacobs Gallion
+    - 530. last.
+  - - S. Philips Gallion.
+    - 530. last.
+  - - Gallion Auffart Christi
+    - 530. last.
+  - - S. Medardus
+    - 530. last.
+  - - S. Anna
+    - 530. last.
+  - - Das Schiff vnser lieben Frawen de Vegonia
+    - 750. last.
+  - - Das Schiff Trinitate
+    - 872. last.
+  - - Das Schiff S. Catharina
+    - 882. last.
+  - - Das Schiff Johan Baptist
+    - 652. last.
+  - - Die Patache vnser Frawen Rosen Garten.
+    - ''
+  - - Die Patache S. Antonius von Padua.
+    - ''
+  cs:
+  - - |-
+      galeona {Gallion} Svatý Kryštof; je to loď hejtmana {Capitains}, nejvyššího velitele
+    - 700 lastů
+  - - galeona Svatý Jan Křtitel
+    - 750 lastů
+  - - galeona Svatý Petr
+    - 530 lastů
+  - - galeona Svatý Jan
+    - 530 lastů
+  - - galeona Svatý Jakub
+    - 530 lastů
+  - - galeona Svatý Filip
+    - 530 lastů
+  - - galeona Nanebevstoupení Krista
+    - 530 lastů
+  - - Svatý Medard
+    - 530 lastů
+  - - Svatá Anna
+    - 530 lastů
+  - - loď Naší milé Paní z Begoñi
+    - 750 lastů
+  - - loď Trojice
+    - 872 lastů
+  - - loď Svatá Kateřina
+    - 882 lastů
+  - - loď Jan Křtitel
+    - 652 lastů
+  - - pataš Naší Paní Růžencové
+    - ''
+  - - pataš Svatý Antonín Paduánský
+    - ''
+- typ: odstavec
+  de: Summa 8714. last.
+  cs: Celkem 8714 lastů.[^3]
+- typ: odstavec
+  de: |-
+    Dieser vorgeschriebener Schiff seind 14. vnd 4. Patachen / darin seind gewest 2458. Soldaten / 1719. Schiffleut / 384. stück grob Geschütz / 23040. Kuglen zum groben Geschütz / 710. centner puluer / 290. centner Bley / 300. centner lunten für die Schützen.
+  cs: |-
+    Těchto výše zapsaných lodí je 14 a k nim 4 pataše. Bylo v nich 2458 vojáků, 1719 lodníků, 384 těžkých děl, 23040 koulí do těžkých děl, 710 centů střelného prachu, 290 centů olova a 300 centů doutnáku pro střelce.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Folget die Armada vnd Schiff auß Andolosien / darüber Oberster ist gewesen / Peter de Valdis.
+  cs: |-
+    Následuje loďstvo a lodě z Andalusie, jejichž vrchním velitelem byl Pedro de Valdés
+- typ: nadpis
+  uroven: 3
+  de: Nun folgen die Namen vnd was sie führen.
+  cs: Nyní následují jména a co lodě nesou
+- typ: tabulka
+  de:
+  - - Das Schiff Capitain.
+    - 1150. last.
+  - - Das Schiff Sanct Franciscus Admiral
+    - 915. last.
+  - - S. Johan Baptist Gallion
+    - 810. last.
+  - - Das Schiff S. Johann Gargarin
+    - 569. last.
+  - - Conceptionis Marie /
+    - 862. last.
+  - - La vrco duquesa sanct Anna
+    - '900.'
+  - - Trinitate.
+    - 650. last.
+  - - S. Maria de Juncker Vder von den besen /
+    - 370. last.
+  - - S. Bartholomeus Schiff
+    - 976. last.
+  - - Die Patache deß H. Geists.
+    - ''
+  cs:
+  - - loď hejtmanská[^4]
+    - 1150 lastů
+  - - loď Svatý František, admirálská {Admiral}
+    - 915 lastů
+  - - galeona Svatý Jan Křtitel
+    - 810 lastů
+  - - loď Svatý Jan Gargarin
+    - 569 lastů
+  - - Početí Panny Marie
+    - 862 lastů
+  - - urka[^5] Vévodkyně Svatá Anna
+    - '900'
+  - - Trojice
+    - 650 lastů
+  - - Svatá Marie de Juncker neboli od metel[^6]
+    - 370 lastů
+  - - loď Svatý Bartoloměj
+    - 976 lastů
+  - - pataš Ducha svatého
+    - ''
+- typ: odstavec
+  de: Summa 8772. last.
+  cs: Celkem 8772 lastů.[^7]
+- typ: odstavec
+  de: |-
+    Diß seind 10. grosse Schiff / vnd eine Patache / darauff seind 2325. Soldaten / 780. Schiffleut gewest / 240. stück grob Geschütz / 10200. grosse Kuglen / 415. centner puluer / 73. centner Bley / 119. centner Lunten.
+  cs: |-
+    To je 10 velkých lodí a jeden pataš. Bylo na nich 2325 vojáků, 780 lodníků, 240 těžkých děl, 10200 velkých koulí, 415 centů střelného prachu, 73 centů olova a 119 centů doutnáku.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Schiffung vnnd Armada auß der Prouintz Gispuzena / der oberste Gebieter ist gewesen Michael de Oquenda.
+  cs: |-
+    Lodní výprava a loďstvo z provincie Guipúzcoa;[^8] nejvyšším velitelem byl Miguel de Oquendo
+poznamky:
+- n: 1
+  text: |-
+    Tisk „Michael von suse“; patrně jde o jméno Miguel de Suso, ne o místo.
+- n: 2
+  text: |-
+    Čtrnáct lodí biskajské eskadry (začíná na [[029|s. 29]]) dává v součtu 6757 lastů, o 180 víc než udaných 6577. Údaje posledních lodí jsou v tisku posunuty o řádek, viz poznámku na s. 29.
+- n: 3
+  text: |-
+    Lodě s udanou velikostí dávají v součtu 8316 lastů. Podle novodobého seznamu lodí Armady vypadla v tisku galeona Nuestra Señora del Barrio (530), Santa Ana měla 250, nao San Juan Bautista 650 a pataše po 75; pak vychází přesně udaných 8714. Vypsáno je 13 lodí a 2 pataše, text pod součtem však počítá 14 lodí a 4 pataše.
+- n: 4
+  text: |-
+    Tj. loď velitele eskadry (španělsky capitana); její jméno tisk vynechal.
+- n: 5
+  text: Urka – velká široká nákladní plachetnice severského typu.
+- n: 6
+  text: |-
+    Španělsky patrně Santa María del Juncal; „juncal“ je porost sítiny, odtud snad vysvětlivka „od metel“. „Vder“ stojí v tisku za „oder“.
+- n: 7
+  text: |-
+    Vypsané lodě dávají v součtu jen 7202 lasty a je jich devět a pataš, ne deset. Novodobý seznam lodí Armady má navíc Santa Catalina (730) a u Santa María de Juncal rovněž 730, ne 370.
+- n: 8
+  text: Tisk „Gispuzena“, na [[034|s. 34]] správněji „Gipuzcoa“.

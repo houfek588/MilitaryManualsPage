@@ -1,0 +1,41 @@
+id: '153'
+list: '153'
+strana: recto
+sken: 177
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Diese Summa Geldes muß dem Hauptam Monatlich von dem Pfennigmeister gelieffert / vnnd zugestellet werden / biß man wider Munster / ob man die Besoldung vielleicht geringert oder verbessert / so muß man die Munster Rolle auch verenderen / wil man sie nicht in vorigem verbleiben lassen.
+  cs: |-
+    Tuto peněžní sumu musí pokladník {Pfennigmeister} hejtmanovi[^1] každý měsíc dodat a předat, dokud se znovu nekoná přehlídka {Munster}. Kdyby se snad žold {Besoldung} snížil nebo zvýšil, musí se změnit i přehlídková rolle {Munster Rolle}, nemá-li zůstat při starém.
+- typ: odstavec
+  de: |-
+    Ferner / so ist auch in altem herkommenden gebrauch vnd Kriegsrechten gewesen / bey vnsern Vorfahren / das man alle drey Monat gemunstert / vnd die Knechte auß bezalt haben / dann welche weg gewolt / vnd andere an die statt gewesen / so seindt sie mit der Commissarien vorwissen verurlaubet / vnd außgethon worden. Ist dann keine Munsterung geschehen / so seindt sie ja besichtiget worden / hat ein Hauptman die Befelch verändern wollen / ist auch geschehen / so ist der Hauptman in keinem verdacht gewesen / das er sein Fendlein nicht voll het / so hat der Herr auch gewust / das er richtig volck hat.
+  cs: |-
+    Dále bylo u našich předků také starým zvykem a válečným právem, že se každé tři měsíce konala přehlídka a knechti {Knechte} byli vyplaceni. Kdo pak chtěl pryč a jiní byli na jeho místo, ten byl s vědomím komisařů {Commissarien} propuštěn a vyškrtnut. Nekonala-li se přehlídka, aspoň se [mužstvo] prohlédlo. Chtěl-li hejtman {Hauptman} změnit obsazení velitelských míst, stalo se to také [při tom]. Tak nebyl hejtman podezřelý, že nemá svůj praporec {Fendlein} plný, a pán také věděl, že má lid v náležitém počtu.
+- typ: odstavec
+  de: |-
+    Ferner / Wann eine Munsterung angestelt ist / so soll der Munsterschreiber sampt dem Hauptman vnd Befelchhabern / zuuor eine blinde Munsterung halten / vnd die Knechte fein ordentlich nach einander verzeichnen / vnd mit fleiß außschreiben / einen jeden mit seinem rechten Tauffnamen vnd Zunamen / vnd eigentlich von wannen er ist / vnd zu Hauß gehört / vnnd ja vor allen dingen zusehen / das die vom Adel / vnd ander alte Kriegßleute / vnd die vornembsten Knechte / von erst vnd voran in die Munster Rolla gesetzt werden / sonst werden sie vnwillig auff den Munsterschreiber / dann sie achtens für ein vnehr / wann sie nach einander geruffen werden / vnnd die vornembsten vnd besten Kriegßleut sollen hindennach gehen.
+  cs: |-
+    Dále, když je nařízena přehlídka, má přehlídkový písař {Munsterschreiber} s hejtmanem a veliteli {Befelchhabern} uspořádat předem slepou přehlídku[^2]. Má knechty pěkně po pořádku jednoho za druhým zapsat a pečlivě vypsat, každého jeho správným křestním jménem a příjmením a přesně, odkud je a kde je doma. A především má dbát, aby šlechtici, staří válečníci {Kriegßleute} a nejpřednější knechti byli zapsáni do přehlídkové rolle nejdřív a vpředu. Jinak se na přehlídkového písaře rozmrzí, protože pokládají za potupu, když jsou vyvoláváni popořadě a nejpřednější a nejlepší válečníci mají jít až vzadu.
+- typ: odstavec
+  de: |-
+    Wann dann die Munsterung geschehen ist / so soll man die verlornen vnd blinden Register nicht bekräfftigen lassen / sondern auff beyderseits fein rein abschreiben vnd außziehen / das die hohen Namen alle nacheinander kommen / vnd allwege auff ein blat neun oder zehen Personen schreiben / vnder Doppelsöldnern vnd Schützen / vnd die 18. Gülden haben nacheinander / die 16. 14. 12. oder 10. Gülden auch also fort an / also hat man feine richtigkeit / darnach mag man sie bekräfftigen / nemblich die Commissarien vnderschreiben dem Hauptman seine Munsterrolle / vnnd der Hauptman sampt dem Fendtrich vnd Leutenampt / vnderschreiben den Commissarien jhres / so seindt sie geschieden / wie hier folget.
+  cs: |-
+    Když je pak po přehlídce, nemají se předběžné a slepé rejstříky {Register} dát potvrdit, nýbrž mají se pro obě strany pěkně načisto opsat a vypsat tak, aby vysoká jména šla všechna za sebou. Na každý list se má u dvojžoldnéřů {Doppelsöldnern} i střelců {Schützen} psát devět nebo deset osob, a to za sebou ti, kdo mají 18 zlatých {Gülden}, a stejně tak dál ti se 16, 14, 12 nebo 10 zlatými. Tak je v tom pěkný pořádek. Potom se mohou potvrdit: komisaři podepíší hejtmanovi jeho přehlídkovou rolli a hejtman s praporečníkem a poručíkem {Leutenampt} podepíší komisařům jejich. Tím jsou spolu vyrovnáni, jak tu následuje.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    20. Munsterregister / vber diß Fendtlein Hochteutscher Kriegesleute / so dem Erbarn / Ehrnvesten vnnd Mannhafften N. N.
+  cs: |-
+    20. Přehlídkový rejstřík {Munsterregister} tohoto praporce hornoněmeckých válečníků, který byl počestnému, ctihodnému a statečnému N. N.[^3]
+poznamky:
+- n: 1
+  text: V tisku chybně „Hauptam“ místo „Hauptman“.
+- n: 2
+  text: |-
+    V tisku „blinde Munsterung“: tady přehlídka nanečisto před skutečnou přehlídkou. Její zápisy autor níže nazývá „verlorne vnd blinde Register“.
+- n: 3
+  text: Nadpis pokračuje menším písmem na [[154|další straně]].

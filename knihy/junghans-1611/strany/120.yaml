@@ -1,0 +1,62 @@
+id: '120'
+list: '120'
+strana: verso
+sken: 144
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    schiessen / soll neun werckschuh lang sein / bey den Puluersack drey Kuglen / vnd bey dem Mundtloch zwo Kugeln dick sein / vnd acht Centner wiegen / mit halb kugelschwer geladen werden.
+  cs: |-
+    železa, má být devět dílenských stop {werckschuh} dlouhá, u prachového pytle {Puluersack} tři koule a u ústí {Mundtloch} dvě koule tlustá, vážit osm centů a nabíjet se prachem o váze poloviny koule.
+- typ: odstavec
+  de: |-
+    Das vierdte Stück heist eine Falckauna / die soll neun pfundt Eysen schiessen / vnd soll zwölff werck schuh lang sein / sechszehen Centner wiegen / bey dem Puluersack drey / vnd bey dem Mundtloch zwo Kugel dick sein / halb kugelschwer geladen werden.
+  cs: |-
+    Čtvrté dělo se jmenuje falkona {Falckauna}: má střílet devět liber železa, být dvanáct dílenských stop dlouhá, vážit šestnáct centů, u prachového pytle tři a u ústí dvě koule tlustá a nabíjet se prachem o váze poloviny koule.
+- typ: odstavec
+  de: |-
+    Das fünffte Stück / heist die Sengerin / die soll zehen werckschuh lang sein / vnd dreissig Centner wiegen / vnd soll 22. pfundt Eysen schiessen / bey dem Puluersack drey / vnd bey dem Mundtloch zwo Kugeln dick sein / halb kugel schwer geladen werden.
+  cs: |-
+    Páté dělo se jmenuje zpěvačka {Sengerin}: má být deset dílenských stop dlouhé a vážit třicet centů, má střílet 22 liber železa, u prachového pytle být tři a u ústí dvě koule tlusté a nabíjet se prachem o váze poloviny koule.
+- typ: odstavec
+  de: |-
+    Das sechste Stück / heist die Nachtigal / soll zehen werckschuh lang seyn / vnd dreisig Centner wiegen / es soll 25. pfundt Eysen schiessen / bey dem Puluersack drittehalbe Kugel dick seyn / mit halb kugelschwer geladen werden.
+  cs: |-
+    Šesté dělo se jmenuje slavík {Nachtigal}: má být deset dílenských stop dlouhé a vážit třicet centů, má střílet 25 liber železa, u prachového pytle být dva a půl koule tlusté a nabíjet se prachem o váze poloviny koule.
+- typ: odstavec
+  de: |-
+    Das siebende Stück / heist eine Nohtschlange / die soll zehen werckschuh lang seyn / 36. Centner wiegen / 28. pfundt Eysen schiessen / bey dem Puluersack drey / vnd bey dem Mundtloch zwo Kugeln dick / so schwer als ein halbe Kugel Puluer geladen werden.
+  cs: |-
+    Sedmé dělo se jmenuje těžká kulverina {Nohtschlange}: má být deset dílenských stop dlouhé, vážit 36 centů, střílet 28 liber železa, u prachového pytle být tři a u ústí dvě koule tlusté a nabíjet se prachem o váze poloviny koule.
+- typ: odstavec
+  de: |-
+    Das achte Stück / heist ein halbe Kartauna / soll vierzehen werck schuh lang seyn / vnd 80. Centner wiegen / 18. Zöll / dick seyn / vnd 80. pfundt Eysen schiessen / soll mit 40. pfundt gutem Schlangepuluer geladen werden.
+  cs: |-
+    Osmé dělo se jmenuje poloviční kartouna {halbe Kartauna}: má být čtrnáct dílenských stop dlouhé a vážit 80 centů, být 18 palců {Zöll} tlusté a střílet 80 liber železa; nabíjet se má 40 librami dobrého kulverinového prachu {Schlangepuluer}.[^1]
+- typ: odstavec
+  de: |-
+    Das neundte Stück / heist die gantze Kartauna / soll auch 80. Centner wiegen / vnd 80. pfundt Eysen schiesten / aber sie soll 20. Zöll dick / seyn / bey dem Puluersack / vnd bey dem Mundtloch vierzehen / vnd 14. werck schuh lang / mit 40. pfundt Puluer geladen werden.
+  cs: |-
+    Deváté dělo se jmenuje celá kartouna {gantze Kartauna}: má také vážit 80 centů a střílet 80 liber železa, má však být 20 palců tlustá u prachového pytle a u ústí čtrnáct [palců], 14 dílenských stop dlouhá a nabíjet se 40 librami prachu.
+- typ: odstavec
+  de: |-
+    Das zehende Stück / heisset die scharpffe Metz / soll wiegen 100. Centner / vnd soll auch 100. pfundt Eysen schiessen / vnd soll 16. werckschuh lang seyn / bey dem Puluersack 24. Zöll dick / bey dem Mundtloch 18. vnd soll mit fünfftzig pfundt Puluer geladen werden.
+  cs: |-
+    Desáté dělo se jmenuje šarfmece {scharpffe Metz}: má vážit 100 centů a také střílet 100 liber železa, má být 16 dílenských stop dlouhé, u prachového pytle 24 palců tlusté, u ústí 18, a nabíjet se má padesáti librami prachu.
+- typ: odstavec
+  de: |-
+    Das eilffte Stück / heist ein Fewerbüchse / sol wiegen zwölff Centner / sechs werck schuh lang seyn / bey dem Puluersack 18. Zöll / vnd bey dem Mundtloch 14. Zöll dick seyn / vnd soll einen Stein schiessen / der einen halben Centner wieget / vnd eine Fewerkugel / die halb so schwer ist / hinder den Stein soll man den sechsten theil Puluer / vnd hinder die Fewerkugel den achten theil Puluer laden.
+  cs: |-
+    Jedenácté dělo se jmenuje ohnivé dělo {Fewerbüchse}: má vážit dvanáct centů, být šest dílenských stop dlouhé, u prachového pytle 18 palců a u ústí 14 palců tlusté a má střílet kámen vážící půl centu a ohnivou kouli {Fewerkugel}, která je o polovinu lehčí. Za kámen se má nabít prachu šestý díl [jeho váhy] a za ohnivou kouli osmý díl.
+- typ: odstavec
+  de: |-
+    Das zwölffte Stück / heist ein Fewermörsener / soll auch zwölff Centner wiegen / vnd vier werckschuh lang sein / vnd soll schiessen oder werffen einen Stein / der einen halben Centner wieget / vnd eine Fewerkugel den halben theil / hinder den Stein soll man den sechszehenden theil Puluer vnd hinder die Fewerkugel den zehenden theil Puluer laden.
+  cs: |-
+    Dvanácté dělo se jmenuje ohnivý moždíř {Fewermörsener}: má rovněž vážit dvanáct centů, být čtyři dílenské stopy dlouhý a střílet nebo vrhat kámen vážící půl centu a ohnivou kouli o poloviční váze. Za kámen se má nabít prachu šestnáctý díl [jeho váhy] a za ohnivou kouli desátý díl.
+poznamky:
+- n: 1
+  text: |-
+    Tisk dává poloviční i celé kartouně stejnou váhu (80 centů), délku (14 stop), kouli (80 liber) i nálož (40 liber); liší se jen tloušťkou. Údaje u poloviční kartouny jsou patrně chybné už v předloze.

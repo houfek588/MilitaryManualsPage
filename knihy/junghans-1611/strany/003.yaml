@@ -1,0 +1,35 @@
+id: '003'
+list: '3'
+strana: recto
+sken: 27
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Feinden handlet / vnd er mit seinem Geschwader an den Feinden ist / soll er allewegen den Fahnen selbs führen / vnd auffgericht in der höhe / fliegen lassen / vnd sich Dapffer zu den Feinden halten / mit gewalt auff sie tringen / vnnd fortbrechen / seine Reuter / wo sie sich theilen oder trennen wolten / steths zusammen halten / vnd jhnen dapffer zusprechen / were es aber / als etwan geschiehet / das man von Feinden abzeugt / oder gar in einer Flucht ist / soll er gleicher gestalt seinen Fahnen / so lang er mag / vnd jhme möglich ist / fliegen lassen / sich steths der höhe befleissen lassen / das er gesehen / vnd daruon erkant werden mag / damit sich die zerstreweten zu jhm wissen zu versamlen. Er soll auch männiglichen / vnangesehen / ob sie vnder seinen / oder einen andern Fahnen gehören / in solchem nohtfal ermahnen / ansprechen / vnd zu den Fahnen beruffen vnd erfordern / vnd da er vermeint nutz zu schaffen / vnd gelegenheit haben kan / mag er die seinen flugs ordnen / vnd in die zerstreuten nacheylenden Feind setzen. In solchem Fahl ist offt grosse Ehr eingelegt worden / so er aber je von Feinden so hart getrungen / weiter nicht kommen mag / so zimpt jm woll / das er den Fahnen vom Spieß reiß / vnd jhne / wie er mag / daruon bring oder wo er nicht baß mag / solchen zu kleinen Stücken oder Fetzen zerreiß / damit er den Feinden nicht zu theil werde. Sonsten soll der Fenderich Kostfrey vnd gegen den Reutern Holdselig vnd freundlich sein / daß macht einen guten Gunst / etc. man kans nit alles schreiben vnd anzeigen / sondern ein Ehrlicher geübter Kriegsman weiß selbs woll zu halten.
+  cs: |-
+    nepřáteli bojuje a on se svou švadronou {Geschwader} je u nepřátel, má vždycky korouhev {Fahnen} vést sám, nechat ji vlát vztyčenou do výšky, statečně se držet proti nepřátelům, mocně na ně dotírat a prorážet vpřed. Kdyby se jeho jezdci {Reuter} chtěli rozdělit nebo roztrhnout, má je stále držet pohromadě a statečně jim domlouvat. Stane-li se však, jak se někdy děje, že se od nepřátel ustupuje nebo se dokonce prchá, má stejně tak nechat svou korouhev vlát, dokud může a je mu to možné, a dbát, aby byla stále vysoko, aby ho bylo vidět a podle ní poznat a rozptýlení se k němu uměli shromáždit. V takové nouzi má také každého napomínat, oslovovat a svolávat ke korouhvím, ať patří pod jeho korouhev, nebo pod jinou. A když se domnívá, že může něco prospět, a má příležitost, může své lidi rychle seřadit a vrhnout se na rozptýlené pronásledující nepřátele. Takto bylo často dobyto veliké cti. Je-li však nepřáteli tak tvrdě tísněn, že už nemůže dál, pak se dobře sluší, aby korouhev strhl z žerdi a odnesl ji, jak jen může. A nemůže-li jinak, ať ji roztrhá na malé kousky nebo cáry, aby nepadla nepřátelům do rukou. Jinak má být korouhevník {Fenderich} pohostinný a k jezdcům vlídný a přátelský; to získává dobrou přízeň atd. Nedá se všechno napsat a vyložit, ale čestný a zkušený válečník {Kriegsman} sám dobře ví, jak si počínat.
+- typ: nadpis
+  uroven: 2
+  de: Wachtmeister der Reysigen.
+  cs: Vachmistr {Wachtmeister} jízdy {Reysigen}
+- typ: odstavec
+  de: |-
+    WO ein Fahnen Reuter allein / oder auch neben einer anzahl Fußvolck in Felde ligt / wirdt vnder solchem ein Wachtmeister gehalten / dessen Befelch ist / das er die Wacht ordenlich außtheile / Start vnd Schiltwacht verordne / seine Reuter selbs auff / vnd abführe / jhnen bescheid vnd vnderweisung gebe / wie sie sich verhalten sollen / man verordnet gemeiniglich im Sommer drey / vnd des Winters 4. außtheilung oder abwechslung. Er holet die Losung vnd vmbreit die Wachten / vnd sicht in Summa zu das kein mangel da sey. Sonsten / wo ein grosse zahl Reutter beysamen sein / wird nit auff jeden Fahnen besonder / sonder allein auff ein Regiment / oder etliche Fahnen ein Wachtmeister verordnet.
+  cs: |-
+    Kde leží v poli korouhev jezdců sama nebo spolu s nějakým počtem pěchoty {Fußvolck}, drží se u ní vachmistr. Jeho povinností je řádně rozdělit stráž {Wacht}, nařídit stráže na stanovištích[^1] a hlídky {Schiltwacht}, své jezdce sám uvádět na stráž a odvádět z ní a dávat jim rozkazy a poučení, jak se mají chovat. V létě se obyčejně nařizují tři rozdělení neboli střídání, v zimě čtyři. Vyzvedává heslo {Losung}, objíždí stráže a vůbec dohlíží, aby nic nechybělo. Jinak, kde je pohromadě veliký počet jezdců, neustanovuje se vachmistr zvlášť ke každé korouhvi, nýbrž jen jeden na pluk {Regiment} nebo na několik korouhví.
+- typ: nadpis
+  uroven: 2
+  de: Forirer der Reysigen.
+  cs: Furýr {Forirer} jízdy
+- typ: odstavec
+  de: |-
+    EInes Foriers Ampt vnnd Befelch ist / das er mit dem Quartiermeister vnnd denjenigen so das Läger einnemen / oder auch allein seinen Fahnen / wahin er beschaiden ist zu forieren / voranziehet / vnnd daselbst das best vnd gelegnest orth vor sein Hauptman oder Rittmaister / nachmals vor den Fenderich / Leutenant / vnnd alle
+  cs: |-
+    Úřad a povinnost furýra je, aby jel napřed s kvartýrmistrem {Quartiermeister} a s těmi, kdo zabírají ležení {Läger}, nebo i sám před svou korouhví tam, kam dostal rozkaz zajistit ubytování. Tam má nejlepší a nejvhodnější místo určit pro svého hejtmana {Hauptman} neboli rytmistra, potom pro korouhevníka, poručíka {Leutenant} a všechny
+poznamky:
+- n: 1
+  text: |-
+    V tisku „Start“, patrně tisková chyba za „Statt“ (stanoviště); [[115|s. 115]] má ve výčtu stráží „Statt / Halt Schilt vnd Scharwachten“. Výklad je pravděpodobný.

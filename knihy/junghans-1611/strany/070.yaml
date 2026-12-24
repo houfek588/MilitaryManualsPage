@@ -1,0 +1,102 @@
+id: '070'
+list: '70'
+strana: verso
+sken: 94
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    zu vnserm Keyserlichen Rechten dienet / so wil ichs Recht verbannen im dem Namen Gottes.
+  cs: |-
+    slouží našemu císařskému soudu {Keyserlichen Rechten}, chci soud zahájit ve jménu Božím.
+- typ: nadpis
+  uroven: 2
+  de: Folget die Verbannung des Rechten.
+  cs: Následuje zahájení soudu
+- typ: nadpis
+  uroven: 3
+  de: Zum ersten.
+  cs: Za prvé
+- typ: odstavec
+  de: |-
+    Ich verbanne das Göttliche / Keyserliche Mallafitzrecht / von wegen Gottes deß Allmechtigen / von dem alle ding den rechten Vrsprung haben / vnd herfliessen.
+  cs: |-
+    Zahajuji božské, císařské hrdelní právo {Mallafitzrecht} jménem Boha Všemohoucího, od něhož mají všechny věci svůj pravý původ a z něhož plynou.
+- typ: nadpis
+  uroven: 3
+  de: Zum andern.
+  cs: Za druhé
+- typ: odstavec
+  de: |-
+    Ich verbanne das Recht / durch den Allerdurchleuchtigsten / Großmächtigsten Herrn / Herrn Carolus den fünfften Römischen Käyser / vnseren aller gnedigsten Herrn / von welcher Keys. Mayest. alle Recht herfliessen / vnd auff vns kommen sind.
+  cs: |-
+    Zahajuji soud {verbanne das Recht} jménem nejjasnějšího, nejmocnějšího pána, pana Karla Pátého,[^1] římského císaře, našeho nejmilostivějšího pána, od jehož císařského Veličenstva všechna práva plynou a k nám přišla.
+- typ: nadpis
+  uroven: 3
+  de: Zum dritten.
+  cs: Za třetí
+- typ: odstavec
+  de: |-
+    Ich verbanne das Recht / durch den Durchleuchtigsten / Hochgebornen N. N. N. Röm Keys. Mayest. Feldtherrn / vnnd General Obersten / vber alles Kriegsvolck / so in jhren Gn. Diensten zu Felde ligen.
+  cs: |-
+    Zahajuji soud jménem nejjasnějšího, vysoce urozeného N. N. N., válečného pána {Feldtherrn} Jeho římského císařského Veličenstva a nejvyššího polního hejtmana {General Obersten} nad veškerým válečným lidem {Kriegsvolck}, který leží v poli ve službách Jeho Milosti.
+- typ: nadpis
+  uroven: 3
+  de: Zum vierdten.
+  cs: Za čtvrté
+- typ: odstavec
+  de: |-
+    Ich verbanne das Recht / von wegen vnsers N. N. N. Herrn Obersten (oder) Hauptman / vber vnser Nation Landsknechte.
+  cs: |-
+    Zahajuji soud jménem našeho pana N. N. N., plukovníka {Obersten} (nebo) hejtmana {Hauptman} nad lancknechty {Landsknechte} našeho národa.
+- typ: nadpis
+  uroven: 3
+  de: Zum fünfften.
+  cs: Za páté
+- typ: odstavec
+  de: |-
+    Ich verbanne das Recht / von wegen der Gewalt vnnd des Stabes / so ich führe / sampt euch / mir zugethanen vnd verordnete Richter oder Rechtsprecher / Welcher Stab mir vberlieffert ist worden / von dem gemelten Obersten oder Oberkeit.
+  cs: |-
+    Zahajuji soud mocí a holí, kterou vedu, spolu s vámi, mně přidanými a ustanovenými přísedícími {Richter} čili nálezci práva {Rechtsprecher}. Tato hůl mi byla předána od řečeného plukovníka nebo vrchnosti {Oberkeit}.
+- typ: odstavec
+  de: |-
+    Weiter / So wolle mir keiner zusprechen / oder Einrede thun / noch in meine Wort fallen / es sey jnnen oder ausser dem Rechten / dan allein durch seinen eingedingten Vorsprecher.
+  cs: |-
+    Dále ať na mě nikdo nemluví, neodmlouvá mi ani mi neskáče do řeči, ať u soudu, nebo mimo soud, leda jen skrze svého ujednaného řečníka {Vorsprecher}.
+- typ: odstavec
+  de: |-
+    Auff solche verbannung sol mir keiner von den Richteren auffstehen / ohn erlaubnuß.
+  cs: Po tomto zahájení mi nesmí žádný z přísedících vstát bez dovolení.
+- typ: odstavec
+  de: |-
+    Es soll auch der Vmbstand dem Proffosen eine Gaß lassen / das er mit den Gefangenen kan ab vnd zu dem Rechten frey passieren / bey straff eines Gülden.
+  cs: |-
+    Kruh přihlížejících {Vmbstand} má také nechat profousovi {Proffosen} uličku, aby mohl s vězni volně procházet od soudu i k soudu, pod pokutou jednoho zlatého {Gülden}.
+- typ: odstavec
+  de: |-
+    Es soll auch keiner ausser dem Rechten / den Richtern an jhre Wehr oder Kleyder rühren / bey straff eines Gülden.
+  cs: |-
+    Nikdo, kdo stojí mimo soud, se také nemá přísedícím dotýkat zbraně ani šatů, pod pokutou jednoho zlatého.
+- typ: odstavec
+  de: |-
+    Item / Gerichtswebel ich frage dich auch ob du jemands verbott hast / bey rechter weil vnd zeit / der nicht erschienen sey / oder nicht vor das Recht kommen wolte? Hierauff thut der Gerichts webel sein antwort.
+  cs: |-
+    Dále se tě ptám, soudní šikovateli {Gerichtswebel}, zda jsi v pravou chvíli a čas předvolal někoho, kdo se nedostavil nebo nechtěl před soud přijít. Nato dá soudní šikovatel odpověď.
+- typ: nadpis
+  uroven: 3
+  de: Darnarch spricht der Schultheiß.
+  cs: Potom promluví rychtář {Schultheiß}
+- typ: odstavec
+  de: |-
+    Lieben Kriegsleut / Welcher vor Recht verbottet ist worden / vnd etwas zu lagen vnd vorzubringen hat / der mag herfür tretten / so soll er auff Klag
+  cs: |-
+    Milí válečníci, kdo byl předvolán před soud a má co žalovat[^2] a přednést, ať předstoupí; má být na žalobu
+poznamky:
+- n: 1
+  text: |-
+    Karel V. se císařské koruny vzdal roku 1556 a zemřel v září 1558. Formule je tedy starší než vzory listin z listopadu 1558 na [[074|s. 74]] a [[075|75]]; téměř shodně ji má Fronsberger (1564).
+- n: 2
+  text: |-
+    V tisku „zu lagen“; zřejmě tisková chyba za „zu klagen“, méně pravděpodobně za „zu sagen“.

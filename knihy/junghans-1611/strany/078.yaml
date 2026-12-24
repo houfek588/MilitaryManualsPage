@@ -1,0 +1,78 @@
+id: 078
+list: '78'
+strana: verso
+sken: 102
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Darnach sitz der Schultheis mit den Richtern nider.
+  cs: Potom rychtář {Schultheis} s přísedícími {Richtern} usedne
+- typ: nadpis
+  uroven: 3
+  de: Folgen die Artickel.
+  cs: Následují artikule
+- typ: odstavec
+  de: |-
+    ITem / Es sol keiner von den Richtern auff eines anderen gesprochene Antwort / sein Vrtheil auch fellen / oder zu Recht sprechen / sondern sol auff sein eigene Consientz allein für sich selbst richten / vnnd Vrtheil sprechen / gleich als wolt er / das Gott am jüngsten tage vber sein Leib vnd Seel richten sol.
+  cs: |-
+    Dále, žádný z přísedících nemá vynášet svůj rozsudek {Vrtheil} nebo nalézat právo podle odpovědi, kterou vyslovil jiný, nýbrž má soudit a vynášet rozsudek sám za sebe podle vlastního svědomí, tak jak by chtěl, aby Bůh soudil jeho tělo a duši v den Posledního soudu.
+- typ: odstavec
+  de: |-
+    Item / Ich verbiete vnd gebiete auch / das mir niemand von den Vmbständern meine Richter bedrengen wolle / jhre Kleyder oder Seytenwehr / noch die Banck nicht anrühren / sondern daruon zu bleiben so weit / das der Gerichtswebel seinen freyen vmbgang haben mag / bey gemelter straff vnd peen eines Gülden.
+  cs: |-
+    Dále také zakazuji a přikazuji, ať nikdo z přihlížejících netísní mé přísedící a nedotýká se jejich šatů, boční zbraně ani lavice {Banck}, nýbrž ať od ní zůstane tak daleko, aby soudní šikovatel {Gerichtswebel} mohl volně obcházet, pod řečeným trestem a pokutou jednoho zlatého {Gülden}.
+- typ: odstavec
+  de: |-
+    Item / Ich verbiete vnd gebiete auch / das mir niemand zu der Banck komme / mit langer vnd Oberwehr / auch mit keinem Harnisch oder Ringkragen es sey dann seine Tagswacht / oder sey sonst also darzu zukommen von der Oberkeit bescheiden / bey straff eines Gülden.
+  cs: |-
+    Dále také zakazuji a přikazuji, ať mi nikdo nepřichází k lavici s dlouhou a hlavní zbraní {Oberwehr} ani ve zbroji {Harnisch} nebo v nákrčníku {Ringkragen}, ledaže by měl denní stráž nebo mu vrchnost {Oberkeit} jinak nařídila tak přijít, pod pokutou jednoho zlatého.
+- typ: odstavec
+  de: |-
+    Item / Es sol auch keiner von meinen Richtern einer den andern beklagen noch veraffterreden / noch in seine Antwort oder Rede fallen / bey peen vnd straff eines Gülden.
+  cs: |-
+    Dále také nemá žádný z mých přísedících na druhého žalovat ani ho pomlouvat, ani mu skákat do odpovědi nebo řeči, pod trestem a pokutou jednoho zlatého.
+- typ: odstavec
+  de: |-
+    Item / Es sol auch keiner von den Richtern auffstehen / so jhm von dem Schultheiß auffzustehen erlaubet ist / hinder sich vber die Banck steigen / bey straff eines Gülden.
+  cs: |-
+    Dále také nemá žádný z přísedících, když mu rychtář dovolí vstát, vstávat tak, že by překročil lavici dozadu, pod pokutou jednoho zlatého.
+- typ: odstavec
+  de: |-
+    Item / Es sol auch keiner von den Richtern / so er vmb ein Vrtheil gefraget ist / einen andern anreden / oder etwas fragen / bey straff eines Gülden.
+  cs: |-
+    Dále také nemá žádný z přísedících, je-li tázán na rozsudek, jiného oslovovat nebo se ho na něco ptát, pod pokutou jednoho zlatého.
+- typ: odstavec
+  de: |-
+    Item / Es sol sich auch / es sey Schultheiß oder Richter / wann die Banck gebannet ist / keiner mit vnzimlichen gegen den andern vernemen lassen / noch nichts zugegen seyn / bey straff eines Gülden.
+  cs: |-
+    Dále se také nikdo, ať rychtář nebo přísedící, nemá po zahájení soudu projevovat vůči druhému nepatřičnými [slovy][^1] ani mu být v čem na odpor, pod pokutou jednoho zlatého.
+- typ: odstavec
+  de: |-
+    Item / Es sol auch keiner jnnen oder ausser dem Rechten / ins Recht sprechen / es sey dann durch seinen eingedingten vnd erlaubten Vorsprecher.
+  cs: |-
+    Dále také nemá nikdo uvnitř soudu ani mimo něj mluvit do soudního jednání, leda skrze svého ujednaného a povoleného řečníka {Vorsprecher}.
+- typ: odstavec
+  de: |-
+    Item / Ob sich begebe / das sich ein Richter verseumet / vnd nicht zu rechter zeit vor gebanneter Banck vor dem Recht erschiene / auff sein fordern / so ist er dem Schultheiß einen Gülden verfallen / gibt er jn nicht diesen tag alsbald / so ist er den andern tag zween / vnd fortan alle tage doppelt / Es sey Hauptman Fendrich / Feldwebel / Führer / vnd alle so zu dem Rechten bescheiden sind.
+  cs: |-
+    Dále, kdyby se stalo, že se některý přísedící opozdí a na své předvolání se nedostaví v pravý čas před zahájený soud, propadá rychtáři jeden zlatý. Nedá-li ho hned téhož dne, je druhého dne dlužen dva a dále každý den dvojnásob, ať je to hejtman {Hauptman}, praporečník {Fendrich}, šikovatel {Feldwebel}, vůdce {Führer} a všichni, kdo jsou k soudu povoláni.
+- typ: odstavec
+  de: |-
+    Item / Es seind die Richter dem Schultheissen schüldig vnd pflichtig / alles das jenige / so sie richten vnd vrtheilen / bey jren Eyden zuuerschweigen / biß vnder die Erde.
+  cs: |-
+    Dále jsou přísedící rychtáři povinni a zavázáni při svých přísahách zamlčet všechno, co soudí a o čem rozhodují, až do hrobu.
+- typ: odstavec
+  de: |-
+    Item / Es sol auch kein Richter sonder erlaubnuß auß dem Läger ziehen / er habe einen andern an seine statt / der dem Rechten genugsam sey.
+  cs: |-
+    Dále také nemá žádný přísedící bez dovolení odejít z ležení {Läger}, ledaže by za sebe měl jiného, který je pro soud dostatečně způsobilý.
+- typ: nadpis
+  uroven: 2
+  de: Folgen die Vmbfragen.
+  cs: Následují otázky přísedícím {Vmbfragen}
+poznamky:
+- n: 1
+  text: |-
+    V tisku podstatné jméno za „vnzimlichen“ chybí, zřejmě vypadlo „Worten“.

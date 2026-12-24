@@ -1,0 +1,69 @@
+id: '143'
+list: '143'
+strana: recto
+sken: 167
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    hinder sich habe / ist den Römern vnuerborgen gewesen / vnd haben derowegen sich derselben sehr beflissen. Soll auch noch bey vnsern soldaten (doch meine ich nicht das gauglerische hüpffen / vnd arm vnd fueß vertrehen) vnuerachtet sein / weiln man auß derselben den braucht der seitgewehr / als des dolchens neben seinem gehörigen ringen vnd kampfstücken mit arm vnnd bein brechen: darnach des rapierß mit vnd ohne dolchen / etwa auch zweyer rapier zugleich: deßgleichen dero plauten vnd sebel / des spadons oder beiden feusters / darmit man in sturm vnnd schlachten grossen gewalt verbringen kan / vors erste: vnd dan vors ander den brauch dero spiesse / als da sindt der lange spieß / der halbe spieß vnd vorjäger oder halbe picke / die hellebarde / darunder auch die partisanen vnd federspieß gehörig: Letzlich aber den brauch der rondartschen vnd tartschen oder langen schilds / darneben man die plauten vnnd sebel führet / recht lehrnet vnd innen wirdt.
+  cs: |-
+    má za sebou, nebylo Římanům skryto, a proto se v něm velmi pilně cvičili. Ani u našich vojáků by nemělo být v opovržení (nemyslím tím ovšem kejklířské poskakování a kroucení rukama a nohama). Naučíme se z něho totiž správně ovládat a poznávat za prvé postranní zbraně: dýku i s příslušným zápasem a bojovými kusy, při nichž se lámou ruce a nohy, potom rapír s dýkou i bez ní, někdy i dva rapíry zároveň, stejně tak tesáky {plauten} a šavle a také spadon neboli obouruční meč[^1], s nímž se dá při útoku {sturm} a v bitvách způsobit velká spoušť. Za druhé pak užívání pík {spiesse}, jako je dlouhá píka, půlpíka {halbe spieß} a „vorjäger“ neboli poloviční píka[^2], a halapartna {hellebarde}, k níž patří i partyzány {partisanen} a křídlatá kopí[^3]. Nakonec užívání kulatých štítů {rondartschen} a pavéz {tartschen} neboli dlouhých štítů, k nimž se nosí tesáky a šavle.
+- typ: nadpis
+  uroven: 2
+  de: Conjuncta Exercitia / vnd wie man das Volck neben einander üben soll.
+  cs: Společná cvičení {Exercitia} a jak se má lid cvičit pohromadě
+- typ: odstavec
+  de: |-
+    SIndt zweyerley / erstlich / wann man ein jeder gattung soldaten / alß das fueßvolck allein vnd die reuter auch allein in gliedern vnd reihen vnderrichtet. Vnd dan vors ander wann man reuter vnnd knechte zugleich in übung anführet.
+  cs: |-
+    Jsou dvojí. Za prvé, když se každý druh vojáků, totiž pěchota {fueßvolck} zvlášť a jezdci {reuter} také zvlášť, vyučuje v řadách {gliedern} a zástupech {reihen}. A za druhé, když se jezdci a knechti {knechte} vedou do cvičení společně.
+- typ: nadpis
+  uroven: 3
+  de: 1. Die übungen deß Fueßvolcks
+  cs: 1. Cvičení pěchoty
+- typ: odstavec
+  de: |-
+    SIndt erstlich der Schützen / wie man sie etwa vor der scheiben übet in reyhen vnd gliedern. Reyhen aber sindt / wann der Rotttmeister vor an tritt / vnd also die gantze rott folget / biß der Rottknecht hinden an gehe /
+  cs: |-
+    Nejprve jsou to [cvičení] střelců {Schützen}, jak se někdy cvičí před terčem v zástupech a řadách. Zástup je, když rotmistr jde v čele a celá rota {rott} jde za ním, až vzadu jde poslední knecht roty[^4]:
+- typ: obrazek
+  soubor: drevorez-167.jpg
+  popis: |-
+    Obrazec z kroužků: jeden zástup o osmi mužích za sebou, naležato. Vodorovná čára před kroužkem vpravo znamená zbraň prvního muže namířenou k výstřelu, čelo je tedy vpravo.
+- typ: odstavec
+  de: |-
+    Glieder sind / wan der Rotmeister mit seiner rott neben den andern zeucht biß die zahl im gliedt voll werde / als 2 / 3 / 4 / 5 / 8 / etc.
+  cs: |-
+    Řady jsou, když rotmistr {Rotmeister} se svou rotou postupuje vedle ostatních, dokud se nenaplní počet v řadě, třeba 2, 3, 4, 5, 8 atd.
+- typ: obrazek
+  soubor: drevorez-167b.jpg
+  popis: |-
+    Obrazec z kroužků: dva zástupy po osmi mužích vedle sebe, naležato. Dva muži stojící vedle sebe tvoří řadu.
+- typ: odstavec
+  de: |-
+    vnd werden alß dann gewiesen / wie einer hardt hinder dem andern fertig machen vnnd / wie im abriß gezeigt / abschiessen / etwa auch solches gliederweise verrichten soll.
+  cs: |-
+    Potom se jim ukáže, jak se má jeden těsně za druhým připravit a vystřelit, jak je vidět na nákresu, a někdy to také provést po řadách.
+- typ: obrazek
+  soubor: drevorez-167c.jpg
+  popis: |-
+    Obrazec z kroužků, v tisku vložený doprostřed předchozí věty: palba jednotlivě v zástupu. Nahoře zástup jedenácti mužů s čelem vpravo, před prvním je čára (výstřel). Pod ním jeden muž, který už vystřelil a odbočil, a dole řádek osmi mužů vracejících se dozadu, aby znovu nabili.
+- typ: obrazek
+  soubor: drevorez-167d.jpg
+  popis: |-
+    Obrazec z kroužků: palba po řadách. Tři zástupy vedle sebe, každý o devíti kroužcích a třech tečkách (pokračování dozadu), s čelem vpravo; před prvním mužem každého zástupu je čára (výstřel). Popisek vpravo „allhier schiessen sie al.“ – tady všichni střílejí. Obrazec pokračuje na [[144|další straně]], kde se vystřelená řada odtáčí.
+poznamky:
+- n: 1
+  text: |-
+    V tisku „beiden feusters“, tj. beidenfeuster (zbraň do obou pěstí), dobový název obouručního meče.
+- n: 2
+  text: |-
+    Slovo „vorjäger“ se nám nepodařilo doložit; text je ztotožňuje s poloviční píkou, šlo patrně o krátké kopí.
+- n: 3
+  text: |-
+    V tisku „federspieß“: kopí s postranními křídly nebo hroty vedle hlavního listu.
+- n: 4
+  text: 'V tisku „Rottknecht“: podle textu muž, který zástup uzavírá.'

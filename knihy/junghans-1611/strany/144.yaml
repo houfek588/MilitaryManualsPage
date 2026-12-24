@@ -1,0 +1,61 @@
+id: '144'
+list: '144'
+strana: verso
+sken: 168
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: obrazek
+  soubor: drevorez-168.jpg
+  popis: |-
+    Obrazec z kroužků a teček, pokračování obrazce ze [[143|s. 143]]: řada, která vystřelila, se odtáčí stranou, v obrazci nahoru (při čele vpravo tedy doleva). Nahoře dva kroužky pod sebou, pod nimi řádek tří kroužků a dva řádky po dvou kroužcích s tečkou na konci (opuštěné místo). Popisek vpravo „allhier schwencken sie sich“ – tady se odtáčejí.
+- typ: odstavec
+  de: |-
+    2. Darnach sindt die picquenirer / deren Exercitia auch beyn figuren beschrieben vnd sindt
+  cs: |-
+    2. Potom jsou tu pikenýři {picquenirer}, jejichž cvičení {Exercitia} jsou také popsána u obrazců. Jde o to,
+- typ: odstavec
+  de: |-
+    Wie sie nemblich jhre spies in schlachtordnung tragen / wann sie treffen wollen / fellen / vor sich durch die enge gassen halten vnd im gehen treffen sollen: oder wie man sie in geschlossenen reigen vnnd gliedern schleiffet / wann man etwa ambuscaden weise ziehen will / oder der wind zu starck ist.
+  cs: |-
+    jak mají své píky {spies} v bitevním šiku {schlachtordnung} nosit, jak je mají sklápět, když se chtějí střetnout, jak je držet před sebou v úzkých uličkách a jak mají bodat za chůze, nebo jak se píky v semknutých zástupech a řadách {gliedern} vlečou, když se chce třeba táhnout skrytě do zálohy nebo když je příliš silný vítr.
+- typ: nadpis
+  uroven: 3
+  de: Von Reutern.
+  cs: O jezdcích
+- typ: odstavec
+  de: |-
+    DEn Reutern wird ferner gewiesen / wie sie / wan man starck scharmutziren soll / vnd der platz nichstoweniger enge / sich nach notturfft schwencken vnd einander jagen können.
+  cs: |-
+    Jezdcům {Reutern} se dále ukazuje, jak se mohou podle potřeby zatáčet {schwencken} a jeden za druhým hnát, když se má prudce harcovat, a místo je přitom úzké.
+- typ: odstavec
+  de: |-
+    Nemblich es rennen jhrer etzliche / wie im abriß vor augen / nacheinander / vnnd fangen doch nicht zugeschwinde an / bey littera A schiessen mit den rohren nicht ehe / biß sie bey littera B kommen / entsetzet also einer den andern alßbalt / vnd wenden kurtz bey lit. C wider zurück vnd also immer hinder einander.
+  cs: |-
+    Několik jich totiž vyrazí jeden za druhým, jak je vidět na nákresu. U písmene A však nezačnou příliš rychle a z ručnic {rohren} nevystřelí dřív, než dojedou k písmenu B. Tak jeden druhého hned vystřídá. U písmene C se ostře obrátí zase zpátky a takto stále jeden za druhým.
+- typ: obrazek
+  soubor: drevorez-168b.jpg
+  popis: |-
+    Obrazec z kroužků a písmen: jezdci cválají jeden za druhým, střílejí a vracejí se. Horní řádek začíná písmenem A (místo rozjezdu), následuje třináct jezdců a čára (výstřel) u písmene B. Pod B stojí C (místo obratu), odtud vedou tři kroužky šikmo dolů a doleva a dole se řádek devíti jezdců vrací dozadu.
+- typ: odstavec
+  de: |-
+    Solches nun dienet darzu in mittelß die schlachtordnung zu machen / den feind vffzuhalten / sonderlich da man sich nicht durchschlagen kan. Item vff seine gesellen desto besser acht zuhaben / vnd nicht eher zu schiessen / es sey dann wohl angelegt.
+  cs: |-
+    To slouží k tomu, aby se mezitím dal postavit bitevní šik a nepřítel se zdržel, zvlášť když se nelze prosekat. Dále k tomu, aby jezdec lépe dával pozor na své druhy a nestřílel dřív, než dobře zamíří.
+- typ: odstavec
+  de: |-
+    Darnach weiset man jhnen wie sie ebenmässiger gestalt 3 vnnd 3. oder 5. vnd 5. in einer Zugordnung treffen sollen / doch daß sie nuhrt allein mit dem langen rohr schiessen / auch nicht zugeschwindt rennen vnd im haseliren gliederweise / doch ein glied nach dem andern / vff der feindt loeß schiessen.
+  cs: |-
+    Potom se jim ukazuje, jak se mají stejným způsobem po třech nebo po pěti střetávat v pochodovém šiku {Zugordnung}. Mají však střílet jen z dlouhé ručnice, také nemají vyrážet příliš rychle a při dorážení[^1] mají na nepřátele pálit po řadách, a to jedna řada {glied} po druhé.
+- typ: odstavec
+  de: |-
+    Bey lit. A fangen sie an zu rennen vnd schiessen bey B vnd schwencken sich widerumb zu rück bey C / im rennen müssen die glieder ohn gefehr 10. schrit hinder einander bleiben.
+  cs: |-
+    U písmene A začínají cválat, u B střílejí a u C se zase zatáčejí zpátky[^2]. Při cvalu musejí řady zůstat asi 10 kroků {schrit} za sebou.
+poznamky:
+- n: 1
+  text: |-
+    V tisku „im haseliren“. Výklad je nejistý: slovo jinde znamená dovádět, bláznit; tady nejspíš z francouzského harceler, dorážet na nepřítele, harcovat.
+- n: 2
+  text: |-
+    Obrazec je na [[145|další straně]]; písmena B a C v něm chybějí, místo nich jsou popisky „Hier schiessen sie“ a „Hier schwancken sie sich“ a u zpátečního proudu písmeno R.

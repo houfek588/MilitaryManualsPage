@@ -1,0 +1,57 @@
+id: 086
+list: '86'
+strana: verso
+sken: 110
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Vber diß alles / soll man dem gemeinen Mann den Artickelsbrieff woll verstendlich vorlesen lassen / darnach sich die Kriegsleut zu richten haben / was das Recht in sich helt oder vermag / darauff sollen die Freyheiten gemacht werden / das jeder wisse / das Spießrecht viel ein ander ding ist / als Mallafitz oder Standtrecht. Es ist auch gut von nöhten / das die Kriegsleute / sonderlich die vornembsten / des Artickels Brieffs ein abgeschriebene Copey haben.
+  cs: |-
+    Nadto všechno se má obecnému lidu {gemeinen Mann} dát zcela srozumitelně přečíst artikulní list {Artickelsbrieff}, podle něhož se válečníci {Kriegsleut} mají řídit, a co právo obsahuje a co zmůže. Nato mají být stanoveny výsady,[^1] aby každý věděl, že právo dlouhých pík {Spießrecht} je něco docela jiného než hrdelní právo {Mallafitz} nebo stanné právo {Standtrecht}. Je také dobré a potřebné, aby válečníci, zvláště ti nejpřednější, měli opsanou kopii artikulního listu.
+- typ: nadpis
+  uroven: 3
+  de: Zum ersten.
+  cs: Za první
+- typ: odstavec
+  de: |-
+    Ferner / so sollen die Kriegsleute alle sämptlich / groß vnd klein / einheltiglich einen ernsten vnd kräfftigen Eydt thun / zu Gott vnnd seinem heiligen Wort / ob einer oder mehr wider solchen Artickel oder Regiment thun / handelen oder stifften würde / der soll gestrafft werden / nach laut der Ordinantz der Oberkeit vnd der Recht / vnd nicht ansehen Freundschafft / Feindschafft / Sypschafft / gnade / gunst / gifft oder Gaabe / auch nicht rechen alten haß oder neidt / sondern durch die drey Recht richten vnnd vrtheilen / vnd gedencken / das Christus vnser lieber Herr / am Jüngsten tage / wann er wirdt richten vber die zwölff Geschlecht Israel / vber jhre arme Seelen / auch Vrtheil sprechen wird / vber die / so den vbel nicht gestrafft / oder selbest gethan haben.
+  cs: |-
+    Dále mají válečníci všichni společně, velcí i malí, jednomyslně složit vážnou a závaznou přísahu {Eydt} při Bohu a jeho svatém slovu: kdyby jeden nebo více jednali, konali nebo strojili něco proti takovému artikulu nebo zřízení, ten má být potrestán podle znění nařízení vrchnosti {Oberkeit} a práva. Přitom nemají hledět na přátelství, nepřátelství, příbuzenství, milost, přízeň, dar ani úplatek, ani si vyřizovat starou nenávist či závist, nýbrž soudit a vynášet rozsudky skrze tři soudní nálezy[^2] a pamatovat, že Kristus, náš milý Pán, až bude v soudný den soudit dvanáct pokolení izraelských,[^3] vynese rozsudek také nad jejich ubohými dušemi – nad těmi, kdo zlo netrestali nebo je sami činili.
+- typ: nadpis
+  uroven: 3
+  de: Zum andern.
+  cs: Za druhé
+- typ: odstavec
+  de: |-
+    So dann einer oder mehr befunden würden / die solchen Artickels Briff nicht hielten / sondern durch verbrechung dawider handelten / ohn schew oder rewe / da soll der Proffoß achtung auff jhn haben / vnd darzu beruffen seyn / das er solche Mißthäter gefenglich annimpt vnnd woll bewaret / darnach alsbaldt solches dem Obersten angezeiget / was sie verwircket haben / vnnd darneben bitte vnd anmanung thue / das der Oberste wolle die Gemeine des Volcks auff einen nüchteren Morgen zu rechter früer tagzeit zusammen kommen lassen. Es soll auch der Profoß mehr gewalt vnd auffsehens haben als wo die Oberkeit selbst richtet / wo es kein Generall Proffoß ist.
+  cs: |-
+    Kdyby se pak našel jeden nebo více takových, kdo by artikulní list nedodržovali, nýbrž se proti němu bez ostychu a lítosti proviňovali, má na to profous {Proffoß} dávat pozor a je povolán k tomu, aby takové zločince zajal a dobře střežil. Hned potom má plukovníkovi {Obersten} oznámit, čím se provinili, a zároveň ho poprosit a vyzvat, aby za střízlivého rána v pravou časnou hodinu svolal obec {Gemeine} válečného lidu. Profous tu má mít také větší moc a dohled než tam, kde soudí sama vrchnost, není-li to generální profous.
+- typ: nadpis
+  uroven: 3
+  de: Zum dritten.
+  cs: Za třetí
+- typ: odstavec
+  de: |-
+    Item / Es soll auch der Proffoß keinen Gefangenen verkürtzen / in keinerley weise / jm keine klage oder Antwort vor der gemein zusprechen verbieten oder verbieten lassen / vnd ob einer kundtschafft hette / die er geniessen möcht zum Recht / soll man auch nicht verbieten / sondern sein bestes reden lassen / biß jhn das Zeugnuß vbertrifft / damit keinem zu kurtz geschehe.
+  cs: |-
+    Dále nemá profous žádného vězně nijak zkracovat na jeho právu ani mu zakazovat či dát zakázat, aby před obcí {gemein} přednesl žalobu nebo odpověď. A měl-li by někdo svědectví {kundtschafft}, které by mu mohlo u soudu prospět, nemá se mu to rovněž zakazovat, nýbrž má se nechat mluvit, jak nejlépe umí, dokud ho svědectví neusvědčí, aby nikomu nebylo ukřivděno.
+- typ: nadpis
+  uroven: 3
+  de: Zum vierdten.
+  cs: Za čtvrté
+- typ: odstavec
+  de: |-
+    Wann die Gemeine bey einander ist / vnd der Ring geschlossen wirt / so soll der Proffoß den Gefangenen in den Ring bringen / vnnd dem gantzen vmbstandt einen guten Morgen wüntschen / vnd ferner sprechen: Lieben getrewen vnd redlichen Landsknechte / adel vnd vnadel / wie vns Gott zusammen gefüget hat / jhr traget gut wissen / wie wir anfenglich zusammen
+  cs: |-
+    Když je obec shromážděna a kruh {Ring} se uzavře, má profous přivést vězně do kruhu, popřát celému kruhu přihlížejících dobré jitro a promluvit dále: „Milí věrní a poctiví lancknechti {Landsknechte}, urození i neurození, jak nás Bůh dohromady svedl, dobře víte, jak jsme si na počátku navzájem
+poznamky:
+- n: 1
+  text: |-
+    „darauff sollen die Freyheiten gemacht werden“ – stručné místo; nejspíš se míní vyhlášení výsad a pravidel tohoto soudu. Wintzenberger (1588) má na tomto místě „darauff sol gemacht werden / solches Recht zu stercken“ (posílení tohoto práva).
+- n: 2
+  text: |-
+    „durch die drey Recht“ – pravděpodobně tři po sobě jdoucí porady a nálezy obce, o nichž mluví body 11 a 12 ([[089|s. 89]]).
+- n: 3
+  text: Srov. Mt 19,28 a L 22,30.

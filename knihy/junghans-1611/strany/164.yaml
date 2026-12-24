@@ -1,0 +1,94 @@
+id: '164'
+list: '164'
+strana: verso
+sken: 188
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Dergleichen weise soll man durchauß die abrechnung machen / vnd auff jedes blat die summa des abganges setzen / hernachmals zu ende die gantze Hauptsumma summiren was der hinderstandt ist vnnd bleibet / mag man dem Feldtherren reiniglich abgeschrieben zustellen / Wer es dan sach / das man in einem Jar / lenger oder ehe / nicht mit dem Volck abrechnet / so muß der Schreiber woll war nemen des einschreibens vnnd in ein weitleufftig Register bringen / von Monat zu Monat / vom halben Jahr zum gantzen Jahr / sonderlich wo man den Knechten mancherley weise fürstrecket.
+  cs: |-
+    Tímto způsobem se má dělat celé zúčtování a na každý list se má zapsat součet toho, co se odečítá. Nakonec se sečte celý hlavní součet, kolik činí a zůstává nedoplatek, a ten lze válečnému pánu {Feldtherren} předložit v čistém opise. Stane-li se, že se s lidem nezúčtuje celý rok, i déle nebo méně, musí písař na zápisy dobře dbát a vést je v obšírném rejstříku {Register} od měsíce k měsíci, od půlroku k celému roku, zvláště když se knechtům {Knechten} různým způsobem půjčuje předem.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    23. Nu folgen die Lückenregister / sonderlicher weiß reichtige ordnung zuhalten / mit dem abgehenden Kriegsvolck / wie ein jeder seinen Abscheidt erlanget / enkriege sein Paßport / oder sterbe / oder werde erschlagen / wie sie wegkommen.
+  cs: |-
+    23. Nyní následují rejstříky mezer {Lückenregister}: jak zvláštním způsobem udržovat správný pořádek s odcházejícím válečným lidem {Kriegsvolck}, jak kdo dosáhl propuštění, zda dostal svůj průvodní list {Paßport}, zemřel, nebo byl zabit – jak kdo odešel
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Eines jeden Abkunfft / vnnd andere an die statt vnder zustellen / so die Lücken ledig seyn / vnnd mitten jnnen setzt man die Besoldung / wie man es geren hat.
+  cs: |-
+    Odchod každého a [jak] na jeho místo postavit jiné, když jsou mezery {Lücken} prázdné; a doprostřed se zapisuje žold {Besoldung}, jak to kdo chce mít[^1]
+- typ: tabulka
+  de:
+  - - ''
+    - die Besoldung
+    - ''
+  - - Wolff N. von N.
+    - ''
+    - wardt zum Leytenampt gesetzt / den N. Anno
+  - - Mattes N. von N. die Lücken widergeben / den N. Anno
+    - ''
+    - wardt zum Feldtwebel gesetzet / den N. Anno
+  - - Leonhardt N von N. die Lücken wider gegeben / den N. Anno.
+    - ''
+    - ist zu N. gestorben / den N. Anno.
+  - - Frantz N. von N.
+    - iij
+    - hat sein Paßport bekommen / den N. Anno.
+  - - Michael N. von N. wider in den Platz gestelt / den N. Anno.
+    - ''
+    - wardt zum Proffosen gesetzet / den N. Anno.
+  - - Veit N. von N. die Lücken wider gegeben / den N. Anno.
+    - ''
+    - wardt zum Gemeinwebel gesetzt / den N. Anno.
+  - - Juncker Dauid N. von N.
+    - iij
+    - wardt zu N. N. erschossen.
+  - - Clauß N. von N. die Lücken wider gegeben / den N. Anno
+    - ''
+    - wardt auff ein andere Lücken gesetzt / den N. Anno.
+  - - Hans N. von N. die Lücken wider gegeben / den N. Anno.
+    - ''
+    - hat sein Paßport bekommen.
+  cs:
+  - - ''
+    - žold
+    - ''
+  - - Wolff N. z N.
+    - ''
+    - byl dosazen za poručíka {Leytenampt} dne N. léta [N.]
+  - - Mattes N. z N.; mezera zase dána jemu dne N. léta [N.]
+    - ''
+    - byl dosazen za šikovatele {Feldtwebel} dne N. léta [N.]
+  - - Leonhardt N. z N.; mezera zase dána jemu dne N. léta [N.]
+    - ''
+    - zemřel v N. dne N. léta [N.]
+  - - Frantz N. z N.
+    - 3[^2]
+    - dostal svůj průvodní list dne N. léta [N.]
+  - - Michael N. z N.; zase na to místo postaven dne N. léta [N.]
+    - ''
+    - byl dosazen za profouse {Proffosen} dne N. léta [N.]
+  - - Veit N. z N.; mezera zase dána jemu dne N. léta [N.]
+    - ''
+    - byl dosazen za obecního šikovatele {Gemeinwebel} dne N. léta [N.]
+  - - junkr {Juncker} Dauid N. z N.
+    - '3'
+    - byl v N. N. zastřelen
+  - - Clauß N. z N.; mezera zase dána jemu dne N. léta [N.]
+    - ''
+    - byl přeřazen na jinou mezeru dne N. léta [N.]
+  - - Hans N. z N.; mezera zase dána jemu dne N. léta [N.]
+    - ''
+    - dostal svůj průvodní list
+poznamky:
+- n: 1
+  text: |-
+    Nadpis je v tisku rozdělen svislým sloupcem „die Besoldung“ na dvě poloviny a čte se přes něj. V každém oddílu stojí vlevo nejdřív původní držitel místa a pod ním jeho nástupci; „wider“ (zase) znamená, že se místo znovu obsadilo, ne že se na ně týž muž vrátil. Uprostřed je žold místa, zapsaný jen u prvního jména, vpravo důvod odchodu každého z nich.
+- n: 2
+  text: |-
+    Římské číslo udává žold místa. Na [[159|s. 159]] znamená obdobné číslo přeplatky, k nimž patří ještě jeden žold na jméno; zda je tomu tak i zde, tisk neříká. U prvního oddílu číslo chybí.

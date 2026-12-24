@@ -1,0 +1,41 @@
+id: '100'
+list: '100'
+strana: verso
+sken: 124
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Mißthäter durch vorbitte kan einen Paßzedel oder Zehrpennig erlangen / das stehet bey dem Hauptman.
+  cs: |-
+    provinilec může na přímluvu dostat propustku {Paßzedel} nebo peníz na cestu,[^1] záleží to na hejtmanovi {Hauptman}.
+- typ: odstavec
+  de: |-
+    Dieser jetzt erzehleter vrsachen halben / darff man kein Mallafitzrecht sitzen / noch kein Standtrecht stehen oder halten / sonderen man neme neben Hauptman / Fendrich / Leutenampt vnd Befelchhabern / drey oder vier von Gefreyten / drey oder vier von Doppelsöldnern / drey oder vier von den Muschketierern / drey oder vier von gemeinen Schützen / von allen die fürnembsten / die am meisten versucht / geschickt vnd verstendig seyn / vnnd gehen mit einander in ein Losement / oder wo sie die Sachen verrichten wollen / vnd halten einhelligen Raht ins Gemein zusammen / vnnd vrtheilen vber solche Mißthäter was recht ist / allein der Gefangene muß sich selbst verantworten / vnd darff keinen Vorsprecher / dann er muß eben so woll ab vnd zu / zu verhören / vnd zur Widerantwort vor die Oberkeit vnd Richter / in die Eysen geführt werden / vnd solches Recht vnd Gericht / wirt ein Kammerrecht genennet.
+  cs: |-
+    Pro tyto právě vypočtené věci není třeba zasedat k hrdelnímu právu {Mallafitzrecht} ani stát či konat stanné právo {Standtrecht}. Vedle hejtmana, praporečníka {Fendrich}, poručíka {Leutenampt} a velitelů {Befelchhabern} se vezmou tři nebo čtyři ze svobodníků {Gefreyten}, tři nebo čtyři z dvojžoldnéřů {Doppelsöldnern}, tři nebo čtyři z mušketýrů {Muschketierern} a tři nebo čtyři z obecných střelců {Schützen} – ze všech ti nejpřednější, kteří jsou nejzkušenější, nejobratnější a nejrozumnější. Jdou spolu na ubytování {Losement} nebo tam, kde chtějí věc vyřídit, společně se jednomyslně poradí a vynesou nad takovými provinilci, co je po právu. Vězeň se však musí hájit sám a řečníka {Vorsprecher} nepotřebuje, neboť i tak musí být v okovech předváděn sem a tam k výslechu a k odpovědi před vrchnost {Oberkeit} a soudce {Richter}. Takové právo a soud {Gericht} se nazývá komorní právo {Kammerrecht}.[^2]
+- typ: odstavec
+  de: |-
+    Item / man kan andere geringe verbrechliche Sachen mehr vor diesem Kammerrecht richten / als wan einer dem andern Schuldt verleugnet / vnd dieser kan es mit Zeugnuß vnd seinem Eyde erhalten / das ers jhm schüldig were / vnd derselbige schuldige wolte darzu drawen / mit der Klingen zu bezahlen / vnnd der andere drawet jhm die Schuldt am Halß ab zuschlagen / Oder aber / da einer einen wüste / der vormals were zum Schelmen gemacht worden / oder het sonst nicht redlich gehandelt / in diesen dingen muß mit verstendigkeit geurtheilt werden / da ein gut Gesell auß armut oder noht halben / oder auß forcht für Gefengnuß / oder auß vnglücks halben zum Schelmen würde / vnd sonst kein Verrähter oder Mordtbrenner gewesen were / so kan man jhn nicht woll mit Recht weiter aufftreiben / vnd seine Vbelthat verneweren / man soll ehe zehen ehrlich / dann einen vnehrlich machen / wann er sich hernach wider redlich helt / vor dem Feinde / vnd wo jhn der Herr hin behufft / wie dann mancher verwilliget / vor allem Kriegsvolck herfür an die Spitze gegen dem Feinde zu gehen / damit er hulde vnnd gnade behelt.
+  cs: |-
+    Dále lze před tímto komorním právem soudit i jiné drobné přečiny: například když jeden druhému zapírá dluh a tento může svědectvím a svou přísahou {Eyde} prokázat, že mu [onen] dluží, a dlužník by k tomu ještě hrozil, že zaplatí čepelí, a druhý mu hrozí, že si dluh vybije na jeho krku; nebo ví-li někdo o někom, kdo byl kdysi prohlášen za padoucha nebo jinak nejednal poctivě. V těchto věcech se musí soudit s rozumem. Stal-li by se dobrý druh padouchem z chudoby či nouze, ze strachu před vězením nebo z neštěstí a jinak by nebyl zrádcem ani vražedným žhářem, nelze ho dobře po právu dál štvát a jeho zločin znovu vytahovat. Spíš se má deset lidí učinit počestnými než jeden nepočestným, chová-li se potom zase poctivě před nepřítelem a všude, kam ho pán potřebuje. Mnohý přece svolí, že půjde před vším válečným lidem {Kriegsvolck} vpředu v čele proti nepříteli, aby si zachoval přízeň a milost.
+- typ: odstavec
+  de: |-
+    Da einer für einen Schelm gescholten wirdt / vnd ist der Sachen vngewisser grundt / so verbeut man beyder Parthey das Fendlein / vnd alle versamlung der Kriegsleut / biß sie zum außtrage einander wider gut machen / oder Schelme bleiben / Darzu gebe man jhnen gewisse zeit / als nemblich / einen Monat / wo nicht / zween Monat / wo noch nicht / drey Monat / wil man streng fort fahren / drey veirzehen tage / hierin müssen drey Mallafitzrecht gehalten werden / dardurch die Schelmstück zu Recht erkandt.
+  cs: |-
+    Je-li někdo nazván padouchem a věc nemá jistý základ, zakáže se oběma stranám praporec {Fendlein} a každé shromáždění válečníků {Kriegsleut}, dokud spor nevyřídí a navzájem se zase neočistí, nebo zůstanou padouchy. K tomu se jim má dát určitá lhůta, a to jeden měsíc; pokud ne, dva měsíce; pokud ještě ne, tři měsíce. Má-li se postupovat přísně, třikrát čtrnáct dní.[^3] V té době se musí konat tři hrdelní soudy, jimiž se darebáctví po právu rozhodne.
+- typ: odstavec
+  de: |-
+    Darumb ist es ein wunderbarlich ding / vmb Recht vnd vmb die Oberkeit / ob schon ein Kriegsmann zum Todte verurtheilt / vnd der Stab vber jhn gebrochen / so hat die Oberheit noch zuthun vnd lassen mit jhm / das
+  cs: |-
+    Proto je to s právem a s vrchností podivuhodná věc: i když je válečník odsouzen k smrti a byla nad ním zlomena soudní hůl {Stab}, má vrchnost stále ještě v moci, jak s ním naloží, totiž
+poznamky:
+- n: 1
+  text: „Zehrpennig“ – peníze na jídlo a cestu pro propuštěného.
+- n: 2
+  text: S říšským komorním soudem (Reichskammergericht) nemá nic společného.
+- n: 3
+  text: |-
+    V tisku „veirzehen“ (za „vierzehen“) a níže „Oberheit“ (jinde „Oberkeit“) – patrně tiskové chyby.

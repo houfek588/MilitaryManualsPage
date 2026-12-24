@@ -1,0 +1,78 @@
+id: '156'
+list: '156'
+strana: verso
+sken: 180
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    einem newen Kriegsman den Namen sagen / oder auff einen Zedel geben / darauff er gesetzt ist / das er den Namen oder Lücken vertretten soll / wann man etwan die Kriegsleute vnuersehens besichtigen würde / vnnd durchgehen liesse / So dann der Nahmen nach der Commissarien Munster Rolle geruffen würde / der verstorben wer gewesen / so soll der newe Kriegsman drauff hören / vnd durchgehen / ob er dann gekant würde / das er nicht bey der Munsterung gewesen wer / vnd gefraget würde / warumm er seines Namens leugnet / vnd daher käme / so soll er sich mit der Warheit verantworten / wie lange vnd zu welcher zeit er sich in die ledige Lück vnd offenen Platz vndergestelt hette / damit er mit des Hauptmans anzeigung vberein stimmet / sonderlich wo der Feldtherr den Hauptleuten geschwinde ist.
+  cs: |-
+    novému válečníkovi {Kriegsman} říct nebo dát na lístku jméno, na které je zapsán, aby to jméno neboli mezeru {Lücken} zastupoval, kdyby se válečníci někdy nečekaně prohlíželi a měli projít. Kdyby se pak podle přehlídkové rolle {Munster Rolle} komisařů {Commissarien} vyvolalo jméno toho, kdo zemřel, má na ně nový válečník slyšet a projít. A kdyby se poznalo, že u přehlídky {Munsterung} nebyl, a zeptali se ho, proč zapírá své jméno a jak sem přišel, má se odpovědět podle pravdy, jak dlouho a od které doby na uvolněné mezeře a prázdném místě stojí, aby to souhlasilo s hejtmanovým hlášením, zvlášť kde je válečný pán na hejtmany {Hauptleuten} přísný.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    21. Zal Register / wie man Kriegsvolck bezalen soll / wann man jhnen den Munstermonat zum ersten gibet / so er sonst ein par Monat bekommen / da sie noch kein gelehnet Gelt oder sonst was bekommen haben / dann nur das Lauffgelt / vnd der dritte theil an der Wehre abgezogen wirdt.
+  cs: |-
+    21. Výplatní rejstřík {Zal Register}, jak se má platit válečný lid {Kriegsvolck}, když se mu poprvé dává přehlídkový měsíc {Munstermonat}, nebo když jinak dostává [žold] za pár měsíců[^1] a ještě nedostal žádné zálohy ani nic jiného než běžné {Lauffgelt} a strhává se mu třetina [ceny] zbraně {Wehre}
+- typ: nadpis
+  uroven: 2
+  de: Munstermonat.
+  cs: Přehlídkový měsíc
+- typ: tabulka
+  de:
+  - - |-
+      Leutenampt empfangen einen Monat soldt / nemblich 25. fl. an Golde / Rosinobeln / Ducaten vnd Bistoletkronen / 9. fl. an gantzen Talern / vnd grober Müntz / 8. fl. an örtern / schreckenbergern / vnd kleiner müntz / jhm wirdt nichts abgezogen.
+    - 28. fl. 4. fl. auff seinen tauff namen.
+  - - |-
+      Feldtwebel einen Monat soldt empfangen / nemblich / 14. fl. an Golde / Schiffnobeln / Goltgülden / Frantzösischen Cronen / 17. fl. an Talern vnd Grober Müntz / 17. fl. an Schnaphanen / Bätzlern vnd Pfenningen / kleiner Müntz / jhm ist nicht abgezogen.
+    - 24. fl. 14. fl. auff seinen tauff namen.
+  - - |-
+      George N. von N. empfangen einen Monat soldt / daran abgezogen an der Wehre / 3. fl. 12. fl. an doppel Ducaten golde / 4. fl. an Frantzösischen Dicken / 3. fl. an Fettmännigen hinweg getragen / oder in Beutel bekommen.
+    - 22. fl. 20. fl.
+  - - |-
+      Gödert N. von N. einen Monat soldt bekommen / daran abgezogen wegen der Wehre / 3. fl. 10. fl. an Golde / Keysersgülden vnd Hörnichsgülden / 6. fl. an halben Talern vnd grober Müntz / 1. fl. an Heller / Pfennig vnd blancken hinweg getragen an barem Gelde.
+    - 20. fl.
+  - - Christoff N. von N. einen Monat soldt empfangen /
+    - 20. fl.
+  cs:
+  - - |-
+      Poručík {Leutenampt} dostal měsíční žold {Monat soldt}, totiž 25 zl. ve zlatě, v rosenoblech, dukátech {Ducaten} a pistoletových korunách[^2], 9 zl. v celých tolarech {Talern} a hrubé minci, 8 zl. v ortech, schreckenbergerech {schreckenbergern} a drobné minci. Jemu se nic nestrhává.
+    - 28 zl., 4 zl. na jeho křestní jméno[^3]
+  - - |-
+      Šikovatel {Feldtwebel} dostal měsíční žold, totiž 14 zl. ve zlatě, v lodních noblech, zlatých goldenech a francouzských korunách {Cronen}, 17 zl. v tolarech a hrubé minci, 17 zl. ve schnaphanech, bacenech a fenicích, drobné minci[^4]. Jemu se nic nestrhlo.
+    - 24 zl., 14 zl. na jeho křestní jméno[^5]
+  - - |-
+      George N. z N. dostal měsíční žold, z něho strženo za zbraň 3 zl. 12 zl. ve zlatých dvojdukátech, 4 zl. ve francouzských tlustých peněžích {Dicken}, 3 zl. ve fettmännchenech[^6] odnesl neboli dostal do měšce.
+    - 22 zl., 20 zl.[^7]
+  - - |-
+      Gödert N. z N. dostal měsíční žold, z něho strženo za zbraň 3 zl. 10 zl. ve zlatě, v císařských a hornských zlatých[^8], 6 zl. v půltolarech a hrubé minci, 1 zl. v haléřích, fenicích a blancích odnesl v hotových penězích.
+    - 20 zl.
+  - - Christoff N. z N. dostal měsíční žold,
+    - 20 zl.
+poznamky:
+- n: 1
+  text: |-
+    V tisku „so er sonst ein par Monat bekommen“; stavba věty je porušená a smysl nejistý.
+- n: 2
+  text: |-
+    Rosenobl byla anglická zlatá mince s růží, pistoletová koruna španělské nebo italské escudo. Ort je čtvrtina větší mince (tolaru), schreckenberger saský stříbrný groš.
+- n: 3
+  text: |-
+    Vyplaceno je 25 + 9 + 8 = 42 zl., po straně stojí jen 28 + 4 = 32 zl. Číslo 4 je chyba za 14: poručík má na [[154|s. 154]] 6 přeplatků a k nim žold na jméno (7 × 4 = 28 zl.) a na křestní jméno bere jako šikovatel 3½ žoldu (14 zl.).
+- n: 4
+  text: |-
+    Lodní nobl byla zlatá mince s obrazem lodi, schnaphan stříbrná mince s jezdcem ze zemí na dolním Rýně.
+- n: 5
+  text: |-
+    Po straně stojí 38 zl. (6 a 3½ žoldu), vyplaceno je však 14 + 17 + 17 = 48 zl. Jedna ze sedmnáctek má být patrně 7.
+- n: 6
+  text: Fettmännchen byla drobná stříbrná mince z Kolína a okolí.
+- n: 7
+  text: |-
+    22 zl. je součet srážky a vyplacených částek (3 + 12 + 4 + 3); žold sám je podle druhého čísla 20 zl.
+- n: 8
+  text: |-
+    V tisku „Hörnichsgülden“: pravděpodobně zlaté ražené hrabaty z Hornu. Blanc (tisk „blancken“) byla drobná stříbrná mince.

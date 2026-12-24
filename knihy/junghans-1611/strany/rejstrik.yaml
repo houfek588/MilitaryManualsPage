@@ -1,0 +1,123 @@
+id: rejstrik
+list: rejstřík
+strana: verso
+sken: 210
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Register. Verzeichnuß aller fürnembsten Tittel dieses Büchleins / nach dem Bochen zu finden.
+  cs: |-
+    Rejstřík. Soupis všech nejpřednějších titulů této knížky, které lze najít podle archů[^1]
+- typ: tabulka
+  de:
+  - - Der Geraissigen Hauptleuth oder Rittmeister Ampt vnd Befelch.
+    - C
+  - - |-
+      Was eines jeden Ampt vnd Befelch betrifft / vom kleinsten biß zum grösten.
+    - D
+  - - Eine Keyserliche bestallung / Reutter vnd Fußknechte zuwerben.
+    - F
+  - - Schiffordinantz auff dem Wasser zu kriegen.
+    - F
+  - - Musterung an zukündigen / vnd dem Musterplatz zubestellen.
+    - H
+  - - Artickelsbrieff des gemeinen Fußvolcks.
+    - H
+  - - Ein schwerer Eyd.
+    - J
+  - - Wie man alle Empter vnd Befelch besetzen sol.
+    - K
+  - - |-
+      Mallafitzrecht vnder einem gantzen Heer Kriegßvolck / da man eigene Gerichtsleut erwehlet / mit seinem gesprochnen vrtheil.
+    - L
+  - - |-
+      Mallafitzrecht auff ein ander weiß / mit Hauptleuten / Fendrichen / Befelchhabern / Gefreyten vnd gemeinem Kriegßvolck zusitzen.
+    - M
+  - - Spießrecht / so die Kriegßleute selbst richten.
+    - O
+  - - Standrecht / kurtz vnd fort zufahren mit der Straff
+    - O
+  - - |-
+      Ein vnderricht / mit Arkoley vnd grobem geschütz vmb zugehen / sampt der Büchsenmeisterey / mit fewrwerck vnd mancherhand künste zu gebrauchen.
+    - S
+  - - |-
+      Wie ein Oberster eine Festung bawen / bewaren / besetzen / mit allerley nothturfft versehen / vnd prouiandiren sol.
+    - T
+  - - |-
+      Musterschreiberey vnd vorschlege vber ein Fendlin Kriegßvolck / mit aller zugehörung / der Oberkeit Copey.
+    - Y
+  - - Munsterregister vber ein Fendlin Kriegeßvolck
+    - Y
+  - - Lückenregister / abgang vnd ankunfft des Kriegßvolcks.
+    - Z
+  - - |-
+      Munsterrolla vber ein Fahne Reutter / vnd bericht eines jungen Munsterschreibers
+    - Aa
+  - - Forma / etliche Paßporten zugeben.
+    - Bb
+  - - Warheit / Eigenschafft vnd Natur zum Kriege etlicher Nationen.
+    - Bb
+  cs:
+  - - '[[001|Úřad a povinnosti jízdních hejtmanů neboli rytmistrů]]'
+    - C
+  - - |-
+      [[005|Co se týká úřadu a povinností každého, od nejmenšího po největšího]]
+    - D[^2]
+  - - '[[022|Císařský služební list k najímání jezdců a pěších knechtů]]'
+    - F
+  - - '[[028|Lodní řád, jak válčit na vodě]]'
+    - F
+  - - '[[037|Jak ohlásit přehlídku a zařídit přehlídkové místo]]'
+    - H
+  - - '[[039|Artikulní list obecné pěchoty]]'
+    - H
+  - - '[[051|Těžká přísaha]]'
+    - J
+  - - '[[053|Jak se mají obsazovat všechny úřady a velení]]'
+    - K
+  - - |-
+      [[062|Hrdelní právo v celém vojsku válečného lidu, kdy se volí vlastní přísedící, s vyneseným rozsudkem]]
+    - L
+  - - |-
+      [[073|Hrdelní právo jiným způsobem, kdy se zasedá s hejtmany, praporečníky, veliteli, svobodníky a obecným válečným lidem]]
+    - M
+  - - '[[085|Právo dlouhých pík, při němž soudí sami válečníci]]'
+    - O
+  - - '[[091|Stanné právo, jak s trestem krátce a rychle postupovat]]'
+    - O
+  - - |-
+      [[119|Poučení, jak zacházet s dělostřelectvem a těžkými děly, i o puškařství, jak používat ohňostroje a rozličná umění]]
+    - S
+  - - |-
+      [[129|Jak má plukovník pevnost stavět, střežit, osadit, opatřit všemi potřebami a zásobit proviantem]]
+    - T
+  - - |-
+      [[150|Přehlídkové písařství a rozpočty na praporec válečného lidu se vším příslušenstvím, opis pro vrchnost]][^3]
+    - Y
+  - - '[[153|Přehlídkový rejstřík praporce válečného lidu]]'
+    - Y
+  - - '[[164|Rejstřík mezer, úbytek a příchod válečného lidu]]'
+    - Z
+  - - |-
+      [[168|Přehlídková rolle korouhve jezdců]] a [[172|poučení pro mladého přehlídkového písaře]]
+    - Aa
+  - - '[[175|Vzory, jak vydávat některé průvodní listy]]'
+    - Bb
+  - - |-
+      [[180|Pravda o tom, jaké vlastnosti a povahu k válce mají některé národy]]
+    - Bb
+- typ: odstavec
+  de: ENDE.
+  cs: KONEC.
+poznamky:
+- n: 1
+  text: |-
+    Tisk odkazuje na písmena archů (signatury pod sazbou), ne na čísla stran. Každý arch má osm stran, arch D začíná stranou 5. Odkazy v překladu vedou na stranu, kde oddíl skutečně začíná; všechny leží v archu, který rejstřík udává.
+- n: 2
+  text: 'Nadpis na s. 5 má pořadí opačné: od největšího po nejmenšího.'
+- n: 3
+  text: |-
+    „Vorschlege“ (návrhy, předběžné rozpočty) zde nejspíš míní výpočet nákladů na postavení praporce, který oddíl obsahuje.

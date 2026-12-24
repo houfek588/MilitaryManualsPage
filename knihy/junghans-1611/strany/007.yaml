@@ -1,0 +1,50 @@
+id: '007'
+list: '7'
+strana: recto
+sken: 31
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Monat muster / vnd newe Befelchhaber setzt / wo es dem gemeinen Mann nit geliebet / die alten wider zu behalten / vnd vor allen dingen den Artickelsbrieff mit ernst vorlisset / hernach scharff Regiment helt.
+  cs: |-
+    měsíců koná přehlídka a ustanovují se noví velitelé {Befelchhaber}, když se obci {gemeinen Mann} nelíbí ponechat si zase ty staré, a když se především s vážností předčítá artikulní list {Artickelsbrieff} a potom se drží přísné zřízení.
+- typ: odstavec
+  de: |-
+    Item / Es soll auch ein Hauptman sich nit gar zu hoch gegen dem Feldherrn zu vorflichten einlassen / oder zu viel vermessen / vnd darauff den kriegsleuten mehr zu sagen / dann er jmmermehr halten kan / Zu dem so soll er nicht ansehen Seydene kleider oder Sammet / Junckern die grosse Besoldung vom Herrn haben / vnd kein Hertz darbey / oder Krüpel bewerben die lahm oder vngesundt seyn / sondern / er soll allwege Kriegsleute lieb haben die gantze Haut / vnd getroste Hertz haben / mit denen man möcht die Kühe vor der Helle holen / ob sie schon zurissen / nacket vnd bloß seyn / liget nichts daran / dan hungerige Fliegen stehen vbel.
+  cs: |-
+    Dále se nemá hejtman {Hauptman} vůči válečnému pánovi {Feldherrn} příliš vysoko zavazovat ani si příliš troufat a pak válečníkům {kriegsleuten} slibovat víc, než může kdy dodržet. Také nemá hledět na hedvábné šaty nebo samet, na junkry {Junckern}, kteří mají od pána {Herrn} velký žold {Besoldung}, a přitom žádné srdce, ani najímat mrzáky, kteří jsou chromí nebo nezdraví. Vždycky má mít rád válečníky, kteří mají celou kůži a neohrožené srdce, s nimiž by člověk mohl jít pro krávy až k bráně pekelné. I kdyby byli otrhaní, nazí a holí, na tom nezáleží, neboť hladové mouchy zle bodají[^1].
+- typ: odstavec
+  de: |-
+    Zum letzten / so sol ein Hauptman auch seine Kriegsleut nit verlassen / vnd ob er gleich auff einem Gaul sitzet / wo man mit dem Feinde treffen thut / so soll er eben so woll absteigen / vnd vor seinen Kriegsleuten hergehen / vnd seinen langen Spieß oder ander Bewehr auffn Halß nemen / als die andern Kriegsleut / was Landsknechts Hauptleut seyn.
+  cs: |-
+    Naposledy nemá hejtman své válečníky opouštět. I když sedí na koni, má, když se s nepřítelem svádí střetnutí, přece sesednout, jít před svými válečníky a vzít na rameno svou dlouhou píku {Spieß} nebo jinou zbraň jako ostatní válečníci. [To platí] pro hejtmany lancknechtů {Landsknechts}.
+- typ: odstavec
+  de: |-
+    Item / So soll er auch allezeit jhre noht bedencken / wann sie etwan kranck seyn / vnd kein vnderhaltung / oder mangel an Gelde haben / oder werden vbel verwundt vor dem Feinde / Da soll ein Hauptman jhrentwegen anhalten / vmb geldt selbst reyten oder schreiben / vnd keine mühe sparen. Was weiter anlanget der Reutter Hauptleut / ist eben die Ordinantz allein das sie zu fuß nichts verrichten dörffen. Es soll auch ein Hauptman allezeit gute Kundschaffer haben / es koste was es wolle / sonderlich vor dem Feinde.
+  cs: |-
+    Dále má vždycky pamatovat na jejich nouzi, když jsou někdy nemocní, nemají zaopatření nebo se jim nedostává peněz nebo jsou před nepřítelem těžce raněni. Tu se má hejtman za ně přimlouvat, sám pro peníze jet nebo o ně psát a nelitovat námahy. Pokud jde o hejtmany jezdců {Reutter}, platí tentýž řád, jen pěšky nemusejí konat nic. Hejtman má také mít vždycky dobré zvědy, ať to stojí co stojí, zvláště před nepřítelem.
+- typ: nadpis
+  uroven: 2
+  de: Leytenamschafft.
+  cs: Úřad poručíka
+- typ: odstavec
+  de: |-
+    EIn Leytenampt / ist das höhest Befelch neben dem Hauptman / Er muß auch in abwesen / ans Hauptmans stat gebieten vnd verbieten / als were der Hauptman selbst gegenwertig. Item / Er soll allezeit das beste vorwenden helffen / bey den Kriegsleuten / es sey womit es wolle / Vnd wo der Hauptman sein hin begert / zu Roß oder zu Fuß / so soll er allezeit seine stat vertretten können / es sey vor dem Feindt oder in andern geschefften / es sey in Feldzügen / oder Besatzungen / wo es wolle / Vnd sonderlich sol er auff die Kriegsleut sehen / das sie allezeit richtig vnd fertig mit der Wehre seyn.
+  cs: |-
+    Poručík {Leytenampt} má nejvyšší velení vedle hejtmana. V hejtmanově nepřítomnosti musí na jeho místě přikazovat a zakazovat, jako by byl přítomen hejtman sám. Dále má vždycky u válečníků pomáhat k nejlepšímu, ať jde o cokoli. A kamkoli si ho hejtman žádá, na koni nebo pěšky, má vždycky umět zastat jeho místo, ať před nepřítelem, nebo v jiných záležitostech, na taženích {Feldzügen} nebo v posádkách {Besatzungen}, kdekoli. Zvláště má na válečníky dohlížet, aby byli se zbraní {Wehre} vždycky v pořádku a připraveni.
+- typ: nadpis
+  uroven: 2
+  de: Fendrich.
+  cs: Praporečník {Fendrich}
+- typ: odstavec
+  de: |-
+    EIn Fendrich / hat ein erbar / ehrlich vnd rühmliches Ampt / darumb braucht man gemeiniglich lange / gerade / starcke / männliche leut darzu / Er hat aber sonst nichts zu bestellen / dann das er allein auff sein Fendtlein wart / das ist jhm zur Ehe gegeben / vor eine
+  cs: |-
+    Praporečník má ctihodný, čestný a slavný úřad, proto se k němu obyčejně berou vysocí, rovní, silní a mužní lidé. Jinak nemá na starosti nic než pečovat o svůj praporec {Fendtlein}. Ten mu byl dán v manželství za
+poznamky:
+- n: 1
+  text: |-
+    V tisku „stehen vbel“ (zle stojí); podle smyslu přísloví patrně tisková chyba za „stechen“ (bodají).

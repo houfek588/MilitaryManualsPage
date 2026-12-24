@@ -1,0 +1,41 @@
+id: 018
+list: '18'
+strana: verso
+sken: 42
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Weibern nachlauffen / seine Patienten fleissig warten / vnd nit verseumen / vnd stets mit guten trosthafftigen worten sein / so gehöret jhm alle die vor dem Feinde geschädiget werden vmbsonst zuheilen / sonderlich arme Gesellen / Wil einer was schencken / stehet jhm frey / so mag er auch woll die knechte ansprechen / so sie Gelt empfahen / das ein jeder ein par schilling in sein Becken werffe / zu behülff seiner Apotecken / Aber Kriegsleut die sich balgen / vnd mutwillig verderben / mag er verlohnet nemen / was er kriegen vnd verdienen kan / sonst hat er seine Besoldung bey dem Herrn / ist Wacht frey / vnd aller dinge ledig / darff auch in keine Schlachtordnung nit / man werde dann vom dem Feinde vberfallen / sonst soll er nichts thun dann auff die Verwundeten warten / vnd wann man auff Scharmützel oder Anfall ist / so soll er sich wilbereyt machen zu verbinden / ob mans dörffte.
+  cs: |-
+    ženštinami neběhat, své pacienty pilně ošetřovat a nezanedbávat a mít pro ně stále dobrá a útěšná slova. Náleží mu zdarma léčit všechny, kdo jsou zraněni před nepřítelem, zvlášť chudé druhy; chce-li mu někdo něco darovat, je to na něm. Může také oslovit knechty {knechte}, když dostávají peníze, aby každý hodil pár šilinků do jeho mísy na podporu jeho lékárny. Od válečníků {Kriegsleut}, kteří se rvou a svévolně se zmrzačí, si však smí vzít odměnu, jakou může dostat a vydělat. Jinak má od pána svůj žold {Besoldung}, je osvobozen od stráže {Wacht} i ode všeho ostatního a nemusí ani do žádného šiku {Schlachtordnung}, ledaže by [vojsko] bylo přepadeno nepřítelem. Jinak nemá dělat nic než starat se o raněné, a když se jde do šarvátky {Scharmützel} nebo útoku, má být ochotně připraven obvazovat, kdyby toho bylo třeba.
+- typ: nadpis
+  uroven: 2
+  de: Gefreyter.
+  cs: Svobodník
+- typ: odstavec
+  de: |-
+    NAch dem man vnter Landsknechten allwege Gefreyte erwehlet / das heist die Edelrotte / darein nimpt man die vom Adel / auch audere verstendige / wolerfahrne Kriegsleut / das sein die vornembsten / die werden gebraucht im KriegesRaht / vnd allen sachen im Rechten / wo man jhr bedarff / sie müssen auch das Fendlein helffen verwahren / vnd ob sich der Fendrich im Zuge het müde getragen / so mag er einen Gefreyten das Fendlein tragen lassen / oder stets darauff warten heissen / der wird ein vnterfendrich genennet / vnnd jm ist auch das Fendlein auff sein Trew vnd Ehr befohlen / muß auch stets darbey seyn im abwesen des Fendrichs. Item / So muß man auch stets eine Drummel bey dem Fendlein haben / vnd einen Drummelschläger darbey / ob man auff ein eyl müst Lermen schlagen / so soll das Fendlin flugs auff dem Platz seyn / vnnd die Gefreyten mit voller Rüstung drumher stehen / hernach alle Kriegsleut sollen eylends bey dem Fendlein sich finden lassen. Da man dann eine Schlacht thut / vnd der Hauptman oder die Befelchhaber todt bleiben / so haben die gemeine knechte fug / recht vnnd macht / auß den Gefreyten andere Haupleute vnnd Befelchhaber zu erwehlen / vnd bey der hohen Oberheit anhalten / bitten vnnd begeren / das sie dieselben vor diese oder jene erkennen / auch darfur haben wollen / sonst darff kein Gefreyter Schiltwacht stehen / dann das sie auff die Runde gehen bey Tag vnd nacht / vnd besehen die Schiltwachten / damit gut auffsicht vnd achtung gegeben werde.
+  cs: |-
+    Mezi lancknechty {Landsknechten} se vždy volí svobodníci {Gefreyte}; říká se tomu čestná rota {Edelrotte}.[^1] Berou se do ní šlechtici a také jiní rozumní a velmi zkušení válečníci. To jsou ti nejpřednější a užívá se jich ve válečné radě a ve všech věcech u soudu, kdekoli je jich třeba. Musí také pomáhat střežit praporec {Fendlein}, a kdyby se praporečník {Fendrich} na pochodu unavil nesením, může dát praporec nést některému svobodníkovi nebo mu nařídit, aby se o něj stále staral. Ten se nazývá podpraporečník {vnterfendrich} a také jemu je praporec svěřen na jeho věrnost a čest; v nepřítomnosti praporečníka musí být stále u něho. Dále musí být u praporce stále i buben a s ním bubeník. Kdyby bylo třeba spěšně bít na poplach {Lermen}, má být praporec ihned na místě a svobodníci mají stát kolem něho v plné zbroji {Rüstung}; potom se mají spěšně dostavit k praporci všichni válečníci. Dojde-li pak k bitvě a hejtman {Hauptman} nebo velitelé {Befelchhaber} padnou, mají obecní knechti oprávnění, právo a moc zvolit ze svobodníků jiné hejtmany[^2] a velitele a u vysoké vrchnosti naléhat, prosit a žádat, aby je v tom či onom úřadě uznala a také v něm chtěla mít. Jinak žádný svobodník nemusí stát hlídku {Schiltwacht}; chodí jen ve dne i v noci na obchůzku {Runde} a prohlížejí hlídky, aby byl dobrý dohled a dávalo se dobře pozor.
+- typ: nadpis
+  uroven: 2
+  de: Rottmeister.
+  cs: Rotmistr
+- typ: odstavec
+  de: |-
+    EIn Rottmeister / hat nichts sonderliches Befelchs / dan das er vber ein Rotte Knecht gesetzt ist / als ein Schaffyrer / vnd ist viel an einem Rottmeister gelegen allzeit / wann man ein gantz Fendlein berufft / etwas zu befehlen / oder Lehnung außgibt / auch wann man Puluer / Zündtstricke / Commiß außtheilet / oder da man Schützen vnd Fußvolck mit
+  cs: |-
+    Rotmistr {Rottmeister} nemá žádné zvláštní pověření kromě toho, že je postaven nad rotou {Rotte} knechtů jako její správce.[^3] Na rotmistrovi vždy mnoho záleží, když se svolává celý praporec, aby se něco nařídilo, nebo když se vydává záloha na žold {Lehnung}, také když se rozděluje prach {Puluer}, doutnáky {Zündtstricke} a komis {Commiß}, nebo když se střelci {Schützen} a pěchota {Fußvolck} s
+poznamky:
+- n: 1
+  text: |-
+    Edelrotte – doslova „šlechtická (ušlechtilá) rota“; stála nejblíž praporce. V tisku „audere“ (převrácené n) místo „andere“ (jiní).
+- n: 2
+  text: |-
+    V tisku „Haupleute“ a o něco dál „Oberheit“, tiskové chyby za „Hauptleute“ a „Oberkeit“.
+- n: 3
+  text: |-
+    V tisku „Schaffyrer“, patrně zkomolený výraz pro toho, kdo opatřuje a spravuje (srov. Schaffer, šafář); čtení je ve skenu jisté, výklad ne.

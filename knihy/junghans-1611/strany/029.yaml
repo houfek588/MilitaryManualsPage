@@ -1,0 +1,174 @@
+id: 029
+list: '29'
+strana: recto
+sken: 53
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ein gewaltige Armada wider Engelland zu kriegen / im 88. Jahr hat zurichten vnd abfertigen lassen / mit einer grossen anzal Schiffen / mit Geschütz / mit Kriegsvolck / mit Prouiant vnd aller notturfft / Wie dann allhier in klein verzeichnuß dieser Armada folget.
+  cs: |-
+    dal roku 88 vystrojit a vypravit mocné loďstvo {Armada} k válce proti Anglii, s velkým počtem lodí, s děly {Geschütz}, s válečným lidem {Kriegsvolck}, s proviantem {Prouiant} a se vším, co bylo třeba. Krátký soupis tohoto loďstva následuje zde.[^1]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Von der Gewaltigen Armada / oder Kriegsrüstung / so der Großmächtige König von Hispanien auff dem Meer / bey Lissebona deß Königreichs Portugal / zusammen hat lassen bringen.
+  cs: |-
+    O mocné Armadě neboli válečné výpravě, kterou velmocný král španělský dal shromáždit na moři u Lisabonu v království portugalském
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Vber welche Armada / der Hertzog von Medina Sidonia / General Oberster Capitain vons Königs wegen / sampt allen Galleonen / Schiffen / Lasten / Munition / Prouiand / vnd andern Kriegsvolck / in grosser anzal den 29. vnd 30. Mey nechstverschienen von Lissebona dannen abgeseylet.
+  cs: |-
+    S tímto loďstvem vévoda z Medina Sidonia, z královy moci generál a nejvyšší hejtman {Capitain} nad ním,[^2] odplul se všemi galeonami, loděmi, nákladem, střelivem, proviantem a ostatním válečným lidem ve velkém počtu 29. a 30. května nedávno minulého z Lisabonu
+- typ: nadpis
+  uroven: 3
+  de: |-
+    Folgen hernach die Namen dero Schiffen / vnd was ein jedes für ein Last getragen hat.
+  cs: Následují jména lodí a kolik lastů[^3] která nesla
+- typ: odstavec
+  de: |-
+    DJe grosse Gallion / genant S. Martin / da ist der Oberste auff gewesen / ist von 1000 last gewest.
+  cs: |-
+    Velká galeona {Gallion}, zvaná Svatý Martin, na níž byl vrchní velitel, měla 1000 lastů {last}.
+- typ: odstavec
+  de: |-
+    Die Gallion S. Johann / darauff der öberste Admiral war / ist von 1050. last gewest.
+  cs: |-
+    Galeona Svatý Jan, na níž byl nejvyšší admirál {Admiral}, měla 1050 lastů.
+- typ: tabulka
+  de:
+  - - Die Gallion S. Marcus /
+    - 790. last.
+  - - Die Gallion S. Philips /
+    - 800. last.
+  - - S. Ludwigs Gallion.
+    - 830. last
+  - - S. Mattheus Gallion /
+    - 750. last
+  - - Die Florense Gallion /
+    - 961. last.
+  - - S. Jacobs Gallion /
+    - 520. last.
+  - - S. Christoffels Gallion /
+    - 252. last.
+  - - S. Bernhardus Gallion /
+    - 852. last.
+  - - Die Zabre Auguste.
+    - 166. last.
+  cs:
+  - - galeona Svatý Marek
+    - 790 lastů
+  - - galeona Svatý Filip
+    - 800 lastů
+  - - galeona Svatý Ludvík
+    - 830 lastů
+  - - galeona Svatý Matouš
+    - 750 lastů
+  - - florentská galeona
+    - 961 lastů
+  - - galeona Svatý Jakub
+    - 520 lastů
+  - - galeona Svatý Kryštof
+    - 252 lastů
+  - - galeona Svatý Bernard
+    - 852 lastů
+  - - zabra {Zabre} Augusta
+    - 166 lastů
+- typ: odstavec
+  de: Zabre seind Schiffe / da man den Feindt kan bestreiten / oben bedeckt.
+  cs: Zabry jsou lodě, z nichž lze bojovat s nepřítelem, nahoře kryté.[^4]
+- typ: tabulka
+  de:
+  - - Die Zabre Julia /
+    - 266. last.
+  cs:
+  - - zabra Julia
+    - 266 lastů
+- typ: odstavec
+  de: |-
+    Diese vorgeschriebene Armada seind 12. Schiffe von / 7727. last. Darinn seind gewest. 3330. Saldaten / 1293. Schiffleuth / 347. stück Geschütz / 18450. Kuglen zum groben Geschütz / 787. Centner Puluer / 186. Centner Bley / 150. Centner Lunten für die Schützen.
+  cs: |-
+    Toto výše zapsané loďstvo má 12 lodí o 7727 lastech.[^5] Bylo v něm 3330 vojáků, 1293 lodníků, 347 děl, 18450 koulí {Kuglen} do těžkých děl, 787 centů {Centner} střelného prachu {Puluer}, 186 centů olova a 150 centů doutnáku {Lunten} pro střelce {Schützen}.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Nun folgt die Schiffung auß Biscayen / darüber Oberster ist gewesen / Johan Martin de Vicaldo.
+  cs: |-
+    Nyní následuje loďstvo z Biskajska, jehož vrchním velitelem byl Juan Martínez de Recalde[^6]
+- typ: tabulka
+  de:
+  - - Das Schiff S. Anna /
+    - 768. last.
+  - - Der groß Grin Admirall /
+    - 1160. last.
+  - - S. Jacobs Schiff /
+    - 606. last.
+  - - Conceptionis Marie /
+    - 468. last.
+  - - Das Schiff Johannis empfengnuß / Del cano /
+    - 418. last.
+  - - Das Schiff Magdalena /
+    - 530. last.
+  - - S. Johann
+    - 330. last.
+  - - S. Maria
+    - 350. last.
+  - - Emanuel
+    - 663. last.
+  - - S. Maria vom Berg Maior
+    - '520.'
+  - - Die Patacha genant Maria
+    - '707.'
+  cs:
+  - - loď Svatá Anna
+    - 768 lastů
+  - - Velký Grin, loď admirálská[^7]
+    - 1160 lastů
+  - - loď Svatý Jakub
+    - 606 lastů
+  - - Početí Panny Marie
+    - 468 lastů
+  - - loď Početí Jana del Cano[^8]
+    - 418 lastů
+  - - loď Magdalena
+    - 530 lastů
+  - - Svatý Jan
+    - 330 lastů
+  - - Svatá Marie
+    - 350 lastů
+  - - Emanuel
+    - 663 lastů
+  - - Svatá Marie z Montemayoru
+    - '520'
+  - - pataš {Patacha} zvaný Marie
+    - 707[^9]
+poznamky:
+- n: 1
+  text: |-
+    Soupis zřejmě vychází ze španělského úředního výkazu loďstva z května 1588 (tzv. Neporazitelná armada), který se šířil v překladech. V tisku je mnoho chyb v číslech i jménech; součty jsou přepočteny v poznámkách.
+- n: 2
+  text: Alonso Pérez de Guzmán, vévoda z Medina Sidonia (1550–1615).
+- n: 3
+  text: |-
+    Last – zde míra velikosti (nosnosti) lodi. Španělské výkazy uvádějí toneladu (zhruba 1,4–1,5 m³ lodního prostoru); německé „last“ ji tu patrně jen zastupuje a nejde o těžší severoněmecký last (asi dvě tuny).
+- n: 4
+  text: |-
+    Zabra – menší rychlá plachetnice z pobřeží Biskajského zálivu. Tisk vkládá vysvětlení mezi obě zabry soupisu.
+- n: 5
+  text: |-
+    Vypsané lodě (je jich 12) dávají dohromady 8237 lastů, o 510 víc než udaný součet. Podle novodobého seznamu lodí Armady měly San Cristóbal i San Bernardo po 352 a zabra Julia 166; s těmito čísly vychází 7737.
+- n: 6
+  text: |-
+    Tisk „Johan Martin de Vicaldo“, na [[034|s. 34]] „Johan Martin die Ricado“.
+- n: 7
+  text: |-
+    Ve španělských loďstvech byla „capitana“ lodí velitele a „almiranta“ lodí jeho zástupce. Tisk z těchto označení dělá „Capitain(er)“ a „Admiral“.
+- n: 8
+  text: |-
+    Tisk doslova „loď Janovo početí / Del cano“; španělsky patrně Concepción de Juan del Cano, tedy loď Početí [Panny Marie], jejímž majitelem byl Juan del Cano.
+- n: 9
+  text: |-
+    Číslo patří předchozí lodi: novodobý seznam lodí Armady udává Santa María de Montemayor 707 a patašům María 70, Isabela 71, María de Miguel Suso 96 a San Esteban 78. V tisku jsou údaje od lodi „S. Maria“ posunuty o řádek a poslední číslo vypadlo.

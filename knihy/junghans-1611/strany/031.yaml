@@ -1,0 +1,290 @@
+id: '031'
+list: '31'
+strana: recto
+sken: 55
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Namen vnd Last der Schiff.
+  cs: Jména a lasty lodí
+- typ: tabulka
+  de:
+  - - S. Anna Capitainer
+    - '120.'
+  - - Vnser lieben Frawen von der Rosen Schiff Admiral
+    - '945.'
+  - - S. Saluator /
+    - '958.'
+  - - Steffans schiff /
+    - '936.'
+  - - Martha /
+    - '548.'
+  - - Barbara /
+    - '525.'
+  - - Bonauentura /
+    - '379.'
+  - - Johannes /
+    - '291.'
+  - - Das H. Creutz /
+    - '680.'
+  - - die magd Hurca /
+    - '500.'
+  - - Patache der aufferstehung Christi /
+    - '60.'
+  - - Patache Bernharde /
+    - ''
+  - - Die Pinaza vnser Frawen von Guadalappe /
+    - ''
+  - - Pinza Magdalena
+    - '6991.'
+  cs:
+  - - Svatá Anna, loď hejtmanská
+    - 120[^1]
+  - - loď Naší milé Paní z Růže, admirálská {Admiral}
+    - '945'
+  - - Svatý Salvátor
+    - '958'
+  - - loď Štěpán
+    - '936'
+  - - Marta
+    - '548'
+  - - Barbora
+    - '525'
+  - - Bonaventura
+    - '379'
+  - - Jan
+    - '291'
+  - - Svatý Kříž
+    - '680'
+  - - urka Panna[^2]
+    - '500'
+  - - pataš {Patache} Zmrtvýchvstání Krista
+    - '60'
+  - - pataš Bernarda
+    - ''
+  - - pinasa Naší Paní Guadalupské
+    - ''
+  - - pinasa Magdalena
+    - 6991[^3]
+- typ: odstavec
+  de: |-
+    Die Armada hat 10. schiff / 2. Patachen / 2. Pinzad / vnd seind darin gewest 1992. soldaten / 616. schiffleut / 247. grosse stück Geschütz / 12150. Kuglen zum Geschütz / 518. cent. Puluer / 139. cent. Bley. 109. centner Lunten.
+  cs: |-
+    Toto loďstvo {Armada} má 10 lodí, 2 pataše a 2 pinasy {Pinzad}. Bylo v něm 1992 vojáků, 616 lodníků, 247 velkých děl {Geschütz}, 12150 koulí {Kuglen} do děl, 518 centů {cent.} střelného prachu {Puluer}, 139 centů olova a 109 centů doutnáku {Lunten}.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Die Armada vnnd Schiff von India / der Oberste ist gewesen der Capitain Martin de Ventendona.
+  cs: |-
+    Loďstvo a lodě z Indie;[^4] vrchním velitelem byl hejtman {Capitain} Martín de Bertendona
+- typ: nadpis
+  uroven: 3
+  de: Folgen dero Namen.
+  cs: Následují jejich jména
+- typ: tabulka
+  de:
+  - - Das schiff Ragazona Capitain
+    - '1294'
+  - - Des Admirals schiff /
+    - '728.'
+  - - La Rata von S. Maria coronada /
+    - '820.'
+  - - S. Johan auß Cicilien
+    - '800.'
+  - - Dreyfaltigkeit auß Valence /
+    - '1100.'
+  - - Die verkündigung Marie
+    - '703.'
+  - - S. Nicolaus Prodaneli
+    - '834.'
+  - - Die Juliana
+    - '860.'
+  - - Sancta Maria von Pison
+    - '666'
+  - - Dreyfeltigkeit de Escala.
+    - '900.'
+  cs:
+  - - loď Ragazzona, hejtmanská
+    - '1294'
+  - - loď admirálova
+    - '728'
+  - - La Rata Svaté Marie Korunované
+    - '820'
+  - - Svatý Jan ze Sicílie
+    - '800'
+  - - Trojice z Valencie
+    - '1100'
+  - - Zvěstování Panny Marie
+    - '703'
+  - - Svatý Mikuláš Prodaneli
+    - '834'
+  - - Juliana
+    - '860'
+  - - Svatá Marie z Pisonu
+    - '666'
+  - - Trojice de Escala
+    - '900'
+- typ: odstavec
+  de: Summa 7705. last
+  cs: Celkem 7705 lastů {last}.[^5]
+- typ: odstavec
+  de: |-
+    Diese Armada hat 10. schiff / darin seind gewest 278. soldaten / 777. schiffleut / 287. stück grob Geschütz / 14000. Kuglen zum Geschütz / 584. centner Puluer / 777. centner Bley / 141. centner Lunten.
+  cs: |-
+    Toto loďstvo má 10 lodí. Bylo v nich 278 vojáků,[^6] 777 lodníků, 287 těžkých děl, 14000 koulí do děl, 584 centů střelného prachu, 777 centů olova[^7] a 141 centů doutnáku.[^8]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Die Armada von Borgos / darüber / Oberster ist gewesen Capitain Jan Lopes de Medina.
+  cs: |-
+    Loďstvo z Borgosu,[^9] jehož vrchním velitelem byl hejtman Juan Gómez de Medina
+- typ: nadpis
+  uroven: 3
+  de: Namen vnd lasten / wie folget.
+  cs: Jména a lasty, jak následuje
+- typ: tabulka
+  de:
+  - - Der groß Griffon Capitain.
+    - '650.'
+  - - S. Saluator Admiral
+    - '650.'
+  - - Das schiffe Peter Martin.
+    - '200.'
+  - - Der Weise Falck
+    - '500.'
+  - - Das schiff von Castille Noua
+    - '750.'
+  - - Das Hamborger schiff
+    - '600.'
+  - - Das schiff von dem grossen Hauß des friedens
+    - '600.'
+  - - Der groß S. Peter
+    - '581.'
+  - - Das schiff genant Samson
+    - '500.'
+  - - Das kleine Peters schiff
+    - '500.'
+  - - Das Dantzwicker schiff
+    - '450.'
+  - - Der Weise Falck /
+    - '300.'
+  - - S. Roderigo
+    - '400.'
+  - - Das hauß des kleinen / frieden /
+    - '350.'
+  - - Das fliegende Hirtz /
+    - '400'
+  - - Die weisse Taube
+    - '250.'
+  - - Das schiff von Abendthewren
+    - '160.'
+  - - S. Barbara /
+    - '370.'
+  - - S. Jacobs /
+    - '600.'
+  - - Das schiff Dauid /
+    - '450.'
+  - - die katz /
+    - '400.'
+  - - S. Gabriel /
+    - '281.'
+  - - Isaias schiff
+    - '280.'
+  cs:
+  - - Velký Gryf, loď hejtmanská
+    - '650'
+  - - Svatý Salvátor, loď admirálská
+    - '650'
+  - - loď Petr Martin[^10]
+    - '200'
+  - - Bílý sokol[^11]
+    - '500'
+  - - loď z Nové Kastilie
+    - '750'
+  - - hamburská loď
+    - '600'
+  - - loď Velký dům míru
+    - '600'
+  - - Velký svatý Petr
+    - '581'
+  - - loď zvaná Samson
+    - '500'
+  - - malá loď Petr
+    - '500'
+  - - gdaňská loď
+    - '450'
+  - - Bílý sokol
+    - '300'
+  - - Svatý Rodrigo
+    - '400'
+  - - Malý dům míru
+    - '350'
+  - - Létající jelen
+    - '400'
+  - - Bílá holubice
+    - '250'
+  - - loď Dobrodružství
+    - '160'
+  - - Svatá Barbora
+    - '370'
+  - - Svatý Jakub
+    - '600'
+  - - loď David
+    - '450'
+  - - Kočka
+    - '400'
+  - - Svatý Gabriel
+    - '281'
+  - - loď Izaiáš
+    - '280'
+- typ: odstavec
+  de: Summa 10271. last.
+  cs: Celkem 10271 lastů.[^12]
+- typ: odstavec
+  de: |-
+    In dieser Armada seind 23. schiff / so die Hispanischen Vrcas nennen / darinne seind gewest 3121. soldaten. 608. schiffleut / 380. stück grob Geschütz / 19200. Kuglen zum Geschütz / 458. cent. puluer / 142. cent. bley / 115. cent. lunten.
+  cs: |-
+    V tomto loďstvu je 23 lodí, jimž Španělé říkají urky {Vrcas}. Bylo v nich 3121 vojáků, 608 lodníků, 380 těžkých děl, 19200 koulí do děl, 458 centů střelného prachu, 142 centů olova a 115 centů doutnáku.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Andere schiff so die Hispanischen nennen Pataches vnd Zabres / darüber Oberster ist gewesen Capitain Don Anthonio de Mendoza.
+  cs: |-
+    Jiné lodě, jimž Španělé říkají pataše a zabry {Zabres}; jejich vrchním velitelem byl hejtman don Antonio de Mendoza[^13]
+poznamky:
+- n: 1
+  text: |-
+    Tisková chyba za 1200: novodobý seznam lodí Armady udává u lodi Santa Ana 1200.
+- n: 2
+  text: |-
+    „Die magd Hurca“ – španělsky patrně urca Doncella („panna, služebná“); „Hurca“ je zkomolené „urca“.
+- n: 3
+  text: |-
+    Číslo 6991 nepatří pinase, ale je to součet celé eskadry. Vypsané položky dávají 5942 lastů (s opravou první lodi na 1200 pak 7022); u posledních tří plavidel údaj chybí.
+- n: 4
+  text: |-
+    „India“ je patrně omyl, snad za „Italia“: Martín de Bertendona velel levantské eskadře, tj. lodím ze Středomoří.
+- n: 5
+  text: Vypsané lodě dávají v součtu 8705 lastů, přesně o tisíc víc.
+- n: 6
+  text: Tisková chyba za 2780; toto číslo má i novodobý seznam lodí Armady.
+- n: 7
+  text: |-
+    Nápadně vysoké číslo, shodné s počtem lodníků na předchozím řádku; patrně chyba sazby, snad za 177. S ním by olovo všech eskader dalo 1248 centů, tedy téměř 1238, jak má nejspíš znít celkový údaj na [[032|s. 32]].
+- n: 8
+  text: |-
+    Číslo 141 je na skenu zčásti zakryto odstraněným razítkem knihovny; čtení je pravděpodobné.
+- n: 9
+  text: |-
+    „Borgos“ – jméno je zkomolené. Jde o eskadru urk, tedy nákladních lodí severského typu; její velitel je v tisku „Jan Lopes de Medina“, na [[034|s. 34]] správněji „Johann Gemes de Medina, General de Horques“.
+- n: 10
+  text: Španělsky patrně San Pedro Mártir, tedy Svatý Petr Mučedník.
+- n: 11
+  text: |-
+    „Weise“ zde znamená „weisse“ (bílý), ne „moudrý“; španělsky patrně Falcón Blanco. Stejné jméno nese v soupisu ještě druhá, menší loď.
+- n: 12
+  text: Vypsaných 23 lodí dává v součtu 10222 lastů, o 49 méně.
+- n: 13
+  text: Antonio Hurtado de Mendoza.

@@ -1,0 +1,79 @@
+id: '064'
+list: '64'
+strana: verso
+sken: 88
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    lang aussen were / vnd het nicht Herrngebot oder Gottes gewalt vor zu wenden / der ist dem Schultheiß einen Gülden verfallen.
+  cs: |-
+    příliš dlouho pryč a nemohl se vymluvit na pánův příkaz nebo na Boží moc,[^1] propadá rychtáři {Schultheiß} jeden zlatý {Gülden}.
+- typ: odstavec
+  de: |-
+    Zum fünfften / Da einer oder mehr im rechten sesse / der nicht ehrlich oder tüchtig im Rechten zu sitzen erkennet würde / vnd einer vnder jhnen solches auff diesen wüste vnd verschwiege es / vnd keme vber lang oder kurtz auß / so sol derselbe so es gewust / vnd verschwigen hat / vor einen Meineydigen gescholten werden.
+  cs: |-
+    Za páté: kdyby u soudu {Rechten} zasedal jeden nebo více takových, kdo by nebyli uznáni za bezúhonné nebo způsobilé u soudu zasedat, a někdo mezi nimi by to o nich věděl a zamlčel a dříve či později by to vyšlo najevo, má být ten, kdo to věděl a zamlčel, nazýván křivopřísežníkem.
+- typ: odstavec
+  de: |-
+    Zum sechsten / Welcher nach verbannung des Rechten auffstehet / ohne erlaubnuß des Schultheissen der ist dem Schultheissen einen Gülden verfallen.
+  cs: |-
+    Za šesté: kdo po zahájení soudu vstane bez rychtářova svolení, propadá rychtáři jeden zlatý.
+- typ: odstavec
+  de: |-
+    Zum siebenden / Welcher im Rechten oder ausserhalb des Rechten / dem Schultheissen einredt oder zuspricht / ohn durch seinen erlaubten Vorsprecher / der ist dem Schultheiß einen gülden flichtig.
+  cs: |-
+    Za sedmé: kdo u soudu nebo mimo soud skáče rychtáři do řeči nebo na něj mluví jinak než skrze svého povoleného řečníka {Vorsprecher}, je rychtáři povinen jeden zlatý.
+- typ: odstavec
+  de: |-
+    Zum achten / Wer den Richtern vnbillicher weise auff die Gerichtsbanck / sitzet / da die Richter vberstünden / oder einen Richter mit einem Fuß anrühret / der ist dem Schultheiß einen Gülden verfallen.
+  cs: |-
+    Za osmé: kdo si přísedícím {Richtern} nepatřičně sedne na soudní lavici, když přísedící vstanou,[^2] nebo se přísedícího dotkne nohou, propadá rychtáři jeden zlatý.
+- typ: odstavec
+  de: |-
+    Zum neudten / Welche Parthey / Kläger oder Thäter / durch den Gerichtswebel verbottet / wer nach ordnung des Rechten / kundtschafft oder rede vnd antwort vorzubringen / vnd dieselben nicht zu rechter weile vnd zeit erschienen / so sein sie dem Schultheiß vom ersten Gebott einen Gülden verfallen / vom andern / zween Gülden / vnd zum dritten ins Obersten straff seyn.
+  cs: |-
+    Za deváté: kterákoli strana, žalobce nebo pachatel, by byla podle soudního řádu soudním šikovatelem {Gerichtswebel} předvolána, aby přednesla svědectví {kundtschafft} nebo řeč a odpověď, a nedostavila se v pravou chvíli a čas, propadá rychtáři při prvním předvolání jeden zlatý, při druhém dva zlaté a při třetím podléhá trestu plukovníka {Obersten}.
+- typ: odstavec
+  de: |-
+    Zum zehenden / Vor ein jede Kundtschafft vorzubitten / ist man dem Schultheiß schüldig eine Marzel / dem Gerichtswebel eine Marzel / vnd dem Gerichtsschreiber auch eine Marzel / vor sein schreiben / das ist zween Batzen.
+  cs: |-
+    Za desáté: za předvolání každého svědka[^3] se rychtáři platí jeden marcel {Marzel}, soudnímu šikovateli jeden marcel a soudnímu písaři {Gerichtsschreiber} za jeho psaní také jeden marcel, to jest dva baceny {Batzen}.[^4]
+- typ: odstavec
+  de: |-
+    Zum elfften / So soll kein Richter oder Rechtsprecher dem andern in sein Recht fallen / weder mit Klage oder Antwort / oder ander vnderredung / Welcher das vbertrit / der ist dem Schultheiß verfallen einen Gülden.
+  cs: |-
+    Za jedenácté: žádný přísedící ani nálezce práva {Rechtsprecher} nemá druhému vpadat do jeho práva[^5], ani žalobou, ani odpovědí, ani žádnou jinou řečí. Kdo to přestoupí, propadá rychtáři jeden zlatý.
+- typ: odstavec
+  de: |-
+    Zum zwelfften / Vmb jede Vmbfrag im Rechten / so einer begert / ist man schüldig dem Schultheissen eine Marzel / das sind zween batzen / oder ein Schreckenberger / Vnd ob einer den Artickelsbrieff begert durchauß zu verlesen / daruon gehört dem Schultheiß ein halben Gülden / dem Gerichtsschreiber auch so viel.
+  cs: |-
+    Za dvanácté: za každé dotazování přísedících {Vmbfrag} u soudu, o které někdo požádá, se rychtáři platí jeden marcel, to jsou dva baceny nebo jeden schreckenberger {Schreckenberger}. A kdyby někdo žádal, aby se celý přečetl artikulní list {Artickelsbrieff}, náleží z toho rychtáři půl zlatého a soudnímu písaři také tolik.
+- typ: odstavec
+  de: |-
+    Zum dreyzehenden / So bald das Recht verbannet ist vnd die zwo Partheyen / so vor dem Rechten zuschaffen oder zu klagen haben / sollen dem Schultheissen von stehendem Fuß jede Parthey eine Marzel aufflegen / das sind zween Batzen oder ein Schreckenberger.
+  cs: |-
+    Za třinácté: jakmile je soud zahájen, mají obě strany, které mají před soudem co činit nebo žalovat, složit rychtáři hned na místě každá jeden marcel, to jsou dva baceny nebo jeden schreckenberger.
+- typ: odstavec
+  de: |-
+    Zum vierzehenden / Von einem jeden Mallafica des Rechten / ist man schüldig dem Schultheiß einen Gülden / vnd von einem jeden Vrtheil einen Ortsgülden / vnnd dem Gerichtsschreiber einen halben Gülden / dem Gerichtswebel auch einen halben Gülden.
+  cs: |-
+    Za čtrnácté: z každé hrdelní věci {Mallafica} u soudu se platí rychtáři jeden zlatý a z každého rozsudku {Vrtheil} jeden ort {Ortsgülden}, soudnímu písaři půl zlatého a soudnímu šikovateli také půl zlatého.
+poznamky:
+- n: 1
+  text: |-
+    „Herrngebot“ – příkaz nebo služba pro pána; „Gottes gewalt“ – Boží moc, tj. nemoc, živelní pohroma a podobná překážka, za niž předvolaný nemůže.
+- n: 2
+  text: |-
+    „da die Richter vberstünden“ – nejasné místo, snad „kdyby přísedící povstali“. Fronsberger (1564) má v témž článku „welcher den Richter vnbillicher weiß vberstat“, nejspíš „kdo na přísedícího dotírá“; sezení na lavici je až ve zdejším znění.
+- n: 3
+  text: |-
+    V tisku „vorzubitten“ (prosit), chybou za „vorzubieten“ (předvolat); Fronsberger (1564) má „fürzubieten“.
+- n: 4
+  text: |-
+    Podle článků 12 a 13 je to hodnota jednoho marcelu, ne součet všech tří poplatků.
+- n: 5
+  text: |-
+    V tisku „in sein Recht fallen“; Fronsberger (1564) má v témž článku „in sein red fallen“, skákat do řeči, a tak to článek zřejmě míní.

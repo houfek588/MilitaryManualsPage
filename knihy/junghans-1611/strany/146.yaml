@@ -1,0 +1,79 @@
+id: '146'
+list: '146'
+strana: verso
+sken: 170
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: theilß reuter vnd Knechten gemein / theilß aber nicht.
+  cs: zčásti jezdcům {reuter} a knechtům {Knechten} společné, zčásti ne.
+- typ: odstavec
+  de: |-
+    Wann nun die Soldaten jhr gewehr zimblich zu brauchen wissen / so müssen sie forters mit weiterer vbung in worten vnd stücken / wie folget / angewiesen werden / was nemblich sey /
+  cs: |-
+    Když už vojáci umějí se svou zbraní {gewehr} slušně zacházet, musejí být dalším cvičením poučeni o povelech a kusech, jak následuje, totiž co je:
+- typ: nadpis
+  uroven: 3
+  de: Erstlich.
+  cs: Zaprvé
+- typ: tabulka
+  de:
+  - - 1. Halb rechts vmb
+    - Halb Lincks vmb.
+  - - Wann man auff diie rechte handt halb.
+    - Wann man auff die lincke handt halb.
+  - - Gar rechts vmb /
+    - Gar lincks vmb /
+  - - Wann man auff die rechte handt gar herumb /
+    - Wann man auff die Lincke handt gar herumb kömmet.
+  cs:
+  - - 1. Vpravo vbok[^1]
+    - Vlevo vbok.
+  - - Když se [obrátíme] na pravou ruku napůl.
+    - Když se [obrátíme] na levou ruku napůl.
+  - - Vpravo čelem vzad.
+    - Vlevo čelem vzad.
+  - - Když se na pravou ruku [obrátíme] zcela dokola.
+    - Když se na levou ruku obrátíme zcela dokola.
+- typ: odstavec
+  de: 2. Was da seye her stellet euch.
+  cs: 2. Co je „do původního postavení“.
+- typ: odstavec
+  de: |-
+    3. Was da seye die Reyen vnd glieder öffnen / vnd schliessen. Als wann man sagt.
+  cs: |-
+    3. Co je rozestoupit a semknout zástupy {Reyen} a řady {glieder}. Například když se řekne:
+- typ: obrazek
+  soubor: drevorez-170.jpg
+  popis: |-
+    Dva obrazce vedle sebe, každý o čtyřech řadách a čtyřech zástupech. Kroužek je muž, který stojí, písmeno b položené na bok muž, který odstupuje stranou; dřík písmene míří ve směru pohybu. Vlevo „Lincks öffnet die Reyen“ – vlevo rozestupte zástupy: tři zástupy písmen, vpravo stojící zástup kroužků. Vpravo „Rechts öffnet die Reyen“ – vpravo rozestupte zástupy: vlevo stojící zástup kroužků, za ním tři zástupy písmen. Pod obrazci povely pro opačný pohyb: „Lincks schliesset die Reyen“ – vlevo semkněte zástupy, „Rechts schliesset die Reyen“ – vpravo semkněte zástupy.
+- typ: odstavec
+  de: |-
+    Trit man man im öffnen weiter von einander vff die rechte oder lincke seyten / im schliessen aber seyt wehrts näher zusammen / doch das allzeit das eusserste gliedt vff die seiten / da man schleusset oder öffnet / stillstehet. Wann man nun die gliedt schleusset / Als
+  cs: |-
+    Při rozestupování se odstoupí dál od sebe na pravou nebo levou stranu, při semykání naopak ze strany blíž k sobě, ale tak, že krajní řada[^2] na té straně, kde se semyká nebo rozestupuje, vždycky stojí. Když se pak semykají řady, tedy
+- typ: obrazek
+  soubor: drevorez-170b.jpg
+  popis: |-
+    Dva obrazce vedle sebe, každý o čtyřech řadách a čtyřech zástupech. Vlevo „für sich“ – vpřed: tři řady písmen b (dřík nahoru) a pod nimi řada čtyř kroužků (stojící muži). Vpravo „hinder sich“ – vzad: nahoře řada čtyř kroužků, pod ní tři řady písmen q (dřík dolů). Podle textu jde o semykání řad vpřed a vzad.
+- typ: odstavec
+  de: |-
+    So bleibet jederzeit im für sich schliessen das förderste / vnnd im hinder sich schliessen das hinderst stehen: wie in gleichem auch im öffnen der glider.
+  cs: |-
+    zůstává při semykání vpřed vždycky stát přední řada a při semykání vzad zadní[^3]. A podobně je to i při rozestupování řad.
+- typ: obrazek
+  soubor: drevorez-170c.jpg
+  popis: |-
+    Dva obrazce vedle sebe, každý o čtyřech řadách a čtyřech zástupech: rozestupování řad. Vlevo „für sich“ – vpřed: šestnáct písmen b, dole popisek „das hinderste“ – zadní [řada zůstává stát]. Vpravo „hinder sich“ – vzad: šestnáct písmen q, dole popisek „das forderste“ – přední [řada zůstává stát].
+poznamky:
+- n: 1
+  text: |-
+    Doslova „napůl vpravo kolem“; „gar rechts vmb“ je „zcela vpravo kolem“. Podle výkladu jde nejspíš o čtvrtobrat a o obrat čelem vzad.
+- n: 2
+  text: |-
+    V tisku „gliedt“ (řada); podle smyslu je míněn krajní zástup. V obrazci rozestupování ovšem stojí zástup na opačné straně, než kam se ostatní rozestupují.
+- n: 3
+  text: |-
+    Předchozí obrazec s tím nesouhlasí: při pohybu vpřed v něm stojí řada dole, tedy zadní, při pohybu vzad horní, tedy přední. To odpovídá spíš rozestupování řad a popiskům „das hinderste“ a „das forderste“ u obrazce následujícího; kresby jsou v tisku nejspíš zaměněné.

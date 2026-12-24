@@ -1,0 +1,65 @@
+id: 084
+list: '84'
+strana: verso
+sken: 108
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    dann der Beklagte seine Antwort verenderen / so müssen die Richter das Recht vnd vrtheil auff weiter Kundtschafft bestellen / vnnd hilfft doch dem Mißthäter zu keinem vortheil / Dann wann man gewisse vnnd gründliche Kundtschafft hat / do darff man dem Mißthäter nicht drey Rechtstage gestendig seyn / so aber die Kundtschafft zweiffelhafftig / vnd das Zeugnuß vngewiß ist / so muß man jhm drey Rechtstage vergönnen.
+  cs: |-
+    však obžalovaný svou odpověď změnit, musejí přísedící {Richter} soud a rozsudek odložit na další svědectví {Kundtschafft}; zločinci to přesto k žádné výhodě není. Je-li totiž svědectví jisté a důkladné, není třeba zločinci tři soudní dny přiznat. Je-li však svědectví pochybné a výpověď nejistá, musejí se mu tři soudní dny povolit.
+- typ: nadpis
+  uroven: 3
+  de: Deß Proffosen ander klag.
+  cs: Druhá žaloba profousova
+- typ: odstavec
+  de: |-
+    HErr Schultheiß / der Proffoß erscheinet wider her / vnnd klaget noch als vor / vber diesen Mißthäter / vnd so viel mehr / der Vmbstandt vnd alle Befelchhaber tragen gut wissen / das er Keyserliche Freyung gebrochen / derentwegen verhofft der Proffoß / noch als vor / das er soll heut diesen tag / am Leib vnd Leben gestrafft werden / nach vermöge der ersten Klage.
+  cs: |-
+    Pane rychtáři {Schultheiß}, profous {Proffoß} sem znovu předstupuje a žaluje na tohoto zločince stejně jako předtím, a tím spíše, že kruh přihlížejících a všichni velitelé {Befelchhaber} dobře vědí, že porušil císařskou výsadu {Keyserliche Freyung}.[^1] Proto profous stejně jako předtím doufá, že bude dnešního dne potrestán na těle a životě podle první žaloby.
+- typ: nadpis
+  uroven: 3
+  de: Die ander Antwort des Beklagten.
+  cs: Druhá odpověď obžalovaného
+- typ: odstavec
+  de: |-
+    HErr Schultheiß / der Beklagte stehet auff seiner ersten Antwort / vnd noch viel weniger / er gestehet nit / das er hab Keyserliche Freyheit gebrochen / noch als ein Meutmacher auffruhr erwecket / vnnd verhofft noch als vor / heut diesen tag auß Schloß vnd Banden zu kommen / loß vnnd ledig gezelt werden / het sich auch solcher schwerer vnnd gemehrter Klage deß Proffosen nicht versehen / bitt doch vmb gnad vnnd kein Recht.
+  cs: |-
+    Pane rychtáři, obžalovaný trvá na své první odpovědi, a ještě mnohem méně se doznává, že by porušil císařskou výsadu {Keyserliche Freyheit} nebo jako buřič {Meutmacher} vyvolal vzbouření. Doufá stejně jako předtím, že se dnešního dne dostane z okovů a pout a bude počítán za prostého a volného. Takové těžké a rozmnožené žaloby se od profouse ani nenadál, prosí však o milost, a ne o právo.
+- typ: nadpis
+  uroven: 3
+  de: Deß Proffosen dritte Klage.
+  cs: Třetí žaloba profousova
+- typ: odstavec
+  de: |-
+    HErr Schultheiß / der Proffoß reformiert sich auff sein erste vnnd andere Klage / auff beweisung vnnd geführte Kundtschafft / wil auch solches zu Recht gestelt haben / nach dem ersten / anderen vnnd zum dritten mal / begert derwegen seine Kundtschafft zu verlesen auff des Beklagten begeren.
+  cs: |-
+    Pane rychtáři, profous se odvolává na svou první a druhou žalobu, na důkazy a na vedené svědectví. Předkládá to také soudu, po prvním a druhém i potřetí, a proto žádá, aby se na žádost obžalovaného přečetlo profousovo svědectví.
+- typ: nadpis
+  uroven: 3
+  de: Die dritte Antwort des Beklagten.
+  cs: Třetí odpověď obžalovaného
+- typ: odstavec
+  de: |-
+    DEr beklagte stehet zur antwort Herr Schultheiß / zum drittenmal / vnnd hofft er sey kein Meutmacher / viel weniger ein auffrührer oder Verbrecher Keyserlicher Freyheit / hat auch nit vermeinet das jm sollen die Sachen so hoch angezogen werden / bittet vnnd verhofft / das er möcht diesen tag auß gefangener Hand des Proffosen / Eysen vnd Handfestung / frey / ledig vnd loß erkant werden / begert derwegen seine Kundtschafft auch zu verlesen / wann solches geschehen / so stelt er seine Sachen zu Gott vnd dem Keyserlichen Rechten.
+  cs: |-
+    Obžalovaný stojí k odpovědi, pane rychtáři, potřetí a doufá, že není buřič a tím méně vzbouřenec nebo rušitel císařské výsady. Také se nedomníval, že mu budou ty věci přičítány tak těžce. Prosí a doufá, že bude dnešního dne z profousova zajetí, želez a vazby uznán za svobodného, volného a prostého. Žádá proto, aby se přečetlo i jeho svědectví; až se to stane, svěří svou věc Bohu a císařskému právu.
+- typ: nadpis
+  uroven: 2
+  de: Vrtheil.
+  cs: Rozsudek {Vrtheil}
+- typ: odstavec
+  de: |-
+    Heut dato den N. N. dieses Monats / Anno N. ist auff Klag vnd Antwort / auff Red vnd Widerrede / auff Recht vnnd Widerrecht / auff willen vnd beweiß verlesener Kundtschafft / vnd etwan gethaner Rechtsätz vnd
+  cs: |-
+    Dnešního dne N. N. tohoto měsíce léta N. bylo na žalobu a odpověď, na řeč a odpor, na právo a protiprávo,[^2] podle vůle a důkazu přečteného svědectví, podle dříve učiněných právních návrhů a
+poznamky:
+- n: 1
+  text: |-
+    „Keyserliche Freyung“, v odpovědích a rozsudku „Keyserliche Freyheit“ – zde císařem zaručený řád a mír v poli, jehož porušení se trestalo.
+- n: 2
+  text: |-
+    „auff Recht vnnd Widerrecht“ – na právní vývody jedné i druhé strany; „Rechtsätz“ jsou závěrečné návrhy stran k rozsudku. Rozsudek pokračuje na [[085|s. 85]].

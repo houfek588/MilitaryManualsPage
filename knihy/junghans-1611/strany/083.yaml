@@ -1,0 +1,76 @@
+id: 083
+list: '83'
+strana: recto
+sken: 107
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    dem Vmbstand einen oder mehr zu sich nemen / die dörffen nichts ins Recht sprechen / dann durch den Vorsprecher / bey straff eines Gülden.
+  cs: |-
+    kruhu přihlížejících vzít k sobě jednoho nebo více. Ti však nesmějí do soudu mluvit jinak než skrze řečníka {Vorsprecher}, pod pokutou jednoho zlatého {Gülden}.
+- typ: nadpis
+  uroven: 3
+  de: Anklag des Proffosens Vorsprecher.
+  cs: Žaloba profousova řečníka
+- typ: odstavec
+  de: |-
+    Herr Schultheiß allhie erscheinet N. N. von N. vnsers Regiments Proffoß wolt jhr nun seyn Wort hören / oder mich von seinet wegen?
+  cs: |-
+    Pane rychtáři {Schultheiß}, zde předstupuje N. N. z N., profous {Proffoß} našeho pluku {Regiments}. Chcete nyní vyslechnout jeho slovo, nebo mě jeho jménem?
+- typ: nadpis
+  uroven: 3
+  de: Antwort deß Schultheissen.
+  cs: Odpověď rychtáře
+- typ: odstavec
+  de: Last diese hören / die Vrtheil sprechen.
+  cs: Nechte je slyšet tyto, kteří vynášejí rozsudek {Vrtheil}.
+- typ: odstavec
+  de: |-
+    Der Proffoß klaget von Regiments wegen / vber N. N. von N. das er sich habe mit N. N. Missethat vngebürlich gehalten / vnnd einen Auffruhr vnder den Knechten gemacht da die Oberkeit zugelauffen / solchen hader zu stillen / hat sich zur der Wehr gesetzt / vnd ist dem Regiment vnd seiner verordneten Oberkeit vngehorsam Eyd vergessen / als ein Meineydigen trewloß worden / vnd mit seiner eigen Wehr / die dem Herrn gehört / vnd mördiglich ist / die Feinde zuuertreiben / auff seine Oberkeit geschlagen / welches Halß vnd Hand verbrochene Sachen sind. Derentwegen verhofft vnnd begert der Proffoß / das er als ein Meutmacher vnd Meineydiger heut diesen Tag soll gestrafft werden / an seinem Leb vnnd Leben / Ehr / Gut vnnd Blut / wils damit ins Recht gesetzt haben.
+  cs: |-
+    Profous žaluje[^1] jménem pluku na N. N. z N., že se nepatřičně dopustil zločinu N. N. a způsobil mezi knechty {Knechten} vzbouření. Když přiběhla vrchnost {Oberkeit}, aby takovou rvačku utišila, postavil se na odpor, neposlechl pluk ani svou ustanovenou vrchnost, zapomněl na přísahu a stal se věrolomným jako křivopřísežník. A svou vlastní zbraní, která náleží pánovi a je určena[^2] k zahánění nepřátel, udeřil na svou vrchnost. To jsou věci, jimiž propadl hrdlem i rukou. Proto profous doufá a žádá, aby byl jako buřič {Meutmacher} a křivopřísežník dnešního dne potrestán na těle a životě, cti, statku a krvi, a předkládá to tím soudu.
+- typ: nadpis
+  uroven: 3
+  de: Antwort des Beklagten / durch den Vorsprecher.
+  cs: Odpověď obžalovaného skrze řečníka
+- typ: odstavec
+  de: |-
+    Herr Schultheiß / es erscheinet hier vor Recht / der Beklagte N. N. von N. jhr seine Antwort hören / oder mich von seinet wegen?
+  cs: |-
+    Pane rychtáři, zde před soud předstupuje obžalovaný N. N. z N. [Chcete][^3] vyslechnout jeho odpověď, nebo mě jeho jménem?
+- typ: nadpis
+  uroven: 3
+  de: Antwort deß Schultheissen.
+  cs: Odpověď rychtáře
+- typ: odstavec
+  de: Last die hören / oder Vrtheil sprechen.
+  cs: Nechte ji slyšet ty, kteří vynášejí rozsudek.[^4]
+- typ: odstavec
+  de: |-
+    So ist seine Meinung vnnd Antwort / er habe sich solcher schwerer Anklage des Proffosen nicht versehen / vnd gibt sich der Sachen etwas schüldig / jedoch sagt er / das es auß vnuerstandt vnnd in etwas trunckenheit in vbereylung geschehen sey / bittet vnd verhoffet / er soll bey billicher geschehenen Straff in Band vnd Eysen gelassen / vnd heut diesen tag darauß zulassen / ledig vnd loß erkent werden / Doch so bittet er weiter vmb gnade / vnd vmb sein junges Leben / vnd nicht vmb Vrtheil vnd Recht / das jhm möcht von Gott vnnd dem Käyserlichen Rechten Barmhertzigkeit erzeiget werden / Das wil er mit Leib vnd Leben vmb seine gebietende Oberkeit zu Tag vnnd Nacht dienstwillig verschulden / mit erbietung / das er geloben vnd schweren wil / vor den Erbfeind den Türcken zuziehen / allda sein Leben zulassen / oder aber widerumb seinen vorigen guten Namen widerholen vnnd erlösen / begert derwegen auffschub / biß auff den andern Rechtstag.
+  cs: |-
+    Jeho mínění a odpověď je tedy toto:[^5] takové těžké žaloby se od profouse nenadál. K věci se poněkud přiznává, říká však, že se to stalo z nerozumu, v jisté opilosti a ukvapeně. Prosí a doufá, že se to ponechá při spravedlivém trestu, který už v poutech a železech odpykal, a že z nich bude dnešního dne propuštěn a uznán za volného a prostého. Dále však prosí o milost a o svůj mladý život, a ne o rozsudek a právo, aby mu Bůh a císařské právo prokázali milosrdenství. Chce se za to své velící vrchnosti tělem i životem, dnem i nocí ochotnou službou odvděčit. Nabízí, že slíbí a odpřisáhne táhnout proti dědičnému nepříteli Turkovi a tam život položit, nebo znovu získat a vykoupit své dřívější dobré jméno. Žádá proto odklad do druhého soudního dne.
+- typ: odstavec
+  de: |-
+    Hier verstehe recht / der Proffoß thut drey Klagen / es geschehe nun einen Gerechtstag / oder ab man dreymal Recht hielte / so ist den ersten / andern vnd dritten Rechtstag / des Proffosen Klage nichts anders alsden / so man den ersten tag der drey klagen verhört / vnd das Vrtheil darauff spreche Wil
+  cs: |-
+    Zde správně rozuměj: profous přednáší tři žaloby, ať se to stane v jednom soudním dni, nebo ať se soud koná třikrát. Prvního, druhého i třetího soudního dne není profousova žaloba nic jiného, než kdyby se prvního dne všechny tři žaloby vyslechly a vynesl se nad nimi rozsudek. Chce-li
+poznamky:
+- n: 1
+  text: |-
+    Zde už nemluví rychtář, nýbrž profousův řečník; tisk změnu mluvčího neoznačuje.
+- n: 2
+  text: |-
+    V tisku „mördiglich ist“ (vražedná, smrtonosná), snad tisková chyba; překlad podle smyslu.
+- n: 3
+  text: |-
+    V tisku před „jhr“ chybí sloveso, podle předchozí řeči profousova řečníka „wolt“.
+- n: 4
+  text: |-
+    V tisku „Last die hören/oder Vrtheil sprechen“; podle předchozí rychtářovy odpovědi jde o chybu za „die Vrtheil sprechen“.
+- n: 5
+  text: |-
+    Mluví řečník obžalovaného, opět bez označení v tisku.

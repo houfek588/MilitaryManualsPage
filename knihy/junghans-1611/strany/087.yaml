@@ -1,0 +1,68 @@
+id: 087
+list: '87'
+strana: recto
+sken: 111
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    geschworen / das wir wollen gut Regiment führen / dem Armen als dem Reichen / dem Reichen als dem Armen / durch ordentliche Recht das Vbel zu straffen / die wider vnser Regiment thun / vnd Todtbrüchtig werden / Darumb lieben Landtsknecht / lieben Kriegsleut / ist mein begeren vnnd bitte / jhr wollet mir diesen heutigen tag helffen ein gewerb machen / solch vbel zu straffen / das wirs auch verantworten können / bey andern Fürsten vnd Herrn.
+  cs: |-
+    přísahali, že chceme vést dobré zřízení – chudému jako bohatému, bohatému jako chudému – a řádným právem trestat zlo těch, kdo jednají proti našemu zřízení a ruší přísahu.[^1] Proto, milí lancknechti {Landtsknecht}, milí válečníci {Kriegsleut}, žádám vás a prosím, abyste mi dnešního dne pomohli o věci rozhodnout[^2] a potrestat takové zlo tak, abychom to mohli obhájit i u jiných knížat a pánů.“
+- typ: odstavec
+  de: |-
+    Nun spricht der Proffoß einen Feldtwebel an / das er jhm wolt helffen beförderlich seyn / der angefangen Sachen. Daruff lieben Landtsknechte / spricht der Feldtwebel: Jhr habet des Proffosen rede gehöret vnd vernommen / wann es euch lieb ist / demselben nach zukommen / so hebe ein jeder mit mir eine Handt auff.
+  cs: |-
+    Nyní profous {Proffoß} osloví šikovatele {Feldtwebel}, aby mu v započaté věci pomohl. „Nuže, milí lancknechti,“ praví šikovatel, „slyšeli jste profousovu řeč a porozuměli jí. Je-li vám libo tomu dostát, ať každý se mnou zvedne ruku.“
+- typ: nadpis
+  uroven: 3
+  de: Zum fünfften.
+  cs: Za páté
+- typ: odstavec
+  de: |-
+    Nun begeret der Proffoß einen Vorsprecher vnnd einen Beystandt in seinem Raht / auß dem gemeinen Mann / damit die Sachen mit Raht vnd Recht vorzubringen / Da jhm die vergünnet ist / so begeret der Gefangene auch dergleichen einen Raht vnd Vorsprecher von dem gemeinen Mann / Darnach dingen sich beyde Redener nach einander in das Recht ein / vor dem Kriegsvolck / wie dann gebreuchlich ist.
+  cs: |-
+    Nyní žádá profous z obecného lidu {gemeinen Mann} řečníka {Vorsprecher} a pomocníka do své rady, aby věc přednesl s radou a po právu. Když mu je to povoleno, žádá i vězeň obecný lid stejně tak o rádce a řečníka. Potom si oba řečníci jeden po druhém před válečným lidem {Kriegsvolck} vymíní u soudu své výhrady, jak je obvyklé.
+- typ: nadpis
+  uroven: 3
+  de: Zum sechsten.
+  cs: Za šesté
+- typ: odstavec
+  de: |-
+    Nun nimpt der Proffoß seinen Vorsprecher vnd beystandt / vnnd gehet auß dem Ringe / vnd helt Raht mit jhnen / zeiget jhnen die Sachen an / wie vnd was der Gefangene verwirckt hat / vnnd die vrsach seiner Gefengnuß sey / vnd befihlet dem Vorsprecher wie er soll dem gemeinen Mann solche Mißhandlung vorbringen / Nach dem gehen sie wider in den Ring / vnnd der Vorsprecher saget: Also leben Landtsknechte / wolt jhr mich hören von wegen deß Proffosen? Antwort / Ja.
+  cs: |-
+    Nyní vezme profous svého řečníka a pomocníka, vyjde s nimi z kruhu {Ringe} a radí se s nimi. Vyloží jim věc: jak a čím se vězeň provinil a proč byl uvězněn, a uloží řečníkovi, jak má tento zlý čin obecnému lidu předložit. Potom jdou zase do kruhu a řečník praví: „Nuže, milí[^3] lancknechti, chcete mě slyšet jménem profousovým?“ Odpověď: „Ano.“
+- typ: nadpis
+  uroven: 3
+  de: Zum siebenden.
+  cs: Za sedmé
+- typ: odstavec
+  de: |-
+    Deßgleichen nimpt der Gefangene auch seinen Vorsprecher vnd Raht an einen sondern ort / vnd bittet das sie wollen Recht weisen vnnd werben / das dem Proffosen auff seine schwere Klage / so er mit jhm zuthun hat / möge antwort gegeben werden / so gibt dann der Vorsprecher antwort / auffs beste so er kan.
+  cs: |-
+    Stejně tak vezme i vězeň svého řečníka a rádce stranou a prosí, aby mu ukázali, co je po právu, a vymohli, aby profousovi mohla být dána odpověď na těžkou žalobu, kterou proti němu vede. Řečník pak odpoví, jak nejlépe umí.
+- typ: nadpis
+  uroven: 3
+  de: Zum achten.
+  cs: Za osmé
+- typ: odstavec
+  de: |-
+    So nimpt der Proffoß seinen Vorsprecher vnd Raht zum anderen mal auß dem Ringe / vnd bleibt auff seiner vorigen Klage / ob sich der Gefangene verantwort / vnd auff die schwere Klage nichts gestendig sein wil / so lest der Proffoß die Kundtschafft vber den Gefangenen verlesen / wie er gehandelt hat.
+  cs: |-
+    Profous vezme podruhé svého řečníka a rádce z kruhu a setrvá při své předešlé žalobě. Jestliže se vězeň hájí a na těžkou žalobu se nechce k ničemu přiznat, dá profous přečíst svědectví {Kundtschafft} proti vězni o tom, jak jednal.
+- typ: odstavec
+  de: |-
+    Darnach muß der Gefangene antwort geben auff die verlesene Kundschafft / so wider jn ergangen ist.
+  cs: |-
+    Potom musí vězeň odpovědět na přečtené svědectví, které proti němu bylo podáno.
+poznamky:
+- n: 1
+  text: |-
+    V tisku zřetelně „Todtbrüchtig“ (doslova snad „propadlý smrti“), pravděpodobně chyba za „Eydtbrüchtig“, jak stojí na [[096|s. 96]]; Wintzenberger (1588) má na tomto místě „brüchig werden“ (porušují je).
+- n: 2
+  text: |-
+    V tisku „ein gewerb machen“ (provést jednání), snad zkomolené „ein Gemehr machen“ (dát hlasovat): u Wintzenbergera (1588) tu profous říká šikovateli „machet eine mehr darüber“ a i zde následuje hlasování zdviženou rukou.
+- n: 3
+  text: V tisku „leben“ (za „lieben“) – tisková chyba.

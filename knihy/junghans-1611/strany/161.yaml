@@ -1,0 +1,131 @@
+id: '161'
+list: '161'
+strana: recto
+sken: 185
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - - Daniel N. von N. Rottmeister / sindt 6. in der Rotte.
+    - Geltlehnung
+    - 6. Cronen.
+  - - ''
+    - Fleisch genommen
+    - 54. pfundt.
+  - - ''
+    - Brodt genommen
+    - 12. reyen.
+  - - ''
+    - Käse genommen
+    - 12. pfundt.
+  - - ''
+    - Butter genommen
+    - 12. pfundt.
+  - - ''
+    - den 12. May / Anno
+    - ''
+  cs:
+  - - Daniel N. z N., rotmistr {Rottmeister}; v rotě {Rotte} je jich 6
+    - peněžní záloha na žold {Geltlehnung}
+    - 6 korun
+  - - ''
+    - převzal maso
+    - 54 liber
+  - - ''
+    - převzal chléb
+    - 12 řad
+  - - ''
+    - převzal sýr
+    - 12 liber
+  - - ''
+    - převzal máslo
+    - 12 liber
+  - - ''
+    - dne 12. května léta [N.]
+    - ''
+- typ: odstavec
+  de: |-
+    In diesem Register muß man woll zusehen / ob auch die Rotten gantz sein oder nicht / auch wan einer abkommen ist / vnd ein ander wider ankommen / vnd wo dann vnrichtigkeit gefunden wirdt / das gehet an dem Rottmeister hinauß / dann ein Rottmeister muß stets gegenwertig sein / vnnd ein jeden Rottgesollen mit Namen beschreiben / wann man dann zur zeit der bezahlung soll mit jhnen abrechnen / so muß man eben auch also Rottenweiß mit jhnen abrechnen. Ist dann etwann ein Rottgesell der sich sonst behilfft / vnd bedarff keine Commiß oder Gelt / biß zu abzahlung / so schreibet man denselben woll in die gantze Rotte / aber in die außtheilung nit / so mag man nun sieben oder acht in eine Rotte schreiben.
+  cs: |-
+    V tomto rejstříku {Register} se musí dobře hledět na to, zda jsou roty úplné, či ne, a také zda někdo ubyl a jiný místo něho přišel. Kde se pak najde nesprávnost, jde to na vrub rotmistrovi; rotmistr totiž musí být stále přítomen a každého rotního druha[^1] zapsat jménem. Když se s nimi pak v čas výplaty má účtovat, musí se s nimi účtovat rovněž po rotách. Je-li někdy v rotě druh {Rottgesell}, který si vypomůže jinak a až do výplaty nepotřebuje komis {Commiß} ani peníze, zapíše se sice do celé roty, ale do rozdělování ne. Tak lze do jedné roty zapsat sedm nebo osm [mužů].
+- typ: nadpis
+  uroven: 3
+  de: Rott Register.
+  cs: Rotní rejstřík {Rott Register}
+- typ: tabulka
+  de:
+  - - Rottmeister.
+    - ''
+  - - Balthasar N. von N.
+    - ''
+  - - Dauidt N. von N.
+    - ist verschickt worden / den N. Adrian N. von N. an seine statt kommen.
+  - - Hans N. von N.
+    - ''
+  - - Jacob N. von N.
+    - ''
+  - - Peter N. von N.
+    - ''
+  - - Christoff N. von N.
+    - ist acht tage mit Brieffen hinweg gewesen.
+  - - Mattheis N. von N.
+    - ''
+  cs:
+  - - Rotmistr
+    - ''
+  - - Balthasar N. z N.
+    - ''
+  - - Dauidt N. z N.
+    - byl vyslán pryč dne N.; na jeho místo přišel Adrian N. z N.[^2]
+  - - Hans N. z N.
+    - ''
+  - - Jacob N. z N.
+    - ''
+  - - Peter N. z N.
+    - ''
+  - - Christoff N. z N.
+    - byl osm dní pryč s dopisy
+  - - Mattheis N. z N.
+    - ''
+- typ: tabulka
+  de:
+  - - Rottmeister.
+    - ''
+  - - Azius N. von N.
+    - ''
+  - - Andreas N. von N.
+    - hat 14. tag kranck gelegen.
+  - - Gerhardt N. von N.
+    - ''
+  - - Humoldt N. von N.
+    - ''
+  - - George N. von N.
+    - hat sein Paßport bekommen. Caspar von N. an seine statt kommen.
+  - - Philips N. von N.
+    - ''
+  - - Tobias N. von N.
+    - ''
+  cs:
+  - - Rotmistr
+    - ''
+  - - Azius N. z N.
+    - ''
+  - - Andreas N. z N.
+    - ležel 14 dní nemocen
+  - - Gerhardt N. z N.
+    - ''
+  - - Humoldt N. z N.
+    - ''
+  - - George N. z N.
+    - dostal svůj průvodní list {Paßport}; na jeho místo přišel Caspar z N.
+  - - Philips N. z N.
+    - ''
+  - - Tobias N. z N.
+    - ''
+poznamky:
+- n: 1
+  text: V tisku „Rottgesollen“ místo „Rottgesellen“ – tisková chyba.
+- n: 2
+  text: |-
+    Záznam o nástupci stojí v tisku na dalším řádku vedle jiného jména; věcně patří k muži, který odešel. Stejně je tomu u George v následující rotě.

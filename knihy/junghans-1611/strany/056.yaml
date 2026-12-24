@@ -1,0 +1,40 @@
+id: '056'
+list: '56'
+strana: verso
+sken: 80
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Antwort des Leytenampts.
+  cs: Odpověď poručíka {Leytenampts}
+- typ: odstavec
+  de: |-
+    LJeben Kriegsleut / Weil mich der Erbare / Ehrnueste vnd Mannhaffte Herr Hauptman / euch vor einen Leytenanmpt angezeiget / das ich soll beneben seiner Ehrnuesten helffen Regiment vnd richtige Ordnung / vnd nach des Hauptmans Befelch alle Sachen zuuerrichten helffen / auch macht vnd gewalt haben / euch an Hauptmans statt zu gebieten vnd verbieten / zu thun vnd zu lassen / was billich vnd recht ist / So bitte ich / jhr wollet mir so wol / als dem Herrn Hauptmann vnnd anderen Befelchhabern / gleicher gestalt gehör geben / vnd in allen dingen weisen vnd regieren lassen / vnnd keinen muthwillen brauchen / es sey im Zuge / zu Felde oder Besatzungen / wo es wolle / Dargegen wil ich mich wider bey euch / in glück vnd vnglück / in not vnd fahr / auff Scharmutzel / Stürmen oder Schlachten / vor vnd von dem Feinde / mit meinem nützlichen Raht vnd That an vnd abzuführen / finden lassen / als einem ehrlichen Mann gehört vnd gebürt / es koste Leib oder Leben / Gut oder Blut.
+  cs: |-
+    Milí válečníci, protože mě počestný, ctihodný a udatný pan hejtman {Hauptman} představil jako vašeho poručíka, abych vedle jeho ctihodné osoby pomáhal [udržovat][^1] kázeň a náležitý pořádek a podle hejtmanova rozkazu pomáhal vyřizovat všechny věci a abych měl také moc a právo na hejtmanově místě vám přikazovat a zakazovat, co máte po právu a spravedlnosti činit a čeho nechat, prosím vás, abyste mě poslouchali stejně jako pana hejtmana a ostatní velitele {Befelchhabern}, ve všech věcech se dali poučovat a řídit a nedopouštěli se žádné svévole, ať na tažení {Zuge}, v poli, nebo v posádkách {Besatzungen}, kdekoli to bude. Já se zase dám u vás najít ve štěstí i neštěstí, v nouzi i nebezpečí, v šarvátkách {Scharmutzel}, při útocích {Stürmen} nebo v bitvách, abych vás svou užitečnou radou i skutkem vedl k nepříteli i od něho, jak se na čestného muže sluší a patří, ať to stojí tělo nebo život, statek nebo krev.
+- typ: nadpis
+  uroven: 2
+  de: Feldtwebel.
+  cs: Šikovatel {Feldtwebel}
+- typ: odstavec
+  de: |-
+    LJeben Kriegsleute / ich wil euch allhier entgegen den Erbaren vnd Mannhafften N. N. von N. zu einen Feldwebel vermelt vnd angezeiget haben / wo ferrn jhr jn haben wolt / dülden vnd leiden könnet / so sol er euch auff Züg vnd Wacht / Rottenweiß vnnd Ordnungweiß in allen wegen / in gleicher maß auff vnd abführen / gleiche vnd richtige Ordnung halten / Es sey vor dem Feinde oder wo es wolle / damit keiner verfortheilt werde / dargegen wollet jhr jhm auch gehorsam seyn / vnd gehör geben / vor einen Feldwebel halten vnd erkennen.
+  cs: |-
+    Milí válečníci,[^2] představuji vám a oznamuji zde přítomného počestného a udatného N. N. z N. jako šikovatele. Pokud ho chcete mít a můžete ho strpět a snést, má vás na tažení i na stráž {Wacht}, po rotách {Rottenweiß} i v šiku ve všem stejnou měrou přivádět a odvádět a udržovat rovný a náležitý pořádek {Ordnung}, ať před nepřítelem, nebo kdekoli jinde, aby nikdo nebyl zkrácen. Vy ho zase poslouchejte a buďte mu poddáni a mějte a uznávejte ho za šikovatele.
+- typ: nadpis
+  uroven: 3
+  de: Antwort des Feldtweybels.
+  cs: Odpověď šikovatele {Feldtweybels}
+- typ: odstavec
+  de: |-
+    LJeben Kriegsleute / lieben Landsknechte / Weil mich der erbare / Ehrenueste vnd Mannhaffte Herr Hauptman / euch vor einen Feldwebel hat angezeiget / so frage ich euch / ob jhr mich gut genug oder tüchtig darzu erkennet? Antwort der knechte: Ja / warumb das nicht. So bitte ich zum allerhöchsten / jhr wollet mir in allen befohlenen sachen gehör geben / folgen vnd gehorsam sein / auff Züg vnd Wacht / vor vnd von dem Feinde / in Stürmen / Schlachten / Scharmützeln / zu Wasser vnd Lande / bey tag vnd nacht / wo vns der Herr hin begert vnd benötiget ist / vnnd wie es die Kriegsnot erfordert / Vnd was ich euch auß Befelch vnd von wegen meiner Oberkeit sol anzeigen / heissen verbieten werde / das jhr demselben ohne widerwillen nachkommen / euch darnach richten / vnd recht verhalten wollet / mich derwegen in wichtigen sachen vnd Herrn geschefften nicht zu gering achten / Vnd ein jeder Rotte wolle sich wol mit einander vertragen / fleißig seyn auff der Wacht / vnd gut achtung auff die Losung geben / damit ein jeder vor schaden gewarnet sey nicht schläfferig / sondern muniter auff der Wacht ist / das vnserm
+  cs: |-
+    Milí válečníci, milí lancknechti {Landsknechte}, protože mě počestný, ctihodný a udatný pan hejtman představil jako vašeho šikovatele, ptám se vás, uznáváte-li mě za dost dobrého nebo způsobilého k tomu. Odpověď knechtů {knechte}: Ano, proč ne? Prosím vás tedy co nejsnažněji, abyste mě ve všech nařízených věcech poslouchali, následovali a byli mi poslušni, na tažení i na stráži, k nepříteli i od nepřítele, při útocích, v bitvách a šarvátkách, na vodě i na souši, ve dne i v noci, kam si nás pán žádá a kde nás potřebuje a jak to vyžaduje válečná nouze. A co vám mám z rozkazu a jménem své vrchnosti {Oberkeit} oznámit, přikázat nebo zakázat, toho abyste bez odporu uposlechli, řídili se tím a správně se zachovali a abyste mě proto v důležitých věcech a v pánových záležitostech neměli za příliš nepatrného. Každá rota nechť se spolu dobře snáší, je pilná na stráži a dobře dbá na heslo {Losung}, aby se každý uvaroval škody a nebyl na stráži ospalý, nýbrž čilý, aby našemu
+poznamky:
+- n: 1
+  text: |-
+    Ve větě tisku chybí sloveso („helffen Regiment vnd richtige Ordnung“); doplněno podle smyslu. Tisk má „Leytenanmpt“ místo „Leytenampt“.
+- n: 2
+  text: Mluví hejtman; srov. odpověď šikovatele níže.

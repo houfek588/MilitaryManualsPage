@@ -1,0 +1,37 @@
+id: 099
+list: '99'
+strana: recto
+sken: 123
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 3
+  de: Folget weiter.
+  cs: Následuje dále
+- typ: odstavec
+  de: |-
+    FErner / wo ein Regiment gerichtet wirdt / vnd Recht gesessen werden / vber Halß vnd Handt zu richten / vnd etwan Vbelthäter vorkommen / die mit Diebstal / Verrähterey vnd allen Schelmstücken mehr verwirckt haben / als nur allein hangen oder Köpff abschlagen / so mögen die Richter nach anschawung der Missethat / dem Verbrecher woll mehr peinliche schmertzen oder Tödte zu erkennen / als mit der Zungen vnd rechten Handt oder lincken Fuß / oder zween Fingern / damit er falsch geschworen / Gott gelästert / verrahten / oder gestolen / vnd alle vnerhörte / vnchristliche / ärgerliche / böse Vbelthat begangen / wie dann einem Verrähter gehöret / auff vier Theil zu hawen / vnd auff vier auß vnnd eingengliche Landstrassen zu hangen / darzu sein Hertz auß dem Leibe zu nemen / vnd dreymal vmb das Maul zu schlagen / andern zur Warnung vnd Exempel.
+  cs: |-
+    Dále: kde je zřízen pluk {Regiment}, zasedá se k soudu nad hrdlem a rukou a vyskytnou se snad zločinci, kteří krádeží, zradou a všemožnými darebáctvími zavinili víc než jen oběšení nebo stětí hlavy, mohou přísedící {Richter} po posouzení zločinu přiřknout pachateli i další trýznivé bolesti nebo smrti: totiž na jazyku a pravé ruce nebo levé noze nebo dvou prstech, jimiž křivě přísahal, rouhal se Bohu, zradil nebo kradl a páchal všechna neslýchaná, nekřesťanská, pohoršlivá a zlá zločinství. Tak se na zrádce sluší, aby byl rozsekán na čtyři díly a ty se pověsily u čtyř zemských silnic, jež vedou ven a dovnitř, a nadto aby se mu vyňalo srdce z těla a třikrát se jím udeřil přes ústa, ostatním pro varování a výstrahu.
+- typ: odstavec
+  de: |-
+    Ob mich nun einer meistern wolt / so ich etwan zu scharpffe Mittel gesetzt hette / zu straffen / oder aber zu geringe / vnnd nicht scharff genug / so ists an dem / man halte gleich noch so scharpff Regiment / es wirdt dennoch nicht gehalten / straffet man nicht / so sehe die Oberkeit zu / wann Gott rechnung von jhren Händen fordert / ich wil das meine verantworten / ein jeder thue recht / Gott wils haben / ob man gleich saget / das Recht hat ein wachsen Nase / zu keren wie man wil / daran hat Gott kein genüge / ist auch nit damit zu frieden.
+  cs: |-
+    A kdyby mě chtěl někdo poučovat, že jsem snad stanovil příliš ostré prostředky trestání, nebo naopak příliš mírné a ne dost ostré, je to tak: ať se drží zřízení sebeostřejší, přesto se nedodržuje. Netrestá-li se, ať vrchnost {Oberkeit} hledí, [co odpoví,] až bude Bůh žádat počet z jejích rukou. Já za své odpovídat chci. Ať každý činí, co je po právu; Bůh to chce. I když se říká, že právo má voskový nos, který se dá otočit, jak kdo chce,[^1] Bohu se to nelíbí a není s tím ani spokojen.
+- typ: nadpis
+  uroven: 2
+  de: Zum beschluß der Recht.
+  cs: Na závěr o právech
+- typ: odstavec
+  de: |-
+    WAnn es sach ist / das Rechtssachen vorfallen / die nicht ans Leben gehen / als zimliche Schelmsstück / die zu verbetten seyn / vnd doch müssen gestrafft werden / als wan einer seine Oberkeit verachtet / oder auß vnuerstandt dieselbe schendet / zerreist des Herrn Paßport / oder wirfft auß verachtung deß Herrn Gelt hinweg / oder zerschleget des Herrn Wehre / oder schendet sich selbest / gelobet was bey Schelmschelten / vnd helts nicht / oder sonst einem andern Kriegsman seine Wehre mutwillig zu schanden brächt / oder het sich auff Züg vnd Wacht nicht verhalten / wie jhm gebürt / oder hette sich lassen geringe Leut verjagen / vnd kein Männlich Hertz bewiesen / oder het sich in Burgfreyheiten vergriffen / oder het verdächtliche Leut jn eine Festung oder Läger geführt vnerlaubet / vnd was der geringen sachen mehr seyn / die ich nit alle erzehlen wil / solche verweißliche sachen zu straffen / mit gefengnuß / oder vom Fendlein ohne Gelt vnd Paßport zu verjagen / oder auff 3. oder 4. Jar zuuerweisen / oder angeloben vnd schweren lassen / vor den Erbfeindt den Türcken zu ziehen / allda jhr Ehr vnd Redligkeit wider erlangen / oder gar zu einem Schelmen machen / der sein tage vnder kein Regiment / vnd wo redliche Leut sein / kommen darff / viel weniger mit einem redlichen Kriegsman essen / oder auß einer Kannen trincken / Da nun ein solcher
+  cs: |-
+    Vyskytnou-li se právní věci, při nichž nejde o život, jako menší darebáctví, která lze odprosit, a přesto musí být potrestána – například když někdo pohrdá svou vrchností nebo ji z nerozumu haní, roztrhá pánův průvodní list {Paßport}, z pohrdání zahodí pánovy peníze, rozbije pánovu zbraň, zhanobí sám sebe, slíbí něco pod výhrůžkou, že bude prohlášen za padoucha, a nedodrží to, nebo jinému válečníkovi {Kriegsman} svévolně zničí zbraň; nebo se na tažení {Züg} a na stráži {Wacht} nechoval, jak se na něho sluší, dal se zahnat nepatrnými lidmi a neprokázal mužné srdce, provinil se proti hradnímu míru,[^2] bez dovolení přivedl do pevnosti nebo ležení {Läger} podezřelé lidi, a jaké jsou ještě další menší věci, které nechci všechny vypočítávat –, trestají se takové hodné pokárání věci vězením, nebo se viník vyžene od praporce {Fendlein} bez peněz a průvodního listu, nebo se na 3 či 4 roky vypoví, nebo se mu uloží slíbit a odpřisáhnout, že potáhne proti dědičnému nepříteli Turkovi a tam svou čest a poctivost zase získá, nebo se dokonce prohlásí za padoucha, který po celý život nesmí přijít pod žádný pluk ani tam, kde jsou poctiví lidé, tím méně jíst s poctivým válečníkem nebo s ním pít z jedné konvice. Jestliže pak takový
+poznamky:
+- n: 1
+  text: |-
+    Přísloví „das Recht hat eine wächserne Nase“: právo se dá ohýbat podle libosti.
+- n: 2
+  text: |-
+    „Burgfreyheit“ – výsadní okrsek hradu nebo sídla pána, v němž bylo zvlášť trestné rušit mír.

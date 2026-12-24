@@ -1,0 +1,59 @@
+id: 093
+list: '93'
+strana: recto
+sken: 117
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: voller weise käme / vnd dergleichen / wie im Mallafitzrecht.
+  cs: |-
+    přišli opilí a podobně, [platí totéž] co u hrdelního práva {Mallafitzrecht}.
+- typ: nadpis
+  uroven: 3
+  de: Folget weiter.
+  cs: Následuje dále
+- typ: odstavec
+  de: |-
+    WAnn nun der Rechtstag vnd Morgen kommen ist / vnnd die verordneten vnnd geforderten Richter erschienen seyn / so soll man mit dreyen Drummeln vmbschlagen / vnd außruffen lassen / wer zum Standtrecht bescheiden ist / soll darzu kommen / wer aber auff die Wacht oder anders wohin bescheiden sey / der soll bleiben wo er ist / bey straff.
+  cs: |-
+    Když pak nastane soudní den {Rechtstag} a ráno a dostaví se ustanovení a obeslaní přísedící {Richter}, má se třemi bubny vybubnovat a vyvolat, že kdo je určen ke stannému právu {Standtrecht}, má k němu přijít, kdo je však určen na stráž {Wacht} nebo jinam, má pod trestem zůstat, kde je.
+- typ: odstavec
+  de: |-
+    Darnach soll der Hauptman / oder ein ander an seine statt / in Krieß oder Ring tretten / vnnd seine Relation gegen die Kriegsleute thun / von wegen vnsers gnedigsten Herren / wegen verbott vnd gebott / wegen Keyserlicher Recht / wider die verbotten Artickel / nach seinem gutdüncken / wie er die wort am besten / frömlicher weiß / den Sententz vorbringen kan.
+  cs: |-
+    Potom má hejtman {Hauptman} nebo někdo jiný místo něho vstoupit do kola čili kruhu {Ring} a promluvit k válečníkům {Kriegsleute} jménem našeho nejmilostivějšího pána o zákazu a příkazu, o císařském právu a o tom, co je proti zapovězeným artikulům,[^1] podle svého uvážení, jak umí nejlepšími slovy a řádným způsobem přednést výrok.
+- typ: odstavec
+  de: |-
+    Alsdann lest der Gerichtswebel den Vmbstandt / zurück weichen / vnnd verordinirt die Richter auff zwo Seiten gegen einander / fenget an sie nach einander zuuerlesen / gegen der Lincken vnd Rechten Handt / einen vmb den anderen / biß die Gerichtsordnung bestanden sey / alsdann macht der Gerichtswebel seinen freyen vmbgang / wie hier fornen in den andern Keyserlichen Rechten beschrieben. Darnach trit der Schultheiß an seine gewönliche statt / vnd helt den Richtern erstlich den Eydt für / den sie an Gerichtsmässiger stelle thun müssen / alda thut er die Vmbfragen darauff / vnd verbannet das Recht nicht anders / dann das Mallafitzrecht / wie du dann vorher gelesen hast / Wann solches geschehen ist / so saget der Schultheiß: wer zu klagen hat / der trette herfür / vnd klage was jhm noht ist.
+  cs: |-
+    Potom dá soudní šikovatel {Gerichtswebel} kruhu přihlížejících {Vmbstandt} ustoupit a rozestaví přísedící na dvě strany proti sobě. Začne je po řadě předčítat, střídavě po levé a po pravé ruce jednoho po druhém, dokud nestojí celý soudní pořad. Potom soudní šikovatel koná svou volnou obchůzku kolem soudu, jak je popsáno vpředu u jiných císařských soudů. Nato vstoupí rychtář {Schultheiß} na své obvyklé místo a nejprve předříká přísedícím přísahu {Eydt}, kterou musí na soudním místě složit. Pak jim klade otázky {Vmbfragen} a zahájí soud ne jinak než u hrdelního práva, jak jsi předtím četl. Když se to stane, praví rychtář: „Kdo má co žalovat, ať předstoupí a žaluje, co potřebuje.“
+- typ: nadpis
+  uroven: 2
+  de: Anklage deß Proffosen / durch seinen eingedingeten Vorsprecher.
+  cs: |-
+    Žaloba profousova {Proffosen}, přednesená jeho sjednaným řečníkem {Vorsprecher}
+- typ: odstavec
+  de: |-
+    Herr Schultheiß / Es stehet allhier entgegen der Proffoß / wolt jhr nun seine Wort hören / oder mich von seinet wegen?
+  cs: |-
+    „Pane rychtáři, zde před vámi stojí profous. Chcete nyní slyšet jeho slova, nebo mě jeho jménem?“
+- typ: nadpis
+  uroven: 3
+  de: Antwort.
+  cs: Odpověď
+- typ: odstavec
+  de: Last diese hören / die zu Recht Vrtheil sprechen.
+  cs: „Ať slyší tito, kdo po právu vynášejí rozsudek {Vrtheil}.“
+- typ: odstavec
+  de: |-
+    HErr Schultheiß / Der Proffoß stehet allhier vor Recht / vnnd klaget von Regiments wegen vber diese gegenwertige Weibs person N. von N. wegen jhre Missethat / so sie bey Nacht vnd Nebel begangen / das sie als ein Heyllose / Trew vnd Ehruergessene Hur / vormals ins Läger vnder diß Regiment kommen / vnd jhres freyen Lebens mit jederman gepfleget / dardurch auch etliche gute Gesellen mit Frantzosen beleydiget / vnd vmb jhre Gesundtheit bracht / beneben jhrem vnzüchtigen Leben gestolen vnd
+  cs: |-
+    „Pane rychtáři, profous stojí zde před soudem a jménem pluku {Regiments} žaluje zde přítomnou ženskou osobu N. z N. pro zločin, který spáchala za noci a mlhy: že jako bohaprázdná, věrnosti a cti zapomenulá nevěstka přišla svého času do ležení {Läger} k tomuto pluku a s každým provozovala svůj volný život, čímž také několik dobrých druhů {gute Gesellen} poškodila francouzskou nemocí[^2] a připravila o zdraví. Vedle svého nemravného života kradla a
+poznamky:
+- n: 1
+  text: |-
+    Místo je stručné; „wider die verbotten Artickel“ doslova „proti zapovězeným artikulům“, tj. o tom, co artikulní list zapovídá.
+- n: 2
+  text: „Frantzosen“ – syfilis.

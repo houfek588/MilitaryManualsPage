@@ -1,0 +1,86 @@
+id: 081
+list: '81'
+strana: recto
+sken: 105
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vnd bequeme zeit seyn / so habt jr macht / das hochlöbliche Recht zu verbannen / anzufahen vnd verbringen / in Gottes Namen / wie sich das gebürt.
+  cs: |-
+    a příhodná doba, máte moc přechvalný soud zahájit {verbannen}, začít a vykonat ve jménu Božím, jak se patří.
+- typ: nadpis
+  uroven: 3
+  de: Weiter.
+  cs: Dále
+- typ: odstavec
+  de: |-
+    Wann solches geschehen / so setzen sich die Gerichtsleut wider nider / wie sie vorgesessen sein / vnd sol dann keiner auffstehen ohn erlaubnuß / bey straff eines Gülden.
+  cs: |-
+    Když se to stane, přísedící {Gerichtsleut} si zase sednou, jak seděli předtím, a nikdo pak nemá vstát bez dovolení, pod pokutou jednoho zlatého {Gülden}.
+- typ: odstavec
+  de: |-
+    Als dann spricht der Schultheiß: Dieweil nun ein jeder bey seinem Eyd gefragt vnd ermahnet ist / so wil folgen vnd von nöhten sein / daß ich alles das jenige / was dem Göttlichen Rechten zu wider ist / verbanne vnnd verbiete die Banck / wie vnser Vorfahren gethan / vnd an vns haben gelangen lassen / nach ordnung des Rechtens / so vns von Keyser / König / Fürsten vnd Herrn ist gegeben worden.
+  cs: |-
+    Potom řekne rychtář {Schultheiß}: „Protože byl nyní každý při své přísaze tázán a napomenut, plyne z toho a je zapotřebí, abych soud na lavici {Banck} zahájil a zapověděl všechno, co se příčí božskému právu,[^1] jak to činili naši předkové a jak to na nás přenesli, podle řádu práva, které nám dali císař, král, knížata a páni.“
+- typ: nadpis
+  uroven: 2
+  de: Die Verbannung.
+  cs: Zahájení soudu
+- typ: odstavec
+  de: |-
+    Nun schlegt der Schultheiß mit dem Stab auff den Disch / vnd die anderen Richter so in der Banck sitzen / entdecken alle sämptlich jhre Heupter / vnd der Schultheiß spricht weiter:
+  cs: |-
+    Nyní rychtář udeří holí {Stab} do stolu, ostatní přísedící, kteří sedí na lavici, všichni společně obnaží hlavy a rychtář mluví dál:
+- typ: odstavec
+  de: |-
+    IC verbanne vnnd verbiete die Banck / alles das dem Göttlichen / Keyserlichen Rechten zu entgegen ist / vnnd seyn mach / in Gottes Namen / vnd von wegen deß Allmächtigen in höchsten Throne / in aller Ewigkeit / da alle Recht von herfliessen / kommen / vnnd verordnet seyn.
+  cs: |-
+    Zahajuji soud na lavici a zapovídám všechno, co je nebo může být proti božskému císařskému právu, ve jménu Božím a jménem Všemohoucího na nejvyšším trůnu po celou věčnost, od něhož všechna práva plynou, přicházejí a jsou ustanovena.
+- typ: odstavec
+  de: |-
+    Ich verbanne vnd verbiete das löbliche vnd Göttliche Recht / von wegen Röm. Keys. Mayest der vns diß Keyserliche Recht gegeben hat.
+  cs: |-
+    Zahajuji chvalný a božský soud a zapovídám [rušit jej] jménem Jeho římského císařského Veličenstva, které nám toto císařské právo dalo.
+- typ: odstavec
+  de: |-
+    Ich verbanne vnd verbiete die Banck das Keyserliche Recht / von wegen vnser allergnedigsten Gerrn N. N. N.
+  cs: |-
+    Zahajuji císařský soud na lavici a zapovídám [rušit jej] jménem našeho nejmilostivějšího pána[^2] N. N. N.
+- typ: odstavec
+  de: |-
+    Ich verbanne vnd verbiete das Keyserliche Recht / von wegen vnsers gestrengen Herrn N. N. Obersten oder Hauptman.
+  cs: |-
+    Zahajuji císařský soud a zapovídám [rušit jej] jménem našeho statečného pana N. N., plukovníka {Obersten} nebo hejtmana {Hauptman}.
+- typ: odstavec
+  de: |-
+    Ich verbanne vnd verbiete die Banck vnd das Keyserliche Recht / das mir kein Richter noch kein Vmbsteher / der bey Bier oder Wein / oder an andern örtern gewesen / ist / oder noch sein mag / in das Recht sprechen soll / ohn erlaubnuß / bey verbüssung der rechten Handt vnd lincken Fuß.
+  cs: |-
+    Zahajuji císařský soud na lavici a zapovídám, aby mi do soudu bez dovolení mluvil kterýkoli přísedící nebo přihlížející, který byl, je nebo ještě bude u piva, u vína nebo na jiných místech, pod trestem ztráty pravé ruky a levé nohy.
+- typ: nadpis
+  uroven: 2
+  de: Klag vnd Antwort.
+  cs: Žaloba a odpověď
+- typ: odstavec
+  de: |-
+    Der Schultheiß spricht den Proffossen an / ob er oder sonst einer oder mehr / was zu klagen haben / so sollen sie vor Gericht kommen / vnd allda fürbringen / was einem jeden not ist.
+  cs: |-
+    Rychtář osloví profouse {Proffossen}: má-li on nebo někdo jiný, jeden či více, co žalovat, ať přijdou před soud {Gericht} a tam přednesou, čeho je každému třeba.
+- typ: nadpis
+  uroven: 3
+  de: Der Proffoß.
+  cs: Profous
+- typ: odstavec
+  de: |-
+    HErr Schultheiß / Ich bitte erlaubet mir einen Vorsprecher auß dem Rechten / der mein Wort thut / vnnd von wegen mein die Klage anbringe / Hierauff mag der Proffoß vnd auch der Beklagte / jeder
+  cs: |-
+    „Pane rychtáři, prosím, povolte mi z přísedících soudu řečníka {Vorsprecher}, který by vedl mé slovo a mým jménem přednesl žalobu.“ Nato si smí profous a také obžalovaný, každá
+poznamky:
+- n: 1
+  text: |-
+    „verbanne vnnd verbiete die Banck“ – dvojice sloves pro slavnostní zahájení soudu, s nímž je spojena zápověď jej rušit. Wintzenberger (1588) má na tomto místě „das Recht verbannen vnd die Banck spannen“ (zahájit soud a napnout lavici).
+- n: 2
+  text: |-
+    V tisku „Gerrn“, tisková chyba za „Herrn“; na začátku prvního článku stojí „IC“ místo „ICh“.

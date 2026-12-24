@@ -1,0 +1,67 @@
+id: '122'
+list: '122'
+strana: verso
+sken: 146
+stav: prelozeno
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - - 14. Pferdt die halbe Kartauna.
+    - 40. flo.
+  - - 16. Pferdt die gantze Kartauna.
+    - 40. flo.
+  - - 18. Pferdt die scharpffe Metz.
+    - 40. flo.
+  - - 6. Pferdt die Fewerbüchse.
+    - 20. flo.
+  - - 6. Pferdt den Fewer mörsener.
+    - 20. flo.
+  - - Summa 121. Pferdt.
+    - |-
+      Das wer in einer summa / 334. gülden / leichter Müntz / so kosten die 120. stück zu fassen vnd beschlagen / 30080. Gülden.
+  cs:
+  - - 14 koní poloviční kartouna {halbe Kartauna}.
+    - 40 zl.
+  - - 16 koní celá kartouna {gantze Kartauna}.
+    - 40 zl.
+  - - 18 koní šarfmece {scharpffe Metz}.
+    - 40 zl.
+  - - 6 koní ohnivé dělo {Fewerbüchse}.
+    - 20 zl.
+  - - 6 koní ohnivý moždíř {Fewer mörsener}.
+    - 20 zl.
+  - - Součet 121 koní.[^1]
+    - |-
+      To by dělalo v jednom součtu 334 zlatých lehké mince; osazení a okování 120 děl tedy stojí 30 080 zlatých.[^2]
+- typ: odstavec
+  de: |-
+    Item / Ich soll eigentlich wissen / wie viel man Pferd ohngeferde vor das Geschütze haben muß / so kan ich auch kein gewisse Regel setzen / dan die Wege sein vngleich / vnd die Pferdt sein vngleich / Dann ein Landtfuhrman / kan auff einen starcken Wagengaul zehen Centner laden / vnd auff ebenem Lande führen / allein Berg vnnd Thal / auch in bösen Wegen nicht / Darumb muß man sich nach den Fuhrleuten vnd nach den pferden richten / wie viel Centner ein jedes ziehen kan / an Geschütze vnd puluer / oder Kugelwagen.
+  cs: |-
+    Dále: mám přesně vědět, kolik koní je zhruba třeba mít k dělostřelbě; ani tu nemohu stanovit jisté pravidlo, neboť cesty jsou rozličné a koně jsou rozliční. Zemský formal může na silného tažného koně naložit deset centů a vézt je po rovné zemi, avšak do kopce a z kopce ani po zlých cestách nikoli. Proto se člověk musí řídit podle vozků {Fuhrleuten} a podle koní, kolik centů který z nich utáhne – u děl i u prachových nebo kulových vozů {Kugelwagen}.
+- typ: odstavec
+  de: |-
+    Darumb mögen die Arkoleymeister / die Büchsenmeister / vnd auch die Wagenmeister / die pferdt nicht sparen / damit man Berg vnnd Thal flugs fortfahren kan / vmb des Feindes willen / sie mögen auch wol ordiniren / das die puluer vnd Kugelwagen stets bey der Handt seyn / vnnd die kleinsten Stück Geschütz / die man im Felde brauchen kan / ob es noht thete / sollen stetig voran gehen. In summa / ein Arkoleymeister darff sonst nichts bestellen / dann nur allein auff das Geschütze warten / vnd darauff rechnung machen / alles was darzu gehöret / vnd von nöhten thut / das an nichts kein mangel gespürt werde.
+  cs: |-
+    Proto ať zbrojmistři {Arkoleymeister}, puškaři {Büchsenmeister} i vozmistři {Wagenmeister} na koních nešetří, aby se dalo kvůli nepříteli rychle jet do kopce i z kopce. Mají také zařídit, aby prachové a kulové vozy byly stále po ruce, a nejmenší děla, jichž lze v poli užít, kdyby bylo třeba, mají jet stále vpředu. Zkrátka: zbrojmistr nemá na starosti nic jiného, než jen hledět na děla a počítat všechno, co k nim patří a čeho je třeba, aby v ničem nebyl pociťován nedostatek.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Ein newe Practick des Sprengens / wie daß jetziger zeit in Morässen vnd Wässerigen Landen gebraucht werden.
+  cs: |-
+    Nový způsob trhání {Sprengens}, jak se ho nyní užívá v bažinách a vodnatých krajích
+- typ: odstavec
+  de: |-
+    ES ist in diesem vnd andern von Kriegshändeln getruckten Bücheren gnugsamb angezeigt vnd beschrieben / wie vnd welcher gestalt die Vestungen / Wähl vnd Stätt / mit vndergraben / vnd durchs Fewer zersprengt werden. Nun aber zur zeit entstehen newe vnnd wunderbarliche practicken der Instrumenten / das man nicht allein auff festem vnd hartem grundt / sondern auch in Moräßigen vnd Wasserlanden / die Wähl vnd Mawren zersprengen vnd einreissen thut / wie dan solches bey den Niderländischen / gegen den König von Hispanien auffgelenten Stenden / newlich erpractisiert / vnd für der Statt Gröningen gebraucht worden: Dergestalt / das sie nicht vber Knie tieff (doch darnach der grundt feucht vnd
+  cs: |-
+    V této i v jiných knihách tištěných o válečných věcech je dostatečně ukázáno a popsáno, jak a jakým způsobem se pevnosti {Vestungen}, valy a města podkopávají {vndergraben} a ohněm trhají. Nyní však vznikají nové a podivuhodné způsoby a nástroje, jimiž se valy a zdi trhají a bortí nejen na pevné a tvrdé půdě, nýbrž i v bažinatých a vodnatých krajích. Tak to nedávno vyzkoušeli nizozemští stavové, kteří povstali proti španělskému králi, a užili toho před městem Groningenem[^3]: totiž tak, že nekopou hlouběji než po kolena (podle toho, jak je půda vlhká a
+poznamky:
+- n: 1
+  text: |-
+    Součet koní nesouhlasí: položky obou sloupců (2+3+4+6+8+10+12+14+16+18+6+6) dávají 105 koní, ne 121. Chyba je v předloze.
+- n: 2
+  text: |-
+    Součet sazeb 334 zlatých souhlasí (10+12+12+20+6×40+20+20). Desetinásobek za 120 děl by však byl 3 340 zlatých, nikoli 30 080; i tento údaj je v předloze porušený.
+- n: 3
+  text: |-
+    Dobytí Groningen roku 1594 vojskem Mořice Oranžského, při němž se minami pracovalo v podmáčené půdě.

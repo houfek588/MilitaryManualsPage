@@ -1,0 +1,53 @@
+id: '042'
+list: '42'
+strana: verso
+sken: 66
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vnd botschafft thun / auch keine Brieffe vberschicken / noch empfahen / ohne befelch vnd erlaubnuß des Obersten / bey Leibsstraff.
+  cs: |-
+    a vyměňovat si poselství, ani posílat nebo přijímat dopisy bez rozkazu a svolení plukovníka {Obersten}, pod trestem na těle.
+- typ: odstavec
+  de: |-
+    18. Item / ob einer oder mehr auß euch einige Verrähterey oder andere böse stück so von einem oder mehr den Kriegßherren oder gemeinen haufen zu nachtheil getrieben / vnd berichtet oder jnnen worden / der oder dieselben sollen die mißhandlung zur stundt bey der Obrigkeit vnd Proffosen bey jren Eydt vnd Pflichten schuldig sein anzuzeigen / vnd die solches nit theten / sollen als der Thäter selbst / gestrafft werden.
+  cs: |-
+    18. Dále kdyby se jeden nebo více z vás doslechli nebo dozvěděli o nějaké zradě nebo jiných zlých kouscích, které by někdo, jeden nebo více, tropil ke škodě válečného pána {Kriegßherren} nebo celého houfu, jsou při své přísaze a povinnosti povinni ten zločin ihned oznámit vrchnosti {Obrigkeit} a profousovi {Proffosen}. Kdo by tak neučinili, mají být potrestáni jako sám pachatel.
+- typ: odstavec
+  de: |-
+    19. Item / es sol auch keiner gegen dem andern kein mördtliche Wehr / als Büchsen oder sonst lange Wehr zubalgen brauchen / aber die Seitenwehr sol einem jeden frey stehen.
+  cs: |-
+    19. Dále nikdo nemá při rvačce použít proti druhému žádnou vražednou zbraň, jako jsou pušky nebo jiné dlouhé zbraně; postranní zbraň {Seitenwehr} však má být každému volná.
+- typ: odstavec
+  de: |-
+    20. Item / ob einer oder mehr einen alten neidt oder haß zu dem anderen hette / so sol er denselbigen zu diesem löblichen Zug in allweg meiden / vnd nit rechen / weder mit worten noch mit wercken / es sey dann mit Recht / Wo aber einer oder mehr dasselbe vbertretten / vnd nicht halten würden / der oder dieselben sollen an Leib vnd Leben gestrafft werden.
+  cs: |-
+    20. Dále kdyby jeden nebo více z vás chovali k druhému starou zášť nebo nenávist, mají ji na tomto chvályhodném tažení {Zug} úplně nechat stranou a nemstít se slovy ani skutky, leda soudem {Recht}. Kdyby to však jeden nebo více z vás přestoupili a nedodrželi, mají být ten nebo ti potrestáni na těle i na životě.
+- typ: odstavec
+  de: |-
+    21. Item / es sol sich niemandts rotten / wo aber einer oder mehr einander schlügen / vnd sich vnfriede zutrüge / so sollen die nechsten darbey / trewlich vnd auffrichtig friede nemen / zum ersten / andern vnd drittenmal / Welcher dann nicht friede haben wolt / vnd wer jhnen darüber zu todt schlüge / der sol jhnen damit gebüst haben. Welcher aber einen vber den gelieben Frieden ligent oder wehrloß schlegt / der sol an leib vnd leben sonder alle gnad gestrafft werden.
+  cs: |-
+    21. Dále se nikdo nemá srocovat. Kdyby se však někteří mezi sebou bili a vznikl nepokoj, mají ti, kdo jsou nejblíž, věrně a upřímně zjednávat mír, poprvé, podruhé i potřetí. Kdo by pak mír nechtěl a byl by přitom zabit, u toho má platit, že ho zabitím stihl jeho trest[^1]. Kdo však přes slíbený[^2] mír udeří někoho ležícího nebo bezbranného, má být bez jakékoli milosti potrestán na těle i na životě.
+- typ: odstavec
+  de: |-
+    22. Item / wo einer zu dienen Gelt empfangen / vnd darüber zu dienen noch schüldig were / oder sonsten ohne erlaubnuß oder Paßport des Obersten von dem Fendlin auß dem Feldt hinweg zögen / vnd wann derselben einer oder mehr betretten würden / denen sol man nemen was sie haben / vnd sollen darzu an Leib vnd Leben gestrafft werden / oder da er nit betretten möcht werden / so sol er seiner Ehren beraubt sein / vnd zu einem Schelmen gemacht werden / er sol auch keine freye sicherheit nirgendt haben.
+  cs: |-
+    22. Dále kdyby někdo přijal peníze za službu a byl za ně ještě povinen sloužit, nebo kdyby jinak bez svolení či průvodního listu {Paßport} plukovníka odtáhl od praporce {Fendlin} z pole, a byl by z takových jeden nebo více dopaden, má se jim vzít, co mají, a k tomu mají být potrestáni na těle i na životě. Kdyby však dopaden být nemohl, má být zbaven cti a prohlášen za padoucha a nemá mít nikde volné bezpečí.
+- typ: odstavec
+  de: |-
+    23 Item / es sol kein Knecht in Zügen auß der Ordnung gehen / ohne mügliche vrsach / wo aber einer oder mehr in solchem vngehorsam weren / sollen die Hauptleut / Feldtwebel vnd Befelchleut / oder gemeine Kriegßknechte / dieselben so nicht in der Ordnung bleiben wolle / mit gewalt darein treiben / Welcher sich darüber zur Wehr stellet / vnd vngehorsam erschiene / vnd darüber entleibt würde / daran sol niemandt nichts verwirckt haben. Wo auch einer auff Zügen vnd Wachten / etwan anderer vnbillicher vrsachen willen vnd darumb etwa das er nicht thete / so einem Kriegßman zustünde / von einem Befelchman gestraffet / vnd er sich gegen jhm rottiren vnnd zur Wehr stellen wolte / der sol darumb nach erkentnuß des Obersten / an Leib vnd Leben gestrafft werden.
+  cs: |-
+    23. Dále žádný knecht {Knecht} nemá na tažení vystupovat ze šiku {Ordnung} bez závažné příčiny[^3]. Kdyby však jeden nebo více z nich byli takto neposlušní, mají hejtmani {Hauptleut}, šikovatelé {Feldtwebel} a velitelé {Befelchleut} nebo prostí knechti ty, kdo nechtějí zůstat v šiku, zahnat zpět násilím. Postaví-li se přitom někdo na odpor, neuposlechne a je usmrcen, nikdo se tím na něm ničím neprovinil. A kdyby někoho na tažení nebo na stráži {Wachten} velitel ztrestal pro nějakou jinou nepatřičnost, třeba proto, že nečinil, co válečníkovi {Kriegßman} přísluší, a on by se proti němu chtěl srocovat a stavět na odpor, má za to být podle rozhodnutí plukovníka potrestán na těle i na životě.
+poznamky:
+- n: 1
+  text: |-
+    Doslova „ten ho tím má mít potrestaného“: zabití toho, kdo ani na třetí vyzvání nepřistoupil na mír, se pokládalo za jeho potrestání, nikoli za trestný čin toho, kdo ho zabil.
+- n: 2
+  text: |-
+    V tisku „gelieben Frieden“, tisková chyba za „gelobten“ (slíbený); tak znějí obdobné články u Fronsbergera (1564) a Solmse (1559).
+- n: 3
+  text: |-
+    V tisku „ohne mügliche vrsach“ (bez možné příčiny); obdobný článek Wintzenbergerova řádu z roku 1588 má „merckliche vrsache“, tedy závažnou příčinu.

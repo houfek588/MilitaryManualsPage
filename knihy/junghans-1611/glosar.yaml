@@ -1,0 +1,582 @@
+# Knižní specifika a přepisy glosáře pro junghans-1611 (3. vrstva – viz GLOSAR.md).
+# Nejdřív doplněné tvary sdílených hesel (pravopis kolínského tisku 1611), pak knižní hesla.
+
+hesla:
+- id: prehlidka
+  tvary: [Munsterung, Musterung, Munster, Musterplatz, Munsterplatz]
+- id: prehlidkovy-pisar
+  tvary: [Munsterschreiber, Munsterschreibern, Munsterschreibers, Musterschreiber]
+- id: prehlidkovy-rejstrik
+  tvary: [Munsterregister, Munsterregisters, Munsterregeister]
+- id: prehlidkovy-komisar
+  tvary: [Munsterherr, Munsterherrn, Munsterherren, Munster Comissarius, Muster Commissarium]
+- id: delostrelectvo
+  tvary: [Arkoley, Arckoley]
+- id: porucik
+  tvary: [Leytenampt, Leytenampts, Leutenant]
+- id: profous
+  tvary: [Proffoß, Proffossen, Proffosen, Proffosens]
+- id: proviantmistr
+  tvary: [Proffandtmeister, Proffiandtmeister, Profiandmeister]
+- id: kvartyrmistr
+  tvary: [Quartirmeister]
+- id: dvojzoldner
+  tvary: [Duppelsöldner, Duppelsöldnern]
+- id: markytan
+  tvary: [Marcketenner, Marcketennern, Marckatenner]
+- id: rychtar
+  tvary: [Schultheissen, Schultheiß, Schultheischen]
+- id: hrdelni-pravo
+  tvary: [Mallafitzrecht, Mallafitz, Malefitzrecht, Malafitz]
+- id: musketyr
+  tvary: [Muschketierer, Muschketirer, Mußquetierer, Mußqueterer, Mußquetirer, Mußquetiren, Mußqueten Schützen]
+- id: pikenyr
+  tvary: [Pickenirs, picquenirer, Pickenirer]
+- id: kopinik
+  tvary: [Sperreuter, Sperreutter, Sperreutern, Lancier, Landtzier, Landtziers, Lantziers, Speerreuter, Lantzirer]
+- id: pravo-dlouhych-kopi
+  tvary: [Spießrecht, Spiesrecht]
+- id: klepr
+  tvary: [Klöpper, Kläpper, Stallklöpper]
+- id: stanne-pravo
+  cs: stanné právo
+  kategorie: pravo
+  tvary: [Standtrecht, Standrecht, Standtrechten, Standrechten]
+  hledat: ['\bstann\w+ práv\w*', '\bstann\w+ soud\w*']
+  pozn: Zkrácené polní řízení, při němž soud stojí; rozsudek se vykoná ihned.
+- id: mezera-v-rejstriku
+  cs: mezera
+  kategorie: zold
+  tvary: [Lücken, Lücke, Lücken register, Lückenregister, Lückenregeister]
+  hledat: ['\bmezer\w*']
+  pozn: Uvolněné místo v přehlídkovém rejstříku po zběhlém, propuštěném nebo mrtvém válečníkovi; kdo je „dán do mezery“, nastupuje na jeho jméno a žold.
+- id: postovni-klepr
+  cs: poštovní klepr
+  kategorie: jednotky
+  tvary: [Postklöpper, Postkläpper, Postklopper]
+  hledat: ['\bpoštovní\w* klepr\w*']
+  pozn: Lehký kůň na posílání zpráv; u jízdy se počítal jeden na dvanáct jízdních koní a bral celý žold.
+- id: patas
+  cs: pataš
+  kategorie: zbrane
+  tvary: [Patache, Patachen, Pataches, Patacha]
+  hledat: ['\bpataš\w*']
+  pozn: Malé rychlé plavidlo, které velkým lodím sloužilo k průzkumu a předávání zpráv.
+- id: galeona
+  cs: galeona
+  kategorie: zbrane
+  tvary: [Gallion, Gallionen, Gallions]
+  hledat: ['\bgaleon\w*']
+  pozn: Velká válečná plachetnice španělského a portugalského loďstva 16. století.
+- id: galeasa
+  cs: galeasa
+  kategorie: zbrane
+  tvary: [Galliasse, Galliassen, Galliaß, Galliaces, Galliacis]
+  hledat: ['\bgaleas\w*']
+  pozn: Velká loď poháněná vesly i plachtami, silněji vyzbrojená než galéra.
+- id: praporec
+  tvary: [Fendtlein, Fendtleins, Fendtlin, Fendelein, Fehnlin]
+- id: prapornik
+  tvary: [Fendtrich, Fendrig, Fendreich, Reuter fendrich]
+- id: hurenweibel
+  tvary: [Hurenwebel, Hurenwebels]
+- id: obecni-sikovatel
+  tvary: [Gemeinwebel, Gemein webel, Gemeinwebels, gemeinen Webel, gemeine Webel]
+- id: podprapornik
+  tvary: [Vnderfendrich, vnterfendrich]
+- id: proviantni-trziste
+  tvary: [Proffiandt platz, Proffiantplatz, Proviandplatz]
+- id: valecny-pan
+  tvary: [Feldtherr, Feldtherrn, Feldhern]
+- id: zahajeni-soudu
+  tvary: [Verbannung des Rechten, verbannung des Rechten, Verbannung, verbanne]
+- id: soudni-ohrada
+  tvary: [Gerichtsbanck, Gerichtsbencke]
+- id: hejtman
+  tvary: [Hauptleuht, Kriegshauptman]
+- id: rada
+  tvary: [Gliedt, gliedt, gliederen]
+- id: trubac
+  tvary: [Trommetter, Feldtrommetter]
+- id: strazni-listek
+  tvary: [Wachtzettel]
+- id: halapartna
+  tvary: [Hellebart, Helleparten]
+- id: zemsky-lid
+  tvary: [Landtvolck]
+- id: cviceni
+  tvary: [Trillen, Trillin, Exercitien, Exercitia, Exercitio, exerciren]
+- id: gartovani
+  tvary: [Gartbruder, Gartbrüder, gartten, garttet]
+- id: lehengeld
+  tvary: [Lehnung, Lehnunge, Geltlehnung]
+- id: kat
+  tvary: [Freyenman]
+- id: svobodnik
+  tvary: [Gefreyeten]
+- id: pechota
+  tvary: [Fueßvolck, fueßvolck, Fueßvolcks]
+- id: musketa
+  tvary: [Mußquet, Moscetten]
+- id: kopi
+  tvary: [Speer, Spers, lantze]
+- id: odmerka-naloze
+  tvary: [ladtmaaß, lademaaß]
+- id: nabijak
+  tvary: [ladtstecken]
+- id: obvodova-hradba
+  tvary: [Ringmawer, Ringmawren]
+- id: zebrik
+  tvary: [Sturmleyter, Sturmleyteren]
+- id: pytel-s-vlnou
+  tvary: [Wollsecke]
+- id: kohout
+  tvary: [haan]
+- id: aprose
+  tvary: [aprochen]
+- id: karabinik
+  tvary: [Carabiner]
+- id: pistole
+  tvary: [Feustling, Feustlinge, Feustlingen]
+- id: pistolnik
+  tvary: [Pistoliers]
+- id: zastup
+  tvary: [Rey, Reyhen, Rayen]
+- id: jizdni-pacholek
+  tvary: [Reysigen Knecht, Reysiger Knecht, Seysiger Knecht]
+- id: jednokony-jezdec
+  tvary: [Einspenniger, Einspennigern, Einspendigern]
+- id: svedectvi
+  cs: svědectví
+  kategorie: pravo
+  tvary: [Kundtschafft, Kundschafft]
+  hledat: ['\bsvědectv\w*']
+  pozn: "Výpověď svědků před soudem."
+- id: zved
+  tvary: [Kundschaffer]
+- id: ubytovaci-listek
+  cs: ubytovací lístek
+  kategorie: sluzba
+  tvary: [Ballet, Balleten, palleten, Palleten]
+  hledat: ['\bubytovací\w* líst\w*']
+  pozn: Poukaz furýra, podle něhož dostane velitel či válečník obydlí; velitelé jich dostávají i několik (dvojitý, trojitý lístek).
+- id: rotni-rejstrik
+  tvary: [Rott Register, Rottregister]
+- id: zakopnik
+  tvary: [schantzengräber]
+- id: spoust
+  tvary: [drücker, drucker]
+- id: prachovnicka
+  tvary: [zündflaschen, züntflaschen]
+- id: kruh-prihlizejicich
+  cs: kruh přihlížejících
+  kategorie: pravo
+  tvary: [Vmbstandt, vmbstandt, Vmbstand, vmbstand, Vmbständern, Vmbsteher]
+  hledat: ['\bpřihlížejíc\w*']
+  pozn: Mužstvo stojící kolem polního soudu; přihlíželo rozsudku a řečník z něho vybíral pomocníky.
+- id: soudni-den
+  cs: soudní den
+  kategorie: pravo
+  tvary: [Rechtstag, Rechtstage, Rechstag]
+  hledat: ['\bsoudní\w* d(en|ne|ni|nů|ny)\b']
+  pozn: Vyhlášený den, kdy zasedá polní soud.
+- id: soudni-list
+  cs: soudní list
+  kategorie: pravo
+  tvary: [Gerichtsschein, Gerichts schein]
+  hledat: ['\bsoudní\w* list\w*']
+  pozn: Písemné osvědčení vydané soudem o svědectví nebo rozsudku.
+- id: pomocnik-strany
+  cs: pomocník strany
+  kategorie: pravo
+  tvary: [Beystandt, Beystände, Beyständt]
+  hledat: ['\bpomocní[kc]\w*']
+  pozn: Člen soudu přibraný řečníkem do porady některé strany.
+- id: komorni-pravo
+  cs: komorní právo
+  kategorie: pravo
+  tvary: [Kammerrecht]
+  hledat: ['\bkomorní\w* práv\w*']
+  pozn: Zjednodušené řízení o drobných věcech v ubytování hejtmana, bez řečníků.
+- id: urfeda
+  cs: urfeda
+  kategorie: pravo
+  tvary: [Vrfrieden, Vrfriede, Vrfriedes]
+  hledat: ['\burfed\w*']
+  pozn: Přísaha propuštěného zajatce nebo vězně, že se nebude mstít.
+- id: klaudit
+  cs: klaudit
+  kategorie: pravo
+  tvary: [Klauditgen, Claudit]
+  hledat: ['\bklaudit\w*']
+  pozn: Přezdívka profousova pacholka, který zavírá vězně do želez (z latinského claudere, zavírat).
+- id: prehlidkova-rolle
+  cs: přehlídková rolle
+  kategorie: zold
+  tvary: [Munster Rolla, Munsterrolla, Munsterolla, Munsterrolle, Munster Rolle, Musterrolla]
+  hledat: ['\bpřehlídkov\w* roll\w*']
+  pozn: Souhrnný soupis praporce nebo korouhve podle listů s počty mužů a žoldů, podle něhož se vyplácelo.
+- id: vyplatni-rejstrik
+  cs: výplatní rejstřík
+  kategorie: zold
+  tvary: [Zalregister, Zal Register]
+  hledat: ['\bvýplatní\w* rejstřík\w*']
+  pozn: Kniha, kde má každý muž list s vyplacenými zálohami a srážkami.
+- id: prehlidkovy-mesic
+  cs: přehlídkový měsíc
+  kategorie: zold
+  tvary: [Mustermonat, Munstermonat]
+  hledat: ['\bpřehlídkov\w* měsíc\w*']
+  pozn: První měsíční žold po přehlídce.
+- id: priplatek-velitele
+  cs: příplatek
+  kategorie: zold
+  tvary: [Vortelgelt, Vortelgeld, Vortel gelt]
+  hledat: ['\bpříplat\w*']
+  pozn: Pevný přídavek, který velitelé jízdy dostávali navíc k žoldu za koně.
+- id: palba-za-pochodu
+  cs: palba za pochodu
+  kategorie: sluzba
+  tvary: [Chargieren, Chargiret]
+  hledat: ['\bpal\w+ za pochodu']
+  pozn: Podle autora střelba při postupu k nepříteli nebo při ústupu od něho.
+- id: palba-na-miste
+  cs: palba na místě
+  kategorie: sluzba
+  tvary: [Saluiren, Saluiret]
+  hledat: ['\bpal\w+ na místě']
+  pozn: Podle autora střelba celých zástupů nebo řad, při níž šik stojí.
+- id: urka
+  cs: urka
+  kategorie: zbrane
+  tvary: [Vrcas, Vrca, Hurca, Horques]
+  hledat: ['\burk\w*']
+  pozn: Prostorná nákladní loď severského typu, ve španělském loďstvu zásobovací.
+- id: zabra
+  cs: zabra
+  kategorie: zbrane
+  tvary: [Zabre, Zabres]
+  hledat: ['\bzab(r|er)\w{0,3}\b']
+  pozn: Malé dvoustěžňové plavidlo z Biskajského zálivu.
+- id: pinasa
+  cs: pinasa
+  kategorie: zbrane
+  tvary: [Pinaza, Pinza, Pinzad]
+  hledat: ['\bpinas\w*']
+  pozn: Malé plavidlo na vesla a plachty, doprovod velkých lodí.
+- id: karavela
+  cs: karavela
+  kategorie: zbrane
+  tvary: [Carauelen, Carauele]
+  hledat: ['\bkaravel\w*']
+  pozn: Lehká plachetnice portugalského původu.
+- id: bily-fenik
+  cs: bílý fenik
+  kategorie: miry
+  tvary: [Weißpfennig, Weißpfennigen]
+  hledat: ['\bbíl\w+ feni[kc]\w*']
+  pozn: Porýnská stříbrná mince (albus).
+- id: pansky-zlaty
+  cs: panský zlatý
+  kategorie: miry
+  tvary: [Herrngülden, Herrnfl., Herrn Gülden]
+  hledat: ['\bpansk\w+ zlat\w*']
+  pozn: Zlatý v hodnotě, v jaké jej počítal válečný pán; podle této knihy 30 stüverů neboli 15 bacenů.
+- id: schreckenberger
+  cs: schreckenberger
+  kategorie: miry
+  tvary: [Schreckenberger, Schreckenbergers]
+  hledat: ['\bschreckenberger\w*']
+  pozn: Saská stříbrná mince, v této knize rovná dvěma bacenům.
+- id: om
+  cs: om
+  kategorie: miry
+  tvary: [Ohm, Omen, Ohmen]
+  hledat: ['\bom(y|ů|u|ech|em)?\b']
+  pozn: Dutá míra na pivo a víno; podle této knihy 88 mázů.
+- id: serpentina
+  tvary: [Scharffetinlein]
+- id: hadovnice
+  tvary: [Feldtschlange]
+- id: falkona
+  tvary: [Falckauna]
+- id: zpevacka
+  tvary: [Sengerin]
+- id: tezka-kulverina
+  tvary: [Nohtschlange]
+- id: polovicni-kartouna
+  tvary: [halbe Kartauna]
+- id: kartouna
+  tvary: [gantze Kartauna, Kartauna]
+- id: ohnivy-mozdir
+  tvary: [Fewermörsener, Fewer mörsener]
+- id: prach
+  tvary: [Schlangepuluer]
+- id: borice-hradeb
+  tvary: [Mawrenbrecher]
+- id: komorove-delo
+  tvary: [Kammerstück]
+- id: nabijeci-lopatka
+  tvary: [Ladeschauffeln]
+- id: kladkostroj
+  tvary: [Hebezeugk]
+- id: lisa
+  tvary: [Hörden]
+- id: prachova-stopa
+  tvary: [Lauff fewer, Laufffewer]
+- id: trhaci-soudek
+  tvary: [Sprengthonne, Sprengfässer]
+- id: smolny-venec
+  tvary: [Bechkräntze, Bechkräntzen]
+- id: salmiak
+  tvary: [Salmiack, Sallimack]
+- id: raketa
+  tvary: [Racketigen]
+- id: prak
+  tvary: [Schleyder, Schleydern]
+- id: ztraceny-houf
+  tvary: [verlorne Hauffen]
+- id: korouhev
+  tvary: [Fahn]
+- id: jizdni-strelec
+  tvary: [Schützen zu Pferdt]
+- id: zbrojmistr
+  tvary: [Arkoleymeister]
+- id: usti
+  tvary: [Mundtloch, Mundtlöcher]
+- id: dobry-druh
+  tvary: [gute Gesellen]
+- id: buric
+  tvary: [Meytmacher]
+- id: podplukovnik
+  tvary: [Oberster Leytenampt, obersten Leytenampt, oberster Leytenampt]
+- id: valecny-rada
+  tvary: [Kriegesräthen, KriegesRaht]
+- id: lodni-rad
+  tvary: [SchiffOrdinantz, schif Ordinantz]
+- id: galera
+  tvary: [gallere, Gallern]
+- id: pochoden
+  tvary: [Tartschen von Wachs]
+- id: velitele
+  tvary: [Befelchleut, Befelchman]
+- id: zbrojnice
+  tvary: [Zeugheusern]
+- id: tlusty-penize
+  tvary: [dicken Pfennig]
+- id: hrdelni-vec
+  tvary: [Mallafica]
+- id: vysada
+  tvary: [Keyserliche Freyung]
+- id: tesak
+  tvary: [Cortelassen]
+- id: lot
+  tvary: [loht]
+- id: hlavni-zbran
+  tvary: [überwehren]
+- id: zdvojovani
+  tvary: [doppelen, doppeln, doppelung, duppelung, doppelt]
+- id: pokladnik
+  tvary: [Pfennigstmeister]
+- id: rucnice
+  tvary: [Rhor, gemeine rohre, gemeinen Rohren, rohren]
+- id: pika
+  tvary: [langen Spiesse]
+- id: ohnive-delo
+  cs: ohnivé dělo
+  kategorie: delostrelectvo
+  tvary: [Fewerbüchse, Fewerbüchß]
+  hledat: ['\bohniv\w* děl\w*']
+  pozn: "U Junghanse delší ohnivý kus, ze kterého se střílí (s. 120); kratší, vrhací je ohnivý moždíř (Fewermörsener)."
+- id: vapenny-soudek
+  cs: vápenný soudek
+  kategorie: delostrelectvo
+  tvary: [Kalchtonne]
+  hledat: ['\bvápenn\w* soud\w*']
+  pozn: "Soudek s nehašeným vápnem, vrhaný na útočníky."
+- id: zvonovina
+  cs: zvonovina
+  kategorie: delostrelectvo
+  tvary: [Glockenspeiß]
+  hledat: ['\bzvonovin\w*']
+  pozn: "Slitina na zvony (převážně měď s cínem), základ děloviny."
+- id: prachovy-pytel
+  cs: prachový pytel
+  kategorie: delostrelectvo
+  tvary: [Puluersack]
+  hledat: ['\bprachov\w* pyt\w*']
+  pozn: "Zadní část hlavně, v níž leží nálož."
+- id: pryskyrice
+  cs: pryskyřice
+  kategorie: delostrelectvo
+  tvary: [Hartz]
+  hledat: ['\bprysky[řr]ic\w*']
+  pozn: "Přísada zápalných směsí, odlišná od smůly (Bech) a kalafuny."
+- id: spiezglas
+  cs: spiežglas
+  kategorie: delostrelectvo
+  tvary: [Spießglaß]
+  hledat: ['\bspiežglas\w*']
+  pozn: "Antimonit, přírodní sirník antimonitý; přísada ohňostrojů."
+- id: retezova-koule
+  cs: řetězová koule
+  kategorie: delostrelectvo
+  tvary: [Kettenkugeln]
+  hledat: ['\břetězov\w* koul\w*']
+  pozn: "Dvě koule nebo půlkoule spojené řetězem."
+- id: ocelovy-srot
+  cs: ocelový šrot
+  kategorie: delostrelectvo
+  tvary: [Stahlschrotten]
+  hledat: ['\bocelov\w* šrot\w*']
+  pozn: "Kusy oceli střílené z děla místo koule."
+- id: nabijeci-naradi
+  cs: nabíjecí nářadí
+  kategorie: delostrelectvo
+  tvary: [Ladezeugk]
+  hledat: ['\bnabíjecí\w* nářadí\w*']
+  pozn: "Souhrn náčiní k nabíjení děla."
+- id: pritlacna-vidlice
+  cs: přítlačná vidlice
+  kategorie: delostrelectvo
+  tvary: [Stoßgabeln]
+  hledat: ['\bpřítlačn\w* vidlic\w*']
+  pozn: "Vidlice k dorážení náboje; výklad je pravděpodobný."
+- id: kulovy-vuz
+  cs: kulový vůz
+  kategorie: delostrelectvo
+  tvary: [Kugelwagen]
+  hledat: ['\bkulov\w* v[oů]z\w*']
+  pozn: "Vůz s koulemi pro dělostřelectvo."
+- id: trhaci-dilo
+  cs: trhací dílo
+  kategorie: delostrelectvo
+  tvary: [Sprengwerck]
+  hledat: ['\btrhací\w* díl\w*']
+  pozn: "Souhrnný název pro nálože a miny k trhání."
+- id: ohnive-jablko
+  cs: ohnivé jablko
+  kategorie: delostrelectvo
+  tvary: [Feweröpffel]
+  hledat: ['\bohniv\w* jabl\w*']
+  pozn: "Malá zápalná koule."
+- id: kryt-kocky
+  cs: kryt kočky
+  kategorie: opevneni
+  tvary: [Katzenschirm]
+  hledat: ['\bkryt\w* kočky']
+  pozn: "Kryt vysokého dělového postavení, kočky."
+- id: uhel-basty
+  cs: úhel bašty
+  kategorie: opevneni
+  tvary: [Pasteywinckel]
+  hledat: ['\búh(el|l)\w* bašt\w*']
+  pozn: "Výklad je ze souvislosti (s. 12)."
+- id: plukovni-sluha
+  cs: plukovní sluha
+  kategorie: pravo
+  tvary: [Regiments diener]
+  hledat: ['\bplukovní\w* slu[hž]\w*']
+  pozn: "Sluha u plukovní správy, profousův pomocník."
+- id: pacholek-zalarnika
+  cs: pacholek žalářníka
+  kategorie: pravo
+  tvary: [Stockknecht]
+  hledat: ['\bpachol\w* žalářníka']
+  pozn: "Pomocník žalářníka (Stockmeister)."
+- id: cestna-rota
+  cs: čestná rota
+  kategorie: jednotky
+  tvary: [Edelrotte, Edel Rotten]
+  hledat: ['\bčestn\w* rot\w*']
+  pozn: "Rota urozených a zasloužilých válečníků."
+- id: komisni-reznik
+  cs: komisní řezník
+  kategorie: zold
+  tvary: [Commißmetzler, Commißmetzlern, Commißmetzlers]
+  hledat: ['\bkomisní\w* řezn\w*']
+  pozn: "Řezník, který vojsku dodává maso ze zásob placených vrchností."
+- id: last-lodni
+  cs: last
+  kategorie: miry
+  tvary: [last, Last, Lasten, lasten]
+  hledat: ['\blast(y|ů|ech|ům|u)?\b']
+  pozn: "Míra velikosti lodi; v soupisu Armady patrně zastupuje španělskou toneladu."
+- id: biskot
+  cs: biskot
+  kategorie: zold
+  tvary: [biscot, Biscot]
+  hledat: ['\bbiskot\w*']
+  pozn: "Dvakrát pečený trvanlivý lodní chléb."
+- id: arroba
+  cs: arroba
+  kategorie: miry
+  tvary: [Anobas]
+  hledat: ['\barrob\w*']
+  pozn: "Španělská míra, u tekutin zhruba 12 až 16 litrů; tisk má chybně „Anobas“."
+- id: furyrmistr
+  cs: furýrmistr
+  kategorie: velitele
+  tvary: [Furirmeister, Furirmeistern]
+  hledat: ['\bfurýrmistr\w*']
+  pozn: "Představený furýrů."
+- id: krizova-chodba
+  cs: křížová chodba
+  kategorie: opevneni
+  tvary: [Creutzgang, Creutzgänge]
+  hledat: ['\bkřížov\w* chod\w*']
+- id: ridke-pivo
+  cs: řídké pivo
+  kategorie: zold
+  tvary: [scherbier]
+  hledat: ['\břídk\w* piv\w*']
+  pozn: "Slabé pivo; význam slova „scherbier“ je pravděpodobný."
+- id: pohar
+  cs: pohár
+  kategorie: miry
+  tvary: [becher, Becher, bechern]
+  hledat: ['\bpohár\w*']
+  pozn: "Malá dutá míra, zde na sůl."
+- id: prevraceni
+  cs: převracení
+  kategorie: sluzba
+  tvary: [verkehren, kehret die glidt, kehret die reyen]
+  hledat: ['\bpřevrac\w*']
+  pozn: "Protipochod – řady nebo zástupy si vymění místo, první za poslední."
+- id: kulaty-stit
+  cs: kulatý štít
+  kategorie: zbrane
+  tvary: [rondartschen]
+  hledat: ['\bkulat\w* štít\w*']
+  pozn: "Rondaš, kruhový štít."
+- id: prachovnice
+  cs: prachovnice
+  kategorie: zbrane
+  tvary: [Puluerflaschen, Puluerflasche]
+  hledat: ['\bprachovnic\w*']
+  pozn: "Nádobka na střelný prach."
+- id: vyplatni-list
+  cs: výplatní list
+  kategorie: zold
+  tvary: [Zalblat]
+  hledat: ['\bvýplatní\w* list(y|u|ů)?\b']
+  pozn: "List, podle něhož se při výplatě počítají žoldy a srážky."
+- id: dvorane
+  cs: dvořané
+  kategorie: jednotky
+  tvary: [Hoffleute, Hofleute, Hoffleut]
+  hledat: ['\bdvořan\w*']
+  pozn: "Jízdní válečníci najatí s vlastními koňmi, ne lidé od dvora."
+- id: zoldovy-rejstrik
+  cs: žoldový rejstřík
+  kategorie: zold
+  tvary: [Soldregister, Soldtregister]
+  hledat: ['\bžoldov\w* rejst\w*']
+- id: bambitka
+  cs: bambitka
+  kategorie: zbrane
+  tvary: [Buffröhren]
+  hledat: ['\bbambit\w*']
+  pozn: "Krátká ruční palná zbraň."
+- id: pazba
+  tvary: [schafft]

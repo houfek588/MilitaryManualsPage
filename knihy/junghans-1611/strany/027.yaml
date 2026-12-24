@@ -1,0 +1,171 @@
+id: '027'
+list: '27'
+strana: recto
+sken: 51
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - - Der Graff von Burchhard
+    - 150. Pf.
+  - - Der Graff von Neuß
+    - 250. Pf.
+  - - Der Printz von Vranien
+    - 150. Pf.
+  - - Der Graff von Puschy
+    - 150. Pf.
+  - - Der Hertzog von Arnstat.
+    - 150. Pf.
+  - - Der Graff von Arnburg
+    - 150. Pf.
+  - - Der Herr von Nerlian.
+    - 150. Pf.
+  - - Der Herr von Murbenck.
+    - 150. Pf.
+  - - Der Graff von Manßfeld.
+    - 150. Pf.
+  - - Der Herr von Berlemond
+    - 150. Pf.
+  - - Summa
+    - 2400. Pferde.
+  cs:
+  - - Hrabě z Burchhardu[^1]
+    - 150 koní
+  - - Hrabě z Neußu
+    - 250 koní
+  - - Princ oranžský
+    - 150 koní
+  - - Hrabě z Boussu
+    - 150 koní
+  - - Vévoda z Aarschotu
+    - 150 koní
+  - - Hrabě z Arenbergu
+    - 150 koní
+  - - Pán z Nerlianu
+    - 150 koní
+  - - Pán z Morbecque
+    - 150 koní
+  - - Hrabě z Mansfeldu
+    - 150 koní
+  - - Pán z Berlaymontu
+    - 150 koní
+  - - Součet
+    - 2400 koní {Pferde}[^2]
+- typ: odstavec
+  de: |-
+    Darnach 15. Erbfanen / von der Landtsässigen Ritterschafft / vnder jeder Fahne 50. vom Adel / selb dritte / vnnd 100. Einspenniger darbey / Summa 1600. Pferde.
+  cs: |-
+    Potom 15 dědičných korouhví usedlého rytířstva {Ritterschafft}, pod každou korouhví {Fahne} 50 šlechticů, každý sám třetí, a k tomu 100 jednokoních jezdců {Einspenniger}, dohromady 1600 koní.[^3]
+- typ: odstavec
+  de: |-
+    Darnach die Kürisser / darüber Graff Wilhelm von Naisse / Printz in Germanien / Generalöberster ist gewesen / 600. Pferde.
+  cs: |-
+    Potom kyrysníci {Kürisser}, nad nimiž byl generálním plukovníkem hrabě Vilém z Naisse,[^4] kníže v Germánii, 600 koní.
+- typ: odstavec
+  de: |-
+    Leichte Pferde / so der Graff von Egemond geführt / sind 2400. gewesen.
+  cs: Lehkých koní, které vedl hrabě z Egmontu, bylo 2400.
+- typ: tabulka
+  de:
+  - - Herr Quest von Rindin /
+    - 1000. Pferde.
+  - - Kön. Mayest. sampt jhrem Hoffgesinde.
+    - 1000. Pferde.
+  - - Summa deß gantzen Reysigen Zeuges /
+    - 16000. Pferde.
+  cs:
+  - - Pan Quest z Rindinu
+    - 1000 koní
+  - - Jeho královské Veličenstvo se svou dvorskou čeledí {Hoffgesinde}
+    - 1000 koní
+  - - Součet celé jízdy {Reysigen Zeuges}
+    - 16 000 koní[^5]
+- typ: nadpis
+  uroven: 3
+  de: Deutsch Volck zu Fuß.
+  cs: Německý pěší lid
+- typ: tabulka
+  de:
+  - - Graff Philips von Eberstein.
+    - 10. Fendlein knecht.
+  - - Herr Conrad von Bemelberg.
+    - 10. Fendlein knecht.
+  - - Hans George von Grupperberg.
+    - 10. Fendlein knecht.
+  - - Clauß von Hattstatt.
+    - 10. Fendlein knecht.
+  - - Herr Niclaß von Bollweil / Freyherr.
+    - 10. Fendlein knecht.
+  - - Hanß Jacob von Grunwel.
+    - 10. Fendlein knecht.
+  - - Georg von Hall.
+    - 10. Fendlein knecht.
+  - - Helmar von Münchhausen.
+    - 10. Fendlein knecht.
+  - - Wilhelm Walradt.
+    - 10. Fendlein knecht.
+  - - Herr Neidhard auß Flandern.
+    - 10. Fendlein knecht.
+  cs:
+  - - Hrabě Filip z Ebersteinu
+    - 10 praporců {Fendlein} knechtů {knecht}
+  - - Pan Konrád z Bemelbergu
+    - 10 praporců knechtů
+  - - Hans Georg z Grupperbergu
+    - 10 praporců knechtů
+  - - Klaus z Hattstattu
+    - 10 praporců knechtů
+  - - Pan Niklas z Bollweileru, svobodný pán
+    - 10 praporců knechtů
+  - - Hans Jakob z Grunwelu
+    - 10 praporců knechtů
+  - - Georg z Hallu[^6]
+    - 10 praporců knechtů
+  - - Hilmar z Münchhausenu
+    - 10 praporců knechtů
+  - - Wilhelm Walradt
+    - 10 praporců knechtů
+  - - Pan Neidhard z Flander
+    - 10 praporců knechtů
+- typ: odstavec
+  de: |-
+    Neuroda / Ertzoberster vber die 25. Fendlein Wallonen vnd Niderlendische Knechte / auß dem Hertzogthumb Lützelnburg / jedes Fendlein 200. Mann starck / thut 5000. Mann Vnd von den alten Spaniern 12. Fendlein / jedes 300. Mann starck / thut 3600. Mann Darnach Schantzengräber 6000. Mann / Böhmen vnd Welschen.
+  cs: |-
+    Neuroda,[^7] nejvyšší plukovník nad 25 praporci Valonů a nizozemských knechtů z vévodství lucemburského, každý praporec o síle 200 mužů, činí 5000 mužů. A starých Španělů {Spaniern}[^8] 12 praporců, každý o síle 300 mužů, činí 3600 mužů. Potom 6000 zákopníků {Schantzengräber}, Čechů a Vlachů {Welschen}.
+- typ: odstavec
+  de: |-
+    Der Herr von Glattstein / vnter dem Orden des gülden Fluß / Oberster vber die Arckoley 1800. Pferde.
+  cs: |-
+    Pán z Glattsteinu,[^9] z řádu Zlatého rouna, plukovník {Oberster} nad dělostřelectvem {Arckoley}, 1800 koní.
+- typ: odstavec
+  de: Summa des gantzen Kriegsvolcks / zu Roß vnnd zu Fuß / 62400. Mann.
+  cs: |-
+    Součet všeho válečného lidu {Kriegsvolcks}, jízdního i pěšího: 62 400 mužů.[^10]
+poznamky:
+- n: 1
+  text: |-
+    Pokračuje výčet nizozemských pánů z [[026|s. 26]]. Jména jsou v tisku zkomolená; podle souvislosti jsou „Puschy“ patrně Boussu, „Arnstat“ Aarschot, „Arnburg“ Arenberg, „Murbenck“ Morbecque a „Berlemond“ Berlaymont. „Neuß“ by mohl být Roeulx (u Solmse 1559 „Röß“). „Burchhard“ a „Nerlian“ nelze určit.
+- n: 2
+  text: |-
+    Podle položek obou stran 2500. Součet 2400 (16 × 150) vychází, má-li i hrabě z Neußu 150 koní; „250“ je zřejmě tisková chyba.
+- n: 3
+  text: |-
+    Číslo neodpovídá popisu: 15 korouhví po 50 šlechticích a 100 jednokoních jezdcích by dalo i bez doprovodu 2250 koní. Do celkového součtu jízdy je však započteno 1600.
+- n: 4
+  text: V tisku „Graff Wilhelm von Naisse / Printz in Germanien“; pravděpodobně zkomolené „von Nassaw / Printz zu Vranien“, tedy Vilém Oranžský, který je v soupisu už dvakrát (s. 26 a zde výše).
+- n: 5
+  text: |-
+    Součet souhlasí: 7000 + 2400 + 1600 + 600 + 2400 + 1000 + 1000 = 16 000.
+- n: 6
+  text: Pravděpodobně Georg z Holle, dolnosaský plukovník ve španělských službách.
+- n: 7
+  text: Jméno nejspíš zkomolené; osobu nelze určit.
+- n: 8
+  text: „Staří Španělé“ – vysloužilá španělská pěchota (tercios viejos).
+- n: 9
+  text: |-
+    Pravděpodobně Filip ze Stavele, pán z Glajonu, velitel dělostřelectva a rytíř Zlatého rouna. „Fluß“ stojí místo „Vließ“.
+- n: 10
+  text: |-
+    Součet vychází, počítá-li se praporec německých knechtů po 300 mužích: 100 praporců = 30 000, dále 5000 + 3600 + 6000 + 1800 a 16 000 jízdy.

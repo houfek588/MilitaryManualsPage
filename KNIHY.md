@@ -1,6 +1,6 @@
 # Knihy edice
 
-Katalog knih v `knihy/` (38 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
+Katalog knih v `knihy/` (39 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
 Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání knihy [PRIDANI_KNIHY.md](PRIDANI_KNIHY.md).
 Údaje o knize a skenu jsou závazně v `knihy/<kniha>/kniha.yaml` – při přidání knihy doplň i tento přehled.
 
@@ -144,6 +144,11 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   OCR archivu je špatné a slouží jen jako pomůcka. Foliace, `sken` = číslo snímku od 0: list N r = 2N + 32 do listu 99 r (230), od 99 v (235)
   a 100 r (236) N r = 2N + 36, protože snímky 231–234 jsou vložené výstavní lístky. Vlastní errata knihy (strana `errata`) se
   nepromítají do `de`, jen do `cs` a poznámek.
+- `junghans-1611` (Adam Junghans von der Olnitz, KriegsOrdnung, zu wasser vnd Landt, Kolín 1611; úřady, artikulní list, soudy,
+  soupis Armady 1588, šiky, cvičení, vzory přehlídkových a výplatních rejstříků) je stránkovaná: strana N = sken N + 24
+  (`001`–`185`), úvod `titul`, `venovani`, `predmluva-tiskare-1…6`, `predmluva-1…12`, na konci `rejstrik` (sken 210). Tisk má chybná
+  čísla stran (37 jako 78, 129 jako 117). Ohňostrojné předpisy (s. 122–128) jsou přeložené, ale bez nezávislé revize, viz
+  `SPORNA_MISTA.md`.
 - `hohenspach-1577` (Stanislaus Hohenspach, Feldtschreiberey, Heidelberg 1577; SBB Hu 21700, PPN831996242) je
   foliovaná: fol. N r = sken 2N + 19 (`001r`–`036r`), úvod `titul`, `venovani-1…10`, skládaná tabule `wachtzedel`.
   Obrazový server SBB automatické dotazy odmítá, proto jsou skeny stran uloženy v knize (`obrazky/sken-NNNN.jpg`,
@@ -286,6 +291,9 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
 - `isaba-1594` – Marcos de Isaba, *Cuerpo enfermo de la milicia española*, Madrid, Guillermo Druy, 1594. Sken: Biblioteca de la
   Universidad de Sevilla, A Res. 10/5/07, v Internet Archive ([ARes10507](https://archive.org/details/ARes10507), Public Domain Mark 1.0);
   přepis ze skenu, OCR z archivu v `knihy/isaba-1594/zdroje/ocr_ia/`.
+- `junghans-1611` – Adam Junghans von der Olnitz, *KriegsOrdnung, zu wasser vnd Landt*, Kolín nad Rýnem, Wilhelm Lützenkirchen, 1611.
+  Sken: Bayerische Staatsbibliothek München, exemplář Staatliche Bibliothek Regensburg, 999/Philos.2265,
+  [bsb11111013](https://www.digitale-sammlungen.de/de/view/bsb11111013) – NoC-NC 1.0; OCR knihovny v `knihy/junghans-1611/zdroje/ocr_bsb/`.
 - `barret-1598` – Robert Barret, *The Theorike and Practike of Moderne Warres*, Londýn, 1598 (STC 1500; ESTC S100498).
   Sken: mikrofilm Early English Books 1475–1640 v Internet Archive,
   [bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598](https://archive.org/details/bim_early-english-books-1475-1640_the-theorike-and-practik_barret-robert_1598)

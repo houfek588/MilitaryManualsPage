@@ -1,0 +1,242 @@
+id: '171'
+list: '171'
+strana: recto
+sken: 195
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - - Der Fendrich / auff
+    - 31. Pferde
+    - 496 fl.
+  - - Der Leytenampt / auff
+    - 22. Pferde
+    - 352 fl.
+  - - Der Graff von N. auff
+    - 60. Pferde
+    - 960 fl.
+  - - Der Herr von N auff
+    - 30. Pferde
+    - 489 fl.
+  - - Juncker Hans von N. auff
+    - 18. Pferde
+    - 288 fl.
+  - - Juncker Otto von N. auff
+    - 24. Pferde
+    - 384 fl.
+  - - Juncker Sewald von N. auff
+    - 22. Pferde
+    - 352 fl.
+  - - Frantz von N. auff
+    - 15. Pferde
+    - 240 fl.
+  - - George von N. auff
+    - 15. Pferde
+    - 240 fl.
+  - - Wolff von N. auff
+    - 7. Pferde
+    - 112 fl.
+  - - Abraham von N. auff
+    - 7. Pferde
+    - 112 fl.
+  - - Balthasar von N. auff
+    - 3. Pferde
+    - 48 fl.
+  - - Christoff von N. auff
+    - 2. Pferde
+    - 32 fl.
+  - - Tobias von N. auff
+    - 1. Pferd
+    - 16 fl.
+  - - Bernhard von N. auff
+    - 1. Pferd
+    - 16 fl.
+  cs:
+  - - Praporečník {Fendrich}, na
+    - 31 koní
+    - 496 zl.
+  - - Poručík {Leytenampt}, na
+    - 22 koní
+    - 352 zl.
+  - - Hrabě z N., na
+    - 60 koní
+    - 960 zl.
+  - - Pán z N., na
+    - 30 koní
+    - 489 zl.[^1]
+  - - Junkr {Juncker} Hans z N., na
+    - 18 koní
+    - 288 zl.
+  - - Junkr Otto z N., na
+    - 24 koní
+    - 384 zl.
+  - - Junkr Sewald z N., na
+    - 22 koní
+    - 352 zl.
+  - - Frantz z N., na
+    - 15 koní
+    - 240 zl.
+  - - George z N., na
+    - 15 koní
+    - 240 zl.
+  - - Wolff z N., na
+    - 7 koní
+    - 112 zl.
+  - - Abraham z N., na
+    - 7 koní
+    - 112 zl.
+  - - Balthasar z N., na
+    - 3 koně
+    - 48 zl.
+  - - Christoff z N., na
+    - 2 koně
+    - 32 zl.
+  - - Tobias z N., na
+    - 1 koně
+    - 16 zl.
+  - - Bernhard z N., na
+    - 1 koně
+    - 16 zl.
+- typ: odstavec
+  de: |-
+    Also werden in diesem Register gut gethan / vnnd in der Musterung bestanden 336. Pferde / die tragen auß an der Besoldung 5440. fl.
+  cs: |-
+    V tomto rejstříku {Register} je tedy uznáno a na přehlídce {Musterung} obstálo 336 koní; na žoldu {Besoldung} to činí 5440 zlatých.[^2]
+- typ: odstavec
+  de: |-
+    Da nun Einspennige seyn / die eine Companey zuhauff machen / das auch jhr 12. können einen Wagen mit 4. pferden auffbringen / so muß man sie zu hauff Rottiren / das sie Gelt empfahen / auff die Wagenpferde vnnd Postklöpper wie die andern / das jhn gut gethan ist.
+  cs: |-
+    Jsou-li tu jednokoní jezdci {Einspennige}, kteří spolu utvoří společnost, takže si jich dvanáct dokáže pořídit vůz se 4 koňmi, je třeba je sdružit do roty, aby na vozové koně a poštovní klepry {Postklöpper} dostávali peníze jako ostatní, a aby jim tak byli uznáni.
+- typ: nadpis
+  uroven: 2
+  de: Zalregister vber Hoffleute.
+  cs: Výplatní rejstřík {Zalregister} pro dvořany {Hoffleute}[^3]
+- typ: nadpis
+  uroven: 3
+  de: Hie mercke / das die Wagenpferde nur für halb gerechnet werden.
+  cs: Zde si pamatuj, že vozoví koně se počítají jen za polovinu
+- typ: tabulka
+  de:
+  - - Dem Obersten /
+    - Vortelgeld
+    - 200. fl.
+    - 920. fl.
+  - - ''
+    - 36. Reitpferde
+    - 576. fl.
+    - ''
+  - - ''
+    - 12. Wagenpferde
+    - 96. fl.
+    - ''
+  - - ''
+    - 3. Stallklöpper
+    - 48. fl.
+    - ''
+  - - Summa 51. Pferde.
+    - ''
+    - 920. fl.
+    - ''
+  - - Dem Rittmeister /
+    - Vortelgelt
+    - 100. fl.
+    - 692. fl.
+  - - ''
+    - 30. Reitpferde
+    - 480. fl.
+    - ''
+  - - ''
+    - 10. Wagenpferde
+    - 80. fl.
+    - ''
+  - - ''
+    - 2. Postklöpper
+    - 32. fl.
+    - ''
+  - - Summa / 42. Pferde.
+    - ''
+    - 692 fl.
+    - ''
+  - - Dem Leytenampt /
+    - auff 2. Klöpper Vortelgeld
+    - 32. fl.
+    - 384. fl.
+  - - ''
+    - 18. Reitpferde
+    - 288. fl.
+    - ''
+  - - ''
+    - 6. Wagenpferde
+    - 48. fl.
+    - ''
+  - - ''
+    - 1. Postklöpper
+    - 16. fl.
+    - ''
+  cs:
+  - - Plukovníkovi {Obersten}
+    - příplatek {Vortelgeld}
+    - 200 zl.
+    - 920 zl.
+  - - ''
+    - 36 jízdních koní
+    - 576 zl.
+    - ''
+  - - ''
+    - 12 vozových koní
+    - 96 zl.
+    - ''
+  - - ''
+    - 3 stájoví klepři {Stallklöpper}
+    - 48 zl.
+    - ''
+  - - 'Součet: 51 koní'
+    - ''
+    - 920 zl.
+    - ''
+  - - Rytmistrovi {Rittmeister}
+    - příplatek
+    - 100 zl.
+    - 692 zl.
+  - - ''
+    - 30 jízdních koní
+    - 480 zl.
+    - ''
+  - - ''
+    - 10 vozových koní
+    - 80 zl.
+    - ''
+  - - ''
+    - 2 poštovní klepři
+    - 32 zl.
+    - ''
+  - - 'Součet: 42 koní'
+    - ''
+    - 692 zl.
+    - ''
+  - - Poručíkovi
+    - příplatek na 2 klepry {Klöpper}
+    - 32 zl.
+    - 384 zl.
+  - - ''
+    - 18 jízdních koní
+    - 288 zl.
+    - ''
+  - - ''
+    - 6 vozových koní
+    - 48 zl.
+    - ''
+  - - ''
+    - 1 poštovní klepr
+    - 16 zl.
+    - ''
+poznamky:
+- n: 1
+  text: |-
+    Početní chyba předlohy: 30 koní po 16 zl. je 480 zl. (tak je to i na s. 172).
+- n: 2
+  text: |-
+    Součet v rejstříku dává 340 placených koní (dva vozoví koně za jednoho), ne 336. Částka 5440 zl. odpovídá 340 koním po 16 zl.; plukovníkův příplatek 200 zl., zahrnutý v jeho 920 zl., v ní není.
+- n: 3
+  text: „Hoffleute“, tj. najatí jezdci (viz [[168|s. 168]]).

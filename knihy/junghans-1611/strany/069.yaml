@@ -1,0 +1,55 @@
+id: 069
+list: '69'
+strana: recto
+sken: 93
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    welchen ich darzu erwehlet / geben möchte / vnd mich auß dem Rechten heim in mein Losement führen / oder nach meiner gelegenheit bringen lassen / vnd gleichwoll das Recht nicht der weniger dadurch verhindert würde / sondern seinen vollkömlichen fortgang haben möchte.
+  cs: |-
+    kterého bych k tomu vybral, a dát se od soudu odvést domů do svého ubytování {Losement} nebo dopravit, jak by se mi hodilo; a zda by tím soud {Recht} přesto nebyl zdržen, nýbrž mohl plně pokračovat.
+- typ: nadpis
+  uroven: 3
+  de: Antwort.
+  cs: Odpověď
+- typ: odstavec
+  de: |-
+    HErr Schultheiß / jr fragt mich bey meinem Eyd / vmb eine außweisung / ob euch Gott der Allmächtig mit einer vnuersehnlichen vnnd behenden kranckheit heimsuchen würde / oder zu handen stieß / wie dann jhr vnnd wir alle in seiner Göttlichen gnaden in glück vnd vnglück leben vnd schweben / Gott wolle vns bewahren / so sage ich meinem Eyd / das jhr solt macht vnd gewalt haben / ewern Stab einem andern ehrlichen Mann im Rechten zu geben / vnnd euch auß dem Rechten in ewer Herberge führen oder bringen lassen / vnnd der Kranckheit rahtschaffung suchen / so sol der / so den Stab von euch empfangen hat / an ewer stat sitzen / macht vnd gewalt haben / sampt vns zu richten / vrtheilen vnd Recht zu sprechen / vber alles was in dem Recht vorgebracht ist worden / es sey vber Ehr / Gut vnd oder Blut / ohne verkürtzung oder abbruch des Rechten.
+  cs: |-
+    Pane rychtáři {Schultheiß}, žádáte ode mne při mé přísaze nález pro případ, že by vás Bůh Všemohoucí navštívil nenadálou a náhlou nemocí nebo že by vás něco takového potkalo; vždyť vy i my všichni žijeme a trváme v jeho božské milosti ve štěstí i neštěstí, Bůh nás ochraňuj. Pravím tedy při své přísaze, že máte mít moc a právo předat svou hůl {Stab} jinému čestnému muži u soudu, dát se od soudu odvést nebo dopravit do svého příbytku a hledat proti nemoci pomoc. Ten, kdo od vás hůl přijal, má zasednout na vaše místo a mít moc a právo spolu s námi soudit, vynášet rozsudek a nalézat právo o všem, co bylo k soudu předneseno, ať jde o čest, statek nebo krev, aniž by soud byl zkrácen nebo utrpěl újmu.
+- typ: nadpis
+  uroven: 3
+  de: Zum siebenden.
+  cs: Za sedmé
+- typ: odstavec
+  de: |-
+    ICh frage dich bey deinem Eyd / ob auff diesen Tag ein Vngewitter / oder langwirig / schwinde Regenwitter einfiel / daruor man nichts beginnen könte / das ich mit euch möchte vnder ein Vordach gehen / Stül vnd Gerichts bencke mit nemen / da man auch wüste / daß das Vordach keinem vorwerfflichen Man zugehört / damit der Gerichtsschreiber ohne verderbung des Gerichtsbuchs / alle Sachen so zum Rechten dienstlich vnd nütz seyn / ordentlich auffschreiben vnd verzeichnen könte. Ich frage dich auch weiter / ob ich macht habe / nach dieser Vmbfrage das Recht zu verbannen / wie hoch vnd wie thewer.
+  cs: |-
+    Ptám se tě při tvé přísaze: kdyby dnešního dne přišla bouře nebo vytrvalý prudký déšť, pro který by nebylo možné nic počít, směl bych s vámi jít pod přístřešek, o němž by se vědělo, že nepatří žádnému muži špatné pověsti,[^1] a vzít s sebou stolice a soudní lavice, aby soudní písař {Gerichtsschreiber} mohl bez poškození soudní knihy řádně zapsat a zaznamenat vše, co k soudu slouží a je mu užitečné? Ptám se tě také dále, zda mám po tomto dotazování {Vmbfrage} moc zahájit soud {verbannen}, jak vysoko a jak draze.[^2]
+- typ: nadpis
+  uroven: 3
+  de: Antwort.
+  cs: Odpověď
+- typ: odstavec
+  de: |-
+    HErr Schultheiß / jhr habet mich gefraget bey meinem Eyd / vmb einen Außspruch / dieser erzehlter Sachen / So sage ich bey meinem Eydt / wofern das Vngewitter einfallen würde / vnnd das Recht noch nicht bestettiget oder verricht ist / so solt jhr mit vns Richtern auffstehen / vnd vnder ein Vordach gehen / Stül vnnd Bencke / was man fortbringen könte / mit nemen / allda das Recht zusitzen / nach Kundtschafft / ob das Dach einen vorweißlichen Mann zustünde / damit das Gerichtsbuch bey seinen Wirden bliebe / vnnd der Gerichtsschreiber sein ding desto füglicher auffschreiben kan / Jhr habet auch macht vnd gewalt / das Recht zu verbannen / auff solche Vmbfrage / bey einem Gülden in Golt.
+  cs: |-
+    Pane rychtáři, ptali jste se mě při mé přísaze na výrok o těchto vyjmenovaných věcech. Pravím tedy při své přísaze: kdyby přišla bouře a soud by ještě nebyl potvrzen nebo vykonán, máte s námi přísedícími {Richtern} vstát, jít pod přístřešek, vzít s sebou stolice a lavice, co se jich dá odnést, a tam zasednout k soudu, až se zjistí, zda střecha nepatří muži špatné pověsti; tak aby soudní kniha zůstala ve své vážnosti a soudní písař mohl své věci tím pohodlněji zapisovat. Máte také moc a právo po takovém dotazování zahájit soud pod pokutou jednoho zlatého {Gülden} ve zlatě.
+- typ: nadpis
+  uroven: 3
+  de: Antwort deß Schultheissen.
+  cs: Odpověď rychtáře
+- typ: odstavec
+  de: |-
+    Also jhr Richter / weil durch euch ist erkent vnd außgesaget worden / was
+  cs: Nuže, vy přísedící, protože jste nalezli a vypověděli, co
+poznamky:
+- n: 1
+  text: |-
+    „vorwerfflichen Man“, níže „vorweißlichen Mann“ – muž, jemuž lze něco vytknout, zřejmě bezectný; soud nesměl zasednout pod jeho střechou.
+- n: 2
+  text: |-
+    „wie hoch vnd wie thewer“ – tj. pod jakou pokutou smí rychtář soudní mír vyhlásit; odpověď zní: pod jedním zlatým ve zlatě.

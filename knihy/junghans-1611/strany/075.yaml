@@ -1,0 +1,49 @@
+id: '075'
+list: '75'
+strana: recto
+sken: 99
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    Wirden vnd Gnaden verordneter Schultheiß / Thun kund vnd bekenne fur jedermenniglich / das ich auff ansuchen vnd begeren Hanß von N zu seiner notturfft / die Erbaren vnd Mannhafften N N Leytenampt / Fendrich / Feldwebel / Führer / vnd andere verstendige Kriegßleute durch den geschwornen Gerichtswebel / auff dato N. N. zu rechter früer Tagzeit zusammen verbotten vnd fordern lassen / wie dann billich / sie demselben nachkommen / vnd auffermelten tag dieses Monats / des morgens früe zu acht Vhren erschienen seyn / als statt geschworner Gerichtsleut. Hierauff hab ich jhnen nach vielfältiger erinnerung vnd betrachtung jrer Seligkeit / einen krefftigen Eyd vorgestelt / den sie dann mit entdecktem blossem Haupt vnd außgestreckten Armen / mit auffgehabenen Fingern zu Gott vnd seinen lieben Heiligen vnnd Engeln im Himmel / auff jhrer Seelen seligkeit geschworen / alle Gerechtigkeit helffen stercken / vnd nicht schwechen / so viel jnen deßhalben glauben gegeben wirdt / so war jhnen Gott helffe / sein heiliges Wort vnd Euangelium.
+  cs: |-
+    Důstojnosti a Milosti ustanovený rychtář {Schultheiß}, dávám na vědomí a vyznávám přede všemi, že jsem na vyžádání a žádost Hanse z N. pro jeho potřebu dal skrze přísežného soudního šikovatele {Gerichtswebel} na den N. N. v náležitou ranní dobu obeslat a svolat počestné a udatné N. N., poručíky {Leytenampt}, praporečníky {Fendrich}, šikovatele {Feldwebel}, vůdce {Führer} a jiné rozumné válečníky. Ti toho, jak se sluší, uposlechli a řečeného dne tohoto měsíce se ráno v osm hodin dostavili na místo přísežných přísedících {Gerichtsleut}. Nato jsem jim po mnohém napomenutí, aby měli na mysli svou spásu, předložil závaznou přísahu. Tu odpřisáhli s odkrytou, obnaženou hlavou, vztaženými pažemi a pozdviženými prsty Bohu, jeho milým svatým a andělům v nebi, při spáse své duše: že budou pomáhat posilovat všechnu spravedlnost, a ne ji oslabovat, nakolik se jim v tom věří; k tomu ať jim pomáhá Bůh, jeho svaté Slovo a evangelium.
+- typ: nadpis
+  uroven: 3
+  de: Wie man das Recht auff verzeichnet.
+  cs: Jak se soud zapisuje
+- typ: odstavec
+  de: |-
+    AVff heut dato / dieses Monats den 19. Nouemb. diß lauffenden 1558. Jars / ist durch befelch des Gestrengen / Edlen vnd Ehrnuesten Wilhelm von Walterthumb / Ritter jetziger zeit Kön. May. zu Hispanien vnd Engelland Feldoberster / vber ein Regiment deutscher Landsknechte / durch den Erbaren / Ehrnuesten vnd Mannhafften N. N. von N. gemeltes Regiments verordnen Schultheissen / sampt seinen hinnach benenten Beysitzeren vnd Rechtsprecheren / Mallafitzrecht gehalten vnd ersessen worden / Geschehen im Königlichen Feldtläger / datum wie oben.
+  cs: |-
+    Dnešního dne, 19. listopadu tohoto běžícího roku 1558, byl z rozkazu statečného, urozeného a ctihodného Viléma z Walterthumbu, rytíře, v této době polního plukovníka Jeho královského Veličenstva španělského a anglického nad plukem {Regiment} německých lancknechtů {Landsknechte}, počestným, ctihodným a udatným N. N. z N., ustanoveným rychtářem řečeného pluku, spolu s jeho níže jmenovanými přísedícími {Beysitzeren} a nálezci práva {Rechtsprecheren} konán a zasedl hrdelní soud {Mallafitzrecht}. Stalo se v královském polním ležení {Feldtläger}, dáno jako výše.
+- typ: odstavec
+  de: |-
+    Hiernach muß nun ein Gerichtsschreiber die verhörten Klag vnd Antwort / eines nach dem andern richtig verzeichnen / es sey mit Zeugen vnd beweiß / peinlich oder sonst sträfflich / alle Kundschafft vnd Mitzhandlung auß dem Mundt in die Feder schrifftlich verfassen / vnd mit fleiß schreiben vnnd einbringen.
+  cs: |-
+    Potom musí soudní písař {Gerichtsschreiber} vyslechnutou žalobu a odpověď řádně zaznamenat, jedno po druhém, ať se svědky a důkazem, ať jde o věc hrdelní, nebo jinak trestnou. Všechno svědectví {Kundschafft} i zlé činy má písemně zachytit z úst do pera, pečlivě je zapsat a předložit.
+- typ: nadpis
+  uroven: 3
+  de: Zeugnuß verhört.
+  cs: Výslech svědka
+- typ: odstavec
+  de: |-
+    HAnß N von N. der erste Zeuge / bekennet vnd saget auß / bey seinen Ehren / Trawen vnd Glauben / es habe sich begeben vnd zugetragen / das N N. von N etc. Vnd gemelter Zeuge ist ferner hierin vnnd beweist / helt auch solchs bey seinem Eyd.
+  cs: |-
+    Hans N. z N., první svědek, vyznává a vypovídá při své cti, věrnosti a víře, že se stalo a přihodilo, že N. N. z N. atd. A řečený svědek v tom dále [setrvává][^1] a dokazuje to, stvrzuje to také svou přísahou.
+- typ: nadpis
+  uroven: 3
+  de: Beschluß nach der Kundschafft.
+  cs: Závěr po svědectví
+- typ: odstavec
+  de: |-
+    WAnn ein Sache Mallafitzlich ist / vnd zu Recht gesetzt sol werden / wegen wichtiger Kundschafft / so muß man das Recht drüber halten vnd ergehen lassen / Ist die Kundschafft sträfflich / so mag man drüber richten vnd vrtheilen / nach laut vnnd außweisung der
+  cs: |-
+    Je-li věc hrdelní a má se kvůli závažnému svědectví předložit soudu, musí se nad ní soud konat a nechat proběhnout. Ukazuje-li svědectví na trestný čin, lze o něm soudit a vynést rozsudek podle znění a ustanovení
+poznamky:
+- n: 1
+  text: |-
+    Věta je v tisku porušená („ist ferner hierin vnnd beweist“), sloveso zřejmě vypadlo; doplněno podle smyslu.

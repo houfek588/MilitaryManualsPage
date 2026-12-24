@@ -1,0 +1,46 @@
+id: titul
+list: '[1] r'
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: KriegsOrdnung / zu wasser vnd Landt.
+  cs: Válečný řád {KriegsOrdnung} na vodě i na souši
+- typ: odstavec
+  de: |-
+    Kurtzer vnd Eigentlicher Vnderricht / aller Kriegshändel / so geübet werden vnd im brauch sein / sampt nützlichen darbey angezogenen Bericht / Schlachtordnungen zu machen / Trillin in allerley wapffen / zu Roß vnd zu Fuß sich zu vben / Ober vnd Nieder Empter vnnd Befelchen / zu Feldt vnd in Besatzungen / auch Malafitz / Spieß vnd Standtrecht / sampt dem Artickels Brieff / auch wie man mit grobem Geschütz / Arkoley vnd Fewrwerck vmbgehen / vnd gegen dem Feinde gebrauchen soll.
+  cs: |-
+    Stručné a přesné poučení o všech válečných záležitostech, jež se provozují a jsou v užívání, spolu s připojenou užitečnou zprávou, jak sestavovat bitevní šiky {Schlachtordnungen}, o válečném cvičení {Trillin}[^1], jak se vycvičit ve zbraních všeho druhu koňmo i pěšky; o vyšších a nižších úřadech {Empter} a velitelských hodnostech v poli i v posádkách {Besatzungen}, též o hrdelním právu {Malafitz}, právu dlouhých pík a stanném právu {Standtrecht}, spolu s artikulním listem {Artickels Brieff}; také jak zacházet s těžkými děly, dělostřelectvem {Arkoley} a ohňostroji {Fewrwerck} a jak jich proti nepříteli užívat.
+- typ: odstavec
+  de: |-
+    Jetzt auffs new vbersehen / vnnd zum viertenmahl in Truck verfertigt / auch mit andern nützlichen stücken gemehrt vnd gebessert / zu Ehren / wollgefallen / vnd sonderlichem dienst den Durchleuchtigsten hoch vnnd Wollgebornen / Edlen / Gestrengen / etc. Hauptleuten / Befelchshabern / Rottmeistern / Soldnern vnd Knechten / des gantzen Löblichen Vngerischen Zugs / Teutscher Nation Kriegsleuten.
+  cs: |-
+    Nyní znovu přehlédnuto a počtvrté[^2] vydáno tiskem, také rozmnoženo a zlepšeno o další užitečné kusy ke cti, zalíbení a zvláštní službě nejosvícenějším, vysoce urozeným a blahorodým, šlechetným, statečným atd. hejtmanům {Hauptleuten}, velitelům {Befelchshabern}, rotmistrům {Rottmeistern}, žoldnéřům a knechtům {Knechten} celého chvályhodného uherského tažení {Zugs}[^3], válečníkům {Kriegsleuten} německého národa.
+- typ: odstavec
+  de: |-
+    Durch. Adam Junghans von der Olnitz / gewesener Beuelchshaber vnd Musterschreiber.
+  cs: |-
+    Sepsal Adam Junghans von der Olnitz[^4], bývalý velitel a přehlídkový písař {Musterschreiber}.
+- typ: obrazek
+  soubor: drevorez-005.jpg
+  popis: |-
+    Titulní dřevořez v rámečku: dobývání opevněného města. Vlevo oddíl pěšáků v kloboucích a nabíraných kalhotách tlačí k věži s bránou dlouhý přístřešek na způsob střechy, který je při útoku kryje; nad houfem ční skloněné dlouhé píky. Uprostřed se vojáci derou po žebříku na okrouhlou hradební věž, kde se s nimi střetávají obránci, a pod ní leze vzhůru muž v klobouku s halapartnou. Vpravo je o věž opřen druhý žebřík, u něhož se tlačí několik mužů; za nimi stojí voják s halapartnou a další s kulatým štítem. Vpředu keře. V pozadí domy a věže města pod vysokou horou.
+- typ: odstavec
+  de: Gedruckt zu Cöllen / bey Wilhelm Lützenkirchen / Anno 1611.
+  cs: Vytištěno v Kolíně nad Rýnem u Wilhelma Lützenkirchena léta 1611.
+poznamky:
+- n: 1
+  text: |-
+    *Trillin* (v předmluvě tiskaře *Trillen*) – cvičení se zbraní a v šiku, dnešní „dril“.
+- n: 2
+  text: |-
+    Titul počítá toto vydání jako čtvrté. Tiskař Lützenkirchen v předmluvě uvádí, že text byl „obnoven a rozmnožen“ koncem roku 1610 a že autor už v té době nežil.
+- n: 3
+  text: |-
+    *Vngerischer Zug* – tažení proti Turkům v Uhrách, tedy vojsko císaře Rudolfa II. v dlouhé turecké válce. Ta skončila mírem už roku 1606, připsání německým válečníkům tohoto tažení je proto patrně převzato ze staršího vydání.
+- n: 4
+  text: |-
+    Na titulním listu je jméno tištěno *Junghans*, v živém záhlaví knihy *Junckhans*.

@@ -1,0 +1,34 @@
+id: 028
+list: '28'
+strana: verso
+sken: 52
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: SchiffOrdinantz / so man zu wasser kriegen soll.
+  cs: Lodní řád, když se má válčit na vodě
+- typ: obrazek
+  soubor: drevorez-052.jpg
+  popis: |-
+    Válečné a nákladní lodě na moři před opevněným přístavním městem. V popředí tři velké plachetnice (uprostřed trojstěžník s nadmutými plachtami a stěžňovými koši, vlevo loď viděná od zádi s praporcem, vpravo část lodi s nástavbou a svinutou plachtou), vlevo u mola dvě malé plachetnice a na molu dvě postavičky, v pozadí vpravo další trojstěžník. Na obzoru městské domy, kostelní věž, hradby s věžemi a hrad. Bez nápisů.
+- typ: odstavec
+  de: |-
+    ERstlich / vnd vor allen dingen / sollen sich die Feldöbersten befleissigen / vmb rechte / gute / wolluerstendige Schiffleut / die vormals bey Kriege zu Wasser gewesen seyn / vnnd auff dem Meer / auff der Wilden See / Thonaw / Rhein / vnd andern Landtströmen vnd Schiffreichen Wassern geschifft haben / vnd sollen nicht ansehen / ob man einem muß ein par Gülden mehr geben / als einem der etwan mit einem Känlin vber einen Dorffbach gefahren ist / sondern solche Leuth muß man haben / die da bescheid wissen / auff Galleen grosse Lastschiff / Schalen vnd andere gemeine leichtfertige Schiff / so man bey einander haben / vnd zu Wasser gebrauchen muß / Dann es ist ein ander ding vmb streitbare Kriegesschiff / dann vmb Handlerschiff / da die Kauffleut Pfefferseck auffführen.
+  cs: |-
+    Předně a přede vším se mají polní hejtmani {Feldöbersten} starat o pravé, dobré a zkušené lodníky, kteří už dříve byli ve válce na vodě a plavili se po moři i po širém oceánu, po Dunaji, Rýnu a jiných zemských tocích a splavných vodách. A nemají hledět na to, že takovému musí dát o pár zlatých {Gülden} víc než někomu, kdo snad kdysi přejel s loďkou přes potok za vsí. Musí se mít lidé, kteří se vyznají na galérách {Galleen}, velkých nákladních lodích, plochých člunech[^1] a jiných obyčejných hbitých lodích, jež je třeba mít pohromadě a používat na vodě. Neboť něco jiného je bojeschopná válečná loď a něco jiného loď obchodní, na níž kupci vozí pytle s pepřem.
+- typ: odstavec
+  de: |-
+    Item / So muß man die Schiff auch vor dem Feinde bewaren / das sie nicht leicht zu grund geschossen werden / auch das die Läste / darnach geladen werden / damit man das Geschütz auch stellen / vnd gegen dem Feinde gebrauchen kan / auch daß das Kriegsvolck freyen Vmbgang / Brust vnd Streichwehr haben kan / sonderlich auff Außlegern / vor Stedten / die an grossen Wassern ligen / Vnd wo man aber ein gantze Armada befertigen will / da muß man allerley Schiff / die jemals erdacht seyn / haben / schwere vnd leichte Schiff die woll mit Ruderwerck / Mastbeumen / Segel vnd Anckern vorsehen seyn / Wie dann der Großmächtige König auß Hispanien /
+  cs: |-
+    Dále se musí lodě také chránit před nepřítelem, aby nebyly snadno prostříleny a potopeny, a náklad se má uložit tak, aby se dala postavit i děla {Geschütz} a použít proti nepříteli. Válečný lid {Kriegsvolck} má mít volný ochoz, předprseň a boční obranu {Streichwehr}, zvláště na strážních lodích[^2] před městy, která leží u velkých vod. Kde se však má vypravit celé loďstvo {Armada}, musí se mít všelijaké lodě, jaké kdy byly vymyšleny, těžké i lehké, dobře opatřené vesly, stěžni, plachtami a kotvami. Tak také velmocný král španělský[^3]
+poznamky:
+- n: 1
+  text: |-
+    „Schalen“ – pravděpodobně totéž co Schalden, ploché čluny či prámy užívané na řekách; výklad není jistý.
+- n: 2
+  text: „Außleger“ – strážní loď zakotvená před přístavem nebo městem.
+- n: 3
+  text: |-
+    Filip II. (1527–1598), král španělský a od roku 1580/1581 i portugalský.

@@ -1,0 +1,167 @@
+id: '170'
+list: '170'
+strana: verso
+sken: 194
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - - Der Fendrich /
+    - 25. Pferde vnder dem Sattel.
+  - - ''
+    - 8. im Wagen.
+  - - ''
+    - 2. Postklöpper.
+  - - Der Leytenampt /
+    - 18. Pferde vnder dem Sattel.
+  - - ''
+    - 6. im Wagen.
+  - - ''
+    - 1. Postklöpper.
+  - - Der Graff von N.
+    - 48. Pferde vnder dem Sattel.
+  - - ''
+    - 16. im Wagen.
+  - - ''
+    - 4. Postklöpper.
+  - - Der Herr von N.
+    - 24. Pferde vnder dem Sattel.
+  - - ''
+    - 8. im Wagen.
+  - - ''
+    - 2. Postklöpper.
+  - - Juncker Hans von N.
+    - 15. Pferde vnder dem Sattel.
+  - - ''
+    - 4. im Wagen.
+  - - ''
+    - 1. Postklöpper.
+  - - Juncker Otto von N.
+    - 20. Pferde vnder dem Sattel.
+  - - ''
+    - 6. im Wagen.
+  - - ''
+    - 1. Stallklöpper.
+  - - Juncker Sewald von N.
+    - 18. Pferde vnder dem Sattel.
+  - - ''
+    - 6. im Wagen.
+  - - ''
+    - 1. Stallklöpper.
+  - - Frantz von N.
+    - 12. Pferde vnder dem Sattel.
+  - - ''
+    - 4. im Wagen.
+  - - ''
+    - 1. Stallklöpper.
+  - - George von N.
+    - 12. Pferde vnder dem Sattel.
+  - - ''
+    - 4. im Wagen.
+  - - ''
+    - 1. Stalklöpper.
+  - - Wolff von N.
+    - 6. Pferde vnder dem Sattel.
+  - - ''
+    - 2. im Karren.
+  - - Abraham von N.
+    - 6. Pferde vnder dem Sattel.
+  - - ''
+    - 2. im Karren.
+  cs:
+  - - Praporečník {Fendrich}
+    - 25 koní pod sedlem
+  - - ''
+    - 8 ve voze
+  - - ''
+    - 2 poštovní klepři {Postklöpper}
+  - - Poručík {Leytenampt}
+    - 18 koní pod sedlem
+  - - ''
+    - 6 ve voze
+  - - ''
+    - 1 poštovní klepr
+  - - Hrabě z N.
+    - 48 koní pod sedlem
+  - - ''
+    - 16 ve voze
+  - - ''
+    - 4 poštovní klepři
+  - - Pán z N.
+    - 24 koní pod sedlem
+  - - ''
+    - 8 ve voze
+  - - ''
+    - 2 poštovní klepři
+  - - Junkr {Juncker} Hans z N.
+    - 15 koní pod sedlem
+  - - ''
+    - 4 ve voze
+  - - ''
+    - 1 poštovní klepr
+  - - Junkr Otto z N.
+    - 20 koní pod sedlem
+  - - ''
+    - 6 ve voze
+  - - ''
+    - 1 stájový klepr {Stallklöpper}
+  - - Junkr Sewald z N.
+    - 18 koní pod sedlem
+  - - ''
+    - 6 ve voze
+  - - ''
+    - 1 stájový klepr
+  - - Frantz z N.
+    - 12 koní pod sedlem
+  - - ''
+    - 4 ve voze
+  - - ''
+    - 1 stájový klepr
+  - - George z N.
+    - 12 koní pod sedlem
+  - - ''
+    - 4 ve voze
+  - - ''
+    - 1 stájový klepr
+  - - Wolff z N.
+    - 6 koní pod sedlem
+  - - ''
+    - 2 v káře
+  - - Abraham z N.
+    - 6 koní pod sedlem
+  - - ''
+    - 2 v káře
+- typ: odstavec
+  de: |-
+    Hie mercke / wann einer 8. 9. oder 10. pferde hat / das jhm kein Postklöpper gut gethan wird allein / so muß er mit einem andern / der auch vberleye Pferde hat / die Besoldung auff einen Postklöpper fordern / so auff 12. pferde gehöret / vnd sich darauß vergleichen.
+  cs: |-
+    Zde si pamatuj: má-li někdo 8, 9 nebo 10 koní, neuzná se jemu samotnému žádný poštovní klepr. Musí tedy spolu s někým jiným, kdo má také přebytečné koně, žádat žold {Besoldung} na jednoho poštovního klepra, který přísluší na 12 koní, a vyrovnat se s ním o něj.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Soldregister / auff jedes Pferd 36. fl. wo 10. Wagenpferde seyn / die werden vor 5. gerechnet.
+  cs: |-
+    Žoldový rejstřík, na každého koně 36 zlatých;[^1] kde je 10 vozových koní, počítají se za 5
+- typ: tabulka
+  de:
+  - - Der Oberste / auff
+    - 45. Pferde
+    - 920. fl.
+  - - Der Rittmeister / auff
+    - 37. Pferde
+    - 592. fl.
+  cs:
+  - - Plukovník {Oberste}, na
+    - 45 koní
+    - 920 zl.[^2]
+  - - Rytmistr {Rittmeister}, na
+    - 37 koní
+    - 592 zl.
+poznamky:
+- n: 1
+  text: |-
+    V tisku „36.“, ale všechny částky v rejstříku jsou počítány po 16 zl. na koně; tisková chyba za „16“.
+- n: 2
+  text: |-
+    45 koní po 16 zl. je 720 zl.; v částce je už zahrnut příplatek 200 zl. (viz [[171|s. 171]]). U ostatních velitelů tento rejstřík příplatek nezahrnuje.

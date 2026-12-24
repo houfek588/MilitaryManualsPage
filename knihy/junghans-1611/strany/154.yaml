@@ -1,0 +1,210 @@
+id: '154'
+list: '154'
+strana: verso
+sken: 178
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    von N. vnserm lieben getrewen / vnder seine Hauptmanschafft gegeben / vnd geschehen auff vnserm Hauß N. N. den N. Anno N. den beschluß mag man forn oder hinden setzen / ist eben eins.
+  cs: |-
+    z N., našemu milému věrnému, dán pod jeho hejtmanství. Stalo se na našem zámku N. N. dne N. léta N. Tento závěr se může dát dopředu, nebo dozadu, je to jedno.
+- typ: tabulka
+  de:
+  - - Zalblat.
+    - Vbersolde.
+    - Zalblat.
+    - Vbersolde.
+  - - Leutenampt.
+    - viiij.
+    - Webel.
+    - ''
+  - - sein Junge.
+    - ''
+    - Trommenschläger.
+    - j.
+  - - Fendrich.
+    - iiij.
+    - Trommelschläger.
+    - j.
+  - - sein Junge.
+    - ''
+    - Trommelschläger.
+    - j.
+  - - Capellan
+    - j.
+    - Pfeiffer.
+    - j.
+  - - Schreiber.
+    - ''
+    - Pfeiffer.
+    - j.
+  - - Feldtscherer.
+    - ''
+    - Drabandt.
+    - j.
+  - - Tolmetscher
+    - j.
+    - Drabandt
+    - j.
+  - - Führer.
+    - ''
+    - Seysiger Knecht
+    - j.
+  - - Forierer
+    - ''
+    - Ein Koch
+    - j.
+  - - Webel
+    - ''
+    - Fuhrknecht
+    - j.
+  - - ''
+    - ''
+    - 22. Personen.
+    - 25. Vbersolde.
+  cs:
+  - - Výplatní list
+    - Přeplatky {Vbersolde}
+    - Výplatní list
+    - Přeplatky
+  - - Poručík {Leutenampt}
+    - '9'
+    - Šikovatel {Webel}
+    - ''
+  - - jeho pachole {Junge}
+    - ''
+    - Bubeník {Trommenschläger}
+    - '1'
+  - - Praporečník {Fendrich}
+    - '4'
+    - Bubeník
+    - '1'
+  - - jeho pachole
+    - ''
+    - Bubeník
+    - '1'
+  - - Kaplan {Capellan}
+    - '1'
+    - Pištec {Pfeiffer}
+    - '1'
+  - - Písař {Schreiber}
+    - ''
+    - Pištec
+    - '1'
+  - - Ranhojič {Feldtscherer}
+    - ''
+    - Drabant {Drabandt}
+    - '1'
+  - - Tlumočník {Tolmetscher}
+    - '1'
+    - Drabant
+    - '1'
+  - - Vůdce {Führer}
+    - ''
+    - Jízdní pacholek[^1]
+    - '1'
+  - - Furýr {Forierer}
+    - ''
+    - Kuchař
+    - '1'
+  - - Šikovatel
+    - ''
+    - Vozka
+    - '1'
+  - - ''
+    - ''
+    - 22 osob
+    - 25 přeplatků
+- typ: odstavec
+  de: |-
+    Hier verstehe recht / die 22. Personen belangen auch 22. Solde / vnnd die 25. Vbersolde darzu / thut 47. Soldt / vnd gehet durch das gantz Register / also / das eines jeden Tauffnamen bedeut auch ein Soldt / vnd auff die ander seite die vbersolde / vnd ein Sold ist 4. flo. den fl. zu 15. batzen / oder 22½ schil.
+  cs: |-
+    Tomu správně rozuměj: 22 osobám přísluší také 22 žoldů {Solde} a k nim 25 přeplatků, to dělá 47 žoldů. A tak to jde celým rejstříkem {Register}: každé křestní jméno znamená také jeden žold a na druhou stranu se píší přeplatky. Jeden žold jsou 4 zlaté {flo.}, zlatý po 15 bacenech {batzen} nebo 22½ šilinku.
+- typ: odstavec
+  de: |-
+    Weiter gehört dem Hauptman / Fendtrich vnd Leutenampt / das sie jhre Tauffnamen mit einbringen / haben sie dann Knechte / die sie sonst halten müssen / die können auch wol einen Namen gut machen / da sie tüchtig seyn / vnnd von den Commissarien nach gegeben wirdt / man pfleget auch wol denen vom Adel / jedem einen Jungen gut zuthun / da sie zu Schützen dienen / vnd die Wacht versehen künnen. Auch dem Steckenknecht wirdt ein Schützen Namen gut gethan / zu ende des Registers.
+  cs: |-
+    Dále náleží hejtmanovi {Hauptman}, praporečníkovi a poručíkovi, aby do rejstříku vnesli i svá křestní jména. Mají-li pacholky {Knechte}, které stejně musejí vydržovat, mohou i ti obstát za jedno jméno, jsou-li schopní a komisaři {Commissarien} to povolí[^2]. Také šlechticům se obvykle uzná každému jedno pachole, pokud taková pacholata slouží jako střelci {Schützen} a mohou zastat stráž {Wacht}. I profousovu pacholkovi {Steckenknecht} se na konci rejstříku uzná jedno střelecké jméno.
+- typ: nadpis
+  uroven: 3
+  de: Munster Rolla / Doppelsöldner.
+  cs: 'Přehlídková rolle {Munster Rolla}: dvojžoldnéři {Doppelsöldner}'
+- typ: tabulka
+  de:
+  - - Leutenampt
+    - vj.
+    - Burckhardt von N.
+    - iiij.
+  - - Feldtwebel
+    - v.
+    - Gerhardt von N.
+    - iiij.
+  - - George N. von N.
+    - iiij.
+    - Juncker Clauß von N.
+    - iij.
+  - - Henrich N. von N.
+    - iiij.
+    - Juncker Cuntz von N.
+    - iij.
+  - - Gödert N. von N.
+    - iiij.
+    - Juncker Frantz von N.
+    - iij.
+  - - Christoff N. von N.
+    - iiij.
+    - Juncker Carl N.
+    - iij.
+  - - ''
+    - ''
+    - 12. Sölde der Personen Namen.
+    - 46. Vbersolde.
+  cs:
+  - - Poručík
+    - '6'
+    - Burckhardt z N.
+    - '4'
+  - - Šikovatel
+    - '5'
+    - Gerhardt z N.
+    - '4'
+  - - George N. z N.[^3]
+    - '4'
+    - Junkr {Juncker} Clauß z N.
+    - '3'
+  - - Henrich N. z N.
+    - '4'
+    - Junkr Cuntz z N.
+    - '3'
+  - - Gödert N. z N.
+    - '4'
+    - Junkr Frantz z N.
+    - '3'
+  - - Christoff N. z N.
+    - '4'
+    - Junkr Carl N.
+    - '3'
+  - - ''
+    - ''
+    - 12 žoldů na jména osob
+    - 46 přeplatků[^4]
+- typ: odstavec
+  de: |-
+    Nun mag der Hauptman / Fendtrich / Leutenampt vnd Schreiber / jhre Namen einbringen / doch das sie nicht nach einander kommen / vnd der spielleute verbesserung haben sie zugleich zutheilen.
+  cs: |-
+    Nyní mohou hejtman, praporečník, poručík a písař vnést svá jména, ale tak, aby nešla za sebou. A přilepšení hudebníků si mají rozdělit rovným dílem.
+poznamky:
+- n: 1
+  text: V tisku chybně „Seysiger“ místo „Reysiger“.
+- n: 2
+  text: |-
+    Důstojníci takto brali další žoldy: na své jméno, na pacholky i na pacholata zapsaná jako válečníci.
+- n: 3
+  text: |-
+    Křestní jména ve vzorových rejstřících ponecháváme v podobě tisku; „N.“ stojí místo příjmení, místa, dne nebo roku.
+- n: 4
+  text: |-
+    Položky dávají 47 přeplatků. Jedno nebo dvě čísla snad měla mít přeškrtnuté j, tedy půl žoldu; viz poznámku na [[155|s. 155]].

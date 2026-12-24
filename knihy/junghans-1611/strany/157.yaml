@@ -1,0 +1,95 @@
+id: '157'
+list: '157'
+strana: recto
+sken: 181
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - - daran abgezogen /
+    - an Wehre /
+    - 3. fl.
+  - - ''
+    - Lauffgelt /
+    - 2. fl.
+  - - ''
+    - Lehnunge /
+    - 1. fl.
+  cs:
+  - - 'z toho sraženo:'
+    - na zbraň {Wehre}
+    - 3 zl.
+  - - ''
+    - běžné {Lauffgelt}
+    - 2 zl.
+  - - ''
+    - záloha na žold {Lehnunge}
+    - 1 zl.
+- typ: odstavec
+  de: |-
+    12. fl. an Golde / Engellotten / vnd gülden Löwen / 3. fl. an Königs örtern vnd Regalen / 1. fl. an Margengroschen / Stübern vnd vierpfenniger / bare bezalung kriegen.
+  cs: |-
+    12 zlatých ve zlatě, angelotech a zlatých lvech, 3 zlaté ve čtvrtkách královského tolaru a reálech, 1 zlatý v mariánských groších, stüverech {Stübern} a čtyřfenících dostal vyplaceno hotově.[^1]
+- typ: odstavec
+  de: |-
+    Solcher weise vnd gestalt / soll man das gantze Fendtlein bezahlen / vom höchsten biß zum nidrigsten / allein man muß ein groß Register machen / vnd nur vier oder fünff Personen auff ein Blat schreiben / damit genug spacium bleibet / das man 3. oder viermal darnach bezahlen kan / ehe man ein ander vnd new Register macht / ist es dann sach / das noch etliche Schult stehet / in alten Registern / so soll man mit einem jedem Kriegsman richtig abrechnen / vnd den Rest in das newe Register setzen / vmb der kürtze vnd richtigkeit willen / so darff der Munsterschreiber ein andermal nicht in allen Registeren suchen / vnd mit vielem Kopffbrechens langweilig zu recht kommen.
+  cs: |-
+    Tímto způsobem se má vyplatit celý praporec, od nejvyššího až po nejnižšího. Jen je třeba pořídit velký rejstřík {Register} a na jeden list psát pouze čtyři nebo pět osob, aby zbylo dost místa a dalo se podle něj vyplácet třikrát nebo čtyřikrát, než se udělá jiný, nový rejstřík. Stane-li se pak, že ve starých rejstřících ještě zůstává nějaký dluh, má se s každým válečníkem {Kriegsman} řádně zúčtovat a zbytek zapsat do nového rejstříku, pro stručnost a správnost. Přehlídkový písař {Munsterschreiber} pak příště nemusí hledat ve všech rejstřících a s velkým lámáním hlavy se zdlouhavě dopočítávat.
+- typ: odstavec
+  de: |-
+    Item so soll auch ein Munsterschreiber nicht so vnuerdrossen sein / vnd einem jeden Kriegsman die Münst verzeichnen / bey die abrechnung / was er hinweg treget / an Goldt vnd Silber Müntze / wie dann des Lands geb vnd genge ist / oder genennet mag werden. Dan die Kriegsleute jrren sich offt / vnd bringen das Geldt wider so muß man dan ein newe Rechnung mit jhnen machen / vnd sagen / schnarchen vnd pochen dennoch woll / man thue jhnen vnrecht / wann es aber so eigentlich auffgeschriben ist / so kan man sie baldt hierinnen bescheiden.
+  cs: |-
+    Dále se také přehlídkový písař nemá nechat odradit[^2] a má každému válečníkovi při zúčtování poznamenat minci, kterou si odnáší, zlatou i stříbrnou, tak jak je v zemi běžná nebo jak se jmenuje. Válečníci se totiž často mýlí a nosí peníze zpátky; pak se s nimi musí účtovat znovu a oni přesto prskají, vyhrožují a říkají, že se jim děje křivda. Je-li to však takto přesně zapsáno, lze jim to hned vysvětlit.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    22. Zalregister / auff ein ander weiß / wo die knechte haben Lehengelt / Commißbrodt / Wein / Bier / Fleisch / Käß Butter / Speck / Hering / Fisch / vnd dergleichen bekommen / vnd darnach abgezogen wirdt / so sie drey vier oder fünff Monat soldt miteinander bekommen / vnd sonderlich wo alte vnd newe Knechte durch einander / vnd vngleich im Monat seyn.
+  cs: |-
+    22. Výplatní rejstřík {Zalregister} jiným způsobem: když knechti {knechte} dostávali zálohu na žold, komisní chléb, víno, pivo, maso, sýr, máslo, slaninu, sledě, ryby a podobně a potom se jim to sráží, když dostanou žold za tři, čtyři nebo pět měsíců najednou, a zvláště když jsou staří a noví knechti promíšeni a nemají odslouženo stejně měsíců
+- typ: nadpis
+  uroven: 3
+  de: Schützen.
+  cs: Střelci {Schützen}
+- typ: odstavec
+  de: |-
+    Clauß N. von N. hat bey dem Herrn 7. Monat / daran empfangen 4. Monat / rest jhm noch 3. Monat. – 6. fl.
+  cs: |-
+    Clauß N. z N.[^3] má u pána 7 měsíců, z toho dostal 4 měsíce, zbývají mu ještě 3 měsíce. – 6 zlatých[^4]
+- typ: tabulka
+  de:
+  - - abgezogen
+    - 2. fl. an der Wehre / die ist nun gar bezalt.
+  - - ''
+    - 2½. fl. Lauffgelt.
+  - - ''
+    - 6. fl. für Rantzion / da er vom Feinde gefangen ward.
+  - - ''
+    - 8. fl für Commiß vnd Prouiandt.
+  - - ''
+    - 4½. fl. Herrnlehnung.
+  cs:
+  - - 'sraženo:'
+    - 2 zl. na zbraň, ta je nyní zcela zaplacena
+  - - ''
+    - 2½ zl. běžné
+  - - ''
+    - 6 zl. na výkupné {Rantzion}, když ho zajal nepřítel
+  - - ''
+    - 8 zl. na komis {Commiß} a proviant {Prouiandt}
+  - - ''
+    - 4½ zl. zálohy od pána[^5]
+poznamky:
+- n: 1
+  text: |-
+    Zúčtování patří ke Christoffovi N. z N., jehož zápis (měsíční žold 20 zl.) stojí na konci [[156|předchozí strany]]. Srážky 6 zl. a vyplacené částky 12, 3 a 1 zl. dávají 22 zl., o dva víc než žold, stejně jako u George N.
+- n: 2
+  text: |-
+    V tisku „nicht so vnuerdrossen“ (doslova „ne tak neúnavný“); podle smyslu má stát „verdrossen“ (otrávený, líný).
+- n: 3
+  text: Křestní jména ve vzorových rejstřících ponecháváme v podobě tisku.
+- n: 4
+  text: Částka v pravém sloupci je měsíční žold.
+- n: 5
+  text: |-
+    Srážky dávají 23 zl., ale za tři zbývající měsíce po 6 zl. patřilo muži jen 18 zl. Přebytek zmíněný na [[158|další straně]] by mu tedy nezbyl; příklad v předloze nevychází.

@@ -1,0 +1,102 @@
+id: '166'
+list: '166'
+strana: verso
+sken: 190
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: tabulka
+  de:
+  - - ''
+    - Besoldung.
+    - ''
+  - - Friederich von N.
+    - 12. fl.
+    - ist zu N. gestorben.
+  - - Tobias von N. wardt die Lücke gegeben.
+    - ''
+    - ist vom Fendlin gezogen / ohne Paßport.
+  - - Vrban von N.
+    - 12. fl.
+    - ist zum Wagenmeister gesetzt.
+  - - Simon von N. die Lücke wider gegeben.
+    - ''
+    - ist zu N. gestorben.
+  - - Reinhard von N. in die Lücke gestelt.
+    - ''
+    - hat sein paßport bekommen.
+  - - Philips von N.
+    - 12. fl.
+    - ist vor N. im sturm todt blieben.
+  - - Bartholomeus von N. in die Lücke kommen.
+    - ''
+    - ist zum Schelmen worden / vnd ohne paßport vom Fendlin gelauffen.
+  - - Daniel von N. an seinen platz kommen.
+    - ''
+    - ist N. gehenckt worden.
+  cs:
+  - - ''
+    - žold {Besoldung}
+    - ''
+  - - Friederich z N.
+    - 12 zl.
+    - zemřel v N.
+  - - Tobias z N.; byla mu dána mezera {Lücke}
+    - ''
+    - odtáhl od praporce {Fendlin} bez průvodního listu {Paßport}
+  - - Vrban z N.
+    - 12 zl.
+    - je dosazen za vozmistra {Wagenmeister}
+  - - Simon z N.; mezera zase dána jemu
+    - ''
+    - zemřel v N.
+  - - Reinhard z N.; postaven do mezery
+    - ''
+    - dostal svůj průvodní list
+  - - Philips z N.
+    - 12 zl.
+    - zůstal mrtev při útoku {sturm} před N.
+  - - Bartholomeus z N.; přišel do mezery
+    - ''
+    - stal se padouchem a utekl od praporce bez průvodního listu
+  - - Daniel z N.; přišel na jeho místo
+    - ''
+    - byl [v] N. oběšen
+- typ: odstavec
+  de: |-
+    Diese Form vnd weise ist am richtigsten mit Löckenregistern zu halten / sonderlich wo scharpffe Feldhern seyn / die den Sachen eygentlich nachdencken / dann es ist zurechnen ein Todten register.
+  cs: |-
+    Tato podoba a způsob je pro vedení rejstříků mezer[^1] nejsprávnější, zvláště tam, kde jsou přísní váleční páni {Feldhern}, kteří o věcech důkladně přemýšlejí. Dá se totiž považovat za rejstřík mrtvých.
+- typ: nadpis
+  uroven: 3
+  de: Weiter.
+  cs: Dále
+- typ: odstavec
+  de: |-
+    Zu dem Zalregister so setze man alle newe noch ankünfftige Namen auff den erst gemunsterten rechten Namen / vnd mag auch auff denselben Namen gut gethan werden vnd die Besoldung empfahen / wiewol mancher machs auff ein andere art / nach seinem Kopff / vnd weiß darnach offt auff ein eyl nicht / wo er drinnen ist / verwirret die Namen durch einander / das gibet weitleufftige Arbeit / darumb ist die beste meinung / das allewege der Hauptman dem newen Kriegßman anzeigen / in weß Lücken er jhn gestellet hat / vnd auff dieselbe Besoldung gut gethan / wie folget.
+  cs: |-
+    Ve výplatním rejstříku {Zalregister} ať se všechna nová, teprve přibývající jména zapisují k prvnímu, na přehlídce zapsanému pravému jménu; na totéž jméno mohou být noví muži také uznáni a brát žold. Leckdo to ovšem dělá jinak, podle své hlavy, a potom často ve spěchu neví, kde v rejstříku vlastně je. Jména poplete a nadělá si spoustu práce. Nejlepší je proto, aby hejtman {Hauptman} novému válečníkovi {Kriegßman} vždy oznámil, do čí mezery ho postavil a uznal na tentýž žold, jak následuje.
+- typ: tabulka
+  de:
+  - - Volbreckt von N. ist der achte Namen im Register.
+    - |-
+      14. fl. Rudolff N. von N. vnterhalten / den N. Anno auff die Besoldung gethan
+  - - George von N. ist der 12. namen im Register
+    - |-
+      14. fl. Elias von N. vnderhalten / den N. Anno auff die Besoldung angenommen.
+  - - ''
+    - Jacob von N. zum andern mal auff die Lücke vnterhalten.
+  cs:
+  - - Volbreckt z N. je osmé jméno v rejstříku {Register}
+    - |-
+      14 zl. Rudolff N. z N. přijat do služby dne N. léta [N.], zapsán na ten žold
+  - - George z N. je 12. jméno v rejstříku
+    - 14 zl. Elias z N. přijat do služby dne N. léta [N.], vzat na ten žold
+  - - ''
+    - Jacob z N. jako druhý přijat na tu mezeru[^2]
+poznamky:
+- n: 1
+  text: V tisku „Löckenregistern“ místo „Lückenregistern“ – tisková chyba.
+- n: 2
+  text: |-
+    „Zum andern mal“ (podruhé) znamená, že místo bylo obsazeno už druhým nástupcem.

@@ -1,0 +1,221 @@
+id: '026'
+list: '26'
+strana: verso
+sken: 50
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    wille vnd meinung / Zu vrkundt vnsers auffgedruckten Secrets / vnd geben auff vnserm Hauß Arnspurg / den 13. tag des Mouats May / Anno / etc. 87.
+  cs: |-
+    vůle a mínění. Na svědectví toho [je zde] přitištěna naše sekretní pečeť {Secrets}. Dáno na našem domě v Arnsbergu 13. dne měsíce[^1] května léta atd. 87.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Verzeichnuß der Pferdt / so diß 98. Jar in Hungarn sollen gebraucht werden.
+  cs: Soupis koní, kterých se má tohoto roku 98 užít v Uhrách
+- typ: tabulka
+  de:
+  - - Erstlich Graff von Hohenlo
+    - '1000.'
+  - - Rudolpff Marschalck
+    - '1000.'
+  - - Schlesniger
+    - '1400.'
+  - - Wallonen
+    - '1000.'
+  - - Collonitscher
+    - '1000.'
+  - - Lidhawer
+    - '1000.'
+  - - Graff von Thurn
+    - '1000.'
+  - - Auß dem Reich
+    - '1000.'
+  - - Cosagger
+    - '1000.'
+  - - Ertzhertzog Maximilian
+    - '1000.'
+  - - Summa der Pferdt
+    - '10400.'
+  cs:
+  - - Předně hrabě z Hohenlohe
+    - '1000'
+  - - Rudolf Marschalk
+    - '1000'
+  - - Slezané[^2]
+    - '1400'
+  - - Valoni
+    - '1000'
+  - - Kollonitschovi [jezdci]
+    - '1000'
+  - - Litevci[^3]
+    - '1000'
+  - - Hrabě z Thurnu
+    - '1000'
+  - - Z Říše
+    - '1000'
+  - - Kozáci
+    - '1000'
+  - - Arcivévoda Maxmilián
+    - '1000'
+  - - Součet koní {Pferdt}
+    - 10 400
+- typ: nadpis
+  uroven: 2
+  de: Verzeichnuß deß Volcks zu Fuß.
+  cs: Soupis pěšího lidu
+- typ: tabulka
+  de:
+  - - Morsperg
+    - '4000.'
+  - - Graff von Sältz
+    - '4000.'
+  - - Roswurm
+    - '4000.'
+  - - Gall
+    - '3000.'
+  - - Preyner
+    - '3000.'
+  - - Schlesniger
+    - '2000.'
+  - - Peische
+    - '15000.'
+  - - Wallonen
+    - '6000.'
+  - - Vngarn
+    - '20000.'
+  - - Pabstliche Heil.
+    - '5000.'
+  - - Summa deß Fußvolcks
+    - '52500.'
+  cs:
+  - - Mörsberg
+    - '4000'
+  - - Hrabě ze Sulzu[^4]
+    - '4000'
+  - - Russwurm
+    - '4000'
+  - - Gall
+    - '3000'
+  - - Breuner
+    - '3000'
+  - - Slezané
+    - '2000'
+  - - Peische[^5]
+    - 15 000
+  - - Valoni
+    - '6000'
+  - - Uhři
+    - 20 000
+  - - Jeho papežská Svatost
+    - '5000'
+  - - Součet pěchoty {Fußvolcks}
+    - 52 500[^6]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Ein kurtze Summaria vnd Verzeignuß / der Obersten / vnd allerley Nationen Kriegsvolck / zu Roß vnd zu Fuß / so der König zu Hispanien / wider die Kron Franckreich gebraucht / vnd hinein geführt / Anno 1558.
+  cs: |-
+    Krátký souhrn a soupis plukovníků a válečného lidu všelikých národů, jízdního i pěšího, kterého španělský král užil proti francouzské koruně a do Francie přivedl léta 1558
+- typ: nadpis
+  uroven: 3
+  de: Deutsche Pferde.
+  cs: Němečtí koně
+- typ: tabulka
+  de:
+  - - Graff Joachim von Brandenburg
+    - 1000 Pferde.
+  - - Der Hertzog von Hollstein
+    - 1000 Pferde.
+  - - Hertzog Ernst von Grünenhagen / Marsch. vber Deutsche Nationen
+    - 1000 Pferde.
+  - - Graff Peter Ernst von Manßfeld
+    - 1000 Pferde.
+  - - Graff Günther von Schwartzenburg
+    - 1000 Pferde.
+  - - Graff Wolff von Schönburg
+    - 1000 Pferde.
+  - - |-
+      Der Herr von Bernstein / Ritter auß Böhmen / von dem Orden deß Gülden Fluß.
+    - 1000 Pferde.
+  - - Summa
+    - 7000. Pferde.
+  cs:
+  - - Hrabě Jáchym z Brandenburku
+    - 1000 koní {Pferde}
+  - - Vévoda holštýnský
+    - 1000 koní
+  - - Vévoda Arnošt z Grubenhagenu,[^7] maršálek nad německým národem
+    - 1000 koní
+  - - Hrabě Petr Arnošt z Mansfeldu
+    - 1000 koní
+  - - Hrabě Günther ze Schwarzburgu
+    - 1000 koní
+  - - Hrabě Wolf ze Schönburgu
+    - 1000 koní
+  - - Pan z Pernštejna,[^8] rytíř z Čech, z řádu Zlatého rouna
+    - 1000 koní
+  - - Součet
+    - 7000 koní
+- typ: nadpis
+  uroven: 3
+  de: Deß Herren von Bende seine Reuter.
+  cs: Jezdci pána z Bende
+- typ: tabulka
+  de:
+  - - Graff Wilhelm von Nassaw.
+    - 150. Pf.
+  - - Der Graff von Egemondt.
+    - 150. Pf.
+  - - Der Graff von Horn
+    - 150. Pf.
+  - - Chanstuerda Bemeren
+    - 150. Pf.
+  - - Der Graff von Megen.
+    - 150. Pf.
+  - - Der Herr von Callain.
+    - 150. Pf.
+  cs:
+  - - Hrabě Vilém z Nasavska[^9]
+    - 150 koní
+  - - Hrabě z Egmontu
+    - 150 koní
+  - - Hrabě z Hoornu
+    - 150 koní
+  - - Chanstuerda Bemeren[^10]
+    - 150 koní
+  - - Hrabě z Megenu
+    - 150 koní
+  - - Pán z Callainu
+    - 150 koní
+poznamky:
+- n: 1
+  text: V tisku „Mouats“ místo „Monats“ (převrácené n). Rok je 1587.
+- n: 2
+  text: V tisku „Schlesniger“, zřejmě tisková chyba za „Schlesinger“.
+- n: 3
+  text: |-
+    V tisku „Lidhawer“; pravděpodobně Litevci (Littawer); může však jít i o jméno velitele.
+- n: 4
+  text: |-
+    V tisku „Sältz“; pravděpodobně hrabě ze Sulzu, jeden z tehdejších císařských plukovníků v Uhrách.
+- n: 5
+  text: |-
+    „Peische“ – nejasné, zřejmě zkomolený název národa nebo jméno. Číslo 15 000 je patrně tisková chyba za 1500 (viz poznámku k součtu).
+- n: 6
+  text: |-
+    Položky v tisku dávají 66 000. Součet 52 500 však vychází přesně, má-li „Peische“ 1500 mužů místo 15 000.
+- n: 7
+  text: V tisku „Grünenhagen“; Arnošt, vévoda brunšvicko-grubenhagenský.
+- n: 8
+  text: |-
+    V tisku „Bernstein“ a „Gülden Fluß“ (místo „Vließ“, rouno); podle řádu Zlatého rouna pravděpodobně Vratislav z Pernštejna.
+- n: 9
+  text: |-
+    „Herren von Bende“ je zřejmě nepochopený název nizozemských ordonančních rot (franc. bandes d’ordonnance, něm. Bende): následuje výčet nizozemských pánů, z nichž každý vedl takovou rotu. Podobný soupis „Benden Reutter“ z tažení roku 1554 má Solms (1559, 7. kniha, list 11). Seznam pokračuje na [[027|s. 27]].
+- n: 10
+  text: |-
+    Jméno je zkomolené; druhá část snad znamená Beveren (u Solmse „Befern“). „Callain“ o dva řádky níže je možná Lalaing.

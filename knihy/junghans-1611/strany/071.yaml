@@ -1,0 +1,46 @@
+id: '071'
+list: '71'
+strana: recto
+sken: 95
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vnd Antwort verhört werden / vnd bescheid erlangen / nach ordnung vnnd brauch / was billich vnd recht ist.
+  cs: |-
+    i odpověď vyslechnut a podle řádu a obyčeje se mu má dostat rozhodnutí, jaké je po právu a spravedlivé.
+- typ: nadpis
+  uroven: 3
+  de: Weiter bericht.
+  cs: Další poučení
+- typ: odstavec
+  de: |-
+    WAnn was wichtiges vor dem Rechten vorzubringen ist / so soll ein jeder Kläger oder Beklagter einen Vorsprecher auß dem Rechten begeren / Ists dann sach / das jhn bedünckt gefehrlich zu seyn / das ein Richter vrtheilen vnd auch Vorsprecher seyn soll / vnd er weiß sonst einen ehrlichen wollberedten Mann in dem Vmbstandt / vnnd ausser dem Rechten / so mag er jhn woll sein wort zuthun gebrauchen / es muß jhm vergünnet werden.
+  cs: |-
+    Má-li se před soud přednést něco důležitého, má si každý žalobce i obžalovaný vyžádat řečníka {Vorsprecher} z přísedících soudu {Rechten}. Zdá-li se mu však nebezpečné, aby přísedící {Richter} soudil a zároveň byl řečníkem, a ví-li o jiném čestném a výmluvném muži v kruhu přihlížejících {Vmbstandt} a mimo soud, smí ho užít, aby vedl jeho slovo; musí mu to být povoleno.
+- typ: odstavec
+  de: |-
+    Item / es sol sich auch ein jeder Vorsprecher woll bedencken / vnnd die sachen nach weile vorbringen / damit er verstendige wort macht / vnd nicht jrrig werde / Dargegen sollen jhm die Richter vnnd der Schultheiß nicht verursachen / das er erschrecke oder verstumme vor dem Recht.
+  cs: |-
+    Dále se má také každý řečník dobře rozmyslet a věc přednášet beze spěchu, aby mluvil srozumitelně a nespletl se. Přísedící a rychtář {Schultheiß} zase nemají zavdat příčinu, aby se před soudem polekal nebo oněměl.
+- typ: odstavec
+  de: |-
+    Item / da ein Beklagter auffschub des Rechten begert / biß auff dem andern oder dritten Rechstag / damit er nicht vbereylet werde / vnd seine Missethat besser zeugnuß vnd beweiß zu seinem besten in das Recht einbringen möchte / so muß der Schultheiß eine Vmbfrage thun / vnd mit Recht erkent werden / darnach die sachen seyn / so mag man jm von dem ersten Rechstage biß zum andern / vom anderen biß zum dritten Rechstage auffschub geben.
+  cs: |-
+    Dále, žádá-li obžalovaný odklad soudu do druhého nebo třetího soudního dne {Rechstag}, aby se s ním nejednalo ukvapeně a aby mohl o svém provinění přinést k soudu lepší svědectví a důkaz ve svůj prospěch, musí se rychtář dotázat přísedících {Vmbfrage} a rozhodne se podle práva. Podle povahy věci se mu smí povolit odklad od prvního soudního dne do druhého a od druhého do třetího.
+- typ: nadpis
+  uroven: 3
+  de: Item der Proffoß.
+  cs: Dále profous {Proffoß}
+- typ: odstavec
+  de: |-
+    HErr Schultheiß / Ich beger einen vorsprecher N. N. in der banck / der meine klage zu Recht vorbringet / ich bitte mir denselben zu vergünnen. Der Schultheiß antwortet / Ja / er sey euch vergünnet / Herr Schultheiß / Ich bitte vnnd beger weiter N. N. zu einem Beystandt in meinem Raht / damit ich meine Anklage mag recht anbringen. Der Schultheiß antwortet / Ja / er sey euch vergünnet / Begert der Proffoß zween oder drey Man in seinem Raht / die müssen jm vergünt werden / oder weiter nicht.
+  cs: |-
+    „Pane rychtáři, žádám za řečníka N. N. ze soudní lavice {banck}, aby přednesl mou žalobu k soudu; prosím, abyste mi ho povolili.“ Rychtář odpoví: „Ano, budiž vám povolen.“ – „Pane rychtáři, prosím a žádám dále N. N. za pomocníka {Beystandt} do své rady, abych mohl svou žalobu správně přednést.“ Rychtář odpoví: „Ano, budiž vám povolen.“ Žádá-li profous do své rady dva nebo tři muže, musejí mu být povoleni; víc však ne.
+- typ: odstavec
+  de: |-
+    Wann nun diese Beystände einer nach dem andern mit erlaubnuß des Schultheissen ist auffgestanden / vnd auß dem Recht zu dem Proffosen gangen / so muß der Beklagte auch einen Vorsprecher vnd Beystandt von dem Schultheiß bitten vnd begeren / welcher dann dem Gefangenen oder Beklagten geliebet / vnd haben wil. Wann solches geschehen / so gehet der Proffoß mit seinem Vorsprecher vnd Beystandt allein an einem ort / vnnd berahtschlagen sich / alsdann trit er vor Recht / vnnd bringet seine klage für. Deßgleichen lest der Proffoß den Gefangenen durch den Regiments diener oder Steckenknecht in verschlossenen banden mit seinen Vorsprecher vnd Beystandt auch an einen sondern ort allein gehen / vnnd sich berahtschlagen / alsdan vor Recht gegen antwort auff die Klage vorbringen.
+  cs: |-
+    Když tito pomocníci s dovolením rychtáře jeden po druhém vstali a odešli ze soudu k profousovi, musí i obžalovaný prosit a žádat rychtáře o řečníka a pomocníka, a to toho, který je vězni čili obžalovanému milý a kterého chce mít. Když se to stane, odejde profous se svým řečníkem a pomocníkem sám stranou a poradí se; potom předstoupí před soud a přednese svou žalobu. Stejně tak dá profous vězně, spoutaného v uzamčených okovech, odvést plukovním sluhou čili profousovým pacholkem {Steckenknecht} s jeho řečníkem a pomocníkem také na zvláštní místo o samotě, aby se poradili a potom před soudem přednesli odpověď na žalobu.

@@ -1,0 +1,46 @@
+id: '072'
+list: '72'
+strana: verso
+sken: 96
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Wie sich ein Vorsprecher ins Recht eindingen sol / es sey welcher Parthey es wolle.
+  cs: |-
+    Jak si má řečník {Vorsprecher} u soudu vymínit své výhrady, ať zastupuje kteroukoli stranu
+- typ: odstavec
+  de: |-
+    HErr Schultheiß / wollet jhr mir vergünnen diesem gegenwertigen guten Gesellen sein wort zu reden / jhn selbst / oder mich von seinet wegen hören? Der Schultheiß antwort / Ja / es sey euch vergünnet / zu reden was euch noht ist. So wil ich mich alhier vor dem Recht / vnd in dem Rechten eingedinget haben / alle das jenige / was diß Keyserliche Recht vermag / ob ich weniger oder mehr reden würde / als ich von gegenwertigem Mann vnd seinem Raht bericht bin / auch das seine oder meine Wort nichts gelten sollen / will ich mir zuuor behalten haben / das jhr möget wandel von mir nemen zuuerstehen / vom ersten zum anderen / vom anderen zum dritten / biß auff seine selbst eigene Antwort / das sein Mund ja darzu spricht. Wo ich aber seinen handel oder sachen in verhindernuß brechte / vnd mit Worten seumig / es were im ersten / anderen oder dritten Rechtstage / oder wer aller ding zu wenig / so soll er macht haben / einen andern zu nemen / so wil ich mit willen abtretten / doch mir meiner Ehren ohne schaden vnnd nachtheil / vnd das ich wider an meinen Platz tretten mag / wo ich zuuor gewesen bin. Hierauff beger ich Raht / Sprach vnd vmbfrag / von einem Richter zu dem andern / wie dann breuchlich ist / damit die Göttliche Warheit an tag kommen mag / vnd vnserm Rechten genüge geschicht.
+  cs: |-
+    „Pane rychtáři {Schultheiß}, dovolíte mi vést slovo tohoto přítomného dobrého druha {guten Gesellen} a chcete vyslechnout jeho samého, nebo mě jeho jménem?“ Rychtář odpoví: „Ano, budiž vám dovoleno mluvit, čeho je vám třeba.“ – „Chci si tedy zde před soudem a u soudu {Rechten} vymínit všechno, co toto císařské právo dovoluje: kdybych řekl méně nebo více, než jak mě tento přítomný muž a jeho rádce zpravili, ať jeho ani má slova neplatí. To si chci předem vyhradit: že totiž ode mne smíte přijmout opravu,[^1] od prvního k druhému, od druhého ke třetímu, až k jeho vlastní odpovědi, kdy k tomu jeho ústa řeknou ano. Kdybych však jeho při nebo věc zdržel nebo v řeči něco zanedbal, ať první, druhý, nebo třetí soudní den, nebo kdybych na to vůbec nestačil, má mít moc vzít si jiného. Pak chci dobrovolně odstoupit, avšak bez škody a újmy na své cti a tak, abych se směl vrátit na místo, kde jsem byl předtím. Nato žádám o radu, rozmluvu a dotazování {vmbfrag} od jednoho přísedícího {Richter} k druhému, jak je obyčejem, aby vyšla najevo Boží pravda a našemu soudu se stalo zadost.“
+- typ: odstavec
+  de: |-
+    Ferner so soll der Gerichtsschreiber Klage vnnd Antwort von beyden Partheyen gegen einander mit fleiß auffschreiben / das sol der Proffoß auff die ander Klage begeren von dem Schultheiß / das es mag offentlich dem Volck vorlesen werden im Rechten.
+  cs: |-
+    Dále má soudní písař {Gerichtsschreiber} pečlivě zapsat žalobu i odpověď obou stran proti sobě. Při druhé žalobě má profous {Proffoß} rychtáře požádat, aby to bylo u soudu veřejně přečteno lidu.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Folget ein Vrtheil vber einen / der den Todt verschuldt hat / mit dem Schwerdt / oder mit dem Strang am Galgem oder nach Kriegsgebrauch an einen Baum / vnd in dreyen tagen wider abzunemen / vnd begraben.
+  cs: |-
+    Následuje rozsudek {Vrtheil} nad tím, kdo zasloužil smrt: mečem, nebo provazem na šibenici či podle válečného obyčeje na stromě, odkud má být po třech dnech sňat a pohřben
+- typ: odstavec
+  de: |-
+    WAnn das Vrtheil außgesprochen ist / so lest der Schultheiß den armen Sünder fürs Recht fordern / vnd fraget jn / ob er wil wissen was jm Vrtheil vnd Recht gegeben vnd erkant hab / das soll jhm durch den Gerichtsschreiber vorgelesen werden / wie folgt:
+  cs: |-
+    Když je rozsudek vynesen, dá rychtář předvolat ubohého hříšníka před soud a zeptá se ho, zda chce vědět, co mu rozsudek a právo daly a přiřkly. To mu má soudní písař přečíst takto:
+- typ: odstavec
+  de: |-
+    Auff heut dato den N. N. dieses jetztlauffenden Jahrs / ist auff die schwere / angebrachte Klage des Proffosen / auch auff N. N. gegentheils verantwortung / rede vnd widerrede / zu beyden theilen / verlesner Kundtschafft / auch auff des Beklagten selbst eigen bekentnuß auff beyden theilen recht zu seyn / durch den Schultheiß sampt den Rechten / durch einer einhelligen Vmbfrag zu Recht erkent worden / Das der Proffoß gemelten N. N. von
+  cs: |-
+    „Dnešního dne N. N. tohoto běžícího roku bylo na těžkou žalobu, kterou podal profous, též na obhajobu protistrany N. N., na řeč a odpor obou stran, na přečtené svědectví {Kundtschafft} a také na vlastní doznání obžalovaného, aby se oběma stranám stalo po právu,[^2] rychtářem i soudem po jednomyslném dotázání po právu nalezeno, že profous má řečeného N. N. z
+poznamky:
+- n: 1
+  text: |-
+    „wandel“ – oprava řeči. Řečníkův omyl nemá straně škodit: výpověď lze opravit napoprvé, podruhé i potřetí a rozhoduje teprve vlastní „ano“ zastupovaného. Srov. Fronsberger 1564, l. LXXII v.
+- n: 2
+  text: |-
+    „auff beyden theilen recht zu seyn“ – větná stavba formule je v tisku porušená, překlad podle smyslu.

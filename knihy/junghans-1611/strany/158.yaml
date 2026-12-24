@@ -1,0 +1,185 @@
+id: '158'
+list: '158'
+strana: verso
+sken: 182
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: den vberleyen Rest an barem Gelde hinweg getragen.
+  cs: Přebývající zbytek si odnesl v hotovosti.
+- typ: odstavec
+  de: |-
+    Valten N. von N. hat 4. Monat bey Herrn / vnnd 1½. bekommen / rest 1½. Monat. – 6. fl.
+  cs: |-
+    Valten N. z N. má u pána 4 měsíce a dostal 1½, zbývá 1½ měsíce.[^1] – 6 zlatých
+- typ: tabulka
+  de:
+  - - abgezogen
+    - 2. fl. an der Wehre / rest noch 2. fl.
+  - - ''
+    - 2. fl. für Commiß.
+  - - ''
+    - 1. fl. Lehnung den Rest hinweg getragen.
+  cs:
+  - - 'sraženo:'
+    - 2 zl. na zbraň {Wehre}, zbývají ještě 2 zl.
+  - - ''
+    - 2 zl. na komis {Commiß}
+  - - ''
+    - 1 zl. zálohy {Lehnung}; zbytek si odnesl
+- typ: odstavec
+  de: |-
+    Daniel N. von N. hat 5. Monat beym Herrn / vnd 2. Monat bekommen / 3. Monat im Rest. – 6. fl.
+  cs: |-
+    Daniel N. z N. má u pána 5 měsíců a dostal 2 měsíce, 3 měsíce zbývají. – 6 zlatých
+- typ: tabulka
+  de:
+  - - abgezogen
+    - 3. fl. an der Wehre rest nach 1. fl.
+  - - ''
+    - 2. fl. Lehnung / den Rest in Beutel bekommen.
+  cs:
+  - - 'sraženo:'
+    - 3 zl. na zbraň, zbývá ještě 1 zl.
+  - - ''
+    - 2 zl. zálohy; zbytek dostal do měšce
+- typ: odstavec
+  de: |-
+    Hans N. von N. hat bey dem Herrn 6. Monat / vnd 3½. Monat bekommen / rest jhm noch 2½. Monat. – 6. fl.
+  cs: |-
+    Hans N. z N. má u pána 6 měsíců a dostal 3½ měsíce, zbývá mu ještě 2½ měsíce. – 6 zlatých
+- typ: tabulka
+  de:
+  - - abgezogen
+    - 2. fl. an der Wehre / die ist nun bezalt.
+  - - ''
+    - 1½. fl. für andere Puluerflaschen / als er die ander verlohren hatte.
+  - - ''
+    - 5. fl. für Commiß.
+  - - ''
+    - 3. fl. für Lehnung / den Rest hinweg getragen.
+  cs:
+  - - 'sraženo:'
+    - 2 zl. na zbraň, ta je nyní zaplacena
+  - - ''
+    - 1½ zl. za jinou prachovnici {Puluerflaschen}, protože tu první ztratil
+  - - ''
+    - 5 zl. na komis
+  - - ''
+    - 3 zl. na zálohu; zbytek si odnesl
+- typ: odstavec
+  de: |-
+    Lambert N. von N. hat 2½. Monat bey dem Herrn / vnd 1½. bekommen / Rest 1. Monat. – 6. fl.
+  cs: |-
+    Lambert N. z N. má u pána 2½ měsíce a dostal 1½, zbývá 1 měsíc. – 6 zlatých
+- typ: tabulka
+  de:
+  - - abgezogen
+    - 2. fl. an der Wehre / Rest 4. fl.
+  - - ''
+    - 1. fl. Lauffgelt.
+  - - ''
+    - 2. fl. für Commiß.
+  - - ''
+    - 1½. fl. Lehnung / den Rest hinweg getragen.
+  cs:
+  - - 'sraženo:'
+    - 2 zl. na zbraň, zbývají 4 zl.
+  - - ''
+    - 1 zl. běžné {Lauffgelt}
+  - - ''
+    - 2 zl. na komis
+  - - ''
+    - 1½ zl. zálohy; zbytek si odnesl[^2]
+- typ: odstavec
+  de: |-
+    Zyrwuß N. von N. hat ein ½. Monat bey dem Herrn / vnnd zu dem Lauffgelde noch auff gut rechnung 2. fl. empfangen / vnd dieweil nichts abgezogen. – 6. fl.
+  cs: |-
+    Zyrwuß N. z N. má u pána půl měsíce a k běžnému dostal ještě 2 zlaté na pozdější vyúčtování; zatím mu nebylo nic sraženo. – 6 zlatých
+- typ: nadpis
+  uroven: 3
+  de: Ein andere weiß.
+  cs: Jiný způsob
+- typ: tabulka
+  de:
+  - - Ziffern zal der Personen vom ersten biß zum letzten.
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '1.'
+    - Andreas von N. gut auff
+    - 22. fl.
+    - '6.'
+    - Barbart von N. gut auff
+    - 12. fl.
+  - - '2.'
+    - Christoff von N. gut auff
+    - 16. fl.
+    - '7.'
+    - Dewuß von N. gut auff
+    - 17. fl.
+  - - '3.'
+    - Hans von N. gut auff
+    - 14. fl.
+    - '8.'
+    - Carl von N. gut auff
+    - 20. fl.
+  - - '4.'
+    - Daniel von N. gut auff
+    - 15. fl.
+    - '9.'
+    - Lenhart von N. gut auff
+    - 18. fl.
+  - - '5.'
+    - Bastian von N. gut auff
+    - 24. fl.
+    - '10.'
+    - Peter von N. gut auff
+    - 10. fl.
+  cs:
+  - - Pořadová čísla osob od první do poslední
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - '1.'
+    - Andreas z N., s nárokem na
+    - 22 zl.
+    - '6.'
+    - Barbart z N., s nárokem na
+    - 12 zl.
+  - - '2.'
+    - Christoff z N., s nárokem na
+    - 16 zl.
+    - '7.'
+    - Dewuß z N., s nárokem na
+    - 17 zl.
+  - - '3.'
+    - Hans z N., s nárokem na
+    - 14 zl.
+    - '8.'
+    - Carl z N., s nárokem na
+    - 20 zl.
+  - - '4.'
+    - Daniel z N., s nárokem na
+    - 15 zl.
+    - '9.'
+    - Lenhart z N., s nárokem na
+    - 18 zl.
+  - - '5.'
+    - Bastian z N., s nárokem na
+    - 24 zl.
+    - '10.'
+    - Peter z N., s nárokem na
+    - 10 zl.
+poznamky:
+- n: 1
+  text: 'Početní chyba předlohy: ze čtyř měsíců po odečtení 1½ zbývá 2½.'
+- n: 2
+  text: |-
+    Srážky dávají 6½ zl., o půl zlatého víc než žold za zbývající měsíc; příklad v předloze nevychází.

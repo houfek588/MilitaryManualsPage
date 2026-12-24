@@ -1,0 +1,59 @@
+id: '147'
+list: '147'
+strana: recto
+sken: 171
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Man schleusset vnd öffnet aber entweder die glieder / oder etwa reyen allein / oder aber glieder vnd reyen zugleich. Vnd soll im schiessen wohl in acht gezogen werden / das man nicht neher als die elenbogen vnnd seyt gewehr reichen zusammen rücke / vnd im öffnen auch nicht zu weit von einander komme.
+  cs: |-
+    Semykají a rozestupují se buď řady {glieder}, nebo jen zástupy {reyen}, anebo řady i zástupy zároveň. A při semykání[^1] je třeba dobře dbát, aby se muži nepřiblížili k sobě víc, než kam sahají lokty a postranní zbraň, a aby se při rozestupování ani příliš nevzdálili.
+- typ: odstavec
+  de: |-
+    4. Item was seye doppelen vnd medijren. Die doppelung geschicht nach den gliedern. Zwar vff mancherley art / deren doch etliche gar verworren vnd beschwerlich zugehen / auch derowegen sehr zur confusion incliniren. Man kan aber vnder andern die duppelung der Reyen auch also anordnen.
+  cs: |-
+    4. Dále, co je zdvojování {doppelen} a půlení[^2]. Zdvojování se děje podle řad, a to mnoha způsoby. Některé z nich jsou však velmi spletité a obtížné, a proto snadno vedou ke zmatku. Mimo jiné se ale dá zdvojování zástupů zařídit i takto.
+- typ: odstavec
+  de: |-
+    Man lesset die Reyen sich linckes vnd rechts doppelen vnd dan zu rück vnd vor sich die glieder schliessen / vnd führet alsdann die zurück geschlossene seytwertz hinder den andern theil. Werden auch mit halb lincks oder recht wider an jhren ort geruffen. als
+  cs: |-
+    Zástupy se nechají zdvojit vlevo a vpravo a potom se řady semknou vzad a vpřed. Ti, kdo se semkli vzad, se pak vedou stranou za druhou část. Povelem vlevo vbok nebo vpravo vbok se zase volají na své místo. Tedy:
+- typ: obrazek
+  soubor: drevorez-171.jpg
+  popis: |-
+    Tři obrazce z kroužků vedle sebe: zdvojování zástupů. Vlevo čtyři řady po čtyřech mužích (muži v zástupu jsou spojeni svislými čárkami), dlouhou svislou čarou rozdělené na dvě poloviny po dvou zástupech; pod tím popisek „Figur deren / so gedoppelt werden sollen“ – obrazec těch, kdo se mají zdvojit. Uprostřed pohyb: dva zástupy po čtyřech mužích, vpravo od nich vodorovné čárky na místě, které opustila druhá polovina, a pod čárkami tato polovina, dva zástupy po čtyřech, která už ustoupila dozadu a zařadí se za první. Vpravo výsledek „Figur der gedoppelten“ – obrazec zdvojených: dva zástupy po osmi mužích.
+- typ: odstavec
+  de: Eben also gehet es auch mit dem doppeln dero glieder.
+  cs: Stejně to jde i se zdvojováním řad.
+- typ: obrazek
+  soubor: drevorez-171b.jpg
+  popis: |-
+    Obrazce z kroužků, čárek a písmen: zdvojování řad. Nahoře nadpis „Figur deren / so gedoppelt werden sollen“ – obrazec těch, kdo se mají zdvojit. Vlevo pod sebou dvě řady čtyř svislých čárek, řada čtyř kroužků a řada čtyř písmen b; vedle čárek vpravo dvě řady po čtyřech kroužcích. Zadní polovina zřejmě postupuje po čárkách vpřed vedle přední. Vpravo čtverec čtyřikrát čtyři: ve dvou horních řadách kroužek vlevo a tři písmena b položená na bok, ve dvou dolních tři písmena b obrácená opačně a kroužek vpravo (horní dvě řady se semykají vlevo, dolní dvě vpravo ke krajnímu muži). Dole výsledek „Figur der gedoppleten“ – obrazec zdvojených: dvě řady po osmi mužích.
+- typ: odstavec
+  de: |-
+    5. Müssen sie auch gewiesen werden / wie sie die glieder vnd reyen verkehren sollen.
+  cs: 5. Musí se jim také ukázat, jak mají řady a zástupy převracet.
+- typ: odstavec
+  de: |-
+    Solches geschicht / wann die glieder nach eröffnung in der rey einander nachgehen / vnd also der am lincken ort gestanden / an den rechten kompt / vel contra. Alß man kehret die glied also.
+  cs: |-
+    To se děje, když po rozestoupení jdou [muži každé] řady zástupem jeden za druhým, takže ten, kdo stál na levém kraji, přijde na pravý, nebo naopak. Řady se tedy převracejí takto:
+- typ: tabulka
+  de:
+  - - Rechts
+    - Lincks.
+  cs:
+  - - Vpravo.[^3]
+    - Vlevo.
+poznamky:
+- n: 1
+  text: |-
+    V tisku „im schiessen“ (při střelbě); podle protikladu „im öffnen“ nejspíš tisková chyba místo „im schliessen“ (při semykání).
+- n: 2
+  text: |-
+    V tisku „medijren“, z latinského mediare: opak zdvojování, návrat zdvojených zástupů nebo řad do původního počtu.
+- n: 3
+  text: |-
+    Popisky patří k obrazci, který je vytištěn až na začátku [[148|další strany]].
