@@ -1,0 +1,33 @@
+id: 018v
+list: '18'
+strana: verso
+sken: 48
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    SI aucune compaignie ou bande par faulte de cueur mauuaisement fault au combat, ou qu'elle se retire d'icelluy par meschanseté & trahison, affin que les aures bandes par elle ne perdent cueur, le coronal ou capitaine doibt deuant elles haultement & publiquement dire que la retraicte d'icelle bande deffaillante a esté faicte par son commandement & conseil, & que nonobstant icelle (sans laquelle il a tousiours cuydé surmonter ses ennemys) qu'elles prennent couraige & volunté de bien faire, ce qu'elles seront aduerties que par le commandement du capitaine icelle bande se sera retirée.
+  cs: |-
+    Jestliže některá rota {compaignie} nebo oddíl v boji z nedostatku odvahy hanebně selže nebo z něj ustoupí z ničemnosti a zrady, má nejvyšší hejtman {coronal} nebo hejtman {capitaine}, aby kvůli ní neztratily odvahu ostatní roty, před nimi hlasitě a veřejně říci, že ústup této selhavší roty se stal na jeho rozkaz a z jeho rozhodnutí a že bez ohledu na ni (vždyť vždycky mínil porazit nepřátele i bez ní) mají nabrat odvahu a vůli bojovat dobře. A učiní to,[^1] budou-li zpraveny, že ona rota ustoupila na hejtmanův rozkaz.[^2]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Pour sçauoir le conseil des ennemys.
+  cs: |-
+    Jak se dozvědět záměry nepřátel
+- typ: odstavec
+  de: |-
+    POur congnoistre, sçauoir, & entendre le conseil & l'entente de ses ennemys deuers eulx soient enuoyez gens fins, cauteleux, & non ignares du fait de la guetre, qui soubz couuerture d'estre fugitifz, soyent explorateurs & espies, & par iceulx soyent pris le temps & lieu propice pour séeller & executer leur entreprinse, selon laquelle, apres auoir
+  cs: |-
+    Aby člověk poznal, vyzvěděl a pochopil záměry a úmysly svých nepřátel, mají se k nim poslat lidé chytří, lstiví a ve válečných věcech nikoli nezkušení, kteří budou pod záminkou, že jsou uprchlíci, dělat vyzvědače a zvědy {espies}. Ti ať si vyberou vhodný čas a místo, aby svůj podnik zpečetili[^3] a provedli, a podle toho ať, až se
+poznamky:
+- n: 1
+  text: |-
+    Tisk má *ce qu'elles seront aduerties*; patrně chybí sloveso, asi *ce qu'elles feront, aduerties que…*
+- n: 2
+  text: |-
+    Srov. Frontinus, Stratagemata II 7, 1–2: Tullus Hostilius a Sulla prohlásili, že odchod Albanů, respektive zběhnutí velitele jízdy, nařídili sami.
+- n: 3
+  text: |-
+    Tisk má *séeller* (zpečetit); možná se míní *celer* (utajit).

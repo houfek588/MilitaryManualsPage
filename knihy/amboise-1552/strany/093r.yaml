@@ -1,0 +1,33 @@
+id: 093r
+list: '93'
+strana: recto
+sken: 197
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    meslassent auecques les gens de cheual de leurs ennemys, ilz se peussent combatre auecques aussi grande aduantage qu'eulx, & pouce faire ie veulx qu'ilz soient armez d'armer, corseletz, ou hallecretz, auecques manches de maille en lieu d'auantbras, auecques morrions, cabassetz, ou autre habillement de teste a la legiere, ayans masse a l'arçon de sa selle: de laquelle ilz puissent combatre, s'il vient au besoing.
+  cs: |-
+    střetli s nepřátelskou jízdou {gens de cheual}, mohli s ní bojovat se stejnou výhodou jako ona. K tomu chci, aby měli zbroj,[^1] půlzbroje {corseletz} nebo halekrety {hallecretz}, s kroužkovými rukávy místo předloketnic {auantbras}, a k tomu moriony {morrions}, kabasety {cabassetz} nebo jinou lehkou pokrývku hlavy, a u sedlového oblouku palcát {masse}, aby jím mohli bojovat, bude-li to potřeba.
+- typ: nadpis
+  uroven: 2
+  de: Des canons & autres pieces d'artillerie.
+  cs: O kanonech a jiných dělech
+- typ: odstavec
+  de: |-
+    IL sera merueilleusement vtile en vne armée auoir dessus des charettes grand nombre de pieces d'artillerie: car tant grande ne sçauroit estre l'exercite de tes ennemys, & tant puissant, que par icelle plus qu'on ne sçauroit dire ne soit esmeu, perturbé, & faict craintif. Pource que de bien loing & les gendarmes & les cheuaulx en sont abbaruz confonduz & fouldroyez. Et en ceste sorte nul pres ou loing n'est asseuré du coup d'icelles
+  cs: |-
+    Ve vojsku bude nesmírně užitečné mít na kárách veliký počet děl {pieces d'artillerie}. Vojsko tvých nepřátel totiž nemůže být tak veliké a tak mocné, aby jím dělostřelectvo neotřáslo, nezmátlo ho a nenahnalo mu strach víc, než se dá vypovědět. Už z veliké dálky jsou jím totiž kyrysníci {gendarmes} i koně sráženi,[^2] zmateni a jako bleskem zasahováni. A tak si před jejich ranou není jist nikdo, ať je blízko, nebo daleko.
+- typ: nadpis
+  uroven: 2
+  de: De la munition d'vng camp.
+  cs: O zabezpečení ležení
+poznamky:
+- n: 1
+  text: |-
+    Tisk má „pouce faire“ (= *pour ce faire*) a „armez d'armer“, patrně *d'armes*.
+- n: 2
+  text: |-
+    Tisk má *abbaruz*, patrně místo *abbatuz* (sraženi, povaleni).

@@ -1,0 +1,39 @@
+id: 088v
+list: '88'
+strana: verso
+sken: 188
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: De ceulx qui font le contraire de ce qui leur est commandé par leur capitaine, ou qui ne gardent pas son commandement.
+  cs: O těch, kdo činí opak toho, co jim jejich hejtman přikázal, nebo nedbají jeho rozkazu
+- typ: odstavec
+  de: |-
+    CElluy qui aura fait vne chose defendue par son capitaine, ou qui n'aura pas gardé son commandement, encores qu'il ayt tresbien fait en ce faisant, qu'il ayt la teste couppée, ou bien s'il s'en trouue aucun qui sans cause & necessité vrgente de ses ennemys passe par dessus les murs, rampartz, ou forteresse du camp ou d'vne ville, pareillement ayt la teste couppée: & s'il passe par les fossez ou trenchées, qu'il soit osté des ordonnances ou des bandes.
+  cs: |-
+    Kdo udělá něco, co jeho hejtman {capitaine} zakázal, nebo nedodrží jeho rozkaz, tomu ať je sťata hlava, i kdyby si při tom počínal sebelépe. A najde-li se někdo, kdo bez příčiny a bez naléhavého přinucení od nepřátel přeleze zdi, valy {rampartz} nebo opevnění ležení {camp} či města, i tomu ať je sťata hlava. Přejde-li však přes příkopy {fossez} nebo zákopy {trenchées}, ať je vyřazen z ordonancí {ordonnances} nebo z rot {bandes}.[^1]
+- typ: nadpis
+  uroven: 2
+  de: Des querelleux.
+  cs: O svárlivcích
+- typ: odstavec
+  de: |-
+    CEluy qui esmouuera ou causera quelque grande seduction & trouble en vn camp, ayt la teste trenchée: toutesfois si noyse se sourt pour l'occasion de quelque legiereté, & sans totalement grande coulpe celluy par qui sera esmeue, celluy qui n'est cause soit mis hors & priué des ordonnances.
+  cs: |-
+    Kdo v ležení vyvolá nebo způsobí velkou vzpouru[^2] a nepokoj, tomu ať je sťata hlava. Vznikne-li však svár z nějaké malicherné příčiny a bez opravdu velké viny toho, kdo ho vyvolal, ať je ten, kdo je jeho příčinou,[^3] jen vyloučen a zbaven místa v ordonancích.
+- typ: nadpis
+  uroven: 2
+  de: D'vne compaignie qui aura failly.
+  cs: O rotě, která selhala
+poznamky:
+- n: 1
+  text: |-
+    Srov. Digesta 49.16.3.15 a 17–18, kde jsou tresty tytéž.
+- n: 2
+  text: |-
+    Tisk má *seduction* (svádění), patrně místo *sedition* (vzpoura); latina mluví o „seditio“.
+- n: 3
+  text: |-
+    Tisk má „celluy qui n'est cause“, doslova „ten, kdo příčinou není“. To nedává smysl; patrně má být *qui en est cause*. Podle Digest 49.16.3.19–20 se původce vážné vzpoury trestá smrtí, vzpoury vzešlé jen z pokřiku nebo lehké stížnosti ztrátou hodnosti.

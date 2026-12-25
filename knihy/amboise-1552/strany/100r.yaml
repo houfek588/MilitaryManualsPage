@@ -1,0 +1,39 @@
+id: 100r
+list: '100'
+strana: recto
+sken: 211
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    son edict il auoit combatu hors son ordre.
+  cs: |-
+    jeho nařízení bojoval mimo svůj šik.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Qu'il ne fault laisser ses tentes sans garde.
+  cs: |-
+    Že se nemají nechávat stany bez stráže
+- typ: odstavec
+  de: |-
+    QVand tu sortiras ton fort pour donner le combat a tes ennemys, souuienne toy de ne laisser iceluy sans gardes: affin que ce pendant que ton armée seroit empeschée ou combat, que tes tentes, ton fort, & tout ton bagage ne fust prins & rauy par aucune partie de tes aduersaires, ou bien eulx bruslez & mis en cendres qui te seroit cause, puis apres de ne sçauoir lieu, ou que tu te peusses retirer a saulueté, ou au couuert.
+  cs: |-
+    Až vytáhneš ze svého opevnění, abys s nepřáteli svedl boj, pamatuj, abys je nenechal bez stráží. Zatímco by tvé vojsko bylo zaměstnáno bojem, mohla by některá část tvých protivníků zabrat a uloupit tvé stany, opevnění a všechna zavazadla {bagage}, nebo je spálit a obrátit v popel. Pak bys nevěděl, kam by ses mohl uchýlit do bezpečí nebo pod střechu.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Qu'il ne fault vne armée pres de l'autre estre sans armes.
+  cs: |-
+    Že vojsko nemá být v blízkosti jiného beze zbraně
+- typ: odstavec
+  de: |-
+    S'Il aduient que le camp de tes ennemys soit pres du tien, tu ne doibs pour quelque promesse qu'ilz te facent, ou par quelconques trefues que tu ayes auec eulx permettre ton camp du tout estre sans armes: mais tu doibs tenir tousiours partie de tes gens en armes, qui diligemment & de iour & de nuyct gardent ton camp: car souuent au temps de paix & de trefues les armées pleines de trop grande confiance enuers leurs ennemis sont chassées & deffaictes, & ceulx que par vertu bellique ne s'eussent peu auoir par frauldes & trahisons facilement se surmonter.
+  cs: |-
+    Stane-li se, že ležení {camp} tvých nepřátel je blízko tvého, nemáš pro žádný slib, který by ti dali, ani pro jakékoli příměří, které s nimi máš, dovolit, aby tvé ležení bylo úplně beze zbraně. Vždy máš mít část svých lidí ve zbrani, aby tvé ležení bedlivě střežili ve dne i v noci. Vojska, která mají k nepřátelům přílišnou důvěru, bývají totiž v době míru a příměří často zahnána a poražena, a ti, které by nebylo možné dostat válečnou udatností, se snadno přemohou podvody a zradami.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Tisk má *surmonter* (přemoci), patrně místo *surmontent*.

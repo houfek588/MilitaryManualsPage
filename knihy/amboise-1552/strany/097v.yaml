@@ -1,0 +1,38 @@
+id: 097v
+list: '97'
+strana: verso
+sken: 206
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    ses ennemys en ayent faulte: car par la prolongation de temps les cheuaulx de ses ennemys se feront las & foibles par la faulte d'eaue, dont ilz auront necessité: & par ce moyen facilement obtiendra & aura victoire.
+  cs: |-
+    nepřátelé měli nedostatek vody. Jak se totiž čas potáhne, nepřátelští koně zemdlí a zeslábnou, protože jim bude chybět voda, kterou budou potřebovat, a hejtman tak snadno získá a dobude vítězství.
+- typ: nadpis
+  uroven: 2
+  de: Qu'il fait bon auoir munition d'archiers auec arcs & flesches en vne armée.
+  cs: Že je dobré mít ve vojsku zásobu lučištníků {archiers} s luky a šípy
+- typ: odstavec
+  de: |-
+    IL est merueilleusement proffitable auoir en vne armée grand nombre de gens de pied, auec arcs & flesches, ainsi que les Angloys ont accoustumé, pource qu'aux coups de leurs flesches, il est merueilleusement difficile de se garder & deffendre, quelques pauois ou rondelles qu'on aye, Et aussi qu'vn cheual est plus empesché d'vne blesseure de flesche que d'autre traict a feu.
+  cs: |-
+    Je neobyčejně prospěšné mít ve vojsku velký počet pěších {gens de pied} s luky a šípy, jak to mají ve zvyku Angličané. Proti zásahům jejich šípů je totiž velmi těžké se chránit a bránit, ať má člověk jakékoli pavézy {pauois} nebo kulaté štíty {rondelles}. A také proto, že koně zranění šípem ochromí víc než zásah z palné zbraně.[^1]
+- typ: nadpis
+  uroven: 2
+  de: De l'assaillir fait legierement.
+  cs: O útoku podniknutém kvapně
+- typ: odstavec
+  de: |-
+    SI les gens de cheual en vne rencontre de mille pas, & les gens de pied par cinq cens pas viennent courant contre nous par soubdaineté &
+  cs: |-
+    Když se proti nám při střetnutí rozběhne jízda {gens de cheual} na tisíc kroků a pěchota na pět set kroků,[^2] v náhlosti a
+poznamky:
+- n: 1
+  text: |-
+    Tisk má *autre traict a feu*, doslova „jiná střela s ohněm“; patrně se míní střela z palné zbraně, možné je i „ohnivá střela“.
+- n: 2
+  text: |-
+    K radě čekat na místě, až protivník doběhne bez dechu, srov. Frontinus, Stratagemata II 1, 7 (konzul Verginius proti Volskům).

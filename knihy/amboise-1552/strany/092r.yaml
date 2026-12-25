@@ -1,0 +1,55 @@
+id: 092r
+list: '92'
+strana: recto
+sken: 195
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    LEs souldars qui impourueuement & sans y penser sont surprins par leurs ennemis en allant les descouurir: ou autrement apres auoir regardé leur estat & leur bonne maniere de viure soient pardonnez.
+  cs: |-
+    Vojákům, které nepřátelé nenadále a neočekávaně přepadnou, když jdou na výzvědy, nebo při jiné příležitosti, ať je prominuto poté, co se přihlédne k jejich postavení a řádnému způsobu života.[^1]
+- typ: nadpis
+  uroven: 2
+  de: De ceulx qui sortent de l'armée qui passent & transgressent leur ordre.
+  cs: O těch, kdo vystupují z vojska a překračují svůj řád
+- typ: odstavec
+  de: |-
+    CEulx qui passent & transgressent leur ordre en vne bataille: ou qui sans congé se aduancent trop, ayent le fouet, ou bien qu'ilz soient contrainctz muer leur ordonnance, c'est qu'ilz soient faictz de gensdarmes, archers, & d'archers gens de pied.
+  cs: |-
+    Ti, kdo v bitvě překročí a poruší svůj řád nebo se bez dovolení příliš vysunou vpřed, ať dostanou bičem nebo ať jsou přinuceni změnit službu, to jest ať jsou z kyrysníků {gensdarmes} učiněni lučištníci {archers} a z lučištníků pěší {gens de pied}.[^2]
+- typ: nadpis
+  uroven: 2
+  de: D'vng prisonnier.
+  cs: O zajatci
+- typ: odstavec
+  de: |-
+    SI vng qui sera prisonnier ne retourne quand il a le loysir, ou qu'il luy est permis. Il sera mis au nombre des fugitifz, & puny comme eulx, il est prins, & s'il retourne qu'il soit receu en son premier estat, s'on treuue qu'il soit bien sorty, & eschappé des mains de son maistre, & non pas qu'il s'en soit fuy.
+  cs: |-
+    Jestliže se zajatec nevrátí, když k tomu má příležitost nebo když je mu to dovoleno, bude počítán mezi zběhy a potrestán jako oni, [bude-li] dopaden. Vrátí-li se však, ať je přijat do svého dřívějšího postavení, zjistí-li se, že vyšel poctivě a unikl z rukou svého pána,[^3] a ne že [k nepříteli] přeběhl.[^4]
+- typ: nadpis
+  uroven: 2
+  de: De ceulx qui habandonnent leur capitaine.
+  cs: O těch, kdo opouštějí svého hejtmana
+- typ: odstavec
+  de: |-
+    CElluy qui n'a point gardé son capitaine, quand il a peu, ou qui l'a laissé en vne grande affaire entre ses ennemys soit pendu.
+  cs: |-
+    Kdo svého hejtmana {capitaine} neochránil, ač mohl, nebo ho v těžkém střetnutí opustil uprostřed nepřátel, ať je oběšen.[^5]
+poznamky:
+- n: 1
+  text: |-
+    Míní se vojáci, kteří byli takto zajati; srov. Digesta 49.16.3.12 a 49.16.5.5, kde se promíjí tomu, kdo padl do zajetí nenadále na cestě, a přihlíží se k jeho předchozímu životu.
+- n: 2
+  text: |-
+    Srov. Digesta 49.16.3.16: kdo vystoupí z pochodového proudu, bývá podle okolností zbit holemi nebo převeden k jinému oddílu.
+- n: 3
+  text: |-
+    Pánem (*maistre*) je ten, kdo ho zajal a drží ho kvůli výkupnému.
+- n: 4
+  text: |-
+    Srov. Digesta 49.16.5.5–6: zajatec, který se mohl vrátit a nevrátil, platí za přeběhlíka; kdo se vrátí, má prokázat, že ze zajetí unikl, a ne že k nepříteli přeběhl. Francouzské *il est prins* je v tisku neúplné, patrně *s'il est prins*.
+- n: 5
+  text: |-
+    Srov. Digesta 49.16.6.8 a 49.16.3.22; trest je tam „capite“, tj. smrt bez určení způsobu.

@@ -1,0 +1,36 @@
+id: 076v
+list: '76'
+strana: verso
+sken: 164
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Que souuent par temerité on euite de bien garder perilz.
+  cs: |-
+    Že se smělostí často unikne velmi velkým nebezpečím[^1]
+- typ: odstavec
+  de: |-
+    IL aduient souuent qu'vne armée est en si grand dangier qu'il luy est presque impossible d'en eschapper. A ceste cause lors le capitaine se doibt ayder de temerité, & estre aduentureux: affin qu'il vienne par icelle au dessus de sa besongne que par raison il n'eust peu faire. Et de ceste maniere de faire ie trouue plusieurs capitaines auoir vsé, & s'en estre bien trouuez. Pource que merueilleux & grand est aucunesfois le pouoir d'audace temeraire, & folle hardiesse. Les entreprinses de Scandabergus prince des Epirotes nous en donnent preuue assez suffisante.
+  cs: |-
+    Často se stává, že je vojsko v tak velkém nebezpečí, že je pro ně téměř nemožné z něho uniknout. Proto si má tehdy hejtman {capitaine} pomoci smělostí a odvážit se, aby díky ní dosáhl ve svém podniku toho, čeho by rozumem dosáhnout nemohl. Shledávám, že takto jednali mnozí hejtmani a že se jim to vyplatilo, protože moc nerozvážné odvahy a bláznivé smělosti je někdy podivuhodná a veliká. Dostatečný důkaz nám o tom dávají podniky Skanderbega, knížete Epirotů.[^2]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Quand tes eunemys habondent plus que toy en gens de cheual.
+  cs: |-
+    Když mají nepřátelé více jízdy než ty
+- typ: odstavec
+  de: |-
+    SI tes ennemys ont plus grand nombre de gens de cheual que toy, & que tu les vueilles combatre, ou pour quelque prouffit que tu y cuydes auoir, ou par contraincte de quelque necessité. Ie te conseille lors que chascun gendarme ou archier
+  cs: |-
+    Mají-li tví nepřátelé více jízdy {gens de cheual} než ty a ty s nimi chceš bojovat, buď pro nějaký prospěch, který od toho očekáváš, nebo proto, že tě k tomu nutí nějaká nouze, tu ti radím, aby každý kyrysník {gendarme} nebo lučištník {archier}
+poznamky:
+- n: 1
+  text: |-
+    Tisk má *de bien garder perilz*, což nedává smysl, patrně místo *de bien grandz perilz* (velmi velkým nebezpečím). *Temerité* (nerozvážnost, opovážlivost) je tu míněna jako přednost, proto „smělost“.
+- n: 2
+  text: |-
+    Skanderbeg (v tisku *Scandabergus*), albánský kníže; viz [[046r|list 46 r]].

@@ -1,0 +1,36 @@
+id: 074v
+list: '74'
+strana: verso
+sken: 160
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Qu'en vn assault il y a multitude d'arbalestriers & de harquebousiers.
+  cs: |-
+    Když je při útoku množství kušiníků a arkebuzírů[^1]
+- typ: odstavec
+  de: |-
+    TOutesfois que par la grande multitude des arbalestriers, & des harquebousiers qui donnent l'assault, Ceulx des villes qui sont sus les murs (pour la defence d'icelles) ne peuent y faire demeure, pour contredire l'oppugnation & assault de dehors, ie suis d'aduis (s'ilz n'ont le moyen autre pour ce faire) qu'ilz percent leurs murailles en maintz lieux, & qu'ilz y fassent petitz pertuys, par lesquelz ilz pourront nuyre, & d'arbalestres, & de hacquebutes aux assaillans: affin que trop seurement ilz ne puissent entrer en leur ville.
+  cs: |-
+    Kdykoli se lidé z měst, kteří stojí na hradbách (aby města bránili), nemohou pro velké množství kušiníků {arbalestriers} a arkebuzírů {harquebousiers}, kteří vedou útok {assault}, na hradbách udržet a čelit dobývání a útoku zvenčí, soudím, že mají (nemají-li k tomu jiný prostředek) na mnoha místech prorazit hradby a udělat v nich malé otvory, jimiž budou moci útočníkům škodit kušemi i arkebuzami {hacquebutes}, aby nemohli příliš bezpečně vniknout do jejich města.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Qu'il fault faire quand il y a bresche en vne ville assaillie.
+  cs: |-
+    Co dělat, když je v napadeném městě průlom {bresche}
+- typ: odstavec
+  de: |-
+    SOuuent aduient que les puissans, & fors murs des villes par coups de bombardes couleurines, canons & autres pieces d'artillerie sont tuez, & mis bas,
+  cs: |-
+    Často se stává, že mohutné a pevné městské hradby jsou ranami z bombard, kolubrin {couleurines}, kanonů a jiných děl {pieces d'artillerie} strženy[^2] a srovnány se zemí.
+poznamky:
+- n: 1
+  text: |-
+    Tisk má *Qu'en vn assault* („Že při útoku“), patrně místo *Quand en vn assault* („Když při útoku“).
+- n: 2
+  text: |-
+    Tisk má *tuez* (zabity), patrně místo *ruez* (svrženy).

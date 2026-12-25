@@ -1,0 +1,25 @@
+id: 052r
+list: '[52] r'
+strana: recto
+sken: 109
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: '[Colophon]'
+  cs: '[Tiráž]'
+- typ: odstavec
+  de: |-
+    Imprinted at London, by W. Williamson: for Ihon Wight.
+  cs: |-
+    Vytištěno v Londýně u W. Williamsona pro Johna Wighta.[^1]
+- typ: odstavec
+  de: |-
+    Anno salutis. M.D.LXXIII. Mense. Septembris.
+  cs: |-
+    Léta spásy 1573, měsíce září.
+poznamky:
+- n: 1
+  text: |-
+    William Williamson, londýnský tiskař; John Wight, londýnský knihkupec a nakladatel, pro něhož byl náklad tištěn.

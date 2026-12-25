@@ -1,6 +1,6 @@
 # Knihy edice
 
-Katalog knih v `knihy/` (43 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
+Katalog knih v `knihy/` (45 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
 Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání knihy [PRIDANI_KNIHY.md](PRIDANI_KNIHY.md).
 Údaje o knize a skenu jsou závazně v `knihy/<kniha>/kniha.yaml` – při přidání knihy doplň i tento přehled.
 
@@ -18,6 +18,11 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   Archive vallolibrocotine00dell)
 - `cataneo-1574` (Girolamo Cataneo, Most briefe tables, Londýn 1574 – **anglický překlad** z italštiny, `jazyk: en`;
   sken Boston Public Library v Internet Archive mostbriefetables00cata; číselné tabulky zatím jen jako obrázky)
+- `whitehorne-1573` (Peter Whitehorne, Certaine wayes for the ordering of Souldiours in battelray, Londýn 1573 – **anglický originál**, `jazyk: en`;
+  dodatky k Whitehornovu překladu Machiavelliho Umění válečného: šiky, pevnosti, ledek a prach, děla, miny a ohňová díla, plovací pás a zprávy světly; sken Boston Public Library v Internet Archive
+  certainevvayesfo00whit, svázáno s `cataneo-1574`) je foliovaná: list N r = sken 2N + 3 (`002r`–`017v`), od 18 r 2N + 5 (`018r`–`052r`), snímky 39 a 40 jsou
+  zdvojený dvojlist. Švabach, OCR archivu nepoužitelné. Šiky a receptury převádějí `tartaglia-1554`, rozprava o dělostřelectvu Machiavelliho Rozpravy II, 17, ledek a prach patrně Biringuccia.
+  Tabulka 23 receptur prachu na listech 31 r – 32 v je jen jako obrázek.
 - `ryff-1558` (Walther Hermann Ryff, Der Geometrischen Büxenmeisterey, Norimberk 1558 – kniha II Ryffovy „Architektury“,
   německý převod Tartaglii: dělostřelectvo, opevňování a Turín, šiky; sken BSB bsb00087691; poznámky odkazují na
   paralelní místa v `tartaglia-1554`)
@@ -153,6 +158,11 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   Strana N = sken N + 38 (`001`–`057`), po druhém úvodu N + 44 (`059`–`126`); strana 058 chybí, číslo mají v tisku jen listy čtenářům. Úvod `titul`, `verse`,
   `venovani-1…4`, `ctenari-1…4`, `obsah-1…2`, `rejstrik-1…23`; mezi knihami `ctenari2-1…3`, `venovani2-1…3`. Tisk má chybná čísla na stranách
   34, 57, 124 a 125. Pět dřevorytů je v `obrazec-<strana>.jpg`. Z Ferrettiho opisoval `styward-1581` (a přes něj `garrard-1591`), pravidla šiků bere z `tartaglia-1554`.
+- `amboise-1552` (Michel d'Amboise, L'art & Guidon de la guerre, Paříž 1552 – **francouzský originál**, `jazyk: fr`; přes 250 krátkých kapitol rad
+  pro hejtmany a druhá kniha o válečných zákonech a trestech) je přetisk *Le Guidon des gens de guerre* (Paříž 1543) bez jména autora a bez původních
+  úvodních textů; starý název zůstal v záhlaví a na začátku textu. Foliovaná: list N r = sken 2N + 11, N v = 2N + 12 (`001r`–`111v`), úvod `titul`
+  a `ctenari-1…5`; listy 36 a 83 mají v tisku chybná čísla XXXI a LXXIII. Hlavní předlohy: Frontinus, Vegetius (`vegetius-1529`), Digesta 49.16.
+  Vyobrazení nemá, jen iniciály. Totožný exemplář je černobíle v Internet Archive (číslo snímku o 1 vyšší).
 - `isaba-1594` (Marcos de Isaba, Cuerpo enfermo de la milicia española, Madrid 1594 – **španělský originál**, `jazyk: es`,
   dokončil a vydal Miguel Guerrero de Caseda) je přepsána ze skenu exempláře sevillské univerzitní knihovny v Internet Archive;
   OCR archivu je špatné a slouží jen jako pomůcka. Foliace, `sken` = číslo snímku od 0: list N r = 2N + 32 do listu 99 r (230), od 99 v (235)
@@ -216,6 +226,10 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
   kolem 1540. Sken: Bibliothèque nationale de France, Français 650 (Gallica),
   [btv1b10509400n](https://gallica.bnf.fr/ark:/12148/btv1b10509400n) – digitalizace © BnF, nekomerční užití volné
   s uvedením „Source gallica.bnf.fr / BnF“.
+- `amboise-1552` – Michel d'Amboise, *L'art & Guidon de la guerre*, Paříž, Jean Réal pro Arnoula L'Angeliera, 1552 (USTC 39132). Sken: Bayerische
+  Staatsbibliothek München, Sc.mil. 1 m, [bsb10208620](https://www.digitale-sammlungen.de/de/view/bsb10208620) – NoC-NC 1.0; OCR knihovny
+  v `knihy/amboise-1552/zdroje/ocr_bsb/`. Údaje o autorovi a vydáních: R. Cooper, *Camenae* 25 (2020),
+  [PDF](https://saprat.fr/wp-content/uploads/2023/03/camenae-25-7-cooper.pdf).
 - `dubellay-1553` – Guillaume du Bellay (připisováno; patrně Raymond de Fourquevaux), *Instructions sur le faict de
   la guerre*, Paříž, Michel de Vascosan, 1553. Sken: ETH-Bibliothek Zürich, Rar 7952,
   [e-rara 10007720](https://www.e-rara.ch/zut/content/titleinfo/10007720) / [DOI 10.3931/e-rara-30978](https://doi.org/10.3931/e-rara-30978)
@@ -251,6 +265,9 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
 - `cataneo-1574` – Girolamo Cataneo, *Most briefe tables …*, Londýn, William Williamson pro Johna Wighta, 1574. Sken:
   Boston Public Library, Rare Books Department (Internet Archive),
   [mostbriefetables00cata](https://archive.org/details/mostbriefetables00cata) – volné dílo.
+- `whitehorne-1573` – Peter Whitehorne, *Certaine wayes for the ordering of Souldiours in battelray*, Londýn, William Williamson pro Johna Wighta, 1573
+  (ESTC S492274). Sken: Boston Public Library, Rare Books Department (Internet Archive),
+  [certainevvayesfo00whit](https://archive.org/details/certainevvayesfo00whit) – volné dílo; přepis ze skenu, OCR z archivu v `knihy/whitehorne-1573/zdroje/ocr_ia/`.
 - `hohenspach-1577` – Stanislaus Hohenspach, *Kurtzer vnd notwendiger bericht der Feldtschreiberey*, Heidelberg,
   Jacob Müller, 1577 (VD16 H 4322). Sken: Staatsbibliothek zu Berlin – Preußischer Kulturbesitz, Hu 21700,
   [PPN831996242](http://resolver.staatsbibliothek-berlin.de/SBB0001A8C700000000) – Public Domain Mark 1.0.

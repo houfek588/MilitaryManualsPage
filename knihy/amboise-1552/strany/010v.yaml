@@ -1,0 +1,31 @@
+id: 010v
+list: '10'
+strana: verso
+sken: 32
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    forces sont leurs villes ou chasteaux, & par quel chemin ou par quel moyen on les pourroit assaillir & surprendre. Et apres leur raport fait il sera facile les faire assaillir, ou de nuyct ou de iour, selon qu'il sçaura que le temps luy sera plus conuenable, & que la force de ses ennemys sera grande. Enquoy faisant facilement en pourra venir au dessus, & auoir victoire d'eulx: car c'est vne chose de petite peine surmonter celluy qui ne se donne garde, & aussi facile affaire que de vaincre vng homme endormy.
+  cs: |-
+    silná jsou jejich města nebo hrady a kterou cestou nebo jakým způsobem by se na ně dalo zaútočit a překvapit je. Až podají zprávu, bude snadné dát na ně zaútočit v noci nebo ve dne, podle toho, kterou dobu pozná jako příhodnější a jak velká bude síla nepřátel.[^1] Bude-li si tak počínat, snadno nad nimi nabude převahy a zvítězí. Přemoci toho, kdo se nemá na pozoru, dá totiž málo práce a je to tak snadné jako přemoci spícího člověka.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Que le capitaine doibt prendre la paix quand elle luy est offerte, plus tost que la guerre.
+  cs: |-
+    Že má hejtman přijmout mír, je-li mu nabídnut, raději než válku
+- typ: odstavec
+  de: |-
+    VNg sage capitaine iamais ne doibt refuser la paix qui luy peult apporter aucun honneur ou vtilité, encores qu'il feust en grosse esperance d'obtenir victoire, de peur que fortune, laquelle peult estre seroit lors pour luy, ne tournast sa roue, & qu'en lieu de luy estre fauorable ne luy fust contraire & changeable, & que par sa reuolte & changement, luy qui cuyderoit estre vaincueur seroit vaincu, ce qu'on voit aduenir souuent: car tel reffuse qui apres muse.
+  cs: |-
+    Moudrý hejtman {capitaine} nemá nikdy odmítnout mír, který mu může přinést nějakou čest nebo užitek, i kdyby měl velikou naději na vítězství. Má se obávat, aby Štěstěna, která by tehdy snad byla na jeho straně, neotočila svým kolem a místo přízně mu neprojevila nepřízeň a vrtkavost a aby jejím obratem a změnou nebyl poražen on, který by se měl za vítěze. To lze vidět často, neboť mnohý odmítne, a potom marně čeká.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Tisk doslova: „a že síla jeho nepřátel bude velká“. Patrně se míní, že hejtman má dobu útoku volit i podle síly nepřátel.
+- n: 2
+  text: |-
+    Francouzské přísloví *Tel refuse qui après muse*; *muser* tu znamená čekat naprázdno, litovat promeškané příležitosti.

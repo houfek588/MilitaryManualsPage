@@ -1,0 +1,35 @@
+id: 090r
+list: '90'
+strana: recto
+sken: 191
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: Des espies.
+  cs: O zvědech
+- typ: odstavec
+  de: |-
+    VNe espie qui le secret de sa partie declaire a ses ennemys est trahistre, a ceste cause doibt auoir la teste trenchée, comme ceulx aussi qui pour paour qu'ilz ont de leurs ennemys font semblant d'estre bien malades. Et doibt on tenir pour espies & trahistres tous ceulx qui seront trouuez en vn camp sans maistre ou adueu, ou lon ne doibt souffrir homme de quelque estat qu'il soit sans estre aduoué, pour les inconueniens qui en peuent aduenir.
+  cs: |-
+    Zvěd {espie}, který vyzradí nepřátelům tajemství své strany, je zrádce, a proto mu má být sťata hlava, stejně jako těm, kdo ze strachu před nepřáteli předstírají, že jsou těžce nemocní.[^1] Za zvědy a zrádce je také třeba pokládat všechny, kdo budou v ležení {camp} přistiženi bez pána nebo ručitele.[^2] Nemá se tam trpět nikdo, ať je jakéhokoli stavu, za koho se nikdo nezaručí, a to kvůli škodám, které z toho mohou vzejít.
+- typ: nadpis
+  uroven: 2
+  de: De celluy qui blesse son compaignon.
+  cs: O tom, kdo zraní svého druha
+- typ: odstavec
+  de: |-
+    CElluy qui aura blessé son compaignon, de quelque ferrement que ce soit que il ayt la teste trenchée, & si c'est d'vne pierre, qu'il soit cassé: Affin que par telles follies & querelles ne s'engendrent grande sedition & tumulte entre les bandes. A ceste cause s'il y a quelque mutin & querelleux en vne trouppe ou compaignie, qu'il soit casse & mis hors d'icelle: car c'est vne peste trop plus dangereuse que quelque chose de ce monde.
+  cs: |-
+    Kdo zraní svého druha jakýmkoli železem, tomu ať je sťata hlava, a udělá-li to kamenem, ať je propuštěn ze služby,[^3] aby se z takových pošetilostí a hádek nezrodila mezi rotami {bandes} velká vzpoura a zmatek. Je-li proto v některém oddílu nebo rotě nějaký buřič a svárlivec, ať je propuštěn a vyloučen, neboť je to mor mnohem nebezpečnější než cokoli jiného na světě.
+poznamky:
+- n: 1
+  text: |-
+    Srov. Digesta 49.16.6.4–5; smrt tam také hrozí zvědům, kteří prozradí tajemství nepřátelům, i vojákům, kteří ze strachu předstírají nemoc.
+- n: 2
+  text: |-
+    *Adueu* je prohlášení pána nebo velitele, že se k dotyčnému hlásí a odpovídá za něj. V titulu 49.16 Digest toto ustanovení protějšek nemá.
+- n: 3
+  text: |-
+    Srov. Digesta 49.16.6.6, kde jsou tresty stejné: za zranění mečem smrt, za zranění kamenem propuštění.

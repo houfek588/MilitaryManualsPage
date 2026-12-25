@@ -1,0 +1,31 @@
+id: 002r
+list: '2'
+strana: recto
+sken: 7
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: '[The ordering of Souldiours in battelray]'
+  cs: '[Šikování vojáků]'
+- typ: nadpis
+  uroven: 2
+  de: A perfecte rule to bring men into a square battell, of what number so euer they be. Cap.i.
+  cs: Kapitola 1. Dokonalé pravidlo, jak postavit muže do čtvercového šiku, ať je jich jakýkoli počet
+- typ: odstavec
+  de: |-
+    For to make a square Battell of a number of men, or of an Armie, the fowresquare roote or Quadrante number of them, muste be taken, and so manye as the same roote contaynes, so manye oughte to be set in araye. As for example in a littell number, for the better vnderstanding thereof: Admitte there be a .100. men, the Fowresquare roote of .100. ought to be taken oute, which is tenne: Then putting tenne of these men in a rancke, there will be tenne ranckes, ten to a rancke. Whiche tenne ranckes placing them ordinarylye, the one behinde the other, so that all the distances that shall be betwene man and man, as well on the sides, as before and behinde be equall, suche .100. menne will make a fowresquare battaile, as by the figure here following appeareth.
+  cs: |-
+    Chceš-li z určitého počtu mužů nebo z vojska sestavit čtvercový šik {Battell}, je třeba vzít druhou odmocninu {fowresquare roote} neboli čtvercové číslo toho počtu,[^1] a kolik tato odmocnina činí, tolik mužů se má postavit do řady.[^2] Uveďme příklad na malém čísle, aby se tomu lépe porozumělo: dejme tomu, že je 100 mužů. Ze 100 je třeba vytáhnout druhou odmocninu, a ta je deset. Postaví-li se z těchto mužů deset do řady {rancke}, bude deset řad po deseti v řadě. A když se těchto deset řad postaví spořádaně jedna za druhou tak, aby všechny rozestupy mezi mužem a mužem, po stranách i vpředu a vzadu, byly stejné, vytvoří těch 100 mužů čtvercový šik, jak je vidět na následujícím obrazci.
+- typ: obrazek
+  soubor: obrazec-002r.jpg
+  popis: |-
+    Čtvercový šik ze 100 mužů, sázený z kroužků: 10 řad po 10 mužích ve stejných rozestupech. Nahoře nápis „Head“ (čelo), po obou stranách svisle „Flancke“ (bok).
+poznamky:
+- n: 1
+  text: |-
+    Whitehorne tu odmocninu a čtvercové číslo klade vedle sebe jako totéž, míní však odmocninu: ze 100 je to 10. Jinde znamená „quadrante number“ číslo, jehož odmocnina je celá (100, 121 …). Kapitola převádí výklad Niccola Tartaglii (Quesiti 1554, kniha IV, 1. dotaz, list 43).
+- n: 2
+  text: |-
+    V tisku „to be set in araye“. Slovo *araye* tu znamená řadu, ne celý šik: žádá to hned následující příklad (deset mužů do řady) a Tartaglia má na tomto místě „per fila“ (do řady).

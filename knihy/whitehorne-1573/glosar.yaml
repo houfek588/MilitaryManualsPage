@@ -1,0 +1,68 @@
+# Knižní specifika: pravopisné tvary tohoto tisku. Obecné tvary jsou v glosar/jazyky/en.yaml, pojmy v glosar/zaklad.yaml.
+hesla:
+- id: arkebuza
+  tvary: [Harkabus, Harkabuses, Harkebuse, Harkebuses]
+- id: arkebuzir
+  tvary: [Harkabutter, Harkabutters]
+- id: delo
+  tvary: [peece, peeces, peese, greate ordinaunce]
+- id: delostrelec
+  tvary: [Gunner, Gunners]
+- id: delostrelectvo
+  tvary: [artillerle]            # tisková chyba na 022r
+- id: kasemata
+  tvary: [slaughter houses, slaughter house]
+- id: kavalir
+  tvary: [caualier, caualiers, cauallier]
+- id: koule
+  tvary: [bullet, bulletes, boollet]
+- id: kurtina
+  tvary: [cortin, courteynes, courtin]
+- id: mina
+  tvary: [Muyne, Muynes, muine, muines]
+- id: nabijeci-lopatka
+  tvary: [ladle]
+- id: nasep
+  tvary: [bancke, banckes]
+- id: nuzky
+  tvary: [Sheeres, Sheres]
+- id: odmocnina
+  tvary: [fowresquare roote, quadrante roote]
+- id: partyzana
+  tvary: [partesan]
+- id: pila
+  tvary: [Sawe]
+- id: prachova-stopa
+  tvary: [traine of pouder, trayne of pouder]
+- id: prikop
+  tvary: [ditch, ditches, diche, diches]
+- id: protimina
+  tvary: [countermuynes]
+- id: prulom
+  tvary: [breatche, breache]
+- id: sarvatka
+  tvary: [scirmushe, scirmushes]
+- id: sik
+  tvary: [battell raie, battelray, battelraye]
+- id: sikovatel
+  tvary: [Sergant, Sergiant]
+- id: utok
+  tvary: [assault, assaulte, assaultes]
+- id: zakopnik
+  tvary: [pianer, pianers]
+- id: zapalny-otvor
+  tvary: [touchehole, toucheholes]
+- id: zapalovaci-hul
+  tvary: [linte stocke]
+- id: serpentinovy-prach
+  cs: serpentinový prach
+  kategorie: delostrelectvo
+  tvary: [Serpentine pouder, sarpentine pouder, serpentine poulder]
+  hledat: ['\bserpentinov\w* prach\w*']
+  pozn: Jemně utlučený nezrněný (moučkový) střelný prach, slabší než prach zrněný.
+- id: zrneny-prach
+  cs: zrněný prach
+  kategorie: delostrelectvo
+  tvary: [corne pouder]
+  hledat: ['\bzrněn\w* prach\w*']
+  pozn: Prach zpracovaný do zrn; Whitehorne jím plní zápalný otvor nabitého děla.

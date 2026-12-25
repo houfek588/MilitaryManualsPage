@@ -1,0 +1,33 @@
+id: 043r
+list: '43'
+strana: recto
+sken: 97
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Vng conseil pour deffaire des gens de pied.
+  cs: |-
+    Rada, jak porazit pěší
+- typ: odstavec
+  de: |-
+    LEs gens de cheual faintement dissimulans la fuyte, facent tant qu'ilz puissent amener en quelque plaine les gens de pied, ausquelz par l'aspreté du lieu (ou ilz sont) n'ont pouoir de paruenir: & par ce moyen tirer hors de leurs fors, les pourront aysement deffaire: car rien n'est plus dangereux pour gens de pied que la plaine: & pour gens de cheual que le pays de bois, & saulsoye.
+  cs: |-
+    Jízda {gens de cheual} ať lstivě předstírá útěk a hledí vylákat na nějakou rovinu pěší {gens de pied}, k nimž se pro drsnost místa, kde stojí, nemůže dostat. Když je tak vytáhne z jejich opevněných míst, bude je moci snadno porazit. Pro pěší totiž není nic nebezpečnějšího než rovina a pro jízdu než kraj lesů a vrbin.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Vng conseil pour rendre inutiles, & sans prouffit les hacquebousiers de vng exercite & armée.
+  cs: |-
+    Rada, jak učinit arkebuzíry některého vojska neužitečnými a neprospěšnými
+- typ: odstavec
+  de: |-
+    EN ce temps cy tontes nations ont accoustumé auorir en leurs bandes de gens de guerre, grand nombre de hacbousiers, ou hacquebutiers qui font merueilleux dommage a leurs ennemys. A ceste cause ie conseille a celle qui en aura le moins qu'elle choisisse le temps de pluye pour les tirer au combat: car telle maniere de gens en temps moyste sont inutiles totallement.
+  cs: |-
+    V této době si všechny národy zvykly mít ve svých válečných rotách {bandes} velký počet arkebuzírů {hacquebutiers},[^1] kteří svým nepřátelům působí nesmírné škody. Proto radím tomu [národu], který jich bude mít nejméně, aby si vybral deštivý čas, až je bude chtít vylákat do boje, neboť takoví lidé jsou za vlhka úplně neužiteční.
+poznamky:
+- n: 1
+  text: |-
+    Tisk klade vedle sebe dvě podoby téhož slova, *hacbousiers* a *hacquebutiers*. Za deště arkebuzírům zhasínaly doutnáky a vlhl prach.

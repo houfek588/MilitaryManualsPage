@@ -1,0 +1,52 @@
+id: amboise-1552
+nazev: Průvodce válečným uměním
+nazev_orig: L'art & Guidon de la guerre
+podtitul: "contenant l'experience de mener & conduyre gens de cheual & de pied, assieger villes, les assaillir, & deffendre"
+autor: Michel d'Amboise
+autor_razeni: "Amboise, Michel d'"
+autor_zivot: 'asi 1505 – asi 1547 (nejpozději 1551), řečený l''Esclave fortuné, pán z Chevillonu, básník a hejtman pěchoty'
+vydani: "Paříž, tiskl Jean Réal, na prodej u Arnoula L'Angeliera, 20. dubna 1552; přetisk knihy Le Guidon des gens de guerre (Paříž, Galliot du Pré, 1543) bez jména autora"
+rok: 1552
+katalog: 'BSB BV001358605; USTC 39132'
+rozsah: '[4], 111, [1] listů, 8°'
+jazyk: fr          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje FRANCOUZSKÝ text a tvary
+jazyk_orig: francouzština (Paříž, 16. století)
+popis: >-
+  Kapesní příručka pro hejtmany z časů italských válek: přes 250 krátkých kapitol radí, kdy válku začít, jak vybírat velitele a vojáky,
+  klamat a pronásledovat nepřítele, zakládat ležení, dobývat a bránit města, zacházet se zajatci a udržet přízeň vojska. Druhá kniha podává válečné zákony
+  a tresty a další rady až po ozbrojení k útoku. Autor, který sloužil pod Guillaumem Du Bellayem v Piemontu, čerpá hlavně z Frontina, Vegetia
+  a z příručky Vallo Battisty della Valle.
+prekladatel: Přepis podle skenu a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Titulní list a předmluva „Autor čtenářům“ (pět stran) čísla nemají, text je číslován po listech I–CXI; na rubu listu 111 je tiráž.
+  Listy 36 a 83 mají v tisku chybná čísla XXXI a LXXIII. Prázdné strany (rub titulu, strana za předmluvou a poslední list) se vynechávají.
+zdroj_textu: 'Francouzský text je přepsán podle skenu exempláře Bavorské státní knihovny (bsb10208620); OCR knihovny sloužilo jen pomocně.'
+
+sken:
+  instituce: Bayerische Staatsbibliothek München
+  kratce: BSB
+  portal: digitale-sammlungen.de
+  paticka: 'Sken: Bayerische Staatsbibliothek München (NoC-NC 1.0)'
+  signatura: 'Sc.mil. 1 m'
+  id: bsb10208620
+  urn: 'urn:nbn:de:bvb:12-bsb10208620-0'
+  url_dilo: https://www.digitale-sammlungen.de/de/view/bsb10208620
+  url_strana: https://www.digitale-sammlungen.de/de/view/bsb10208620?page={sken}
+  url_obrazek: https://api.digitale-sammlungen.de/iiif/image/v2/bsb10208620_{sken5}/full/{sirka},/0/default.jpg
+  licence: 'No Copyright – Non-Commercial Use Only (NoC-NC 1.0); digitalizace: Bayerische Staatsbibliothek München'
+  poznamka: >-
+    Titul = 5, předmluva 7–11, list N r = sken 2N + 11, N v = 2N + 12 (1 r = 13, 111 v = 234), bez výjimky. Skeny 1–4, 6, 12 a 235–240 jsou desky a prázdné strany.
+    Týž exemplář je černobíle i v Internet Archive (LArtEtGuidonDeLaGuerre1552); číslo snímku tam = sken BSB + 1.
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK: originál je FRANCOUZSKY (Paříž 1552). Pole `de` obsahuje francouzský text v pravopise tisku (u/v, i/y, vng, soubz, prouffit, &), ſ → s, vlnovky
+  a zkratky rozepsané. Vynech živé záhlaví („Le Guidon“ / „des gens de guerre. Fueil.“), signatury a kustody.
+
+  STRUKTURA: úroveň 1 = titul, „L'autheur aux Lecteurs“, „Le Guidon des gens de guerre“ (001r), „Le second livre“ (086v), „A Iehanne de Longueual“ (111r), tiráž;
+  úroveň 2 = nadpisy kapitol (v tisku se znakem ¶). Vyobrazení kniha nemá, jen ozdobné iniciály.
+
+  TERMINOLOGIE: Coronal = nejvyšší hejtman (vrchní velitel vojska), Capitaine = hejtman (o antických velitelích vojevůdce), souldard, soldard = voják;
+  podrobně zdroje/ZADANI_AGENTUM.md.

@@ -1,0 +1,26 @@
+id: 026v
+list: '26'
+strana: verso
+sken: 64
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    aucune de leurs villes ou chasteaux a qui tu feras donner assault viuement, & ce pendant que se donnera ledict assault, tu tiendras le demeurant en armes & en bataille, car si lesdictz ennemys n'ont volunté de perdre leurdicte ville ilz ne fauldront descendre & venir a combatre maulgré eulx & selon ta volunté.
+  cs: |-
+    některému z jejich měst nebo hradů a dej na ně rázně zaútočit. Dokud bude tento útok {assault} trvat, drž ostatní ve zbrani a v šiku. Neboť nechtějí-li nepřátelé o své město přijít, jistě sejdou a přijdou bojovat, proti své vůli a podle tvé.
+- typ: nadpis
+  uroven: 2
+  de: Vn conseil qui est bon a executer quand tu as enuie de retirer tes gens de ton camp.
+  cs: Rada, kterou je dobré se řídit, když chceš odvést své lidi z ležení
+- typ: odstavec
+  de: |-
+    AVn capitaine qui veult euader, & fuyr la perte, qui pourroit encourir pour attendre, est de besoing qu'en son camp, il face faire le moins de feuz qu'il luy sera possible, & que pour se retirer il face mettre des cabassetz, harnoys, ou heaulmes dessus haultz pieux pour abuser les ennemys, lesquelz cuyderont que des armetz ainsi fichez ce soyent gens de guerre, & par ce moyen ne sçauront s'il sera encores au camp ou s'il s'en sera retiré auec ses gens, en telle maniere il eschappera leur force & danger.
+  cs: |-
+    Hejtman {capitaine}, který chce uniknout a vyhnout se ztrátě, již by mohl utrpět, kdyby vyčkával, musí dát ve svém ležení {camp} rozdělávat co nejméně ohňů.[^1] A aby se mohl stáhnout, ať dá na vysoké kůly nasadit kabasety {cabassetz}, zbroje nebo helmy, aby nepřátele oklamal. Ti budou takto nastrčené přilby {armetz} pokládat za vojáky, a nebudou tedy vědět, zda je ještě v ležení, nebo zda z něho se svými lidmi už odtáhl. Tímto způsobem unikne jejich síle i nebezpečí, které mu od nich hrozí.
+poznamky:
+- n: 1
+  text: |-
+    Srov. Frontinus, Stratagemata I 5, 22: Spartacus přivázal před bránu ke kůlům mrtvoly v oděvu a ve zbroji, ohně však dal naopak zapálit po celém ležení.

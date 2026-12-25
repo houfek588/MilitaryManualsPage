@@ -1,0 +1,40 @@
+id: 088r
+list: '88'
+strana: recto
+sken: 187
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    VN soldard qui laissera le lieu ou la place en laquelle son capitaine l'aura mis, ou par craincte, ou par pusillanimité, ou par gloire, qu'il soit banny de la compaignie, & si par fraulde & mal engin il le fait, qu'il ayt la teste couppée.
+  cs: |-
+    Voják, který opustí místo nebo stanoviště, kam ho jeho hejtman {capitaine} postavil, ať už ze strachu, z malomyslnosti, nebo z touhy po slávě, ať je vyhnán z roty {compaignie}; udělá-li to podvodně a se zlým úmyslem, ať je mu sťata hlava.[^1]
+- typ: nadpis
+  uroven: 2
+  de: 'De ceulx qui s''enfuyent d''vne partie en l''autre:'
+  cs: O těch, kdo přebíhají z jedné strany na druhou
+- typ: odstavec
+  de: |-
+    CEluy qui s'enfuyra de ta bande en la compaignie, & en la part de tes ennemys, si apres par fascherie ou penitence de son mal faict il s'en retourne deuers toy, soit pendu, ou s'il se trouue quelqu'vn qui soit pressé de s'enfuyr, qu'il ayt la teste trenchée. Ceste punition, non pas sans cause a esté auiourd'huy inuentée pour noz gens de guerre, toutesfois qu'on en vsa autrement le temps passé.
+  cs: |-
+    Kdo uprchne z tvé roty do houfu a na stranu tvých nepřátel a potom se z omrzení nebo z lítosti nad svým zlým činem k tobě vrátí, ať je oběšen; a najde-li se někdo, kdo se k útěku teprve chystá, ať je mu sťata hlava.[^2] Tento trest byl v dnešní době pro naše vojáky zaveden ne bez příčiny, ačkoli se dříve postupovalo jinak.
+- typ: nadpis
+  uroven: 2
+  de: De ceulx qui perdent leurs armes ou leurs cheuaulx en la guerre.
+  cs: O těch, kdo ve válce přijdou o zbraně nebo o koně
+- typ: odstavec
+  de: |-
+    CEluy qui laschement en la guerre aura perdu ses armes, ou icelles alienées, & mises hors de sa possession meschamment, qu'il soit changé de bande, c'est que s'il est ou gend'arme, ou archer, qu'il soit mis au nombre des gens de pied & celluy qui desrobera les armes de son compaignon, qu'il soit chassé, du camp ou de sa bande.
+  cs: |-
+    Kdo ve válce zbaběle ztratí své zbraně nebo je hanebně zcizí a zbaví se jich, ať je přeřazen do jiné roty, to jest: je-li kyrysníkem {gend'arme} nebo lučištníkem {archer}, ať je zařazen mezi pěší {gens de pied}. A kdo ukradne zbraně svému druhovi, ať je vyhnán z ležení {camp} nebo ze své roty.[^3]
+poznamky:
+- n: 1
+  text: |-
+    Srov. Digesta 49.16.3.5–6: kdo opustí hlídku, bývá zbit nebo ztrácí hodnost, a jen kdo odejde ze stráže u velitele, je vinen dezercí. Rozlišení podle úmyslu má až d'Amboise.
+- n: 2
+  text: |-
+    *Pressé de s'enfuyr*, doslova „kdo má k útěku naspěch“, je patrně ten, kdo je přistižen, když se chystá přeběhnout. Srov. Digesta 49.16.3.10–11: přeběhlík, který se vrátí, má být mučen a předhozen šelmám nebo pověšen, „ačkoli vojáci nic z toho netrpí“, a kdo je při pokusu přeběhnout dopaden, trestá se smrtí. Odtud patrně i poznámka, že se dříve postupovalo jinak.
+- n: 3
+  text: |-
+    Mírnější než římské právo, kde za ztrátu nebo zcizení zbraně ve válce hrozila smrt a převedení k jinému oddílu bylo projevem shovívavosti; zloděj cizích zbraní ztrácel hodnost. Srov. Digesta 49.16.3.13–14.

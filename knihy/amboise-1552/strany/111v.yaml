@@ -1,0 +1,22 @@
+id: 111v
+list: '111'
+strana: verso
+sken: 234
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    Fin de l'Art & Guidon des gens de guerre,
+  cs: |-
+    Konec Umění a průvodce pro válečníky
+- typ: odstavec
+  de: |-
+    nouuellement imprimé a Paris, par Iehan Real, demourant au coing de la rue du Meurier, a l'image saincte Geneuiefue, le vingtiesme iour d'Apuril, Lan mil cinq cens cinquante & deux.
+  cs: |-
+    Nově vytiskl v Paříži Jean Réal, bydlící na rohu ulice Du Mûrier, ve znamení svaté Jenovéfy, dne dvacátého dubna léta tisícího pětistého padesátého druhého.[^1]
+poznamky:
+- n: 1
+  text: |-
+    Rok se tehdy ve Francii počítal od Velikonoc; ty připadly na 17. dubna 1552, takže 20. duben už patří do roku 1552 i podle dnešního počítání.

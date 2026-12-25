@@ -1,0 +1,39 @@
+id: 083r
+list: '83'
+strana: recto
+sken: 177
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    font au camp, & pourquoy ilz y sont.
+  cs: |-
+    v ležení {camp} dělají a proč tam jsou.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Quel conseil se doibt tenir secret en la guerre.
+  cs: |-
+    Jaká porada se má ve válce držet v tajnosti
+- typ: odstavec
+  de: |-
+    PRens tousiours conseil de ce que tu auras a faire auecques les plus vieulx, & les plus sages soient capitaines ou souldars de ton ost. Et ne fais rien temerairement sans leur aduis & opinion: mais apres les auoir ouyz diligemment considere ce que tu auras affaire, & suys l'aduis de celluy que tu congnoistras meilleur a executer ton entreprinse a ton honneur, & gardes sur tout que de la conclusion de ton conseil ne soit declarée ou diuulguée: affin que tes ennemys n'en soient aduertiz, lesquelz ne sachans ce que tu pretendz faire contre eulx, ne pourront obuier a ce que tu ne viennes maulgré eulx le plus souuent au dessus de toutes tes besongnes selon ta volunté.
+  cs: |-
+    O tom, co máš dělat, se vždy poraď s nejstaršími a nejmoudřejšími, ať jsou to hejtmani {capitaines}, nebo vojáci tvého vojska {ost}, a nic nedělej nerozvážně bez jejich rady a mínění. Až je však vyslechneš, pečlivě zvaž, co máš udělat, a řiď se radou toho, koho uznáš za nejlepšího k tomu, abys svůj podnik provedl ke své cti. A především dbej, aby závěr tvé porady nebyl prozrazen ani rozhlášen, aby se o něm nedozvěděli tvoji nepřátelé.[^1] Když nebudou vědět, co proti nim zamýšlíš, nebudou ti moci zabránit, abys jim navzdory zpravidla dosáhl ve všech svých podnicích toho, co chceš.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Des parolles que doibt tenir vng capitaine a ses gens quand il veult donner la bataille a ses ennemys.
+  cs: |-
+    O slovech, která má hejtman říci svým lidem, když chce svést bitvu s nepřáteli
+- typ: odstavec
+  de: |-
+    QVand tu as ordonné tes gens au combat, & qu'ilz marchent pour combatre deuant qu'ilz soient assemblez auec leurs ennemys, tu doibs leur
+  cs: |-
+    Když jsi své lidi seřadil k boji a oni pochodují do bitvy, máš jim dřív, než se s nepřáteli srazí,
+poznamky:
+- n: 1
+  text: |-
+    Srov. Vegetius, Epitoma rei militaris III 26: o tom, co by se mělo dělat, se jedná s mnohými, ale o tom, co se skutečně udělá, jen s nejmenším počtem nejvěrnějších.

@@ -1,0 +1,28 @@
+id: 110r
+list: '110'
+strana: recto
+sken: 231
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    peuent nuyre sinon bien petit, tu ne leur doibs, iamais reffuser la bataille d'armée contre armée ou de gens a gens.
+  cs: |-
+    moci uškodit, leda docela málo, jim nemáš nikdy odmítnout bitvu vojska proti vojsku nebo mužů proti mužům.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Vne maniere d'aller en vn assault.
+  cs: |-
+    Způsob, jak jít do útoku
+- typ: odstavec
+  de: |-
+    EN vn assault de ville doibuent principallement estre enuoyez les souldardz qui sont les mieulx armez. Affin de soubtenir mieulx la deffense de leur ennemys: Car en tel affaire peu y vallent les hommes nudz, pource qu'ilz sont plus tost renuersez, ce qui donne empeschement merueilleux aux suyuans, & craincte & retardement a leurs compaignons. A ceste cause ie te conseille que tu y enuoyes les mieulx couuers d'armes, & deuant tous ceulx la qui ont corseletz, hallecretz & animes, pource que telles armes sont plus malaisées a rompre que la maille, Toutesfois tu regarderas auant que les y enuoyer de leur faire oster leurs cuyssotz ou tassettes: pour ce que tel accoustrement en ce cas ne sert voluntiers que d'empeschement.
+  cs: |-
+    Do útoku {assault} na město se mají posílat hlavně ti vojáci, kteří jsou nejlépe vyzbrojeni, aby lépe odolali obraně nepřátel. V takové věci jsou totiž muži bez zbroje málo platní, protože jsou dřív povaleni, což náramně překáží těm, kdo jdou za nimi, a jejich druhům působí strach a zdržení. Proto ti radím, abys tam posílal ty, kdo jsou nejlépe kryti zbrojí, a přede všemi ty, kdo mají půlzbroje {corseletz}, halekrety {hallecretz} a animy {animes}, protože takové zbroje je těžší prorazit než kroužkovou {maille}. Než je tam však pošleš, dohlédneš, aby si odložili stehenice {cuyssotz} nebo šorce {tassettes},[^1] protože taková výstroj v tomto případě zpravidla jen překáží.
+poznamky:
+- n: 1
+  text: |-
+    *Tassettes* – pláty zavěšené na dolním okraji prsního plátu, které kryjí horní část stehen.

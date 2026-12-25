@@ -1,0 +1,28 @@
+id: 017r
+list: '17'
+strana: recto
+sken: 45
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Qu'il fault faire quand on ne sçait par quel costé doyuent venir les ennemys.
+  cs: |-
+    Co dělat, když se neví, z které strany mají přijít nepřátelé
+- typ: odstavec
+  de: |-
+    TOutes les fois que tu es aduerty par quel chemin ou par quel costé te doyuent venir assaillir tes ennemys, & si tu ignores comment en ce temps tu doibs ordonner & mettre tes gens en bataille, il est besoing que les mettes en quarré, & que les faces marcher en telle ordre: car par ce moyen ton batallon sera de toutes les pars en seureté, & nulle des parties ne pourra estre surprise impourueue: parquoy priuez de leur intention les ennemys qui cuydoyent surprendre aucune partie de tes gens par derriere, ou par les costez, seront confuz & mis par toy en fuyte, ou du moins sera ta trouppe par ce moyen sauuée d'eulx & gardée: En telle doubte il n'est meilleur ne plus seur batallon que le carré.
+  cs: |-
+    Kdykoli [ne]jsi zpraven,[^1] kterou cestou nebo z které strany tě mají přijít napadnout tvoji nepřátelé, a nevíš, jak máš v takové chvíli své lidi seřadit a postavit do šiku, je třeba, abys je postavil do čtverce a v tomto pořádku s nimi táhl. Tak bude totiž tvůj šik {batallon} bezpečný ze všech stran a žádná jeho část nebude moci být zaskočena nepřipravená. Nepřátelé, kteří mínili některou část tvých lidí překvapit zezadu nebo z boků, budou proto o svůj záměr připraveni, uvedeni ve zmatek a tebou zahnáni na útěk, nebo bude tvůj oddíl před nimi aspoň zachráněn a uchován. V takové nejistotě není lepšího ani jistějšího šiku než čtvercový.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Quand on voit ses ennemys ne tenir aucun ordre.
+  cs: |-
+    Když je vidět, že nepřátelé nedrží žádný řád
+poznamky:
+- n: 1
+  text: |-
+    Tisk má *tu es aduerty* (jsi zpraven) bez záporu; nadpis kapitoly i její smysl žádají opak, zápor patrně vypadl při sazbě.

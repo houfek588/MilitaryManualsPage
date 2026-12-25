@@ -1,0 +1,76 @@
+id: 089r
+list: '89'
+strana: recto
+sken: 189
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    Si vne compaignie a failly a bien faire son debuoir, elle ne merite, & ne doibt auoir autre peine & dommaige, que d'estre cassée.
+  cs: |-
+    Jestliže rota {compaignie} selhala a nesplnila řádně svou povinnost, nezaslouží a nemá mít jiný trest a újmu, než že bude rozpuštěna.[^1]
+- typ: nadpis
+  uroven: 2
+  de: D'vn banny.
+  cs: O vyhnanci
+- typ: odstavec
+  de: |-
+    Si vn banny a souffert estre mis & enroollé auec ceulx qui suyuent les ordonnances, pour la dignité de la gend'armerie, qu'il ayt la teste couppée.
+  cs: |-
+    Jestliže se vyhnanec nechal přijmout a zapsat mezi ty, kdo slouží v ordonancích {ordonnances}, ať je mu kvůli důstojnosti vojenského stavu sťata hlava.[^2]
+- typ: nadpis
+  uroven: 2
+  de: D'vn coulpable de mort.
+  cs: O tom, kdo je hoden smrti
+- typ: odstavec
+  de: |-
+    Si vn coulpable de mort, qui a merité pour ses malfaictz mourir, si voluntairement il a souffert, & qu'il se soit mis, & faict enrooller au nombrer des gens des ordonnances, qu'il ayt la teste trenchée.
+  cs: |-
+    Jestliže hrdelní viník, který si svými zločiny zasloužil smrt, dobrovolně svolil, aby byl přijat mezi lidi v ordonancích, a dal se mezi ně zapsat, ať je mu sťata hlava.[^3]
+- typ: nadpis
+  uroven: 2
+  de: Des essorillez.
+  cs: O těch, komu byly uříznuty uši
+- typ: odstavec
+  de: |-
+    Vn essorillé, qui se trouue sans aureilles, pour l'honneur & honnesteté des armes, ne doibt aucunement estre receu a exercer le mestier.
+  cs: |-
+    Komu byly uříznuty uši[^4] a je bez nich, nesmí být kvůli cti a počestnosti zbraní k tomuto řemeslu vůbec připuštěn.
+- typ: nadpis
+  uroven: 2
+  de: Des condemnez a mourir.
+  cs: O odsouzených k smrti
+- typ: odstavec
+  de: |-
+    Ceulx qui par edict public & sentence de iuge ont esté condamnez a mourir pour l'infameté d'eulx ne se doibuent iamais receuoir a la gendarmerie.
+  cs: |-
+    Ti, kdo byli veřejným výnosem a rozsudkem soudce odsouzeni k smrti, se pro svou bezectnost nemají nikdy přijímat do vojska.[^5]
+- typ: nadpis
+  uroven: 2
+  de: De ceulx qui subornent vn homme de guerre.
+  cs: O těch, kdo svádějí vojáka
+- typ: odstavec
+  de: |-
+    Celluy qui suborne vn filz de millice, c'est a
+  cs: |-
+    Kdo svede „syna vojny“,[^6] to jest
+poznamky:
+- n: 1
+  text: |-
+    Srov. Digesta 49.16.3.21, kde bývají ze služby propuštěni vojáci, kteří se ve větším počtu spikli, nebo odpadne-li celá legie.
+- n: 2
+  text: |-
+    Srov. Digesta 49.16.4.2: smrt stihne toho, kdo uprchl z vyhnanství na ostrově a dal se na vojnu nebo svůj trest při odvodu zatajil.
+- n: 3
+  text: |-
+    Srov. Digesta 49.16.4.5 o dobrovolníkovi, který je stíhán pro hrdelní zločin.
+- n: 4
+  text: |-
+    *Essorillé* je člověk, jemuž byly za trest uříznuty uši; tak se ve Francii trestali zejména zloději. Vadila tedy patrně bezectnost, ne tělesná vada.
+- n: 5
+  text: |-
+    Srov. Digesta 49.16.4.7, kde jde o odsouzené pro cizoložství nebo jiným veřejným soudem, nikoli jen k smrti.
+- n: 6
+  text: |-
+    *Filz de millice*, doslova „syn vojny“, vzniklo patrně nedorozuměním z latinského „qui filium suum subtrahit militiae“, tj. „kdo svého syna odejme vojenské službě“ (srov. Digesta 49.16.4.11). Tresty zůstaly tytéž, ale v předloze postihují otce.

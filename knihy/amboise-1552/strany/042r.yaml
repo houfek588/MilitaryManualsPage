@@ -1,0 +1,30 @@
+id: 042r
+list: '42'
+strana: recto
+sken: 95
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    entre les piedz des cheuaulx naurez, n'estonnent & facent paour a tes gens, qui te seroit facheux, & peult estre de grand dommaige, tu feras boucher & estoupper le plus qu'il te sera possible leurs aureilles de quelque matiere: affin que sans aucune craincte ilz pensent seulement a combatre: Car par ce moyen ilz ne pourront ouyr le son merueilleux de l'artillerie, ne aussi les plainctes & gemissemens des blecez, pour lesquelz ilz pourroyent auoir paour. Et ne sera ceste maniere de faire mauuaise alencontre des Lansquenetz & Allemans, Espaignolz, & Italiens, qui maintenant vsent merueilleusement de harquebouses.
+  cs: |-
+    ranění pod nohama koní, poděsí tvé lidi a nažene jim strach, což by ti bylo na obtíž a snad i k veliké škodě, dej jim co nejlépe zacpat a ucpat uši nějakou hmotou, aby beze vší bázně mysleli jen na boj. Takto totiž nebudou moci slyšet ohromný hluk dělostřelectva {artillerie} ani nářek a sténání raněných, kterých by se mohli leknout. A nebude tento způsob špatný proti lancknechtům {Lansquenetz} a Němcům, Španělům a Italům, kteří dnes v úžasné míře užívají arkebuzy {harquebouses}.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Qu'il fault faire quand tes ennemys habondent en traict.
+  cs: |-
+    Co dělat, když mají tvoji nepřátelé hojnost střelných zbraní
+- typ: odstavec
+  de: |-
+    OV en vn exercite y a grand nombre d'archiers & d'arbalestriers, encontre eulx soyent mis grand nombre de rondeliers, & par ce moyen seront tes gens en seureté.
+  cs: |-
+    Je-li v některém vojsku {exercite} velký počet lučištníků {archiers} a kušiníků {arbalestriers}, ať se proti nim postaví velký počet štítonošů {rondeliers}, a tak budou tvoji lidé v bezpečí.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Qu'il fault faire deuant qu'assieger vne ville.
+  cs: |-
+    Co dělat před obléháním města

@@ -1,0 +1,47 @@
+id: 091v
+list: '91'
+strana: verso
+sken: 194
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    CElluy qui s'en va & qui est contrainct suyure son pere, & qui part de l'armée & de sa compaignie sans le congié de son capitaine ne doibt estre puny par mort: mais doibt auoir quelque peine plus doulce & moindre: si par son pere il a ce faict. Autrement il seroit digne d'auoir la teste trenchée, ou d'estre puny ainsi que i'ay dict dessus au chapitre, qui s'en vont sans le congé de leurs capitaines.
+  cs: |-
+    Kdo odejde z vojska a ze své roty {compaignie} bez dovolení svého hejtmana {capitaine}, protože je nucen následovat svého otce, nemá být potrestán smrtí, ale má dostat nějaký mírnější a menší trest, pokud to udělal kvůli otci.[^1] Jinak by zasloužil, aby mu byla sťata hlava nebo aby byl potrestán tak, jak jsem řekl výše v kapitole o těch, kdo odcházejí bez dovolení svých hejtmanů.[^2]
+- typ: nadpis
+  uroven: 2
+  de: Du temps donné par le capitaine.
+  cs: O lhůtě dané hejtmanem
+- typ: odstavec
+  de: |-
+    QVi ne retourne dont il a esté enuoyé par son capitaine, ou il est allé pour luymesmes par congé dedans le temps a luy donné de retourner par sondict capitaine, doit estre mis au nombre des deffaillans, & de ceulx qui s'en vont sans congé, au moins s'il ne monstre iuste cause de son seiour & absence.
+  cs: |-
+    Kdo se ve lhůtě, kterou mu jeho hejtman k návratu stanovil, nevrátí odtud, kam ho hejtman poslal nebo kam šel s dovolením ve vlastní věci, má být počítán mezi ty, kdo se nedostavili a kdo odcházejí bez dovolení, ledaže by prokázal oprávněnou příčinu svého prodlení a nepřítomnosti.[^3]
+- typ: nadpis
+  uroven: 2
+  de: De ceulx qui empeschent la paix.
+  cs: O těch, kdo brání míru
+- typ: odstavec
+  de: |-
+    L'Homme de guerre qui empesche & garde que la paix ne se face merite auoir la teste trenchée comme trahistre.
+  cs: |-
+    Voják, který překáží míru a brání, aby byl uzavřen, zaslouží, aby mu byla sťata hlava jako zrádci.[^4]
+- typ: nadpis
+  uroven: 2
+  de: De ceulx qui vont descouurir, ou qui cheminent.
+  cs: O těch, kdo jdou na výzvědy nebo jsou na cestě
+poznamky:
+- n: 1
+  text: |-
+    Latinská předloha patrně mluví o něčem jiném: zběha, kterého přivedl zpět jeho vlastní otec, dal císař jen převést k horšímu oddílu, „aby se nezdálo, že otec vydal syna na popravu“. Srov. Digesta 49.16.13.6.
+- n: 2
+  text: |-
+    Kapitola toho jména je právě tato; míní se patrně ustanovení o tom, kdo opustí svou rotu, viz [[087v|list 87 v]].
+- n: 3
+  text: |-
+    Srov. Digesta 49.16.14 a 49.16.3.7, kde omlouvá například nemoc nebo zadržení lupiči.
+- n: 4
+  text: |-
+    Srov. Digesta 49.16.16.1: „Miles turbator pacis capite punitur“, tj. voják, který ruší mír, se trestá smrtí.

@@ -1,0 +1,54 @@
+id: 111r
+list: '111'
+strana: recto
+sken: 233
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    accompaignez de rondeliers, ce qui leur est necessaire pour leur deffense & seureté: ce qui n'est requis du tout a ceulx qui y vont auec hallebardes pour les causes dessusdictes, qu'ont pratiqué ceulx qui se sont souuent trouuez en telles affaires.
+  cs: |-
+    doprovázeni štítonoši {rondeliers}, které potřebují ke své obraně a bezpečnosti. Pro ty, kdo tam jdou s halapartnami {hallebardes}, to z výše uvedených důvodů vůbec není nutné, jak si v praxi ověřili ti, kdo se v takových střetnutích často ocitli.
+- typ: nadpis
+  uroven: 1
+  de: |-
+    A IEHANNE DE LONGUEUAL, dizain par L'autheur.
+  cs: |-
+    Johaně z Longuevalu, desetiverší od autora
+- typ: verse
+  de:
+  - "Ne plus ne moins que Mars vergongne n'a"
+  - "De sa Venus belle, & droicte de taille"
+  - "Qui l'acompaigne auecque Bellona"
+  - "Souuentesfois quand il marche en bataille"
+  - "Ie n'auray honte, encores qu'on s'en raille"
+  - "De te donner entre mes armes place"
+  - "(O Longueual) de qui la bonne grace"
+  - "D'vne amytié loyalle accompaignée"
+  - "Merite plus que Venus, n'y l'audace"
+  - "De Bellona, aux armes enseignée."
+  cs:
+  - "Právě tak jako Mars se nestydí"
+  - "za svou krásnou, urostlou Venuši,"
+  - "která ho doprovází spolu s Bellonou[^1]"
+  - "mnohokrát, když v šiku táhne do boje,"
+  - "nebudu se ani já stydět, byť se tomu někdo směje,"
+  - "že ti dávám místo mezi svými zbraněmi,"
+  - "ó [paní z] Longuevalu, jejíž líbezný půvab,"
+  - "provázený věrným přátelstvím,"
+  - "si zaslouží víc než Venuše i než smělost"
+  - "Bellony, vycvičené ve zbraních."
+- typ: odstavec
+  de: |-
+    Dieu, & nomplus.
+  cs: |-
+    Bůh, a nic víc.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Bellona – římská bohyně války.
+- n: 2
+  text: |-
+    Patrně autorova devíza, kterou se pod báseň podepsal.

@@ -1,0 +1,36 @@
+id: 090v
+list: '90'
+strana: verso
+sken: 192
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: De ceulx qui s'enfuyent d'vn costé a l'autre, & des trahistres.
+  cs: O těch, kdo přebíhají z jedné strany na druhou, a o zrádcích
+- typ: odstavec
+  de: |-
+    LEs trahistres, & ceulx qui laissent vn camp pour aller en celluy des ennemys, s'ilz sont prins, deuant que leur trencher la teste (qu'ilz meritent) il leur fault donner la gehenne: affin qu'il congnoissent, & declarent s'ilz ont point de compaignons.
+  cs: |-
+    Zrádce a ty, kdo opustí ležení {camp} a odejdou do ležení nepřátel, je třeba, jsou-li dopadeni, podrobit mučení[^1] dřív, než se jim setne hlava (což si zaslouží), aby se přiznali a vypověděli, zda mají nějaké společníky.
+- typ: nadpis
+  uroven: 2
+  de: En quel lieu est deffendu aux soldards d'achepter.
+  cs: Na kterém místě je vojákům zakázáno nakupovat
+- typ: odstavec
+  de: |-
+    LEs soldards sont prohibez totalement de faire aucune marchandise es lieux ou ilz militent, c'est a sçauoir au coups de l'armée, pourtant que s'il leur estoit donné puissance d'achepter en tous lieux ilz vouldroyent aucunesfois forcer les marchans de leur donner & laisser a leur volunté leur marchandise. A ceste cause se trouueront peu de marchans qui voulussent apporter des viures au camp, & aussi, que iceulx soldards se pourroyent plus arrester aux marchandises qu'au traictement des armes.
+  cs: |-
+    Vojákům je úplně zakázáno provozovat jakýkoli obchod v místech, kde slouží, to jest v samém vojsku.[^2] Kdyby totiž měli volnost nakupovat všude, chtěli by někdy kupce nutit, aby jim dávali a přenechávali zboží podle jejich libosti. Pak by se našlo málo kupců, kteří by chtěli vozit do ležení potraviny, a také by se vojáci mohli víc zabývat obchodem než zacházením se zbraněmi.
+- typ: nadpis
+  uroven: 2
+  de: Du guet qu'on doibt faire de nuyct.
+  cs: O stráži, která se má držet v noci
+poznamky:
+- n: 1
+  text: |-
+    *Gehenne* (géhenne) znamená mučení při výslechu, útrpné právo. Srov. Digesta 49.16.7, kde se zrádci a přeběhlíci zbavují vojenského stavu a mučí, „neboť se pokládají za nepřátele, ne za vojáky“; účel výslechu dodává d'Amboise.
+- n: 2
+  text: |-
+    Tisk má *au coups de l'armée*, patrně místo *au corps*. Předloha vojákům nezakazuje obchod, nýbrž kupovat pozemky v provincii, kde slouží, aby je hospodaření neodvádělo od služby; srov. Digesta 49.16.9 a 13.

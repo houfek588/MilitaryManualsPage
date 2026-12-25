@@ -1,0 +1,43 @@
+id: titul
+list: titulní list
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    L'art & Guidon DE LA GVERRE,
+  cs: |-
+    Umění a průvodce války[^1]
+- typ: odstavec
+  de: |-
+    CONTEnant l'experience de mener & conduyre gens de cheual & de pied, assieger villes, les assaillir, & deffendre, faire ramparcs, bastillons, trenchées, batailles, bataillons, escadrons entreprinses, courses, & autres choses appartenantes a la guerre, vtile & necessaire a tous capitaines & autres, desirans suyure les armes.
+  cs: |-
+    obsahující zkušenost, jak vést a řídit jízdu {gens de cheual} i pěší, obléhat města, útočit na ně a bránit je, dělat valy {ramparcs}, bašty,[^2] zákopy {trenchées}, voje {batailles}, šiky {bataillons}, švadrony, [konat] válečné podniky, nájezdy a jiné věci, které k válce náležejí; užitečné a potřebné všem hejtmanům {capitaines} i jiným, kdo se chtějí věnovat zbraním.
+- typ: odstavec
+  de: |-
+    Extraict tant des anciens que moderne liures touchant l'art militaire
+  cs: |-
+    Vybráno ze starých i novějších knih pojednávajících o válečném umění.
+- typ: odstavec
+  de: |-
+    On les vend a Paris, au Palays, en la grand salle au second pillier par Arnoul l'angelier.
+  cs: |-
+    Prodává se v Paříži v Paláci, ve velkém sále u druhého pilíře, u Arnoula L'Angeliera.[^3]
+- typ: odstavec
+  de: |-
+    1552.
+  cs: |-
+    1552.
+poznamky:
+- n: 1
+  text: |-
+    Přetisk knihy *Le Guidon des gens de guerre* (Paříž 1543); autor není na titulu jmenován. *Guidon* je praporec, přeneseně průvodce, příručka.
+- n: 2
+  text: |-
+    *Bastillons* – patrně menší bašty nebo sruby; v tomto výčtu mezi valy a zákopy nejde o šik.
+- n: 3
+  text: |-
+    Palác na ostrově Cité, tehdy sídlo pařížského parlamentu (nejvyššího soudu). U pilířů jeho velkého sálu měli krámky knihkupci.

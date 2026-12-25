@@ -1,0 +1,50 @@
+id: 089v
+list: '89'
+strana: verso
+sken: 190
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    dire vn homme de guerre, durant le temps d'icelle en sorte qu'il habandonne les armes doibt estre banny, & vne partie de ses biens confisquez & si c'est en temps de paix il doibt auoir le fouet.
+  cs: |-
+    vojáka, za války tak, že opustí zbraně, má být vyhnán a část jeho majetku zabavena; stane-li se to v míru, má dostat bičem.
+- typ: nadpis
+  uroven: 2
+  de: Qui aura mehengné vn filz de guerre.
+  cs: O tom, kdo zmrzačí „syna války“
+- typ: odstavec
+  de: |-
+    Qui aura blessé, debilité, ou mehengné vn filz de guerre, c'est a dire vn souldard vieulx & ancien sans cause, est digne d'estre banny.
+  cs: |-
+    Kdo bez příčiny zraní, ochromí nebo zmrzačí „syna války“, to jest starého a dlouho sloužícího vojáka, zaslouží vyhnání.[^1]
+- typ: nadpis
+  uroven: 2
+  de: De ceulx qui mettent violentement la main sur leur capitaine.
+  cs: O těch, kdo násilně vztáhnou ruku na svého hejtmana
+- typ: odstavec
+  de: |-
+    Qui aura mis violentement la main a son capitaine ou lieutenant d'icelluy, doibt auoir la teste trenchée: car le crime & l'offense est creue par la dignité d'icelluy capitaine ou lieutenant.
+  cs: |-
+    Kdo násilně vztáhne ruku na svého hejtmana {capitaine} nebo na jeho poručíka {lieutenant}, tomu má být sťata hlava, neboť zločin a urážka jsou tím větší, čím vyšší je hodnost hejtmana nebo poručíka.[^2]
+- typ: nadpis
+  uroven: 2
+  de: De celluy qui s'enfuyt.
+  cs: O tom, kdo utíká
+- typ: odstavec
+  de: |-
+    LE premier d'vne trouppe qui s'enfuyt a vne affaire, apres l'affaire acheuée, doibt auoir la teste trenchée: pource que par telle fuytte, peult estre faicte paour & craincte a ses compaignons, & a ses ennemys augmentation & croissance de couraige, dont il pourroit aduenir que par tel fuyant se pourroit perdre, & deffaire vne bien grande armée.
+  cs: |-
+    Kdo se z oddílu dá při střetnutí na útěk jako první, tomu má být po skončení boje sťata hlava.[^3] Takový útěk totiž může nahnat strach a bázeň jeho druhům a nepřátelům dodat a rozmnožit odvahu, takže by se mohlo stát, že kvůli takovému zběhovi přijde vniveč a bude poraženo i velmi veliké vojsko.
+poznamky:
+- n: 1
+  text: |-
+    Srov. Digesta 49.16.4.12: deportace stihla otce, který při odvodu vyhlášeném do války zmrzačil svého syna („filium debilitavit“), aby nebyl schopen služby. D'Amboise ze syna udělal „syna války“, tj. vysloužilého vojáka.
+- n: 2
+  text: |-
+    Srov. Digesta 49.16.6.1.
+- n: 3
+  text: |-
+    Srov. Digesta 49.16.6.3, kde má být první zběh ze šiku popraven pro výstrahu před očima vojáků.

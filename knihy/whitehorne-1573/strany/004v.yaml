@@ -1,0 +1,29 @@
+id: 004v
+list: '4'
+strana: verso
+sken: 12
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    And these three partes when it is needefull to bring them into a fowresquare battaile, muste be ordered as aboue is rehearsed, or elles causing the first parte in the Forewarde to staye, and to make the second part to proceede onwarde vntill the heade or fronte of the seconde parte come to be euen with the headde of the first, and so the saide seconde part standing still, to cause also the third parte to procede forewarde after the same maner, the which thing beeing done, such a battaile shalbe broughte into fashion fowresquare, with their Harkabutters or Bowemen before & behind: as appeareth by this figure.
+  cs: |-
+    Když je třeba převést tyto tři části do čtvercového šiku {battaile}, musejí se uspořádat, jak bylo vyloženo výše. Nebo se první část, ta vpředu, nechá zastavit a druhá část postupuje vpřed, dokud se její hlava {heade} čili čelo nedostane do roviny s hlavou první; a když druhá část stojí, nechá se stejným způsobem postoupit vpřed i třetí.[^1] Když se to provede, bude šik uveden do tvaru čtverce, se svými arkebuzíry {Harkabutters} nebo lučištníky {Bowemen} vpředu i vzadu, jak je vidět na tomto obrazci.
+- typ: obrazek
+  soubor: obrazec-004v.jpg
+  popis: |-
+    Čtvercový šik ze 100 mužů s 20 arkebuzíry, otočený o 90°: čelo je vpravo (svislý nápis „Head“), týl vlevo („Backe“). Řady stojí svisle: 10 řad po 10 mužích (kroužky), před čelem i za týlem po jedné řadě 10 arkebuzírů (položená písmena H). Písmeno A přesně uprostřed, mezi pátou a šestou řadou, značí prapor.
+- typ: odstavec
+  de: |-
+    But when in deuiding the sayde roote there shall happen to remaine .2. ouerplus, as should be when there were .121. the roote whereof is .11. whiche .11. perting into .3. comes to .3. times .3. and twoo remayning ouerplus (as I haue sayde) in this case and in other like, I woulde make a .11. ranckes to marche (that is, as many as the roote containes) .4. menne in a rancke, and an other .11. ranckes .3. menne together in a rancke, and the other .11. ranckes also .4. menne to a rancke: As hereafter appeareth in figure, with their .22. Harkabutters, beside the saide .121. menne.
+  cs: |-
+    Když však při dělení odmocniny {roote} zbudou 2, jako kdyby bylo 121 mužů, jejichž odmocnina je 11 a těch 11 děleno třemi dá 3 krát 3 a dvě zbudou (jak jsem řekl), nechal bych v tomto a v podobných případech pochodovat 11 řad {ranckes} (tj. tolik, kolik činí odmocnina) po 4 mužích v řadě, dalších 11 řad po 3 mužích v řadě a zbývajících 11 řad opět po 4 mužích v řadě, jak je vidět dále na obrazci, se svými 22 arkebuzíry navíc k oněm 121 mužům.
+- typ: obrazek
+  soubor: obrazec-004v-b.jpg
+  popis: |-
+    Pochodový sled 121 mužů s 22 arkebuzíry, bez nápisů; řady stojí svisle, čelo je patrně vpravo jako u předchozích obrazců. Krajní části mají 11 řad po 4 mužích, prostřední 11 řad po 3 mužích (kroužky), tj. 44 + 33 + 44 = 121. Před každou částí i za ní stojí řada arkebuzírů (písmena H), dohromady 2 × (4 + 3 + 4) = 22.
+poznamky:
+- n: 1
+  text: |-
+    První způsob (zadní části po obou stranách první) popisuje [[003v|list 3 v]]; druhý, při němž se části řadí postupně jedna vedle druhé, je Tartagliův (1554, list 44 v – 45 r). Uprostřed šiku pak stojí druhá část, a prapor by tedy měl být v ní (jako u Tartaglii, list 44 r), ne v první; Whitehorne na to neupozorňuje.

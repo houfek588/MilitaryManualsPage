@@ -1,0 +1,30 @@
+id: 101r
+list: '101'
+strana: recto
+sken: 213
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    vouldra faire, soit plus vistement executée. Et est vne inuention merueilleusement bonne, pour abbreger chemin.
+  cs: |-
+    bude chtít vykonat, urazilo rychleji. Je to neobyčejně dobrý vynález ke zkrácení cesty.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    De la maniere d'oster son armée d'vng lieu qui n'est prouffitable.
+  cs: |-
+    O tom, jak odvést své vojsko z nevýhodného místa
+- typ: odstavec
+  de: |-
+    LEs frais, despenses, & dommages sont plus grands a vne armée en vng lieu qu'en l'autre. A ceste cause si tu as congnoissance que la demeure en vng lieu te soit dommageable & perilleuse, tu te doibs retirer autre part en donnant assault aux villes, bruslant les villages, despouillant & gastant les champs de tes ennemys. Et d'anantage tu doibs tousiours le plus qu'il te sera possible mettre toute diligence en ce cas, que tu contraignes le plus tost tes ennemys a te suyure, qu'eulx toy: toutesfois il ne fault que par trop grande enuie de gaster les biens d'autruy, tu habandonnes & delaisses les tiens desers, saas emolument & prouffit.
+  cs: |-
+    Výlohy, náklady a škody má vojsko na jednom místě větší než na druhém. Poznáš-li tedy, že je pro tebe pobyt na některém místě škodlivý a nebezpečný, máš se stáhnout jinam a přitom podnikat útoky {assault} na města, pálit vesnice, plenit a pustošit pole svých nepřátel. A navíc se máš vždy ze všech sil snažit, abys spíš ty donutil nepřátele táhnout za tebou než oni tebe za nimi. Nesmíš však z přílišné chuti ničit cizí statky opustit a zanechat své vlastní pusté, bez užitku a prospěchu.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Comment il est besoing de faire en vne ville, si tu as besoiug d'eaue.
+  cs: |-
+    Jak si počínat ve městě, máš-li nedostatek vody

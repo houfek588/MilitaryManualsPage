@@ -1,0 +1,37 @@
+id: 106r
+list: '106'
+strana: recto
+sken: 223
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    SI tu desires recouurer la premiere santé de ton armée infectée par peste, ou autre mal contagieux & mortel, tu doibs icelle sans attendre la faire changer de place, & d'air, & la mener es lieux montueux ou sont les plus haultes montaignes.
+  cs: |-
+    Chceš-li vrátit někdejší zdraví svému vojsku nakaženému morem nebo jinou přenosnou a smrtelnou nemocí, máš je bez čekání přemístit jinam a na jiný vzduch a odvést je do hornatých míst, kde jsou nejvyšší hory.[^1]
+- typ: nadpis
+  uroven: 2
+  de: Pour acquerir la bienveillance de ses soldards.
+  cs: Jak získat přízeň svých vojáků
+- typ: odstavec
+  de: |-
+    LE capitaine s'il est diligent, & qu'il soit soliciteux a visiter, & faire guerir diligemment ses gens vulnerez & blecez en la guerre, Pour vray en telle sorte il gaignera leur coeur & amytié, qu'ilz n'auront honte ny craincte reuenuz en leur premiere santé, pour son honneur exposer, & aduenturer leur propre vie.
+  cs: |-
+    Je-li hejtman {capitaine} pečlivý a stará se o to, aby své lidi zraněné ve válce navštěvoval a dával je svědomitě léčit, věru si jejich srdce a přátelství získá natolik, že až se jim vrátí někdejší zdraví, nebudou se ostýchat ani bát vystavit a nasadit pro jeho čest vlastní život.
+- typ: nadpis
+  uroven: 2
+  de: Du feu ardant en l'eaue.
+  cs: O ohni hořícím ve vodě
+- typ: odstavec
+  de: |-
+    EN bataille de mer, il est tresvtile de compenser & faire vn feu artificiel pour brusler les nauires de ses ennemys, & l'eaue mesmes, quelque habondance de humeurs aquaticques que ilz
+  cs: |-
+    V námořní bitvě je velmi užitečné připravit[^2] a udělat zápalný oheň {feu artificiel}, který spálí nepřátelské lodě {nauires}, ba i samu vodu, ať na něj [nepřátelé] sebevětší množství vodnatých tekutin
+poznamky:
+- n: 1
+  text: |-
+    Časté stěhování ležení jako jedinou obranu proti nákaze ze zkažené vody a vzduchu doporučuje Vegetius III 2; o horách tam řeč není.
+- n: 2
+  text: |-
+    Tisk má *compenser* (vyvážit, nahradit), patrně místo *composer* (složit, smísit).

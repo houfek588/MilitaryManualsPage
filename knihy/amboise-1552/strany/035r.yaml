@@ -1,0 +1,28 @@
+id: 035r
+list: '35'
+strana: recto
+sken: 81
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    il puisse mettre embusches, & faire tromperie a son ennemy, sans lesquelles il ne pourra facilement auoir victoire: mais souuent aussi pourra succumber, & estre vaincu.
+  cs: |-
+    může nastražit léčky {embusches} a nepřítele oklamat. Bez nich nebude moci snadno zvítězit, ba často může i podlehnout a být poražen.
+- typ: nadpis
+  uroven: 2
+  de: Qu'il est bon de faire affin que tes ennemys pensent & cuydent leur chef ou capitaine estre mort.
+  cs: Co je dobré udělat, aby si nepřátelé mysleli, že jejich velitel nebo hejtman je mrtev
+- typ: odstavec
+  de: |-
+    QVand assemblez sont les deux ostz, & que Mars gouuerne tout, & que lon est au poinct du combat qu'aucuns appellent impression: affin de donner paour a tes ennemys, enuoye vng de tes gens de guerre enuers eulx accoustré a leur mode, & parlant leur langage qui crye haultement, que c'est en vain qu'ilz combatent en leur persuadant, & donnant a entendre que leur capitaine ou coronal est mort, & qu'il a esté tué en icelle rencontre, regarde toutesfois celluy qui portera ses parolles, qu'il les die au lieu duquel sera absent ledict coronal ou capitaine, affin que plus enclins soient a le croyre les souldars, & par ceste creance, renduz plus
+  cs: |-
+    Když se obě vojska {ostz} střetnou, všemu vládne Mars a boj dospěje do chvíle, které někteří říkají náraz,[^1] pošli k nepřátelům jednoho ze svých vojáků, oblečeného po jejich způsobu a mluvícího jejich řečí, abys jim nahnal strach. Ten ať hlasitě křičí, že bojují nadarmo, a přesvědčuje je a namlouvá jim, že jejich hejtman {capitaine} nebo nejvyšší hejtman {coronal} je mrtev a že byl zabit v tomto střetnutí.[^2] Dbej však, aby to volal na místě, kde onen nejvyšší hejtman nebo hejtman právě není, aby mu vojáci snáze uvěřili a tato víra je učinila
+poznamky:
+- n: 1
+  text: Francouzsky *impression*, z latinského *impressio*, prudký nápor.
+- n: 2
+  text: |-
+    Srov. Frontinus, Stratagemata II 4, 9–10: Laevinus takto rozhlásil smrt Pyrrhovu, Jugurtha latinsky smrt Mariovu.

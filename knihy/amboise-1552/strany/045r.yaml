@@ -1,0 +1,31 @@
+id: 045r
+list: '45'
+strana: recto
+sken: 101
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    anciennement en faict de guerre. Contraigne doncques le bon capitaine ses gens de guerre incessamment a l'exercice des armes. Affin que quand il leur fauldra veuir au combat: la charge ou l'empeschement d'icelles, ne les molestent & faschent, qui sera de grand' vtilité a son exercite, qui ne prend ce nom d'exercite: sinon de ce nom icy exercice, sans lequel ne merite estre ainsi appellé.
+  cs: |-
+    za starodávna ve válce slavily triumfy. Ať tedy dobrý hejtman {capitaine} své vojáky neustále nutí cvičit se ve zbrani, aby je, až budou muset jít do boje, zbraně svou tíhou nebo překážením netrápily a neobtěžovaly. Bude to k velkému užitku jeho vojsku {exercite}, které toto jméno nemá odjinud než právě od slova „cvičení“, a bez cvičení si to jméno nezaslouží.[^1]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Vaincuz les ennemys, qu'il est bon de faire, pour soubdainement prendre vne de leurs villes.
+  cs: |-
+    Co je dobré udělat po porážce nepřátel, aby se rychle dobylo jedno z jejich měst
+- typ: odstavec
+  de: |-
+    S'Il aduient que tu ayes desconfit tes ennemys: & que tu ayes enuie de prendre incontinent vne de leurs villes la plus prochaine. Ie te conseilles que tu faces vestir & armer tes gens de leurs robbes & harnois: & iceulx soubdainement courir vers la ville de tes ennemys. Laquelle, deceuz par les armes de leurs gens ne differeront de t'y donner entrée: ou bien espouentez & priuez de bon conseil, facilement a toy se rendront.
+  cs: |-
+    Stane-li se, že porazíš své nepřátele a máš chuť ihned dobýt nejbližší z jejich měst, radím ti, abys dal své lidi obléci do jejich šatů, vyzbrojit jejich zbrojí {harnois} a nechal je rychle běžet k městu nepřátel. Tamní lidé, oklamáni zbrojí svých, nebudou otálet tě do něho vpustit, nebo se ti, vyděšeni a zbaveni dobré rozvahy, snadno vzdají.[^2]
+poznamky:
+- n: 1
+  text: |-
+    Hříčka se slovy *exercite* (vojsko) a *exercice* (cvičení); srov. Vegetius, Epitoma rei militaris II 1.
+- n: 2
+  text: |-
+    Srov. Frontinus, Stratagemata III 2, 3: Hannibal dobyl v Itálii mnoho měst tak, že napřed poslal své lidi v římském oděvu.

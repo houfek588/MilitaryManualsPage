@@ -1,0 +1,33 @@
+id: 080v
+list: '80'
+strana: verso
+sken: 172
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Quand tes ennemys te pressent, & que ton camp n'est du tout assis & muny.
+  cs: |-
+    Když tě nepřátelé tísní a tvé ležení není úplně položeno a opevněno
+- typ: odstavec
+  de: |-
+    SI tes ennemys sont pres, & qu'il t'est necessaire de munir & enforcer ton camp, tiens deuant icelluy camp la plus grand part de tes gendarmers en armes, & la plus forte de tes gens de pied: affin qu'ilz reboutent ou du moins quilz soustiennent la violence d'iceulx ennemys, iusques a tant que la munition & le fort de ton camp soit du tout parfaict: Et lors en icelluy petit a petit fais retirer iceulx gensd'armes & aduenturiers, par ce moyen tu tromperas tes ennemys: & sera licite puis apres en seureté de sortir & entrer ton fort, toutesfois qu'il te plaira, & ceulx qui maintenant cuydoyent auoir tout gaigné, parauenture petit apres s'en retourneront & retireront vilainement.
+  cs: |-
+    Jsou-li nepřátelé blízko a musíš své ležení {camp} opevnit a zesílit, drž před ním ve zbrani větší část svých kyrysníků a nejsilnější část své pěchoty {gens de pied},[^1] aby nepřátele odrazili nebo aspoň vydrželi jejich prudkost, dokud nebudou ohrazení a opevnění tvého ležení úplně hotové. Potom dej těmto kyrysníkům {gensd'armes} a aventuriérům {aduenturiers} poznenáhlu ustoupit do ležení. Tím své nepřátele oklameš. Pak bude možné bezpečně z tvého opevnění vycházet a vcházet do něho, kdykoli se ti zlíbí, a ti, kdo se ještě teď domnívali, že všechno vyhráli, se snad zakrátko hanebně obrátí a odtáhnou.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Qu'il fault plus tost se seruir de ses subiectz mesmes en guerre que des estrangiers.
+  cs: |-
+    Že se má ve válce raději užívat vlastních poddaných než cizinců
+- typ: odstavec
+  de: |-
+    TV doibs plus tost eslire tes subiectz & ceulx de ton pays a te seruir au temps de guerre que les estrangiers, car tu trouueras iceulx plus fidelles & plus prompz a prendre & cercher les dangers
+  cs: |-
+    K službě v čase války si máš vybírat raději své poddané a lidi ze své země než cizince, protože je shledáš věrnějšími a ochotnějšími podstupovat a vyhledávat nebezpečí
+poznamky:
+- n: 1
+  text: |-
+    Srov. Vegetius, Epitoma rei militaris III 8, kde před příkopem stojí ve zbrani všechna jízda a ta část pěchoty, která nepracuje na opevnění.

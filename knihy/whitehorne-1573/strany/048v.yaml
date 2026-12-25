@@ -1,0 +1,51 @@
+id: 048v
+list: '48'
+strana: verso
+sken: 102
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 2
+  de: |-
+    How to write, and cause the same that is writen to be read a farre of without sending anye message. Cap. xli.
+  cs: |-
+    Kapitola 41.[^1] Jak psát a dosáhnout toho, aby se napsané dalo číst zdaleka, bez posílání jakéhokoli vzkazu
+- typ: odstavec
+  de: |-
+    When a Capitain were so besieged of enemies in a towne or fortresse that no man coulde come vnto him, or be sent from him with letters, wherby his minde, or the distresse and inconuenience that hee is in, might of his friendes bee vnderstande. Yet his minde being written, maye of them notwithstanding in the night be read, as farre of as a lighte can then be seene, and by daye , as farre as a burning glas can caste the sunne, or a hat or any other such like marke maye perfectlye bee decerned, so that the order therin bee firste knowen and agreed vpon between both parties. The maner in doing it in the night, is thus: hee that giueth the aduise, muste holde his letter in the one hande wherin his minde is reedy written, and one lighte or ij. lightes in the other hande, and the other that should reade and copy the same, ought to haue paper, and penne and inke with this a b c, etc. herefollowing , and vnderstande:
+  cs: |-
+    Může se stát, že velitele ve městě nebo pevnosti {fortresse} nepřátelé oblehnou tak, že k němu nikdo nemůže přijít a nikoho nelze vyslat s listem, z něhož by se jeho přátelé dozvěděli, co zamýšlí nebo v jaké tísni a nesnázi se nachází. Když však svůj vzkaz napíše, mohou ho přesto přečíst: v noci na takovou dálku, na jakou je vidět světlo, a ve dne tak daleko, kam zápalné sklo[^2] vrhne sluneční světlo nebo kde lze zřetelně rozeznat klobouk či jiné podobné znamení, jen když obě strany způsob dorozumívání předem znají a dohodnou se na něm. V noci se to dělá takto: ten, kdo podává zprávu, musí v jedné ruce držet list s již napsaným vzkazem a v druhé ruce jedno nebo dvě světla. Druhý, který má zprávu číst a opisovat, má mít papír, pero a inkoust s touto následující abecedou a má [jí] rozumět:
+- typ: tabulka
+  de:
+  - ['', a, b, c, d, e, f, g, h, i, k, l]
+  - ['this part of letters with 1. lighte, &', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1']
+  - ['', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11']
+  cs:
+  - ['[písmeno]', a, b, c, d, e, f, g, h, i, k, l]
+  - ['tato část písmen jedním světlem [počet světel]', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1', '1']
+  - ['[kolikrát se světlo ukáže]', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11']
+- typ: tabulka
+  de:
+  - ['', m, n, o, p, q, r, s, t, v, w]
+  - ['this part with twco lightes.', '2', '2', '2', '2', '2', '2', '2', '2', '2', '2']
+  - ['', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10']
+  cs:
+  - ['[písmeno]', m, n, o, p, q, r, s, t, v, 'w[^3]']
+  - ['a tato část dvěma světly [počet světel]', '2', '2', '2', '2', '2', '2', '2', '2', '2', '2']
+  - ['[kolikrát se světla ukážou]', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10']
+- typ: odstavec
+  de: |-
+    And for the plainer vnderstanding hereof, it is to bee noted that the first parte of the letters are shewed with one lighte , and the seconde parte beginning at, M, are signified with two lightes, and euerye letter of the a b c muste bee vnderstande, and knowen by the nomber or often shewing and hiding of the lighte or lightes : As for example , if this worde, Man, were to be written,
+  cs: |-
+    Aby to bylo jasnější, je třeba vědět, že první část písmen se ukazuje jedním světlem a druhá část, která začíná písmenem M, se označuje dvěma světly. Každé písmeno abecedy se pozná podle toho, kolikrát se světlo nebo světla ukážou a skryjí. Kdyby se například mělo napsat slovo „Man“ [muž],
+poznamky:
+- n: 1
+  text: |-
+    Číslo 41 má v tisku už kapitola [[046r|na listu 46 r]] a předchozí kapitola ([[048r|list 48 r]]) má číslo 42; tato by správně měla být čtyřicátá třetí.
+- n: 2
+  text: |-
+    V předloze „burning glas“ – čočka nebo duté zrcadlo, které soustřeďuje sluneční paprsky. Jak přesně se jím mají znamení ve dne dávat, text nevysvětluje.
+- n: 3
+  text: |-
+    V klíči chybějí písmena x, y, z; tisk pro ně žádné znamení neuvádí. Písmeno „i“ zastupuje i „j“ a „v“ zastupuje i „u“, jak bylo v tehdejším pravopisu běžné.

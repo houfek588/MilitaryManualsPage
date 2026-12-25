@@ -1,0 +1,41 @@
+# Knižní specifika a přepisy glosáře pro amboise-1552 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/fr.yaml.
+
+hesla:
+# Coronal je u d'Amboise vrchní velitel vojska, ne velitel pluku
+- id: plukovnik
+  vynechat: true
+- id: nejvyssi-hejtman
+  tvary: [coronal, coronalz]
+  pozn: 'Coronal – u d''Amboise vrchní velitel celého vojska, jmenovaný vedle hejtmana (Coronal, Chef, ou Capitaine); velitele pluku tak kniha neoznačuje.'
+- id: hejtman
+  pozn: 'Capitaine – v první knize zpravidla velitel vojska, kterému autor radí, v druhé knize velitel roty (bande, compagnie). U antických velitelů vojsk se týž výraz překládá „vojevůdce“.'
+- id: rota
+  pozn: 'Bande, compaignie – rota pěchoty nebo jízdy pod hejtmanem.'
+# Conducteur je tu vůdce vojska vůbec, ne vůdce jízdy
+- id: vudce-jizdy
+  vynechat: true
+- id: anima
+  cs: anima
+  kategorie: zbrane
+  tvary: [anime, animes]
+  hledat: ['\banim(a|y|ám|ami|ách|ou|u)\b']
+  pozn: 'Anime – pancíř složený z vodorovných, přes sebe přesahujících pruhů plechu.'
+- id: tarce
+  cs: tarče
+  kategorie: zbrane
+  tvary: [tarque, tarques]
+  hledat: ['\btarč\w*']
+  pozn: 'Tarque (targe) – velký ruční štít; při zteči zachycuje rány shora.'
+- id: svrchni-kabatec
+  cs: svrchní kabátec
+  kategorie: zbrane
+  tvary: [hocqueton, hocquetons]
+  hledat: ['\bsvrchní\w* kabát(ec|ce|ci|ců|cem)\b']
+  pozn: 'Hocqueton – oděv nošený přes zbroj, často v barvách pána nebo hejtmana a se znamením strany.'
+- id: zapalny-ohen
+  cs: zápalný oheň
+  kategorie: delostrelectvo
+  tvary: [feu artificiel, feuz artificielz]
+  hledat: ['\bzápaln\w* oh\w+']
+  pozn: 'Feu artificiel – uměle připravená zápalná směs, podle autora hořící i na vodě; obdoba řeckého (divokého) ohně.'

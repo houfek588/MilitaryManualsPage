@@ -1,0 +1,56 @@
+id: whitehorne-1573
+nazev: Některé způsoby, jak šikovat vojáky
+nazev_orig: Certaine wayes for the ordering of Souldiours in battelray
+podtitul: 'and setting of battayles, after diuers fashions, with their maner of marching: And also Fugures of certayne newe plattes for fortification of Townes: And more ouer, howe to make Saltpeter, Gunpouder, and diuers sortes of Fireworkes or wilde Fyre, with other thinges appertayning to the warres. Gathered & set foorth by Peter Whitehorne.'
+autor: Peter Whitehorne
+autor_razeni: 'Whitehorne, Peter'
+autor_zivot: 'kolem 1560, student londýnské právnické koleje Gray''s Inn, anglický překladatel Machiavelliho knihy O umění válečném'
+vydani: 'Londýn, William Williamson pro Johna Wighta, září 1573 (1. vydání Londýn 1562, další 1588)'
+rok: 1573
+katalog: 'ESTC S492274; Cockle 13; Boston Public Library, Rare Books (druhý ze tří svázaných tisků: Machiavelliho The arte of warre, Whitehorne, Cataneovy Most briefe tables)'
+rozsah: '[1], 2–48, [4] listů (A–N⁴), 4°'
+jazyk: en          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ANGLICKÝ text a tvary
+jazyk_orig: raně novověká angličtina
+popis: >-
+  Dodatky, které Peter Whitehorne připojil ke svému anglickému překladu Machiavelliho knihy O umění válečném. První část učí počítat a stavět
+  čtvercový šik, klín, nůžky, pilu a kosočtverec a rychle měnit jeden tvar v druhý, druhá popisuje pevnosti mnohoúhelníkového půdorysu
+  se sedmi velkými nákresy. Následují kapitoly o ledku a střelném prachu, nabíjení a užitku děl, minách a zápalných prostředcích, plovací
+  pás a dorozumívání světly na dálku. Kapitoly o šicích vycházejí z Tartagliových Rozličných otázek a vynálezů, rozprava o dělostřelectvu z Machiavelliho
+  Rozprav (II, 17).
+prekladatel: Přepis podle skenu a překlad s pomocí LLM, 2026
+strankovani: folio
+strany_poznamka: >-
+  Tisk je foliován arabskými čísly od listu 2 do listu 48; titulní list, list 23 (nákres) a poslední čtyři listy (konec výkladu o signálech, oslovení čtenáře,
+  obsah a tiráž) číslo nemají a edice je uvádí v hranatých závorkách. List N r = sken 2N + 3 (do listu 17, sken 38), od listu 18 sken 2N + 5; snímky 39 a 40 jsou druhé,
+  zmenšené snímky dvojlistu 17 v – 18 r a vynechávají se. Prázdný rub titulního listu se vynechává. Exemplář je úplný; tabulka receptur prachu na listech 31 r – 32 v je jen jako obrázek.
+zdroj_textu: 'Anglický text je přepsán podle skenu exempláře Boston Public Library v Internet Archive (certainevvayesfo00whit); OCR archivu je u švabachového písma nepoužitelné.'
+
+sken:
+  instituce: Boston Public Library (Internet Archive)
+  kratce: Internet Archive
+  portal: archive.org
+  paticka: 'Sken: Boston Public Library / Internet Archive'
+  signatura: Boston Public Library, Rare Books Department
+  id: certainevvayesfo00whit
+  zaklad_id: -1          # stránka v prohlížeči archive.org má číslo n = sken − 1 …
+  id_skoky: {41: -3}     # … od sken. 41 n = sken − 3 (snímky 39 a 40 prohlížeč vynechává)
+  url_dilo: https://archive.org/details/certainevvayesfo00whit
+  url_strana: https://archive.org/details/certainevvayesfo00whit/page/n{erara_id}/mode/1up
+  url_obrazek: https://iiif.archive.org/iiif/certainevvayesfo00whit%24{sken}/full/{sirka},/0/default.jpg
+  licence: 'Volné dílo (tisk 1573); digitalizace Boston Public Library, zpřístupněno v Internet Archive'
+  poznamka: >-
+    Sken = číslo snímku v archivu (IIIF …%24N, soubor _NNNN.jp2). List N r = sken 2N + 3 (N ≤ 17), 2N + 5 (N ≥ 18). Snímky 1–4, 6 a 110–112 jsou desky
+    a prázdné strany, 39 a 40 zdvojený dvojlist. PDF archivu snímky 39 a 40 nemá: strana PDF = sken do 38, potom sken − 2.
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK: originál je ANGLICKY (Londýn 1573). Pole `de` obsahuje anglický text přepsaný ze skenu. Sazba je švabach („black letter“), nadpisy, čísla a popisky
+  antikvou a kurzívou. Zachovej pravopis tisku, ſ → s, VV/vv → W/w, zkratky rozepiš, & ponech. Vynech živé záhlaví, čísla listů, signatury a kustody.
+
+  STRUKTURA: úroveň 1 = titul, hranaté nadpisy částí (šiky 002r, pevnosti 016r, ledek a prach 023v, dělostřelectvo 033r, miny, ohňová díla a zprávy 038v), To the Reader, obsah, tiráž; úroveň 2 = kapitoly; úroveň 3 = nadpisy receptur prachu.
+
+  PŘEDLOHY: kapitoly 1–8 a „xix“ = Tartaglia, Quesiti (1554), kniha IV (v edici `tartaglia-1554`, 043r–053r); 23 receptur prachu = tamtéž kniha III (039r–040r);
+  ledek a výroba prachu (023v–030v) = patrně Biringuccio, De la pirotechnia (1540), kniha X; kapitola xxvii o dělostřelectvu = Machiavelli, Discorsi II, 17.
+
+  TERMINOLOGIE: podrobně zdroje/ZADANI_AGENTUM.md.

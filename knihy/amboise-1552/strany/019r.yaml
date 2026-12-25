@@ -1,0 +1,42 @@
+id: 019r
+list: '19'
+strana: recto
+sken: 49
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    diligemment enquis du vouloir des ennemys aduertissent leurs capitaines fidellement & loyaument, lesquelz la chose bien considerée, entendue, & auec leurs plus saiges de leurs gens consultée l'executeront ainsi qu'ilz trouuerront par leur conseil estre a faire.
+  cs: |-
+    pilně vyptají na úmysly nepřátel, věrně a poctivě zpraví své hejtmany {capitaines}. Ti věc dobře uváží, pochopí, poradí se o ní s nejmoudřejšími ze svých lidí a provedou ji tak, jak podle jejich rady shledají za potřebné.
+- typ: nadpis
+  uroven: 2
+  de: |-
+    De ceulx qui sont assiegez.
+  cs: |-
+    O těch, kdo jsou obleženi
+- typ: odstavec
+  de: |-
+    QVi sont assiegez doibuent par vng obiect vray semblable aux assiegeans donner a entendre qu'il ont munition suffisante, & qui sont plus que habondans en ce qui discerne la tuition & garde de leur ville encores qu'ilz n'ayent munition aucune, & qu'ilz soient mal garniz, affin qu'iceulx assiegeans priuez, par ce desesperance d'auoir bien tost la ville (comme ilz cuydoient parauant) s'en aillent & qu'ilz lieuent leur siege, ce qu'ilz font souuent.
+  cs: |-
+    Kdo jsou obleženi, mají obléhatelům nějakou věrohodnou podívanou dát na srozuměnou, že mají dostatečné zásoby a že víc než oplývají vším, co se týká[^1] ochrany a obrany jejich města, i když žádné zásoby nemají a jsou opatřeni špatně. To proto, aby obléhatelé ztratili naději, že město brzy dostanou (jak se předtím domnívali), odešli a upustili od obléhání {siege}, což často dělají.[^2]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Qu'il fault faire si deux bandes pretendent s'assembler ensemble pour ayder l'vne a l'autre.
+  cs: |-
+    Co dělat, když se dva oddíly chtějí spojit, aby si navzájem pomohly
+- typ: odstavec
+  de: |-
+    SI deux bandes te molestent grandement, & qu'ilz s'efforcent de leur ioindre pour se secourir l'vne l'autre, il t'est besoing que prinse, & eslite la meilleure part de tes gens le plus tost qu'il te sera possible, tu t'efforces de
+  cs: |-
+    Jestliže tě velmi tísní dva [nepřátelské] oddíly a snaží se spojit, aby si navzájem přispěly na pomoc, je třeba, abys co nejdřív vzal a vybral nejlepší část svých lidí a vynasnažil se
+poznamky:
+- n: 1
+  text: |-
+    Tisk má *discerne* (rozlišuje), patrně chyba místo *concerne* (týká se).
+- n: 2
+  text: |-
+    Srov. Frontinus, Stratagemata III 15, kapitolu o tom, jak vzbudit zdání hojnosti toho, co chybí.

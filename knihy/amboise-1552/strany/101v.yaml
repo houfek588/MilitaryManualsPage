@@ -1,0 +1,30 @@
+id: 101v
+list: '101'
+strana: verso
+sken: 214
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  de: |-
+    SI d'auenture tu es assiegé en vne ville, en laquelle soit penurie & deffaillance d'eaue, le conseil te sera bon apres en auoir ietté & mis hors la multitude de gens que tu cuyderas ne te sçauoir seruir a la tuition & deffense d'icelle que tu faces tuer & meurdrir toutes les bestes qui seront en ta puissance: lesquelles tu feras tresbien saller pour subuenir a la faim de toy & des tiens: affin que l'eaue qu'elles pourroient boire soit sauluée & gardée pour ton besoing, & en ceste sorte tu pourras longuement soustenir l'obsidion & siege de tes ennemys.
+  cs: |-
+    Jsi-li snad obležen ve městě, kde je nouze a nedostatek vody, bude pro tebe dobrá tato rada: vyžeň a vykaž z něj nejdřív množství lidí, o nichž budeš soudit, že ti nemohou být platní k jeho ochraně a obraně, a potom dej pobít a porazit všechna zvířata, která budeš mít v moci. Dáš je velmi dobře nasolit, aby zahnala hlad tvůj i tvých lidí. Voda, kterou by zvířata vypila, se tak ušetří a uchová pro tvou potřebu a budeš moci dlouho snášet obležení a obléhání {siege} od svých nepřátel.[^1]
+- typ: nadpis
+  uroven: 2
+  de: |-
+    Qu'il fault le plus que lon peult tascher a recouurer ses villes perdues.
+  cs: |-
+    Že je třeba se co nejvíc snažit získat zpět ztracená města
+- typ: odstavec
+  de: |-
+    SI au temps d'estre par trop plus grande multitude de tes ennemys que la tienne, ou par aucune trahyson tu as perdu quelques villes ou chasteaulx qui estoient a toy tu doibs au temps d'hyuer mettre tout soing, toute peine & diligence de le recouurer & mettre en ta possession, ce pendant que tes ennemys se sont retirez pour hyuerner en leurs maison: affin que ce que tu n'as peu garder en esté,
+  cs: |-
+    Ztratil-li jsi v létě[^2] kvůli příliš velké přesile nepřátel nebo nějakou zradou některá města nebo hrady, které ti patřily, máš v zimě vynaložit všechnu péči, námahu a píli, abys je získal zpět a uvedl do svého držení, zatímco se nepřátelé stáhli přezimovat do svých domovů. Tak se ti to, co jsi v létě nedokázal udržet,
+poznamky:
+- n: 1
+  text: |-
+    Srov. Vegetius IV 7 (nasolení zvířat, která nelze krmit, a vykázání lidí neschopných boje); důvodem je tam nedostatek potravin, ne vody.
+- n: 2
+  text: |-
+    Tisk má *d'estre* (být), zjevně místo *d'esté* (léta).

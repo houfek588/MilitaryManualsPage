@@ -1,0 +1,28 @@
+id: titul
+list: titulní list [1] r
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: CERTAINE wayes for the ordering of Souldiours in battelray,
+  cs: Některé způsoby, jak šikovat vojáky k bitvě[^1]
+- typ: odstavec
+  de: |-
+    and setting of battayles, after diuers fashions, with their maner of marching: And also Fugures of certayne newe plattes for fortification of Townes: And more ouer, howe to make Saltpeter, Gunpouder, and diuers sortes of Fireworkes or wilde Fyre, with other thinges appertayning to the warres. Gathered & set foorth by Peter Whitehorne.
+  cs: |-
+    a jak sestavovat šiky {battayles} rozličných podob, spolu s tím, jak v nich pochodovat; dále obrazce některých nových nákresů pro opevnění {fortification} měst; a nadto jak vyrábět ledek {Saltpeter}, střelný prach {Gunpouder} a rozličné druhy ohňových děl čili divokého ohně, s jinými věcmi, které náležejí k válce. Shromáždil a vydal Peter Whitehorne.
+- typ: odstavec
+  de: |-
+    Imprinted at London by W. Williamson: for Ihon Wight.
+  cs: |-
+    Vytištěno v Londýně u W. Williamsona pro Johna Wighta.
+- typ: odstavec
+  de: Anno. 1573.
+  cs: Léta 1573.
+poznamky:
+- n: 1
+  text: |-
+    Titul je jedna věta, sázená antikvou, kurzívou a švabachem ve zužujících se řádcích; „Fugures“ je tisková chyba místo „Figures“ a ve slově „diuers“ před „sortes“ je v sazbě n místo u („di-ners“). Spis je připojen k Whitehornovu překladu Machiavelliho knihy O umění válečném.

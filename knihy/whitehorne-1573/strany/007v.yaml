@@ -1,0 +1,29 @@
+id: 007v
+list: '7'
+strana: verso
+sken: 18
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    nomber that can be taken of .123. shall be .121. and .123. is more then the saide .121. by the saide twoo, and the verye same is to be vnderstand in euery greate number.
+  cs: |-
+    číslo, které lze ze 123 vzít, je 121, a 123 je větší než 121 právě o ony dva. A právě tak je tomu třeba rozumět u každého velkého čísla.
+- typ: nadpis
+  uroven: 2
+  de: To make the battell called the sheeres, whiche in olde time they vsed to set against the Triangle. Cap.4.
+  cs: Kapitola 4. Jak sestavit šik zvaný nůžky, který se za starých časů stavěl proti trojúhelníku
+- typ: odstavec
+  de: |-
+    The Sheeres are made with twoo Triangles ioygned togethers, for to receiue bewene them the saide battell, made like a wedge or Triangle. The example whereof I wil make also with .100. men, as the Triangle or wedge was made, so that thereby maye be iudged if there were twoo armies of equall numbers of menne, and that the one of them were pitched like a Triangle, and the other like a Sheeres, which of them should haue the aduauntage. Wherefore minding of .100. men to make the battell called the Sheeres, they oughte to be deuided into twoo equall partes, and of euerye one of these partes being .50. to make a Triangle according to the maner aboue declared, and to ioigne them together, as here folowing appeareth in figure with their poinctes towardes the enemies: I meane towardes the wedge, to receiue it betwene them: And it is to be nooted how in making of these twoo Triangles, there shal remaine ouerplus one man of euery one of them out of the araye, for that the number of .50. is no Quadrant number, and it is more then the Quadrante number contained of the same (whiche is .46. by a man onely) so that betwene them bothe, there shall remaine ouerplus twoo men, as here appeareth in Figure.
+  cs: |-
+    Nůžky {Sheeres} se tvoří ze dvou trojúhelníků {Triangles} spojených dohromady, aby mezi sebe pojaly onen šik {battell} postavený jako klín {wedge} čili trojúhelník. Příklad uvedu také na 100 mužích, stejně jako u trojúhelníku čili klínu, aby se podle toho dalo posoudit, které ze dvou stejně početných vojsk by mělo výhodu, kdyby jedno bylo postaveno jako trojúhelník a druhé jako nůžky. Chceme-li tedy ze 100 mužů sestavit šik zvaný nůžky, je třeba je rozdělit na dvě stejné části, z každé z těchto částí po 50 mužích sestavit výše vyloženým způsobem trojúhelník a oba spojit dohromady, jak je vidět na následujícím obrazci,[^1] hroty proti nepříteli, totiž proti klínu, aby ho pojaly mezi sebe. A je třeba si všimnout, že při sestavování těchto dvou trojúhelníků zbude z každého jeden muž mimo šik, protože 50 není čtvercové číslo a je větší než čtvercové číslo v něm obsažené (což je 46[^2]) jen o jednoho muže; z obou dohromady tedy zbudou dva muži, jak je zde vidět na obrazci.
+poznamky:
+- n: 1
+  text: |-
+    Obrazec stojí až na další straně, [[008r|list 8 r]].
+- n: 2
+  text: |-
+    Tisková chyba: má být 49 (7²), jak má Tartaglia (1554, list 48 r); jen od 49 se 50 liší o jednoho muže. Závorka v tisku navíc končí až za slovy „by a man onely“ (jen o jednoho muže).

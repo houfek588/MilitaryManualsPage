@@ -1,0 +1,45 @@
+id: 087v
+list: '87'
+strana: verso
+sken: 186
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    prennent exemple a luy, & qu'ilz n'ayent occasion (deuant qu'auoir essayé la fortune de la guerre) pour paour des coups, ou des blesseures leur rendre.
+  cs: |-
+    si z něho mají vzít příklad, aby neměli záminku vzdát se nepřátelům ze strachu před ranami a zraněním dřív, než zkusí válečné štěstí.
+- typ: nadpis
+  uroven: 2
+  de: D'vn qui se casse en temps de guerre, sans cause legitime, ou qui habandonne sa compaignie.
+  cs: O tom, kdo se za války bez oprávněné příčiny sám propustí ze služby nebo opustí svou rotu
+- typ: odstavec
+  de: |-
+    VN qui laisse sa bande ou compaignie se doibt punir par sa bource, ou bien par mutation de degré, comme s'il estoit gendarme il sera archer, ou bien par bannissement: affin qu'il soit manifeste exemple aux autres, pourtant que par tel habandonnement ou casseure ne se peult ensuyure que dommage & honte.
+  cs: |-
+    Kdo opustí svou rotu {bande}, má být potrestán na měšci nebo snížením hodnosti – byl-li kyrysníkem {gendarme}, bude lučištníkem {archer}[^1] – anebo vyhnáním, aby byl ostatním zjevným příkladem. Z takového opuštění nebo svévolného propuštění[^2] totiž nemůže vzejít nic než škoda a hanba.
+- typ: nadpis
+  uroven: 2
+  de: D'vne espie.
+  cs: O zvědovi
+- typ: odstavec
+  de: |-
+    L'Espie qui par les prieres de tes ennemys sera retardé d'executer sa charge, ou bien qui habandonnera le lieu auquel il auroit esté mis par son capitaine, qu'il ait la teste trenchée, pource que le salut ou dommaige d'vne armée souuentesfois despend du fait d'vne espie, parquoy s'il fault il est plus a punir qu'vn autre.
+  cs: |-
+    Zvědovi {Espie}, který se prosbami tvých nepřátel dá zdržet od splnění svého úkolu nebo který opustí místo, kam ho jeho hejtman {capitaine} postavil, ať je sťata hlava.[^3] Na tom, co zvěd udělá, totiž často závisí záchrana nebo škoda celého vojska, a proto když selže, zaslouží trest víc než kdo jiný.
+- typ: nadpis
+  uroven: 2
+  de: D'vn soldard qui habandonne le lieu ou il aura esté mis par son capitaine.
+  cs: O vojákovi, který opustí místo, kam ho jeho hejtman postavil
+poznamky:
+- n: 1
+  text: |-
+    Lučištníci (*archers*) francouzských ordonančních rot byli v té době jízdní vojáci, lehčeji vyzbrojení a níže postavení než kyrysníci. Peněžitá pokuta, snížení hodnosti a propuštění s hanbou patří k vojenským trestům i v římském právu, srov. Digesta 49.16.3.1; za opuštění vojska ve válce však předloha žádá smrt (49.16.5.1).
+- n: 2
+  text: |-
+    *Casser* znamenalo propustit vojáka ze služby nebo rozpustit rotu; *se casser* je tedy odejít ze služby o své vůli, bez propuštění hejtmanem.
+- n: 3
+  text: |-
+    Srov. Digesta 49.16.3.4. Latinské „hostibus insistentibus“ tam znamená „když nepřátelé dotírají“; d'Amboise z toho má prosby nepřátel.
