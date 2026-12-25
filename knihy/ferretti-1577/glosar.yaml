@@ -1,0 +1,739 @@
+# Knižní specifika a přepisy glosáře pro ferretti-1577 (3. vrstva – viz GLOSAR.md).
+# Společná hesla a tvary se dědí z glosar/zaklad.yaml a glosar/jazyky/it.yaml. Knižní hesla mají při kolizi tvarů přednost.
+
+hesla:
+- id: pochodovy-sik
+  tvary:
+  - ordinanza
+  - ordinanze
+  pozn: |-
+    Ordinanza – mužstvo seřazené k pochodu; zdvojením řad nebo sesazením oddílů se z něho složí šik k boji (battaglia).
+- id: sik
+  tvary:
+  - battaglia
+  - battaglie
+  - battaglioni
+  - battaglione
+  - corpo di battaglia
+  - corpo della battaglia
+  - corpo della Battaglia
+  - Battaglia
+  - squadrone
+  - Squadrone
+  - Squadroni
+  - squadroni
+  pozn: |-
+    Battaglia, squadrone – šik k boji. Vzniká z pochodového šiku (ordinanza) zdvojením řad nebo sesazením manipulů. Bitva se u Ferrettiho nazývá giornata.
+- id: bitva
+  cs: bitva
+  kategorie: sluzba
+  tvary:
+  - giornata
+  - giornate
+  - fatto d'arme
+  hledat:
+  - \bbit(va|vy|vě|vu|vou|ev)\b
+  pozn: |-
+    Giornata – polní bitva dvou vojsk; slovo battaglia u Ferrettiho znamená šik.
+- id: ctverec-muzstva
+  tvary:
+  - quadra di numero
+  - quadre di numero
+  - quadro di numero
+  - di numero
+  - quadrata d'huomini
+  - battaglia quadrata d'huomini
+  pozn: |-
+    Quadrata d’huomini – šik, který má stejně řad jako mužů v řadě; v terénu je proto hlubší než širší.
+- id: ctverec-plochy
+  tvary:
+  - quadra di terreno
+  - quadre di terreno
+  - quadro di terreno
+  - di terreno
+  - quadrata di terreno
+  - battaglia quadrata di terreno
+  - Battaglia quadrata di terreno
+  pozn: |-
+    Quadrata di terreno – šik, který zabírá na délku i na šířku stejně místa, a proto má víc mužů v řadě, než je řad.
+- id: kridlo
+  tvary:
+  - ala
+  - ale
+- id: rukav-strelcu
+  tvary:
+  - maniche
+  - manica
+  - maniche d'archibugieri
+- id: predvoj
+  tvary:
+  - uanguardia
+  - auanguardia
+  - antiguardia
+  - Vanguardia
+  - Vanguarda
+  - vanguarda
+- id: zadni-voj
+  tvary:
+  - retroguardia
+  - retroguarda
+  - Retroguardia
+- id: bagaz
+  tvary:
+  - bagaglie
+  - bagaglia
+- id: porucik
+  tvary:
+  - luogotenente
+  - Luogotenente
+  - luogotenenti
+  - Luogotenenti
+- id: plukovnik
+  tvary:
+  - colonnello
+  - colonnelli
+  - Colonnelli
+  - Colonnello
+- id: mistr-lezeni
+  tvary:
+  - mastro di campo
+  - Mastro di campo
+  - Maestro di Campo
+  - mastri di campo
+  - Mastro di Campo Generale
+- id: lance-spezzate
+  tvary:
+  - lanciespezzate
+  - lanciaspezzata
+  - lanciespezzata
+  - Lanza spezzata
+  - Lanze spezzate
+  - lanza spezzata
+- id: prapornik
+  tvary:
+  - alfiere
+  - Alfiere
+  - alfieri
+  - alfiero
+- id: ostep
+  tvary:
+  - spiedi
+  - spiedo
+  - zagaglia
+  - zagaglie
+- id: basta
+  tvary:
+  - belluardo
+  - belluardi
+  - Belluardo
+  - Belluardi
+  - bel luardo
+  - beluardi
+- id: kurtina
+  tvary:
+  - cortina
+  - cortine
+  - Cortina
+  - Cortine
+- id: kontreskarpa
+  tvary:
+  - controscarpa
+  - Controscarpa
+  - contrascarpa
+  - contrascarpe
+  - controscarpe
+- id: operny-pilir
+  tvary:
+  - contraforti
+  - contraforte
+  - controforti
+- id: kordon-zdi
+  cs: kordon (římsa zdi)
+  kategorie: opevneni
+  tvary:
+  - cordone
+  - Cordone
+  hledat:
+  - \bkordon\w*
+  pozn: |-
+    Cordone – zaoblená kamenná římsa mezi šikmou skarpou a svislou částí hradební zdi.
+- id: ucho-basty
+  cs: ucho (bašty)
+  kategorie: opevneni
+  tvary:
+  - orecchia
+  - orecchie
+  - orecchio
+  - Orecchie
+  - orecchione
+  - orecchioni
+  hledat:
+  - \b(ucho|ucha|uchu|uchem|uši|uších)\b
+  pozn: |-
+    Orecchia – vysunutý zaoblený nebo hranatý kus bašty, který kryje střílny v boku před čelní palbou.
+- id: stola
+  tvary:
+  - canna della mina
+  - cuniculi
+  pozn: Canna della mina – chodba, kterou se podkopává až pod zeď.
+- id: markytan
+  tvary:
+  - uiuandieri
+  - uiuandiere
+- id: zakopnik
+  tvary:
+  - guastatori
+  - guastatore
+- id: celo
+  tvary:
+  - testa
+  - teste
+  - fronte
+- id: tyl
+  tvary:
+  - coda
+  - code
+- id: bok
+  cs: bok (šiku i bašty)
+  tvary:
+  - fianco
+  - fianchi
+  - per fianco
+  - di fianco
+- id: tezky-jezdec
+  cs: těžký jezdec
+  kategorie: jednotky
+  tvary:
+  - huomini d'arme
+  - huomo d'arme
+  - genti d'arme
+  - gente d'arme
+  hledat:
+  - \btěž[kc]\w* (jezd\w*|jízd\w*)
+  pozn: |-
+    Huomini d'arme – jezdci v plné zbroji s kopím, na rozdíl od lehkých jezdců (caualli leggieri).
+- id: druzstvo
+  tvary:
+  - squadra
+  - squadre
+- id: most
+  tvary:
+  - ponte
+  - ponti
+- id: zebrik
+  tvary:
+  - scala
+  - scale
+- id: nasep
+  tvary:
+  - terrapieno
+  - terrapieni
+  - argine
+  - argini
+- id: ostrelovani
+  cs: ostřelování, průlom (baterie)
+  kategorie: delostrelectvo
+  tvary:
+  - batteria
+  - batterie
+  hledat:
+  - \bostřelován\w*
+  - \bprůlom\w*
+  pozn: |-
+    Batteria – soustředěná střelba děl do hradby, postavení děl, která do ní střílejí, a také průlom, který tím vznikne.
+- id: pevnost
+  tvary:
+  - fortezza
+  - fortezze
+  - Fortezza
+  - Fortezze
+- id: prostranstvi
+  tvary:
+  - piazza
+  - piazze
+- id: kulaty-stit
+  cs: kulatý štít
+  kategorie: zbrane
+  tvary:
+  - rotella
+  - rotelle
+  hledat:
+  - \bkulat\w* štít\w*
+- id: drevcove-zbrane
+  cs: dřevcové zbraně
+  kategorie: zbrane
+  tvary:
+  - arme in haste
+  - arme in hasta
+  - Arme d'hasta
+  - arme d'hasta
+  - arme d'haste
+  - Arme d'haste
+  - arma d'hasta
+  - Arma d'hasta
+  hledat:
+  - \bdřevcov\w* zbra\w*
+  pozn: Arme d’hasta – píky, halapartny a jiné zbraně na dlouhém ratišti.
+- id: piky-bez-zbroje
+  cs: pikenýři beze zbroje
+  kategorie: jednotky
+  tvary:
+  - picche secche
+  - picca secca
+  hledat:
+  - \bpikenýr\w* beze zbroje
+- id: nastrceny-vojak
+  cs: nastrčený voják
+  kategorie: zold
+  tvary:
+  - passatori
+  - passatore
+  hledat:
+  - \bnastrčen\w* voj\w*
+  pozn: |-
+    Passatori – muži postavení do řady jen při přehlídce, aby kapitán bral žold za chybějící.
+- id: ranni-hlidka
+  cs: ranní hlídka
+  kategorie: sluzba
+  tvary:
+  - diana
+  hledat:
+  - \branní\w* hlíd\w*
+  - \bbudíč\w*
+  pozn: |-
+    Diana – poslední noční stráž před rozedněním a signál, kterým se při ní budí vojsko.
+- id: ctvrt-lezeni
+  cs: čtvrť (ležení)
+  kategorie: sluzba
+  tvary:
+  - quartiero
+  - quartieri
+  - quartiere
+  - quartier
+  hledat:
+  - \bčtvr(ť|ti|tí|tích|tím|těmi)\b
+- id: akce-boj
+  cs: akce (střetnutí, služba)
+  kategorie: sluzba
+  tvary:
+  - fattione
+  - fattioni
+  - Fattione
+  - Fattioni
+  hledat:
+  - \bakc(e|i|í|ích)\b
+  pozn: |-
+    Fattione – bojová akce, střetnutí nebo úkol; překlad podle souvislosti.
+- id: soudce-vojska
+  cs: soudce (vojska)
+  kategorie: pravo
+  tvary:
+  - giudice
+  - giudici
+  hledat:
+  - \bsoudc\w*
+- id: vyplatci
+  cs: výplatčí
+  kategorie: zold
+  tvary:
+  - pagatore
+  - pagatori
+  hledat:
+  - \bvýplatčí\w*
+- id: doktor-prav
+  cs: doktor (práv)
+  kategorie: pravo
+  tvary:
+  - dottori
+  - dottore
+  hledat:
+  - \bdoktor\w*
+- id: pruduch
+  cs: průduch
+  kategorie: opevneni
+  tvary:
+  - sfiatatori
+  - sfiatatore
+  - sfogatori
+  - spiracoli
+  - spiracolo
+  - sfogatoi
+  - sfogatoio
+  hledat:
+  - \bprůdu[cš]\w*
+  pozn: Sfiatatore – větrací otvor klenutých prostor a protimin.
+- id: poterna
+  tvary:
+  - sortita
+  - sortite
+- id: arkebuza
+  tvary:
+  - archibugi
+  - archibugio
+  - archibuso
+  - archibusi
+  - Archobugio
+  - Archobuggio
+  - Archibuggi
+  - archibuggi
+  - Archibugio
+  - Archibugi
+  - Archobugi
+  - archobugio
+- id: tren
+  tvary:
+  - cariaggi
+- id: hlidka
+  tvary:
+  - sentinella
+  - sentinelle
+  - scolte
+  - scolta
+- id: straznice
+  tvary:
+  - corpo di guardia
+  - corpo della guardia
+  - corpi di guardia
+  - Corpi di guardia
+  - Corpo di guardia
+- id: obchuzka
+  tvary:
+  - ronda
+  - ronde
+- id: furyr
+  tvary:
+  - foriere
+  - forieri
+  - forier maggiore
+  - forier generale
+  - Furiere
+  - Furieri
+  - furiere
+  pozn: |-
+    Furiere – důstojník, který opatřuje a rozděluje ubytování; plukovník má hlavního furýra.
+- id: dustojnik
+  tvary:
+  - ufficiale
+  - ufficiali
+- id: biric
+  tvary:
+  - agozzino
+  - agozzini
+  - Agozino
+  - Agozini
+- id: kat
+  tvary:
+  - mastro di giustitia
+- id: komisar
+  tvary:
+  - commissario
+  - commissari
+  - Commessario
+  - Commissario
+- id: pokladnik
+  tvary:
+  - tesoriero
+  - tesorieri
+- id: proviantmistr
+  tvary:
+  - proueditore
+  - proueditori
+- id: trubac
+  tvary:
+  - trombetta
+  - trombetta generale
+- id: korouhevnik
+  tvary:
+  - guidone
+- id: vzpoura
+  tvary:
+  - abbottinamento
+  - abbottinamenti
+  - abottinamenti
+  - amutinamento
+  - amutinamenti
+  - Amutinamento
+- id: shromazdiste
+  tvary:
+  - piazza d'arme
+  - piazza dell'Arme
+  - piazza dell'arme
+  - Piazza dell'Arme
+  - piazza de l'Arme
+  - piazze dell'arme
+- id: prehlidka
+  tvary:
+  - rassegna
+  - rissegne
+  - rissegna
+- id: tabor
+  tvary:
+  - alloggiamento
+  - alloggiamenti
+  - campo
+- id: kos
+  tvary:
+  - gabbioni
+  - gabbione
+  - gabbionate
+  - gabbionata
+- id: plocha-basta
+  tvary:
+  - piatte forme
+  - forme piatte
+  - forma piatta
+  - piatta forma
+- id: protimina
+  tvary:
+  - contromina
+  - contromine
+  - contramina
+  - contramine
+- id: zavora
+  tvary:
+  - rastello
+  - rastelli
+- id: kohout
+  tvary:
+  - serpa
+  - serpe
+  - serpi
+  - serpentine
+- id: pazba
+  tvary:
+  - calzo
+- id: morion
+  tvary:
+  - murione
+- id: platove-rukavice
+  tvary:
+  - manopole
+- id: predloketnice
+  tvary:
+  - bracciali
+- id: fasina
+  tvary:
+  - fascina
+  - fascine
+  - fassine
+  - fassinate
+  - fascinata
+- id: generalni-sikovatel
+  tvary:
+  - Sargente Maggior Generale
+  - Sargente Maggiore Generale
+  - Sargente Generale
+  cs: generální šikovatel
+  kategorie: velitele
+  hledat:
+  - \bgeneráln\w* šikovatel\w*
+  pozn: |-
+    Sargente (Maggior) Generale – důstojník, který podle rozkazu generálního kapitána šikuje celé vojsko, rozděluje stráže a řídí pochod. Každý plukovník má vlastního nejvyššího šikovatele (Sargente Maggiore).
+- id: nejvyssi-sikovatel
+  tvary:
+  - Sargente Maggiore
+  - Sargente Maggior
+  - Sargenti Maggiori
+  - Maggior Sargente
+  pozn: |-
+    Sargente Maggiore – šikovatel plukovníka, který šikuje všechny jeho kompanie; u celého vojska generální šikovatel (Sargente Maggior Generale).
+- id: generalni-kapitan
+  tvary:
+  - Capitan Generale
+  - Capitano Generale
+  - Capitani Generali
+  - General Capitano
+  - Generale Capitano
+- id: desatnik
+  tvary:
+  - Capo di Squadra
+  - Capi di Squadra
+  - Capo di squadra
+  - Caporale
+  - Caporali
+- id: manipul
+  tvary:
+  - manipoli
+  - manipolo
+  - Manipoli
+  - Manipolo
+  - tagliate
+  - tagliata
+  - Tagliate
+  pozn: |-
+    Manipoli, tagliate – díly, na které se dlouhý pochodový šik rozdělí a z nichž se postavením vedle sebe znovu složí šik k boji.
+- id: pulmesic-sik
+  tvary:
+  - forma di Luna
+  - in forma di Luna
+- id: krizovy-sik
+  tvary:
+  - Croce soda
+  - forma di Croce
+  - in forma di Croce soda
+- id: kapitan
+  tvary:
+  - Capitan
+  - Capitano
+  - Capitani
+- id: rytir
+  tvary:
+  - Caualliere
+  - Cauallieri
+  - Cauallier
+- id: arkebuzir
+  tvary:
+  - Archibuggieri
+  - Archibugieri
+  - Archibugiero
+  - Archobugiero
+  - archibugeri
+- id: halapartna
+  tvary:
+  - Allabarda
+  - Allabarde
+  - allabarda
+  - allabarde
+- id: doutnak
+  tvary:
+  - corda cotta
+  - miccio
+  - miccia
+  - Miccio
+  pozn: |-
+    Corda cotta, miccio – vyluhovaná šňůra, kterou se odpaluje arkebuza; opatřuje se jako válečná zásoba spolu s prachem a olovem.
+- id: pisar
+  tvary:
+  - Cancelliere
+  - Cancellieri
+- id: ranhojic
+  tvary:
+  - Cerugico
+  - Cerugici
+- id: stan
+  tvary:
+  - Pauiglione
+  - Pauiglioni
+- id: auditor
+  tvary:
+  - Auditori
+  - Auditore
+- id: profous
+  tvary:
+  - Preuosto
+- id: glacis
+  tvary:
+  - spalti
+  - spalto
+- id: strilna
+  tvary:
+  - canoniere
+  - canoniera
+- id: galera
+  tvary:
+  - Galere
+  - Galera
+  - galere
+- id: musketa
+  tvary:
+  - Moschetti
+  - moschetti
+  - Moschetto
+- id: ohnostrojna-zbran
+  tvary:
+  - fuochi artificiali
+  - fuochi artificiati
+- id: komora-miny
+  tvary:
+  - forni
+- id: ucenost
+  tvary:
+  - Litterato
+  - Litterati
+  - litterati
+  - letterato
+  - Lettere
+- id: nosic-praporu
+  tvary:
+  - porta Insegna
+  - portainsegna
+  pozn: Porta insegna – voják, který nese prapor místo praporečníka.
+- id: kamisada
+  tvary:
+  - incamisiata
+  - incamisiate
+  pozn: |-
+    Incamisiata – noční přepad, při němž si útočníci oblékli přes zbroj bílou košili (camisia), aby se ve tmě poznali.
+- id: ochranny-list
+  tvary:
+  - Salue guardie
+  - Salua guardia
+- id: mrtve-platy
+  tvary:
+  - paghe morte
+  - paga morta
+  pozn: |-
+    Paghe morte – žold vybíraný za neexistující nebo zběhlé vojáky, který si nechávali kapitáni a plukovníci.
+- id: polni-znameni
+  tvary:
+  - Banda
+  - banda
+  pozn: |-
+    Banda – šerpa nebo pruh látky v barvě válečné strany (císařská červená, francouzská bílá, církevní s klíči), přišitý na oděvu. Jinde u Ferrettiho banda = oddíl.
+- id: rejtar
+  tvary:
+  - Ferraioli
+  - Pistoletti
+  pozn: Ferraioli, pistoletti – němečtí jezdci s krátkými palnými zbraněmi.
+- id: vojevudce
+  tvary:
+  - Capitani d'Esserciti
+  - Capitano d'Esserciti
+- id: generalni-bubenik
+  tvary:
+  - Tamburo generale
+  - Tamburo Generale
+  cs: generální bubeník
+  kategorie: sluzba
+  hledat:
+  - \bgeneráln\w* bubení\w*
+  pozn: |-
+    Tamburo generale – představený bubeníků pluku, odpovídá za jejich pořádek a služby.
+- id: pridavek-k-zoldu
+  tvary:
+  - Capisoldi
+  - capisoldi
+  - Capi soldi
+  - caposoldo
+  cs: přídavek k žoldu
+  kategorie: zold
+  hledat:
+  - \bpřídav\w* k žoldu
+  pozn: |-
+    Caposoldo – přídavek k obyčejnému žoldu pro zasloužilé nebo vybrané vojáky.
+- id: vevoda-urbinsky
+  tvary: []
+  pozn: |-
+    Guidobaldo II. della Rovere (1514–1574), čtvrtý vévoda urbinský; autor pro něj jednal v Miláně a v Londýně.
+- id: panovnik
+  tvary:
+  - Prencipe
+  - Prencipi
+  - Principe
+  - Principi
+  cs: panovník
+  kategorie: velitele
+  hledat:
+  - \bpanovní(k|ka|kovi|kem|ci|ků|kům|ky|cích)\b
+  pozn: |-
+    Prencipe – svrchovaný vládce, v jehož službě voják je; u konkrétní osoby kníže.
+- id: vyplatni-stul
+  tvary:
+  - Banca
+  - banca
+  cs: výplatní stůl
+  kategorie: zold
+  hledat:
+  - \bvýplatní\w* st(ůl|ol\w*)
+  pozn: |-
+    Banca – stůl, u něhož se veřejně vyplácí žold podle soupisky; přeneseně pokladna vojska.

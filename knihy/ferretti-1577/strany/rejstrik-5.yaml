@@ -1,0 +1,68 @@
+id: 'rejstrik-5'
+list: 'rejstřík [5]'
+strana: recto
+sken: 19
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - 'In che maniera possa honoreuolmente fare ogni sorte di fattione con la compagnia 28'
+  - 'Che cosa deue temere 30'
+  - 'Non parta dal luogo della massa con la compagnia alla sfilata 47'
+  - 'Che debba fare il Capitano della Scaramuccia, quando dissegna di trattener l''inimico 68'
+  - 'Come si debba con la sua banda in tempo del romore condure alla piazza de l''Arme 86'
+  - 'Sue operationi degne di lode 88'
+  - 'Come si possa conseruare il seguito de'' Soldati, & per qual via diuenga in disgratia loro. 118'
+  - 'Gouerni sempre remotamente, e senza romor la guardia. 12'
+  - 'Porrà in luoghi molto sospetti Sentinelle per perdute, e senza nome, alla medema'
+  - 'In luoghi mediocremente sospetti Sentinelle doppie co''l nome, alla medema'
+  - 'Quando nelli romori dell''arme debba con le sue genti ritirarsi al campo, alla medema'
+  - 'Piu facilmente si troua vn buono e valoroso Capitano, che vn nuouo, e buon Soldato essercitato 121'
+  - 'Capitano dell''Artigliaria deue procurare, riuedere, e prouedere molte cose necessarie 41'
+  - 'A lui s''aspetta gettar ponte su le fiumare, e quello che per ciò fare le conuenga. alla medema'
+  - 'Deue hauere vn corpo di gente di Guerra per guardia ordinaria de l''Artigliaria 42'
+  - 'Deue hauere vn corpo di guastatori per seruitio dell''Essercito, alla medema'
+  - 'La prattica di molte cose, che gli s''aspettano alla medema'
+  - 'Molte cose, che deue condurre per seruitio dell''Artigliaria 43'
+  - 'Deue per seruitio di quella condur seco fabri, legnaiuoli, & simili, alla medema'
+  - 'Deue dilettarsi di hauer intelligenza di molte cose importanti, alla medema'
+  - 'Si diletti di far mine 44'
+  - 'Sappia far lauorar di poluere, e di fuochi artificiati alla medema'
+  - 'Che instromenti debba a questo effetto condur seco alla medema'
+  - 'Capitan Generale deue prender cura che la militia non sia defraudata, 46'
+  - 'Faccia pagare a la Banca gli vfficiali, e non dar le loro paghe in mano alli Capitani alla medema'
+  cs:
+  - 'Jak může [kapitán] s kompanií {compagnia} se ctí vykonat každý úkol {fattione}, [[028|28]]'
+  - 'Čeho se má bát, [[030|30]]'
+  - 'Ať neodchází s kompanií roztroušeně z místa, kde se vojsko shromažďuje, [[047|47]]'
+  - 'Co má dělat kapitán {Capitano} šarvátky {Scaramuccia}, když zamýšlí zdržet nepřítele, [[068|68]]'
+  - 'Jak má [kapitán] v době poplachu přivést svůj oddíl na shromaždiště {piazza de l''Arme}, [[086|86]]'
+  - 'Jeho činy hodné chvály, [[117|88]][^1]'
+  - 'Jak si může uchovat přízeň vojáků {Soldati} a čím u nich upadá v nemilost, [[118|118]]'
+  - 'Ať stráž {guardia} řídí vždy v klidu a bez hluku, [[012|12]][^2]'
+  - 'Na velmi podezřelá místa postaví hlídky {Sentinelle} ztracené a bez hesla {nome}, [[012|tamtéž]]'
+  - 'Na místa méně podezřelá dvojité hlídky s heslem, [[012|tamtéž]]'
+  - 'Kdy se má při poplachu stáhnout se svými lidmi do ležení {campo}, [[012|tamtéž]]'
+  - 'Snáze se najde dobrý a statečný kapitán než nový, a přitom dobrý a vycvičený voják, [[121|121]]'
+  - '[Generální] kapitán dělostřelectva {Artigliaria} má obstarávat, kontrolovat a zajišťovat mnoho potřebných věcí, [[041|41]]'
+  - 'Jemu náleží klást most {ponte} přes řeky a co k tomu potřebuje, [[041|tamtéž]]'
+  - 'Má mít oddíl válečníků k pravidelné stráži dělostřelectva, [[042|42]]'
+  - 'Má mít oddíl zákopníků {guastatori} pro službu vojska {Essercito}, [[042|tamtéž]]'
+  - 'Praxe v mnoha věcech, které mu náležejí, [[042|tamtéž]]'
+  - 'Mnoho věcí, které má vézt pro službu dělostřelectva, [[043|43]]'
+  - 'Pro jeho službu má mít s sebou kováře, tesaře a podobné [řemeslníky], [[043|tamtéž]]'
+  - 'Má mít zálibu v tom, aby se vyznal v mnoha důležitých věcech, [[043|tamtéž]]'
+  - 'Ať má zálibu v dělání min {mine}, [[044|44]]'
+  - 'Ať umí dát vyrábět střelný prach {poluere} a ohňostrojné zbraně {fuochi artificiati}, [[044|tamtéž]]'
+  - 'Jaké nástroje má k tomu účelu vézt s sebou, [[044|tamtéž]]'
+  - 'Generální kapitán {Capitan Generale} má dbát, aby vojsko nebylo šizeno, [[046|46]]'
+  - 'Ať dá vyplácet důstojníky {vfficiali} u výplatního stolu {Banca} a jejich žold {paghe} nedává do rukou kapitánům, [[046|tamtéž]]'
+poznamky:
+- n: 1
+  text: |-
+    Tisk má číslo 88, kde se o kapitánech říká jen to, že mají pevně setrvávat na určených místech. Patrně jsou míněny zásluhy, které kapitánovi připisuje strana 117.
+- n: 2
+  text: |-
+    Toto heslo i tři následující bere rejstřík z rozpravy o desátníkovi, jemuž strana 12 tyto povinnosti ukládá; tři z nich se proto opakují pod heslem „Capo di Squadra“ [[rejstrik-7|na straně 7 rejstříku]].

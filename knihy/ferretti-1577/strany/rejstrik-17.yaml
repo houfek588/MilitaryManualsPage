@@ -1,0 +1,105 @@
+id: 'rejstrik-17'
+list: 'rejstřík [17]'
+strana: recto
+sken: 31
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - 'Pouertà noiosa nella buona fortuna 108'
+  - 'Prattica necessaria nell''Ordinanza, e suo effetto 53'
+  - 'Congiunta con la theorica alla medema'
+  - 'Prencipi buoni Italiani potrebbono rimediar à vna difficoltà suprema. 71'
+  - 'Con la presenza loro cagionano timidità in altrui 75'
+  - 'Per qual rispetto fanno le Guerre 112'
+  - 'Ci rappresentano in terra la Maestà di Dio nella prima lettera a'' i Lettori.'
+  - 'Vsano gratitudine a chi ben loro serue 59'
+  - 'Come comincino, e come seguitino le Guerre 121'
+  - 'Prender lingua che vuol inferir frà la gente di Guerra 74'
+  - 'Procedere di Signore qual sia 26'
+  - 'Professione, & essercitio particolare non si può assegnare, e determinare altrui 110'
+  - 'Deue dalla nostra elettione, e delettatione dipendere alla medema'
+  - 'Nessuno è tenuto applicarsi per parere, & essortatione altrui, e per qual cagione 111'
+  cs:
+  - 'Chudoba obtížná v dobrém údělu,[^1] [[108|108]]'
+  - 'Praxe nutná v pochodovém šiku {Ordinanza} a její účinek, [[053|53]]'
+  - '[Praxe] spojená s teorií, [[087|tamtéž]][^2]'
+  - 'Dobří italští panovníci {Prencipi} by mohli napravit největší obtíž, [[071|71]]'
+  - '[Panovníci] svou přítomností působí, že druzí ztrácejí smělost, [[075|75]]'
+  - 'Z jaké příčiny vedou [panovníci] války, [[112|112]]'
+  - '[Panovníci] nám na zemi představují Velebnost Boží, [[ctenari-2|v prvním listu čtenářům]]'
+  - 'Prokazují vděčnost těm, kdo jim dobře slouží, [[059|59]]'
+  - 'Jak [panovníci] začínají a jak vedou války, [[121|121]]'
+  - 'Vzít jazyk: co to mezi válečným lidem znamená, [[074|74]][^3]'
+  - 'Jaké je počínání [zhýčkaného] pána, [[026|26]]'
+  - 'Povolání a určité zaměstnání nelze druhému přidělit ani určit, [[110|110]]'
+  - '[Povolání] má záviset na naší volbě a zálibě, [[110|tamtéž]]'
+  - 'Nikdo není povinen věnovat se [povolání] podle mínění a nabádání druhých, a z jaké příčiny, [[111|111]]'
+- typ: nadpis
+  uroven: 3
+  de: 'Q'
+  cs: 'Q'
+- typ: seznam
+  de:
+  - 'QVestione non è professione di Soldato obligato 21'
+  cs:
+  - 'Potyčka není věcí vojáka {Soldato} zavázaného službou, [[021|21]]'
+- typ: nadpis
+  uroven: 3
+  de: 'R'
+  cs: 'R'
+- typ: seznam
+  de:
+  - 'RIconoscere i nemici stando, ouero caminando 61'
+  - 'Vna Batteria 62.77'
+  - 'Vn sito alla medema'
+  - 'Romani, e loro vsanza 113'
+  - 'Rumore del dare all''arme. 85'
+  - 'Non lascia osseruare regola di numero, ne di misure. alla medema'
+  - 'Quello, che in tal caso sia espediente. alla medema'
+  cs:
+  - 'Průzkum nepřátel, ať stojí, nebo pochodují, [[064|61]][^4]'
+  - '[Průzkum] průlomu {Batteria}, [[062|62]], [[077|77]][^5]'
+  - '[Průzkum] místa, [[062|tamtéž]]'
+  - 'Římané a jejich zvyk, [[113|113]]'
+  - 'Hluk při poplachu, [[085|85]]'
+  - '[Poplach] nedovoluje držet se pravidla o počtu ani o mírách, [[090|tamtéž]][^6]'
+  - 'Co je v takovém případě účelné, [[090|tamtéž]]'
+- typ: nadpis
+  uroven: 3
+  de: 'S'
+  cs: 'S'
+- typ: seznam
+  de:
+  - 'SAlua d''archibugeri a onde meglio si comincia. 95'
+  - 'Salue guardie che cosa sia, e quanto siano necessarie, & vtili. 48'
+  - 'Scaramuccia per tre cagioni permessa. 65'
+  - 'Senza proposito deue sempre fuggirsi. 69'
+  - 'Che ordine richieda. 65'
+  cs:
+  - 'Salva arkebuzírů {archibugeri}: kde je nejlepší ji začít, [[095|95]]'
+  - 'Ochranné listy {Salue guardie}: co jsou a jak jsou nutné a užitečné, [[048|48]]'
+  - 'Šarvátka {Scaramuccia} je dovolena ze tří příčin, [[065|65]]'
+  - '[Šarvátce] bez [dobrého] důvodu je třeba se vždy vyhnout, [[069|69]]'
+  - 'Jaký pořádek [šarvátka] vyžaduje, [[065|65]]'
+poznamky:
+- n: 1
+  text: |-
+    V tisku *buona* (dobrém), patrně omylem místo *bassa*: na s. 108 je chudoba obtížná „nella bassa & humile fortuna“, v nízkém a prostém údělu.
+- n: 2
+  text: |-
+    Na s. 53 se teorie jen odmítá jako domýšlivá znalost; o spojení praxe s teorií se mluví na s. 87.
+- n: 3
+  text: |-
+    Na s. 74 se výraz jen vyskytuje, vysvětlen je na [[067|straně 67]].
+- n: 4
+  text: |-
+    Tisk má 61, kde je jen nadpis úvahy; průzkum nepřátel samých je na s. 64.
+- n: 5
+  text: |-
+    Na s. 77 se o průlomu nemluví, popisuje se tam obhlídka míst a krajiny; číslo patří patrně k následujícímu heslu.
+- n: 6
+  text: |-
+    Tisk toto i následující heslo odkazuje na s. 85; o zbytečnosti měr a čísel při nočním poplachu a o tom, co je účelné, se mluví na s. 90.

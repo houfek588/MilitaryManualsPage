@@ -1,0 +1,97 @@
+id: 'rejstrik-10'
+list: 'rejstřík [10]'
+strana: verso
+sken: 24
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - 'Quanto gioui al Capitano Generale. 71'
+  - 'Essercitio militare, e sua eccellenza. 116'
+  - 'Per qual via, e con che mezi s''impari veramente. 8'
+  - 'Il suo suggetto è de'' piu honorati fra gli huomini. 112'
+  - 'Per qual cagione vì s''attendeua anticamente, & a che fine hoggi vi si da opera. alla medema'
+  - 'Qual fine habbia, e qual contentezza n''apporti. alla medema'
+  - 'Molti suoi effetti virtuosi. alla medema'
+  - 'La virtù sua si conserua sempre disposta per manifestarsi virilmente. 117'
+  - 'Da che dependa la sua fortuna. 54'
+  - 'Esperienza maestra de le cose certe. 106'
+  - 'Essempio d''vn prudente agricoltore. 108'
+  - 'Essercitatione facilita le fatiche. 72'
+  - 'Non tralasciata si conuerte in natura. 13'
+  - 'Essercito in che modo si tenga ardito. 52'
+  - 'Essercito Christiano sostiene la Giustitia. 115'
+  - 'Non è necessario, che nell''Essercito sieno molti capi. 123'
+  - 'Qual conditione di gente interuenga in lui. 38'
+  - 'Essortare altri ad applicarsi ad alcuno Essercitio è sciocchezza. 111'
+  cs:
+  - 'Jak velmi [výmluvnost] prospívá generálnímu kapitánovi {Capitano Generale}, [[071|71]]'
+  - 'Vojenské zaměstnání a jeho znamenitost, [[116|116]]'
+  - 'Jakou cestou a jakými prostředky se mu lze opravdu naučit, [[008|8]]'
+  - 'Jeho předmět patří mezi lidmi k nejčestnějším, [[112|112]]'
+  - 'Z jaké příčiny se mu lidé věnovali za starých časů a za jakým cílem se mu věnují dnes, [[112|tamtéž]]'
+  - 'Jaký má konec a jakou spokojenost přináší, [[112|tamtéž]]'
+  - 'Jeho mnohé ctnostné účinky, [[112|tamtéž]]'
+  - 'Vojenská zdatnost se vždy uchovává pohotová, aby se mužně projevila, [[117|117]]'
+  - 'Na čem závisí válečné štěstí, [[120|54]][^1]'
+  - 'Zkušenost, učitelka věcí jistých, [[106|106]]'
+  - 'Příklad rozvážného rolníka, [[108|108]]'
+  - 'Cvičení ulehčuje námahu, [[072|72]]'
+  - 'Není-li přerušováno, přechází v přirozenost, [[013|13]]'
+  - 'Vojsko {Essercito}: jak je udržovat smělé, [[052|52]]'
+  - 'Křesťanské vojsko podpírá spravedlnost, [[115|115]]'
+  - 'Není nutné, aby bylo ve vojsku mnoho velitelů, [[123|123]]'
+  - 'Jací lidé se v něm scházejí, [[039|38]][^2]'
+  - 'Nabádat druhé, aby se věnovali nějakému zaměstnání, je pošetilost, [[111|111]]'
+- typ: nadpis
+  uroven: 3
+  de: 'F'
+  cs: 'F'
+- typ: seznam
+  de:
+  - 'FAbrica militare, e sue conditioni. 79'
+  - 'Verso doue si debbano voltare i suoi angoli. alla medema'
+  - 'Come s''assicuri dall''oppositioni nemiche. alla medema'
+  - 'Che fossi debbe hauere. alla medema'
+  - 'Come si conosca se i nemici la minano. 80'
+  - 'Fanteria in Campagna in grosso numero difficile ad armarsi o poco atta. 91'
+  - 'Fattioni importanti ricchiedono i migliori huomini. 11'
+  - 'Quando si seruono dell''oscurità de la notte. alla medema'
+  - 'Felicità vera secondo Plutarco in che consista. 113'
+  - 'Fine dell''arme incerto. 54'
+  - 'Fine della Scaramuccia qual sia. 67'
+  - 'Fortezza d''animo fra le virtù Morali principale nella prima Lettera a i Lettori.'
+  - 'In quale operatione consista. nella medema'
+  - 'In qual maniera si manifesta. nella medema'
+  - 'Fortezza ancor che bene intesa, e gagliarda, non può per se sola far lunga'
+  cs:
+  - 'Vojenská stavba a její vlastnosti, [[079|79]]'
+  - 'Kam se mají obracet její úhly, [[079|tamtéž]]'
+  - 'Jak se zabezpečí proti nepřátelským postavením, [[079|tamtéž]]'
+  - 'Jaké má mít příkopy {fossi}, [[079|tamtéž]]'
+  - 'Jak se pozná, že ji nepřátelé podkopávají, [[080|80]]'
+  - 'Pěchotu {Fanteria} v poli je ve velkém počtu obtížné a málo vhodné opatřit zbrojí, [[091|91]]'
+  - 'Důležité služby {Fattioni} vyžadují nejlepší muže, [[011|11]]'
+  - 'Kdy se při nich užívá noční tmy, [[011|tamtéž]][^3]'
+  - 'Pravé štěstí: v čem spočívá podle Plútarcha, [[108|113]][^4]'
+  - 'Nejistý konec zbraní, [[054|54]]'
+  - 'Jaký je cíl šarvátky {Scaramuccia}, [[067|67]]'
+  - 'Statečnost ducha je mezi mravními ctnostmi přední, [[ctenari-2|v prvním listu čtenářům]]'
+  - 'V jakém konání spočívá, [[ctenari-2|tamtéž]]'
+  - 'Jakým způsobem se projevuje, [[ctenari-2|tamtéž]]'
+  - 'Pevnost {Fortezza}, třebaže dobře promyšlená a silná, nemůže sama o sobě dlouho'
+poznamky:
+- n: 1
+  text: |-
+    Tisk má číslo 54, kde se mluví jen o vrtkavosti štěstí v bitvách; na čem každé válečné štěstí závisí, říká autor na straně 120.
+- n: 2
+  text: |-
+    Tisk má číslo 38, o rozličných lidech ve vojsku se mluví na straně 39.
+- n: 3
+  text: |-
+    Strana 11 mluví jen o nočních hlídkách; o nočních kamisádách, tajných jízdách a léčkách je řeč na [[093|straně 93]].
+- n: 4
+  text: |-
+    Tisk má číslo 113, Plútarchův výrok o pravém štěstí je na straně 108 (jméno ještě na konci strany 107).

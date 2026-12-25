@@ -2,6 +2,34 @@ id: '247'
 list: '247'
 strana: recto
 sken: 267
-stav: chybi_original
+stav: zkontrolovano
 overeno_clovekem: false
-bloky: []
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    un argine è stato fatto con non buono ordine; ouero che egli è stato per la breuità del tempo male assodato. Hor fatta la batteria, farà, per isfogare gl'inganni, assaltarla dalli soldati inutili: & in uno stesso tempo inuierà i buoni alla fattione, mettendo uoce il luogo essere minato da qualche parte, & che siano entrati soldati di già per altra strada. & questo per inuilire i difensori, & inanimire i propri soldati.
+  cs: |-
+    byl násep {argine} postaven špatně nebo když pro krátkost času nebyl dobře zpevněn. Jakmile je průlom {batteria} hotov, dá na něj [kapitán] zaútočit neužitečným vojákům {soldati}, aby se na nich vybily nástrahy.[^1] Zároveň pošle do akce {fattione} ty dobré a dá rozhlásit, že je místo na některé straně podminováno a že vojáci už vnikli dovnitř jinou cestou. To proto, aby obráncům vzal odvahu a vlastním vojákům ji dodal.
+- typ: nadpis
+  uroven: 2
+  de: Con che ordine si deue fare una mina; & per qual cagione quella di Mont'Alcino non hebbe effetto. Cap. V.
+  cs: Kapitola V. Jakým způsobem se má udělat mina {mina} a proč neměla účinek mina u Montalcina
+- typ: odstavec
+  de: |-
+    L'ESSER cosa uulgare & nota ad ogniuno, che la moltitudine de gli huomini genera uarie & diuerse opinioni in qualunque materia si ragiona, fa, che io ardisca à parlare della qualità, che si richiede in una bene ordinata mina; quantunque in cio rispetto alli siti si possa con poco fondamento discorrere sopra esse: nondimeno quella fatta à Mont'Alcino non hauendo hauuto effetto se non contrario all'opinione di coloro, che la gouernarono, causa che anch'io sopra questa ragioni. & percio giudico due essere state l'opinioni, perche ella non facesse l'effetto suo. la prima fu, sicome allegarono molti, il non hauere con essa colte le muraglie sotto: la seconda l'essere stata fatta in luogo, doue i fianchi suoi per essere eleuati, rimasero molto piu debili, che non era il peso, che sopra essa si poggiaua. laonde cacciando sempre la poluere la parte piu debile, fu cagione, che uscendo per quella, dirupasse que' fianchi con pregiudicio de' facitori. Hor non uolendo io tacere la mia opinione, dico lei non hauere hauuto effetto se non contrario al bisogno per due ragioni. La prima, per non essere stato fatto, sicome mi riferì il capitan Giambattista da Tolentino della Marca, (del quale parmi non potere giamai sodisfarmi in parlarne honoratamente & con ogni riuerenza, essendo egli quasi stato il primo à pormi l'arme in mano, & à destarmi l'intelletto col domandarmi & essercitarmi continuamente nell'arte militare. Et non è forse senza misterio, che io perfettamente hora ami, & sia scambieuolmente da lui amato, sicome per certo era del detto capitano, un'altro messer Giambattista
+  cs: |-
+    Je obecně známo a každý ví, že množství lidí plodí o každé věci, o které se mluví, různá a rozličná mínění. Proto se odvažuji promluvit o tom, jaká má být dobře zřízená mina, třebaže se o minách dá pro [rozdílnost] poloh rozprávět jen s malou jistotou. Mina udělaná u Montalcina[^2] však měla účinek právě opačný, než čekali ti, kdo ji řídili, a to je důvod, proč o ní uvažuji i já. Soudím tedy, že o tom, proč nevykonala své, byla dvě mínění. Podle prvního, jak uváděli mnozí, se jí nepodařilo zasáhnout hradby {muraglie} zespodu. Podle druhého byla udělána na místě, jehož boky byly vyvýšené, a proto zůstaly mnohem slabší než tíha, která na mině spočívala.[^3] Prach {poluere} vždy vyrazí nejslabší stranu, a tak vyšel tudy a strhl tyto boky ke škodě těch, kdo minu udělali. Nechci zamlčet ani své mínění: tvrdím, že měla účinek opačný, než bylo třeba, ze dvou důvodů. Zaprvé proto, že – jak mi vyprávěl kapitán {capitan} Giambattista z Tolentina v Markách[^4] (o němž, jak se mi zdá, nikdy nedokážu promluvit dost čestně a se vší úctou, neboť to byl takřka první, kdo mi vložil do ruky zbraň a kdo probudil můj rozum tím, že se mě ustavičně vyptával a cvičil mě ve válečném umění. A snad není bez skrytého smyslu, že nyní dokonale miluji – a on mě stejně tak, jako mě zajisté miloval řečený kapitán – jiného pana Giambattistu
+poznamky:
+- n: 1
+  text: |-
+    *Per isfogare gl'inganni*, doslova „aby se vybily úskoky“: patrně nástrahy, které obránci chystají v průlomu (ohňostrojné zbraně, prkna s hřeby, zakryté a podminované jámy, viz [[216|stranu 216]]). Mají dopadnout na vojáky, o které není škoda.
+- n: 2
+  text: |-
+    V tisku *Mont'Alcino*. Patrně jde o obléhání Montalcina císařským vojskem roku 1553, které Mora připomíná už na [[218|straně 218]]. Rok ani toho, kdo minu vedl, neuvádí.
+- n: 3
+  text: |-
+    Výklad je odhad: mina snad ležela ve svahu, takže do stran bylo zeminy méně než nad ní a výbuch vyrazil bokem ven. Mora mluví jen o „vyvýšených bocích“; *suoi* se dá vztáhnout k místu i k mině.
+- n: 4
+  text: |-
+    V tisku *Giambattista da Tolentino della Marca*, tedy z Tolentina v Ankonské marce (dnešní Marky). Blíže se ho určit nepodařilo. Závorka, která tu začíná, končí až na [[248|další straně]].

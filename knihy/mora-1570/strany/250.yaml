@@ -2,6 +2,31 @@ id: '250'
 list: '250'
 strana: verso
 sken: 270
-stav: chybi_original
+stav: zkontrolovano
 overeno_clovekem: false
-bloky: []
+bloky:
+- typ: odstavec
+  pokracovani: true
+  de: |-
+    dietro all'altra sopra il piano della canna: & si condurranno con tal ordine sino alla bocca sua, ò poco meno, sopra le quali si farà una seminata di poluere, lasciando i fuochi terminati à coloro, che si uogliono porre à pericolo di fare de gli errori in quantità, non si potendo con questo modo fare alcuna cosa in pregiudicio della mina. & però quando sarà il tempo, dandole fuoco, farà l'effetto suo, & con assai maggior prestezza nel bisogno di seruirsene. ma si auertirà, che la tromba sia almeno di larghezza un'oncia, & che la bocca sua sia tocca dalla poluere. Hor dopò l'essere ordinata la mina, si condurranno alcuni pezzi d'artiglieria alli fianchi di tal mina, ma in luogo, che scoppiando, non gli possa nuocere: & mostrando di uoler battere il luogo minato, incomincierà con alcuni tiri à percuotere la muraglia. & questo, accio che i nemici in maggior numero iui si conducano alla difesa: & ordinando una battaglia dietro l'artiglierie da ogni parte di essa, le farà dar fuoco. onde scoppiando, & facendo strada alle battaglie per entrare, & ruinando il luogo, farà, che i soldati, che quiui si troueranno alla difesa, precipiteranno. per ilche non sarà difficile, che le battaglie facciano quanto sarà necessario. percioche il rimanente de soldati nemici talmente storditi saranno, che à bell'agio loro uccidere & prendere li potranno insieme col luogo, che eglino intenderanno di difendere. Si che seruando un tale ordine, commodamente si esseguirà una tal fattione à fauore del suo Principe.
+  cs: |-
+    za druhým na dno štoly a takto se povedou až k jejímu ústí nebo kousek před ně. Na ně se nasype stružka prachu {poluere}; časované zápaly[^1] přenechme těm, kdo se chtějí vystavit nebezpečí, že nadělají spoustu chyb. Tímto způsobem se totiž nedá udělat nic, co by mině {mina} uškodilo. Až tedy přijde čas a mina se zapálí, vykoná své, a to mnohem rychleji, když jí bude třeba použít. Je však třeba dbát, aby zápalná roura byla nejméně palec {oncia} široká a aby se jejího ústí dotýkal prach. Když je mina připravena, přiveze se k jejím bokům několik děl {pezzi d'artiglieria}, ale na takové místo, kde jim výbuch nemůže uškodit. [Guvernér] bude předstírat, že chce podminované místo ostřelovat, a začne několika výstřely bít do hradby {muraglia}. To proto, aby se tam k obraně sešlo víc nepřátel. Za děla postaví po každé straně miny šik {battaglia} a dá ji zapálit. Mina vybuchne, otevře šikům cestu dovnitř, zboří to místo a způsobí, že se vojáci {soldati}, kteří tam budou stát k obraně, zřítí. Šikům pak nebude zatěžko vykonat, co je třeba, neboť zbylí nepřátelští vojáci budou tak omráčeni, že je šiky budou moci zcela pohodlně pobíjet a zajímat a spolu s nimi vzít i místo, které mínili hájit. Zachová-li se tedy tento pořádek, provede se taková akce {fattione} snadno a ku prospěchu vlastního panovníka.
+- typ: nadpis
+  uroven: 2
+  de: Hauendo il Capitano generale conquistata una città, con che ordine la deue guardare, per assicurarsi da ribellioni, & tradimenti. Cap. VII. & ultimo.
+  cs: Kapitola VII. a poslední.[^2] Jakým způsobem má generální kapitán {Capitano generale} střežit město {città}, které dobyl, aby se zajistil proti vzpourám a zradám
+- typ: odstavec
+  de: |-
+    POICHE tutte le cose, che gli huomini si propongono di fare, ricercano nel fine quiete & riposo, senza il quale lungamente eglino uiuere non possono, uedendosi il S. Iddio anch'esso nel settimo giorno essersi riposato: stimo, che quel Sauio non senza ragione disse, che colui, il quale mancaua della quiete necessaria alla conseruatione humana, non era durabile; uolendo per questo dimostrare, che gli huomini, i quali troppo si affaticano, non sono durabili, ma
+  cs: |-
+    Všechno, co si lidé umiňují vykonat, žádá nakonec klid a odpočinek, bez něhož nemohou dlouho žít; vidíme přece, že i sám Pán Bůh sedmého dne odpočinul. Soudím proto, že onen mudrc[^3] ne bez důvodu řekl, že kdo postrádá klid nutný k zachování člověka, nemá dlouhého trvání. Chtěl tím ukázat, že lidé, kteří se příliš namáhají, nemají dlouhého trvání, ale
+poznamky:
+- n: 1
+  text: |-
+    *Fuochi terminati*, doslova „ohně s určenou lhůtou“: patrně zápal odměřený na určitou dobu hoření (doutnák nebo svíce dané délky), po níž mina vybuchne sama. Mora dává přednost stružce prachu, která hoří hned. Výklad je odhad.
+- n: 2
+  text: |-
+    V tisku *Cap. VII. & ultimo*. Je to šestá kapitola čtvrté knihy, předchozí je V. ([[247|strana 247]]) a obsah ji uvádí jako šestou; číslo je chyba tisku.
+- n: 3
+  text: |-
+    Mora autora nejmenuje. Patrně jde o Ovidiův verš *Quod caret alterna requie, durabile non est* („Co se střídavě neoddává odpočinku, nemá trvání“; *Heroides* IV, 89), který obíhal jako úsloví.

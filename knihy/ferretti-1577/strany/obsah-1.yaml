@@ -1,0 +1,45 @@
+id: 'obsah-1'
+list: 'obsah [1]'
+strana: recto
+sken: 13
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    TAVOLA DELLI CAPITOLI PRINCIPALI CONTENVTI NELLA PRESENTE OPERA.
+  cs: |-
+    Seznam hlavních kapitol obsažených v tomto díle
+- typ: tabulka
+  de:
+  - ['DEL costume del Soldato priuato', 'alla fac. 1.']
+  - ['Dell''vfficio del Capo di Squadra', 'alla fac. 9']
+  - ['Dell''vfficio del Sargente della Compagnia', 'alla faccia 12']
+  - ['Dell''vfficio del Alfiere', 'alla faccia 16']
+  - ['Dell''vfficio del Luogotenente della Compagnia,', 'alla f. 20']
+  - ['Dell''vfficio del Capitano della Compagnia,', 'alla facc. 23']
+  - ['Dell''vfficio del Colonello.', 'alla faccia 30']
+  - ['Dell''vfficio del Mastro di Campo.', 'alla faccia 35']
+  - ['Dell''vfficio del Capitano dell''Artigliaria.', 'alla faccia 40']
+  - ['Dell''vfficio del Capitan Generale.', 'alla faccia 45']
+  - ['Che''l Soldato d''honore sia piu tenuto al seruitio del Capitano, & della fattione, allaquale si sarà prima obligato, che à qual si voglia suo interesse, & commodo.', 'alla faccia 59']
+  - ['Quante, & quali auuentenze debba hauere il segnalato Soldato per ben riconoscere vna Batteria, le conditioni di vn sito, & gli ordini, & li modi de'' Nemici,', 'alla faccia 61']
+  - ['Di che maniera debba esser gouernata la Scaramuccia, & quando debba esser fuggita', 'alla faccia 65']
+  - ['Dopò l''hauer proueduto del denaro per far la Guerra, qual sia la maggior difficoltà, che habbia il Capitan', '']
+  cs:
+  - ['O mravech prostého vojáka {Soldato}', '[[001|1]]']
+  - ['O úřadu desátníka {Capo di Squadra}', '[[009|9]]']
+  - ['O úřadu šikovatele {Sargente} kompanie {Compagnia}', '[[012|12]]']
+  - ['O úřadu praporečníka {Alfiere}', '[[016|16]]']
+  - ['O úřadu poručíka {Luogotenente} kompanie', '[[020|20]]']
+  - ['O úřadu kapitána {Capitano} kompanie', '[[023|23]]']
+  - ['O úřadu plukovníka {Colonello}', '[[030|30]]']
+  - ['O úřadu [generálního] mistra ležení {Mastro di Campo}', '[[035|35]]']
+  - ['O úřadu [generálního] kapitána dělostřelectva {Artigliaria}', '[[040|40]]']
+  - ['O úřadu generálního kapitána {Capitan Generale}', '[[045|45]]']
+  - ['Že voják cti je víc zavázán službě svému kapitánovi a straně, které se dřív zavázal, než jakémukoli vlastnímu zájmu a prospěchu', '[[059|59]]']
+  - ['Kolik a jaké obezřetnosti má mít vynikající voják, aby dobře prozkoumal průlom {Batteria}, povahu místa a řád a způsoby nepřátel', '[[061|61]]']
+  - ['Jak se má vést šarvátka {Scaramuccia} a kdy se jí vyhnout', '[[065|65]]']
+  - ['Jaká je po opatření peněz na válku největší obtíž, kterou má generální kapitán', '']
+poznamky: []

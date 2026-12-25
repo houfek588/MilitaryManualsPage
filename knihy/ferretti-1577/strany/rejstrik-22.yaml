@@ -1,0 +1,95 @@
+id: 'rejstrik-22'
+list: 'rejstřík [22]'
+strana: verso
+sken: 36
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - 'Ciascuna habbia il compartimento d''ogni sorte d''arme 22.102'
+  - 'Squadrone in forma di luna meza scema da porsi in tempo di notte. 89.102'
+  - 'Come si smembri senza confusione 102'
+  - 'In ciascuna forma che in tempo di notte si ponga, habbia ogni sorte d''arme diuisa da per se 90.102'
+  - 'In forma di croce soda da porsi di giorno 90'
+  - 'In forma di cuneo, in forma di forbice, in forma di sega alla medema'
+  - 'Stato, e conditione altrui sempre da noi riputato felice 109'
+  - 'Stato nostro sempre stimato infelice alla medema'
+  - 'Sempre è in moto, sempre in riuolutione 111'
+  - 'Non conseruarsi sempre felice alla medema'
+  cs:
+  - 'V každém [družstvu] ať jsou zastoupeny všechny druhy zbraní, [[022|22]], [[102|102]]'
+  - 'Šik {Squadrone} v podobě půlměsíce {in forma di luna}, který se staví v noci, [[089|89]], [[102|102]]'
+  - 'Jak se beze zmatku rozčlení, [[102|102]]'
+  - 'V každém tvaru, který se staví v noci, ať je každý druh zbraní oddělen zvlášť, [[089|90]], [[102|102]][^1]'
+  - '[Šik] v podobě plného kříže {croce soda}, který se staví ve dne, [[090|90]]'
+  - '[Šik] v podobě klínu {cuneo}, nůžek {forbice} a pily {sega}, [[093|tamtéž]][^2]'
+  - 'Stav a postavení druhých pokládáme vždy za šťastné, [[109|109]]'
+  - 'Vlastní stav považujeme vždy za nešťastný, [[109|tamtéž]]'
+  - '[Náš stav] je stále v pohybu, stále ve zvratu, [[111|111]]'
+  - '[Žádný stav] nezůstává vždy šťastný, [[111|tamtéž]]'
+- typ: nadpis
+  uroven: 3
+  de: 'T'
+  cs: 'T'
+- typ: seznam
+  de:
+  - 'TAmburo, e sue fattioni 32'
+  - 'Temerità, e suoi effetti 120'
+  - 'Tempo padre della verità, che al fine manifesta il tutto 107'
+  - 'Tempo, e luogo parti sostantiali, e massime in ogni cosa creata nella prima lettera a i Lettori.'
+  - 'Temistocle Atheniese 122'
+  - 'Theorica necessaria all''eccellenza di ciascun''arte 87'
+  - 'Suo effetto nell''Ordinanze alla medema'
+  - 'Per formar la battaglia quadrata di terreno alla medema'
+  - 'Per formar la quadrata d''huomini 88'
+  - 'Thomaso d''Ascoli Capitano 69'
+  - 'Titoli, e fauori non fanno l''huomo sauio, quando non è 45'
+  - 'Trauaglio maggior di questa vita in che consista 107'
+  - 'Gran parte de'' nostri trauagli in che consista 109'
+  - 'Trincea notabile formata in Campagna vicino ad Inglistat in Germania 50'
+  - 'Formata intorno alla maggior parte di Roma alla medema'
+  - 'Quando s''intenda ragioneuolmente formata 79'
+  cs:
+  - 'Bubeník a jeho služby {fattioni}, [[032|32]]'
+  - 'Opovážlivost a její účinky, [[120|120]]'
+  - 'Čas, otec pravdy, který nakonec všechno odhalí, [[106|107]][^3]'
+  - 'Čas a místo jsou podstatné a hlavní součásti každé stvořené věci, [[ctenari-2|v prvním listu čtenářům]]'
+  - 'Athéňan Themistoklés, [[122|122]]'
+  - 'Teorie je nutná k dokonalosti každého umění, [[087|87]]'
+  - 'Její účinek v pochodových šicích {Ordinanze}, [[087|tamtéž]]'
+  - '[Teorie], jak postavit šik čtvercový co do plochy {battaglia quadrata di terreno}, [[087|tamtéž]]'
+  - '[Teorie], jak postavit [šik] čtvercový co do mužstva {quadrata d''huomini}, [[088|88]]'
+  - 'Kapitán {Capitano} Tommaso z Ascoli, [[069|69]]'
+  - 'Tituly a přízeň neučiní člověka moudrým, když moudrý není, [[045|45]]'
+  - 'V čem spočívá největší trápení tohoto života, [[107|107]]'
+  - 'V čem spočívá velká část našich trápení, [[109|109]]'
+  - 'Pozoruhodný zákop {Trincea} zřízený v poli u Ingolstadtu v Německu, [[050|50]]'
+  - '[Zákop] zřízený kolem větší části Říma, [[050|tamtéž]]'
+  - 'Kdy se má [zákop] za řádně zřízený, [[079|79]]'
+- typ: nadpis
+  uroven: 3
+  de: 'V'
+  cs: 'V'
+- typ: seznam
+  de:
+  - 'VAriatione dell''humane cose 107'
+  - 'Vbidienza ne i Soldati necessaria 8'
+  - 'E la principale importanza nella militia alla medema'
+  - 'Da lei depende la fortuna della Guerra, come dalla virtù del Capitano 121'
+  cs:
+  - 'Proměnlivost lidských věcí, [[107|107]]'
+  - 'Poslušnost je u vojáků {Soldati} nutná, [[008|8]]'
+  - 'Je ve vojenství {militia} věcí nejdůležitější, [[008|tamtéž]]'
+  - 'Závisí na ní válečné štěstí, stejně jako na ctnosti kapitána, [[121|121]]'
+poznamky:
+- n: 1
+  text: |-
+    Místo 90 má být patrně 89, kde se zbraně v nočním šiku staví odděleně podle druhů.
+- n: 2
+  text: |-
+    Tisk má „tamtéž“, tj. 90; klín a pila jsou na s. 93. Nůžky text knihy nikde nejmenuje.
+- n: 3
+  text: |-
+    Tisk má 107; věta je na s. 106 a podobně na [[083|straně 83]].

@@ -1,0 +1,96 @@
+id: 'rejstrik-11'
+list: 'rejstřík [11]'
+strana: recto
+sken: 25
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - 'resistenza a vn''Essercito reale. 82'
+  - 'Per qual cagione principalmente si perda. alla medema'
+  - 'Fortezze nelle frontiere importanti. alla medema'
+  - 'Fortificatione Soldatesca è intelligenza necessaria al Soldato. 79'
+  - 'Fortuna nelle battaglie ha maggior possanza, che la virtù. 54'
+  - 'Consiste in lei il fin de la Guerra. 121'
+  - 'A l''huomo, che si troua in alto, e degno stato, è sospetta. 108'
+  - 'Sua maluagia proprietà. alla medema'
+  - 'A chi piu facilmente si dimostra grata. 111'
+  - 'E necessaria nell''Essercito dell''arme per conseguire vna Vittoria. 55'
+  - 'Forze piu stimate, che l''ingegno. 117'
+  - 'Francesco Guicciardini nella sua Historia d''Italia dice qual sia stata la causa principale de la perdita di molti stati d''Italia. 71'
+  - 'Furiere maggiore quanto debba fare, e quanto se gli debba vietare. 32'
+  - 'Furier di ciascuna Compagnia nello sbandar dell''ordinanza guida il suo Alfiere. 96'
+  cs:
+  - 'odolávat královskému vojsku {Essercito}, [[082|82]]'
+  - 'Z jaké příčiny se [pevnost] hlavně ztrácí, [[082|tamtéž]]'
+  - 'Pevnosti {Fortezze} na důležitém pomezí, [[082|tamtéž]]'
+  - 'Vojenské opevňování {Fortificatione} je znalost nutná pro vojáka {Soldato}, [[078|79]][^1]'
+  - 'Štěstí má v bitvách větší moc než zdatnost, [[054|54]]'
+  - 'Závisí na něm konec války, [[121|121]]'
+  - 'Člověku ve vysokém a důstojném stavu je podezřelé, [[108|108]]'
+  - 'Jeho zlovolná vlastnost, [[108|tamtéž]]'
+  - 'Ke komu se snáze ukazuje laskavé, [[111|111]]'
+  - 'Je potřebné ve zbrojném povolání k dosažení vítězství, [[057|55]][^2]'
+  - 'Síly se cení víc než důvtip, [[117|117]]'
+  - 'Francesco Guicciardini ve svých *Dějinách Itálie* říká, co bylo hlavní příčinou ztráty mnoha italských států, [[071|71]]'
+  - 'Hlavní furýr {Furiere}: co všechno má dělat a co se mu má zakázat, [[032|32]]'
+  - 'Furýr každé kompanie {Compagnia} vede při rozpouštění šiku {ordinanza} svého praporečníka {Alfiere}, [[096|96]]'
+- typ: nadpis
+  uroven: 3
+  de: 'G'
+  cs: 'G'
+- typ: seznam
+  de:
+  - 'GEnte di Guerra che cosa debba principalmente osseruare. 72'
+  - 'Non essercitata difficilmente si puo bene habituare, in tempo breue. 71'
+  - 'Gio. Maria da Padoua essemplar Sargente maggiore. 96'
+  - 'Giannizzeri neruo delle gagliarde forze Turchesche. 114'
+  - 'Giornata all''improuiso quanto sia perigliosa. 70'
+  - 'Gio. Battista Castaldo Marchese di Casiano Mastro di Campo Generale in Germania. 39'
+  - 'Gio. Battista Borghesi da Siena Colonello. 51'
+  - 'Gio. Domenico Napolello da Napoli. 63.65'
+  - 'Gio. Iacomo de Medici Marchese di Marignano. 44'
+  - 'Gio. Mattheo Longo Commessario Generale in Germania. 47'
+  - 'Giulio da Tiene Conte virtuosissimo. 76'
+  - 'Giuoco deue esser prohibito a'' Soldati. 10'
+  - 'Giouentù mal informata del vero. 5'
+  - 'Ha poca esperienza de le cose del mondo. alla medema'
+  - 'Giudici pratichi ne'' termini risoluti di Giustitia. 35'
+  - 'Giustitia amministrata ne gli Esserciti come nelle buone Cittadi. alla medema'
+  - 'Gran Mastro de la Religion di Malta. 83'
+  cs:
+  - 'Válečný lid: co má hlavně zachovávat, [[035|72]][^3]'
+  - 'Není-li vycvičen, těžko si v krátkém čase dobře navykne, [[071|71]]'
+  - 'Giovanni Maria da Padova, příkladný nejvyšší šikovatel {Sargente maggiore}, [[096|96]][^4]'
+  - 'Janičáři, hlavní opora mohutných tureckých sil, [[114|114]]'
+  - 'Bitva {Giornata} svedená znenadání: jak je nebezpečná, [[070|70]]'
+  - 'Giovanni Battista Castaldo, markýz z Cassana, generální mistr ležení {Mastro di Campo Generale} v Německu, [[039|39]]'
+  - 'Giovan Battista Borghese ze Sieny, plukovník {Colonello}, [[051|51]]'
+  - 'Giovan Domenico Napolello z Neapole, [[063|63]], [[065|65]]'
+  - 'Giovanni Giacomo de'' Medici, markýz z Marignana, [[044|44]]'
+  - 'Giovan Matteo Longo, generální komisař {Commessario} v Německu, [[048|47]][^5]'
+  - 'Giulio z Thiene, převelmi ctnostný hrabě, [[076|76]]'
+  - 'Hra má být vojákům zakázána, [[010|10]]'
+  - 'Mládež je špatně zpravena o pravdě, [[005|5]]'
+  - 'Má málo zkušeností se světem, [[005|tamtéž]]'
+  - 'Soudci {Giudici} zkušení a rozhodní ve věcech spravedlnosti, [[035|35]]'
+  - 'Spravedlnost vykonávaná ve vojscích jako v dobrých městech, [[035|tamtéž]]'
+  - 'Velmistr maltézského řádu, [[083|83]]'
+poznamky:
+- n: 1
+  text: |-
+    Tisk má číslo 79, výrok stojí na straně 78.
+- n: 2
+  text: |-
+    Strana 57 má v tisku chybné číslo 55 a rejstřík se řídí jím. V tisku hesla stojí *Essercito*, patrně místo *Essercitio* (zaměstnání, povolání).
+- n: 3
+  text: |-
+    Tisk má číslo 72; k čemu je válečný lid hlavně povinen, stojí na straně 35.
+- n: 4
+  text: |-
+    Na straně 96 je nazván generálním šikovatelem (*Sargente Maggior Generale*).
+- n: 5
+  text: |-
+    Výklad o generálním komisaři začíná na straně 47, Longo je jmenován až na straně 48.

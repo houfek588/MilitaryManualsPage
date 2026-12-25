@@ -1,0 +1,55 @@
+id: ferretti-1577
+nazev: O vojenských zásadách
+nazev_orig: Della osservanza militare
+podtitul: 'Libri due, di nouo reuisti, & ampliati'
+autor: Francesco Ferretti
+autor_razeni: 'Ferretti, Francesco'
+autor_zivot: 'narozen v Anconě kolem 1523, zemřel tamtéž kolem 1593, kapitán a nejvyšší šikovatel, rytíř toskánského řádu svatého Štěpána'
+vydani: 'Benátky, Camillo a Rutilio Borgominieri, 1577; druhé, rozšířené vydání (první 1568)'
+rok: 1577
+katalog: 'BV039730704'
+rozsah: '[18] listů, 126 stran, 4°'
+jazyk: it          # jazyk originálu: pole `de` ve stranách a glosáři obsahuje ITALSKÝ text a tvary
+jazyk_orig: italština (Benátky, 16. století)
+popis: >-
+  Italská příručka pěchotního kapitána o mravech, povinnostech a zkušenostech vojáka. První kniha v deseti rozpravách prochází úřady od prostého
+  vojáka přes desátníka, šikovatele, praporečníka, poručíka a kapitána až po generálního kapitána vojska. Druhá v deseti úvahách pojednává
+  o průzkumu průlomu a místa, šarvátce, povinnostech lance spezzate, popisu země, opevňování, úřadu generálního šikovatele, čtyřech tvarech šiku s vyobrazeními a jízdě
+  a končí obranou vojenského povolání. Autor se odvolává na vlastní službu v Piemontu, v Německu za Karla V., v Římě a v Kotoru.
+prekladatel: Přepis podle skenu a překlad s pomocí LLM, 2026
+strankovani: strany
+strankovani_poznamka: 'titul, verše, věnování, listy čtenářům, obsah a rejstřík čísla stran nemají'
+strany_poznamka: >-
+  Úvod nemá čísla stran: titulní list, latinské verše, věnování velkovévodovi Francescovi Medicejskému, list čtenářům, seznam kapitol a abecední rejstřík.
+  Mezi první knihou (strany 1–57) a druhou knihou (strany 59–126) je na třech listech druhý list čtenářům (v tisku s čísly 58, 59 a 58) a druhé
+  věnování velkovévodovi bez čísel; edice je označuje slovně, strana 58 proto v číslování chybí. Tisk má chybná čísla na stranách 34 (38), 57 (55), 124 (125)
+  a 125 (126). Prázdné strany se vynechávají.
+zdroj_textu: 'Italský text je přepsán podle skenu exempláře Staatliche Bibliothek Passau (bsb11343774); OCR Bavorské státní knihovny sloužilo jen pomocně.'
+
+sken:
+  instituce: Bayerische Staatsbibliothek München
+  kratce: BSB
+  portal: digitale-sammlungen.de
+  paticka: 'Sken: Bayerische Staatsbibliothek München; exemplář Staatliche Bibliothek Passau (NoC-NC 1.0)'
+  signatura: 'Passau, Staatliche Bibliothek, S nv/Mg (b) 1'
+  id: bsb11343774
+  urn: 'urn:nbn:de:bvb:12-bsb11343774-7'
+  url_dilo: https://www.digitale-sammlungen.de/de/view/bsb11343774
+  url_strana: https://www.digitale-sammlungen.de/de/view/bsb11343774?page={sken}
+  url_obrazek: https://api.digitale-sammlungen.de/iiif/image/v2/bsb11343774_{sken5}/full/{sirka},/0/default.jpg
+  licence: 'No Copyright – Non-Commercial Use Only (NoC-NC 1.0); digitalizace: Bayerische Staatsbibliothek München'
+  poznamka: >-
+    Titul = 3, verše 4, věnování 5–8, čtenářům 9–12, obsah 13–14, rejstřík 15–37; strana N = sken N + 38 (1–57), druhý list čtenářům 96–98,
+    druhé věnování 99–101, strana N = sken N + 44 (59–126). Skeny 1–2, 38 a 102 jsou prázdné.
+
+predsadka: [titul]
+
+poznamky_k_prekladu: |
+  JAZYK: originál je ITALSKY (Benátky 1577). Pole `de` obsahuje italský text v pravopise tisku (v/u podle tisku: vno, vede i uede, uolta; h, &, et,
+  přízvuky à, ò, mà, fà podle tisku), ſ → s, vlnovky a zkratky rozepsané. Vynech živé záhlaví, čísla stran, signatury a kustody. Kurzívu neznač.
+
+  STRUKTURA: úroveň 1 = titul, věnování, listy čtenářům, obsah, rejstřík, začátky knih, závěr; úroveň 2 = „Ragionamento“ (Rozprava) a „Opinione“ (Úvaha);
+  úroveň 3 = nadpis obrazce, písmena rejstříku. Vyobrazení: strany 57, 97, 99, 101, 103.
+
+  TERMINOLOGIE: battaglia, squadrone = šik, ordinanza = pochodový šik, giornata = bitva, Sargente Maggior Generale = generální šikovatel (celého vojska),
+  Sargente Maggiore = nejvyšší šikovatel (u plukovníka), Capo di Squadra = desátník; podrobně zdroje/ZADANI_AGENTUM.md.

@@ -1,0 +1,76 @@
+id: 'rejstrik-1'
+list: 'rejstřík [1]'
+strana: recto
+sken: 15
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: 'TAVOLA DELLE COSE PIV NOTABILI CONTENVTE NELLA OPERA.'
+  cs: 'Seznam nejpozoruhodnějších věcí obsažených v díle'
+- typ: nadpis
+  uroven: 3
+  de: 'A'
+  cs: 'A'
+- typ: seznam
+  de:
+  - 'ACCHILLE. 114'
+  - 'Accidenti di Guerra non patiscono dilatione. 113'
+  - 'Alcibiade inclinato alla Guerra. 113'
+  - 'Alessandro Vitelli vsò in tempo di notte lo Squadrone in forma di luna. 90'
+  - 'Alessandro da Tereni Colonello essemplare. 28'
+  - 'Alfiere deue tenere stile d''essere amato da'' suoi. 16'
+  - 'Deue tenersi appresso i suoi confidenti. 16'
+  - 'Non deue allungarsi dall''Insegna. 16'
+  - 'Con la Spada impugnata la deue defendere 17'
+  - 'Se gli dimostra il luogo di precedenza come ad ogni altro Soldato, alla medema'
+  - 'Gli è necessaria vna modesta alterezza. alla medema'
+  - 'In che maniera con l''insegna faccia reuerentia à superiori. 18'
+  - 'In ordinanza non cangia mai il luogo di mezo la sua gente. alla medema'
+  - 'In che tempo deue guidar la Compagnia. alla medema'
+  - 'Per qual via si segnalino i suoi pari. 18'
+  - 'Deue hauer sempre presso di se vn buon tamburo. alla medema'
+  - 'Non lasci mai l''Insegna per andare ad alcuna fattione. alla medema'
+  - 'Gli conuien hauere vn buon cauallo. 19'
+  - 'In qual caso guadagni l''Insegna. alla medema'
+  - 'Il suo port''Insegna sia huomo, non ragazzo. alla medema'
+  - 'Sempre habbia à l''Insegna vn corpo di guardia. alla medema'
+  - 'Contrasegni la sua bandiera perche sia conosciuta da l''altre. 20'
+  - 'Alfier Orlandino vcciso da'' suoi per odio. 18'
+  - 'Alprum Terra Franca. 96'
+  - 'Amico Marinozzi d''Ancona. 63'
+  - 'Amutinamento non si confà co''l mestier dell''arme, e quanto pregiudichi sua natura terribile. 51'
+  - 'Angoli acuti, e obtusi, e loro regola. 79'
+  cs:
+  - 'Achilleus, [[114|114]]'
+  - 'Válečné události nesnesou odklad, [[053|113]][^1]'
+  - 'Alkibiadés, který měl sklon k válce, [[113|113]]'
+  - 'Alessandro Vitelli použil v noci šik {Squadrone} v podobě půlměsíce, [[090|90]]'
+  - 'Alessandro z Terni, příkladný plukovník {Colonello}, [[028|28]]'
+  - 'Praporečník {Alfiere} si má počínat tak, aby ho jeho lidé měli rádi, [[016|16]]'
+  - '[Praporečník] má mít u sebe své důvěrníky, [[016|16]]'
+  - 'Nemá se vzdalovat od praporu {Insegna}, [[016|16]]'
+  - 'S taseným mečem v ruce má prapor bránit, [[017|17]]'
+  - 'Vykládá se mu, stejně jako každému jinému vojákovi {Soldato}, které místo v řadě má přednost, [[017|tamtéž]]'
+  - 'Potřebuje skromnou hrdost, [[017|tamtéž]]'
+  - 'Jak má praporem vzdávat úctu nadřízeným, [[018|18]]'
+  - 'V pochodovém šiku {ordinanza} nikdy nemění místo uprostřed svých lidí, [[018|tamtéž]]'
+  - 'Kdy má vést kompanii {Compagnia}, [[018|tamtéž]]'
+  - 'Jakou cestou se proslavují muži jemu rovní, [[018|18]]'
+  - 'Má mít stále u sebe dobrého bubeníka, [[018|tamtéž]]'
+  - 'Ať nikdy neopouští prapor, aby šel do nějaké akce {fattione}, [[018|tamtéž]]'
+  - 'Je dobře, aby měl dobrého koně, [[019|19]]'
+  - 'V jakém případě si prapor získá, [[019|tamtéž]]'
+  - 'Jeho nosič praporu ať je dospělý muž, a ne chlapec, [[019|tamtéž]]'
+  - 'Ať má u praporu vždy strážnici {corpo di guardia}, [[019|tamtéž]]'
+  - 'Ať svůj prapor označí poznávacím znamením, aby se poznal mezi ostatními, [[020|20]]'
+  - 'Praporečník Orlandino, zabitý vlastními lidmi z nenávisti, [[018|18]]'
+  - 'Alprum, svobodné město, [[096|96]]'
+  - 'Amico Marinozzi z Ancony, [[063|63]]'
+  - 'Vzpoura {Amutinamento} se neslučuje s řemeslem zbraní a jak velkou škodu působí její strašná povaha, [[051|51]]'
+  - 'Ostré a tupé úhly a pravidlo pro ně, [[079|79]]'
+poznamky:
+- n: 1
+  text: |-
+    Tisk má číslo 113, kde se nečekané příhody jen připomínají; věc je na [[053|straně 53]].

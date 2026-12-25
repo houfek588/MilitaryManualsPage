@@ -1,0 +1,71 @@
+id: 'rejstrik-23'
+list: 'rejstřík [23]'
+strana: recto
+sken: 37
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - 'Vestir pomposo pasto del volgo 36'
+  - 'Vfficio di Furiere 14'
+  - 'Vfficio d''animo libero, e nobile 110'
+  - 'Vfficiale nissuno eccetto il Mastro di Campo deue castigare il Soldato delinquente 10'
+  - 'Come gli sia lecito riconoscere l''ardito procedere di qualche insolente. 10.'
+  - 'Manifesta la conditione del suo Capitano 11'
+  - 'Vfficiali principali del Generale, & alcune loro qualità 47'
+  - 'Vigilanza madre de lodeuoli attioni 9'
+  - 'Villa noua del Mondouì in Piemonte mal battuta 18'
+  - 'Virtù, e suo fine 108'
+  - 'Vita humana incerta 126'
+  - 'Vittoria quando si deue sperare 118'
+  - 'Si consegue piu tosto per l''ordine ben''osseruato, e per l''intelligenza dell''arte militare, che per la quantità dei Soldati 53'
+  - 'Quando si deue andar ritenuto, e quando seguirsi nel piegar dell''inimico 68'
+  - 'Vettouaglia come si debba custodire 48'
+  - 'Vtilità dell''Essercito preposta ad ogni altra cosa 38'
+  - 'Volgo sciocco di poco valore e di molto abuso nella prima lettera a i Lettori.'
+  - 'Voti offerti alla Maestà di Dio alla medema'
+  cs:
+  - 'Okázalé oblékání, pastva davu, [[005|36]][^1]'
+  - 'Úřad furýra {Furiere}, [[014|14]]'
+  - 'Povinnost ducha svobodného a ušlechtilého, [[110|110]]'
+  - 'Žádný důstojník {Vfficiale} kromě mistra ležení {Mastro di Campo} nemá trestat provinilého vojáka {Soldato}, [[010|10]]'
+  - 'Do jaké míry smí [důstojník] potrestat drzé počínání některého zpupného [vojáka], [[010|10]]'
+  - '[Důstojník] ukazuje, jaký je jeho kapitán {Capitano}, [[023|11]][^2]'
+  - 'Hlavní důstojníci generálního kapitána a některé jejich vlastnosti, [[047|47]]'
+  - 'Bdělost, matka chvályhodných činů, [[009|9]]'
+  - 'Villanova Mondovì v Piemontu, špatně ostřelovaná, [[018|18]][^3]'
+  - 'Ctnost a její konec, [[108|108]]'
+  - 'Lidský život je nejistý, [[110|126]][^4]'
+  - 'Kdy se má doufat ve vítězství, [[118|118]]'
+  - '[Vítězství] se dosahuje spíš dobře zachovávaným řádem a znalostí vojenského umění než množstvím vojáků, [[053|53]]'
+  - 'Kdy se má postupovat zdrženlivě a kdy [vítězství] sledovat, když nepřítel povoluje, [[068|68]]'
+  - 'Jak se mají uchovávat potraviny, [[048|48]]'
+  - 'Prospěch vojska {Essercito} má přednost před každou jinou věcí, [[038|38]]'
+  - 'Hloupý dav malé ceny a velkých zlozvyků, [[005|v prvním listu čtenářům]][^5]'
+  - 'Přání vznesená k Velebnosti Boží, [[venovani-3|tamtéž]][^6]'
+- typ: odstavec
+  de: |-
+    IL FINE.
+  cs: |-
+    Konec.
+poznamky:
+- n: 1
+  text: |-
+    Tisk má 36, kde se mluví jen o úctě, kterou vzbuzuje oděv; okázalé oblékání, které „sytí a klame dav“, je na s. 5.
+- n: 2
+  text: |-
+    Tisk má 11, kde o tom nic není; že jakost důstojníků svědčí o kapitánovi, stojí na s. 23.
+- n: 3
+  text: |-
+    Na s. 18 je útok na Villanovu a smrt praporečníka; špatné ostřelování je popsáno na [[043|straně 43]].
+- n: 4
+  text: |-
+    Tisk má 126. Toto číslo nese chybně i strana 125, ta však mluví jen o životě „tak rozličném a plném obtíží“; o nejistotě lidského života je řeč na s. 110.
+- n: 5
+  text: |-
+    V prvním listu čtenářům o davu nic není; táž slova (*poca autorità, … manco valore, … molto abuso del sciocco volgo*) stojí na s. 5.
+- n: 6
+  text: |-
+    Tisk odkazuje na první list čtenářům; v něm ani jinde v knize takové místo není. Nejblíž je heslu závěr prvního věnování, kde autor prosí „Velebnost našeho Pána Boha“ za velkovévodu. *Voti* mohou být i sliby, smysl hesla je proto nejistý.

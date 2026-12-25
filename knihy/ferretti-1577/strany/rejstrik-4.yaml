@@ -1,0 +1,90 @@
+id: 'rejstrik-4'
+list: 'rejstřík [4]'
+strana: verso
+sken: 18
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - 'In forma di croce soda da porsi in tempo di giorno, marciando con sospetto come s''ingrossi 90'
+  - 'In forma di Luna 102'
+  - 'Batteria mal''intesa di Villanoua del Mondouì in Piemonte, e sue conditioni, e qualità 43'
+  - 'Bussola con cui si piglia ragioneuolmente la pianta de'' luoghi. 76'
+  cs:
+  - '[Šik] v podobě plného kříže {croce soda}, který se staví ve dne na pochodu s obavou [z nepřítele], a jak se zhustí, [[090|90]][^1]'
+  - '[Šik] v podobě půlměsíce {forma di Luna}, [[102|102]]'
+  - 'Špatně provedené ostřelování {Batteria} Villanovy Mondovì v Piemontu, jeho okolnosti a povaha, [[043|43]]'
+  - 'Buzola {Bussola}, s níž se řádně snímá půdorys {pianta} míst, [[076|76]]'
+- typ: nadpis
+  uroven: 3
+  de: 'C'
+  cs: 'C'
+- typ: seznam
+  de:
+  - 'CAgioni, che ci astringono à scaramucciare. 65'
+  - 'Camiscia di muraglia, e sua operatione 80'
+  - 'Camillo Vrsino ordinò in Roma grand''opera di trincea 50'
+  - 'Campo riposa sicuramente sotto la cura di vigilanti guardie. 54'
+  - 'Campeggiare spesso è ben tal volta 53'
+  - 'Capitano della compagnia non deue alcune volte accettare a suo seruitio vn soldato partito da vn''altro Capitano de l''istessa fattione 7'
+  - 'Quando è esperto, e virtuoso sempre premia chi lo serue. 8.60'
+  - 'Vitioso, e di poca esperienza non conosce il merito del buon Soldato 8'
+  - 'Quali vfficiali debba hauere 23'
+  - 'Con che cerimonie debba dar l''Insegna à l''Alfiere 24'
+  - 'Quante Lanze spezzate debba eleggere alla medema'
+  - 'Quello che gli conuiene per saper con ragione comandare alla medema'
+  - 'Corteggi continuamente il suo Colonello alla medema'
+  - 'Prouegga d''alcuni bagagli necessarij alla compagnia alla medema'
+  - 'Non sia misero, & auaro in ritenere gl''auanzi à Soldati 25'
+  - 'Quanti caualli deue comportar nella compagnia, & a chi. alla medema'
+  - 'Habbia buona notitia di far trincee, e bastioni. alla medema'
+  - 'Quali cose necessarie debba hauer con esso lui alla medema'
+  - 'Deue in ogni fortuna star sempre con la compagnia alla medema'
+  - 'Sempre che sia di guardia procuri d''hauere il nome 26'
+  - 'Quali costumi, e buone qualità gli conuengono alla medema'
+  - 'Non batta il Soldato delinquente, ma quanto gli conuien fare per castigarlo alla medema'
+  - 'Può tentar la fortuna del combattere con vantaggio manifesto 27'
+  - 'Quali conditioni debba hauer la sua patente alla medema'
+  - 'Se può condur per terra con la compagnia, non vada per mare, alla medema'
+  - 'Non deue mai porsi in camino senza guida 28'
+  - 'Deue studiare d''esser buon pacificatore alla medema'
+  cs:
+  - 'Příčiny, které nás nutí k šarvátkám, [[065|65]]'
+  - 'Zděný plášť a jeho účinek, [[080|80]]'
+  - 'Camillo Orsini zřídil v Římě velké dílo zákopu {trincea}, [[050|50]]'
+  - 'Ležení {Campo} bezpečně odpočívá pod péčí bdělých stráží {guardie}, [[011|54]][^2]'
+  - 'Někdy je dobré často měnit ležení, [[053|53]]'
+  - 'Kapitán {Capitano} kompanie {compagnia} někdy nemá přijmout do služby vojáka {soldato}, který odešel od jiného kapitána téže strany, [[007|7]]'
+  - '[Kapitán,] je-li zkušený a ctnostný, vždy odmění toho, kdo mu slouží, [[008|8]], [[060|60]]'
+  - 'Neřestný a málo zkušený [kapitán] nepozná zásluhu dobrého vojáka, [[008|8]]'
+  - 'Jaké důstojníky {vfficiali} má mít, [[023|23]]'
+  - 'S jakými obřady má předat prapor {Insegna} praporečníkovi {Alfiere}, [[024|24]]'
+  - 'Kolik lance spezzate {Lanze spezzate} si má vybrat, [[024|tamtéž]]'
+  - 'Co potřebuje, aby uměl rozumně velet, [[024|tamtéž]]'
+  - 'Ať stále provází svého plukovníka {Colonello}, [[024|tamtéž]]'
+  - 'Ať se postará o některá zavazadla potřebná pro kompanii, [[024|tamtéž]]'
+  - 'Ať není skoupý a lakomý a nezadržuje vojákům přebytky [žoldu], [[025|25]]'
+  - 'Kolik koní má v kompanii připustit a komu, [[025|tamtéž]]'
+  - 'Ať se dobře vyzná ve stavbě zákopů a bašt {bastioni}, [[025|tamtéž]]'
+  - 'Které potřebné věci má mít s sebou, [[025|tamtéž]]'
+  - 'Má být v dobrém i ve zlém stále s kompanií, [[025|tamtéž]]'
+  - 'Kdykoli má stráž, ať si opatří heslo {nome}, [[026|26]]'
+  - 'Jaké mravy a dobré vlastnosti mu náležejí, [[026|tamtéž]]'
+  - 'Ať provinilého vojáka nebije; a co smí udělat, aby ho potrestal, [[026|tamtéž]]'
+  - 'Se zjevnou výhodou může pokusit štěstí v boji, [[027|27]]'
+  - 'Jaké náležitosti má mít jeho patent, [[027|tamtéž]]'
+  - 'Může-li vést kompanii po souši, ať nejezdí po moři, [[027|tamtéž]]'
+  - 'Nikdy se nemá vydat na cestu bez průvodce {guida}, [[027|28]][^3]'
+  - 'Má se snažit být dobrým smírcem, [[028|tamtéž]]'
+poznamky:
+- n: 1
+  text: |-
+    Strana 90 tento tvar jen ohlašuje; jak se pochodový šik zhušťuje, vykládá [[091|strana 91]], popis kříže je na [[098|straně 98]] a kresba na [[099|straně 99]].
+- n: 2
+  text: |-
+    Na straně 54 o tom nic není; rejstřík opakuje slova ze [[011|strany 11]] (z rozpravy o desátníkovi). Srov. též [[051|stranu 51]].
+- n: 3
+  text: |-
+    Tisk má číslo 28; rada začíná na [[027|straně 27]] a na straně 28 jen končí.

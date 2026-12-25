@@ -1,0 +1,53 @@
+id: 'titul'
+list: 'titul'
+strana: recto
+sken: 3
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    DELLA OSSERVANZA MILITARE DEL CAPITAN FRANCESCO FERRETTI D'ANCONA, CAVALLIER DELL'ORDINE DI SAN STEFANO, LIBRI DVE,
+  cs: |-
+    O vojenských zásadách dvě knihy kapitána Francesca Ferrettiho z Ancony, rytíře řádu svatého Štěpána,
+- typ: odstavec
+  de: |-
+    Di nouo reuisti, & ampliati;
+  cs: |-
+    nově přehlédnuté a rozšířené.[^1]
+- typ: odstavec
+  de: |-
+    Nel Primo de quali si ragiona ordinatamente de' Costumi, & delle Regole migliori, che deue apprendere, & osseruare colui, che dissegna d'essere meriteuolmente segnalato Soldato.
+  cs: |-
+    V první z nich se po pořádku pojednává o mravech a nejlepších pravidlech, jimž se má naučit a která má zachovávat ten, kdo se chce po zásluze stát vynikajícím vojákem {Soldato}.
+- typ: odstavec
+  de: |-
+    Nel Secondo si discorre, per via d'Opinione, intorno à molte cose necessarie da douersi operare da così fatto Soldato, per compito seruitio del suo Signore, & della Guerra.
+  cs: |-
+    Ve druhé se formou úvah rozebírá mnoho potřebných věcí, které má takový voják konat, aby dokonale sloužil svému pánu a válce.
+- typ: odstavec
+  de: |-
+    Con due tauole, vna de' Capitoli, l'altra delle cose piu notabili, contenute nella presente opera.
+  cs: |-
+    Se dvěma rejstříky, jedním kapitol, druhým nejpozoruhodnějších věcí obsažených v tomto díle.
+- typ: odstavec
+  de: |-
+    CON PRIVILEGIO.
+  cs: |-
+    S privilegiem.[^2]
+- typ: odstavec
+  de: |-
+    In Venetia Appresso Camillo & Rutilio, Borgominerij Fratelli, All'Insegna di San Giorgio. M. D. LXXVII.
+  cs: |-
+    V Benátkách, u bratří Camilla a Rutilia Borgominieriových, U znamení svatého Jiří, 1577.[^3]
+poznamky:
+- n: 1
+  text: |-
+    První vydání vyšlo roku 1568; o jeho rozšíření píše autor ve [[venovani-2|věnování]].
+- n: 2
+  text: |-
+    Privilegium chránilo tiskaře před přetiskem. Slovo je v tisku rozděleno signetem: dvě ruce vystupující z oblaků drží hůl, kterou ovíjejí dva korunovaní hadi, a mezi jejich hlavami sedí pták.
+- n: 3
+  text: |-
+    „U znamení svatého Jiří“ je označení tiskařského krámu bratří Borgominieriových; signet na titulu svatého Jiří nezobrazuje.

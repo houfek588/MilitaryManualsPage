@@ -1,0 +1,98 @@
+id: 'rejstrik-15'
+list: 'rejstřík [15]'
+strana: recto
+sken: 29
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - 'Tiene autorità di far prezzo ragioneuole alle robbe necessarie per il vitto dell''Essercito alla medema'
+  - 'Come debba consegnare, e far guardare le piazze dell''arme 37'
+  - 'Qual debba essere sua principale auuertenza 38'
+  - 'Auuertisca d''accamparsi in luogo d''aere sano, alla medema'
+  - 'Ordini tutte le scorte. alla medema'
+  - 'Habbia cura della vettouaglia alla medema'
+  - 'Cura che deue prendere in tempo del romor dell''arme 39'
+  - 'Sia seuero in punire i delitti alla medema'
+  - 'Faccia venir le scorte ogni mattina sul far del dì al suo alloggiamento, alla medema'
+  - 'Militia mantiene lungi da noi le genti nemiche 112'
+  - 'Moderna diuersa dall''antica 18'
+  - 'Misero può sperar sempre 111'
+  - 'Monitione di poluere non habbia guardia con fuoco, ne d''archibugieri bene, e mal conditionata 37'
+  - 'Monsignor della Mola 90'
+  - 'Monsignor di Guerì alla medema'
+  - 'Morte non deue esser nè cercata, nè temuta dalla gante di Guerra. 122'
+  cs:
+  - '[Mistr ležení] má pravomoc stanovit rozumnou cenu věcem potřebným k obživě vojska {Essercito}, [[036|tamtéž]][^1]'
+  - 'Jak má přidělovat a dát střežit shromaždiště {piazze dell''arme}, [[037|37]]'
+  - 'Co má být jeho hlavní starostí, [[038|38]]'
+  - 'Ať dbá, aby se utábořil na místě se zdravým vzduchem, [[038|tamtéž]]'
+  - 'Ať nařizuje všechny doprovody {scorte}, [[039|tamtéž]][^2]'
+  - 'Ať pečuje o potraviny, [[038|tamtéž]]'
+  - 'O co se má starat za poplachu, [[039|39]]'
+  - 'Ať je přísný v trestání provinění, [[039|tamtéž]]'
+  - 'Ať dá doprovodům každé ráno za rozbřesku přijít k svému ubytování, [[039|tamtéž]]'
+  - 'Vojenství {Militia} od nás drží daleko nepřátelský lid, [[112|112]]'
+  - 'Nové [vojenství] se liší od starého, [[018|18]]'
+  - 'Ubožák může vždycky doufat, [[111|111]]'
+  - 'Zásoba střelného prachu {poluere} nemá mít stráž {guardia} s ohněm ani z arkebuzírů {archibugieri}; [prach] v dobrém a ve špatném stavu, [[037|37]][^3]'
+  - 'Pan della Molla, [[090|90]]'
+  - 'Pan di Geuri, [[090|tamtéž]][^4]'
+  - 'Smrt nemá válečný lid ani hledat, ani se jí bát, [[122|122]]'
+- typ: nadpis
+  uroven: 3
+  de: 'N'
+  cs: 'N'
+- typ: seznam
+  de:
+  - 'NAtione Italiana honoratissima 96'
+  - 'Natura genera pochi huomini robusti 2'
+  - 'Natura de gl''huomini varia 106'
+  - 'Neutralità molto vtile 21'
+  - 'Nicolò Macchiauello nel libro dell''arte della Guerra dice la cagion della perdita di molti Stati d''Italia 71'
+  - 'Nemici all''improuiso assaltando sforzano le guardie 54'
+  - 'Quando fuggano non sono da seguirli sempre alla medema'
+  - 'Nimicitie, e lor danni, e costume 21'
+  - 'In quanti modi si puo sapere il numero de'' nemici in Guerra 66'
+  cs:
+  - 'Převelmi ctěný italský národ, [[096|96]]'
+  - 'Příroda plodí silných lidí málo, [[002|2]]'
+  - 'Rozličná povaha lidí, [[106|106]]'
+  - 'Nestrannost je velmi užitečná, [[021|21]]'
+  - 'Niccolò Machiavelli v knize o válečném umění udává příčinu ztráty mnoha italských států, [[071|71]]'
+  - 'Nepřátelé, když útočí znenadání, přemohou stráže {guardie}, [[011|54]][^5]'
+  - 'Když utíkají, nemají se vždy pronásledovat, [[054|tamtéž]][^6]'
+  - 'Nepřátelství, škody z něho a jeho způsob, [[021|21]]'
+  - 'Kolika způsoby lze ve válce zjistit počet nepřátel, [[066|66]]'
+- typ: nadpis
+  uroven: 3
+  de: 'O'
+  cs: 'O'
+- typ: seznam
+  de:
+  - 'OCcasioni signoreggiano in tutte le cose del mondo, ma piu in quelle della Guerra 56'
+  - 'Oggetto principale del Soldato 3'
+  cs:
+  - 'Příležitosti vládnou všem věcem na světě, ale nejvíc válečným, [[056|56]]'
+  - 'Hlavní cíl vojáka {Soldato}, [[003|3]]'
+poznamky:
+- n: 1
+  text: |-
+    Tj. na straně 36, podle hesel na [[rejstrik-14|předchozí straně rejstříku]].
+- n: 2
+  text: |-
+    Podle tisku na straně 38; ve skutečnosti na straně 39.
+- n: 3
+  text: |-
+    V tisku *bene, e mal conditionata*. Strana 37 mluví jen o stráži; jak prach uchovávat v dobrém stavu a co způsobí nedbalost, je na [[014|straně 14]].
+- n: 4
+  text: |-
+    Rejstřík píše *Guerì*, strana 90 *di Geuri*.
+- n: 5
+  text: |-
+    Tisk má číslo 54, věc je na straně 11.
+- n: 6
+  text: |-
+    Tj. na straně 54.

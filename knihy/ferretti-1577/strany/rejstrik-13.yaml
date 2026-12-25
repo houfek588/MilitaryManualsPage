@@ -1,0 +1,90 @@
+id: 'rejstrik-13'
+list: 'rejstřík [13]'
+strana: recto
+sken: 27
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - 'Suoi continui sospetti, e timori. 110'
+  - 'Non gli basta far buona elettione, & applicarsi bene. 114'
+  - 'Quanto si renda colpeuole tralasciando vn''opera cominciata. alla medema'
+  - 'Volendo speculare, deue esser priuo, e libero d''ogni affetto. alla medema'
+  - 'Quello, che habbia di certo in questo mondo. 110'
+  - 'Deue esser atto a far honore all''vfficio, ch''egli ha, & non hauer bisogno d''honorarsi per l''vfficio. 118'
+  - 'Gli huomini di gran cuore hanno in piu honor la fama grande, che in riputatione la picciola vita. 122'
+  - 'Natura de gli huomini maligni, e seueri. 36'
+  cs:
+  - '[Člověk:] jeho ustavičné podezírání a obavy, [[110|110]]'
+  - 'Nestačí mu dobře si zvolit a dobře se do věci dát, [[114|114]]'
+  - 'Jak velkou hanu si zaslouží, zanechá-li začaté dílo, [[114|tamtéž]]'
+  - 'Chce-li bádat, musí být prostý každé náklonnosti a vášně, [[114|tamtéž]]'
+  - 'Co má na tomto světě jistého, [[110|110]]'
+  - 'Má být schopen ctít úřad, který má, a ne potřebovat být ctěn pro úřad, [[118|118]]'
+  - 'Lidé velkého srdce chovají ve větší cti {honor} velkou slávu než malý život, [[122|122]]'
+  - 'Povaha lidí zlých a přísných, [[036|36]]'
+- typ: nadpis
+  uroven: 3
+  de: 'I'
+  cs: 'I'
+- typ: seznam
+  de:
+  - 'INghlistat Terra Franca della Germania. 50'
+  - 'Insegna manifesta la conditione del Capitano. 18'
+  - 'Quando s''intenda guadagnata da l''Alfiere. 19'
+  - 'Deue esser contrasegnata da lui 20'
+  - 'Deue hauer sempre vn corpo di guardia 19'
+  - 'Da chi debbe essere inalborata l''Insegna Generale 32'
+  - 'Quando si sbandi la battaglia sia ridotta in luogo, doue tutto lo Squadrone la possa vedere 38'
+  - 'Inuidia, e sua natura 126'
+  - 'Ioseph Francesco Landriano dalla Rouere Consiglier di Guerra dell''Imperator Carlo Quinto. 51'
+  - 'Segnalato notabilmente da S. M. Cesarea 63'
+  - 'Ritenuto in Milano, e poi liberato giustificatamente 75'
+  - 'Isola di Malta assediata 83'
+  cs:
+  - 'Ingolstadt, svobodné město v Německu, [[050|50]]'
+  - 'Prapor {Insegna} dává najevo povahu kapitána {Capitano}, [[018|18]]'
+  - 'Kdy se rozumí, že jej praporečník {Alfiere} získal, [[019|19]]'
+  - 'Praporečník jej má označit poznávacím znamením, [[020|20]]'
+  - 'Má být u něj vždycky strážnice {corpo di guardia}, [[019|19]]'
+  - 'Kdo má nést hlavní prapor, [[032|32]]'
+  - 'Když se šik {battaglia} rozpouští, má být [prapor] na místě, kde jej může vidět celý šik, [[096|38]][^1]'
+  - 'Závist a její povaha, [[125|126]][^2]'
+  - 'Giuseppe Francesco Landriano della Rovere, válečný rada císaře Karla V., [[051|51]]'
+  - 'Pozoruhodně vyznamenaný Jeho císařským Veličenstvem, [[063|63]]'
+  - 'Zadržován v Miláně a pak plně oprávněně osvobozen, [[075|75]]'
+  - 'Obležený ostrov Malta, [[083|83]]'
+- typ: nadpis
+  uroven: 3
+  de: 'L'
+  cs: 'L'
+- typ: seznam
+  de:
+  - 'LAnze spezzate del Capitano deuono aiutare il Capo di Squadra. 11'
+  - 'Quello che significa questa voce Lanza spezzata 24'
+  - 'Quando possano seruire in cambio di Caualli leggieri 25'
+  - 'Deuono fedelmente riferire al Capitano 34.72'
+  - 'Del Capitano dell''Artigliaria di che conditioni debbano essere, 43'
+  - 'Quali conditioni debbano esser quelle del Generale, e quali diligenze vsare nell''andare in Ronda 35.72'
+  cs:
+  - 'Kapitánovi lance spezzate {LAnze spezzate} mají pomáhat desátníkovi {Capo di Squadra}, [[011|11]]'
+  - 'Co znamená název *lanza spezzata*, [[024|24]]'
+  - 'Kdy mohou sloužit místo lehkých jezdců {Caualli leggieri}, [[025|25]]'
+  - 'Mají věrně podávat hlášení veliteli, [[034|34]], [[072|72]][^3]'
+  - '[Lance spezzate] kapitána dělostřelectva {Artigliaria}: jaké vlastnosti mají mít, [[043|43]]'
+  - 'Jaké vlastnosti mají mít generálovi [lance spezzate] a jakou péči mají vynaložit při obchůzce {Ronda}, [[034|35]], [[072|72]][^4]'
+poznamky:
+- n: 1
+  text: |-
+    Tisk má číslo 38, věc je na straně 96.
+- n: 2
+  text: |-
+    Strana 125 má v tisku chybné číslo 126 a rejstřík se řídí jím.
+- n: 3
+  text: |-
+    Věrné hlášení žádá od svých lance spezzate na straně 34 plukovník. Strana 72 o hlášení nemluví, začíná tam jen úvaha o generálových lance spezzate.
+- n: 4
+  text: |-
+    Tisk má číslo 35, obchůzka lance spezzate je zmíněna na straně 34. Vlastnosti generálových lance spezzate probírá strana 72, jejich obchůzku [[073|strana 73]].

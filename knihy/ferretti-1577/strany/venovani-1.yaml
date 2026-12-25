@@ -1,0 +1,33 @@
+id: 'venovani-1'
+list: 'věnování [1]'
+strana: recto
+sken: 5
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    AL SERENISSIMO FRANCESCO MEDICI, SECONDO GRANDVCA DI TOSCANA,
+  cs: |-
+    Nejjasnějšímu Francescovi Medicejskému, druhému velkovévodovi toskánskému,[^1]
+- typ: odstavec
+  de: |-
+    Gran Mastro della Santissima Religione de Cauallieri dell'Ordine di S. STEFANO, mio Signore.
+  cs: |-
+    velmistru přesvatého společenství rytířů {Cauallieri} řádu svatého Štěpána,[^2] mému pánu.
+- typ: odstavec
+  de: |-
+    IO hò sempre con quella riuerenza, che si conueniua, osseruato la felice memoria dello Inuitto Gran Duca COSIMO, Padre di vostra Altezza. Et quando à sua Serenità piacque di riceuermi frà suoi sinceri Gentilhuomini Soldati, che fu, poi che mi hebbe dato l'habito
+  cs: |-
+    Vždy jsem s náležitou úctou ctil nepřemoženého velkovévodu Cosima blahé paměti,[^3] otce Vaší Výsosti. A když se Jeho Jasnosti zalíbilo přijmout mě mezi své upřímné urozené vojáky {Soldati}, což bylo poté, co mi udělila roucho
+poznamky:
+- n: 1
+  text: |-
+    Francesco I. Medicejský (1541–1587), velkovévoda od roku 1574.
+- n: 2
+  text: |-
+    Toskánský rytířský řád svatého Štěpána založil Cosimo I. (papežem schválen 1562) hlavně k boji proti Turkům a pirátům na moři. Sídlil v Pise a velmistrem byl vládce Toskánska.
+- n: 3
+  text: |-
+    Cosimo I. Medicejský (1519–1574), vévoda florentský, od roku 1569 velkovévoda toskánský.

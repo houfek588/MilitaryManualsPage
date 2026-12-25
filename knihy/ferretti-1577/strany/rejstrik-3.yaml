@@ -1,0 +1,85 @@
+id: 'rejstrik-3'
+list: 'rejstřík [3]'
+strana: recto
+sken: 17
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: seznam
+  pokracovani: true
+  de:
+  - 'Ha formato vn libro ad instanza del Conte Annibale d''Altemps General di Santa Chiesa. 78'
+  - 'Fece Vfficio di Sargente maggiore sotto il gouerno del Signor Aurelio Fregoso, in seruitio de la Santa sede Apostolica. 51.126'
+  - 'Sua principal dilettatione. 126'
+  - 'Pose in Trasteuere in Roma in tempo di notte lo Squadrone in forma di luna. 90'
+  - 'Andò à vettouagliar Bellitri l''Anno 1556. & altre volte ha condotto Fanteria à lungo viaggio, & à fattioni honorate. alla medema'
+  - 'Si trasferì al Re Catholico, per manifestar la Christiana ragione del Signor Conte Landriano. 75'
+  - 'Vide la mal''intesa batteria di Villanoua del Mondouì. 43'
+  - 'Si trouò l''anno 1547. à riconoscere in Sassonia di là dal fiume Albi il paese, & l''Essercito Luterano. 8.63'
+  - 'Dettò all''Inuitissimo Imperator Carlo Quinto, con la sua relatione, la felicissima giornata, e vittoria si puo dire di tutta la Germania. 63'
+  - 'Fu riconosciuto, e premiato con molta sua sodisfattione. alla medema'
+  - 'Ad instanza d''amici ha lasciato vscire alla stampa la presente opera, nella prima Lettera a i Lettori alla medema'
+  - 'Conosce bene, che l''essercitio militare consiste piu in fatti, che in parole, nella medema, & a fa. 126'
+  - 'Sua volontà, e desiderio di giouar sempre. 58'
+  - 'E di far seruitù al suo Signore. 51.126'
+  - 'Sua dispositione, e modestia. 126'
+  - 'S''appaga de lo stato de la sua professione, in che si troua. 125'
+  - 'Conosce che à quest''opera si puo assai desiderare, e aggiugnere, e poco scemare. 126'
+  - 'Hà fatto qualche buona seruitù a'' Padroni, con vfficio di Sargente maggiore piu volte, in varij luoghi. alla medema'
+  - 'Ha seruito Sargente Generale in Albania contro à Turchi. 28'
+  cs:
+  - '[Autor] sestavil knihu na žádost hraběte Annibala d''Altemps, generála svaté církve, [[078|78]]'
+  - 'Zastával úřad nejvyššího šikovatele {Sargente maggiore} pod velením pana Aurelia Fregosa ve službě Svatého apoštolského stolce, [[051|51]], [[125|126]][^1]'
+  - 'Jeho hlavní záliba, [[125|126]]'
+  - 'V římském Trastevere postavil v noci šik {Squadrone} v podobě půlměsíce, [[090|90]]'
+  - 'Roku 1556 táhl zásobovat Velletri a i jindy vedl pěchotu {Fanteria} na dlouhých pochodech a k čestným akcím {fattioni}, [[090|tamtéž]]'
+  - 'Odebral se ke katolickému králi, aby objasnil křesťanskou při pana hraběte Landriana, [[075|75]]'
+  - 'Viděl špatně provedené ostřelování {batteria} Villanovy Mondovì, [[043|43]]'
+  - 'Roku 1547 byl v Sasku při průzkumu krajiny a luteránského vojska {Essercito} za řekou Labem, [[008|8]], [[063|63]]'
+  - 'Svou zprávou nadiktoval nepřemožitelnému císaři Karlu V. přešťastnou bitvu {giornata} a vítězství, lze říci, nad celým Německem, [[063|63]][^2]'
+  - 'Dostalo se mu uznání a odměny k velké jeho spokojenosti, [[063|tamtéž]]'
+  - 'Na pobídku přátel nechal toto dílo vyjít tiskem, v [[ctenari-3|prvním listu čtenářům]], [[ctenari-3|tamtéž]]'
+  - 'Dobře ví, že vojenské zaměstnání záleží víc v činech než ve slovech, v [[ctenari-3|témž listu]] a na straně [[125|126]]'
+  - 'Jeho vůle a touha vždy prospívat, [[ctenari2-2|58]][^3]'
+  - 'A sloužit svému pánu, [[051|51]], [[125|126]]'
+  - 'Jeho smýšlení a skromnost, [[125|126]]'
+  - 'Je spokojen se stavem svého povolání, v němž je, [[124|125]]'
+  - 'Ví, že v tomto díle lze ještě mnohé postrádat a mnoho k němu přidat, ubrat však málo, [[125|126]]'
+  - 'V úřadě nejvyššího šikovatele prokázal několikrát na různých místech svým pánům nějakou dobrou službu, [[125|tamtéž]]'
+  - 'Sloužil jako generální šikovatel {Sargente Generale} v Albánii proti Turkům {Turchi}, [[028|28]]'
+- typ: nadpis
+  uroven: 3
+  de: 'B'
+  cs: 'B'
+- typ: seznam
+  de:
+  - 'BAnda Ecclesiastica, Imperiale, e Francesce. 6'
+  - 'Biastema si deue prohibire al Soldato. 9'
+  - 'Battaglia quadrata di terreno piu à proposito, che quadrata d''huomini. 96'
+  - 'Quadrata d''huomini. 98'
+  - 'Quadrata di terreno, 100'
+  cs:
+  - 'Polní znamení {Banda} církevní, císařské a francouzské, [[006|6]]'
+  - 'Rouhání se má vojákovi {Soldato} zakázat, [[010|9]][^4]'
+  - 'Šik čtvercový co do plochy {Battaglia quadrata di terreno} se hodí víc než čtvercový co do mužstva {quadrata d''huomini}, [[086|96]][^5]'
+  - '[Šik] čtvercový co do mužstva, [[088|98]][^6]'
+  - '[Šik] čtvercový co do plochy, [[100|100]]'
+poznamky:
+- n: 1
+  text: |-
+    Číslo 126 nese v tisku chybně i strana 125; hesla této strany s číslem 126 patří k ní. Obdobně číslo 125 má v tisku strana 124.
+- n: 2
+  text: |-
+    Tak rejstřík (*Dettò*). Podle strany 63 autor s hrabětem Landrianem císaři „nadiktovali a opakovaně vyložili“ jen to, co zjistili průzkumem před bitvou.
+- n: 3
+  text: |-
+    Číslo 58 nesou v tisku první a třetí strana druhého listu čtenářům; tato slova jsou na jeho druhé straně.
+- n: 4
+  text: |-
+    Tisk má číslo 9; věc je na [[010|straně 10]].
+- n: 5
+  text: |-
+    Oba tvary srovnává strana 86. [[096|Strana 96]], kterou uvádí tisk, šik čtvercový co do plochy jen popisuje a [[097|strana 97]] ho zobrazuje.
+- n: 6
+  text: |-
+    Tisk má číslo 98, tam je však šik v podobě plného kříže; šik čtvercový co do mužstva vykládá strana 88. Čísla 96, 98, 100 a 102 patří po řadě čtyřem šikům z deváté úvahy, druhý z nich tu rejstřík patrně nazval nesprávně.

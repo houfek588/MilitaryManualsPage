@@ -1,0 +1,52 @@
+id: 'verse'
+list: 'latinské verše'
+strana: verso
+sken: 4
+stav: zkontrolovano
+overeno_clovekem: false
+bloky:
+- typ: nadpis
+  uroven: 1
+  de: |-
+    ILLVSTRI EQVITI FRANCISCO FERRETTI, MARIANVS BVCCHIA.
+  cs: |-
+    Slovutnému rytíři Francescu Ferrettimu Marianus Bucchia[^1]
+- typ: verse
+  de:
+  - 'DVM Belli curas inuicto pectore versas,'
+  - 'Nec tamen Aonios negligis ipse modos.'
+  - 'Venit ab aëreo prępes Victoria tractu,'
+  - 'Et de Pierio Calliopea Choro,'
+  - 'Altera victricis Palmę redimita corona,'
+  - 'Altera fert niuea Laurea serta manu,'
+  - 'Ornantesque tuam duplicem Diademate frontem'
+  - 'Hoc aiunt, Phębi est, Martis at illud opus,'
+  - 'Cedite mortales huic soli, cedite, nanque'
+  - 'Hic est prę cunctis gratus vtrique Deo.'
+  cs:
+  - 'Zatímco v nepřemožené hrudi zvažuješ starosti války,'
+  - 'a přece sám nezanedbáváš ani aonské nápěvy,[^2]'
+  - 'přilétá z nebeských výšin okřídlená Viktorie'
+  - 'a z pierského sboru Kalliopé;[^3]'
+  - 'jedna je ověnčena korunou z vítězné palmy,'
+  - 'druhá nese ve sněhobílé ruce vavřínové věnce.'
+  - 'Obě zdobí tvé čelo dvojím diadémem[^4]'
+  - 'a praví: „Toto je dílo Foibovo, ono však Martovo.[^5]'
+  - 'Ustupte, smrtelníci, jemu jedinému, ustupte,'
+  - 'neboť on je nade všechny milý oběma bohům.“'
+poznamky:
+- n: 1
+  text: |-
+    Verše jsou určeny autorovi knihy. Bucchia (Buća) byl patricijský rod v Kotoru, kde Ferretti roku 1571 sloužil s italskou pěchotou při obraně města ([[029|strana 29]]); autor veršů, blíže neznámý, k němu patrně patřil.
+- n: 2
+  text: |-
+    Tj. básnictví. Aonie, část Boiótie s Helikonem, byla sídlem Múz.
+- n: 3
+  text: |-
+    Kalliopé, Múza epického básnictví; Pierie na úpatí Olympu je rodiště Múz.
+- n: 4
+  text: |-
+    V tisku *duplicem*, „dvojí čelo“; smysl žádá spíš *duplici*, „dvojím diadémem“: palmou za válku a vavřínem za básnictví.
+- n: 5
+  text: |-
+    Foibos je Apollón, bůh básnictví; Mars je bůh války.

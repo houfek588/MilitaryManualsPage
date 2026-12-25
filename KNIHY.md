@@ -1,6 +1,6 @@
 # Knihy edice
 
-Katalog knih v `knihy/` (42 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
+Katalog knih v `knihy/` (43 knih) se zvláštnostmi jednotlivých vydání a skenů a seznam zdrojů originálů s licencemi.
 Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání knihy [PRIDANI_KNIHY.md](PRIDANI_KNIHY.md).
 Údaje o knize a skenu jsou závazně v `knihy/<kniha>/kniha.yaml` – při přidání knihy doplň i tento přehled.
 
@@ -148,7 +148,11 @@ Obecnou strukturu projektu popisuje [README.md](README.md), postup přidání kn
   šikování pěchoty, pevnostech a obléhání, obrazce šiků z písmen a dřevoryty pevností) je titulní vydání: text vytiskl 1569 Griffio (tiráž na
   s. 254), Giolito k němu 1570 přidal nový úvod. Strany `001`–`254`, úvod `titul`, `venovani-1…2`, `porcacchi-1…8`, `obsah-1…3`, `jezdec`.
   Sken strany N = N + 20. Strany 128 a 152 mají v tisku čísla 120 a 251, kapitola XII druhé knihy číslo XI, čísla stran v obsahu často nesedí.
-  **Strany 236–239 a 247–250 (střelný prach, nabíjení, miny) chybějí** (`stav: chybi_original`): model je odmítl zpracovat, čekají na ruční překlad.
+- `ferretti-1577` (Francesco Ferretti, Della osservanza militare, 2. rozšířené vydání, Benátky 1577 – **italský originál**, `jazyk: it`; deset
+  „rozprav“ o úřadech od prostého vojáka po generálního kapitána a deset „úvah“ o průzkumu, šarvátce, pevnostech a čtyřech tvarech šiku) je stránkovaná.
+  Strana N = sken N + 38 (`001`–`057`), po druhém úvodu N + 44 (`059`–`126`); strana 058 chybí, číslo mají v tisku jen listy čtenářům. Úvod `titul`, `verse`,
+  `venovani-1…4`, `ctenari-1…4`, `obsah-1…2`, `rejstrik-1…23`; mezi knihami `ctenari2-1…3`, `venovani2-1…3`. Tisk má chybná čísla na stranách
+  34, 57, 124 a 125. Pět dřevorytů je v `obrazec-<strana>.jpg`. Z Ferrettiho opisoval `styward-1581` (a přes něj `garrard-1591`), pravidla šiků bere z `tartaglia-1554`.
 - `isaba-1594` (Marcos de Isaba, Cuerpo enfermo de la milicia española, Madrid 1594 – **španělský originál**, `jazyk: es`,
   dokončil a vydal Miguel Guerrero de Caseda) je přepsána ze skenu exempláře sevillské univerzitní knihovny v Internet Archive;
   OCR archivu je špatné a slouží jen jako pomůcka. Foliace, `sken` = číslo snímku od 0: list N r = 2N + 32 do listu 99 r (230), od 99 v (235)
@@ -312,6 +316,9 @@ podmínky institucí platí pro skeny a náhledy, ne pro český překlad.
 - `mora-1570` – Domenico Mora, *Il soldato*, Benátky, Giovanni Griffio, 1569, vydané s novým úvodem u Gabriela Giolita de' Ferrari, 1570.
   Sken: Getty Research Institute, Internet Archive [ilsoldato00mora](https://archive.org/details/ilsoldato00mora) – volné dílo; přepis
   ze skenu, OCR z archivu v `knihy/mora-1570/zdroje/ocr_ia/`.
+- `ferretti-1577` – Francesco Ferretti, *Della osservanza militare*, Benátky, Camillo a Rutilio Borgominieri, 1577. Sken: Bayerische Staatsbibliothek
+  München, exemplář Staatliche Bibliothek Passau, S nv/Mg (b) 1, [bsb11343774](https://www.digitale-sammlungen.de/de/view/bsb11343774) – NoC-NC 1.0;
+  OCR knihovny v `knihy/ferretti-1577/zdroje/ocr_bsb/`.
 - `isaba-1594` – Marcos de Isaba, *Cuerpo enfermo de la milicia española*, Madrid, Guillermo Druy, 1594. Sken: Biblioteca de la
   Universidad de Sevilla, A Res. 10/5/07, v Internet Archive ([ARes10507](https://archive.org/details/ARes10507), Public Domain Mark 1.0);
   přepis ze skenu, OCR z archivu v `knihy/isaba-1594/zdroje/ocr_ia/`.
