@@ -29,7 +29,7 @@ Snímky: `<SCR>/s/<id>.jpg`, pruhy `<SCR>/p/<id>_1..3.jpg`, koncept OCR `<SCR>/o
 6. **Návaznosti:** věta přes hranici stran musí jít v češtině přečíst plynule, i přes hranici dávky (sousední stranu jen čti; chybu na ní zapiš do zprávy).
 
 **Pomocné texty** v jiných knihách edice (anglické výpůjčky z Ferrettiho; pomáhají u nejasných vět, ale také se mýlí). Styward 1581: s. 19–28, 113–115. Garrard 1591: voják, desátník a šikovatel – hledej podle obsahu od s. 14; praporečník s. 62–67, poručík 68–72,
-kapitán 140–149, stavitelství 283–291, generální kapitán 337–347. Výpočty: Tartaglia 1554, 046r–046v.
+kapitán 140–149, dělostřelectvo 273–281, stavitelství 283–291, generální kapitán 337–347; lance spezzate 74–78, generální šikovatel a šiky 157–174. Výpočty: Tartaglia 1554, 046r–046v.
 
 ## Zvlášť prověř (otázky z překladu, bez návrhu odpovědi)
 | Strana | Otázka |
@@ -71,3 +71,33 @@ kapitán 140–149, stavitelství 283–291, generální kapitán 337–347. Vý
 | W2 | rejstrik-13–23 | R2, R3 |
 
 U rejstříku (W1, W2): pořadí a počet položek `de` × `cs` × sken, přiřazení čísel ke správným položkám, cíl každého odkazu, shoda znění s textem odkazované strany (po revizi), srozumitelnost hesla samého o sobě.
+
+# Druhé kolo revize (celá kniha)
+
+Všechny strany už jednou revizí prošly (`stav: zkontrolovano`, dávky V1–V8, W1, W2). Druhé kolo dělá jiný agent s jinými hranicemi dávek. Platí všechno výše; navíc:
+
+- **Čti jako první čtenář.** Nejdřív přečti jen `cs` celé dávky v kuse a zapiš si, co nedává smysl, zní jako doslovný převod nebo si odporuje s jinou stranou.
+  Teprve potom porovnej `cs` × `de` větu po větě. Hladká věta není důkaz, že je správně: u příčiny, podmínky, záporu, podmětu a rozsahu výčtu se vždy vrať k italštině. První kolo našlo nejvíc chyb právě v rozsahu záporu,
+  v tom, kdo co dělá, a v ustálených vojenských obratech (*prendere la carica, leuar diffese, dare all'Arme*).
+- **`de` × sken:** první kolo četlo řádek po řádku. Teď ověř na skenu každé číslo, jméno, nadpis, první a poslední řádek strany a každé místo, kde ti italština nebo překlad nesedí;
+  k tomu nejméně dvě strany dávky přečti celé namátkou. Najdeš-li na nich chybu, přečti celou dávku. Chyby tisku zůstávají.
+- **Návaznosti:** věta přes hranici stran musí jít v češtině přečíst plynule, i přes hranici dávky (sousední stranu jen čti).
+- **Sporná místa** svých stran v `SPORNA_MISTA.md` posuď znovu a nezávisle. Umíš-li je rozhodnout z textu, vyobrazení, rejstříku knihy nebo jiného místa, rozhodni a zdůvodni to ve zprávě; jinak je nech. Závazná sjednocení výše neměň, námitku napiš do zprávy.
+- **Poznámky:** zkontroluj, že po opravách prvního kola pořád odpovídají textu, a že netvrdí víc, než víme.
+- **Neměň, co je správně.** Každá změna musí mít důvod (chyba významu, čeština, termín, nejednotnost). Vkusové úpravy sem nepatří.
+- `stav` už je `zkontrolovano`, postup z něj tedy nepoznáš: do zprávy veď od začátku řádek `Hotovo: <id …>` a doplňuj ho po každé straně.
+- Zpráva `zdroje/kontrola/revize2-<dávka>.md`: Hotovo; počty oprav podle druhu; věcné opravy (strana, před → po, důvod); rozhodnutá a zbylá sporná místa; nejednotné termíny, které přesahují dávku;
+  **věcné opravy, které se mohou týkat hesel v rejstříku knihy**; návrhy hesel. Opravy čistě stylistické jen počtem.
+
+| Dávka | Strany |
+|---|---|
+| P1 | titul, verse, venovani-1–4, ctenari-1–4, obsah-1–2, ctenari2-1–3, venovani2-1–3, 001–006 |
+| P2 | 007–028 |
+| P3 | 029–038, 045–050 |
+| P4 | 051–057, 059–070 |
+| P5 | 071–076, 085–095 |
+| P6 | 039–044, 077–084 |
+| P7 | 096–112 |
+| P8 | 113–126 |
+| Q1 | rejstrik-1–6, rejstrik-18–23 (až po P1–P8) |
+| Q2 | rejstrik-7–17 (až po P1–P8) |

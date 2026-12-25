@@ -10,6 +10,7 @@ Všechny strany mají `stav: zkontrolovano` a `overeno_clovekem: false`.
   jsou opravena. Vynechány jsou jen prázdné snímky, dvakrát vyfocené dvoustrany a stránky pod složenými tabulemi.
 - **Seznam tiskových chyb** z předtištěných listů je v překladu proveden, `de` zůstává podle tisku a změnu uvádí poznámka.
 - **Převzaté části** (podle srovnání s knihami edice): str. 130–138 a 214–224 Cicogna 1567, 203–214 a obrazec na 198 Du Bellay 1553,
+  56–72, 74–78, 140–149, 157–174, 273–281, 283–291 a 337–347 z velké části Ferretti (`ferretti-1577`, str. 12–30, 40–57, 72–75 a 78–95),
   zákony 036–050, 149, 156–157, 244–253, 332–334 a tabule Styward 1581. Kde se Garrard od předlohy liší, drží překlad jeho znění.
 - *S. George squadron / squadre* = družstvo svatého Jiří; jinde *squadre* družstvo, bojový *squadron* šik. Výjimky: 078 čtverce, 143 a 169 šik.
 - *Lord (high) Marshall, Marshall of the field* = polní maršálek; *Alfierus / Alsierus* = praporečník; *Cunstable* u děl = konstábl.
@@ -51,7 +52,7 @@ Všechny strany mají `stav: zkontrolovano` a `overeno_clovekem: false`.
   **265** *12 score* bez jednotky; **272** *strange* přeloženo „pevné“.
 
 **Str. 274–352 (knihy V a VI: dělostřelectvo, pevnosti, obléhání, správa vojska)**
-- **276** směr mostu proti proudu; **279** *Salt*; **283** nejasné srovnání; **284** *couers, countercouers*; **286** *Lotte, sowe*; **286, 287** zápor doplněný proti tisku;
+- **276** směr mostu proti proudu; **279** *Salt, Barrels* (chybný překlad Ferrettiho *sale, barili*, vysvětleno); **283** a **284** porušený překlad Ferrettiho o úhlech bašt, *couers, countercouers* (vysvětleno podle předlohy); **286** *Lotte, sowe*; **286, 287** zápor doplněný proti tisku;
   **290** *Duke Charles at Metz* (patrně Karel V.).
 - **296** *serue for the flancks*, *Cannons … of threescore*; **301** *each one*; **302** *sarried*; **304** *Caualieres*; **309** *Quarels* (lamači × sklenáři).
 - **318** konec citátu z Roccy; **319** *Bastillions*; **320** *mossie walles*; **321** chybějící tloušťka kontregardy; **324** *renuersed heele*;

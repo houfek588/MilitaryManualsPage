@@ -19,12 +19,12 @@ bloky:
   - 'Sempre è in moto, sempre in riuolutione 111'
   - 'Non conseruarsi sempre felice alla medema'
   cs:
-  - 'V každém [družstvu] ať jsou zastoupeny všechny druhy zbraní, [[022|22]], [[102|102]]'
+  - 'V každém [družstvu] ať jsou zastoupeny všechny druhy zbraní, [[022|22]], [[102|102]][^1]'
   - 'Šik {Squadrone} v podobě půlměsíce {in forma di luna}, který se staví v noci, [[089|89]], [[102|102]]'
   - 'Jak se beze zmatku rozčlení, [[102|102]]'
-  - 'V každém tvaru, který se staví v noci, ať je každý druh zbraní oddělen zvlášť, [[089|90]], [[102|102]][^1]'
-  - '[Šik] v podobě plného kříže {croce soda}, který se staví ve dne, [[090|90]]'
-  - '[Šik] v podobě klínu {cuneo}, nůžek {forbice} a pily {sega}, [[093|tamtéž]][^2]'
+  - 'V každém tvaru [šiku], který se staví v noci, ať je každý druh zbraní oddělen zvlášť, [[089|90]], [[102|102]][^2]'
+  - '[Šik] v podobě plného kříže {croce soda}, který se staví ve dne, [[090|90]][^3]'
+  - '[Šik] v podobě klínu {cuneo}, nůžek {forbice} a pily {sega}, [[093|tamtéž]][^4]'
   - 'Stav a postavení druhých pokládáme vždy za šťastné, [[109|109]]'
   - 'Vlastní stav považujeme vždy za nešťastný, [[109|tamtéž]]'
   - '[Náš stav] je stále v pohybu, stále ve zvratu, [[111|111]]'
@@ -54,7 +54,7 @@ bloky:
   cs:
   - 'Bubeník a jeho služby {fattioni}, [[032|32]]'
   - 'Opovážlivost a její účinky, [[120|120]]'
-  - 'Čas, otec pravdy, který nakonec všechno odhalí, [[106|107]][^3]'
+  - 'Čas, otec pravdy, který nakonec všechno odhalí, [[106|107]][^5]'
   - 'Čas a místo jsou podstatné a hlavní součásti každé stvořené věci, [[ctenari-2|v prvním listu čtenářům]]'
   - 'Athéňan Themistoklés, [[122|122]]'
   - 'Teorie je nutná k dokonalosti každého umění, [[087|87]]'
@@ -67,7 +67,7 @@ bloky:
   - 'V čem spočívá velká část našich trápení, [[109|109]]'
   - 'Pozoruhodný zákop {Trincea} zřízený v poli u Ingolstadtu v Německu, [[050|50]]'
   - '[Zákop] zřízený kolem větší části Říma, [[050|tamtéž]]'
-  - 'Kdy se má [zákop] za řádně zřízený, [[079|79]]'
+  - 'Kdy se [zákop] pokládá za řádně zřízený, [[079|79]]'
 - typ: nadpis
   uroven: 3
   de: 'V'
@@ -86,10 +86,16 @@ bloky:
 poznamky:
 - n: 1
   text: |-
-    Místo 90 má být patrně 89, kde se zbraně v nočním šiku staví odděleně podle druhů.
+    O složení družstva mluví jen s. 22. Strana 102 naopak žádá, aby v šiku stavěném v noci stál každý druh zbraní zvlášť; patří tedy k heslu o nočních šicích o něco níže, kde ji rejstřík uvádí znovu.
 - n: 2
   text: |-
-    Tisk má „tamtéž“, tj. 90; klín a pila jsou na s. 93. Nůžky text knihy nikde nejmenuje.
+    Místo 90 má být patrně 89, kde se zbraně v nočním šiku staví odděleně podle druhů.
 - n: 3
+  text: |-
+    Strana 90 tento tvar jen ohlašuje; popis je na [[098|straně 98]] a kresba na [[099|straně 99]].
+- n: 4
+  text: |-
+    Tisk má „tamtéž“, tj. 90; klín a pila jsou na s. 93. Nůžky text knihy nikde nejmenuje; Styward 1581, str. 27, tak nazývá dva spojené klíny.
+- n: 5
   text: |-
     Tisk má 107; věta je na s. 106 a podobně na [[083|straně 83]].
